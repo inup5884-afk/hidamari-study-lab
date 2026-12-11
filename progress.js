@@ -586,7 +586,11 @@
     if (!isValidAccessoryId(state.accessory)) state.accessory = DEFAULT_ACCESSORY;
     state.packChecks = sanitizePackChecks(state.packChecks);
     state.itemProgress = Object.fromEntries(Object.entries(state.itemProgress).map(([itemId, row]) => [itemId, sanitizeItemProgressRow(row)]));
-    state.daily = Object.fromEntries(Object.entries(state.daily).map(([day, packs]) => [day, Object.fromEntries(Object.entries(packs).map(([packId, row]) => [packId, sanitizeDailyPackRow(row)]))]));
+    state.daily = Object.fromEntries(Object.entries(state.daily)
+      .filter(([day, packs]) => realDay(day) && isObject(packs))
+      .map(([day, packs]) => [day, Object.fromEntries(Object.entries(packs)
+        .filter(([, row]) => isObject(row))
+        .map(([packId, row]) => [packId, sanitizeDailyPackRow(row)]))]));
     if (Object.prototype.hasOwnProperty.call(state, 'missionDaily')) state.missionDaily = sanitizeMissionDaily(state.missionDaily);
     applyLegacyXpBackfill(state, rawLacksExperienceTotal);
     if (!validSharedState(state) || !requiredIntegerTokensMatch(raw, state)) return null;
@@ -1474,7 +1478,14 @@
       for (const id of run.unlockedItemIds) if (typeof id === 'string' && id) unlocked.add(id);
       encyclopedia[run.packId] = Array.from(unlocked);
     }
-    const nextState = {...state, records: {...state.records, [key]: record}, packProgress, encyclopedia,
+    const songDay = realDay(run.day) ? run.day : localDate(new Date(run.lastPlayedAt || Date.now()));
+    const daily = {...state.daily};
+    if (run.runId !== undefined) {
+      const dayRows = {...(isObject(state.daily[songDay]) ? state.daily[songDay] : {})};
+      if (isObject(dayRows[run.packId])) dayRows[run.packId] = {...dayRows[run.packId]};
+      daily[songDay] = dayRows;
+    }
+    const nextState = {...state, records: {...state.records, [key]: record}, packProgress, encyclopedia, daily,
       experienceTotal: sanitizeExperienceTotal(state.experienceTotal)};
     let xpAdded = 0;
     if (run.runId !== undefined) {
@@ -1482,7 +1493,6 @@
       markApplied(nextState, run.runId, {run: true});
       if (!hadRun) {
         xpAdded = addExperience(nextState, XP_RULES.SONG_COMPLETE);
-        const songDay = realDay(run.day) ? run.day : localDate(new Date(run.lastPlayedAt || Date.now()));
         if (xpAdded) addDailyExperience(nextState, songDay, run.packId, xpAdded);
         growDailySongs(nextState, songDay, run.packId);
         tryGrantMissionDailyBonus(nextState, songDay, run.packId);
@@ -1523,7 +1533,12 @@
       if (expectedGen !== undefined && expectedGen !== genOf(loaded.state)) return {ok: false, reason: 'changed'};
       const previous = isObject(loaded.state.applied) ? loaded.state.applied[runId] : null;
       if (previous?.retryRound === true) return {ok: true, duplicate: true, xpAdded: 0};
-      const nextState = {...loaded.state, experienceTotal: sanitizeExperienceTotal(loaded.state.experienceTotal)};
+      const nextState = {...loaded.state, daily: {...loaded.state.daily}, experienceTotal: sanitizeExperienceTotal(loaded.state.experienceTotal)};
+      if (isObject(loaded.state.daily[day])) {
+        const dayRows = {...loaded.state.daily[day]};
+        if (isObject(dayRows[packId])) dayRows[packId] = {...dayRows[packId]};
+        nextState.daily[day] = dayRows;
+      }
       markApplied(nextState, runId, {retryRound: true});
       const xpAdded = addExperience(nextState, XP_RULES.RETRY_ROUND_COMPLETE);
       if (xpAdded) addDailyExperience(nextState, day, packId, xpAdded);
@@ -1553,7 +1568,11 @@
     const journals = readJournals();
     liveJournalRuns = journals.listFailed ? null : new Set(journals.map(journal => journal.runId));
     // r6: answers are marked one by one (see counted), so a key that could not be read is simply counted by a later save.
-    const added = applyAttempts(current.state, mergeAttempts(attempts, journals));
+    const currentGen = genOf(current.state);
+    const attemptsForCurrentGen = run && run.gen !== undefined && run.gen !== currentGen
+      ? attempts.map(attempt => attempt.runId === run.runId && attempt.gen === run.gen ? {...attempt, gen: currentGen} : attempt)
+      : attempts;
+    const added = applyAttempts(current.state, mergeAttempts(attemptsForCurrentGen, journals));
     const withAttempts = added.state;
     const update = run ? runUpdate(withAttempts, run) : {nextState: withAttempts};
     const nextState = update.error ? withAttempts : update.nextState;
@@ -1574,7 +1593,7 @@
       if (nextState === current.state) { clearJournals(journals, nextState); return runResult({storageFull: false, previousDropped: false}); }
       const rotatePrevious = validatedCurrent.exists && !hasPendingProfileImport(validatedCurrent);
       const nextRaw = JSON.stringify(nextState);
-      const expectedGen = run && typeof run.gen === 'string' ? run.gen : genOf(validatedCurrent.state);
+      const expectedGen = update.changed ? genOf(validatedCurrent.state) : run && typeof run.gen === 'string' ? run.gen : genOf(validatedCurrent.state);
       // r2: the answers and the completion together do not fit, but the answers alone may: keep the answers.
       const tryWrite = () => {
         const whole = commitPlayRaw(rawCurrent, nextRaw, rotatePrevious, expectedGen, validatedCurrent.state);

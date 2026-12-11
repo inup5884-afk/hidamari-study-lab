@@ -27,6 +27,9 @@
   const HOODIE_COLOR_IDS = new Set(['chaiiro', 'midori', 'aka', 'ao', 'murasaki', 'kiiro']);
   const HOODIE_UNLOCK_LEVEL = Object.freeze({chaiiro: 1, midori: 3, aka: 5, ao: 8, murasaki: 12, kiiro: 16});
   const DEFAULT_HOODIE_COLOR = 'chaiiro';
+  const PANTS_COLOR_IDS = new Set(['midori', 'kon', 'chairo', 'aka', 'kuro', 'sakura']);
+  const PANTS_UNLOCK_LEVEL = Object.freeze({midori: 1, kon: 2, chairo: 7, aka: 10, kuro: 13, sakura: 18});
+  const DEFAULT_PANTS_COLOR = 'midori';
   const QUIZ_STAGE_IDS = new Set(['hall', 'studio']);
   const DEFAULT_QUIZ_STAGE = 'hall';
   const QUIZ_STAGE_UNLOCK_LEVEL = 6;
@@ -67,6 +70,15 @@
   function readHoodieColor(state) {
     return sanitizeHoodieColor(state && state.hoodieColor, state && state.experienceTotal);
   }
+  function isValidPantsColorId(id) { return typeof id === 'string' && PANTS_COLOR_IDS.has(id); }
+  function pantsUnlockLevel(id) { return Object.prototype.hasOwnProperty.call(PANTS_UNLOCK_LEVEL, id) ? PANTS_UNLOCK_LEVEL[id] : 1; }
+  function sanitizePantsColor(value, experienceTotal) {
+    const level = levelFromExperience(sanitizeExperienceTotal(experienceTotal));
+    let id = isValidPantsColorId(value) ? value : DEFAULT_PANTS_COLOR;
+    if (level < pantsUnlockLevel(id)) id = DEFAULT_PANTS_COLOR;
+    return id;
+  }
+  function readPantsColor(state) { return sanitizePantsColor(state && state.pantsColor, state && state.experienceTotal); }
   const xpCostLevelUp = level => 20 + 10 * (level - 1);
   function totalXpForLevel(level) {
     if (!Number.isSafeInteger(level) || level <= 1) return 0;
@@ -319,6 +331,7 @@
     version: 1,
     experienceTotal: 0,
     hoodieColor: DEFAULT_HOODIE_COLOR,
+    pantsColor: DEFAULT_PANTS_COLOR,
     quizStage: DEFAULT_QUIZ_STAGE,
     accessory: DEFAULT_ACCESSORY,
     records: {},
@@ -483,6 +496,7 @@
       (row.bonusGranted === undefined || typeof row.bonusGranted === 'boolean')))) return false;
     if (state.experienceTotal !== undefined && (!Number.isSafeInteger(state.experienceTotal) || state.experienceTotal < 0 || state.experienceTotal > MAX_COUNT)) return false;
     if (state.hoodieColor !== undefined && !isValidHoodieColorId(state.hoodieColor)) return false;
+    if (state.pantsColor !== undefined && !isValidPantsColorId(state.pantsColor)) return false;
     if (state.quizStage !== undefined && !isValidQuizStageId(state.quizStage)) return false;
     if (state.accessory !== undefined && typeof state.accessory !== 'string') return false;
     if (state.itemProgress !== undefined && !entriesMatch(state.itemProgress, row =>
@@ -581,6 +595,8 @@
     if (!Object.prototype.hasOwnProperty.call(state, 'experienceTotal')) state.experienceTotal = 0;
     if (!Object.prototype.hasOwnProperty.call(state, 'hoodieColor')) state.hoodieColor = DEFAULT_HOODIE_COLOR;
     state.hoodieColor = sanitizeHoodieColor(state.hoodieColor, state.experienceTotal);
+    if (!Object.prototype.hasOwnProperty.call(state, 'pantsColor')) state.pantsColor = DEFAULT_PANTS_COLOR;
+    state.pantsColor = sanitizePantsColor(state.pantsColor, state.experienceTotal);
     if (!Object.prototype.hasOwnProperty.call(state, 'quizStage')) state.quizStage = DEFAULT_QUIZ_STAGE;
     state.quizStage = sanitizeQuizStage(state.quizStage, state.experienceTotal);
     if (!isValidAccessoryId(state.accessory)) state.accessory = DEFAULT_ACCESSORY;
@@ -1130,6 +1146,21 @@
     });
   }
 
+  function setPantsColor(id, options = {}) {
+    if (!isValidPantsColorId(id)) return Promise.resolve({ok: false, reason: 'pants'});
+    return withWriteLock(() => {
+      const loaded = readRecovering();
+      if (loaded.archiveFailed) return {ok: false, reason: 'storage'};
+      if (isObject(options) && typeof options.expectedGen === 'string' && options.expectedGen !== genOf(loaded.state)) return {ok: false, reason: 'changed'};
+      const level = levelFromExperience(sanitizeExperienceTotal(loaded.state.experienceTotal));
+      if (level < pantsUnlockLevel(id)) return {ok: false, reason: 'locked'};
+      const nextId = sanitizePantsColor(id, loaded.state.experienceTotal);
+      if (loaded.state.pantsColor === nextId) return {ok: true, unchanged: true, pantsColor: nextId};
+      const result = writeState({...loaded.state, pantsColor: nextId}, loaded.raw, false, false, genOf(loaded.state));
+      return result.ok ? {ok: true, pantsColor: nextId} : {ok: false, reason: result.changed ? 'changed' : 'storage'};
+    });
+  }
+
   function setAccessory(id, totalStars, options = {}) {
     if (!isValidAccessoryId(id) || !Number.isSafeInteger(totalStars) || totalStars < 0) return Promise.resolve({ok: false, reason: 'accessory'});
     if (totalStars < ACCESSORY_UNLOCK_STARS[id]) return Promise.resolve({ok: false, reason: 'locked'});
@@ -1644,6 +1675,7 @@
     getPacePreference: category => { const loaded = read(); return loaded.ok ? pacePreference(loaded.state, category) : defaultPaceForCategory(category); },
     setPacePreference, defaultPaceForCategory,
     DEFAULT_HOODIE_COLOR, HOODIE_UNLOCK_LEVEL, isValidHoodieColorId, readHoodieColor, setHoodieColor,
+    DEFAULT_PANTS_COLOR, PANTS_UNLOCK_LEVEL, isValidPantsColorId, readPantsColor, setPantsColor,
     DEFAULT_QUIZ_STAGE, QUIZ_STAGE_UNLOCK_LEVEL, isValidQuizStageId, readQuizStage, setQuizStage,
     DEFAULT_ACCESSORY, ACCESSORY_UNLOCK_STARS, isValidAccessoryId, readAccessory, setAccessory,
     setProfileName, importRaw, restoreBeforeImport, journalAttempts, dropJournal, BEFORE_IMPORT_KEY,

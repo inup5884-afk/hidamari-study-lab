@@ -32,7 +32,16 @@
     {id:'murasaki',level:12,name:'むらさき',color:'#8A5BD6'},
     {id:'kiiro',level:16,name:'きいろ',color:'#E8B820'}
   ];
+  const REWARD_PANTS=[
+    {id:'midori',level:1,name:'みどり',color:'#3E8F5C'},
+    {id:'kon',level:2,name:'こん',color:'#405A86'},
+    {id:'chairo',level:7,name:'ちゃいろ',color:'#8B5A2B'},
+    {id:'aka',level:10,name:'あか',color:'#E06050'},
+    {id:'kuro',level:13,name:'くろ',color:'#34383B'},
+    {id:'sakura',level:18,name:'さくら',color:'#E89AB5'}
+  ];
   const hoodieTintEntries=[];
+  const pantsTintEntries=[];
   const REWARD_ACCESSORIES=[{id:'none',name:'\u306a\u3057',stars:0},{id:'scarf',name:'\u30de\u30d5\u30e9\u30fc',stars:3},{id:'ribbon',name:'\u30ea\u30dc\u30f3',stars:8},{id:'star-badge',name:'\u307b\u3057\u306e \u30d0\u30c3\u30b8',stars:15},{id:'flower',name:'\u306f\u306a\u304b\u3056\u308a',stars:25}];
   let accessoryGroups=[];
   const REWARD_SONG_SLOTS=[{level:4,title:'あたらしい 曲 1'},{level:9,title:'あたらしい 曲 2'},{level:14,title:'あたらしい 曲 3'}];
@@ -106,7 +115,7 @@
     host.addEventListener('keydown',event=>{if((event.key==='Enter'||event.key===' ')&&event.target.closest('.cr-room-cat')){event.preventDefault();bounceRoomCat()}});
     return catRoomMount;
   }
-  function roomCatAppearanceKey(){return `${root.dataset.modelReady||'pending'}:${readEquippedHoodieId()}:${readEquippedAccessoryId()}`}
+  function roomCatAppearanceKey(){return `${root.dataset.modelReady||'pending'}:${readEquippedHoodieId()}:${readEquippedPantsId()}:${readEquippedAccessoryId()}`}
   function scheduleRoomCatCapture(){
     if(roomCaptureFrame)cancelAnimationFrame(roomCaptureFrame);
     roomCaptureFrame=requestAnimationFrame(()=>{roomCaptureFrame=0;if(!$('catRoomScreen').hidden)captureRoomCat()});
@@ -285,7 +294,7 @@
       if(!result.ok&&result.uncertain){setParentMessage('読み込めたかどうか たしかめられませんでした。ページを開きなおして、成績を たしかめてください。');refreshRestoreButtons();return}
       if(!result.ok){setParentMessage((result.reason==='storage-full'?'この端末の保存場所がいっぱいで、読み込めませんでした。今の成績は残っています。':'成績を読み込めませんでした。今の成績は残っています。'));refreshRestoreButtons();return}
       sessionOnlyName='';
-      const returnToParents=!$('parentScreen').hidden;progressRead=window.StudyProgress.read();parentGenAtOpen=window.StudyProgress.currentGen();refreshSubjectBadges();nameEditorReturn=returnToParents?'parents':'subjects';preserveImportedPreviousOnName=!storedProfileName();if(returnToParents&&!storedProfileName())cancelParentDashboardRender();showNameGate();if(!$('parentScreen').hidden)void renderParentDashboard();refreshRestoreButtons();syncHoodieAppearance();syncAccessoryAppearance();setParentMessage(result.backupSaved?'成績を読み込みました。まちがえたときは「読み込む前の記録に戻す」で戻せます。':'成績を読み込みました。');
+      const returnToParents=!$('parentScreen').hidden;progressRead=window.StudyProgress.read();parentGenAtOpen=window.StudyProgress.currentGen();refreshSubjectBadges();nameEditorReturn=returnToParents?'parents':'subjects';preserveImportedPreviousOnName=!storedProfileName();if(returnToParents&&!storedProfileName())cancelParentDashboardRender();showNameGate();if(!$('parentScreen').hidden)void renderParentDashboard();refreshRestoreButtons();syncHoodieAppearance();syncPantsAppearance();syncAccessoryAppearance();setParentMessage(result.backupSaved?'成績を読み込みました。まちがえたときは「読み込む前の記録に戻す」で戻せます。':'成績を読み込みました。');
     }catch(_){setParentMessage('このファイルは読み込めません。成績は変わっていません。')}
   });
   // GR8: undo the last import (the save from just before it is kept apart from the normal one-step backup).
@@ -296,7 +305,7 @@
     let result;try{result=await window.StudyProgress.restoreBeforeImport({expectedGen})}catch(_){result={ok:false}}
     if(!result||!result.ok){setParentMessage(result&&result.reason==='changed'?'べつの がめんで 記録が かわったので、戻しませんでした。もういちど たしかめてください。':result&&result.reason==='storage-full'?'この端末の保存場所がいっぱいで、戻せませんでした。今の記録は変わっていません。':'戻せませんでした。今の記録は変わっていません。');refreshRestoreButtons();if(result&&result.reason==='changed')refreshProgressAfterStorage();return}
     sessionOnlyName='';
-    const returnToParents=!$('parentScreen').hidden;progressRead=window.StudyProgress.read();parentGenAtOpen=window.StudyProgress.currentGen();refreshSubjectBadges();nameEditorReturn=returnToParents?'parents':'subjects';preserveImportedPreviousOnName=false;if(returnToParents&&!storedProfileName())cancelParentDashboardRender();showNameGate();if(!$('parentScreen').hidden)void renderParentDashboard();refreshRestoreButtons();syncHoodieAppearance();syncAccessoryAppearance();setParentMessage('読み込む前の記録に戻しました。');
+    const returnToParents=!$('parentScreen').hidden;progressRead=window.StudyProgress.read();parentGenAtOpen=window.StudyProgress.currentGen();refreshSubjectBadges();nameEditorReturn=returnToParents?'parents':'subjects';preserveImportedPreviousOnName=false;if(returnToParents&&!storedProfileName())cancelParentDashboardRender();showNameGate();if(!$('parentScreen').hidden)void renderParentDashboard();refreshRestoreButtons();syncHoodieAppearance();syncPantsAppearance();syncAccessoryAppearance();setParentMessage('読み込む前の記録に戻しました。');
   }
   $('restoreBeforeImportFromParent').addEventListener('click',()=>void restoreBeforeImportClicked());
   function getAnonymousId(){
@@ -551,7 +560,7 @@
       setRunTempo();if(root.dataset.state==='playing')setRunOrQuizIdle();else setAction('idle');
       cat.traverse(o=>{if(o.isMesh){o.frustumCulled=false;o.castShadow=false;o.receiveShadow=false}});
       modelTextureStats=measureModelTextures(cat);
-      syncHoodieAppearance();
+      syncHoodieAppearance();syncPantsAppearance();
       buildAccessoryGroups();
       syncAccessoryAppearance();
       root.dataset.modelReady='1';resize();
@@ -595,9 +604,8 @@
     });
     return {count:seen.size,baseBytes,withMipmapsBytes,maxWithMipmapsBytes,maxWidth,maxHeight,dimensions};
   }
-  function isHoodieMaterial(material){return !!(material&&material.name==='Top_BakedCloth.001')}
-  const HOODIE_BROWN_REF_LUM=(()=>{const r=0x8b,g=0x5a,b=0x2b;return .2126*r+.7152*g+.0722*b})();
-  function hoodieMapToLuminance(texture){
+  function colorRefLuminance(hex){const r=parseInt(hex.slice(1,3),16),g=parseInt(hex.slice(3,5),16),b=parseInt(hex.slice(5,7),16);return .2126*r+.7152*g+.0722*b}
+  function mapToLuminanceCanvas(texture,refHex){
     const image=texture&&texture.image;
     if(!image||!image.width||!image.height)return null;
     const canvas=document.createElement('canvas');
@@ -606,39 +614,43 @@
     if(!ctx)return null;
     ctx.drawImage(image,0,0);
     const data=ctx.getImageData(0,0,canvas.width,canvas.height),px=data.data;
-    const scale=255/HOODIE_BROWN_REF_LUM;
+    const scale=255/colorRefLuminance(refHex);
     for(let i=0;i<px.length;i+=4){
       let lum=.2126*px[i]+.7152*px[i+1]+.0722*px[i+2];
       lum=Math.min(255,lum*scale);
       px[i]=px[i+1]=px[i+2]=lum;
     }
     ctx.putImageData(data,0,0);
-    const lumTex=new THREE.CanvasTexture(canvas);
-    lumTex.encoding=texture.encoding;lumTex.flipY=texture.flipY;lumTex.wrapS=texture.wrapS;lumTex.wrapT=texture.wrapT;
-    lumTex.generateMipmaps=!!texture.generateMipmaps;lumTex.minFilter=texture.minFilter;lumTex.magFilter=texture.magFilter;
-    lumTex.needsUpdate=true;
-    return lumTex;
+    return canvas;
   }
-  function prepareHoodieMaterials(){
-    if(!cat||hoodieTintEntries.length)return;
+  function prepareClothMaterials(materialName,targetEntries,refHex){
+    if(!cat||targetEntries.length)return;
+    const tintByTexture=new Map();
     cat.traverse(obj=>{
       if(!obj.isMesh)return;
       const wasArray=Array.isArray(obj.material);
       const materials=wasArray?obj.material.slice():[obj.material];
       let changed=false;
       for(let i=0;i<materials.length;i++){
-        if(!isHoodieMaterial(materials[i]))continue;
+        if(!materials[i]||materials[i].name!==materialName)continue;
         const clone=materials[i].clone();
         materials[i]=clone;
-        const originalMap=clone.map||null;
-        const luminanceMap=originalMap?hoodieMapToLuminance(originalMap):null;
-        hoodieTintEntries.push({material:clone,originalMap,luminanceMap});
+        const texture=clone.map||null;
+        let tint=texture&&tintByTexture.get(texture);
+        if(!tint){
+          tint={texture,originalImage:texture&&texture.image,luminanceCanvas:texture?mapToLuminanceCanvas(texture,refHex):null};
+          if(texture)tintByTexture.set(texture,tint);
+        }
+        targetEntries.push({material:clone,...tint});
         changed=true;
       }
       if(changed)obj.material=wasArray?materials:materials[0];
     });
   }
+  function prepareHoodieMaterials(){prepareClothMaterials('Top_BakedCloth.001',hoodieTintEntries,REWARD_HOODIES[0].color)}
+  function preparePantsMaterials(){prepareClothMaterials('Pants_BakedCloth.001',pantsTintEntries,REWARD_PANTS[0].color)}
   function hoodieColorToHex(id){return REWARD_HOODIES.find(row=>row.id===id)?.color||REWARD_HOODIES[0].color}
+  function pantsColorToHex(id){return REWARD_PANTS.find(row=>row.id===id)?.color||REWARD_PANTS[0].color}
   function readEquippedHoodieId(){
     const loaded=window.StudyProgress.read();
     return loaded.ok?window.StudyProgress.readHoodieColor(loaded.state):window.StudyProgress.DEFAULT_HOODIE_COLOR;
@@ -647,14 +659,24 @@
     if(!hoodieTintEntries.length)return;
     const isDefault=hex.toLowerCase()===REWARD_HOODIES[0].color.toLowerCase();
     for(const entry of hoodieTintEntries){
-      const {material,originalMap,luminanceMap}=entry;
+      const {material,texture,originalImage,luminanceCanvas}=entry;
       if(isDefault){
-        material.map=originalMap;material.color.setRGB(1,1,1);
+        if(texture&&originalImage)texture.image=originalImage;material.color.setRGB(1,1,1);
       }else{
-        material.map=luminanceMap||originalMap;
+        if(texture&&luminanceCanvas)texture.image=luminanceCanvas;
         material.color.copy(new THREE.Color(hex).convertSRGBToLinear());
       }
-      material.needsUpdate=true;
+      if(texture)texture.needsUpdate=true;material.needsUpdate=true;
+    }
+  }
+  function applyPantsTint(hex){
+    if(!pantsTintEntries.length)return;
+    const isDefault=hex.toLowerCase()===REWARD_PANTS[0].color.toLowerCase();
+    for(const entry of pantsTintEntries){
+      const {material,texture,originalImage,luminanceCanvas}=entry;
+      if(isDefault){if(texture&&originalImage)texture.image=originalImage;material.color.setRGB(1,1,1)}
+      else{if(texture&&luminanceCanvas)texture.image=luminanceCanvas;material.color.copy(new THREE.Color(hex).convertSRGBToLinear())}
+      if(texture)texture.needsUpdate=true;material.needsUpdate=true;
     }
   }
   function refreshCatAppearance(){
@@ -667,6 +689,11 @@
     applyHoodieTint(hoodieColorToHex(readEquippedHoodieId()));
     refreshCatAppearance();
   }
+  function readEquippedPantsId(){
+    const loaded=window.StudyProgress.read();
+    return loaded.ok?window.StudyProgress.readPantsColor(loaded.state):window.StudyProgress.DEFAULT_PANTS_COLOR;
+  }
+  function syncPantsAppearance(){preparePantsMaterials();applyPantsTint(pantsColorToHex(readEquippedPantsId()));refreshCatAppearance()}
   function totalPackStars(read=progressRead){const stars=packStars(null,read);let total=0;for(const value of stars.values())total+=value;return total}
   function readEquippedAccessoryId(){
     const loaded=window.StudyProgress.read();if(!loaded.ok)return 'none';
@@ -703,6 +730,10 @@
   function hoodiesUnlockedBetween(levelBefore,levelAfter){
     if(!Number.isInteger(levelBefore)||!Number.isInteger(levelAfter)||levelAfter<=levelBefore)return [];
     return REWARD_HOODIES.filter(row=>row.level>levelBefore&&row.level<=levelAfter);
+  }
+  function pantsUnlockedBetween(levelBefore,levelAfter){
+    if(!Number.isInteger(levelBefore)||!Number.isInteger(levelAfter)||levelAfter<=levelBefore)return [];
+    return REWARD_PANTS.filter(row=>row.level>levelBefore&&row.level<=levelAfter);
   }
   function readEquippedQuizStageId(){
     const loaded=window.StudyProgress.read();
@@ -1923,8 +1954,8 @@
       const leveledUp=Number.isInteger(levelBefore)&&view.level>levelBefore;
       toast.hidden=!leveledUp;
       if(leveledUp){
-        const newHoodies=hoodiesUnlockedBetween(levelBefore,view.level);
-        setText(toast,newHoodies.length?'レベルが あがった！\nあたらしい いろが ひらいたよ':'レベルが あがった！');
+        const newHoodies=hoodiesUnlockedBetween(levelBefore,view.level),newPants=pantsUnlockedBetween(levelBefore,view.level);
+        setText(toast,newHoodies.length||newPants.length?'レベルが あがった！\nあたらしい ごほうびが ひらいたよ':'レベルが あがった！');
         if(celebrate)playFeedbackSfx('correct');
       }
     }
@@ -2047,6 +2078,18 @@
       }
     }finally{hoodieSelectBusy=false}
   }
+  let pantsSelectBusy=false;
+  async function selectEquippedPants(id){
+    if(pantsSelectBusy)return;
+    const view=readExperienceTotal();
+    const row=REWARD_PANTS.find(entry=>entry.id===id);
+    if(!row||view.level<row.level)return;
+    pantsSelectBusy=true;
+    try{
+      const result=await window.StudyProgress.setPantsColor(id,{expectedGen:window.StudyProgress.currentGen()});
+      if(result&&result.ok){progressRead=window.StudyProgress.read();syncPantsAppearance();renderRewardsScreen()}
+    }finally{pantsSelectBusy=false}
+  }
   let accessorySelectBusy=false;
   async function selectEquippedAccessory(id){
     if(accessorySelectBusy)return;const stars=totalPackStars(window.StudyProgress.read());const row=REWARD_ACCESSORIES.find(entry=>entry.id===id);if(!row||stars<row.stars)return;
@@ -2074,6 +2117,24 @@
         card.addEventListener('keydown',event=>{if(event.key==='Enter'||event.key===' '){event.preventDefault();void selectEquippedHoodie(row.id)}});
       }else{note.className='reward-lock';note.textContent=`\u30ec\u30d9\u30eb ${row.level} \u3067 \u3072\u3089\u304f`}
       card.append(sw,title,note);li.append(card);hoodies.append(li);
+    }
+    const pants=$('rewardsPantsList');pants.replaceChildren();
+    const equippedPants=readEquippedPantsId();
+    for(const row of REWARD_PANTS){
+      const unlocked=view.level>=row.level;
+      const li=document.createElement('li'),card=document.createElement('article');
+      card.className='reward-card'+(unlocked?' is-unlocked':' is-locked')+(equippedPants===row.id?' is-equipped':'');
+      const sw=document.createElement('div');sw.className='reward-swatch';sw.style.background=row.color;
+      const title=document.createElement('h3');title.textContent=row.name;
+      const note=document.createElement('p');
+      if(unlocked){
+        if(equippedPants===row.id){note.className='reward-equipped';note.textContent='きている いろ'}
+        else{note.textContent='タップして えらぶ'}
+        card.tabIndex=0;card.setAttribute('role','button');
+        card.addEventListener('click',()=>void selectEquippedPants(row.id));
+        card.addEventListener('keydown',event=>{if(event.key==='Enter'||event.key===' '){event.preventDefault();void selectEquippedPants(row.id)}});
+      }else{note.className='reward-lock';note.textContent=`レベル ${row.level} で ひらく`}
+      card.append(sw,title,note);li.append(card);pants.append(li);
     }
     const stages=$('rewardsQuizStageList');
     if(stages){
@@ -2889,7 +2950,7 @@
   }
   function refreshProgressAfterStorage(){
     if(progressStorageRefreshTimer){clearTimeout(progressStorageRefreshTimer);progressStorageRefreshTimer=0}
-    progressRead=window.StudyProgress.read();pendingProgressStorageRefresh=false;refreshSubjectBadges();syncNameFromStorage();syncHoodieAppearance();syncAccessoryAppearance();
+    progressRead=window.StudyProgress.read();pendingProgressStorageRefresh=false;refreshSubjectBadges();syncNameFromStorage();syncHoodieAppearance();syncPantsAppearance();syncAccessoryAppearance();
     if(!$('catRoomScreen').hidden)scheduleRoomCatCapture();
     if(pendingItemAttempts.length&&root.dataset.state!=='playing')retryItemAttemptFlush();
     if(root.dataset.state==='selecting'&&!$('subjectScreen').hidden)renderTodayMissionCard();
@@ -3091,6 +3152,8 @@
     renderRewardsForProbe(){renderRewardsScreen()},
     getEquippedHoodieIdForProbe(){return readEquippedHoodieId()},
     async setHoodieColorForProbe(id){const result=await window.StudyProgress.setHoodieColor(id);if(result&&result.ok){progressRead=window.StudyProgress.read();syncHoodieAppearance()}return result},
+    getEquippedPantsIdForProbe(){return readEquippedPantsId()},
+    async setPantsColorForProbe(id){const result=await window.StudyProgress.setPantsColor(id);if(result&&result.ok){progressRead=window.StudyProgress.read();syncPantsAppearance()}return result},
     getEquippedQuizStageIdForProbe(){return readEquippedQuizStageId()},
     async setQuizStageForProbe(id){const result=await window.StudyProgress.setQuizStage(id);if(result&&result.ok){progressRead=window.StudyProgress.read();syncQuizStagePresentation()}return result},
     syncQuizStageForProbe(){syncQuizStagePresentation();return !!window.QuizStage?.isActive()},
@@ -3099,12 +3162,19 @@
       if(!loaded.ok)return false;
       const xp=Number.isSafeInteger(total)&&total>=0?total:0;
       const xpState={...loaded.state,experienceTotal:xp};
-      const nextState={...xpState,hoodieColor:window.StudyProgress.readHoodieColor(xpState),quizStage:window.StudyProgress.readQuizStage(xpState)};
+      const nextState={...xpState,hoodieColor:window.StudyProgress.readHoodieColor(xpState),pantsColor:window.StudyProgress.readPantsColor(xpState),quizStage:window.StudyProgress.readQuizStage(xpState)};
       localStorage.setItem(window.StudyProgress.STORAGE_KEY,JSON.stringify(nextState));
       if(window.StudyProgress.invalidateCacheForProbe)window.StudyProgress.invalidateCacheForProbe();
       progressRead=window.StudyProgress.read();
       syncHoodieAppearance();
+      syncPantsAppearance();
       return true;
+    },
+    setCatViewForProbe(view){
+      if(!camera)return false;
+      const positions={front:[0,1.35,4.1],side:[4.1,1.35,0],back:[0,1.35,-4.1]};
+      const position=positions[view];if(!position)return false;
+      camera.position.set(...position);camera.lookAt(0,.78,0);camera.updateProjectionMatrix();refreshCatAppearance();return true;
     },
     prepareCatShotForProbe(){
       if(root.dataset.modelReady!=='1')return false;
@@ -3113,6 +3183,8 @@
       refreshCatAppearance();
       return true;
     },
+    startCatRenderForProbe(){if(root.dataset.modelReady!=='1')return false;startRender();return true},
+    stopCatRenderForProbe(){stopRender();return true},
     showCatForProbe(){
       if(root.dataset.modelReady!=='1')return false;
       for(const id of ['subjectScreen','startScreen','pauseScreen','retryRoundScreen','dayEndScreen','rewardsScreen']){const el=$(id);if(el)el.hidden=true}
@@ -3124,6 +3196,8 @@
       refreshCatAppearance();
       return true;
     },
+    openCatRoomForProbe(){if(!rewardsScreen.hidden)closeRewards();for(const screen of [startScreen,resultScreen,pauseScreen,retryRoundScreen,dayEndScreen])screen.hidden=true;openCatRoom();return true},
+    roomCatAppearanceKeyForProbe(){return roomCatAppearanceKey()},
     get equippedAccessoryForProbe(){return accessoryGroups[0]?.id||'none'},
     get studyPace(){return studyPace},get paceCategory(){return paceCategory},get jikkuriHold(){return jikkuriHold},get selectedPace(){return $('pacePicker')?.querySelector('[data-pace][aria-pressed="true"]')?.dataset.pace||studyPace},
     setStudyPaceForProbe(next){setStudyPace(next)},

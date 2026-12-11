@@ -72,7 +72,7 @@
   const actionCleanupTimers=new Map();
   const SMALL_CHEER={durationMs:480,liftPx:10,peakAt:.4};
   let smallCheerAnimation=null,smallCheerPending=0;
-  let items=[],chart,wordPool=[],runItems=[],currentWord=null,currentPackItem=null,packData=null,selectedPack=null,subjectIndex=null,subjectIndexPromise=null,selectionAbort=null,selectionSerial=0,migrationReady=false;
+  let items=[],shortPackItems=[],chart,wordPool=[],runItems=[],currentWord=null,currentPackItem=null,packData=null,selectedPack=null,subjectIndex=null,subjectIndexPromise=null,selectionAbort=null,selectionSerial=0,migrationReady=false;
   let subjectCatalog=null,subjectFilter='all',subjectReturnPosition=null,renderedSearchQuery='';
   const expandedSubjects=new Set();
   let visibleChoiceValues=[];
@@ -278,7 +278,7 @@
     if(!current.ok){setParentMessage('この端末の成績を読み込めませんでした。');return}
     try{
       const anonymousId=getAnonymousId(),version=window.studyAppVersion||'ー';
-      const blob=new Blob([JSON.stringify({...current.state,anonymousId,appVersion:version},null,2)],{type:'application/json'}),url=URL.createObjectURL(blob),link=document.createElement('a');
+      const blob=new Blob([JSON.stringify({...current.state,anonymousId,appVersion:version,longQuestionCatalog:readLongQuestionCatalog()},null,2)],{type:'application/json'}),url=URL.createObjectURL(blob),link=document.createElement('a');
       const day=new Date(),stamp=`${day.getFullYear()}${String(day.getMonth()+1).padStart(2,'0')}${String(day.getDate()).padStart(2,'0')}`;link.href=url;link.download=`neko-study-kiroku-${stamp}.json`;link.click();setTimeout(()=>URL.revokeObjectURL(url),1000);
       setParentMessage('成績を書き出しました。');
     }catch(_){setParentMessage('ファイルを作れませんでした。')}
@@ -288,11 +288,22 @@
     const file=event.target.files&&event.target.files[0];event.target.value='';if(!file)return;
     try{
       const raw=await file.text();
-      if(!window.StudyProgress.isValidImportRaw(raw)){setParentMessage('このファイルは読み込めません。成績は変わっていません。');return}
+      const parsed=JSON.parse(raw);
+      if(!parsed||typeof parsed!=='object'||Array.isArray(parsed)){setParentMessage('このファイルは読み込めません。成績は変わっていません。');return}
+      const importedCatalog=normalizeLongQuestionCatalog(parsed.longQuestionCatalog);
+      if(parsed.longQuestionCatalog!==undefined&&!importedCatalog){setParentMessage('このファイルは読み込めません。成績は変わっていません。');return}
+      delete parsed.longQuestionCatalog;
+      const progressRaw=JSON.stringify(parsed);
+      if(!window.StudyProgress.isValidImportRaw(progressRaw)){setParentMessage('このファイルは読み込めません。成績は変わっていません。');return}
       if(!window.confirm('\u3044\u307e\u306e \u304d\u308d\u304f\u3068 \u5165\u308c\u304b\u3048\u307e\u3059\u304b'))return;
-      const result=await window.StudyProgress.importRaw(raw);
+      const oldLongCatalog=localStorage.getItem(LONG_RECORD_CATALOG_KEY);
+      const priorLongBackup=localStorage.getItem(LONG_RECORD_BACKUP_KEY);
+      try{localStorage.setItem(LONG_RECORD_BACKUP_KEY,JSON.stringify({exists:oldLongCatalog!==null,raw:oldLongCatalog}))}catch(_){setParentMessage('長い問題の記録を控えられず、読み込みませんでした。');return}
+      try{if(importedCatalog&&Object.keys(importedCatalog).length)localStorage.setItem(LONG_RECORD_CATALOG_KEY,JSON.stringify(importedCatalog));if(oldLongCatalog===null)localStorage.removeItem(LONG_RECORD_CATALOG_KEY);else localStorage.setItem(LONG_RECORD_CATALOG_KEY,oldLongCatalog)}catch(_){try{if(priorLongBackup===null)localStorage.removeItem(LONG_RECORD_BACKUP_KEY);else localStorage.setItem(LONG_RECORD_BACKUP_KEY,priorLongBackup)}catch(_){}setParentMessage('長い問題の記録を保存できず、読み込みませんでした。');return}
+      const result=await window.StudyProgress.importRaw(progressRaw);
       if(!result.ok&&result.uncertain){setParentMessage('読み込めたかどうか たしかめられませんでした。ページを開きなおして、成績を たしかめてください。');refreshRestoreButtons();return}
-      if(!result.ok){setParentMessage((result.reason==='storage-full'?'この端末の保存場所がいっぱいで、読み込めませんでした。今の成績は残っています。':'成績を読み込めませんでした。今の成績は残っています。'));refreshRestoreButtons();return}
+      if(!result.ok){try{if(priorLongBackup===null)localStorage.removeItem(LONG_RECORD_BACKUP_KEY);else localStorage.setItem(LONG_RECORD_BACKUP_KEY,priorLongBackup)}catch(_){}setParentMessage((result.reason==='storage-full'?'この端末の保存場所がいっぱいで、読み込めませんでした。今の成績は残っています。':'成績を読み込めませんでした。今の成績は残っています。'));refreshRestoreButtons();return}
+      if(result.backupSaved){if(importedCatalog&&Object.keys(importedCatalog).length)localStorage.setItem(LONG_RECORD_CATALOG_KEY,JSON.stringify(importedCatalog));else localStorage.removeItem(LONG_RECORD_CATALOG_KEY)}else{localStorage.removeItem(LONG_RECORD_BACKUP_KEY);if(importedCatalog&&Object.keys(importedCatalog).length)localStorage.setItem(LONG_RECORD_CATALOG_KEY,JSON.stringify(importedCatalog));else localStorage.removeItem(LONG_RECORD_CATALOG_KEY)}
       sessionOnlyName='';
       const returnToParents=!$('parentScreen').hidden;progressRead=window.StudyProgress.read();parentGenAtOpen=window.StudyProgress.currentGen();refreshSubjectBadges();nameEditorReturn=returnToParents?'parents':'subjects';preserveImportedPreviousOnName=!storedProfileName();if(returnToParents&&!storedProfileName())cancelParentDashboardRender();showNameGate();if(!$('parentScreen').hidden)void renderParentDashboard();refreshRestoreButtons();syncHoodieAppearance();syncPantsAppearance();syncAccessoryAppearance();setParentMessage(result.backupSaved?'成績を読み込みました。まちがえたときは「読み込む前の記録に戻す」で戻せます。':'成績を読み込みました。');
     }catch(_){setParentMessage('このファイルは読み込めません。成績は変わっていません。')}
@@ -305,6 +316,7 @@
     let result;try{result=await window.StudyProgress.restoreBeforeImport({expectedGen})}catch(_){result={ok:false}}
     if(!result||!result.ok){setParentMessage(result&&result.reason==='changed'?'べつの がめんで 記録が かわったので、戻しませんでした。もういちど たしかめてください。':result&&result.reason==='storage-full'?'この端末の保存場所がいっぱいで、戻せませんでした。今の記録は変わっていません。':'戻せませんでした。今の記録は変わっていません。');refreshRestoreButtons();if(result&&result.reason==='changed')refreshProgressAfterStorage();return}
     sessionOnlyName='';
+    restoreLongQuestionCatalogBackup();
     const returnToParents=!$('parentScreen').hidden;progressRead=window.StudyProgress.read();parentGenAtOpen=window.StudyProgress.currentGen();refreshSubjectBadges();nameEditorReturn=returnToParents?'parents':'subjects';preserveImportedPreviousOnName=false;if(returnToParents&&!storedProfileName())cancelParentDashboardRender();showNameGate();if(!$('parentScreen').hidden)void renderParentDashboard();refreshRestoreButtons();syncHoodieAppearance();syncPantsAppearance();syncAccessoryAppearance();setParentMessage('読み込む前の記録に戻しました。');
   }
   $('restoreBeforeImportFromParent').addEventListener('click',()=>void restoreBeforeImportClicked());
@@ -332,6 +344,10 @@
       }catch(error){if(error.name==='AbortError')throw error;for(const id of wanted)if(matches(id))catalog[id]={prompt:missing,answer:'—',missing:true}}
     }}
     await Promise.all(Array.from({length:Math.min(Math.max(1,concurrency),entries.length)},worker));
+    try{
+      const variants=JSON.parse(localStorage.getItem(LONG_RECORD_CATALOG_KEY)||'{}');
+      for(const id of wanted){const variant=variants?.[id];if(variant&&typeof variant.prompt==='string'&&typeof variant.answer==='string')catalog[id]={prompt:variant.prompt,answer:variant.answer,explanation:typeof variant.explanation==='string'?variant.explanation:'',longVersion:true}}
+    }catch(_){}
     for(const id of wanted)if(!catalog[id]&&!id.startsWith('proverb.ja.current|'))catalog[id]={prompt:'',answer:'—'};
   return catalog;
   }
@@ -423,12 +439,48 @@
 
   function renderPrompt(value){
     const source=String(value),pattern=/【([^】]+)】/g;let match,last=0;
+    const longPrompt=currentPackItem?.longVersion===true;
+    root.dataset.longQuestion=longPrompt?'1':'0';
     question.replaceChildren();
     while((match=pattern.exec(source))){if(match.index>last)question.append(document.createTextNode(source.slice(last,match.index)));const strong=document.createElement('strong');strong.className='prompt-emphasis';strong.textContent=match[1];question.append(strong);last=pattern.lastIndex}
     if(last<source.length)question.append(document.createTextNode(source.slice(last)));
-    question.dataset.qf1Long=Array.from(source).length>=180?'1':'0';
+    question.dataset.qf1Long=longPrompt||Array.from(source).length>=180?'1':'0';
     root.classList.toggle('qs-long-question',question.dataset.qf1Long==='1');
-    requestAnimationFrame(updateQuestionScrollCue);
+    requestAnimationFrame(()=>{updateQuestionScrollCue();requestAnimationFrame(updateQuestionScrollCue)});
+  }
+  async function loadLongQuestions(signal){
+    if(!isJikkuriPace()||mode!=='singlePack'||!selectedPack?.startsWith('study.content.'))return null;
+    const baseName=selectedPack.slice('study.content.'.length);
+    const timedJson=async(path)=>{
+      let timeout=0;
+      try{
+        return await Promise.race([
+          fetch(path,{signal,cache:'no-cache'}).then(response=>{if(!response.ok)throw Error('long question unavailable');return response.json()}),
+          new Promise((_,reject)=>{timeout=window.setTimeout(()=>reject(Error('long question timed out')),700)})
+        ]);
+      }finally{if(timeout)clearTimeout(timeout)}
+    };
+    try{
+      const index=await timedJson('packs_long/index.json');
+      const row=Array.isArray(index?.packs)?index.packs.find(entry=>entry?.id===baseName&&entry.file===`${baseName}.json`):null;
+      if(!row)return null;
+      const pack=await timedJson(`packs_long/${encodeURIComponent(row.file)}?v=${encodeURIComponent(row.v||'')}`);
+      if(!Array.isArray(pack))return null;
+      const byId=new Map();
+      for(const item of pack){
+        if(!item||typeof item.id!=='string'||typeof item.prompt!=='string'||typeof item.answer!=='string'||typeof item.explain!=='string'||!Array.isArray(item.choices)||item.choices.length!==4||item.choices.some(choice=>typeof choice!=='string')||new Set(item.choices).size!==4||item.choices.filter(choice=>choice===item.answer).length!==1)return null;
+        byId.set(item.id,item);
+      }
+      return byId;
+    }catch(_){return null}
+  }
+  function applyLongQuestions(longById){
+    if(!longById)return;
+    items=items.map(short=>{
+      const long=longById.get(short.id);
+      if(!long)return short;
+      return {...short,longVersion:true,prompt:long.prompt,answer:long.answer,choices:long.choices.map(value=>({value,display:value})),explanation:long.explain,category:''};
+    });
   }
   function updateQuestionScrollCue(){
     if(!question)return;
@@ -1001,7 +1053,35 @@
     const token=runToken;token.unwritten=[...token.unwritten,entry].filter(row=>!window.StudyProgress.journalAttempts(token.id,token.gen,[row]));
     scheduleItemAttemptFlush();
   }
+  const LONG_RECORD_CATALOG_KEY='neko-study.long-question-catalog.v1';
+  const LONG_RECORD_BACKUP_KEY='neko-study.long-question-catalog.before-import.v1';
+  function normalizeLongQuestionCatalog(value){
+    if(!value||typeof value!=='object'||Array.isArray(value)||Object.keys(value).length>1000)return null;
+    const normalized={};
+    for(const [id,entry] of Object.entries(value)){
+      if(!id||!entry||typeof entry!=='object'||typeof entry.prompt!=='string'||typeof entry.answer!=='string'||(entry.explanation!==undefined&&typeof entry.explanation!=='string'))return null;
+      normalized[id]={prompt:entry.prompt,answer:entry.answer,explanation:entry.explanation||''};
+    }
+    return normalized;
+  }
+  function readLongQuestionCatalog(){try{return normalizeLongQuestionCatalog(JSON.parse(localStorage.getItem(LONG_RECORD_CATALOG_KEY)||'{}'))||{}}catch(_){return {}}}
+  function restoreLongQuestionCatalogBackup(){
+    try{const backup=JSON.parse(localStorage.getItem(LONG_RECORD_BACKUP_KEY)||'null');if(backup&&backup.exists&&typeof backup.raw==='string')localStorage.setItem(LONG_RECORD_CATALOG_KEY,backup.raw);else localStorage.removeItem(LONG_RECORD_CATALOG_KEY);localStorage.removeItem(LONG_RECORD_BACKUP_KEY)}catch(_){}
+  }
+  function rememberQuestionCatalogVariant(item,correct){
+    if(!item?.id)return;
+    if(correct)return;
+    try{
+      const raw=localStorage.getItem(LONG_RECORD_CATALOG_KEY),catalog=raw?JSON.parse(raw):{};
+      if(!catalog||typeof catalog!=='object'||Array.isArray(catalog))return;
+      if(item.longVersion===true)catalog[item.id]={prompt:String(item.prompt||''),answer:answerDisplay(item),explanation:String(item.explanation||'')};
+      else delete catalog[item.id];
+      const keys=Object.keys(catalog);while(keys.length>1000)delete catalog[keys.shift()];
+      localStorage.setItem(LONG_RECORD_CATALOG_KEY,JSON.stringify(catalog));
+    }catch(_){}
+  }
   function queueItemAttempt(itemId,correct,timeout=false){
+    if(mode==='singlePack')rememberQuestionCatalogVariant(runItems.find(item=>item.id===itemId),correct);
     const review=mode==='singlePack'&&singlePackReviewIds.has(itemId);
     const confirm=mode==='singlePack'&&singlePackCheckIds.has(itemId);
     const hint=questionHintUsed;
@@ -1786,6 +1866,7 @@
     const total=retryQueue.length;
     setText($('retryRoundProgress'),`${retryQueueIndex+1} / ${total} 問目`);
     setText($('retryRoundPrompt'),item.prompt);
+    retryRoundScreen.dataset.longQuestion=item.longVersion===true?'1':'0';
     setText($('retryRoundAnswer'),`正解: ${answerDisplay(item)}`);
     const explanation=fullExplanation(item);
     const box=$('retryRoundExplanation');
@@ -2485,6 +2566,8 @@
       const grade=selectedScope;wordPool=shuffle(items.filter(w=>grade==='all'?w.grade!=='中1':w.grade===grade));
       if(!wordPool.length)throw Error('この出題範囲には問題がありません');
     }else if(mode==='singlePack'){
+      items=shortPackItems.slice();
+      const longById=await loadLongQuestions(signal);assertStartCurrent(serial,signal);applyLongQuestions(longById);
       questionStep=Math.max(1,Math.floor(chart.lengthBeats/12));
       questionLimit=Math.min(12,items.length,Math.floor(chart.lengthBeats/questionStep));
       const pickedRun=pickSinglePackRunItems(items,questionLimit,Math.random);
@@ -2598,7 +2681,7 @@
   }
 
   function configureSubject(id,pack){
-    selectedPack=id;packData=pack;items=pack.items||[];
+    selectedPack=id;packData=pack;items=pack.items||[];shortPackItems=items.slice();
     mode=id==='study.en.spelling'?'spelling':id==='study.math100'?'math100':'singlePack';root.dataset.mode=mode;
     if(mode==='spelling')$('grade').value='中1';
     cfg=mode==='spelling'?{beatStep:8,song:'sun-step',answerRevealMs:4600}:mode==='singlePack'?{beatStep:8,song:'sun-step',answerRevealMs:2200}:{beatStep:MATH_TIMING.questionBeats,song:'sun-step',answerRevealMs:1400};
@@ -2857,7 +2940,7 @@
     $('startButton').disabled=false;$('startBookButton').disabled=false;$('proverbBookButton').disabled=!migrationReady;$('openRewardsFromSubject').disabled=false;$('openCatRoomFromSubject').disabled=false;$('grade').disabled=false;
     starting=false;activeRunIdentity=null;cancelFinishCheer();closeAudio();clearInterval(timer);timer=0;stopRender();resetRun();
     settlePausedCat();
-    items.length=0;runItems.length=0;singlePackReviewIds=new Set();singlePackCheckIds=new Set();questionHintUsed=false;hintEliminatedIndex=-1;wordPool.length=0;packData=null;selectedPack=null;currentWord=null;chart=null;visibleChoiceValues.length=0;visibleChoiceDisplays.length=0;
+    items.length=0;shortPackItems.length=0;runItems.length=0;singlePackReviewIds=new Set();singlePackCheckIds=new Set();questionHintUsed=false;hintEliminatedIndex=-1;wordPool.length=0;packData=null;selectedPack=null;currentWord=null;chart=null;visibleChoiceValues.length=0;visibleChoiceDisplays.length=0;
     startScreen.hidden=true;resultScreen.hidden=true;pauseScreen.hidden=true;retryRoundScreen.hidden=true;dayEndScreen.hidden=true;rewardsScreen.hidden=true;$('catRoomScreen').hidden=true;pauseButton.hidden=true;screenBackButton.hidden=true;root.classList.remove('has-screen-back');$('subjectScreen').hidden=false;$('loadMessage').textContent='';$('cancelLoadButton').hidden=true;$('retryIndexButton').hidden=!!subjectIndex;
     root.dataset.state='selecting';root.dataset.mode='';retryItemAttemptFlush();if(pendingProgressStorageRefresh)refreshProgressAfterStorage();$('subjectBadge').textContent='教科を選ぼう';renderSubjectStorageNote();renderTodayMissionCard();syncQuizStagePresentation();resize();
     const returnPosition=subjectReturnPosition;subjectReturnPosition=null;
@@ -3095,7 +3178,7 @@
       Math.random=saved.random;items=saved.items;runItems=saved.runItems;questionIndex=saved.questionIndex;questionLimit=saved.questionLimit;mode=saved.mode;currentPackItem=saved.currentPackItem;currentCorrect=saved.currentCorrect;ended=saved.ended;activeQuestion=saved.activeQuestion;silentRun=saved.silentRun;songStart=saved.songStart;answerDeadline=saved.answerDeadline;runActionName=saved.runActionName;
     }
   }
-  window.__studyLab={get mode(){return mode},get selectedPack(){return selectedPack},get isStarting(){return starting},get packSettings(){return packData&&packData.pack.settings?{...packData.pack.settings}:null},get pendingAudioState(){return preparingAudioContext?preparingAudioContext.state:'none'},get pendingAudioContext(){return preparingAudioContext},get activeAudioContext(){return audioContext},get lastDiscardedAudioState(){return lastDiscardedAudioState},get indexLoaded(){return !!subjectIndex},get state(){return root.dataset.state},get score(){return score},get combo(){return combo},get bestCombo(){return bestCombo},get answered(){return answered},get wrong(){return wrong},get activeQuestion(){return activeQuestion},get pendingStorageRefreshForProbe(){return pendingProgressStorageRefresh},get activeSfxCount(){return activeSfxOscillators.length},get activeItemId(){return mode==='spelling'?(currentWord&&currentWord.id):(currentPackItem&&currentPackItem.id)},get correctValue(){return currentCorrect},get wordHasError(){return wordHadError},get visibleChoiceValues(){return visibleChoiceValues.slice()},get visibleChoiceDisplays(){return visibleChoiceDisplays.slice()},get audioState(){return audioContext?audioContext.state:audioStatus},get silentRun(){return silentRun},get answerRevealDuration(){return cfg.answerRevealMs},setAnswerRevealDuration(ms){if(Number.isFinite(ms)&&ms>0)cfg.answerRevealMs=ms},get renderActive(){return renderActive},get dataItemCount(){return items.length},get selectedItemCount(){return mode==='singlePack'?runItems.length:wordPool.length},get runItemIds(){return runItems.map(item=>item.id)},get reviewItemIds(){return Array.from(singlePackReviewIds)},get checkItemIds(){return Array.from(singlePackCheckIds)},get unlockedItemIds(){return Array.from(unlockedThisRun)},get questionHintUsed(){return questionHintUsed},get hintEliminatedIndex(){return hintEliminatedIndex},applyChoiceHintForProbe(){applyChoiceHint();return {used:questionHintUsed,index:hintEliminatedIndex}},pickTashikameCandidateForProbe(source,pool){return pickTashikameCandidate(source,pool,Math.random)},valueAtPositionIsCorrect,chooseSubject,returnToSubjects,pauseRun,continueRun,countdownPlanForProbe(startBeat,deadlineBeat,bpm,chartEndBeat){const plan=calculateCountdownPlan(startBeat,deadlineBeat,bpm,chartEndBeat);return{beats:plan.beats.slice(),seconds:plan.seconds.slice(),redBeat:plan.redBeat}},
+  window.__studyLab={get mode(){return mode},get selectedPack(){return selectedPack},get isStarting(){return starting},get packSettings(){return packData&&packData.pack.settings?{...packData.pack.settings}:null},get pendingAudioState(){return preparingAudioContext?preparingAudioContext.state:'none'},get pendingAudioContext(){return preparingAudioContext},get activeAudioContext(){return audioContext},get lastDiscardedAudioState(){return lastDiscardedAudioState},get indexLoaded(){return !!subjectIndex},get packIndexForProbe(){return subjectIndex},get state(){return root.dataset.state},get score(){return score},get combo(){return combo},get bestCombo(){return bestCombo},get answered(){return answered},get wrong(){return wrong},get activeQuestion(){return activeQuestion},get pendingStorageRefreshForProbe(){return pendingProgressStorageRefresh},get activeSfxCount(){return activeSfxOscillators.length},get activeItemId(){return mode==='spelling'?(currentWord&&currentWord.id):(currentPackItem&&currentPackItem.id)},get correctValue(){return currentCorrect},get wordHasError(){return wordHadError},get visibleChoiceValues(){return visibleChoiceValues.slice()},get visibleChoiceDisplays(){return visibleChoiceDisplays.slice()},get audioState(){return audioContext?audioContext.state:audioStatus},get silentRun(){return silentRun},get answerRevealDuration(){return cfg.answerRevealMs},setAnswerRevealDuration(ms){if(Number.isFinite(ms)&&ms>0)cfg.answerRevealMs=ms},get renderActive(){return renderActive},get dataItemCount(){return items.length},get selectedItemCount(){return mode==='singlePack'?runItems.length:wordPool.length},get runItemIds(){return runItems.map(item=>item.id)},get runItemsForProbe(){return runItems.slice()},get questionItemsForProbe(){return items.slice()},get reviewItemIds(){return Array.from(singlePackReviewIds)},get checkItemIds(){return Array.from(singlePackCheckIds)},get unlockedItemIds(){return Array.from(unlockedThisRun)},get questionHintUsed(){return questionHintUsed},get hintEliminatedIndex(){return hintEliminatedIndex},applyChoiceHintForProbe(){applyChoiceHint();return {used:questionHintUsed,index:hintEliminatedIndex}},pickTashikameCandidateForProbe(source,pool){return pickTashikameCandidate(source,pool,Math.random)},fetchAnalysisCatalogForProbe(ids){return fetchAnalysisCatalog(subjectIndex?.packs||[],ids,new AbortController().signal,3)},valueAtPositionIsCorrect,chooseSubject,returnToSubjects,pauseRun,continueRun,countdownPlanForProbe(startBeat,deadlineBeat,bpm,chartEndBeat){const plan=calculateCountdownPlan(startBeat,deadlineBeat,bpm,chartEndBeat);return{beats:plan.beats.slice(),seconds:plan.seconds.slice(),redBeat:plan.redBeat}},
     pickSinglePackRunItemsForProbe(allItems,limit,seed,context){return pickSinglePackRunItems(allItems,limit,seededRandom(seed>>>0),context)},
     numericChoicesForProbe(pool,item,disableBalance=false,trial=0){const random=seededRandom(stableItemHash(`${item.id}|trial=${trial}`));return presentNumericChoices(item,pool,random,disableBalance)},
     openQuestionForProbe,

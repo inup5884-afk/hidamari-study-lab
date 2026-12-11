@@ -2325,6 +2325,19 @@ main.game[data-quiz-stage] #question[data-qf1-scroll="1"]::after {
   text-align: right;
   pointer-events: none;
 }
+main.game[data-quiz-stage][data-study-pace="jikkuri"][data-long-question="1"] .panel {
+  overflow: hidden !important;
+  margin-bottom: 6px !important;
+}
+main.game[data-quiz-stage][data-study-pace="jikkuri"][data-long-question="1"] #question {
+  max-height: 100% !important;
+  overflow-x: hidden !important;
+  overflow-y: auto !important;
+  overscroll-behavior: contain !important;
+  scrollbar-width: thin;
+  touch-action: pan-y !important;
+  font-size: clamp(15px, 4.2vw, 20px) !important;
+}
 main.game[data-quiz-stage="hall"] > .bottom,
 main.game[data-quiz-stage="studio"] > .bottom {
   grid-row: 7 !important;

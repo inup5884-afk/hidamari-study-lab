@@ -40,6 +40,10 @@ button,summary{touch-action:manipulation}
 .hero{position:absolute;width:48%;height:76%;left:0;bottom:0;filter:drop-shadow(0 9px 7px #29493655)}
 canvas{width:100%;height:100%;display:block}
 .panel{position:absolute;z-index:2;left:auto;right:12px;width:64%;top:28%;padding:14px 16px 12px;text-align:center;background:#fff9ebed;border:1px solid #cdb58f;border-radius:22px;box-shadow:0 5px 18px #31584920}
+.game[data-study-pace="jikkuri"][data-long-question="1"] .panel{max-height:52%;overflow-y:auto;overscroll-behavior:contain;scrollbar-width:thin;touch-action:pan-y}
+.game[data-study-pace="jikkuri"][data-long-question="1"] .prompt{font-size:clamp(17px,4.5vw,21px)}
+.game[data-study-pace="jikkuri"][data-long-question="1"] #question{max-height:100%;overflow-y:auto;overscroll-behavior:contain;scrollbar-width:thin;touch-action:pan-y}
+.game[data-study-pace="jikkuri"][data-long-question="1"] .prompt{white-space:pre-line}
 .eyebrow{margin:0 0 4px;color:#657865;font-size:12px;font-weight:700;letter-spacing:.05em}
 .prompt{margin:0;font-size:clamp(19px,5vw,26px);line-height:1.3;min-height:1.4em;font-weight:800;overflow-wrap:anywhere}
 .prompt-emphasis{background:#ffe4a6;border-radius:.22em;padding:0 .12em;color:#3b3c2d}
@@ -194,6 +198,8 @@ canvas{width:100%;height:100%;display:block}
 #retryRoundScreen .card{width:min(100%,480px);max-height:calc(100svh - 72px);overflow-y:auto;text-align:left}
 #retryRoundScreen .card:has(#retryExplainPanel:not([hidden])){overflow-y:auto}
 .retry-round-prompt{margin:8px 0;font-size:16px;font-weight:800;line-height:1.45;color:#243b34;overflow-wrap:anywhere}
+.retry-round-screen[data-long-question="1"] .retry-round-prompt{white-space:pre-line;max-height:28svh;overflow-y:auto;overscroll-behavior:contain;touch-action:pan-y}
+.retry-round-screen[data-long-question="1"] .retry-round-explanation{max-height:24svh;overflow-y:auto;overscroll-behavior:contain;touch-action:pan-y}
 .retry-round-answer-line{margin:6px 0;font-size:15px;font-weight:900;color:#344e3d;line-height:1.4;overflow-wrap:anywhere}
 .retry-round-explanation{margin:10px 0 14px;padding:10px 12px;border:1px solid var(--line);border-radius:12px;background:#fffdf6;font-size:14px;line-height:1.5;color:#3a4f42;overflow-wrap:anywhere;white-space:pre-wrap}
 #retrySummaryPanel .result-score{font-size:22px;margin:8px 0 14px}
@@ -325,6 +331,8 @@ details p{margin:7px 0;line-height:1.4}
   .stage{inset:82px 0 242px}
   .hero{width:35%;height:70%;bottom:0}
   .panel{top:15%;right:8px;width:70%;max-height:57%;overflow-y:auto;padding:9px 10px}
+  .game[data-study-pace="jikkuri"][data-long-question="1"] .panel{max-height:calc(100% - 15% - 220px)}
+  .game[data-study-pace="jikkuri"][data-long-question="1"] .prompt{font-size:15px;line-height:1.25}
   .game:has(.previous-answer:not([hidden])) .panel{top:38%;max-height:30%;}
   .previous-answer{max-height:19%}
   .eyebrow{font-size:10px;margin-bottom:2px}
@@ -477,6 +485,9 @@ details p{margin:7px 0;line-height:1.4}
   .stage:before{content:none}
   .hero{width:50%;height:90%;left:25%;bottom:-5%}
   .panel{left:auto;right:12px;top:5%;width:44%;max-height:53%;overflow-y:auto;padding:6px}
+  .game[data-study-pace="jikkuri"][data-long-question="1"] .panel{max-height:49%;padding:8px 10px}
+  main.game[data-quiz-stage][data-study-pace="jikkuri"][data-long-question="1"] .panel{top:5%!important;bottom:auto!important;height:49%!important;max-height:49%!important;overflow-y:auto!important}
+  .game[data-study-pace="jikkuri"][data-long-question="1"] .prompt{font-size:17px;line-height:1.22}
   .previous-answer{top:96px;left:8px;right:auto;width:40%;max-height:calc(100% - 144px);font-size:12px}
   .game:has(.previous-answer:not([hidden])) .panel{top:5%;}
   .prompt{font-size:18px;line-height:1.15}

@@ -1,0 +1,1802 @@
+[
+  {
+    "id": "nyushi_eigo_kaiwa-001",
+    "prompt": "(客が店員に話しかけている)\nCustomer: Excuse me. This sweater looks nice, but it's a little too big for me.\nClerk: What size is it?\nCustomer: It's L. Do you have a smaller size?\nClerk: ___",
+    "answer": "Yes, here you are. This one is size M.",
+    "choices": [
+      "Yes, here you are. This one is size M.",
+      "Yes, it's on the right side of the shelf.",
+      "No, thank you. I'll take size L, then.",
+      "Sorry, but I like this size better."
+    ],
+    "explain": "客は大きすぎると言い小さいサイズを求めているので、小さいMを出す答えが正解。Lを買うという返事は客の言葉と矛盾する。"
+  },
+  {
+    "id": "nyushi_eigo_kaiwa-002",
+    "prompt": "Clerk: That will be six hundred yen. Sorry, our card machine is broken today.\nCustomer: Oh, really? I don't have much cash.\nClerk: I'm sorry about that.\nCustomer: Can I still pay by card?\nClerk: ___",
+    "answer": "I'm afraid not. Please pay in cash.",
+    "choices": [
+      "Yes, you can use it at any register.",
+      "I'm afraid not. Please pay in cash.",
+      "Yes, the machine works very well.",
+      "Yes, please show me your card."
+    ],
+    "explain": "店員は先にカードの機械が壊れていると言っているので、現金でと断るのが自然。「使える」とする答えは最初の発言に反する。"
+  },
+  {
+    "id": "nyushi_eigo_kaiwa-003",
+    "prompt": "Customer: Excuse me. I finished shopping. Where is the cashier?\nClerk: It's next to the exit. The exit is on the opposite side of this floor from the escalator.\nCustomer: I'm standing at the escalator now. Which way should I go?\nClerk: ___",
+    "answer": "Go straight to the far end of this floor.",
+    "choices": [
+      "Go down the escalator to the first floor.",
+      "Turn around and stay near the escalator.",
+      "Go straight to the far end of this floor.",
+      "Go to the shoe section next to the escalator."
+    ],
+    "explain": "出口はエスカレーターの反対側にあり、客はエスカレーターの前にいるので、フロアの奥まで進む。エスカレーターの近くや下の階は出口と反対である。"
+  },
+  {
+    "id": "nyushi_eigo_kaiwa-004",
+    "prompt": "Customer: I love this red scarf. Is it on sale?\nClerk: Yes. Everything in this corner is half price today. It was two thousand yen before.\nCustomer: Great! So how much is it now?\nClerk: ___",
+    "answer": "It's one thousand yen now.",
+    "choices": [
+      "It's two thousand yen now.",
+      "It's four thousand yen now.",
+      "It's five hundred yen now.",
+      "It's one thousand yen now."
+    ],
+    "explain": "半額なので、2000円の半分の1000円になる。2000円は元の値段、4000円は2倍、500円は4分の1で、どれも計算が合わない。"
+  },
+  {
+    "id": "nyushi_eigo_kaiwa-005",
+    "prompt": "Customer: I'd like this bag, please. It's a birthday present for my sister, and I'm very bad at wrapping. I can't do it myself.\nClerk: Nice choice. Would you like me to wrap it?\nCustomer: ___",
+    "answer": "Yes, please. Pink paper would be nice.",
+    "choices": [
+      "Yes, please. Pink paper would be nice.",
+      "No, thanks. I'll wrap it myself tonight.",
+      "No, thanks. Please wrap it in pink paper.",
+      "Yes, I wrapped it for her last night."
+    ],
+    "explain": "客は包むのが苦手で自分ではできないと言っているので、包んでもらうようお願いする。自分で包むという文は矛盾する。"
+  },
+  {
+    "id": "nyushi_eigo_kaiwa-006",
+    "prompt": "Customer: How much are these socks?\nClerk: The blue ones are four hundred yen a pair, and the white ones are three hundred yen a pair.\nCustomer: I'll take two pairs of the white ones. How much is that?\nClerk: ___",
+    "answer": "It's six hundred yen in total.",
+    "choices": [
+      "It's seven hundred yen in total.",
+      "It's six hundred yen in total.",
+      "It's eight hundred yen in total.",
+      "It's three hundred yen in total."
+    ],
+    "explain": "白い靴下は1足300円で2足買うので600円。800円は青い靴下2足の値段で、300円は1足分である。"
+  },
+  {
+    "id": "nyushi_eigo_kaiwa-007",
+    "prompt": "Customer: Here is a thousand-yen bill.\nClerk: Thank you. Your change is two hundred yen.\nCustomer: Could I have a receipt, please? My club will pay me back for this.\nClerk: ___",
+    "answer": "Of course. What name should I write on it?",
+    "choices": [
+      "Of course. Here is your change, two hundred yen.",
+      "Sorry, we don't take thousand-yen bills.",
+      "Of course. What name should I write on it?",
+      "Sorry, I can't give you change."
+    ],
+    "explain": "領収書を頼まれているので、引き受けて宛名をたずねる文が自然。おつりの話や千円札を断る文は頼みに答えていない。"
+  },
+  {
+    "id": "nyushi_eigo_kaiwa-008",
+    "prompt": "Customer: This coat is really nice, but the sleeves are too long.\nClerk: Is the color OK for you?\nCustomer: Yes, I love the color. But I'm small, so this size is too big.\nClerk: ___",
+    "answer": "Then let me look for a smaller size.",
+    "choices": [
+      "Then I'll show you a longer coat.",
+      "Then I'll show you a different color.",
+      "Then this size is perfect for you.",
+      "Then let me look for a smaller size."
+    ],
+    "explain": "客は色は気に入っていて、大きすぎることだけが問題なので、小さいサイズをさがすと答える。色を変える提案は問題点とずれている。"
+  },
+  {
+    "id": "nyushi_eigo_kaiwa-009",
+    "prompt": "Customer: My phone's battery is dead. Do you sell phone chargers?\nClerk: Yes. They are in the same aisle as the cameras. The toys are in aisle three, and the cameras are in the next aisle after the toys.\nCustomer: I see. Which aisle are the chargers in?\nClerk: ___",
+    "answer": "They are in aisle four, next to the cameras.",
+    "choices": [
+      "They are in aisle four, next to the cameras.",
+      "They are in aisle three, next to the toys.",
+      "They are in aisle five, next to the cameras.",
+      "They are in aisle two, next to the toys."
+    ],
+    "explain": "充電器はカメラと同じ通路で、カメラはおもちゃの3番通路の次なので4番通路である。3番はおもちゃ、5番は次の次の通路である。"
+  },
+  {
+    "id": "nyushi_eigo_kaiwa-010",
+    "prompt": "Clerk: Welcome! Are you looking for something special?\nCustomer: No, I'm just looking, thanks.\nClerk: ___",
+    "answer": "OK. Please call me if you need help.",
+    "choices": [
+      "OK. I'll bring it to you right away.",
+      "OK. Please call me if you need help.",
+      "OK. That will be five hundred yen.",
+      "I see. Which size would you like?"
+    ],
+    "explain": "客は見ているだけと言っているので、必要なら声をかけてと答える。品物を持ってくる、代金を言う、サイズをたずねるのは買う意思がある客への言葉である。"
+  },
+  {
+    "id": "nyushi_eigo_kaiwa-011",
+    "prompt": "Customer: This is a present for my teacher. Could you wrap it, please?\nClerk: Sure. When are you going home?\nCustomer: Now. I'm riding my bike, and it's raining hard.\nClerk: Then would you like a plastic bag, too?\nCustomer: ___",
+    "answer": "Yes, please. It will keep the paper dry.",
+    "choices": [
+      "No, thank you. I'll take it home by car.",
+      "Yes, please. It will keep my bike dry.",
+      "Yes, please. It will keep the paper dry.",
+      "Yes, it is a present for my teacher."
+    ],
+    "explain": "自転車で雨の中を帰るので、ぬれないようにビニール袋がほしい。車で帰るという文は先の発言に反する。"
+  },
+  {
+    "id": "nyushi_eigo_kaiwa-012",
+    "prompt": "Customer: I'm a high school student. Is there a student discount?\nClerk: Yes, but only on Mondays.\nCustomer: Oh. Today is Wednesday. What about today?\nClerk: ___",
+    "answer": "I'm afraid not. Please come back on Monday.",
+    "choices": [
+      "Yes, you can get it on Monday.",
+      "Yes, it's half price today.",
+      "Yes, today is Monday, so it's half price.",
+      "I'm afraid not. Please come back on Monday."
+    ],
+    "explain": "割引は月曜日だけで、今日は水曜日なので、今日はだめだと答える。「今日は割引」「今日は月曜」という文は先の発言と矛盾する。"
+  },
+  {
+    "id": "nyushi_eigo_kaiwa-013",
+    "prompt": "Clerk: Snacks are in aisle two. Rice for cooking is in aisle six.\nCustomer: Thank you. I'm looking for rice crackers to eat with tea.\nClerk: ___",
+    "answer": "Then please try aisle two.",
+    "choices": [
+      "Then please try aisle two.",
+      "Then please try aisle six.",
+      "Then please try the rice section in aisle six.",
+      "Then please try aisle eight."
+    ],
+    "explain": "おせんべいはお茶といっしょに食べるおかしなので、お菓子の通路の2番が正解。6番は料理用の米の売り場である。"
+  },
+  {
+    "id": "nyushi_eigo_kaiwa-014",
+    "prompt": "Customer: How much is one apple?\nClerk: One hundred fifty yen.\nCustomer: Good. I'll take three of these, please.\nClerk: ___",
+    "answer": "That will be four hundred fifty yen.",
+    "choices": [
+      "That will be three hundred yen.",
+      "That will be four hundred fifty yen.",
+      "That will be six hundred yen.",
+      "That will be one hundred fifty yen."
+    ],
+    "explain": "1個150円を3個買うので450円。150円は1個分の値段、300円は2個分である。"
+  },
+  {
+    "id": "nyushi_eigo_kaiwa-015",
+    "prompt": "Customer: My mother wants organic milk. Do you carry it?\nClerk: We did, but it sold out this morning.\nCustomer: Oh, no. When will you get more?\nClerk: ___",
+    "answer": "We'll get more tomorrow morning.",
+    "choices": [
+      "It's next to the juice.",
+      "It was sold this morning.",
+      "We'll get more tomorrow morning.",
+      "It's on sale this week."
+    ],
+    "explain": "when で入荷の時期をたずねているので、時を答える文が正解。売り場の場所や、すでに売れたことを言う文は質問に答えていない。"
+  },
+  {
+    "id": "nyushi_eigo_kaiwa-016",
+    "prompt": "Customer: I bought this shirt last week, but it's too small. Can I exchange it?\nClerk: Yes, but we need your receipt.\nCustomer: Oh, I left it at home.\nClerk: ___",
+    "answer": "Then please bring it tomorrow.",
+    "choices": [
+      "Then you can exchange it now.",
+      "Then I'll give you a new receipt.",
+      "Then the shirt is free today.",
+      "Then please bring it tomorrow."
+    ],
+    "explain": "交換にはレシートが必要で、客は家に忘れたので、持ってきてもらう。今すぐ交換できるという文は条件に反する。"
+  },
+  {
+    "id": "nyushi_eigo_kaiwa-017",
+    "prompt": "Customer: What time does the store close today?\nClerk: We usually close at nine p.m., but on holidays we close two hours earlier.\nCustomer: Today is a holiday.\nClerk: ___",
+    "answer": "Then we close at seven p.m. today.",
+    "choices": [
+      "Then we close at nine p.m. today.",
+      "Then we close at eleven p.m. today.",
+      "Then we close at five p.m. today.",
+      "Then we close at seven p.m. today."
+    ],
+    "explain": "今日は休日で、いつもの9時より2時間早く閉まるので7時である。9時は平日の時刻、5時は3時間分早めた計算違い。"
+  },
+  {
+    "id": "nyushi_eigo_kaiwa-018",
+    "prompt": "Customer: Are these apples fresh?\nClerk: Yes. A farmer brought them this morning.\nCustomer: That's good. Are they sweet, too?\nClerk: ___",
+    "answer": "Very sweet. You can try a piece.",
+    "choices": [
+      "They are three for four hundred yen.",
+      "Very sweet. You can try a piece.",
+      "They were picked this morning.",
+      "They are on the second shelf."
+    ],
+    "explain": "甘いかどうかをたずねているので、甘いと答える文が正解。値段や場所、収穫の時期は、あまさに答えていない。"
+  },
+  {
+    "id": "nyushi_eigo_kaiwa-019",
+    "prompt": "Clerk: That will be three hundred yen. We have plenty of change today, so please don't worry.\nCustomer: Oh, good. I only have a large bill.\nClerk: ___",
+    "answer": "That's fine. I'll give you your change.",
+    "choices": [
+      "Sorry, we have no change today.",
+      "Please wait. I'll go to the bank first.",
+      "That's fine. I'll give you your change.",
+      "Sorry, we can't take bills today."
+    ],
+    "explain": "店員はおつりが十分あると言っているので、大きなお札でも大丈夫と答える。おつりがない、お札が使えないという文は先の発言と矛盾する。"
+  },
+  {
+    "id": "nyushi_eigo_kaiwa-020",
+    "prompt": "Customer: I'll take a sandwich and a juice, please.\nClerk: The sandwich is four hundred yen, and the juice is two hundred yen.\nCustomer: OK. How much is the total?\nClerk: ___",
+    "answer": "It's six hundred yen in total.",
+    "choices": [
+      "It's four hundred yen in total.",
+      "It's two hundred yen in total.",
+      "It's one thousand yen in total.",
+      "It's six hundred yen in total."
+    ],
+    "explain": "サンドイッチ400円とジュース200円で合計600円。400円か200円だけでは片方分しかない。"
+  },
+  {
+    "id": "nyushi_eigo_kaiwa-021",
+    "prompt": "Clerk: Please feel free to try anything on.\nCustomer: Thanks. I like this hat. May I try it on?\nClerk: Of course.\nCustomer: And where can I see how it looks?\nClerk: ___",
+    "answer": "The mirror is next to the door.",
+    "choices": [
+      "The mirror is next to the door.",
+      "I'm sorry, but you can't try it on.",
+      "The hats are on sale for five hundred yen.",
+      "The hat looks good on you, so buy it."
+    ],
+    "explain": "客は似合うか見たい場所をたずねているので、鏡の場所を答える。かぶってよいと店員が言ったので、試せないという文は矛盾する。"
+  },
+  {
+    "id": "nyushi_eigo_kaiwa-022",
+    "prompt": "Customer: I need a notebook for math class.\nClerk: This red one is three hundred yen, and this green one is two hundred fifty yen.\nCustomer: I don't have much money. Which one is cheaper?\nClerk: ___",
+    "answer": "The green one is. It's fifty yen cheaper.",
+    "choices": [
+      "The red one is. It's fifty yen cheaper.",
+      "The green one is. It's fifty yen cheaper.",
+      "They are the same price.",
+      "The red one is two hundred fifty yen."
+    ],
+    "explain": "緑が250円、赤が300円なので、緑が50円安い。赤が安いという文や、同じ値段という文は値段と合わない。"
+  },
+  {
+    "id": "nyushi_eigo_kaiwa-023",
+    "prompt": "Customer: I need a gift for my mother, but she is allergic to flowers.\nClerk: I see. What does she like?\nCustomer: She likes warm things. She walks outside every morning.\nClerk: ___",
+    "answer": "How about this soft scarf?",
+    "choices": [
+      "How about these roses?",
+      "How about this cool summer hat?",
+      "How about this big box of chocolate?",
+      "How about this soft scarf?"
+    ],
+    "explain": "花のアレルギーがあり、あたたかいものが好きで毎朝歩くので、やわらかいスカーフがよい。バラは花で、夏用の帽子は涼しいものである。"
+  },
+  {
+    "id": "nyushi_eigo_kaiwa-024",
+    "prompt": "Clerk: This watch is ten thousand yen. Our other watches start at three thousand yen.\nCustomer: That price is too high for me. I have only five thousand yen.\nClerk: ___",
+    "answer": "Then I'll show you some cheaper ones.",
+    "choices": [
+      "Then I'll show you a more expensive one.",
+      "Then you can buy this one.",
+      "Then please come back next year.",
+      "Then I'll show you some cheaper ones."
+    ],
+    "explain": "客は高すぎると言っているので、安い時計を見せると答える。もっと高いものや、今の10000円の時計を勧める文は客の希望に合わない。"
+  },
+  {
+    "id": "nyushi_eigo_kaiwa-025",
+    "prompt": "Customer: I'd like to buy this lamp. It's twenty thousand yen, and I don't have enough cash.\nClerk: Our shop accepts all kinds of cards.\nCustomer: Great. So I can pay with this card?\nClerk: ___",
+    "answer": "Yes, you can. Please put it here.",
+    "choices": [
+      "No, you can't. Please bring cash.",
+      "Yes, you can. Please put it here.",
+      "No, I'm afraid we don't take cards.",
+      "Sorry, cash is the only way here."
+    ],
+    "explain": "店員は先にあらゆるカードが使えると言っているので、使えると答えて渡し方を言う。現金だけという返事は最初の発言に反する。"
+  },
+  {
+    "id": "nyushi_eigo_kaiwa-026",
+    "prompt": "A: Excuse me. Where is the post office?\nB: Go straight and turn right at the bank. It's next to the flower shop, just two blocks away.\nA: Thank you. Is it far from here?\nB: ___",
+    "answer": "No, it's about three minutes on foot.",
+    "choices": [
+      "Yes, it's about thirty minutes on foot.",
+      "No, it's about three minutes on foot.",
+      "No, you can take bus number three.",
+      "Yes, it's far. Take a taxi."
+    ],
+    "explain": "近くて2ブロックなので、遠くなく歩いて3分ほどと答える。30分や遠いという文は、2ブロックという説明と合わない。"
+  },
+  {
+    "id": "nyushi_eigo_kaiwa-027",
+    "prompt": "A: How can I get to the art museum? I don't want to walk too long.\nB: It's about thirty minutes on foot, but there is a bus.\nA: Oh, good. Which bus should I take?\nB: ___",
+    "answer": "Take bus number seven at the station.",
+    "choices": [
+      "Walk along the river for thirty minutes.",
+      "The art museum opens at nine o'clock.",
+      "Take bus number seven at the station.",
+      "Take the train to the zoo."
+    ],
+    "explain": "長く歩きたくないと言い、どのバスかをたずねているので、バスの番号と乗り場を答える。歩く案や開館時刻は質問に合わない。"
+  },
+  {
+    "id": "nyushi_eigo_kaiwa-028",
+    "prompt": "A: Excuse me. Is the park near here?\nB: Yes, it is. The bus takes two minutes. Walking takes three times as long.\nA: I'd like to walk. How long will it take?\nB: ___",
+    "answer": "It takes about six minutes on foot.",
+    "choices": [
+      "It takes about two minutes on foot.",
+      "It takes about nine minutes on foot.",
+      "It takes about six minutes by bus.",
+      "It takes about six minutes on foot."
+    ],
+    "explain": "バスは2分で、歩きはその3倍かかるので6分である。2分はバスの時間で、9分は3倍をさらに3倍した誤りである。"
+  },
+  {
+    "id": "nyushi_eigo_kaiwa-029",
+    "prompt": "A: Excuse me. I'm in the station. Which way is the south exit?\nB: You are at the north exit now. The south exit is on the other side of the station.\nA: I see. How do I get there?\nB: ___",
+    "answer": "Go through the long hall and turn left.",
+    "choices": [
+      "Go back outside and stay here.",
+      "Take the north exit instead.",
+      "Walk to the north side of the station.",
+      "Go through the long hall and turn left."
+    ],
+    "explain": "南口へ行く方法をたずねているので、通路を通る道順を答える。北口を使うよう言う文は、南口へ行く質問に答えていない。"
+  },
+  {
+    "id": "nyushi_eigo_kaiwa-030",
+    "prompt": "A: Excuse me. I'm looking for the city library. We are at the station now.\nB: The library is on the opposite side of the river from the station.\nA: I have a map. The station is here, and the river is the blue line. Could you mark it on this map?\nB: ___",
+    "answer": "Sure. I'll mark it on the other side of the blue line.",
+    "choices": [
+      "Sure. I'll mark it on the other side of the blue line.",
+      "Sure. I'll mark it next to the station.",
+      "Sure. I'll mark it on this side of the blue line.",
+      "Sure. I'll mark it at the end of the blue line."
+    ],
+    "explain": "図書館は駅の川の反対側にあるので、青い線の向こう側に印をつける。駅のそばや、こちら側は駅と同じ側である。"
+  },
+  {
+    "id": "nyushi_eigo_kaiwa-031",
+    "prompt": "A: Excuse me. I need some water. Is there a convenience store nearby?\nB: The one on this street is closed today, but there is another one near the east exit of the station.\nA: Great. Where exactly is it?\nB: ___",
+    "answer": "It's across from the east exit of the station.",
+    "choices": [
+      "It's across from the east exit of the station.",
+      "It's across from the west exit of the station.",
+      "It's next to the closed store on this street.",
+      "It's on this street, next to the bank."
+    ],
+    "explain": "もう一つの店は駅の東口の近くにある。西口や、閉まっている店のそばという文は、先の説明と合わない。"
+  },
+  {
+    "id": "nyushi_eigo_kaiwa-032",
+    "prompt": "A: I want to go to the lake. Is it far?\nB: It's about five kilometers. It takes sixty minutes on foot.\nA: I have a bike. How long does it take by bike?\nB: A bike is four times faster than walking. So ___",
+    "answer": "it takes about fifteen minutes.",
+    "choices": [
+      "it takes about sixty minutes.",
+      "it takes about fifteen minutes.",
+      "it takes about twenty minutes.",
+      "it takes about forty minutes."
+    ],
+    "explain": "歩いて60分で、自転車は4倍速いので60÷4で15分。60分は歩きの時間で、20分や40分は計算が合わない。"
+  },
+  {
+    "id": "nyushi_eigo_kaiwa-033",
+    "prompt": "A: I have a headache. Where is the nearest drugstore? I can't walk far.\nB: The one near the school is far. The one on this street is only two blocks away.\nA: Thank you. How do I get there?\nB: ___",
+    "answer": "Go down this street. It's on the left.",
+    "choices": [
+      "Go to the school. It's on the right.",
+      "Go across the river. It's on the left.",
+      "Go down this street. It's on the left.",
+      "Go to the school and turn left."
+    ],
+    "explain": "遠くまで歩けない人には、この通りにある近いほうの薬局を案内する。学校の近くの店は遠いと先に言われている。"
+  },
+  {
+    "id": "nyushi_eigo_kaiwa-034",
+    "prompt": "A: I'm going to the stadium. Is this the right way?\nB: Do you see the big red building straight ahead?\nA: Yes, I see it.\nB: The stadium is just behind it. ___",
+    "answer": "You're going the right way. Keep going straight.",
+    "choices": [
+      "You're going the wrong way. Turn back now.",
+      "You should turn left before the red building.",
+      "You should take the train from here.",
+      "You're going the right way. Keep going straight."
+    ],
+    "explain": "競技場は正面の赤い建物のすぐ後ろにあるので、まっすぐ進めばよい。引き返す、左に曲がるという文は合わない。"
+  },
+  {
+    "id": "nyushi_eigo_kaiwa-035",
+    "prompt": "A: Can you tell me how to get to the zoo?\nB: Sure. There is a river between here and the zoo, and there is a bridge over it. The river is deep and fast, so nobody can swim in it.\nA: I see. How can I cross the river?\nB: ___",
+    "answer": "Use the bridge, and you'll see the zoo.",
+    "choices": [
+      "Use the bridge, and you'll see the zoo.",
+      "Swim across it, and you'll see the zoo.",
+      "Use the bridge, and you'll see the station.",
+      "Walk along the river for an hour."
+    ],
+    "explain": "川には橋があり、深くて速いので泳げない。橋を使うのが正しく、泳ぐという文は先の説明に反する。"
+  },
+  {
+    "id": "nyushi_eigo_kaiwa-036",
+    "prompt": "A: I'm going to the city hall by bus.\nB: Then take this bus. It stops at the Library, the Park, and the City Hall, in that order.\nA: Thank you. Where should I get off?\nB: ___",
+    "answer": "At the third stop, City Hall.",
+    "choices": [
+      "At the first stop, the Library.",
+      "At the third stop, City Hall.",
+      "At the second stop, the Park.",
+      "At the last stop, the station."
+    ],
+    "explain": "市役所は、図書館、公園に続く3番目の停留所である。1番目と2番目は図書館と公園で、駅は話に出ていない。"
+  },
+  {
+    "id": "nyushi_eigo_kaiwa-037",
+    "prompt": "A: Is the science museum open now?\nB: It opens at ten. What time is it now?\nA: It's nine thirty.\nB: ___",
+    "answer": "Not yet. It opens in thirty minutes.",
+    "choices": [
+      "Yes, it's open until six.",
+      "Yes, it opened at nine.",
+      "Not yet. It opens in thirty minutes.",
+      "Not yet. It opens at nine thirty."
+    ],
+    "explain": "10時開館で今は9時半なので、まだ開いておらず30分後に開く。9時半は今の時刻で、開館時刻ではない。"
+  },
+  {
+    "id": "nyushi_eigo_kaiwa-038",
+    "prompt": "A: How do I reach the town office?\nB: It's far from here. You can take a bus or the subway.\nA: I don't like buses. They are always late.\nB: ___",
+    "answer": "Then take the subway to Central Station.",
+    "choices": [
+      "Then take bus number nine from here.",
+      "Then ride your bike through the park.",
+      "Then you can't go there today.",
+      "Then take the subway to Central Station."
+    ],
+    "explain": "バスは遅いのでいやだと言っているので、もう一つの手段の地下鉄を勧める。バスを勧める文は客の言葉と矛盾する。"
+  },
+  {
+    "id": "nyushi_eigo_kaiwa-039",
+    "prompt": "A: Which platform is the local train?\nB: Express trains use platform one. Local trains use platform two.\nA: I'm going to Green Hill. It's a small station.\nB: Express trains don't stop at small stations. ___",
+    "answer": "So take a local train from platform two.",
+    "choices": [
+      "So take an express train from platform one.",
+      "So take a local train from platform one.",
+      "So take an express train from platform two.",
+      "So take a local train from platform two."
+    ],
+    "explain": "急行は小さな駅にとまらないので、各駅停車に乗る。各駅停車は2番ホームを使うと先に言っている。"
+  },
+  {
+    "id": "nyushi_eigo_kaiwa-040",
+    "prompt": "A: I'm driving a big van. Is there a parking lot around here?\nB: There's a small one in front of the station, and a large one behind the hotel. Big vans fit only in the large one.\nA: My van is really big.\nB: ___",
+    "answer": "Then use the large one behind the hotel.",
+    "choices": [
+      "Then use the small one in front of the station.",
+      "Then use the large one behind the hotel.",
+      "Then you don't need a parking lot.",
+      "Then go by bike instead."
+    ],
+    "explain": "大きなバンなので、大きいほうの駐車場がよい。小さい駐車場は車の大きさに合わない。"
+  },
+  {
+    "id": "nyushi_eigo_kaiwa-041",
+    "prompt": "A: I'm going to Green Hill. Do I need to change trains?\nB: Green Hill is on the West Line. This train is on the East Line. The two lines meet at Central Station.\nA: I see.\nB: ___",
+    "answer": "Yes. Change trains at Central Station.",
+    "choices": [
+      "No. Stay on this train.",
+      "Yes. Change trains at Green Hill Station.",
+      "Yes. Change trains at Central Station.",
+      "Yes. Change trains at East Station."
+    ],
+    "explain": "行き先は西線で今の電車は東線、二つの線は中央駅で合うので、中央駅で乗りかえる。緑が丘は行き先の駅で、東駅は話に出ていない。"
+  },
+  {
+    "id": "nyushi_eigo_kaiwa-042",
+    "prompt": "A: I'm going to the city library.\nB: The library is next to the park. Exit A is for the stadium, exit B is for the park, and exit C is for the bus station.\nA: OK. Which exit should I use?\nB: ___",
+    "answer": "Use exit B. It's closest to the park.",
+    "choices": [
+      "Use exit A. It's closest to the stadium.",
+      "Use exit C. It's closest to the bus station.",
+      "Use exit B. It's closest to the stadium.",
+      "Use exit B. It's closest to the park."
+    ],
+    "explain": "図書館は公園の隣で、公園に近いのは出口Bである。Aは競技場、Cはバスターミナルに近い出口で、Bは競技場の近くではない。"
+  },
+  {
+    "id": "nyushi_eigo_kaiwa-043",
+    "prompt": "A: Can I walk to the beach from here?\nB: It's two kilometers away. How fast do you walk?\nA: About a hundred meters a minute.\nB: ___",
+    "answer": "Then it takes about twenty minutes.",
+    "choices": [
+      "Then it takes about twenty minutes.",
+      "Then it takes about two minutes.",
+      "Then it takes about two hours.",
+      "Then it takes about ten minutes."
+    ],
+    "explain": "2キロは2000メートルで、1分に100メートル進むので20分かかる。2分は2000を1000で割った誤り、10分は半分の誤りである。"
+  },
+  {
+    "id": "nyushi_eigo_kaiwa-044",
+    "prompt": "A: Excuse me. How do I get to the bank?\nB: Turn right at the second corner.\nA: Sorry, I didn't catch that. Which shop is at the first corner?\nB: The flower shop is at the first corner, and the post office is at the second corner.\nA: I see. So where do I turn right?\nB: ___",
+    "answer": "At the post office corner.",
+    "choices": [
+      "At the flower shop corner.",
+      "At the post office corner.",
+      "At the corner after the post office.",
+      "At the corner before the flower shop."
+    ],
+    "explain": "2番目の角で右に曲がり、2番目の角は郵便局のところなので、郵便局の角で曲がる。花屋は1番目の角である。"
+  },
+  {
+    "id": "nyushi_eigo_kaiwa-045",
+    "prompt": "A: I have a heavy suitcase. I want to take a taxi.\nB: Taxis wait in front of the station. Buses leave from the east side.\nA: Thanks. Where can I catch a taxi, again?\nB: ___",
+    "answer": "There is a stand out front.",
+    "choices": [
+      "On the east side, next to the buses.",
+      "There is a stand out front.",
+      "On the second floor of the station.",
+      "They are waiting at the bank."
+    ],
+    "explain": "タクシーは駅の前で待っていると先に言っているので、前に乗り場があると答える。東側はバスが出る場所である。"
+  },
+  {
+    "id": "nyushi_eigo_kaiwa-046",
+    "prompt": "A: I'm at Green Station now. How many stops to the airport?\nB: The next stops are Blue, Red, and then the Airport.\nA: So how many stops is that from here?\nB: ___",
+    "answer": "Three stops from here.",
+    "choices": [
+      "Two stops from here.",
+      "Four stops from here.",
+      "Five stops from here.",
+      "Three stops from here."
+    ],
+    "explain": "青、赤、空港と3つ数えるので、3つ目が空港である。2つでは赤までで、空港に着かない。"
+  },
+  {
+    "id": "nyushi_eigo_kaiwa-047",
+    "prompt": "A: Excuse me. Does this bus go downtown?\nB: No, it goes to the harbor. Bus number twelve goes downtown. It stops in front of the bank.\nA: Thank you. Where is the bank?\nB: It's across the street.\nA: I see. So where should I wait for bus twelve?\nB: ___",
+    "answer": "Across the street, in front of the bank.",
+    "choices": [
+      "Across the street, in front of the bank.",
+      "Here, at this stop.",
+      "Here, in front of the bank.",
+      "At the harbor, near the ferry."
+    ],
+    "explain": "12番は銀行の前にとまり、銀行は通りの向かいにある。ここの停留所は港行きで、銀行は向かいにあるのでここの銀行の前ではない。"
+  },
+  {
+    "id": "nyushi_eigo_kaiwa-048",
+    "prompt": "A: I think I'm lost. I can't find my hotel.\nB: Which hotel is it?\nA: The Sun Hotel. I don't have a phone with me.\nB: ___",
+    "answer": "Ask at the police box over there.",
+    "choices": [
+      "Call the hotel from your phone.",
+      "Ask at the police box over there.",
+      "Check the map on your phone.",
+      "Send an e-mail to the hotel."
+    ],
+    "explain": "Aは電話を持っていないので、電話を使う案は使えない。交番でたずねる案だけが、持ち物がなくてもできる。"
+  },
+  {
+    "id": "nyushi_eigo_kaiwa-049",
+    "prompt": "A: I want to visit the old shrine. It's on a hill, I think.\nB: There are two paths. The left one goes to the beach. The right one goes up the hill.\nA: I'm standing at the left path now. Is this the way to the shrine?\nB: ___",
+    "answer": "No. Go back and take the right path.",
+    "choices": [
+      "No. Go back and take the right path.",
+      "Yes. This path goes up the hill.",
+      "Yes. The shrine is on the beach.",
+      "No. This path leads up to the shrine."
+    ],
+    "explain": "神社は丘の上で、丘に上がるのは右の道。左の道は海へ行くので、戻って右の道を行くよう答える。"
+  },
+  {
+    "id": "nyushi_eigo_kaiwa-050",
+    "prompt": "A: Excuse me. Is it OK to go through here?\nB: This is the school's back gate. It's closed during class time.\nA: It's ten o'clock. Class is going on, isn't it?\nB: ___",
+    "answer": "Yes, so please use the main gate.",
+    "choices": [
+      "No, you can go through now.",
+      "No, it's open all day.",
+      "Yes, so please come in this way.",
+      "Yes, so please use the main gate."
+    ],
+    "explain": "授業中は裏門が閉まっていて、10時は授業中なので、正門を使うよう言う。通ってよいという文は先の説明に反する。"
+  },
+  {
+    "id": "nyushi_eigo_kaiwa-051",
+    "prompt": "A: Hello. May I speak to Ms. Tanaka, please?\nB: I'm sorry. Ms. Tanaka is in a meeting until three o'clock.\nA: It's two o'clock now. I'll call back later.\nB: ___",
+    "answer": "All right. Please call after three.",
+    "choices": [
+      "All right. Please call after three.",
+      "All right. Please call before two.",
+      "Yes. Hold on, please. I'll get her.",
+      "All right. Please call at one."
+    ],
+    "explain": "田中さんは3時まで会議なので、3時過ぎにかけ直してもらう。2時や1時は会議中か、すでに過ぎた時刻である。"
+  },
+  {
+    "id": "nyushi_eigo_kaiwa-052",
+    "prompt": "B: Hello. Green Office.\nA: Hello. This is Mari Ito from Star School. Is Mr. Lee available now?\nB: Yes, he is.\nA: Could you connect me, please?\nB: ___",
+    "answer": "Of course, Ms. Ito. One moment, please.",
+    "choices": [
+      "Of course, Mr. Lee. One moment, please.",
+      "Of course, Ms. Ito. One moment, please.",
+      "Sorry, he is out today.",
+      "Sorry, you have the wrong number."
+    ],
+    "explain": "李さんは席にいて、電話の相手は伊藤さんなので、伊藤さんと呼んで取り次ぐ。外出中や間違い電話という文は状況に反する。"
+  },
+  {
+    "id": "nyushi_eigo_kaiwa-053",
+    "prompt": "A: Hello. May I speak to Ken?\nB: I'm sorry. He is out now. He'll be back at five.\nA: I see. Can I leave a message for him?\nB: ___",
+    "answer": "Sure. What should I tell him?",
+    "choices": [
+      "Sorry, he is here now.",
+      "Sure, he can speak to you now.",
+      "Sure. What should I tell him?",
+      "No, he'll leave at five."
+    ],
+    "explain": "ケンは外出中で、伝言を頼まれているので、引き受けて内容をたずねる。ケンがいる、話せるという文は先の発言と矛盾する。"
+  },
+  {
+    "id": "nyushi_eigo_kaiwa-054",
+    "prompt": "A: Hello. Is this the Hayashi family?\nB: No, it's not. This is the Smith house.\nA: Oh, I dialed the wrong number. I'm sorry.\nB: ___",
+    "answer": "That's all right. Please try again.",
+    "choices": [
+      "Yes, this is the Hayashi family.",
+      "Please hold the line.",
+      "I'll take a message.",
+      "That's all right. Please try again."
+    ],
+    "explain": "間違い電話をわびられたので、気にしないでと答える。林家ではないと先に言っているので、伝言や待つ話は不要である。"
+  },
+  {
+    "id": "nyushi_eigo_kaiwa-055",
+    "prompt": "Yui: Hello. This is Yui. May I speak to Ken?\nMother: I'm sorry. Ken isn't in at the moment.\nYui: Oh, I see. When will he be back?\nMother: ___",
+    "answer": "Probably around six o'clock.",
+    "choices": [
+      "He went to the store.",
+      "He is in the garden with his dog.",
+      "Yes, he will be back by the weekend.",
+      "Probably around six o'clock."
+    ],
+    "explain": "when で帰る時刻をたずねているので、時刻を答える。行き先や場所を言う文は、when の質問に答えていない。"
+  },
+  {
+    "id": "nyushi_eigo_kaiwa-056",
+    "prompt": "Customer: Hello. May I speak to Mr. Sato?\nSecretary: I'm sorry. He's on another line. Could you call back later?\nCustomer: ___",
+    "answer": "All right. I'll call again after lunch.",
+    "choices": [
+      "All right. I'll take a message.",
+      "No. Please call back later.",
+      "All right. Please hold the line.",
+      "All right. I'll call again after lunch."
+    ],
+    "explain": "かけ直すように頼まれたのは客なので、客が自分でかけ直すと答える。伝言を取る、かけ直してと言う、待つよう言うのは受ける側の言葉である。"
+  },
+  {
+    "id": "nyushi_eigo_kaiwa-057",
+    "prompt": "(リョウが友達のアンナの家に電話をかけた)\nAnna: Hello. This is Anna speaking.\nRyo: ___",
+    "answer": "Hi, Anna. This is Ryo. Can you talk now?",
+    "choices": [
+      "Hello, Ryo. This is Anna speaking now.",
+      "Hi, Ryo. This is Anna speaking.",
+      "Hi, Anna. This is Ryo. Can you talk now?",
+      "Sorry, you have the wrong number."
+    ],
+    "explain": "かけたのはリョウなので、自分の名前を言って話せるかをたずねる。リョウと呼びかける文は、かけた人と受けた人が逆になっている。"
+  },
+  {
+    "id": "nyushi_eigo_kaiwa-058",
+    "prompt": "Ken: I called Lisa three times, but the line seems busy.\nMother: Maybe she's talking with a friend.\nKen: Then ___",
+    "answer": "I'll try again in ten minutes.",
+    "choices": [
+      "I'll answer her call now.",
+      "I'll buy a new phone for her.",
+      "I'll hang up on her.",
+      "I'll try again in ten minutes."
+    ],
+    "explain": "話し中でつながらないので、少し時間をおいてまたかける。電話に出る、電話を買うという文は話の流れに合わない。"
+  },
+  {
+    "id": "nyushi_eigo_kaiwa-059",
+    "prompt": "Jun: Hello. This is Jun. May I speak to Kate?\nStaff: Sorry, she's out. Can I take a message for her?\nJun: ___",
+    "answer": "Yes. Please tell her I called.",
+    "choices": [
+      "No. Please tell me your name.",
+      "Yes. I'll take a message for you.",
+      "Yes. Please tell him I called.",
+      "Yes. Please tell her I called."
+    ],
+    "explain": "伝言を取ると言われたのはジュンなので、ケイトに伝えてほしい内容を言う。名前をたずねたり伝言を取るのは受ける側で、ケイトは女性なので him は合わない。"
+  },
+  {
+    "id": "nyushi_eigo_kaiwa-060",
+    "prompt": "A: I'd like to reserve a table for four at seven.\nB: Certainly. May I have your phone number?\nA: ___",
+    "answer": "It's 555-0134.",
+    "choices": [
+      "It's seven o'clock.",
+      "It's 555-0134.",
+      "It's for four people.",
+      "It's Jun Ito."
+    ],
+    "explain": "電話番号をたずねられているので、番号を答える。時刻、人数、名前は予約で聞かれる別の項目である。"
+  },
+  {
+    "id": "nyushi_eigo_kaiwa-061",
+    "prompt": "Operator: Hello. Moon Shop.\nCaller: Hi. I want to ask about the price of your new bikes.\nOperator: I see. I'll put you through to sales.\nCaller: ___",
+    "answer": "Thank you. I'll wait.",
+    "choices": [
+      "Thank you. I'll hang up now.",
+      "Thank you. I'll put you through.",
+      "Thank you. I'll wait.",
+      "No, thank you. Please hang up."
+    ],
+    "explain": "自転車の値段を聞きたいので、営業につないでもらうのを受けて待つ。電話を切る、つなぐと言うのは目的や立場に合わない。"
+  },
+  {
+    "id": "nyushi_eigo_kaiwa-062",
+    "prompt": "A: Hello. May I speak to Mr. Ota?\nB: I'm sorry. He's out now. Would you like to leave your name?\nA: ___",
+    "answer": "Yes, it's Hiro Mori.",
+    "choices": [
+      "Yes, it's Mr. Ota.",
+      "Yes, it's Ms. Ota.",
+      "Yes, it's the Ota Company.",
+      "Yes, it's Hiro Mori."
+    ],
+    "explain": "名前を残したいかをたずねられているので、自分の名前を言う。太田さんは電話をかけた相手で、自分の名前ではない。"
+  },
+  {
+    "id": "nyushi_eigo_kaiwa-063",
+    "prompt": "Aki: Hello? Can you hear me clearly? I'm on a train.\nTom: Sorry, there's a lot of noise. Please speak louder.\nAki: OK. I moved to a quiet car, and I'm speaking louder now. Is this better?\nTom: ___\nAki: Great! Then let's start.",
+    "answer": "Yes, I can hear you fine now.",
+    "choices": [
+      "No, I still can't hear you.",
+      "Yes, I can hear you fine now.",
+      "Yes, I can hear the train only.",
+      "No, you can speak quieter."
+    ],
+    "explain": "アキは「よかった、では始めよう」と続けているので、トムはよく聞こえると答えたとわかる。聞こえないという返事では、この続きにならない。"
+  },
+  {
+    "id": "nyushi_eigo_kaiwa-064",
+    "prompt": "Staff: Green Hotel. How can I help you?\nCaller: Hello. May I speak to Ms. Kim?\nStaff: Let me check if she is in. Please hold the line a moment.\nCaller: ___",
+    "answer": "OK. I'll wait.",
+    "choices": [
+      "OK. I'll take a message.",
+      "OK. Please call again.",
+      "OK. I'll wait.",
+      "OK. I'll hang up."
+    ],
+    "explain": "待つよう言われたので、待つと答える。伝言を取るのは受ける側、切る、かけ直してと言うのは頼まれたことと反対である。"
+  },
+  {
+    "id": "nyushi_eigo_kaiwa-065",
+    "prompt": "Ken: I'll give you a call tonight. Are you free?\nMika: I have a piano lesson until seven. After that I'll have dinner for an hour.\nKen: I see. When should I call?\nMika: ___",
+    "answer": "After eight, please.",
+    "choices": [
+      "Before seven, please.",
+      "At six, please.",
+      "At seven thirty, please.",
+      "After eight, please."
+    ],
+    "explain": "7時までレッスンで、そのあと1時間夕食なので、8時すぎが空いている。6時はレッスン中、7時半は夕食中である。"
+  },
+  {
+    "id": "nyushi_eigo_kaiwa-066",
+    "prompt": "Receptionist: She is on another call right now. It will end at ten past three.\nCaller: It's three o'clock now. I see.\nReceptionist: Would you like to hold?\nCaller: Sorry, I have to catch a train, so I can't wait on the line.\nReceptionist: Then when will you call back?\nCaller: ___",
+    "answer": "I'll call back at a quarter past three.",
+    "choices": [
+      "I'll call back at five past three.",
+      "I'll hold until a quarter past three.",
+      "I'll call back at a quarter to three.",
+      "I'll call back at a quarter past three."
+    ],
+    "explain": "通話は3時10分に終わるので、15分過ぎにかければつながる。5分過ぎはまだ話し中で、2時45分はすでに過ぎている。待てないと言っているので、待つという文も合わない。"
+  },
+  {
+    "id": "nyushi_eigo_kaiwa-067",
+    "prompt": "(サンライズ・ピザの店員が電話に出た)\nCustomer: Hello. Is this Sunrise Pizza?\nClerk: ___",
+    "answer": "Yes, it is. May I take your order?",
+    "choices": [
+      "No, you have the wrong number. May I take your order?",
+      "Yes, it is. May I take your order?",
+      "Yes, it is. She is out now.",
+      "Yes, it is. How much is the total?"
+    ],
+    "explain": "店員は注文を受ける側なので、店だと認めて注文をたずねる。間違い電話と言いながら注文をたずねる文は矛盾し、金額をたずねるのは客の言葉である。"
+  },
+  {
+    "id": "nyushi_eigo_kaiwa-068",
+    "prompt": "Customer: I'd like a large pizza with cheese, please.\nClerk: OK, a large cheese pizza. Anything else?\nCustomer: No, that's all.\nClerk: Would you like pickup or delivery?\nCustomer: Delivery, please. I'm too tired to go out.\nClerk: ___",
+    "answer": "Sure. What's your address?",
+    "choices": [
+      "Sure. What's your favorite topping?",
+      "Sure. Please come at six.",
+      "Sure. Please pick it up at the store.",
+      "Sure. What's your address?"
+    ],
+    "explain": "客は配達を選んだので、住所をたずねる。取りに来る話は配達と反対である。"
+  },
+  {
+    "id": "nyushi_eigo_kaiwa-069",
+    "prompt": "Mina: Hello? I can hardly hear you.\nKen: Sorry, I'm in a train tunnel. We'll be out of it in five minutes.\nMina: The connection is really bad.\nKen: ___",
+    "answer": "I'll hang up and call you again in five minutes.",
+    "choices": [
+      "I'll hang up and call you again in one minute.",
+      "I'll call you again right now, in the tunnel.",
+      "I'll hang up and call you again in five minutes.",
+      "I'll keep talking until the tunnel ends."
+    ],
+    "explain": "トンネルを出るのは5分後なので、5分後にかけ直す。1分後や今すぐではまだトンネルの中である。"
+  },
+  {
+    "id": "nyushi_eigo_kaiwa-070",
+    "prompt": "Ken: Did you get my voicemail?\nMika: My phone was off all day yesterday. I turned it on just now, and I haven't listened to any messages.\nKen: Oh. So you didn't hear it?\nMika: ___",
+    "answer": "Not yet. I'll listen to it now.",
+    "choices": [
+      "Yes, I listened to it last night.",
+      "Not yet. I'll listen to it now.",
+      "Yes, I answered it in class.",
+      "Yes, I called you all day."
+    ],
+    "explain": "電話は昨日一日中切れていたので、まだ聞いていないと答える。昨日の夜に聞いたという文は先の発言と合わない。"
+  },
+  {
+    "id": "nyushi_eigo_kaiwa-071",
+    "prompt": "Ken: Hi, Sue. It's Ken. I want to ask about the homework.\nSue: I'm at the dentist. They'll call my name in five minutes.\nKen: Oh. Can you talk now?\nSue: ___",
+    "answer": "Sorry, I can't. I'll call you back later.",
+    "choices": [
+      "Yes, I'm free all day.",
+      "Yes, let's talk for an hour or two.",
+      "Sorry, I can't. I'll call you back later.",
+      "Sure. Let's talk for the whole day."
+    ],
+    "explain": "スーは5分で呼ばれるので、今はあまり話せない。あとでかけ直すと答える。長く話そうという返事は状況に合わない。"
+  },
+  {
+    "id": "nyushi_eigo_kaiwa-072",
+    "prompt": "(ケンは、サッカークラブの代表として電話に出た)\nCaller: Hello. This is Ms. Brown from the city office.\nKen: Hello.\nCaller: Who am I speaking to?\nKen: ___",
+    "answer": "This is Ken Ito, the club leader.",
+    "choices": [
+      "This is Ken Ito, from the city office.",
+      "This is Ms. Brown, the club leader.",
+      "This is Ken Ito, a teacher at the school.",
+      "This is Ken Ito, the club leader."
+    ],
+    "explain": "相手に名前をたずねられたので、自分の名前と立場を言う。市役所の人はブラウンさんで、ケンはクラブの代表である。"
+  },
+  {
+    "id": "nyushi_eigo_kaiwa-073",
+    "prompt": "Mother: Please call me back when you can. I'm in a meeting until noon, and then I'll have lunch until one.\nKen: OK. When should I call?\nMother: Any time after the meeting is fine.\nKen: ___",
+    "answer": "OK. I'll call you after one o'clock.",
+    "choices": [
+      "OK. I'll call you after one o'clock.",
+      "OK. I'll call you at ten.",
+      "OK. I'll call you at eleven.",
+      "OK. I'll call you at half past eleven."
+    ],
+    "explain": "母は昼まで会議で、そのあとの昼食は1時までなので、1時すぎが落ち着いて話せる。10時や11時は会議中である。"
+  },
+  {
+    "id": "nyushi_eigo_kaiwa-074",
+    "prompt": "Aya: The party is on Saturday. I'll text you the details later.\nKen: OK. I want to know the details tonight, not tomorrow. When will you send it?\nAya: Around nine tonight.\nKen: ___",
+    "answer": "OK, thanks. I'll check my phone at nine.",
+    "choices": [
+      "OK, thanks. I'll text you the details.",
+      "OK, thanks. I'll check my phone at nine.",
+      "OK, thanks. I'll check my phone at six.",
+      "OK, thanks. I'll check my phone at noon tomorrow."
+    ],
+    "explain": "メールが来るのは9時ごろなので、そのころ携帯を見ると答える。6時ではまだ届いていない。詳しい内容を送るのはアヤの役目である。"
+  },
+  {
+    "id": "nyushi_eigo_kaiwa-075",
+    "prompt": "Mother: Thank you for calling, Ken. I'll hang up now, but I'm not in a hurry.\nKen: Wait! Please don't hang up yet. I forgot to tell you something.\nMother: ___",
+    "answer": "OK, I'll stay on the line. What is it?",
+    "choices": [
+      "OK, I'll hang up now.",
+      "Sorry, but I must go. Goodbye.",
+      "OK, I'll stay on the line. What is it?",
+      "Yes, I hung up a minute ago."
+    ],
+    "explain": "ケンが切らないでと頼んでいるので、聞くために電話を続ける。すぐに切る、もう切ったという文は頼みに反する。"
+  },
+  {
+    "id": "nyushi_eigo_kaiwa-076",
+    "prompt": "Mika: Would you like to join our tennis club, Tom?\nTom: I love tennis, and I wanted to join a club, and I'm free every day this month.\nMika: Great! We practice on Tuesdays and Fridays.\nTom: ___",
+    "answer": "I'd love to. I'll come on Tuesday.",
+    "choices": [
+      "I'm sorry, but I don't like tennis.",
+      "I'd like to, but I'm busy every day.",
+      "No, thank you. I don't want to join any club.",
+      "I'd love to. I'll come on Tuesday."
+    ],
+    "explain": "トムはテニスが好きでクラブに入りたいので、喜んで受ける。ほかの三つは断る言葉で、トムの気持ちに合わない。"
+  },
+  {
+    "id": "nyushi_eigo_kaiwa-077",
+    "prompt": "Mika: Are you free this Sunday afternoon? We're going bowling.\nKen: I have a big math test on Monday. I need to study all day on Sunday.\nMika: That's too bad. Will you come?\nKen: ___",
+    "answer": "Sorry, I have to study. Next time, please.",
+    "choices": [
+      "Sorry, I have to study. Next time, please.",
+      "Sure, I'm free all day.",
+      "Yes, I'd love to go bowling on Monday.",
+      "Sorry, I have to go bowling."
+    ],
+    "explain": "ケンは月曜日に試験があり一日勉強するので、断る。ひまだと言う文や、ボウリングに行くという文は発言と矛盾する。"
+  },
+  {
+    "id": "nyushi_eigo_kaiwa-078",
+    "prompt": "Ken: Let's go jogging in the park tomorrow morning.\nMika: I love running in the morning. I'm free tomorrow, and the weather will be nice.\nKen: Great. Does six o'clock sound OK?\nMika: ___",
+    "answer": "That sounds great. See you at six.",
+    "choices": [
+      "Sorry, I hate running in the morning.",
+      "That sounds great. See you at six.",
+      "I'm afraid I'm busy in the morning.",
+      "No, I'll go jogging at night."
+    ],
+    "explain": "ミカは朝走るのが好きで天気もよいので、誘いを受ける。朝がきらい、忙しいという文は先の発言と合わない。"
+  },
+  {
+    "id": "nyushi_eigo_kaiwa-079",
+    "prompt": "Coach: You were absent yesterday. Are you OK? Can you come to practice today?\nKen: Yes, my cold is gone and I feel great. I want to practice today.\nCoach: Good. We start at four.\nKen: ___",
+    "answer": "Sure, count me in. I'll be there.",
+    "choices": [
+      "Sorry, I still have a bad cold.",
+      "Sorry, I feel terrible and sleepy.",
+      "Sure, count me in. I'll be there.",
+      "No, I want to rest today."
+    ],
+    "explain": "かぜは治って元気だと言っているので、参加すると答える。まだかぜ、気分が悪いという文は、前の発言と反対である。"
+  },
+  {
+    "id": "nyushi_eigo_kaiwa-080",
+    "prompt": "Mother: Do you want some ice cream, Ken?\nKen: I'm hungry. I didn't eat lunch today.\nMother: We have chocolate and strawberry.\nKen: ___",
+    "answer": "Yes, please. I'll have chocolate.",
+    "choices": [
+      "No, thank you. I'm full now.",
+      "No, thanks. I don't like cold food.",
+      "Yes, please. I'll have a sandwich.",
+      "Yes, please. I'll have chocolate."
+    ],
+    "explain": "ケンはおなかがすいているので、アイスを喜んでもらう。おなかがいっぱいと言う文は矛盾し、サンドイッチはアイスの種類ではない。"
+  },
+  {
+    "id": "nyushi_eigo_kaiwa-081",
+    "prompt": "Ken: Shall we see a movie on Friday?\nMika: I love movies, but I have swimming lessons every Friday.\nKen: I see. How about Saturday afternoon?\nMika: ___",
+    "answer": "Saturday is fine. I'm free then.",
+    "choices": [
+      "Saturday is fine. I'm free then.",
+      "Friday is fine. I'm free then.",
+      "Sorry, I hate movies.",
+      "OK, let's meet on Friday."
+    ],
+    "explain": "金曜日は水泳があるが、土曜日の午後に変えようと言われたので、土曜日を受ける。金曜日にするという文や映画がきらいという文は発言と合わない。"
+  },
+  {
+    "id": "nyushi_eigo_kaiwa-082",
+    "prompt": "Ken: Why don't we work on this science project together?\nMika: Good idea. I'm good at drawing, and you're good at writing.\nKen: Right. Who should do which part?\nMika: ___",
+    "answer": "I'll draw the pictures, and you can write.",
+    "choices": [
+      "I'll write, and you can draw the pictures.",
+      "I'll draw the pictures, and you can write.",
+      "I'll do it all alone.",
+      "Both of us will draw, and nobody will write."
+    ],
+    "explain": "ミカは絵が得意でケンは書くのが得意なので、ミカが絵、ケンが文を担当する。役割を入れかえた文や、一人でやる文は話に合わない。"
+  },
+  {
+    "id": "nyushi_eigo_kaiwa-083",
+    "prompt": "Aya: Will you come to my birthday party on Sunday, Tom?\nTom: Sunday? I have a soccer game, but it ends at noon.\nAya: The party starts at three.\nTom: ___",
+    "answer": "Thank you. I'll be there at three.",
+    "choices": [
+      "Sorry, I have a game at three.",
+      "Thank you, but my game ends at four.",
+      "Thank you. I'll be there at three.",
+      "Sorry, I can't. I have a game at noon."
+    ],
+    "explain": "試合は正午に終わるので、3時のパーティーに間に合う。3時や4時に試合という文は先の発言と合わない。"
+  },
+  {
+    "id": "nyushi_eigo_kaiwa-084",
+    "prompt": "Ken: How about lunch at the new cafe on Saturday?\nMika: On Saturday I'm visiting my grandmother's house all day.\nKen: Oh. So can you come?\nMika: ___",
+    "answer": "I'm afraid I have plans. Maybe next week?",
+    "choices": [
+      "Yes. I'll be free all day.",
+      "Sure, I'll meet you at noon.",
+      "Yes, my grandmother's house is great.",
+      "I'm afraid I have plans. Maybe next week?"
+    ],
+    "explain": "ミカは土曜日は一日おばあさんの家に行くので、断って別の日を提案する。行けるという文は先の発言に反する。"
+  },
+  {
+    "id": "nyushi_eigo_kaiwa-085",
+    "prompt": "Ken: Let's meet at the school gate and walk to the library together.\nMika: OK. What time?\nKen: My last class ends at three, and I need ten minutes to clean up. I'll come to the gate as soon as I'm done.\nMika: ___",
+    "answer": "OK, see you at ten past three.",
+    "choices": [
+      "OK, see you at ten past three.",
+      "OK, see you at ten to three.",
+      "OK, see you at ten past four.",
+      "OK, see you at ten past two."
+    ],
+    "explain": "授業が3時に終わり、片づけに10分かかるので、3時10分に会う。3時10分前はまだ授業中である。"
+  },
+  {
+    "id": "nyushi_eigo_kaiwa-086",
+    "prompt": "Mika: I'm free now, and I want to help. Is that box heavy?\nKen: A little. Would you mind helping me carry it?\nMika: ___",
+    "answer": "Not at all. I'll take this side.",
+    "choices": [
+      "Yes, I mind. I'm free now.",
+      "Not at all. I'll take this side.",
+      "Yes, I would. I'll take this side.",
+      "Sorry, I'm too busy now."
+    ],
+    "explain": "Would you mind ...? には、手伝うなら Not at all と答える。ミカはひまだと言っているので、忙しいと断る文や、いやだと言う文は矛盾する。"
+  },
+  {
+    "id": "nyushi_eigo_kaiwa-087",
+    "prompt": "Ken: Can you join our volunteer group? We clean the park every Wednesday.\nMika: I'd like to, but I have club activities on Wednesdays this semester.\nKen: Oh, that's too bad. Is there any chance?\nMika: ___",
+    "answer": "Maybe next semester. The club ends in July.",
+    "choices": [
+      "Yes, I can join this Wednesday.",
+      "Sure. I have no plans on Wednesdays.",
+      "Maybe next semester. The club ends in July.",
+      "No, I never want to clean the park."
+    ],
+    "explain": "今学期の水曜日は部活があるが、来学期は部活が終わる。今週参加できるという文は先の発言と矛盾する。"
+  },
+  {
+    "id": "nyushi_eigo_kaiwa-088",
+    "prompt": "Mika: Do you feel like a short walk after lunch?\nKen: I'd love to, but look outside.\nMika: Oh. It's pouring rain.\nKen: ___",
+    "answer": "Let's stay inside. We can walk tomorrow.",
+    "choices": [
+      "Sure, let's go out now.",
+      "Sure, I'll bring my sunglasses.",
+      "Yes, it's a sunny day, so let's go out.",
+      "Let's stay inside. We can walk tomorrow."
+    ],
+    "explain": "外は土砂降りなので、散歩は明日にして中にいようと答える。今から出る、天気がよいという文は状況に反する。"
+  },
+  {
+    "id": "nyushi_eigo_kaiwa-089",
+    "prompt": "Ken: Let's study in the library after school today.\nMika: Good idea. I'm free, and I need to study for the test.\nKen: Great. Where should we meet?\nMika: ___",
+    "answer": "Let's meet at the library door at four.",
+    "choices": [
+      "Let's meet at the library door at four.",
+      "Sorry, I can't go today.",
+      "I'll go home and sleep.",
+      "Let's meet at the library next year."
+    ],
+    "explain": "ミカは賛成してひまだと言っているので、集合場所と時間を決める。行けないという文は先の発言と反対である。"
+  },
+  {
+    "id": "nyushi_eigo_kaiwa-090",
+    "prompt": "Ken: Join us for karaoke tonight!\nMika: I love singing, but I have a cold, and my throat really hurts.\nKen: Oh. So can you come?\nMika: ___",
+    "answer": "I'd like to, but I should go home.",
+    "choices": [
+      "I'd love to. I feel great.",
+      "I'd like to, but I should go home.",
+      "Sure, I'll sing all night.",
+      "Yes, my throat is fine, so I will sing."
+    ],
+    "explain": "ミカはかぜでのどが痛いので、行きたいが断る。元気だという文やのどは大丈夫という文は、先の発言と矛盾する。"
+  },
+  {
+    "id": "nyushi_eigo_kaiwa-091",
+    "prompt": "Ken: Are you coming to the school festival, Mika?\nMika: My band plays there. We practiced for months, and I can't wait!\nKen: So are you excited?\nMika: ___",
+    "answer": "Yes, I am looking forward to it.",
+    "choices": [
+      "No, I don't want to play.",
+      "Yes, I am looking forward to it.",
+      "No, I will not go to the festival.",
+      "No, I'm not looking forward to it."
+    ],
+    "explain": "ミカはバンドが出演し何か月も練習したので、楽しみにしていると答える。行かない、忘れたという文は先の発言と合わない。"
+  },
+  {
+    "id": "nyushi_eigo_kaiwa-092",
+    "prompt": "Ken: Want to try this new board game?\nMika: I've never played it. Is it difficult?\nKen: A little, but I'll explain the rules.\nMika: ___",
+    "answer": "OK, teach me how to play.",
+    "choices": [
+      "No, I already know all the rules.",
+      "Sorry, I have played it many times.",
+      "OK, I'll teach you how.",
+      "OK, teach me how to play."
+    ],
+    "explain": "ミカは一度も遊んだことがなく、ケンが説明すると言っているので、教えてと頼む。ルールを知っている、何度も遊んだという文は矛盾する。"
+  },
+  {
+    "id": "nyushi_eigo_kaiwa-093",
+    "prompt": "Man: Shall I help you with your bags?\nWoman: These two bags are light, and my house is just over there. I don't need any help.\nMan: Are you sure?\nWoman: ___",
+    "answer": "Yes, thank you. I'm fine.",
+    "choices": [
+      "Yes, thank you. I'm fine.",
+      "No, please carry them all.",
+      "Yes, they are too heavy for me.",
+      "No, thank you. They are too heavy."
+    ],
+    "explain": "荷物は軽く家も近いので、手伝いは不要だと断る。重いと言う文は先の発言に反する。"
+  },
+  {
+    "id": "nyushi_eigo_kaiwa-094",
+    "prompt": "Ken: Let's share this pizza.\nMika: I just ate a big lunch.\nKen: Do you want just one slice?\nMika: ___",
+    "answer": "Thanks, but I'm full.",
+    "choices": [
+      "Yes, I'm very hungry.",
+      "Thanks, but I'm full.",
+      "Sure, I haven't eaten since morning.",
+      "Thanks, I'll eat it all."
+    ],
+    "explain": "ミカは大きな昼食を食べたばかりなので、おなかがいっぱいだと断る。空腹だという文は先の発言と矛盾する。"
+  },
+  {
+    "id": "nyushi_eigo_kaiwa-095",
+    "prompt": "Mika: I have a dentist appointment at eight thirty tomorrow, so I can't meet before ten.\nKen: I see.\nKen: Could we meet a little earlier, at nine?\nMika: ___",
+    "answer": "Sorry, that doesn't work for me.",
+    "choices": [
+      "Sure, nine is fine with me, too.",
+      "Yes, I'm free before ten.",
+      "Sorry, that doesn't work for me.",
+      "Sure, I can meet at eight."
+    ],
+    "explain": "ミカは10時前は会えないと言っているので、9時は都合が悪いと断る。9時や8時なら会えるという文は矛盾する。"
+  },
+  {
+    "id": "nyushi_eigo_kaiwa-096",
+    "prompt": "Mika: It's only twenty minutes on foot, and the weather is nice today. I want to walk. Trains make me feel sick, too.\nKen: How about going by train instead? It's two hundred yen.\nMika: ___",
+    "answer": "I'd rather walk. It's nice today.",
+    "choices": [
+      "I'd rather take a taxi.",
+      "Yes, I love trains. Let's go.",
+      "OK, I'll buy tickets.",
+      "I'd rather walk. It's nice today."
+    ],
+    "explain": "ミカは歩いて20分で天気もよいと言っているので、歩くほうがよいと答える。電車に賛成する文は先の発言と合わない。"
+  },
+  {
+    "id": "nyushi_eigo_kaiwa-097",
+    "prompt": "Ken: I have two tickets for the concert on Saturday.\nMika: Oh, I love that singer! I'm free on Saturday, and I really want to go.\nKen: Will you go to the concert with me?\nMika: ___",
+    "answer": "Sure, I'll go with you.",
+    "choices": [
+      "Sure, I'll go with you.",
+      "Sorry, I don't like her songs.",
+      "Sorry, I don't know her.",
+      "No, I'll stay home."
+    ],
+    "explain": "ミカはその歌手が大好きで何年も見たがっていたので、喜んで行くと答える。好きでない、知らないという文は矛盾する。"
+  },
+  {
+    "id": "nyushi_eigo_kaiwa-098",
+    "prompt": "Ken: Do you want to come camping with us this weekend?\nMika: Camping is my favorite. But I have a big test on Monday, so I must study all weekend.\nKen: So you can't come?\nMika: ___",
+    "answer": "I'm afraid not. I must prepare for the test.",
+    "choices": [
+      "Sure. I'll pack my bag.",
+      "I'm afraid not. I must prepare for the test.",
+      "Yes, I can. I have no test.",
+      "Yes, I can. Tests are easy for me, so I'll go."
+    ],
+    "explain": "月曜日に大きなテストがあるので、準備のために行けないと答える。行けるという文は先の発言と矛盾する。"
+  },
+  {
+    "id": "nyushi_eigo_kaiwa-099",
+    "prompt": "Ken: Let's start the presentation now. The class is waiting.\nMika: My slides are still in my bag, and I can't find my USB stick. I need you next to me at the start, so please wait.\nKen: Should we start?\nMika: ___",
+    "answer": "Wait, I'm not ready yet.",
+    "choices": [
+      "Yes, I'm ready to start.",
+      "Yes, my slides are ready.",
+      "Wait, I'm not ready yet.",
+      "Sure, begin without me."
+    ],
+    "explain": "ミカはスライドも見つからず、準備ができていないので、待ってと答える。準備できたという文は先の発言に反する。"
+  },
+  {
+    "id": "nyushi_eigo_kaiwa-100",
+    "prompt": "Mika: Hi, Ken. I was hoping to see you on this bus. The seat next to me is free.\nKen: Me, too. Can I sit next to you?\nMika: ___",
+    "answer": "Sure, go ahead. I'll move my bag.",
+    "choices": [
+      "Sorry, you can't sit here.",
+      "No, I don't know you.",
+      "Sorry, my friend is sitting there.",
+      "Sure, go ahead. I'll move my bag."
+    ],
+    "explain": "ミカはケンに会いたかったと言っているので、隣にすわってよいと答える。断る文や知らないという文は矛盾する。"
+  },
+  {
+    "id": "nyushi_eigo_kaiwa-101",
+    "prompt": "Mika: Thanks for driving me home, Mr. Ito. It was raining so hard.\nMr. Ito: ___",
+    "answer": "No problem. It was on my way.",
+    "choices": [
+      "No problem. It was on my way.",
+      "Sorry about that. I was late.",
+      "Please drive me home, too.",
+      "Thanks for driving me home."
+    ],
+    "explain": "お礼を言われたので、気にしないでと答える。わびる文や、自分を送ってと頼む文は、お礼への返事にならない。"
+  },
+  {
+    "id": "nyushi_eigo_kaiwa-102",
+    "prompt": "Ken: I'm sorry I broke your ruler.\nMika: Don't worry. I have a spare.\nKen: Are you sure? I'll buy a new one.\nMika: ___",
+    "answer": "It's OK. You don't need to buy one.",
+    "choices": [
+      "Yes, please buy me three.",
+      "It's OK. You don't need to buy one.",
+      "No, I don't have another one.",
+      "Yes, I'm angry."
+    ],
+    "explain": "ミカは予備があるので、買わなくてよいと答える。予備がないという文や怒っているという文は先の発言と矛盾する。"
+  },
+  {
+    "id": "nyushi_eigo_kaiwa-103",
+    "prompt": "Mika: My bike works perfectly now. Thank you for fixing it, Mr. Sato.\nMr. Sato: ___",
+    "answer": "I'm glad it works. Be careful.",
+    "choices": [
+      "Sorry, I broke your bike.",
+      "I'm sorry it still doesn't work.",
+      "I'm glad it works. Be careful.",
+      "Thank you for fixing my bike."
+    ],
+    "explain": "自転車は完全に直ったので、直ってよかったと答える。まだ動かないという文は先の発言に反する。"
+  },
+  {
+    "id": "nyushi_eigo_kaiwa-104",
+    "prompt": "Neighbor: Oh, I didn't mind. It sounded like fun.\nKen: Really? I apologize for being so noisy last night.\nNeighbor: ___",
+    "answer": "It's all right. I enjoyed the music.",
+    "choices": [
+      "It was terrible. I couldn't sleep.",
+      "Thank you for being so noisy.",
+      "I'm sorry I broke it.",
+      "It's all right. I enjoyed the music."
+    ],
+    "explain": "近所の人は気にしておらず楽しそうだったと言っているので、気にしないと答える。眠れなかったという文は矛盾する。"
+  },
+  {
+    "id": "nyushi_eigo_kaiwa-105",
+    "prompt": "Mika: Thank you for lending me your notes, Ken. They helped a lot for the test.\nKen: ___",
+    "answer": "I'm glad they helped you.",
+    "choices": [
+      "I'm glad they helped you.",
+      "I'm sorry they didn't help.",
+      "I'm sorry I forgot to bring them.",
+      "Thank you for lending me yours."
+    ],
+    "explain": "ノートが役に立ったと言われたので、役に立ってよかったと答える。役に立たなかったという文は先の発言に反する。"
+  },
+  {
+    "id": "nyushi_eigo_kaiwa-106",
+    "prompt": "Ken: Sorry to trouble you on your day off, Mr. Tanaka.\nMr. Tanaka: I was just reading at home. I'm glad to help.\nKen: Are you sure?\nMr. Tanaka: ___",
+    "answer": "Yes. It's no trouble at all.",
+    "choices": [
+      "No. It's a lot of trouble for me.",
+      "Yes. It's no trouble at all.",
+      "No. I'm too busy today.",
+      "Yes, I'm very busy today."
+    ],
+    "explain": "田中先生は家で本を読んでいただけでよろこんで手伝うと言っているので、迷惑ではないと答える。忙しいという文は先の発言に反する。"
+  },
+  {
+    "id": "nyushi_eigo_kaiwa-107",
+    "prompt": "Mika: Thanks for waiting for me, Ken. I took a long time at the shop.\nKen: I read my book, so I didn't mind.\nMika: Really?\nKen: ___",
+    "answer": "Not at all. I enjoyed my book.",
+    "choices": [
+      "Yes, I was angry.",
+      "Not at all. I forgot you.",
+      "Not at all. I enjoyed my book.",
+      "Yes, I waited an hour."
+    ],
+    "explain": "ケンは本を読んでいたので気にしていないと答える。怒っていたという文は先の発言に反する。"
+  },
+  {
+    "id": "nyushi_eigo_kaiwa-108",
+    "prompt": "Ken: We met at the party, but I'm sorry I forgot your name.\nMika: ___",
+    "answer": "That's OK. My name is Mika.",
+    "choices": [
+      "That's OK. My name is Ken.",
+      "That's OK. I like the party.",
+      "No, you didn't forget it.",
+      "That's OK. My name is Mika."
+    ],
+    "explain": "名前を忘れたとわびられたので、気にしないでと言って名前を教える。ケンはあやまった本人の名前である。"
+  },
+  {
+    "id": "nyushi_eigo_kaiwa-109",
+    "prompt": "Aya: Welcome! Thank you for coming all this way from Osaka.\nTom: The train ride was nice.\nAya: Please come in.\nTom: ___",
+    "answer": "Thank you. Thanks for having me.",
+    "choices": [
+      "Thank you. Thanks for having me.",
+      "Thank you for coming to my house.",
+      "You're welcome. Please come in.",
+      "Sorry, I forgot your name."
+    ],
+    "explain": "客のトムは、迎えてくれたことにお礼を言う。家に来てくれてと言う文は主人の言葉で、トムの立場に合わない。"
+  },
+  {
+    "id": "nyushi_eigo_kaiwa-110",
+    "prompt": "Ken: Sorry, I spilled water on your desk.\nMika: Oh. Is it a lot?\nKen: No, only a little. I wiped it.\nMika: ___",
+    "answer": "Please don't worry. It's only water.",
+    "choices": [
+      "That's terrible. You must pay.",
+      "Please don't worry. It's only water.",
+      "Thank you. I spilled it, too.",
+      "Please spill more."
+    ],
+    "explain": "水が少しでふいてあるので、心配しないでと答える。弁償を求める文は、少しこぼしただけの状況に合わない。"
+  },
+  {
+    "id": "nyushi_eigo_kaiwa-111",
+    "prompt": "Ken: I heard your test result was great, Mika.\nMika: Thanks a lot for your advice, Ken. I followed your study plan every day, and I got the highest score in class.\nKen: ___",
+    "answer": "My pleasure. I'm happy for you.",
+    "choices": [
+      "Sorry, my advice was wrong.",
+      "Thank you. Your advice was great.",
+      "My pleasure. I'm happy for you.",
+      "You're sorry. Your score was low."
+    ],
+    "explain": "ミカは助言のおかげで最高点を取ったので、喜んで答える。助言が間違いだったという文や、点が低いという文は事実に反する。"
+  },
+  {
+    "id": "nyushi_eigo_kaiwa-112",
+    "prompt": "Ken: I beg your pardon for interrupting, Mr. Tanaka. Do you have a minute?\nMr. Tanaka: I'm just checking papers, and I have time to talk.\nKen: Is it OK?\nMr. Tanaka: ___",
+    "answer": "That's quite all right. What is it?",
+    "choices": [
+      "No, you must not talk.",
+      "I'm sorry for interrupting you.",
+      "I beg your pardon, too.",
+      "That's quite all right. What is it?"
+    ],
+    "explain": "田中先生は書類を見ているだけで、ケンは話してよいかをたずねている。気にしないと言い用件をたずねるのが自然である。"
+  },
+  {
+    "id": "nyushi_eigo_kaiwa-113",
+    "prompt": "Tom: Thank you for inviting me to dinner, Mrs. Ito. The curry was delicious.\nMrs. Ito: ___",
+    "answer": "I'm glad you liked it. Come again.",
+    "choices": [
+      "I'm glad you liked it. Come again.",
+      "I'm sorry the curry was bad this time.",
+      "Thank you for inviting me.",
+      "Please invite me next time."
+    ],
+    "explain": "カレーがおいしかったと言われたので、気に入ってよかったと答える。まずかったという文や、自分を招いてという文は立場が逆である。"
+  },
+  {
+    "id": "nyushi_eigo_kaiwa-114",
+    "prompt": "Ken: Sorry for the loud music last night.\nNeighbor: Oh? I slept well.\nKen: Really? Are you sure it's OK?\nNeighbor: ___",
+    "answer": "Don't mention it. I didn't hear it.",
+    "choices": [
+      "I couldn't sleep at all.",
+      "Don't mention it. I didn't hear it.",
+      "It was too loud. Be quiet.",
+      "Sorry, I was angry about it."
+    ],
+    "explain": "近所の人はよく眠れたと言っているので、気にしないでと答える。眠れなかった、うるさかったという文は矛盾する。"
+  },
+  {
+    "id": "nyushi_eigo_kaiwa-115",
+    "prompt": "Mika: I really appreciate your kindness, Ken. You helped me find my wallet.\nKen: ___",
+    "answer": "You're welcome. I'm glad I could help.",
+    "choices": [
+      "I'm sorry I lost your wallet.",
+      "Thank you for finding my wallet.",
+      "You're welcome. I'm glad I could help.",
+      "Please help me find it."
+    ],
+    "explain": "ケンは財布をさがすのを手伝ったので、お礼に対してどういたしましてと答える。財布を失くしたのはミカで、ケンではない。"
+  },
+  {
+    "id": "nyushi_eigo_kaiwa-116",
+    "prompt": "Ken: I'm terribly sorry about the delay. My train stopped for twenty minutes.\nMika: We still have thirty minutes before the movie starts. I'm not angry at all.\nKen: So you're not angry?\nMika: ___",
+    "answer": "No. Never mind.",
+    "choices": [
+      "Yes. I'm very angry.",
+      "Yes. You were late again.",
+      "No. I'll see the movie alone.",
+      "No. Never mind."
+    ],
+    "explain": "映画まであと30分あり間に合うので、怒っていないと答える。怒っている、一人で見るという文は状況に合わない。"
+  },
+  {
+    "id": "nyushi_eigo_kaiwa-117",
+    "prompt": "Mika: Thanks for giving me a ride to the station, Mr. Ito. I was almost late.\nMr. Ito: You were lucky today.\nMika: I really am.\nMr. Ito: ___",
+    "answer": "Any time. Call me again.",
+    "choices": [
+      "Sorry, I can't give you a ride.",
+      "Any time. Call me again.",
+      "Please give me a ride next time.",
+      "No, thank you. I'll walk."
+    ],
+    "explain": "送ってもらったお礼に、いつでもどうぞと答える。送れないという文や歩くという文は、すでに送った事実に反する。"
+  },
+  {
+    "id": "nyushi_eigo_kaiwa-118",
+    "prompt": "Ken: Sorry, I hit your arm with the ball. I didn't mean to hurt you.\nMika: It was only a little.\nKen: Are you really OK?\nMika: ___",
+    "answer": "I understand. It was an accident.",
+    "choices": [
+      "No, you hurt me a lot.",
+      "Yes, I'm still angry about it.",
+      "I understand. It was an accident.",
+      "It's OK. You meant to hurt me."
+    ],
+    "explain": "わざとではないとわびられ、痛みも少しなので、事故だったとわかったと答える。わざとだと責める文は謝罪に合わない。"
+  },
+  {
+    "id": "nyushi_eigo_kaiwa-119",
+    "prompt": "Mika: Thank you for everything you did for our class this year, Mr. Sato.\nMr. Sato: ___",
+    "answer": "You're very kind. I enjoyed teaching you.",
+    "choices": [
+      "No, thank you. I don't want any thanks.",
+      "I'm sorry I did nothing for you.",
+      "I'm sorry our class was so noisy.",
+      "You're very kind. I enjoyed teaching you."
+    ],
+    "explain": "一年間のお礼を言われたので、ありがとうと答えて楽しかったと言う。何もしなかったという文は先の言葉と合わない。"
+  },
+  {
+    "id": "nyushi_eigo_kaiwa-120",
+    "prompt": "Mika: Ouch! Oh, it didn't hurt much.\nKen: Excuse me for stepping on your foot.\nMika: ___",
+    "answer": "Forget it. I'm fine.",
+    "choices": [
+      "Forget it. I'm fine.",
+      "No, it hurts a lot. I'm angry.",
+      "It's my fault. I'm very sorry.",
+      "Please be careful. My foot is broken."
+    ],
+    "explain": "あまり痛くなかったと言っているので、気にしないでと答える。怒っているという文は先の発言に反する。"
+  },
+  {
+    "id": "nyushi_eigo_kaiwa-121",
+    "prompt": "Mika: Thanks for listening to my problem, Ken. I feel much better now.\nKen: ___",
+    "answer": "You're welcome. Talk to me any time.",
+    "choices": [
+      "I'm sorry I didn't listen.",
+      "Thank you for listening to mine.",
+      "You're welcome. Talk to me any time.",
+      "You're welcome. Please don't talk to me again."
+    ],
+    "explain": "お礼を言われたので、どういたしましてと答える。聞かなかったという文や、もっと悪くなるべきという文は話に合わない。"
+  },
+  {
+    "id": "nyushi_eigo_kaiwa-122",
+    "prompt": "Mika: I'm back at school today. The fever is gone.\nKen: I'm sorry to hear you were sick.\nMika: ___",
+    "answer": "Thank you for saying so. I'm fine now.",
+    "choices": [
+      "Thank you, but I'm still in bed.",
+      "Sorry, you were sick, too.",
+      "No, I wasn't sick. I'll go home.",
+      "Thank you for saying so. I'm fine now."
+    ],
+    "explain": "ミカは熱が下がって学校に戻ったので、気づかいに礼を言い、もう元気だと答える。まだ寝ているという文は先の発言に反する。"
+  },
+  {
+    "id": "nyushi_eigo_kaiwa-123",
+    "prompt": "Tom: Thanks for showing me around town, Ken. I loved the old castle.\nKen: ___",
+    "answer": "Happy to help. Come again.",
+    "choices": [
+      "Sorry, the castle is closed today.",
+      "Thank you for showing me around.",
+      "Please show me around, too.",
+      "Happy to help. Come again."
+    ],
+    "explain": "案内のお礼を言われたので、うれしいと答える。案内したのはケンなので、案内してくれてと言う文は立場が逆である。"
+  },
+  {
+    "id": "nyushi_eigo_kaiwa-124",
+    "prompt": "Mika: Sorry I'm here earlier than I said. I thought the bus would be late.\nKen: I'm already ready, actually.\nMika: Really? Are you sure?\nKen: ___",
+    "answer": "Yes. No problem at all.",
+    "choices": [
+      "No. I'm still in bed.",
+      "Yes. I'm very angry.",
+      "Yes. No problem at all.",
+      "No. I need an hour."
+    ],
+    "explain": "ケンはもう準備ができていると言っているので、問題ないと答える。まだ寝ている、1時間かかるという文は先の発言に反する。"
+  },
+  {
+    "id": "nyushi_eigo_kaiwa-125",
+    "prompt": "Ken: Thank you in advance for your help at the festival tomorrow.\nMika: ___",
+    "answer": "You're welcome. I'll do my best tomorrow.",
+    "choices": [
+      "You're welcome. I helped yesterday.",
+      "Sorry, I won't help.",
+      "Thank you. I'll help you after the festival.",
+      "You're welcome. I'll do my best tomorrow."
+    ],
+    "explain": "in advance は前もってという意味で、お祭りは明日である。だから明日がんばると答える。昨日や先週の話は時間が合わない。"
+  },
+  {
+    "id": "nyushi_eigo_kaiwa-126",
+    "prompt": "Mika: I slept ten hours last night, and my headache is gone.\nKen: Oh, good. How are you feeling today?\nMika: ___",
+    "answer": "Much better, thanks.",
+    "choices": [
+      "Much worse, thanks.",
+      "Much better, thanks.",
+      "Terrible. I have a headache.",
+      "I'm sorry to hear that."
+    ],
+    "explain": "ミカはよく眠れて頭痛もないので、ずっとよいと答える。悪い、頭痛があるという文は先の発言と矛盾する。"
+  },
+  {
+    "id": "nyushi_eigo_kaiwa-127",
+    "prompt": "Mika: I think I caught a cold. I have a runny nose and a sore throat.\nKen: Do you have a fever?\nMika: No, but I feel tired.\nKen: ___",
+    "answer": "Then you should rest and drink water.",
+    "choices": [
+      "Then you should run ten kilometers.",
+      "Then you should go swimming.",
+      "Then you should rest and drink water.",
+      "Then you should stay up late."
+    ],
+    "explain": "かぜで疲れているので、休んで水を飲むのがよい。走る、泳ぐ、夜ふかしは体に負担をかける。"
+  },
+  {
+    "id": "nyushi_eigo_kaiwa-128",
+    "prompt": "Mother: You look red. Do you have a temperature?\nMika: I feel hot and sleepy.\nMother: I'll check. Your temperature is 37.8 degrees.\nMika: Is that high?\nMother: ___",
+    "answer": "A little. Rest in bed today.",
+    "choices": [
+      "No, it's very low. Go outside.",
+      "Yes, but go swimming.",
+      "A little. Rest in bed today.",
+      "It's normal. Go to school."
+    ],
+    "explain": "37.8度は少し高く、熱っぽくて眠いので、今日は寝て休むよう言う。低い、普通という文は事実に合わない。"
+  },
+  {
+    "id": "nyushi_eigo_kaiwa-129",
+    "prompt": "Ken: You don't look well. Are you OK?\nMika: My head doesn't hurt, and I have no fever.\nKen: Then why are you so quiet?\nMika: ___",
+    "answer": "I'm just tired. I studied until midnight.",
+    "choices": [
+      "I have a high fever.",
+      "My head hurts a lot.",
+      "I'm very happy because it's Friday.",
+      "I'm just tired. I studied until midnight."
+    ],
+    "explain": "頭は痛くなく熱もないと言っているので、疲れているだけと答える。高熱や頭痛という文は先の発言に反する。"
+  },
+  {
+    "id": "nyushi_eigo_kaiwa-130",
+    "prompt": "Mika: I've been coughing since yesterday.\nKen: Did you see a doctor?\nMika: Yes. He said to rest for three days.\nKen: ___",
+    "answer": "Get well soon. I'll bring your homework.",
+    "choices": [
+      "Take care. I'll see you at school tomorrow.",
+      "Then you can come to the club tomorrow.",
+      "That's good. You don't have to rest then.",
+      "Get well soon. I'll bring your homework."
+    ],
+    "explain": "せきが出て3日休むよう言われたので、早く治るよう願い、宿題を届けると言う。祝う文や、おかえりという文は状況に合わない。"
+  },
+  {
+    "id": "nyushi_eigo_kaiwa-131",
+    "prompt": "Mika: My throat hurts when I swallow.\nKen: Do you have a fever?\nMika: No, only my throat.\nKen: ___",
+    "answer": "You should drink warm water and rest.",
+    "choices": [
+      "You should avoid drinking anything all day.",
+      "You should sing loudly.",
+      "You should eat spicy food.",
+      "You should drink warm water and rest."
+    ],
+    "explain": "のどが痛いときは、温かい飲み物と休養がよい。一日中飲まない、大声で歌う、辛い物を食べるのは、のどに悪い。"
+  },
+  {
+    "id": "nyushi_eigo_kaiwa-132",
+    "prompt": "Ken: You look pale today, Mika. You have dark circles under your eyes.\nMika: I went to bed at two, and I had to get up at four to study.\nKen: Oh. Did you sleep well last night?\nMika: ___",
+    "answer": "Not really. I slept only two hours.",
+    "choices": [
+      "Yes, I slept for twelve hours.",
+      "Not really. I slept only two hours.",
+      "Yes, I slept very well all night.",
+      "Not really. I slept all day."
+    ],
+    "explain": "2時に寝て4時に起きたので、眠れたのは約2時間である。12時間や一晩ぐっすりという文は矛盾する。"
+  },
+  {
+    "id": "nyushi_eigo_kaiwa-133",
+    "prompt": "Mika: I feel a little dizzy. I ran too much.\nKen: Do you want to go to the nurse?\nMika: Not yet.\nKen: ___",
+    "answer": "Then sit down here, please.",
+    "choices": [
+      "Then run around again, please.",
+      "Then stand up and jump.",
+      "Then sit down here, please.",
+      "Then swim, please."
+    ],
+    "explain": "ミカはめまいがするので、まず座って休むのがよい。もう一度走る、飛ぶ、泳ぐは悪化させる。"
+  },
+  {
+    "id": "nyushi_eigo_kaiwa-134",
+    "prompt": "Ken: It will be very cold this week, and many people have colds.\nMika: I catch colds easily, and I hate being sick.\nKen: Then take care of yourself.\nMika: ___",
+    "answer": "I will. I'll wear a coat.",
+    "choices": [
+      "I won't. I like being cold.",
+      "Thanks. I'm going swimming in the sea.",
+      "I will. I'll not wear a coat.",
+      "I will. I'll wear a coat."
+    ],
+    "explain": "寒い週なので、気をつけると答えて上着を着ると言う。上着を着ない、海で泳ぐという文は気づかいに反する。"
+  },
+  {
+    "id": "nyushi_eigo_kaiwa-135",
+    "prompt": "Mika: I have a pain in my stomach.\nKen: What did you eat?\nMika: Three large pizzas at lunch.\nKen: ___",
+    "answer": "Maybe you ate too much.",
+    "choices": [
+      "Maybe you ate too much.",
+      "Maybe you ate too little.",
+      "Maybe you slept too much.",
+      "Maybe you studied too much."
+    ],
+    "explain": "大きなピザを3枚食べたので、食べすぎが原因と考えられる。食べなさすぎ、寝すぎ、勉強しすぎは話に出ていない。"
+  },
+  {
+    "id": "nyushi_eigo_kaiwa-136",
+    "prompt": "Mother: You've had a fever for two days. Have you seen a doctor yet?\nMika: The clinic was closed yesterday, so I stayed home and haven't been to any clinic.\nMother: So you haven't?\nMika: ___",
+    "answer": "Not yet. I'll go today.",
+    "choices": [
+      "Yes, I went yesterday.",
+      "Not yet. I'll go today.",
+      "Yes, he gave me medicine.",
+      "No, I'm a doctor."
+    ],
+    "explain": "病院は昨日休みで家にいたので、まだ行っていない。昨日行った、薬をもらったという文は先の発言と矛盾する。"
+  },
+  {
+    "id": "nyushi_eigo_kaiwa-137",
+    "prompt": "Tourist: Excuse me. I need some medicine for my allergy.\nStaff: Is it pollen?\nTourist: Yes. Where can I buy it?\nStaff: ___",
+    "answer": "There's a pharmacy on the corner.",
+    "choices": [
+      "There is a bakery on the corner.",
+      "I need some medicine, too.",
+      "There's a pharmacy on the corner.",
+      "Take the medicine twice a day."
+    ],
+    "explain": "薬をどこで買えるかをたずねているので、薬局の場所を答える。パン屋では薬が買えず、飲み方を言う文は場所を答えていない。"
+  },
+  {
+    "id": "nyushi_eigo_kaiwa-138",
+    "prompt": "Ken: Are you feeling any better, Mika?\nMika: I slept all day yesterday, the fever dropped, and I can eat again.\nKen: So how do you feel now?\nMika: ___",
+    "answer": "A little better today.",
+    "choices": [
+      "A little worse today.",
+      "I'm terribly sick now.",
+      "The fever is higher now.",
+      "A little better today."
+    ],
+    "explain": "熱が下がったと言っているので、少しよくなったと答える。悪化したという文は先の発言と合わない。"
+  },
+  {
+    "id": "nyushi_eigo_kaiwa-139",
+    "prompt": "Mika: I can't stop sneezing. It always happens in spring when flowers bloom. What do you think is the most likely cause?\nKen: ___",
+    "answer": "It's most likely pollen. Wear a mask outside.",
+    "choices": [
+      "It's most likely a cold. Stay in bed.",
+      "It's most likely the flu. Stay in bed.",
+      "It's most likely pollen. Wear a mask outside.",
+      "It's most likely dust. Clean your room."
+    ],
+    "explain": "春に花がさくころ毎年くしゃみが出るので、いちばん考えられるのは花粉である。かぜやインフルエンザは毎年同じ季節に起こるとは限らない。"
+  },
+  {
+    "id": "nyushi_eigo_kaiwa-140",
+    "prompt": "Ken: You look tired. You should get some rest.\nMika: I have a test tomorrow, but I know rest is important. I'll go to bed early tonight.\nKen: Really? What time will you go to bed?\nMika: ___",
+    "answer": "Early. I'll go to bed at nine.",
+    "choices": [
+      "Late. I'll go to bed at three.",
+      "Early. I'll go to bed at nine.",
+      "Late. I'll study until morning.",
+      "Never. I'll run all night."
+    ],
+    "explain": "早く寝るつもりだと言っているので、9時に寝ると答える。夜中や徹夜という文は先の発言に反する。"
+  },
+  {
+    "id": "nyushi_eigo_kaiwa-141",
+    "prompt": "Mika: I twisted my ankle playing soccer. It's swollen and hot.\nKen: Does it hurt?\nMika: Yes, a lot.\nKen: ___",
+    "answer": "Put ice on it, and don't walk.",
+    "choices": [
+      "Run on it to make it strong.",
+      "Walk a lot to make it better.",
+      "Put ice on it, and don't walk.",
+      "Put it in hot water and jump."
+    ],
+    "explain": "足首がはれて熱を持っているので、冷やして動かさないのがよい。走る、歩く、温めて跳ぶのは悪化させる。"
+  },
+  {
+    "id": "nyushi_eigo_kaiwa-142",
+    "prompt": "Ken: How's your back now? Can you sit through class?\nMika: I can sit for one hour, but then it hurts.\nKen: So is it all better?\nMika: ___",
+    "answer": "Not yet. It still hurts a little.",
+    "choices": [
+      "Yes, it's completely better.",
+      "Yes, it never hurts at all now.",
+      "Yes, it's all better now.",
+      "Not yet. It still hurts a little."
+    ],
+    "explain": "1時間すわると痛くなると言っているので、まだ完全には治っていない。治ったという三つの文は先の発言と矛盾する。"
+  },
+  {
+    "id": "nyushi_eigo_kaiwa-143",
+    "prompt": "Mika: My hay fever is bad this year. Pollen comes in through the windows.\nKen: ___",
+    "answer": "Then keep the windows closed.",
+    "choices": [
+      "Then open all the windows.",
+      "Then sleep outside.",
+      "Then go for a walk in the park.",
+      "Then keep the windows closed."
+    ],
+    "explain": "花粉が窓から入ってくるので、窓を閉めておくのがよい。窓を開ける、外で寝る、公園に行くのは花粉をふやす。"
+  },
+  {
+    "id": "nyushi_eigo_kaiwa-144",
+    "prompt": "Ken: You studied until midnight for three days. Don't push yourself too hard.\nMika: I know. I'm tired, so I'll rest tonight.\nKen: Really? Will you sleep early?\nMika: ___",
+    "answer": "Yes, I'll take it easy.",
+    "choices": [
+      "No, I'll work all night.",
+      "Yes, I'll take it easy.",
+      "Yes, I'll study twice as hard.",
+      "No, I'm not tired."
+    ],
+    "explain": "ミカは疲れていると言っているので、休むと答える。徹夜する、疲れていないという文は先の発言と矛盾する。"
+  },
+  {
+    "id": "nyushi_eigo_kaiwa-145",
+    "prompt": "Mika: I feel sick to my stomach. I want to sit.\nKen: Do you want some water?\nMika: Not now.\nKen: ___",
+    "answer": "Then lie down for a while.",
+    "choices": [
+      "Then run around the room.",
+      "Then eat a big lunch.",
+      "Then lie down for a while.",
+      "Then drink three cups of coffee."
+    ],
+    "explain": "気持ちが悪いので、横になって休ませるのがよい。走る、たくさん食べる、コーヒーを飲むのは悪化させる。"
+  },
+  {
+    "id": "nyushi_eigo_kaiwa-146",
+    "prompt": "Ken: I went to the doctor, and he said it's just an allergy.\nMika: I have a test next week. I don't want to catch a cold.\nKen: I understand.\nMika: So is it contagious?\nKen: ___",
+    "answer": "No, it's only an allergy.",
+    "choices": [
+      "Yes, you'll catch it from me.",
+      "Yes, everyone will catch it.",
+      "No, but it's the flu.",
+      "No, it's only an allergy."
+    ],
+    "explain": "医者はただのアレルギーだと言ったので、うつらない。うつるという文や、インフルエンザという文は医者の診断と矛盾する。"
+  },
+  {
+    "id": "nyushi_eigo_kaiwa-147",
+    "prompt": "Mika: (in a small voice) I lost my voice after the concert. I sang for three hours.\nKen: ___",
+    "answer": "Rest your throat and drink warm tea.",
+    "choices": [
+      "Rest your throat and drink warm tea.",
+      "Sing more to make it stronger.",
+      "Shout to get it back.",
+      "Talk a lot to practice your voice."
+    ],
+    "explain": "3時間歌って声が出なくなったので、のどを休め温かい飲み物をとる。歌う、さけぶ、冷たい水は、のどにさらに負担をかける。"
+  },
+  {
+    "id": "nyushi_eigo_kaiwa-148",
+    "prompt": "Ken: You seem really exhausted today. Are you sick?\nMika: No, I'm healthy.\nKen: Then why are you tired?\nMika: ___",
+    "answer": "I studied until two a.m.",
+    "choices": [
+      "I have a high fever.",
+      "I studied until two a.m.",
+      "My throat hurts.",
+      "I broke my arm at the pool."
+    ],
+    "explain": "ミカは健康だと言っているので、病気ではなく夜ふかしが原因である。熱、のどの痛み、骨折は病気やけがで、健康という発言に反する。"
+  },
+  {
+    "id": "nyushi_eigo_kaiwa-149",
+    "prompt": "Mika: I need a day off school tomorrow. I have a fever of thirty-nine degrees.\nTeacher: ___",
+    "answer": "I see. I hope you feel better soon.",
+    "choices": [
+      "I see. Come to school tomorrow.",
+      "I see. Please come to the club today.",
+      "I see. I hope you feel better soon.",
+      "I see. Please bring your homework tonight."
+    ],
+    "explain": "39度の熱で休みたいと言っているので、早く治るよう願う。登校や部活を求める文は状況に合わない。"
+  },
+  {
+    "id": "nyushi_eigo_kaiwa-150",
+    "prompt": "Mika: My tooth has been hurting since Monday, and now my face is swollen.\nKen: That sounds bad.\nMika: I know. It hurts when I eat.\nKen: ___",
+    "answer": "You should see a dentist today.",
+    "choices": [
+      "You should see an eye doctor.",
+      "You should see a dentist next month.",
+      "You should buy a new toothbrush.",
+      "You should see a dentist today."
+    ],
+    "explain": "歯の痛みが続いて顔がはれているので、すぐ歯医者に行くべきである。眼科は関係がなく、来月では遅い。"
+  }
+]

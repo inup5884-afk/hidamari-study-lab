@@ -7,26 +7,26 @@
   const FACE_BOX = { x: 320, y: 135, w: 160, h: 135 };
 
   const ITEMS = Object.freeze([
-    Object.freeze({ level: 1, id: 'cardboard', name: 'だんボールばこ', kind: 'item' }),
-    Object.freeze({ level: 2, id: 'zabuton', name: 'ざぶとん', kind: 'item' }),
-    Object.freeze({ level: 3, id: 'window', name: 'まど', kind: 'item' }),
-    Object.freeze({ level: 4, id: 'food-bowl', name: 'ごはんの おさら（ねこ形）', kind: 'item' }),
-    Object.freeze({ level: 5, id: 'makeover-5', name: 'もようがえ: あたたかい木の床と肉球がらの壁紙', kind: 'makeover' }),
-    Object.freeze({ level: 6, id: 'plant', name: 'しょくぶつ（ねこ草）', kind: 'item' }),
-    Object.freeze({ level: 7, id: 'curtain', name: 'カーテン', kind: 'item' }),
-    Object.freeze({ level: 8, id: 'bookshelf', name: 'ほんだな', kind: 'item' }),
-    Object.freeze({ level: 9, id: 'yarn', name: 'けいとだま', kind: 'item' }),
-    Object.freeze({ level: 10, id: 'makeover-10', name: 'もようがえ: まるい肉球ラグと、二色の壁', kind: 'makeover' }),
-    Object.freeze({ level: 11, id: 'lamp', name: 'ランプ', kind: 'item' }),
-    Object.freeze({ level: 12, id: 'picture', name: 'ねこの絵の がくぶち', kind: 'item' }),
-    Object.freeze({ level: 13, id: 'clock', name: 'ねこ時計', kind: 'item' }),
-    Object.freeze({ level: 14, id: 'tower', name: 'キャットタワー', kind: 'item' }),
-    Object.freeze({ level: 15, id: 'makeover-15', name: 'もようがえ: 寄せ木の床、腰壁、ガーランド（旗かざり）', kind: 'makeover' }),
-    Object.freeze({ level: 16, id: 'goldfish', name: 'きんぎょばち', kind: 'item' }),
-    Object.freeze({ level: 17, id: 'sofa', name: 'ねこの ソファ', kind: 'item' }),
-    Object.freeze({ level: 18, id: 'trophy', name: 'トロフィーだな', kind: 'item' }),
-    Object.freeze({ level: 19, id: 'chandelier', name: 'シャンデリア（猫耳の形）', kind: 'item' }),
-    Object.freeze({ level: 20, id: 'makeover-20', name: 'もようがえ: ごてん。金のふち飾り、星空の大きな窓、王さまの赤いじゅうたんと王冠つきクッション', kind: 'makeover' }),
+    Object.freeze({ level: 1, id: 'cardboard', name: '\u3060\u3093\u30dc\u30fc\u30eb\u3070\u3053', kind: 'item' }),
+    Object.freeze({ level: 2, id: 'zabuton', name: '\u3056\u3076\u3068\u3093', kind: 'item' }),
+    Object.freeze({ level: 3, id: 'window', name: '\u307e\u3069', kind: 'item' }),
+    Object.freeze({ level: 4, id: 'food-bowl', name: '\u3054\u306f\u3093\u306e \u304a\u3055\u3089\uff08\u306d\u3053\u5f62\uff09', kind: 'item' }),
+    Object.freeze({ level: 5, id: 'makeover-5', name: '\u3082\u3088\u3046\u304c\u3048: \u3042\u305f\u305f\u304b\u3044\u6728\u306e\u5e8a\u3068\u8089\u7403\u304c\u3089\u306e\u58c1\u7d19', kind: 'makeover' }),
+    Object.freeze({ level: 6, id: 'plant', name: '\u3057\u3087\u304f\u3076\u3064\uff08\u306d\u3053\u8349\uff09', kind: 'item' }),
+    Object.freeze({ level: 7, id: 'curtain', name: '\u30ab\u30fc\u30c6\u30f3', kind: 'item' }),
+    Object.freeze({ level: 8, id: 'bookshelf', name: '\u307b\u3093\u3060\u306a', kind: 'item' }),
+    Object.freeze({ level: 9, id: 'yarn', name: '\u3051\u3044\u3068\u3060\u307e', kind: 'item' }),
+    Object.freeze({ level: 10, id: 'makeover-10', name: '\u3082\u3088\u3046\u304c\u3048: \u307e\u308b\u3044\u8089\u7403\u30e9\u30b0\u3068\u3001\u4e8c\u8272\u306e\u58c1', kind: 'makeover' }),
+    Object.freeze({ level: 11, id: 'lamp', name: '\u30e9\u30f3\u30d7', kind: 'item' }),
+    Object.freeze({ level: 12, id: 'picture', name: '\u306d\u3053\u306e\u7d75\u306e \u304c\u304f\u3076\u3061', kind: 'item' }),
+    Object.freeze({ level: 13, id: 'clock', name: '\u306d\u3053\u6642\u8a08', kind: 'item' }),
+    Object.freeze({ level: 14, id: 'tower', name: '\u30ad\u30e3\u30c3\u30c8\u30bf\u30ef\u30fc', kind: 'item' }),
+    Object.freeze({ level: 15, id: 'makeover-15', name: '\u3082\u3088\u3046\u304c\u3048: \u5bc4\u305b\u6728\u306e\u5e8a\u3001\u8170\u58c1\u3001\u30ac\u30fc\u30e9\u30f3\u30c9\uff08\u65d7\u304b\u3056\u308a\uff09', kind: 'makeover' }),
+    Object.freeze({ level: 16, id: 'goldfish', name: '\u304d\u3093\u304e\u3087\u3070\u3061', kind: 'item' }),
+    Object.freeze({ level: 17, id: 'sofa', name: '\u306d\u3053\u306e \u30bd\u30d5\u30a1', kind: 'item' }),
+    Object.freeze({ level: 18, id: 'trophy', name: '\u30c8\u30ed\u30d5\u30a3\u30fc\u3060\u306a', kind: 'item' }),
+    Object.freeze({ level: 19, id: 'chandelier', name: '\u30b7\u30e3\u30f3\u30c7\u30ea\u30a2\uff08\u732b\u8033\u306e\u5f62\uff09', kind: 'item' }),
+    Object.freeze({ level: 20, id: 'makeover-20', name: '\u3082\u3088\u3046\u304c\u3048: \u3054\u3066\u3093\u3002\u91d1\u306e\u3075\u3061\u98fe\u308a\u3001\u661f\u7a7a\u306e\u5927\u304d\u306a\u7a93\u3001\u738b\u3055\u307e\u306e\u8d64\u3044\u3058\u3085\u3046\u305f\u3093\u3068\u738b\u51a0\u3064\u304d\u30af\u30c3\u30b7\u30e7\u30f3', kind: 'makeover' }),
   ]);
 
   const NS = 'http://www.w3.org/2000/svg';
@@ -271,7 +271,8 @@
     if (!hasItem(level, 'tower')) return;
     const g = itemGroup('tower', 'mid');
     g.append(elSvg('rect', { x: 208, y: 334, width: 108, height: 16, rx: 5, fill: '#b47d51', stroke: '#8a6444', 'stroke-width': 5 }));
-    g.append(elSvg('path', { d: 'M220 348v78 M300 348v78 M236 298v128 M284 256v170', fill: 'none', stroke: '#96704c', 'stroke-width': 11, 'stroke-linecap': 'round' }));
+    // Keep the dining bowl to the right of the tower's entire floor footprint.
+    g.append(elSvg('path', { d: 'M200 348v78 M324 348v78 M216 298v128 M308 256v170', fill: 'none', stroke: '#96704c', 'stroke-width': 11, 'stroke-linecap': 'round' }));
     g.append(elSvg('path', { d: 'M208 342h108 M224 300h76 M240 258h48', fill: 'none', stroke: '#b47d51', 'stroke-width': 14, 'stroke-linecap': 'round' }));
     g.append(elSvg('path', { d: 'M212 340h100 M228 298h68 M244 256h40', fill: 'none', stroke: '#e5bd82', 'stroke-width': 6, 'stroke-linecap': 'round' }));
     g.append(elSvg('path', { d: 'M246 212q14-18 28 0l-3 20h-24z', fill: '#d7a265', stroke: '#8a6444', 'stroke-width': 6 }));
@@ -303,11 +304,24 @@
     if (!hasItem(level, 'goldfish')) return;
     const g = itemGroup('goldfish', 'back');
     const cx = 692;
-    const bowlY = 214;
-    g.append(elSvg('ellipse', { cx, cy: bowlY, rx: 30, ry: 24, fill: '#9ec5e8', stroke: '#5a8aa8', 'stroke-width': 5 }));
-    g.append(elSvg('ellipse', { cx: cx - 10, cy: bowlY - 2, rx: 9, ry: 6, fill: '#ff8c5a' }));
-    g.append(elSvg('path', { d: `M${cx + 26} ${bowlY - 4} l12 8-12 8`, fill: '#ff8c5a', stroke: '#d06030', 'stroke-width': 2 }));
-    g.append(elSvg('path', { d: `M${cx - 6} ${bowlY + 10} q6 4 12 0`, fill: 'none', stroke: '#5a8aa8', 'stroke-width': 2, opacity: '0.5' }));
+    const top = 190;
+    const shelfY = 293;
+    const fishClipId = 'cr-goldfish-clip';
+    const defs = elSvg('defs');
+    const clip = elSvg('clipPath', { id: fishClipId, clipPathUnits: 'userSpaceOnUse' });
+    clip.append(elSvg('path', { d: `M${cx - 28} ${top + 10} Q${cx} ${top - 2} ${cx + 28} ${top + 10} L${cx + 24} ${shelfY - 8} Q${cx} ${shelfY + 3} ${cx - 24} ${shelfY - 8}Z` }));
+    defs.append(clip);
+    g.append(defs);
+    g.append(elSvg('path', { d: `M${cx - 27} ${top + 11} Q${cx} ${top - 3} ${cx + 27} ${top + 11} L${cx + 23} ${shelfY - 10} Q${cx} ${shelfY + 1} ${cx - 23} ${shelfY - 10}Z`, fill: '#9ec5e8', 'fill-opacity': '.65', stroke: '#5a8aa8', 'stroke-width': 4 }));
+    const water = elSvg('g', { 'clip-path': `url(#${fishClipId})` });
+    water.append(elSvg('path', { d: `M${cx - 26} ${top + 43} Q${cx} ${top + 35} ${cx + 26} ${top + 43} V${shelfY} H${cx - 26}Z`, fill: '#69b8d2', 'fill-opacity': '.48' }));
+    water.append(elSvg('ellipse', { cx: cx - 3, cy: top + 53, rx: 12, ry: 7, fill: '#ff8c5a', stroke: '#d06030', 'stroke-width': 2 }));
+    water.append(elSvg('path', { d: `M${cx + 8} ${top + 53}l10-7v14z`, fill: '#ff8c5a', stroke: '#d06030', 'stroke-width': 2 }));
+    water.append(elSvg('circle', { cx: cx - 7, cy: top + 51, r: 1.5, fill: '#573d32' }));
+    g.append(water);
+    g.append(elSvg('ellipse', { cx, cy: top + 10, rx: 27, ry: 7, fill: '#d9f0f5', stroke: '#5a8aa8', 'stroke-width': 4 }));
+    g.append(elSvg('path', { d: `M${cx - 24} ${shelfY - 10} Q${cx} ${shelfY + 1} ${cx + 24} ${shelfY - 10}`, fill: 'none', stroke: '#477a94', 'stroke-width': 5 }));
+    g.append(elSvg('path', { d: `M${cx - 25} ${shelfY + 1}h50`, fill: 'none', stroke: '#775235', 'stroke-width': 3 }));
     parent.append(g);
   }
 
@@ -375,10 +389,10 @@
   function drawFoodBowl(parent, level) {
     if (!hasItem(level, 'food-bowl')) return;
     const g = itemGroup('food-bowl', 'front');
-    g.append(elSvg('ellipse', { cx: 262, cy: 392, rx: 36, ry: 14, fill: '#8ec5d8', stroke: '#5a8aa0', 'stroke-width': 5 }));
-    g.append(elSvg('path', { d: 'M238 388 q24 18 48 0', fill: '#f4e4c8', stroke: '#c4a878', 'stroke-width': 3 }));
-    g.append(elSvg('circle', { cx: 252, cy: 380, r: 6, fill: '#d99a65' }));
-    g.append(elSvg('path', { d: 'M246 374 q6-8 12 0', fill: '#e98c91' }));
+    g.append(elSvg('ellipse', { cx: 360, cy: 392, rx: 26, ry: 12, fill: '#8ec5d8', stroke: '#5a8aa0', 'stroke-width': 5 }));
+    g.append(elSvg('path', { d: 'M342 388 q18 16 36 0', fill: '#f4e4c8', stroke: '#c4a878', 'stroke-width': 3 }));
+    g.append(elSvg('circle', { cx: 353, cy: 380, r: 5, fill: '#d99a65' }));
+    g.append(elSvg('path', { d: 'M348 374 q5-7 10 0', fill: '#e98c91' }));
     parent.append(g);
   }
 
@@ -497,11 +511,11 @@
       }
     }
 
-    function setLevel(level) {
+    function setLevel(level, animate = true) {
       if (destroyed) return;
       const before = currentLevel;
       const after = clampLevel(level);
-      const pops = newItems(before, after).map(i => i.id);
+      const pops = animate ? newItems(before, after).map(i => i.id) : [];
       currentLevel = after;
       render(pops.length ? pops : null);
     }
@@ -509,7 +523,13 @@
     function setCatImage(dataUrl) {
       if (destroyed) return;
       catHref = typeof dataUrl === 'string' && dataUrl ? dataUrl : '';
-      render(null);
+      const image = art.querySelector('.cr-room-cat-image');
+      const fallback = art.querySelector('.cr-room-cat');
+      if (image) {
+        image.setAttribute('href', catHref);
+        image.style.display = catHref ? '' : 'none';
+      }
+      if (fallback) fallback.style.display = catHref ? 'none' : '';
     }
 
     function destroy() {

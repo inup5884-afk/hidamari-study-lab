@@ -41,7 +41,7 @@
     {id:'studio',level:6,name:'よるの クイズスタジオ'}
   ];
   let quizStageSelectBusy=false;
-  let rewardsReturnScreen=null,dayEndReturnScreen=null,runXpBefore=null,runLevelBefore=null,retryXpBefore=null,retryLevelBefore=null,runRoomDaysBefore=null;
+  let rewardsReturnScreen=null,dayEndReturnScreen=null,runXpBefore=null,runLevelBefore=null,retryXpBefore=null,retryLevelBefore=null;
   let missionBonusBeforeRun=false,missionCelebratePending=false;
   const navSession=`${Date.now()}-${Math.random().toString(36).slice(2)}`;
   let navScreen='subjects',navDepth=0,navReturning=false,navResumePopPending=false,navRestoreStartBeforePause=false,navHistoryRestorePending=false,navIgnoreStaleForward=false,navSelectorGeneration=0;
@@ -92,36 +92,57 @@
   let feedbackUntil=0;
   let shownCombo=0;
   const unlockedThisRun=new Set();
-  const ROOM_FURNITURE=[
-    {id:'cushion',days:1,name:'\u3056\u3076\u3068\u3093'},
-    {id:'window',days:3,name:'\u307e\u3069\u3068\u30ab\u30fc\u30c6\u30f3'},
-    {id:'plant',days:5,name:'\u3057\u3087\u304f\u3076\u3064'},
-    {id:'shelf',days:7,name:'\u307b\u3093\u3060\u306a'},
-    {id:'lamp',days:10,name:'\u30e9\u30f3\u30d7'},
-    {id:'tower',days:14,name:'\u306d\u3053\u30bf\u30ef\u30fc'}
-  ];
   let roomCatImageKey='',roomCatImageData='';
+  let catRoomMount=null;
+  let roomCaptureFrame=0;
+  let initialRoomLevel=readExperienceTotal().level;
+  function ensureCatRoom(){
+    if(catRoomMount)return catRoomMount;
+    const host=$('catRoomArt');
+    if(!host||!window.CatRoom)return null;
+    catRoomMount=window.CatRoom.mount(host);
+    catRoomMount.setLevel(initialRoomLevel,false);
+    host.addEventListener('click',event=>{if(event.target.closest('.cr-room-cat-image,.cr-room-cat'))bounceRoomCat()});
+    host.addEventListener('keydown',event=>{if((event.key==='Enter'||event.key===' ')&&event.target.closest('.cr-room-cat')){event.preventDefault();bounceRoomCat()}});
+    return catRoomMount;
+  }
   function roomCatAppearanceKey(){return `${root.dataset.modelReady||'pending'}:${readEquippedHoodieId()}:${readEquippedAccessoryId()}`}
+  function scheduleRoomCatCapture(){
+    if(roomCaptureFrame)cancelAnimationFrame(roomCaptureFrame);
+    roomCaptureFrame=requestAnimationFrame(()=>{roomCaptureFrame=0;if(!$('catRoomScreen').hidden)captureRoomCat()});
+  }
   function captureRoomCat(){
     if(!renderer||!scene||!camera||!cat||root.dataset.modelReady!=='1')return false;
-    const image=$('roomCatImage'),fallback=document.querySelector('#catRoomScreen .room-cat');
+    ensureCatRoom();
+    const image=document.querySelector('#catRoomArt .cr-room-cat-image'),fallback=document.querySelector('#catRoomScreen .cr-room-cat');
     if(!image||!fallback)return false;
     const key=roomCatAppearanceKey();
     if(roomCatImageData&&key===roomCatImageKey){image.setAttribute('href',roomCatImageData);image.style.display='';fallback.style.display='none';return true}
-    const size=renderer.getSize(new THREE.Vector2()),pixelRatio=renderer.getPixelRatio(),aspect=camera.aspect;
+    const aspect=camera.aspect,previousTarget=renderer.getRenderTarget();
     const position=camera.position.clone(),quaternion=camera.quaternion.clone();
+    let target=null;
     try{
-      renderer.setPixelRatio(1);renderer.setSize(424,592,false);
+      target=new THREE.WebGLRenderTarget(424,592,{format:THREE.RGBAFormat,type:THREE.UnsignedByteType,depthBuffer:true,stencilBuffer:false});
       camera.aspect=424/592;camera.position.set(0,1.32,4.1);camera.lookAt(0,.78,0);camera.updateProjectionMatrix();
+      scene.updateMatrixWorld(true);camera.updateMatrixWorld(true);
+      renderer.setRenderTarget(target);
       renderer.render(scene,camera);drawCount++;
-      const data=$canvas.toDataURL('image/png');
+      const pixels=new Uint8Array(424*592*4);
+      renderer.readRenderTargetPixels(target,0,0,424,592,pixels);
+      let visiblePixel=false;for(let i=3;i<pixels.length;i+=4){if(pixels[i]>0){visiblePixel=true;break}}
+      if(!visiblePixel)throw Error('room cat snapshot has no rendered pixels');
+      const exportCanvas=document.createElement('canvas');exportCanvas.width=424;exportCanvas.height=592;
+      const context=exportCanvas.getContext('2d'),frame=context.createImageData(424,592);
+      for(let y=0;y<592;y++)frame.data.set(pixels.subarray((591-y)*424*4,(592-y)*424*4),y*424*4);
+      context.putImageData(frame,0,0);
+      const data=exportCanvas.toDataURL('image/png');
       if(!data||data.length<1000)throw Error('room cat snapshot is empty');
       roomCatImageData=data;roomCatImageKey=key;image.setAttribute('href',data);image.style.display='';fallback.style.display='none';
       return true;
     }catch(_){roomCatImageData='';roomCatImageKey='';image.removeAttribute('href');image.style.display='none';fallback.style.display='';return false}
     finally{
+      renderer.setRenderTarget(previousTarget);if(target)target.dispose();
       camera.position.copy(position);camera.quaternion.copy(quaternion);camera.aspect=aspect;camera.updateProjectionMatrix();
-      renderer.setPixelRatio(pixelRatio);renderer.setSize(size.x,size.y,false);
     }
   }
   function countDailyStudyDays(read=progressRead){
@@ -131,13 +152,16 @@
   function renderCatRoom(){
     const days=countDailyStudyDays(window.StudyProgress.read());
     setText($('catRoomDays'),`\u5b66\u3093\u3060\u65e5\u6570 ${days}\u65e5`);
-    for(const item of ROOM_FURNITURE){
-      const open=days>=item.days,remaining=Math.max(0,item.days-days);
-      const furniture=document.querySelector(`#catRoomScreen [data-furniture="${item.id}"]`),lock=document.querySelector(`#catRoomScreen [data-lock="${item.id}"]`);
-      if(furniture)furniture.style.display=open?'':'none';
-      if(lock){lock.style.display=open?'none':'';const label=lock.querySelector('text');if(label)label.textContent=`\u3042\u3068 ${remaining}\u65e5`}
-    }
-    captureRoomCat();
+    const view=readExperienceTotal();
+    const mounted=ensureCatRoom();
+    mounted?.setLevel(view.level);
+    window.CatRoom?.renderNext($('catRoomNext'),view.level);
+    scheduleRoomCatCapture();
+  }
+  function roomUnlockMessage(items){
+    const names=items.map(item=>item.name);
+    const label=names.length>1?`${names[0]} \u307b\u304b${names.length-1}\u3064`:names[0];
+    return `\u3078\u3084\u306b ${label} \u304c \u3075\u3048\u305f\u3088`;
   }
   const PROVERB_PACK_ID='proverb.ja.current';
   let bookReturnScreen=null,bookSerial=0,bookAbort=null,bookItems=[],bookPackId='',bookDetailItem=null,bookTotalCount=0;
@@ -1652,10 +1676,11 @@
     renderResultGrowth();
     const newAccessory=REWARD_ACCESSORIES.some(row=>row.stars>totalStarsBeforeRun&&row.stars<=totalPackStars(progressRead));
     const accessoryToast=$('resultAccessoryToast');if(accessoryToast){accessoryToast.hidden=!newAccessory;if(newAccessory)playFeedbackSfx('correct')}
-    const roomDaysAfter=countDailyStudyDays(progressRead);
-    const newFurniture=ROOM_FURNITURE.filter(row=>Number.isInteger(runRoomDaysBefore)&&row.days>runRoomDaysBefore&&row.days<=roomDaysAfter);
-    const roomToast=$('resultRoomToast');if(roomToast){roomToast.hidden=!newFurniture.length;if(newFurniture.length){setText(roomToast,`\u3078\u3084\u306b ${newFurniture.map(row=>row.name).join('\u3001')} \u304c \u3075\u3048\u305f\u3088`);playFeedbackSfx('correct')}}
     const view=readExperienceTotal();
+    const newRoomItems=lastSaveStatus?.ok&&progressRead?.ok&&window.CatRoom&&Number.isInteger(runLevelBefore)
+      ?window.CatRoom.newItems(runLevelBefore,view.level):[];
+    const roomToast=$('resultRoomToast');
+    if(roomToast){roomToast.hidden=!newRoomItems.length;if(newRoomItems.length){setText(roomToast,roomUnlockMessage(newRoomItems));playFeedbackSfx('correct')}}
     const newQuizStages=quizStagesUnlockedBetween(runLevelBefore,view.level);
     const stageToast=$('resultQuizStageToast');
     if(stageToast){
@@ -1837,18 +1862,24 @@
     root.dataset.state='retry-summary';
     navScreen='retry-summary';
     await flushItemAttempts();
-    let xpGained=Math.max(0,readExperienceTotal().total-savedXpBefore);
+    let xpGained=Math.max(0,readExperienceTotal().total-savedXpBefore),retrySaved=false;
     if(savedToken&&savedPackId){
       try{
         const retrySave=await window.StudyProgress.saveRetryRoundComplete(savedToken.id,savedPackId,{gen:savedToken.gen,day:localDay(new Date())});
         if(retrySave&&retrySave.ok){
           progressRead=window.StudyProgress.read();
+          retrySaved=!!progressRead.ok;
           xpGained=Math.max(0,readExperienceTotal().total-savedXpBefore);
         }
       }catch(_){}
     }
     if(root.dataset.state!=='retry-summary'||selectedPack!==savedPackId||runToken!==savedToken||retryXpBefore!==savedXpBefore)return;
     renderRetryGrowth(xpGained);
+    const retryRoomToast=$('retryRoomToast');
+    const retryView=readExperienceTotal();
+    const retryRoomItems=retrySaved&&Number.isInteger(retryLevelBefore)&&window.CatRoom
+      ?window.CatRoom.newItems(retryLevelBefore,retryView.level):[];
+    if(retryRoomToast){retryRoomToast.hidden=!retryRoomItems.length;if(retryRoomItems.length)setText(retryRoomToast,roomUnlockMessage(retryRoomItems))}
     resize();
   }
   function returnToResultFromRetry(){
@@ -2463,7 +2494,7 @@
     if(idleSettleTimer){clearTimeout(idleSettleTimer);idleSettleTimer=0}
     pauseSerial++;pauseResumePending=false;pauseAudioViolated=false;pauseResumeExpectedSerial=-1;pauseAudioPromise=Promise.resolve(true);pauseScreen.hidden=true;pauseButton.hidden=true;
     score=combo=bestCombo=answered=wrong=usedWords=questionIndex=0;questionIndex=-1;shownCombo=0;comboEl.classList.remove('combo-pop','combo-break','combo-milestone');
-    runToken=null;runXpBefore=null;runLevelBefore=null;retryXpBefore=null;retryLevelBefore=null;runRoomDaysBefore=null;unlockedThisRun.clear();timedOutQuestions.length=0;runMissedItemIds.length=0;retryQueue=[];retryQueueIndex=0;retryCorrectCount=0;probeRetryAttemptsQueued=0;clearRetryAdvanceTimer();exitRetryAnswerMode();retryRoundScreen.hidden=true;$('retryExplainPanel').hidden=false;$('retrySummaryPanel').hidden=true;if($('resultRetryWrongButton'))$('resultRetryWrongButton').hidden=true;if($('resultRetryNote'))$('resultRetryNote').hidden=true;if($('resultLevelUpToast'))$('resultLevelUpToast').hidden=true;if($('retryLevelUpToast'))$('retryLevelUpToast').hidden=true;if($('resultQuizStageToast'))$('resultQuizStageToast').hidden=true;const resultDetailEl=$('resultDetail');if(resultDetailEl)delete resultDetailEl.dataset.qsAcc;if(window.QuizStage)window.QuizStage.detach();feedbackUntil=0;feedback.dataset.kind='';setText(timeoutBadge,'× 時間切れ');timeoutBadge.hidden=true;panel.dataset.timeoutFlash='';$('timeoutReviewList').replaceChildren();$('timeoutReview').hidden=true;
+    runToken=null;runXpBefore=null;runLevelBefore=null;retryXpBefore=null;retryLevelBefore=null;unlockedThisRun.clear();timedOutQuestions.length=0;runMissedItemIds.length=0;retryQueue=[];retryQueueIndex=0;retryCorrectCount=0;probeRetryAttemptsQueued=0;clearRetryAdvanceTimer();exitRetryAnswerMode();retryRoundScreen.hidden=true;$('retryExplainPanel').hidden=false;$('retrySummaryPanel').hidden=true;if($('resultRetryWrongButton'))$('resultRetryWrongButton').hidden=true;if($('resultRetryNote'))$('resultRetryNote').hidden=true;if($('resultLevelUpToast'))$('resultLevelUpToast').hidden=true;if($('retryLevelUpToast'))$('retryLevelUpToast').hidden=true;if($('retryRoomToast'))$('retryRoomToast').hidden=true;if($('resultQuizStageToast'))$('resultQuizStageToast').hidden=true;const resultDetailEl=$('resultDetail');if(resultDetailEl)delete resultDetailEl.dataset.qsAcc;if(window.QuizStage)window.QuizStage.detach();feedbackUntil=0;feedback.dataset.kind='';setText(timeoutBadge,'× 時間切れ');timeoutBadge.hidden=true;panel.dataset.timeoutFlash='';$('timeoutReviewList').replaceChildren();$('timeoutReview').hidden=true;
     currentWord=null;currentPackItem=null;currentCorrect=-1;activeQuestion=false;wordHadError=false;wordCounted=false;finalSpellingMissWord=null;pendingChunk=-1;
     speedGain=0;songStart=0;songResumeAt=0;songResumeBeat=0;lastBeat=0;answerDeadline=0;wordSlotStart=0;chunkStart=0;countdownRedBeat=null;countdownYellowBeat=null;countdownCueDeadline=-1;countdownCueBeats.length=0;countdownCueSeconds.length=0;ended=false;lastProgress=-1;silentRun=false;jikkuriHold=false;jikkuriHoldBeat=0;jikkuriHoldGen=0;jikkuriResuming=false;jikkuriAudioPromise=Promise.resolve(true);delete root.dataset.choiceStartMs;
     setText(question,'—');setText(answer,mode==='spelling'?'落ちてくる文字のかたまりを選ぼう':'落ちてくる答えを選ぼう');
@@ -2488,7 +2519,6 @@
       resetRun();runToken=newRunToken();
       const beforeXp=readExperienceTotal();runXpBefore=beforeXp.total;runLevelBefore=beforeXp.level;
       const loadedForMission=window.StudyProgress.read();
-      runRoomDaysBefore=countDailyStudyDays(loadedForMission);
       missionBonusBeforeRun=loadedForMission.ok&&window.StudyProgress.missionProgressView
         ?window.StudyProgress.missionProgressView(loadedForMission.state,window.StudyProgress.localDate()).bonusGranted:false;
       audioAttempt=createAudioAttempt(controller.signal);await loadGameData(serial,controller.signal,activeRunIdentity.scope);assertStartCurrent(serial,controller.signal);await beginMusic(serial,controller.signal,audioAttempt);assertStartCurrent(serial,controller.signal);
@@ -2860,7 +2890,7 @@
   function refreshProgressAfterStorage(){
     if(progressStorageRefreshTimer){clearTimeout(progressStorageRefreshTimer);progressStorageRefreshTimer=0}
     progressRead=window.StudyProgress.read();pendingProgressStorageRefresh=false;refreshSubjectBadges();syncNameFromStorage();syncHoodieAppearance();syncAccessoryAppearance();
-    if(!$('catRoomScreen').hidden)captureRoomCat();
+    if(!$('catRoomScreen').hidden)scheduleRoomCatCapture();
     if(pendingItemAttempts.length&&root.dataset.state!=='playing')retryItemAttemptFlush();
     if(root.dataset.state==='selecting'&&!$('subjectScreen').hidden)renderTodayMissionCard();
   }
@@ -2896,12 +2926,11 @@
   $('openCatRoomFromSubject')?.addEventListener('click',openCatRoom);
   function bounceRoomCat(){
     if(window.matchMedia('(prefers-reduced-motion: reduce)').matches)return;
-    const target=$('roomCatImage').style.display==='none'?document.querySelector('#catRoomScreen .room-cat'):$('roomCatImage');
-    if(!target)return;target.classList.remove('room-cat-bounce');void target.getBoundingClientRect();target.classList.add('room-cat-bounce');
-    target.addEventListener('animationend',()=>target.classList.remove('room-cat-bounce'),{once:true});
+    const image=document.querySelector('#catRoomArt .cr-room-cat-image'),fallback=document.querySelector('#catRoomScreen .cr-room-cat');
+    const target=image&&image.style.display!=='none'?image:fallback;
+    if(!target)return;target.classList.remove('cr-cat-bounce');void target.getBoundingClientRect();target.classList.add('cr-cat-bounce');
+    target.addEventListener('animationend',()=>target.classList.remove('cr-cat-bounce'),{once:true});
   }
-  $('roomCatImage')?.addEventListener('click',bounceRoomCat);
-  document.querySelector('#catRoomScreen .room-cat')?.addEventListener('click',bounceRoomCat);
   $('openRewardsFromStart')?.addEventListener('click',()=>openRewards(startScreen));
   $('rewardsCloseButton')?.addEventListener('click',()=>history.back());
   $('catRoomBackButton')?.addEventListener('click',()=>history.back());

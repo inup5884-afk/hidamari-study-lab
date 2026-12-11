@@ -3,6 +3,8 @@
 .cr-art svg{display:block;width:100%;height:auto;aspect-ratio:800 / 432}
 .cr-room-cat{cursor:pointer;transform-box:fill-box;transform-origin:center bottom}
 .cr-room-cat-image{cursor:pointer;transform-box:fill-box;transform-origin:center bottom}
+.cr-cat-bounce{animation:cr-cat-hop .38s ease-out}
+@keyframes cr-cat-hop{0%,100%{transform:translateY(0)}45%{transform:translateY(-9px)}}
 .cr-next-plate{margin-top:10px;padding:10px 14px;border-radius:14px;background:#eef5ef;border:1px solid #b8d4be;text-align:center}
 .cr-next-line{margin:0;font-size:15px;font-weight:800;color:#3d5c48}
 .cr-next-count{margin:4px 0 0;font-size:13px;font-weight:700;color:#5a7d64}
@@ -14,4 +16,5 @@
 }
 @media(prefers-reduced-motion:reduce){
   .cr-pop{animation:none}
+  .cr-cat-bounce{animation:none}
 }

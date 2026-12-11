@@ -637,17 +637,8 @@ details p{margin:7px 0;line-height:1.4}
 .cat-room-card{width:min(100%,760px);max-height:calc(100svh - 32px);overflow:auto;padding:14px 18px 16px}
 .cat-room-card h1{margin:2px 0 0}
 .cat-room-days{margin:2px 0 8px;font-size:14px;font-weight:800;color:#496d57}
-.cat-room-art{width:100%;margin:0 auto 4px;overflow:hidden;border:1px solid #cdb58f;border-radius:18px;background:#fff7e8}
-.cat-room-art svg{display:block;width:100%;height:auto;aspect-ratio:800 / 432}
-.room-cat{cursor:pointer;transform-box:fill-box;transform-origin:center bottom}
-.room-cat-image{cursor:pointer;transform-box:fill-box;transform-origin:center bottom}
-.room-cat-bounce{animation:room-cat-hop .38s ease-out}
-@keyframes room-cat-hop{0%,100%{transform:translateY(0)}45%{transform:translateY(-9px)}}
-.room-cat-shadow{pointer-events:none}
-.room-lock rect,.room-lock ellipse{fill:#fffaf1;fill-opacity:.45;stroke:#a98e71;stroke-opacity:.62;stroke-width:5;stroke-dasharray:10 9}
-.room-lock text{fill:#715c48;font:800 24px system-ui,sans-serif;paint-order:stroke;stroke:#fff9eb;stroke-width:5px;stroke-linejoin:round}
-.room-furniture,.room-lock{transition:opacity .15s ease}
+#catRoomArt{width:100%;margin:0 auto 4px}
 #catRoomBackButton{min-width:min(100%,220px)}
-@media(max-width:360px){.cat-room-screen{padding:8px}.cat-room-card{padding:10px}.cat-room-card .eyebrow{font-size:10px}.cat-room-art{margin-bottom:6px}}
-@media(orientation:landscape) and (max-height:500px){.cat-room-screen{padding:8px;overflow:auto}.cat-room-card{width:min(100%,720px);max-height:calc(100svh - 16px);padding:8px 14px}.cat-room-card .eyebrow{margin:0}.cat-room-card h1{font-size:24px;line-height:1;margin:0}.cat-room-days{margin:0 0 3px;line-height:1.1}.cat-room-art{width:min(100%,280px);margin-bottom:3px}.cat-room-card #catRoomBackButton{min-height:40px;padding:6px 14px}}
-@media(prefers-reduced-motion:reduce){.room-cat-bounce{animation:none}}
+@media(max-width:360px){.cat-room-screen{padding:8px}.cat-room-card{padding:10px}.cat-room-card .eyebrow{font-size:10px}}
+@media(orientation:landscape) and (max-height:500px){.cat-room-screen{place-items:start center;padding:8px;overflow:auto}#catRoomScreen .cat-room-card{align-self:start;width:min(100%,676px);max-height:calc(100svh - 16px);margin:0;padding:2px 14px}.cat-room-card .eyebrow{margin:0;line-height:1.15}.cat-room-card h1{font-size:22px;line-height:1;margin:0}.cat-room-card p{line-height:1.15}.cat-room-days{margin:0 0 2px;font-size:12px}#catRoomArt{width:min(100%,260px)}#catRoomNext .cr-next-plate{margin-top:2px;padding:4px 8px}.cat-room-card #catRoomBackButton{min-height:32px;padding:2px 14px}}
+@media(orientation:landscape) and (max-height:500px){.game:has(#catRoomScreen:not([hidden])){height:100svh;min-height:0}}

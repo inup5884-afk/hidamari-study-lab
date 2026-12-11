@@ -1224,22 +1224,28 @@
     if(!activeQuestion)return;
     const canvas=paintChoices.measureCanvas||(paintChoices.measureCanvas=document.createElement('canvas'));
     const ctx=paintChoices.measureContext||(paintChoices.measureContext=canvas.getContext('2d'));
-    const measurements=[];
+    const visible=choiceButtons.filter(button=>!button.hidden);
     for(let i=0;i<choiceButtons.length;i++){
       const b=choiceButtons[i];if(b.hidden)continue;
       b.style.removeProperty('font-size');
     }
+    let sharedSize=visible.length?Math.min(...visible.map(button=>parseFloat(getComputedStyle(button).fontSize)||16)):16;
     for(let i=0;i<choiceButtons.length;i++){
       const b=choiceButtons[i];if(b.hidden)continue;
-      const display=String(visibleChoiceDisplays[i]||'');if(!/[A-Za-z]/.test(display))continue;
+      const display=String(b.textContent||visibleChoiceDisplays[i]||'');if(!display.trim())continue;
       const tokens=display.trim().split(/\s+/).filter(Boolean);
       if(!tokens.length)continue;
       const style=getComputedStyle(b);ctx.font=`${style.fontWeight} ${style.fontSize} ${style.fontFamily}`;
       const available=Math.max(1,b.clientWidth-parseFloat(style.paddingLeft)-parseFloat(style.paddingRight));
-      let widest=0;for(let token=0;token<tokens.length;token++)widest=Math.max(widest,ctx.measureText(tokens[token]).width);
-      if(widest>available)measurements.push([b,Math.max(11,parseFloat(style.fontSize)*available/widest)]);
+      const baseSize=parseFloat(style.fontSize)||sharedSize;
+      if(/[A-Za-z]/.test(display)){
+        let widest=0;for(let token=0;token<tokens.length;token++)widest=Math.max(widest,ctx.measureText(tokens[token]).width);
+        if(widest>available)sharedSize=Math.min(sharedSize,Math.max(11,baseSize*available/widest));
+      }
+      const fullWidth=ctx.measureText(display).width;
+      if(fullWidth>available*2)sharedSize=Math.min(sharedSize,Math.max(11,baseSize*available*2/fullWidth));
     }
-    for(let i=0;i<measurements.length;i++)measurements[i][0].style.fontSize=measurements[i][1]+'px';
+    for(let i=0;i<visible.length;i++)visible[i].style.fontSize=sharedSize+'px';
   }
   function syncChoiceLayout(){
     const container=root.querySelector('.choices');if(!container)return;

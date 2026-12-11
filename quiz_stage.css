@@ -2391,3 +2391,42 @@ main.game[data-quiz-stage="studio"] .qs-decor { display: none !important; }
    main.game[data-quiz-stage="hall"] .choices[data-qs-choice-layout="two-by-two"] > .choice, main.game[data-quiz-stage="studio"] .choices[data-qs-choice-layout="two-by-two"] > .choice { min-height: 52px !important; }
   main.game[data-quiz-stage="hall"] > .bottom, main.game[data-quiz-stage="studio"] > .bottom { display: none !important; }
 }
+
+/* BT1: keep four answers compact so the question keeps the available space. */
+main.game[data-quiz-stage="hall"],
+main.game[data-quiz-stage="studio"] {
+  grid-template-rows: auto auto minmax(0, min(18dvh, 148px)) minmax(0, 1fr) auto auto auto !important;
+}
+main.game[data-quiz-stage="hall"]:has(.choices[data-qs-choice-count="4"]),
+main.game[data-quiz-stage="studio"]:has(.choices[data-qs-choice-count="4"]) {
+  grid-template-rows: auto auto minmax(0, min(12dvh, 82px)) auto auto minmax(96px, 1fr) auto !important;
+}
+main.game[data-quiz-stage="hall"].qs-long-question:has(.choices[data-qs-choice-count="4"]),
+main.game[data-quiz-stage="studio"].qs-long-question:has(.choices[data-qs-choice-count="4"]) {
+  grid-template-rows: auto auto 0 minmax(0, 1fr) auto minmax(96px, auto) auto !important;
+}
+main.game[data-quiz-stage="hall"] .choices[data-qs-choice-count="4"][data-qs-choice-layout="two-by-two"],
+main.game[data-quiz-stage="studio"] .choices[data-qs-choice-count="4"][data-qs-choice-layout="two-by-two"] {
+  grid-template-rows: repeat(2, minmax(44px, auto)) !important;
+  align-content: start !important;
+  gap: clamp(4px, 0.8dvh, 8px) !important;
+}
+main.game[data-quiz-stage="hall"] .choices[data-qs-choice-count="4"] > .choice,
+main.game[data-quiz-stage="studio"] .choices[data-qs-choice-count="4"] > .choice {
+  box-sizing: border-box !important;
+  min-height: 44px !important;
+  max-height: none !important;
+  height: auto !important;
+  padding: 5px 4px 5px 25px !important;
+  font-size: clamp(12px, 3.6vw, 15px) !important;
+  line-height: 1.15 !important;
+  overflow: visible !important;
+  overflow-wrap: anywhere !important;
+  word-break: normal !important;
+}
+@media (orientation:portrait) {
+  main.game[data-quiz-stage="hall"] .choices[data-qs-choice-count="4"],
+  main.game[data-quiz-stage="studio"] .choices[data-qs-choice-count="4"] {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+  }
+}

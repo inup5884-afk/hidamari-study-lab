@@ -1,0 +1,164 @@
+{
+  "schemaVersion": 1,
+  "pack": {
+    "id": "study.math100",
+    "version": 1,
+    "title": "2桁の計算",
+    "mode": "generated",
+    "gradeBand": [
+      "中2"
+    ],
+    "settings": {
+      "bpm": 120,
+      "operandMin": 10,
+      "operandMax": 99,
+      "answerMin": 70,
+      "answerMax": 130,
+      "carryBias": 0.72,
+      "additionProbability": 0.53,
+      "questionStepMath": 2,
+      "baseFallSeconds": 1.15,
+      "successSpeedGain": 0.018,
+      "maxSpeedGain": 0.36,
+      "chartId": "sun-step",
+      "difficulty": "easy",
+      "choiceCount": 4,
+      "generator": "mode_lab/math100/math_logic.js::generate"
+    },
+    "source": {
+      "path": "mode_lab/math100/math_logic.js",
+      "referenceSettings": "defaults",
+      "generatorDefaults": {
+        "bpm": 120,
+        "operandMin": 10,
+        "operandMax": 99,
+        "answerMin": 70,
+        "answerMax": 130,
+        "carryBias": 0.72,
+        "additionProbability": 0.53,
+        "questionStepMath": 2,
+        "baseFallSeconds": 1.15,
+        "successSpeedGain": 0.018,
+        "maxSpeedGain": 0.36,
+        "chartId": "sun-step",
+        "difficulty": "easy"
+      },
+      "sampleRandomSequences": {
+        "addition": [
+          0.1,
+          0.1,
+          0.5222222222222223,
+          0.36666666666666664,
+          0.1,
+          0.2,
+          0.3
+        ],
+        "subtraction": [
+          0.9,
+          0.1,
+          0.9111111111111111,
+          0.08888888888888889,
+          0.1,
+          0.2,
+          0.3
+        ]
+      }
+    }
+  },
+  "items": [
+    {
+      "id": "math100:addition:000001",
+      "kind": "generated",
+      "grade": "中2",
+      "difficulty": "easy",
+      "category": "足し算",
+      "prompt": "57 + 43 = ?",
+      "meaning": null,
+      "hint": "一の位から確かめよう。",
+      "explanation": "57 + 43 = 100。一の位で繰り上がります。",
+      "choices": [
+        {
+          "value": 90,
+          "display": "90"
+        },
+        {
+          "value": 110,
+          "display": "110"
+        },
+        {
+          "value": 99,
+          "display": "99"
+        },
+        {
+          "value": 100,
+          "display": "100"
+        }
+      ],
+      "answer": 100,
+      "source": {
+        "generator": "mode_lab/math100/math_logic.js::generate",
+        "a": 57,
+        "b": 43,
+        "operator": "+",
+        "carry": true,
+        "borrow": false,
+        "randomSequence": [
+          0.1,
+          0.1,
+          0.5222222222222223,
+          0.36666666666666664,
+          0.1,
+          0.2,
+          0.3
+        ]
+      }
+    },
+    {
+      "id": "math100:subtraction:000001",
+      "kind": "generated",
+      "grade": "中2",
+      "difficulty": "easy",
+      "category": "引き算",
+      "prompt": "92 − 18 = ?",
+      "meaning": null,
+      "hint": "一の位から確かめよう。",
+      "explanation": "92 − 18 = 74。十の位から1つ借りて計算します。",
+      "choices": [
+        {
+          "value": 84,
+          "display": "84"
+        },
+        {
+          "value": 73,
+          "display": "73"
+        },
+        {
+          "value": 75,
+          "display": "75"
+        },
+        {
+          "value": 74,
+          "display": "74"
+        }
+      ],
+      "answer": 74,
+      "source": {
+        "generator": "mode_lab/math100/math_logic.js::generate",
+        "a": 92,
+        "b": 18,
+        "operator": "−",
+        "carry": false,
+        "borrow": true,
+        "randomSequence": [
+          0.9,
+          0.1,
+          0.9111111111111111,
+          0.08888888888888889,
+          0.1,
+          0.2,
+          0.3
+        ]
+      }
+    }
+  ]
+}

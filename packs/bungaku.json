@@ -1,0 +1,3000 @@
+{
+  "schemaVersion": 1,
+  "pack": {
+    "id": "study.content.bungaku",
+    "version": 1,
+    "title": "文学史",
+    "mode": "single",
+    "gradeBand": [
+      "中2",
+      "中3",
+      "高1"
+    ],
+    "settings": {
+      "choiceCount": 3,
+      "shuffleEachPresentation": true
+    },
+    "source": {
+      "path": "content/bungaku.json",
+      "adoptionStatus": "DONE"
+    }
+  },
+  "items": [
+    {
+      "id": "bungaku-001",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "古典",
+      "prompt": "随筆『枕草子』の作者はだれ？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "『枕草子』は平安時代に清少納言が書いた随筆です。紫式部は『源氏物語』、兼好法師は『徒然草』の作者として知られています。",
+      "choices": [
+        {
+          "value": "清少納言",
+          "display": "清少納言"
+        },
+        {
+          "value": "紫式部",
+          "display": "紫式部"
+        },
+        {
+          "value": "兼好法師",
+          "display": "兼好法師"
+        }
+      ],
+      "answer": "清少納言",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学2年国語教科書・枕草子",
+        "sourceFile": "bungaku.json"
+      }
+    },
+    {
+      "id": "bungaku-002",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "古典",
+      "prompt": "「春はあけぼの。やうやう白くなりゆく山ぎは……」で始まる古典作品は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「春はあけぼの」は清少納言による随筆『枕草子』の冒頭です。季節ごとの情景や宮廷での見聞がつづられています。",
+      "choices": [
+        {
+          "value": "枕草子",
+          "display": "枕草子"
+        },
+        {
+          "value": "徒然草",
+          "display": "徒然草"
+        },
+        {
+          "value": "方丈記",
+          "display": "方丈記"
+        }
+      ],
+      "answer": "枕草子",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学2年国語教科書・枕草子",
+        "sourceFile": "bungaku.json"
+      }
+    },
+    {
+      "id": "bungaku-003",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "古典",
+      "prompt": "「いまは昔、竹取の翁といふものありけり。」で始まる物語は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「いまは昔、竹取の翁といふものありけり」は『竹取物語』の冒頭です。竹の中から見つかったかぐや姫の成長と昇天を描いた物語です。",
+      "choices": [
+        {
+          "value": "竹取物語",
+          "display": "竹取物語"
+        },
+        {
+          "value": "源氏物語",
+          "display": "源氏物語"
+        },
+        {
+          "value": "宇治拾遺物語",
+          "display": "宇治拾遺物語"
+        }
+      ],
+      "answer": "竹取物語",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学国語教科書・竹取物語",
+        "sourceFile": "bungaku.json"
+      }
+    },
+    {
+      "id": "bungaku-004",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "古典",
+      "prompt": "「祇園精舎の鐘の声、諸行無常の響きあり。」で始まる古典作品は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「祇園精舎の鐘の声」で始まるのは『平家物語』の冒頭です。平氏一門の栄華と滅亡の姿を描いた軍記物語です。",
+      "choices": [
+        {
+          "value": "平家物語",
+          "display": "平家物語"
+        },
+        {
+          "value": "太平記",
+          "display": "太平記"
+        },
+        {
+          "value": "竹取物語",
+          "display": "竹取物語"
+        }
+      ],
+      "answer": "平家物語",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学2年国語教科書・平家物語",
+        "sourceFile": "bungaku.json"
+      }
+    },
+    {
+      "id": "bungaku-005",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "古典",
+      "prompt": "『徒然草』の作者として知られる人物はだれ？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "『徒然草』は鎌倉時代末期から南北朝時代ごろに兼好法師（吉田兼好）が書いた随筆です。鴨長明は『方丈記』、清少納言は『枕草子』を書きました。",
+      "choices": [
+        {
+          "value": "兼好法師",
+          "display": "兼好法師"
+        },
+        {
+          "value": "鴨長明",
+          "display": "鴨長明"
+        },
+        {
+          "value": "清少納言",
+          "display": "清少納言"
+        }
+      ],
+      "answer": "兼好法師",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学2年国語教科書・徒然草",
+        "sourceFile": "bungaku.json"
+      }
+    },
+    {
+      "id": "bungaku-006",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "古典",
+      "prompt": "「つれづれなるままに、日暮らし、硯にむかひて……」で始まる古典作品は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「つれづれなるままに」で始まるのは兼好法師の随筆『徒然草』の序段です。心に浮かんだ思いや見聞が多くの段に分けて記されています。",
+      "choices": [
+        {
+          "value": "徒然草",
+          "display": "徒然草"
+        },
+        {
+          "value": "方丈記",
+          "display": "方丈記"
+        },
+        {
+          "value": "枕草子",
+          "display": "枕草子"
+        }
+      ],
+      "answer": "徒然草",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学2年国語教科書・徒然草",
+        "sourceFile": "bungaku.json"
+      }
+    },
+    {
+      "id": "bungaku-007",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "古典",
+      "prompt": "『枕草子』『方丈記』『徒然草』が属する古典文学のジャンルは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "『枕草子』『方丈記』『徒然草』は見聞きしたことや感想を自由に書いた随筆で、日本三大随筆と呼ばれます。軍記物語は合戦を、紀行文は旅の記録を中心に描く作品です。",
+      "choices": [
+        {
+          "value": "随筆",
+          "display": "随筆"
+        },
+        {
+          "value": "軍記物語",
+          "display": "軍記物語"
+        },
+        {
+          "value": "紀行文",
+          "display": "紀行文"
+        }
+      ],
+      "answer": "随筆",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学国語教科書・国語便覧",
+        "sourceFile": "bungaku.json"
+      }
+    },
+    {
+      "id": "bungaku-008",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "古典",
+      "prompt": "『平家物語』のように、武士の合戦や栄枯盛衰を描いた古典のジャンルは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "『平家物語』や『太平記』など、武士の戦いや時代の移り変わりを描いた作品を軍記物語といいます。随筆は日々の感想、説話集は語り伝えられた話をまとめたものです。",
+      "choices": [
+        {
+          "value": "軍記物語",
+          "display": "軍記物語"
+        },
+        {
+          "value": "随筆",
+          "display": "随筆"
+        },
+        {
+          "value": "説話集",
+          "display": "説話集"
+        }
+      ],
+      "answer": "軍記物語",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学2年国語教科書・平家物語",
+        "sourceFile": "bungaku.json"
+      }
+    },
+    {
+      "id": "bungaku-009",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "古典",
+      "prompt": "随筆『方丈記』の作者はだれ？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "『方丈記』は鎌倉時代初期に鴨長明が書いた随筆です。兼好法師は『徒然草』の作者、西行は『山家集』を残した歌人です。",
+      "choices": [
+        {
+          "value": "鴨長明",
+          "display": "鴨長明"
+        },
+        {
+          "value": "兼好法師",
+          "display": "兼好法師"
+        },
+        {
+          "value": "西行",
+          "display": "西行"
+        }
+      ],
+      "answer": "鴨長明",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学3年・高校国語教科書・方丈記",
+        "sourceFile": "bungaku.json"
+      }
+    },
+    {
+      "id": "bungaku-010",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "古典",
+      "prompt": "「ゆく川の流れは絶えずして、しかももとの水にあらず。」で始まる古典作品は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「ゆく川の流れは絶えずして」は鴨長明による『方丈記』の冒頭です。移り変わる世の無常を川の流れと水面に浮かぶうたかたにたとえています。",
+      "choices": [
+        {
+          "value": "方丈記",
+          "display": "方丈記"
+        },
+        {
+          "value": "徒然草",
+          "display": "徒然草"
+        },
+        {
+          "value": "おくのほそ道",
+          "display": "おくのほそ道"
+        }
+      ],
+      "answer": "方丈記",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学3年・高校国語教科書・方丈記",
+        "sourceFile": "bungaku.json"
+      }
+    },
+    {
+      "id": "bungaku-011",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "古典",
+      "prompt": "「月日は百代の過客にして、行きかふ年もまた旅人なり。」で始まる紀行文は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「月日は百代の過客にして」は松尾芭蕉の『おくのほそ道』の冒頭です。東北や北陸をめぐった旅の記録が散文と俳句でつづられています。",
+      "choices": [
+        {
+          "value": "おくのほそ道",
+          "display": "おくのほそ道"
+        },
+        {
+          "value": "土佐日記",
+          "display": "土佐日記"
+        },
+        {
+          "value": "更級日記",
+          "display": "更級日記"
+        }
+      ],
+      "answer": "おくのほそ道",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学3年国語教科書・おくのほそ道",
+        "sourceFile": "bungaku.json"
+      }
+    },
+    {
+      "id": "bungaku-012",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "古典",
+      "prompt": "『おくのほそ道』で松尾芭蕉の東北・北陸の旅に同行した門人はだれ？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "松尾芭蕉の『おくのほそ道』の旅には、門人の河合曽良（かわいそら）が同行しました。与謝蕪村や小林一茶は芭蕉より後の時代に活躍した俳人です。",
+      "choices": [
+        {
+          "value": "曽良",
+          "display": "曽良"
+        },
+        {
+          "value": "与謝蕪村",
+          "display": "与謝蕪村"
+        },
+        {
+          "value": "小林一茶",
+          "display": "小林一茶"
+        }
+      ],
+      "answer": "曽良",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学3年国語教科書・おくのほそ道",
+        "sourceFile": "bungaku.json"
+      }
+    },
+    {
+      "id": "bungaku-013",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "古典",
+      "prompt": "『源氏物語』の作者である平安時代の女性はだれ？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "『源氏物語』は平安時代中期に紫式部が書いた長編物語です。清少納言は『枕草子』、和泉式部は『和泉式部日記』などで知られています。",
+      "choices": [
+        {
+          "value": "紫式部",
+          "display": "紫式部"
+        },
+        {
+          "value": "清少納言",
+          "display": "清少納言"
+        },
+        {
+          "value": "和泉式部",
+          "display": "和泉式部"
+        }
+      ],
+      "answer": "紫式部",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学国語教科書・源氏物語",
+        "sourceFile": "bungaku.json"
+      }
+    },
+    {
+      "id": "bungaku-014",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "古典",
+      "prompt": "『源氏物語』の主な主人公で、「光る君」とも呼ばれた人物はだれ？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "『源氏物語』の主な主人公は光源氏です。在原業平は『伊勢物語』の主人公のモデルとされ、竹取の翁は『竹取物語』の登場人物です。",
+      "choices": [
+        {
+          "value": "光源氏",
+          "display": "光源氏"
+        },
+        {
+          "value": "在原業平",
+          "display": "在原業平"
+        },
+        {
+          "value": "竹取の翁",
+          "display": "竹取の翁"
+        }
+      ],
+      "answer": "光源氏",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学・高校国語教科書・源氏物語",
+        "sourceFile": "bungaku.json"
+      }
+    },
+    {
+      "id": "bungaku-015",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "古典",
+      "prompt": "『今昔物語集』のように、伝承や逸話を集めたジャンルは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "『今昔物語集』や『宇治拾遺物語』は、各地の伝承や逸話を集めた説話集です。日記文学は筆者の体験の記録、歴史物語は歴史上の出来事を描いた物語を指します。",
+      "choices": [
+        {
+          "value": "説話集",
+          "display": "説話集"
+        },
+        {
+          "value": "日記文学",
+          "display": "日記文学"
+        },
+        {
+          "value": "歴史物語",
+          "display": "歴史物語"
+        }
+      ],
+      "answer": "説話集",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学国語教科書・宇治拾遺物語",
+        "sourceFile": "bungaku.json"
+      }
+    },
+    {
+      "id": "bungaku-016",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "古典",
+      "prompt": "平安時代の日記文学『土佐日記』の作者はだれ？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "『土佐日記』は平安時代に紀貫之が仮名文字を使って書いた日記文学です。菅原孝標女は『更級日記』、藤原道綱母は『蜻蛉日記』を書きました。",
+      "choices": [
+        {
+          "value": "紀貫之",
+          "display": "紀貫之"
+        },
+        {
+          "value": "菅原孝標女",
+          "display": "菅原孝標女"
+        },
+        {
+          "value": "藤原道綱母",
+          "display": "藤原道綱母"
+        }
+      ],
+      "answer": "紀貫之",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学・高校国語教科書・国語便覧",
+        "sourceFile": "bungaku.json"
+      }
+    },
+    {
+      "id": "bungaku-017",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "古典",
+      "prompt": "「男もすなる日記といふものを、女もしてみむとてするなり。」で始まる古典作品は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「男もすなる日記といふものを」は紀貫之による『土佐日記』の冒頭です。筆者が女性に仮託して、土佐国から京へ帰る船旅のようすを書いています。",
+      "choices": [
+        {
+          "value": "土佐日記",
+          "display": "土佐日記"
+        },
+        {
+          "value": "更級日記",
+          "display": "更級日記"
+        },
+        {
+          "value": "蜻蛉日記",
+          "display": "蜻蛉日記"
+        }
+      ],
+      "answer": "土佐日記",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校「言語文化」教科書・土佐日記",
+        "sourceFile": "bungaku.json"
+      }
+    },
+    {
+      "id": "bungaku-018",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "古典",
+      "prompt": "平安時代に書かれた日記文学『更級日記』の作者はだれ？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "『更級日記』は菅原孝標の娘（菅原孝標女）が『源氏物語』へのあこがれや自身の生涯を振り返って書いた日記文学です。藤原道綱母は『蜻蛉日記』、和泉式部は『和泉式部日記』の作者です。",
+      "choices": [
+        {
+          "value": "菅原孝標女",
+          "display": "菅原孝標女"
+        },
+        {
+          "value": "藤原道綱母",
+          "display": "藤原道綱母"
+        },
+        {
+          "value": "和泉式部",
+          "display": "和泉式部"
+        }
+      ],
+      "answer": "菅原孝標女",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校「言語文化」教科書・更級日記",
+        "sourceFile": "bungaku.json"
+      }
+    },
+    {
+      "id": "bungaku-019",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "古典",
+      "prompt": "平安時代の女流日記文学『蜻蛉日記（かげろうにっき）』の作者はだれ？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "『蜻蛉日記』は藤原道綱母が夫・藤原兼家との結婚生活や心の揺れをつづった日記文学です。菅原孝標女は『更級日記』、阿仏尼は『十六夜日記』を書きました。",
+      "choices": [
+        {
+          "value": "藤原道綱母",
+          "display": "藤原道綱母"
+        },
+        {
+          "value": "菅原孝標女",
+          "display": "菅原孝標女"
+        },
+        {
+          "value": "阿仏尼",
+          "display": "阿仏尼"
+        }
+      ],
+      "answer": "藤原道綱母",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校「言語文化」教科書・国語便覧",
+        "sourceFile": "bungaku.json"
+      }
+    },
+    {
+      "id": "bungaku-020",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "古典",
+      "prompt": "藤原道長の栄華などを対話形式で描いた平安時代の作品『大鏡』のジャンルは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "『大鏡』は大宅世継と夏山繁樹の語りによって歴史をたどる歴史物語です。軍記物語は武士の合戦を、説話集は伝承や逸話を中心に収めた作品を指します。",
+      "choices": [
+        {
+          "value": "歴史物語",
+          "display": "歴史物語"
+        },
+        {
+          "value": "軍記物語",
+          "display": "軍記物語"
+        },
+        {
+          "value": "説話集",
+          "display": "説話集"
+        }
+      ],
+      "answer": "歴史物語",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校「言語文化」教科書・大鏡",
+        "sourceFile": "bungaku.json"
+      }
+    },
+    {
+      "id": "bungaku-021",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "古典",
+      "prompt": "『古今和歌集』の巻頭にある「仮名序」を執筆した人物はだれ？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "『古今和歌集』は4人の撰者によって編まれましたが、巻頭の「仮名序」は紀貫之が書きました。藤原定家は『新古今和歌集』の撰者のひとり、大伴家持は『万葉集』の代表的な歌人です。",
+      "choices": [
+        {
+          "value": "紀貫之",
+          "display": "紀貫之"
+        },
+        {
+          "value": "藤原定家",
+          "display": "藤原定家"
+        },
+        {
+          "value": "大伴家持",
+          "display": "大伴家持"
+        }
+      ],
+      "answer": "紀貫之",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校「言語文化」教科書・古今和歌集",
+        "sourceFile": "bungaku.json"
+      }
+    },
+    {
+      "id": "bungaku-022",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "古典",
+      "prompt": "江戸時代後期に書かれた怪異小説集『雨月物語』の作者はだれ？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "『雨月物語』は上田秋成が書いた読本（よみほん）で、「浅茅が宿」や「菊花の約」などの短編を収めています。曲亭馬琴は『南総里見八犬伝』、十返舎一九は『東海道中膝栗毛』の作者です。",
+      "choices": [
+        {
+          "value": "上田秋成",
+          "display": "上田秋成"
+        },
+        {
+          "value": "曲亭馬琴",
+          "display": "曲亭馬琴"
+        },
+        {
+          "value": "十返舎一九",
+          "display": "十返舎一九"
+        }
+      ],
+      "answer": "上田秋成",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校「言語文化」教科書・国語便覧",
+        "sourceFile": "bungaku.json"
+      }
+    },
+    {
+      "id": "bungaku-023",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "古典",
+      "prompt": "江戸時代後期の長編読本『南総里見八犬伝』の作者はだれ？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "『南総里見八犬伝』は曲亭馬琴（滝沢馬琴）が長い年月をかけて書き上げた読本です。上田秋成は『雨月物語』、井原西鶴は『日本永代蔵』などの浮世草子を書きました。",
+      "choices": [
+        {
+          "value": "曲亭馬琴",
+          "display": "曲亭馬琴"
+        },
+        {
+          "value": "上田秋成",
+          "display": "上田秋成"
+        },
+        {
+          "value": "井原西鶴",
+          "display": "井原西鶴"
+        }
+      ],
+      "answer": "曲亭馬琴",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校「言語文化」教科書・国語便覧",
+        "sourceFile": "bungaku.json"
+      }
+    },
+    {
+      "id": "bungaku-024",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "古典",
+      "prompt": "浮世草子『世間胸算用』の作者はだれ？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "『世間胸算用』は井原西鶴が書いた浮世草子です。近松門左衛門は人形浄瑠璃や歌舞伎の脚本家、松尾芭蕉は俳諧の作者として知られています。",
+      "choices": [
+        {
+          "value": "井原西鶴",
+          "display": "井原西鶴"
+        },
+        {
+          "value": "近松門左衛門",
+          "display": "近松門左衛門"
+        },
+        {
+          "value": "松尾芭蕉",
+          "display": "松尾芭蕉"
+        }
+      ],
+      "answer": "井原西鶴",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校「言語文化」教科書・国語便覧",
+        "sourceFile": "bungaku.json"
+      }
+    },
+    {
+      "id": "bungaku-025",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "近代",
+      "prompt": "小説『走れメロス』の作者はだれ？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "『走れメロス』は太宰治が書いた短編小説です。妹の結婚式に出るため王と約束を交わし、親友セリヌンティウスのもとへ走り抜くメロスの姿が描かれています。",
+      "choices": [
+        {
+          "value": "太宰治",
+          "display": "太宰治"
+        },
+        {
+          "value": "芥川龍之介",
+          "display": "芥川龍之介"
+        },
+        {
+          "value": "夏目漱石",
+          "display": "夏目漱石"
+        }
+      ],
+      "answer": "太宰治",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学2年国語教科書・走れメロス",
+        "sourceFile": "bungaku.json"
+      }
+    },
+    {
+      "id": "bungaku-026",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "近代",
+      "prompt": "「メロスは激怒した」で始まる太宰治の作品は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「メロスは激怒した」は太宰治の『走れメロス』の冒頭です。人を信じられない王ディオニスに対するメロスの怒りから物語が動き出します。",
+      "choices": [
+        {
+          "value": "走れメロス",
+          "display": "走れメロス"
+        },
+        {
+          "value": "蜘蛛の糸",
+          "display": "蜘蛛の糸"
+        },
+        {
+          "value": "山月記",
+          "display": "山月記"
+        }
+      ],
+      "answer": "走れメロス",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学2年国語教科書・走れメロス",
+        "sourceFile": "bungaku.json"
+      }
+    },
+    {
+      "id": "bungaku-027",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "近代",
+      "prompt": "童話『注文の多い料理店』の作者はだれ？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "『注文の多い料理店』は宮沢賢治の童話集および表題作です。山奥の西洋料理店「山猫軒」に迷い込んだ2人の紳士が、次々と出される注文の真意に気づく話です。",
+      "choices": [
+        {
+          "value": "宮沢賢治",
+          "display": "宮沢賢治"
+        },
+        {
+          "value": "新美南吉",
+          "display": "新美南吉"
+        },
+        {
+          "value": "小川未明",
+          "display": "小川未明"
+        }
+      ],
+      "answer": "宮沢賢治",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学国語教科書・国語便覧",
+        "sourceFile": "bungaku.json"
+      }
+    },
+    {
+      "id": "bungaku-028",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "近代",
+      "prompt": "童話『ごんぎつね』の作者はだれ？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "『ごんぎつね』は新美南吉の代表的な童話です。いたずらをした小ぎつねのごんと、村の青年・兵十との心のすれ違いが描かれています。",
+      "choices": [
+        {
+          "value": "新美南吉",
+          "display": "新美南吉"
+        },
+        {
+          "value": "宮沢賢治",
+          "display": "宮沢賢治"
+        },
+        {
+          "value": "芥川龍之介",
+          "display": "芥川龍之介"
+        }
+      ],
+      "answer": "新美南吉",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "小・中学国語教科書・国語便覧",
+        "sourceFile": "bungaku.json"
+      }
+    },
+    {
+      "id": "bungaku-029",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "近代",
+      "prompt": "「吾輩は猫である。名前はまだ無い。」で始まる小説の作者はだれ？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "『吾輩は猫である』は夏目漱石の小説です。英語教師の家に住みついた猫の視点から、人間たちの暮らしや会話がユーモラスに語られます。",
+      "choices": [
+        {
+          "value": "夏目漱石",
+          "display": "夏目漱石"
+        },
+        {
+          "value": "森鷗外",
+          "display": "森鷗外"
+        },
+        {
+          "value": "島崎藤村",
+          "display": "島崎藤村"
+        }
+      ],
+      "answer": "夏目漱石",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学国語教科書・国語便覧",
+        "sourceFile": "bungaku.json"
+      }
+    },
+    {
+      "id": "bungaku-030",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "近代",
+      "prompt": "小説『蜘蛛の糸』の作者はだれ？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "『蜘蛛の糸』は芥川龍之介が書いた短編小説です。お釈迦様が地獄に垂らした一本の蜘蛛の糸をめぐる、カンダタの物語が描かれています。",
+      "choices": [
+        {
+          "value": "芥川龍之介",
+          "display": "芥川龍之介"
+        },
+        {
+          "value": "太宰治",
+          "display": "太宰治"
+        },
+        {
+          "value": "夏目漱石",
+          "display": "夏目漱石"
+        }
+      ],
+      "answer": "芥川龍之介",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学国語教科書・国語便覧",
+        "sourceFile": "bungaku.json"
+      }
+    },
+    {
+      "id": "bungaku-031",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "近代",
+      "prompt": "小説『杜子春（とししゅん）』の作者はだれ？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "『杜子春』は中国の説話を題材にして芥川龍之介が書いた小説です。仙人から「どんなことがあっても声を出すな」と試された杜子春の物語です。",
+      "choices": [
+        {
+          "value": "芥川龍之介",
+          "display": "芥川龍之介"
+        },
+        {
+          "value": "森鷗外",
+          "display": "森鷗外"
+        },
+        {
+          "value": "志賀直哉",
+          "display": "志賀直哉"
+        }
+      ],
+      "answer": "芥川龍之介",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学国語教科書・国語便覧",
+        "sourceFile": "bungaku.json"
+      }
+    },
+    {
+      "id": "bungaku-032",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "近代",
+      "prompt": "小説『高瀬舟』の作者はだれ？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "『高瀬舟』は森鷗外が書いた歴史小説です。罪人・喜助と護送役の同心・羽田庄兵衛のやり取りを通して、知足や生死をめぐる問いが描かれています。",
+      "choices": [
+        {
+          "value": "森鷗外",
+          "display": "森鷗外"
+        },
+        {
+          "value": "夏目漱石",
+          "display": "夏目漱石"
+        },
+        {
+          "value": "芥川龍之介",
+          "display": "芥川龍之介"
+        }
+      ],
+      "answer": "森鷗外",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学2〜3年国語教科書・高瀬舟",
+        "sourceFile": "bungaku.json"
+      }
+    },
+    {
+      "id": "bungaku-033",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "近代",
+      "prompt": "「親譲りの無鉄砲で小供の時から損ばかりしている。」で始まる夏目漱石の小説は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「親譲りの無鉄砲で小供の時から損ばかりしている」は『坊っちゃん』の冒頭です。主人公が四国の学校に赴任し、周囲の人々と向き合う姿が描かれています。",
+      "choices": [
+        {
+          "value": "坊っちゃん",
+          "display": "坊っちゃん"
+        },
+        {
+          "value": "吾輩は猫である",
+          "display": "吾輩は猫である"
+        },
+        {
+          "value": "こころ",
+          "display": "こころ"
+        }
+      ],
+      "answer": "坊っちゃん",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学国語教科書・国語便覧",
+        "sourceFile": "bungaku.json"
+      }
+    },
+    {
+      "id": "bungaku-034",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "近代",
+      "prompt": "童話『銀河鉄道の夜』の作者はだれ？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "『銀河鉄道の夜』は宮沢賢治が書いた童話です。少年ジョバンニと友人カムパネルラが、銀河の星々をめぐる汽車の旅をする物語です。",
+      "choices": [
+        {
+          "value": "宮沢賢治",
+          "display": "宮沢賢治"
+        },
+        {
+          "value": "新美南吉",
+          "display": "新美南吉"
+        },
+        {
+          "value": "梶井基次郎",
+          "display": "梶井基次郎"
+        }
+      ],
+      "answer": "宮沢賢治",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学・高校国語教科書・国語便覧",
+        "sourceFile": "bungaku.json"
+      }
+    },
+    {
+      "id": "bungaku-035",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "近代",
+      "prompt": "小説『羅生門』の作者はだれ？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "『羅生門』は芥川龍之介が『今昔物語集』をもとに書いた短編小説です。荒廃した平安京の羅生門で、雨宿りしていた下人が下す決断を描いています。",
+      "choices": [
+        {
+          "value": "芥川龍之介",
+          "display": "芥川龍之介"
+        },
+        {
+          "value": "森鷗外",
+          "display": "森鷗外"
+        },
+        {
+          "value": "太宰治",
+          "display": "太宰治"
+        }
+      ],
+      "answer": "芥川龍之介",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学・高校国語教科書・羅生門",
+        "sourceFile": "bungaku.json"
+      }
+    },
+    {
+      "id": "bungaku-036",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "近代",
+      "prompt": "小説『山椒魚（さんしょううお）』の作者はだれ？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "『山椒魚』は井伏鱒二が書いた短編小説です。岩屋から出られなくなった山椒魚と、同じく閉じ込められた蛙とのやり取りが描かれています。",
+      "choices": [
+        {
+          "value": "井伏鱒二",
+          "display": "井伏鱒二"
+        },
+        {
+          "value": "中島敦",
+          "display": "中島敦"
+        },
+        {
+          "value": "志賀直哉",
+          "display": "志賀直哉"
+        }
+      ],
+      "answer": "井伏鱒二",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学・高校国語教科書・国語便覧",
+        "sourceFile": "bungaku.json"
+      }
+    },
+    {
+      "id": "bungaku-037",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "近代",
+      "prompt": "小説『城の崎にて』や『小僧の神様』を書いた作家はだれ？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "『城の崎にて』と『小僧の神様』は志賀直哉の小説です。武者小路実篤は白樺派の作家として『友情』を、谷崎潤一郎は『細雪』などを書きました。",
+      "choices": [
+        {
+          "value": "志賀直哉",
+          "display": "志賀直哉"
+        },
+        {
+          "value": "武者小路実篤",
+          "display": "武者小路実篤"
+        },
+        {
+          "value": "谷崎潤一郎",
+          "display": "谷崎潤一郎"
+        }
+      ],
+      "answer": "志賀直哉",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学・高校国語教科書・国語便覧",
+        "sourceFile": "bungaku.json"
+      }
+    },
+    {
+      "id": "bungaku-038",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "近代",
+      "prompt": "童話『赤いろうそくと人魚』の作者はだれ？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "『赤いろうそくと人魚』は小川未明による近代童話です。人魚の娘と老夫婦の暮らしを通して、人の心の弱さや誠実さについて問いかけています。",
+      "choices": [
+        {
+          "value": "小川未明",
+          "display": "小川未明"
+        },
+        {
+          "value": "新美南吉",
+          "display": "新美南吉"
+        },
+        {
+          "value": "宮沢賢治",
+          "display": "宮沢賢治"
+        }
+      ],
+      "answer": "小川未明",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学国語教科書・国語便覧",
+        "sourceFile": "bungaku.json"
+      }
+    },
+    {
+      "id": "bungaku-039",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "近代",
+      "prompt": "小説『友情』の作者で、雑誌『白樺』の創刊に関わった作家はだれ？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "『友情』は武者小路実篤が書いた小説です。志賀直哉も雑誌『白樺』の同人として活動しましたが、『友情』は武者小路実篤の代表作の一つです。",
+      "choices": [
+        {
+          "value": "武者小路実篤",
+          "display": "武者小路実篤"
+        },
+        {
+          "value": "志賀直哉",
+          "display": "志賀直哉"
+        },
+        {
+          "value": "夏目漱石",
+          "display": "夏目漱石"
+        }
+      ],
+      "answer": "武者小路実篤",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学・高校国語便覧",
+        "sourceFile": "bungaku.json"
+      }
+    },
+    {
+      "id": "bungaku-040",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "近代",
+      "prompt": "小説『形』や『恩讐の彼方に』を書いた作家はだれ？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "『形』と『恩讐の彼方に』は菊池寛の小説です。菊池寛は芥川龍之介や久米正雄と同じく雑誌『新思潮』で活躍した作家です。",
+      "choices": [
+        {
+          "value": "菊池寛",
+          "display": "菊池寛"
+        },
+        {
+          "value": "芥川龍之介",
+          "display": "芥川龍之介"
+        },
+        {
+          "value": "久米正雄",
+          "display": "久米正雄"
+        }
+      ],
+      "answer": "菊池寛",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学国語教科書・国語便覧",
+        "sourceFile": "bungaku.json"
+      }
+    },
+    {
+      "id": "bungaku-041",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "近代",
+      "prompt": "小説『山月記』の作者はだれ？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "『山月記』は中島敦が唐代の伝奇小説をもとに書いた作品です。詩人としての自負と臆病な自尊心に苦しむ李徴の姿が描かれています。",
+      "choices": [
+        {
+          "value": "中島敦",
+          "display": "中島敦"
+        },
+        {
+          "value": "芥川龍之介",
+          "display": "芥川龍之介"
+        },
+        {
+          "value": "梶井基次郎",
+          "display": "梶井基次郎"
+        }
+      ],
+      "answer": "中島敦",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校「現代の国語」・「言語文化」教科書",
+        "sourceFile": "bungaku.json"
+      }
+    },
+    {
+      "id": "bungaku-042",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "近代",
+      "prompt": "中島敦『山月記』で、主人公の李徴が姿を変えてしまった動物はどれ？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "『山月記』の主人公・李徴は、山中で発狂して虎となってしまいます。旧友の袁傪（えんさん）と再会し、自分の心情を語る場面が中心です。",
+      "choices": [
+        {
+          "value": "虎",
+          "display": "虎"
+        },
+        {
+          "value": "狼",
+          "display": "狼"
+        },
+        {
+          "value": "鶴",
+          "display": "鶴"
+        }
+      ],
+      "answer": "虎",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校国語教科書・山月記",
+        "sourceFile": "bungaku.json"
+      }
+    },
+    {
+      "id": "bungaku-043",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "近代",
+      "prompt": "「先生」と「私」、そして「K」の心の葛藤を描いた夏目漱石の小説は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "『こころ』は夏目漱石の代表的な長編小説の一つです。「先生」が残した遺書を通して、友人Kとの過去や明治の終わりに対する思いが明かされます。",
+      "choices": [
+        {
+          "value": "こころ",
+          "display": "こころ"
+        },
+        {
+          "value": "三四郎",
+          "display": "三四郎"
+        },
+        {
+          "value": "それから",
+          "display": "それから"
+        }
+      ],
+      "answer": "こころ",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校国語教科書・こころ",
+        "sourceFile": "bungaku.json"
+      }
+    },
+    {
+      "id": "bungaku-044",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "近代",
+      "prompt": "小説『檸檬（れもん）』の作者はだれ？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "『檸檬』は梶井基次郎が書いた短編小説です。憂鬱な気分を抱えた主人公が、丸善の書棚に置いた一つの檸檬によって心が晴れる思いを見いだします。",
+      "choices": [
+        {
+          "value": "梶井基次郎",
+          "display": "梶井基次郎"
+        },
+        {
+          "value": "中島敦",
+          "display": "中島敦"
+        },
+        {
+          "value": "萩原朔太郎",
+          "display": "萩原朔太郎"
+        }
+      ],
+      "answer": "梶井基次郎",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校国語教科書・国語便覧",
+        "sourceFile": "bungaku.json"
+      }
+    },
+    {
+      "id": "bungaku-045",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "近代",
+      "prompt": "「国境の長いトンネルを抜けると雪国であった。」で始まる小説『雪国』の作者はだれ？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "『雪国』は川端康成が書いた小説です。谷崎潤一郎は『細雪』などを、三島由紀夫は『金閣寺』などを執筆しました。",
+      "choices": [
+        {
+          "value": "川端康成",
+          "display": "川端康成"
+        },
+        {
+          "value": "谷崎潤一郎",
+          "display": "谷崎潤一郎"
+        },
+        {
+          "value": "三島由紀夫",
+          "display": "三島由紀夫"
+        }
+      ],
+      "answer": "川端康成",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校国語教科書・国語便覧",
+        "sourceFile": "bungaku.json"
+      }
+    },
+    {
+      "id": "bungaku-046",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "近代",
+      "prompt": "小説『破戒』や『夜明け前』を書いた作家はだれ？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "『破戒』と『夜明け前』は島崎藤村の小説です。田山花袋は『蒲団』などを、国木田独歩は『武蔵野』などを書いた作家として知られます。",
+      "choices": [
+        {
+          "value": "島崎藤村",
+          "display": "島崎藤村"
+        },
+        {
+          "value": "田山花袋",
+          "display": "田山花袋"
+        },
+        {
+          "value": "国木田独歩",
+          "display": "国木田独歩"
+        }
+      ],
+      "answer": "島崎藤村",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校国語教科書・国語便覧",
+        "sourceFile": "bungaku.json"
+      }
+    },
+    {
+      "id": "bungaku-047",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "近代",
+      "prompt": "小説『たけくらべ』や『にごりえ』を書いた明治時代の作家はだれ？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "『たけくらべ』と『にごりえ』は樋口一葉が書いた小説です。与謝野晶子は歌人、平塚らいてうは雑誌『青鞜』を創刊した思想家・評論家です。",
+      "choices": [
+        {
+          "value": "樋口一葉",
+          "display": "樋口一葉"
+        },
+        {
+          "value": "与謝野晶子",
+          "display": "与謝野晶子"
+        },
+        {
+          "value": "平塚らいてう",
+          "display": "平塚らいてう"
+        }
+      ],
+      "answer": "樋口一葉",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校国語教科書・国語便覧",
+        "sourceFile": "bungaku.json"
+      }
+    },
+    {
+      "id": "bungaku-048",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "近代",
+      "prompt": "言文一致体で書かれた明治時代の小説『浮雲』の作者はだれ？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "『浮雲』は二葉亭四迷が書いた小説で、話し言葉に近い言文一致体を取り入れました。坪内逍遥は文学論『小説神髄』を、山田美妙は『武蔵野』などを書きました。",
+      "choices": [
+        {
+          "value": "二葉亭四迷",
+          "display": "二葉亭四迷"
+        },
+        {
+          "value": "坪内逍遥",
+          "display": "坪内逍遥"
+        },
+        {
+          "value": "山田美妙",
+          "display": "山田美妙"
+        }
+      ],
+      "answer": "二葉亭四迷",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校国語教科書・国語便覧",
+        "sourceFile": "bungaku.json"
+      }
+    },
+    {
+      "id": "bungaku-049",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "現代",
+      "prompt": "随筆『字のない葉書』の作者はだれ？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "『字のない葉書』は向田邦子が書いた随筆です。戦時中に疎開した幼い妹から届いた「〇」印だけの葉書と、それを受け取る父の姿が描かれています。",
+      "choices": [
+        {
+          "value": "向田邦子",
+          "display": "向田邦子"
+        },
+        {
+          "value": "井上ひさし",
+          "display": "井上ひさし"
+        },
+        {
+          "value": "重松清",
+          "display": "重松清"
+        }
+      ],
+      "answer": "向田邦子",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学2年国語教科書・字のない葉書",
+        "sourceFile": "bungaku.json"
+      }
+    },
+    {
+      "id": "bungaku-050",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "現代",
+      "prompt": "小説『盆土産（ぼんみやげ）』の作者はだれ？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "『盆土産』は三浦哲郎による短編小説です。お盆に帰省した父が持ち帰った冷凍の「えびフライ」をめぐる、家族のあたたかな交流が描かれています。",
+      "choices": [
+        {
+          "value": "三浦哲郎",
+          "display": "三浦哲郎"
+        },
+        {
+          "value": "椎名誠",
+          "display": "椎名誠"
+        },
+        {
+          "value": "山川方夫",
+          "display": "山川方夫"
+        }
+      ],
+      "answer": "三浦哲郎",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学2年国語教科書・盆土産",
+        "sourceFile": "bungaku.json"
+      }
+    },
+    {
+      "id": "bungaku-051",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "現代",
+      "prompt": "小説『アイスプラネット』の作者はだれ？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "『アイスプラネット』は椎名誠の小説です。世界中を旅して珍しい話をしてくれる「ぐうちゃん」と、主人公の少年のやり取りが描かれています。",
+      "choices": [
+        {
+          "value": "椎名誠",
+          "display": "椎名誠"
+        },
+        {
+          "value": "三浦哲郎",
+          "display": "三浦哲郎"
+        },
+        {
+          "value": "星新一",
+          "display": "星新一"
+        }
+      ],
+      "answer": "椎名誠",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学2年国語教科書・アイスプラネット",
+        "sourceFile": "bungaku.json"
+      }
+    },
+    {
+      "id": "bungaku-052",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "現代",
+      "prompt": "小説『星の花が降るころに』の作者はだれ？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "『星の花が降るころに』は安東みきえの作品です。すれ違ってしまった友人・夏実への思いと、銀木犀の香りの中で自分に向き合う姿を描いています。",
+      "choices": [
+        {
+          "value": "安東みきえ",
+          "display": "安東みきえ"
+        },
+        {
+          "value": "梨木香歩",
+          "display": "梨木香歩"
+        },
+        {
+          "value": "森絵都",
+          "display": "森絵都"
+        }
+      ],
+      "answer": "安東みきえ",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学国語教科書・星の花が降るころに",
+        "sourceFile": "bungaku.json"
+      }
+    },
+    {
+      "id": "bungaku-053",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "現代",
+      "prompt": "戦時下の体験をもとにした作品『大人になれなかった弟たちに……』の作者はだれ？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "『大人になれなかった弟たちに……』は俳優・絵本作家の米倉斉加年による作品です。戦時中の食糧難のなかで幼くして亡くなった弟・ヒロユキの記憶がつづられています。",
+      "choices": [
+        {
+          "value": "米倉斉加年",
+          "display": "米倉斉加年"
+        },
+        {
+          "value": "向田邦子",
+          "display": "向田邦子"
+        },
+        {
+          "value": "井上ひさし",
+          "display": "井上ひさし"
+        }
+      ],
+      "answer": "米倉斉加年",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学国語教科書",
+        "sourceFile": "bungaku.json"
+      }
+    },
+    {
+      "id": "bungaku-054",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "現代",
+      "prompt": "小説『西の魔女が死んだ』の作者はだれ？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "『西の魔女が死んだ』は梨木香歩の小説です。学校になじめなくなった少女・まいが、祖母と暮らしながら心の力を取り戻していく物語です。",
+      "choices": [
+        {
+          "value": "梨木香歩",
+          "display": "梨木香歩"
+        },
+        {
+          "value": "小川洋子",
+          "display": "小川洋子"
+        },
+        {
+          "value": "あさのあつこ",
+          "display": "あさのあつこ"
+        }
+      ],
+      "answer": "梨木香歩",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学国語教科書・読書案内",
+        "sourceFile": "bungaku.json"
+      }
+    },
+    {
+      "id": "bungaku-055",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "現代",
+      "prompt": "ショートショート『おーい でてこーい』の作者はだれ？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "『おーい でてこーい』は星新一が書いた短編（ショートショート）です。台風のあとに見つかった深い穴に、人々がいろいろな物を捨て続けた結末が描かれています。",
+      "choices": [
+        {
+          "value": "星新一",
+          "display": "星新一"
+        },
+        {
+          "value": "筒井康隆",
+          "display": "筒井康隆"
+        },
+        {
+          "value": "小松左京",
+          "display": "小松左京"
+        }
+      ],
+      "answer": "星新一",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学国語教科書・おーい でてこーい",
+        "sourceFile": "bungaku.json"
+      }
+    },
+    {
+      "id": "bungaku-056",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "現代",
+      "prompt": "小説『タオル』や『カレーライス』を書いた現代の作家はだれ？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "『タオル』と『カレーライス』は重松清による小説です。思春期の揺れる気持ちや家族の関わりを、身近な生活の場面から描いた作品で知られています。",
+      "choices": [
+        {
+          "value": "重松清",
+          "display": "重松清"
+        },
+        {
+          "value": "あさのあつこ",
+          "display": "あさのあつこ"
+        },
+        {
+          "value": "三浦哲郎",
+          "display": "三浦哲郎"
+        }
+      ],
+      "answer": "重松清",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学国語教科書・タオル",
+        "sourceFile": "bungaku.json"
+      }
+    },
+    {
+      "id": "bungaku-057",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "現代",
+      "prompt": "小説『握手』の作者はだれ？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "『握手』は井上ひさしの短編小説です。かつて児童養護施設で世話になったルロイ修道士との再会と、指文字を使った別れの場面が描かれています。",
+      "choices": [
+        {
+          "value": "井上ひさし",
+          "display": "井上ひさし"
+        },
+        {
+          "value": "山川方夫",
+          "display": "山川方夫"
+        },
+        {
+          "value": "椎名誠",
+          "display": "椎名誠"
+        }
+      ],
+      "answer": "井上ひさし",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学3年国語教科書・握手",
+        "sourceFile": "bungaku.json"
+      }
+    },
+    {
+      "id": "bungaku-058",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "現代",
+      "prompt": "小説『夏の葬列』の作者はだれ？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "『夏の葬列』は山川方夫による短編小説です。戦時中の空襲の記憶を抱えた主人公が、大人になって海辺の町を再訪したときに思いもよらぬ事実を知る物語です。",
+      "choices": [
+        {
+          "value": "山川方夫",
+          "display": "山川方夫"
+        },
+        {
+          "value": "井上ひさし",
+          "display": "井上ひさし"
+        },
+        {
+          "value": "星新一",
+          "display": "星新一"
+        }
+      ],
+      "answer": "山川方夫",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学3年国語教科書・夏の葬列",
+        "sourceFile": "bungaku.json"
+      }
+    },
+    {
+      "id": "bungaku-059",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "現代",
+      "prompt": "小説『博士の愛した数式』の作者はだれ？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "『博士の愛した数式』は小川洋子の小説です。80分しか記憶がもたない元数学者の「博士」と、家政婦の「私」やその息子の温かな交流を描いています。",
+      "choices": [
+        {
+          "value": "小川洋子",
+          "display": "小川洋子"
+        },
+        {
+          "value": "梨木香歩",
+          "display": "梨木香歩"
+        },
+        {
+          "value": "吉本ばなな",
+          "display": "吉本ばなな"
+        }
+      ],
+      "answer": "小川洋子",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学・高校国語教科書・国語便覧",
+        "sourceFile": "bungaku.json"
+      }
+    },
+    {
+      "id": "bungaku-060",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "現代",
+      "prompt": "小説『カラフル』の作者はだれ？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "『カラフル』は森絵都の小説です。過ちをやり直す機会を与えられ、中学生・小林真の体に入って生き直す主人公の姿が描かれています。",
+      "choices": [
+        {
+          "value": "森絵都",
+          "display": "森絵都"
+        },
+        {
+          "value": "あさのあつこ",
+          "display": "あさのあつこ"
+        },
+        {
+          "value": "梨木香歩",
+          "display": "梨木香歩"
+        }
+      ],
+      "answer": "森絵都",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学国語教科書・読書案内",
+        "sourceFile": "bungaku.json"
+      }
+    },
+    {
+      "id": "bungaku-061",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "現代",
+      "prompt": "野球を題材にした小説『バッテリー』の作者はだれ？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "『バッテリー』はあさのあつこの小説です。ピッチャーの原田巧とキャッチャーの永倉豪がバッテリーを組み、周囲と関わりながら成長していく物語です。",
+      "choices": [
+        {
+          "value": "あさのあつこ",
+          "display": "あさのあつこ"
+        },
+        {
+          "value": "森絵都",
+          "display": "森絵都"
+        },
+        {
+          "value": "重松清",
+          "display": "重松清"
+        }
+      ],
+      "answer": "あさのあつこ",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学国語教科書・読書案内",
+        "sourceFile": "bungaku.json"
+      }
+    },
+    {
+      "id": "bungaku-062",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "現代",
+      "prompt": "SF小説『時をかける少女』の作者はだれ？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "『時をかける少女』は筒井康隆の小説です。実験室でラベンダーの香りをかいだことをきっかけに、時間を移動する力を得た少女・芳山和子の物語です。",
+      "choices": [
+        {
+          "value": "筒井康隆",
+          "display": "筒井康隆"
+        },
+        {
+          "value": "星新一",
+          "display": "星新一"
+        },
+        {
+          "value": "小松左京",
+          "display": "小松左京"
+        }
+      ],
+      "answer": "筒井康隆",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学国語教科書・国語便覧",
+        "sourceFile": "bungaku.json"
+      }
+    },
+    {
+      "id": "bungaku-063",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "現代",
+      "prompt": "戯曲『夕鶴（ゆうづる）』の作者はだれ？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "『夕鶴』は民話「鶴女房」をもとに木下順二が書いた戯曲です。つうと与ひょうの暮らしを通して、純粋な思いと欲とのすれ違いを描いています。",
+      "choices": [
+        {
+          "value": "木下順二",
+          "display": "木下順二"
+        },
+        {
+          "value": "井上ひさし",
+          "display": "井上ひさし"
+        },
+        {
+          "value": "三島由紀夫",
+          "display": "三島由紀夫"
+        }
+      ],
+      "answer": "木下順二",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学・高校国語教科書・国語便覧",
+        "sourceFile": "bungaku.json"
+      }
+    },
+    {
+      "id": "bungaku-064",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "現代",
+      "prompt": "エッセイ集『父の詫び状』の作者はだれ？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "『父の詫び状』は向田邦子による随筆集です。昭和の家族の日常や父親の姿などを、細やかな観察とユーモアを交えて描いています。",
+      "choices": [
+        {
+          "value": "向田邦子",
+          "display": "向田邦子"
+        },
+        {
+          "value": "沢木耕太郎",
+          "display": "沢木耕太郎"
+        },
+        {
+          "value": "星新一",
+          "display": "星新一"
+        }
+      ],
+      "answer": "向田邦子",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学・高校国語教科書・国語便覧",
+        "sourceFile": "bungaku.json"
+      }
+    },
+    {
+      "id": "bungaku-065",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "現代",
+      "prompt": "小説『赤い繭（あかいまゆ）』の作者はだれ？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "『赤い繭』は安部公房が書いた短編小説です。住む家のない「おれ」が自分の足元から出た絹糸で赤い繭に変わっていく不条理な物語です。",
+      "choices": [
+        {
+          "value": "安部公房",
+          "display": "安部公房"
+        },
+        {
+          "value": "三島由紀夫",
+          "display": "三島由紀夫"
+        },
+        {
+          "value": "大江健三郎",
+          "display": "大江健三郎"
+        }
+      ],
+      "answer": "安部公房",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校「現代の国語」・「言語文化」教科書",
+        "sourceFile": "bungaku.json"
+      }
+    },
+    {
+      "id": "bungaku-066",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "現代",
+      "prompt": "小説『金閣寺』や『潮騒』を書いた戦後の作家はだれ？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "『金閣寺』と『潮騒』は三島由紀夫の長編小説です。安部公房は『砂の女』などを、遠藤周作は『沈黙』などを執筆しました。",
+      "choices": [
+        {
+          "value": "三島由紀夫",
+          "display": "三島由紀夫"
+        },
+        {
+          "value": "安部公房",
+          "display": "安部公房"
+        },
+        {
+          "value": "遠藤周作",
+          "display": "遠藤周作"
+        }
+      ],
+      "answer": "三島由紀夫",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校国語教科書・国語便覧",
+        "sourceFile": "bungaku.json"
+      }
+    },
+    {
+      "id": "bungaku-067",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "現代",
+      "prompt": "小説『沈黙』や『海と毒薬』を書いた作家はだれ？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "『沈黙』と『海と毒薬』は遠藤周作の小説です。三島由紀夫は『仮面の告白』などを、大岡昇平は『野火』などを書いた戦後の作家です。",
+      "choices": [
+        {
+          "value": "遠藤周作",
+          "display": "遠藤周作"
+        },
+        {
+          "value": "三島由紀夫",
+          "display": "三島由紀夫"
+        },
+        {
+          "value": "大岡昇平",
+          "display": "大岡昇平"
+        }
+      ],
+      "answer": "遠藤周作",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校国語教科書・国語便覧",
+        "sourceFile": "bungaku.json"
+      }
+    },
+    {
+      "id": "bungaku-068",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "現代",
+      "prompt": "小説『飼育』や『個人的な体験』を書いたノーベル文学賞受賞作家はだれ？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "『飼育』と『個人的な体験』は大江健三郎の小説で、大江は1994年にノーベル文学賞を受賞しました。川端康成も1968年に同賞を受賞していますが代表作は『雪国』などです。",
+      "choices": [
+        {
+          "value": "大江健三郎",
+          "display": "大江健三郎"
+        },
+        {
+          "value": "川端康成",
+          "display": "川端康成"
+        },
+        {
+          "value": "安部公房",
+          "display": "安部公房"
+        }
+      ],
+      "answer": "大江健三郎",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校国語教科書・国語便覧",
+        "sourceFile": "bungaku.json"
+      }
+    },
+    {
+      "id": "bungaku-069",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "現代",
+      "prompt": "小説『鏡』や『ノルウェイの森』の作者はだれ？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "『鏡』と『ノルウェイの森』は村上春樹の小説です。短編『鏡』では、主人公が夜警のアルバイト中に鏡と向き合った体験が語られます。",
+      "choices": [
+        {
+          "value": "村上春樹",
+          "display": "村上春樹"
+        },
+        {
+          "value": "吉本ばなな",
+          "display": "吉本ばなな"
+        },
+        {
+          "value": "重松清",
+          "display": "重松清"
+        }
+      ],
+      "answer": "村上春樹",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校「現代の国語」教科書・国語便覧",
+        "sourceFile": "bungaku.json"
+      }
+    },
+    {
+      "id": "bungaku-070",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "現代",
+      "prompt": "小説『キッチン』の作者はだれ？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "『キッチン』は吉本ばなな（よしもとばなな）の小説です。家族を失った主人公・みかげと、友人の雄一やその母・えり子との関わりを描いています。",
+      "choices": [
+        {
+          "value": "吉本ばなな",
+          "display": "吉本ばなな"
+        },
+        {
+          "value": "小川洋子",
+          "display": "小川洋子"
+        },
+        {
+          "value": "村上春樹",
+          "display": "村上春樹"
+        }
+      ],
+      "answer": "吉本ばなな",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校国語教科書・国語便覧",
+        "sourceFile": "bungaku.json"
+      }
+    },
+    {
+      "id": "bungaku-071",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "現代",
+      "prompt": "小説『野火』や『俘虜記（ふりょき）』を書いた作家はだれ？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "『野火』と『俘虜記』は大岡昇平が自身の戦争体験をもとにして書いた小説です。井伏鱒二は『黒い雨』を、遠藤周作は『沈黙』を書きました。",
+      "choices": [
+        {
+          "value": "大岡昇平",
+          "display": "大岡昇平"
+        },
+        {
+          "value": "井伏鱒二",
+          "display": "井伏鱒二"
+        },
+        {
+          "value": "遠藤周作",
+          "display": "遠藤周作"
+        }
+      ],
+      "answer": "大岡昇平",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校国語教科書・国語便覧",
+        "sourceFile": "bungaku.json"
+      }
+    },
+    {
+      "id": "bungaku-072",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "現代",
+      "prompt": "広島の原爆被害を題材にした戦後の小説『黒い雨』の作者はだれ？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "『黒い雨』は井伏鱒二が資料や体験者の手記をもとに書いた小説です。原爆投下後の人々の暮らしと後遺症に向き合う姿が描かれています。",
+      "choices": [
+        {
+          "value": "井伏鱒二",
+          "display": "井伏鱒二"
+        },
+        {
+          "value": "大岡昇平",
+          "display": "大岡昇平"
+        },
+        {
+          "value": "大江健三郎",
+          "display": "大江健三郎"
+        }
+      ],
+      "answer": "井伏鱒二",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校国語教科書・国語便覧",
+        "sourceFile": "bungaku.json"
+      }
+    },
+    {
+      "id": "bungaku-073",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "詩歌",
+      "prompt": "五・七・五・七・七の三十一音（みそひともじ）を基本とする日本の定型詩は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "短歌は五・七・五・七・七の三十一音を基本とする定型詩です。俳句は五・七・五を基本とし季語を用いる定型詩、川柳も五・七・五を基本としますが、季語に縛られず人事や世相を題材にすることが多い詩です。",
+      "choices": [
+        {
+          "value": "短歌",
+          "display": "短歌"
+        },
+        {
+          "value": "俳句",
+          "display": "俳句"
+        },
+        {
+          "value": "川柳",
+          "display": "川柳"
+        }
+      ],
+      "answer": "短歌",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学国語教科書・短歌の世界",
+        "sourceFile": "bungaku.json"
+      }
+    },
+    {
+      "id": "bungaku-074",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "詩歌",
+      "prompt": "五・七・五の十七音を基本とし、原則として季語を入れる日本の定型詩は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "俳句は五・七・五の十七音に季語を取り入れるのが基本の定型詩です。短歌は三十一音の定型詩、自由詩は音数や形式の決まりにとらわれない詩を指します。",
+      "choices": [
+        {
+          "value": "俳句",
+          "display": "俳句"
+        },
+        {
+          "value": "短歌",
+          "display": "短歌"
+        },
+        {
+          "value": "自由詩",
+          "display": "自由詩"
+        }
+      ],
+      "answer": "俳句",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学国語教科書・俳句の世界",
+        "sourceFile": "bungaku.json"
+      }
+    },
+    {
+      "id": "bungaku-075",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "詩歌",
+      "prompt": "「古池や蛙飛びこむ水の音」の句を詠んだ江戸時代の俳人はだれ？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「古池や蛙飛びこむ水の音」は松尾芭蕉の代表的な俳句（発句）です。静けさのなかに響く水音をとらえた一句として知られています。",
+      "choices": [
+        {
+          "value": "松尾芭蕉",
+          "display": "松尾芭蕉"
+        },
+        {
+          "value": "与謝蕪村",
+          "display": "与謝蕪村"
+        },
+        {
+          "value": "小林一茶",
+          "display": "小林一茶"
+        }
+      ],
+      "answer": "松尾芭蕉",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学国語教科書・俳句の世界",
+        "sourceFile": "bungaku.json"
+      }
+    },
+    {
+      "id": "bungaku-076",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "詩歌",
+      "prompt": "「菜の花や月は東に日は西に」の句を詠んだ江戸時代の俳人はだれ？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「菜の花や月は東に日は西に」は与謝蕪村の句です。画家でもあった蕪村らしく、一面の菜の花畑と東の月・西の夕日という雄大な風景が鮮やかに描かれています。",
+      "choices": [
+        {
+          "value": "与謝蕪村",
+          "display": "与謝蕪村"
+        },
+        {
+          "value": "松尾芭蕉",
+          "display": "松尾芭蕉"
+        },
+        {
+          "value": "小林一茶",
+          "display": "小林一茶"
+        }
+      ],
+      "answer": "与謝蕪村",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学国語教科書・俳句の世界",
+        "sourceFile": "bungaku.json"
+      }
+    },
+    {
+      "id": "bungaku-077",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "詩歌",
+      "prompt": "「やせ蛙負けるな一茶これにあり」の句を詠んだ江戸時代の俳人はだれ？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「やせ蛙負けるな一茶これにあり」は小林一茶の句です。小さな生き物への親しみや、自分の名前を句に詠み込む一茶らしい表現が見られます。",
+      "choices": [
+        {
+          "value": "小林一茶",
+          "display": "小林一茶"
+        },
+        {
+          "value": "与謝蕪村",
+          "display": "与謝蕪村"
+        },
+        {
+          "value": "正岡子規",
+          "display": "正岡子規"
+        }
+      ],
+      "answer": "小林一茶",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学国語教科書・俳句の世界",
+        "sourceFile": "bungaku.json"
+      }
+    },
+    {
+      "id": "bungaku-078",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "詩歌",
+      "prompt": "『銀も金も玉も何せむに』と子への愛を詠んだ『万葉集』の歌人は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "子どもへの深い愛情を歌ったこの歌は、奈良時代の歌人・山上憶良の作です。在原業平は『古今和歌集』の時代、紀貫之は『古今和歌集』の撰者として知られます。",
+      "choices": [
+        {
+          "value": "山上憶良",
+          "display": "山上憶良"
+        },
+        {
+          "value": "在原業平",
+          "display": "在原業平"
+        },
+        {
+          "value": "紀貫之",
+          "display": "紀貫之"
+        }
+      ],
+      "answer": "山上憶良",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学・高校国語教科書・万葉集",
+        "sourceFile": "bungaku.json"
+      }
+    },
+    {
+      "id": "bungaku-079",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "詩歌",
+      "prompt": "現代詩『朝のリレー』の作者はだれ？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "『朝のリレー』は谷川俊太郎が書いた詩です。地球のあちこちで朝を迎える人々が、バトンを渡すように朝をつないでいくようすが描かれています。",
+      "choices": [
+        {
+          "value": "谷川俊太郎",
+          "display": "谷川俊太郎"
+        },
+        {
+          "value": "まど・みちお",
+          "display": "まど・みちお"
+        },
+        {
+          "value": "茨木のり子",
+          "display": "茨木のり子"
+        }
+      ],
+      "answer": "谷川俊太郎",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学国語教科書・朝のリレー",
+        "sourceFile": "bungaku.json"
+      }
+    },
+    {
+      "id": "bungaku-080",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "詩歌",
+      "prompt": "「まだあげ初めし前髪の」で始まる詩『初恋』の作者はだれ？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "『初恋』は島崎藤村の詩集『若菜集』に収められた作品です。七五調のやわらかなリズムで、淡い初恋の思い出が歌われています。",
+      "choices": [
+        {
+          "value": "島崎藤村",
+          "display": "島崎藤村"
+        },
+        {
+          "value": "北原白秋",
+          "display": "北原白秋"
+        },
+        {
+          "value": "石川啄木",
+          "display": "石川啄木"
+        }
+      ],
+      "answer": "島崎藤村",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学国語教科書・国語便覧",
+        "sourceFile": "bungaku.json"
+      }
+    },
+    {
+      "id": "bungaku-081",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "詩歌",
+      "prompt": "「柿くへば鐘が鳴るなり法隆寺」の句を詠んだ明治時代の俳人はだれ？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「柿くへば鐘が鳴るなり法隆寺」は、明治時代に俳句や短歌の革新を進めた正岡子規の句です。高浜虚子は子規の門下、松尾芭蕉は江戸時代の俳人です。",
+      "choices": [
+        {
+          "value": "正岡子規",
+          "display": "正岡子規"
+        },
+        {
+          "value": "高浜虚子",
+          "display": "高浜虚子"
+        },
+        {
+          "value": "松尾芭蕉",
+          "display": "松尾芭蕉"
+        }
+      ],
+      "answer": "正岡子規",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学国語教科書・正岡子規",
+        "sourceFile": "bungaku.json"
+      }
+    },
+    {
+      "id": "bungaku-082",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "詩歌",
+      "prompt": "「東海の小島の磯の白砂に」などの歌を収めた歌集『一握の砂』の作者はだれ？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "『一握の砂』は石川啄木の第一歌集です。生活の実感を三行書きの形式で表した短歌が多く収められています。",
+      "choices": [
+        {
+          "value": "石川啄木",
+          "display": "石川啄木"
+        },
+        {
+          "value": "与謝野晶子",
+          "display": "与謝野晶子"
+        },
+        {
+          "value": "斎藤茂吉",
+          "display": "斎藤茂吉"
+        }
+      ],
+      "answer": "石川啄木",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学・高校国語教科書・短歌",
+        "sourceFile": "bungaku.json"
+      }
+    },
+    {
+      "id": "bungaku-083",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "詩歌",
+      "prompt": "歌集『みだれ髪』の作者である明治時代の歌人はだれ？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "『みだれ髪』は与謝野晶子の歌集です。樋口一葉は『たけくらべ』などの小説家、俵万智は『サラダ記念日』で知られる現代の歌人です。",
+      "choices": [
+        {
+          "value": "与謝野晶子",
+          "display": "与謝野晶子"
+        },
+        {
+          "value": "樋口一葉",
+          "display": "樋口一葉"
+        },
+        {
+          "value": "俵万智",
+          "display": "俵万智"
+        }
+      ],
+      "answer": "与謝野晶子",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学・高校国語教科書・短歌",
+        "sourceFile": "bungaku.json"
+      }
+    },
+    {
+      "id": "bungaku-084",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "詩歌",
+      "prompt": "平安時代に醍醐天皇の命によって編纂された、最初の勅撰和歌集は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "『古今和歌集』は平安時代に編まれた最初の勅撰和歌集です。『万葉集』は勅撰和歌集ではなく奈良時代ごろに成立した最古の和歌集で、『新古今和歌集』は鎌倉時代初期の勅撰和歌集です。",
+      "choices": [
+        {
+          "value": "古今和歌集",
+          "display": "古今和歌集"
+        },
+        {
+          "value": "万葉集",
+          "display": "万葉集"
+        },
+        {
+          "value": "新古今和歌集",
+          "display": "新古今和歌集"
+        }
+      ],
+      "answer": "古今和歌集",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学・高校国語教科書・国語便覧",
+        "sourceFile": "bungaku.json"
+      }
+    },
+    {
+      "id": "bungaku-085",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "詩歌",
+      "prompt": "鎌倉時代初期に後鳥羽上皇の命によって編纂された勅撰和歌集は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "『新古今和歌集』は鎌倉時代初期に後鳥羽上皇の命で編まれた勅撰和歌集です。『古今和歌集』は平安時代の最初の勅撰集、『万葉集』は奈良時代ごろの和歌集です。",
+      "choices": [
+        {
+          "value": "新古今和歌集",
+          "display": "新古今和歌集"
+        },
+        {
+          "value": "古今和歌集",
+          "display": "古今和歌集"
+        },
+        {
+          "value": "万葉集",
+          "display": "万葉集"
+        }
+      ],
+      "answer": "新古今和歌集",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学・高校国語教科書・国語便覧",
+        "sourceFile": "bungaku.json"
+      }
+    },
+    {
+      "id": "bungaku-086",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "詩歌",
+      "prompt": "詩『わたしが一番きれいだったとき』の作者はだれ？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "『わたしが一番きれいだったとき』は戦後を生きた詩人・茨木のり子の作品です。金子みすゞは大正末〜昭和初期に活躍した童謡詩人、与謝野晶子は明治・大正期の歌人です。",
+      "choices": [
+        {
+          "value": "茨木のり子",
+          "display": "茨木のり子"
+        },
+        {
+          "value": "金子みすゞ",
+          "display": "金子みすゞ"
+        },
+        {
+          "value": "与謝野晶子",
+          "display": "与謝野晶子"
+        }
+      ],
+      "answer": "茨木のり子",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学3年・高校国語教科書",
+        "sourceFile": "bungaku.json"
+      }
+    },
+    {
+      "id": "bungaku-087",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "詩歌",
+      "prompt": "詩『私と小鳥と鈴と』の作者はだれ？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "『私と小鳥と鈴と』は童謡詩人・金子みすゞの作品です。それぞれの持つよさや違いを認め合う気持ちがやさしい言葉で表されています。",
+      "choices": [
+        {
+          "value": "金子みすゞ",
+          "display": "金子みすゞ"
+        },
+        {
+          "value": "茨木のり子",
+          "display": "茨木のり子"
+        },
+        {
+          "value": "まど・みちお",
+          "display": "まど・みちお"
+        }
+      ],
+      "answer": "金子みすゞ",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "小・中学国語教科書",
+        "sourceFile": "bungaku.json"
+      }
+    },
+    {
+      "id": "bungaku-088",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "詩歌",
+      "prompt": "詩『雨ニモマケズ』や詩集『春と修羅』を残した詩人・童話作家はだれ？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "『雨ニモマケズ』や『春と修羅』は宮沢賢治の作品です。高村光太郎は『道程』、中原中也は『山羊の歌』などの詩集を残しました。",
+      "choices": [
+        {
+          "value": "宮沢賢治",
+          "display": "宮沢賢治"
+        },
+        {
+          "value": "高村光太郎",
+          "display": "高村光太郎"
+        },
+        {
+          "value": "中原中也",
+          "display": "中原中也"
+        }
+      ],
+      "answer": "宮沢賢治",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学・高校国語教科書・国語便覧",
+        "sourceFile": "bungaku.json"
+      }
+    },
+    {
+      "id": "bungaku-089",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "詩歌",
+      "prompt": "詩集『道程』や『智恵子抄』の作者はだれ？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "『道程』と『智恵子抄』は高村光太郎の詩集です。彫刻家でもあった光太郎は、自身の生き方や妻・智恵子への思いなどを詩に表しました。",
+      "choices": [
+        {
+          "value": "高村光太郎",
+          "display": "高村光太郎"
+        },
+        {
+          "value": "萩原朔太郎",
+          "display": "萩原朔太郎"
+        },
+        {
+          "value": "中原中也",
+          "display": "中原中也"
+        }
+      ],
+      "answer": "高村光太郎",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校国語教科書・国語便覧",
+        "sourceFile": "bungaku.json"
+      }
+    },
+    {
+      "id": "bungaku-090",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "詩歌",
+      "prompt": "口語自由詩の表現を広げた詩集『月に吠える』の作者はだれ？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "『月に吠える』は萩原朔太郎の詩集です。現代の話し言葉を生かした口語自由詩の表現を深めた詩集として教科書や国語便覧で取り上げられます。",
+      "choices": [
+        {
+          "value": "萩原朔太郎",
+          "display": "萩原朔太郎"
+        },
+        {
+          "value": "高村光太郎",
+          "display": "高村光太郎"
+        },
+        {
+          "value": "三好達治",
+          "display": "三好達治"
+        }
+      ],
+      "answer": "萩原朔太郎",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校国語教科書・国語便覧",
+        "sourceFile": "bungaku.json"
+      }
+    },
+    {
+      "id": "bungaku-091",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "詩歌",
+      "prompt": "詩集『山羊の歌』や「汚れつちまつた悲しみに……」で知られる詩人はだれ？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "『山羊の歌』は中原中也がまとめた第一詩集です。萩原朔太郎は『月に吠える』を、立原道造は『萱草に寄す』などを残しました。",
+      "choices": [
+        {
+          "value": "中原中也",
+          "display": "中原中也"
+        },
+        {
+          "value": "萩原朔太郎",
+          "display": "萩原朔太郎"
+        },
+        {
+          "value": "立原道造",
+          "display": "立原道造"
+        }
+      ],
+      "answer": "中原中也",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校国語教科書・国語便覧",
+        "sourceFile": "bungaku.json"
+      }
+    },
+    {
+      "id": "bungaku-092",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "詩歌",
+      "prompt": "詩集『二十億光年の孤独』の作者はだれ？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "『二十億光年の孤独』は谷川俊太郎の第一詩集です。宇宙の広がりのなかで感じる孤独や人と人とのつながりを平明な言葉で歌っています。",
+      "choices": [
+        {
+          "value": "谷川俊太郎",
+          "display": "谷川俊太郎"
+        },
+        {
+          "value": "茨木のり子",
+          "display": "茨木のり子"
+        },
+        {
+          "value": "まど・みちお",
+          "display": "まど・みちお"
+        }
+      ],
+      "answer": "谷川俊太郎",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校国語教科書・国語便覧",
+        "sourceFile": "bungaku.json"
+      }
+    },
+    {
+      "id": "bungaku-093",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "詩歌",
+      "prompt": "歌集『赤光』の作者はだれ？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "『赤光』は斎藤茂吉の第一歌集です。正岡子規の写生の考えを受け継ぎながら、激しい感情を込めた短歌を多く詠みました。",
+      "choices": [
+        {
+          "value": "斎藤茂吉",
+          "display": "斎藤茂吉"
+        },
+        {
+          "value": "石川啄木",
+          "display": "石川啄木"
+        },
+        {
+          "value": "北原白秋",
+          "display": "北原白秋"
+        }
+      ],
+      "answer": "斎藤茂吉",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校国語教科書・国語便覧",
+        "sourceFile": "bungaku.json"
+      }
+    },
+    {
+      "id": "bungaku-094",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "詩歌",
+      "prompt": "現代短歌の歌集『サラダ記念日』の作者はだれ？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "『サラダ記念日』は俵万智の歌集で、日常の話し言葉を取り入れた現代短歌で広く親しまれています。与謝野晶子は『みだれ髪』、斎藤茂吉は『赤光』の歌人です。",
+      "choices": [
+        {
+          "value": "俵万智",
+          "display": "俵万智"
+        },
+        {
+          "value": "与謝野晶子",
+          "display": "与謝野晶子"
+        },
+        {
+          "value": "斎藤茂吉",
+          "display": "斎藤茂吉"
+        }
+      ],
+      "answer": "俵万智",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校国語教科書・国語便覧",
+        "sourceFile": "bungaku.json"
+      }
+    },
+    {
+      "id": "bungaku-095",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "詩歌",
+      "prompt": "『新古今和歌集』の代表的な歌人で、家集『山家集（さんかしゅう）』を残した人物はだれ？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "『山家集』を残したのは平安時代末期から鎌倉時代初期の歌人・西行です。山部赤人は『万葉集』の時代、紀貫之は『古今和歌集』の時代の歌人です。",
+      "choices": [
+        {
+          "value": "西行",
+          "display": "西行"
+        },
+        {
+          "value": "山部赤人",
+          "display": "山部赤人"
+        },
+        {
+          "value": "紀貫之",
+          "display": "紀貫之"
+        }
+      ],
+      "answer": "西行",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校「言語文化」教科書・国語便覧",
+        "sourceFile": "bungaku.json"
+      }
+    },
+    {
+      "id": "bungaku-096",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "詩歌",
+      "prompt": "詩集『邪宗門』や『思ひ出』を書き、童謡の作詞でも知られる詩人はだれ？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "『邪宗門』と『思ひ出』は北原白秋の詩集です。白秋は「からたちの花」や「待ちぼうけ」などの童謡の作詞でもよく知られています。",
+      "choices": [
+        {
+          "value": "北原白秋",
+          "display": "北原白秋"
+        },
+        {
+          "value": "島崎藤村",
+          "display": "島崎藤村"
+        },
+        {
+          "value": "室生犀星",
+          "display": "室生犀星"
+        }
+      ],
+      "answer": "北原白秋",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校国語教科書・国語便覧",
+        "sourceFile": "bungaku.json"
+      }
+    }
+  ]
+}

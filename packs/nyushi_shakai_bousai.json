@@ -1,0 +1,4672 @@
+{
+  "schemaVersion": 1,
+  "pack": {
+    "id": "study.content.nyushi_shakai_bousai",
+    "version": 1,
+    "title": "高校入試 地域防災と災害への備え",
+    "mode": "single",
+    "gradeBand": [
+      "中2"
+    ],
+    "settings": {
+      "choiceCount": 3,
+      "shuffleEachPresentation": true
+    },
+    "source": {
+      "path": "content/nyushi_shakai_bousai.json",
+      "adoptionStatus": "DONE"
+    }
+  },
+  "items": [
+    {
+      "id": "nyushi_shakai_bousai-001",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "災害情報と避難",
+      "prompt": "地震や洪水の危険区域を調べる地図の一般名は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「ハザードマップ」がこの場合の適切な答えです。",
+      "choices": [
+        {
+          "value": "ハザードマップ",
+          "display": "ハザードマップ"
+        },
+        {
+          "value": "路線図",
+          "display": "路線図"
+        },
+        {
+          "value": "天気図",
+          "display": "天気図"
+        }
+      ],
+      "answer": "ハザードマップ",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・地域防災",
+        "sourceFile": "nyushi_shakai_bousai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai_bousai-002",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "災害情報と避難",
+      "prompt": "ハザードマップの色分けで確かめるものは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「自宅周辺の災害リスク」がこの場合の適切な答えです。",
+      "choices": [
+        {
+          "value": "地域の人口密度",
+          "display": "地域の人口密度"
+        },
+        {
+          "value": "自宅周辺の災害リスク",
+          "display": "自宅周辺の災害リスク"
+        },
+        {
+          "value": "交通機関の運行時刻",
+          "display": "交通機関の運行時刻"
+        }
+      ],
+      "answer": "自宅周辺の災害リスク",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・地域防災",
+        "sourceFile": "nyushi_shakai_bousai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai_bousai-003",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "災害情報と避難",
+      "prompt": "徒歩で避難経路を事前に確認する主な目的は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "経路を歩いて確かめると、道沿いの危険箇所を把握できます。",
+      "choices": [
+        {
+          "value": "近くの店の営業時間を調べる",
+          "display": "近くの店の営業時間を調べる"
+        },
+        {
+          "value": "地域の人口を数える",
+          "display": "地域の人口を数える"
+        },
+        {
+          "value": "道沿いの危険箇所を把握する",
+          "display": "道沿いの危険箇所を把握する"
+        }
+      ],
+      "answer": "道沿いの危険箇所を把握する",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・地域防災",
+        "sourceFile": "nyushi_shakai_bousai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai_bousai-004",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "災害情報と避難",
+      "prompt": "離れて被災した家族が再会するため先に決めることは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「連絡方法と集合先」がこの場合の適切な答えです。",
+      "choices": [
+        {
+          "value": "連絡方法と集合先",
+          "display": "連絡方法と集合先"
+        },
+        {
+          "value": "水・食料の備蓄量と保管場所",
+          "display": "水・食料の備蓄量と保管場所"
+        },
+        {
+          "value": "家具固定の場所と器具",
+          "display": "家具固定の場所と器具"
+        }
+      ],
+      "answer": "連絡方法と集合先",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・地域防災",
+        "sourceFile": "nyushi_shakai_bousai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai_bousai-005",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "災害情報と避難",
+      "prompt": "災害用伝言ダイヤルの番号は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "171が適切です。",
+      "choices": [
+        {
+          "value": "110",
+          "display": "110"
+        },
+        {
+          "value": "171",
+          "display": "171"
+        },
+        {
+          "value": "119",
+          "display": "119"
+        }
+      ],
+      "answer": "171",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・地域防災",
+        "sourceFile": "nyushi_shakai_bousai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai_bousai-006",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "災害情報と避難",
+      "prompt": "電話で安否を録音して伝えるサービスは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "災害用伝言ダイヤルが適切です。",
+      "choices": [
+        {
+          "value": "緊急地震速報",
+          "display": "緊急地震速報"
+        },
+        {
+          "value": "避難所案内板",
+          "display": "避難所案内板"
+        },
+        {
+          "value": "災害用伝言ダイヤル",
+          "display": "災害用伝言ダイヤル"
+        }
+      ],
+      "answer": "災害用伝言ダイヤル",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・地域防災",
+        "sourceFile": "nyushi_shakai_bousai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai_bousai-007",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "災害情報と避難",
+      "prompt": "災害時のSNS投稿の確かさを調べる手掛かりは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「発信元と日時」がこの場合の適切な答えです。",
+      "choices": [
+        {
+          "value": "発信元と日時",
+          "display": "発信元と日時"
+        },
+        {
+          "value": "写真の解像度と色",
+          "display": "写真の解像度と色"
+        },
+        {
+          "value": "投稿者のフォロワー数",
+          "display": "投稿者のフォロワー数"
+        }
+      ],
+      "answer": "発信元と日時",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・地域防災",
+        "sourceFile": "nyushi_shakai_bousai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai_bousai-008",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "災害情報と避難",
+      "prompt": "自治体から地域の警報をメールで受ける仕組みは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「自治体の防災メール」がこの場合の適切な答えです。",
+      "choices": [
+        {
+          "value": "自治体の広報紙",
+          "display": "自治体の広報紙"
+        },
+        {
+          "value": "自治体の防災メール",
+          "display": "自治体の防災メール"
+        },
+        {
+          "value": "避難所の掲示板",
+          "display": "避難所の掲示板"
+        }
+      ],
+      "answer": "自治体の防災メール",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・地域防災",
+        "sourceFile": "nyushi_shakai_bousai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai_bousai-009",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "災害情報と避難",
+      "prompt": "停電時、乾電池で放送を聞いて情報を得る機器は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "電池式ラジオが適切です。",
+      "choices": [
+        {
+          "value": "携帯型充電器",
+          "display": "携帯型充電器"
+        },
+        {
+          "value": "懐中電灯",
+          "display": "懐中電灯"
+        },
+        {
+          "value": "電池式ラジオ",
+          "display": "電池式ラジオ"
+        }
+      ],
+      "answer": "電池式ラジオ",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・地域防災",
+        "sourceFile": "nyushi_shakai_bousai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai_bousai-010",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "災害情報と避難",
+      "prompt": "スマートフォンで自治体の避難情報を受けるための設定は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "通知設定を有効にすると、自治体の避難情報を受け取りやすくなります。",
+      "choices": [
+        {
+          "value": "防災アプリの通知設定",
+          "display": "防災アプリの通知設定"
+        },
+        {
+          "value": "画面の明るさ設定",
+          "display": "画面の明るさ設定"
+        },
+        {
+          "value": "機内モードのオン設定",
+          "display": "機内モードのオン設定"
+        }
+      ],
+      "answer": "防災アプリの通知設定",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・地域防災",
+        "sourceFile": "nyushi_shakai_bousai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai_bousai-011",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "災害情報と避難",
+      "prompt": "避難所の開設状況を公式に発表する主体は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「自治体」がこの場合の適切な答えです。",
+      "choices": [
+        {
+          "value": "電力会社",
+          "display": "電力会社"
+        },
+        {
+          "value": "自治体",
+          "display": "自治体"
+        },
+        {
+          "value": "観光協会",
+          "display": "観光協会"
+        }
+      ],
+      "answer": "自治体",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・地域防災",
+        "sourceFile": "nyushi_shakai_bousai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai_bousai-012",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "災害情報と避難",
+      "prompt": "災害時にSNSで見た未確認情報への対応は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "公式情報で確かめるが適切です。",
+      "choices": [
+        {
+          "value": "すぐに広く転送する",
+          "display": "すぐに広く転送する"
+        },
+        {
+          "value": "発信元を見ずに信じる",
+          "display": "発信元を見ずに信じる"
+        },
+        {
+          "value": "公式情報で確かめる",
+          "display": "公式情報で確かめる"
+        }
+      ],
+      "answer": "公式情報で確かめる",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・地域防災",
+        "sourceFile": "nyushi_shakai_bousai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai_bousai-013",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "災害情報と避難",
+      "prompt": "避難はいつ始めるのが安全？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「危険が迫る前」がこの場合の適切な答えです。",
+      "choices": [
+        {
+          "value": "危険が迫る前",
+          "display": "危険が迫る前"
+        },
+        {
+          "value": "浸水が始まってから",
+          "display": "浸水が始まってから"
+        },
+        {
+          "value": "暗くなって周囲が見えなくなってから",
+          "display": "暗くなって周囲が見えなくなってから"
+        }
+      ],
+      "answer": "危険が迫る前",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・地域防災",
+        "sourceFile": "nyushi_shakai_bousai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai_bousai-014",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "災害情報と避難",
+      "prompt": "避難先を複数決めておくのはどんな場合に役立つ？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "予定した避難先が使えない場合が適切です。",
+      "choices": [
+        {
+          "value": "電子決済が使えない場合",
+          "display": "電子決済が使えない場合"
+        },
+        {
+          "value": "予定した避難先が使えない場合",
+          "display": "予定した避難先が使えない場合"
+        },
+        {
+          "value": "家族の予定が変わらない場合",
+          "display": "家族の予定が変わらない場合"
+        }
+      ],
+      "answer": "予定した避難先が使えない場合",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・地域防災",
+        "sourceFile": "nyushi_shakai_bousai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai_bousai-015",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "災害情報と避難",
+      "prompt": "避難経路を複数考えるのはどんな場合に役立つ？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "予定した道が通れない場合が適切です。",
+      "choices": [
+        {
+          "value": "電子決済が使えない場合",
+          "display": "電子決済が使えない場合"
+        },
+        {
+          "value": "避難所の名前を忘れた場合",
+          "display": "避難所の名前を忘れた場合"
+        },
+        {
+          "value": "予定した道が通れない場合",
+          "display": "予定した道が通れない場合"
+        }
+      ],
+      "answer": "予定した道が通れない場合",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・地域防災",
+        "sourceFile": "nyushi_shakai_bousai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai_bousai-016",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "災害情報と避難",
+      "prompt": "「高齢者等避難」が発令されたとき、早めの避難を求められるのは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "避難に時間がかかる人は、危険な場所から早めに避難します。",
+      "choices": [
+        {
+          "value": "高齢者や避難に時間がかかる人",
+          "display": "高齢者や避難に時間がかかる人"
+        },
+        {
+          "value": "避難所を運営する自治体職員",
+          "display": "避難所を運営する自治体職員"
+        },
+        {
+          "value": "河川の水位を観測する担当者",
+          "display": "河川の水位を観測する担当者"
+        }
+      ],
+      "answer": "高齢者や避難に時間がかかる人",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・地域防災",
+        "sourceFile": "nyushi_shakai_bousai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai_bousai-017",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "災害情報と避難",
+      "prompt": "土砂災害の前兆として注意する現象は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "斜面の亀裂は土砂災害の前兆の一つです。",
+      "choices": [
+        {
+          "value": "街灯が点灯しない",
+          "display": "街灯が点灯しない"
+        },
+        {
+          "value": "斜面に亀裂が生じる",
+          "display": "斜面に亀裂が生じる"
+        },
+        {
+          "value": "郵便受けが満杯になる",
+          "display": "郵便受けが満杯になる"
+        }
+      ],
+      "answer": "斜面に亀裂が生じる",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・地域防災",
+        "sourceFile": "nyushi_shakai_bousai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai_bousai-018",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "災害情報と避難",
+      "prompt": "増水した川から避難する時、安全な行動は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「川に近づかず高い場所へ移る」がこの場合の適切な答えです。",
+      "choices": [
+        {
+          "value": "橋から流れを見下ろす",
+          "display": "橋から流れを見下ろす"
+        },
+        {
+          "value": "川を歩いて渡る",
+          "display": "川を歩いて渡る"
+        },
+        {
+          "value": "川に近づかず高い場所へ移る",
+          "display": "川に近づかず高い場所へ移る"
+        }
+      ],
+      "answer": "川に近づかず高い場所へ移る",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・地域防災",
+        "sourceFile": "nyushi_shakai_bousai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai_bousai-019",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "災害情報と避難",
+      "prompt": "警戒レベル5に対応する避難情報は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "警戒レベル5は「緊急安全確保」で、災害の発生または切迫を示します。",
+      "choices": [
+        {
+          "value": "緊急安全確保",
+          "display": "緊急安全確保"
+        },
+        {
+          "value": "高齢者等避難",
+          "display": "高齢者等避難"
+        },
+        {
+          "value": "避難指示",
+          "display": "避難指示"
+        }
+      ],
+      "answer": "緊急安全確保",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・地域防災",
+        "sourceFile": "nyushi_shakai_bousai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai_bousai-020",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "災害情報と避難",
+      "prompt": "津波は一度引いた後、どうなることがある？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "津波は何度も押し寄せることがあるため、警報が続く間は避難を続けます。",
+      "choices": [
+        {
+          "value": "一度引けば二度と来ない",
+          "display": "一度引けば二度と来ない"
+        },
+        {
+          "value": "何度も繰り返し押し寄せる",
+          "display": "何度も繰り返し押し寄せる"
+        },
+        {
+          "value": "必ず最初より小さくなる",
+          "display": "必ず最初より小さくなる"
+        }
+      ],
+      "answer": "何度も繰り返し押し寄せる",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・地域防災",
+        "sourceFile": "nyushi_shakai_bousai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai_bousai-021",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "災害情報と避難",
+      "prompt": "洪水時に地下道を避ける理由は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "理由は「急に浸水するおそれ」です。",
+      "choices": [
+        {
+          "value": "道路が凍結するおそれ",
+          "display": "道路が凍結するおそれ"
+        },
+        {
+          "value": "地面が熱くなるおそれ",
+          "display": "地面が熱くなるおそれ"
+        },
+        {
+          "value": "急に浸水するおそれ",
+          "display": "急に浸水するおそれ"
+        }
+      ],
+      "answer": "急に浸水するおそれ",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・地域防災",
+        "sourceFile": "nyushi_shakai_bousai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai_bousai-022",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "災害情報と避難",
+      "prompt": "浸水しない安全な上階があり、洪水時に外へ出る方が危険なら？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "その上階が浸水せず建物も安全で、屋外へ出る方が危険な場合に限り、上階で身の安全を確保します。",
+      "choices": [
+        {
+          "value": "建物の上階へ移る",
+          "display": "建物の上階へ移る"
+        },
+        {
+          "value": "地下へ移動する",
+          "display": "地下へ移動する"
+        },
+        {
+          "value": "窓際で外を見る",
+          "display": "窓際で外を見る"
+        }
+      ],
+      "answer": "建物の上階へ移る",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・地域防災",
+        "sourceFile": "nyushi_shakai_bousai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai_bousai-023",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "災害情報と避難",
+      "prompt": "避難所へ向かう前にまず確認する情報は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「開設状況」がこの場合の適切な答えです。",
+      "choices": [
+        {
+          "value": "避難所の建築年",
+          "display": "避難所の建築年"
+        },
+        {
+          "value": "開設状況",
+          "display": "開設状況"
+        },
+        {
+          "value": "駐車場の区画数",
+          "display": "駐車場の区画数"
+        }
+      ],
+      "answer": "開設状況",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・地域防災",
+        "sourceFile": "nyushi_shakai_bousai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai_bousai-024",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "災害情報と避難",
+      "prompt": "避難情報の言葉を平時に学ぶ利点は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "避難情報の意味を知っておくと、状況に応じて行動しやすくなります。",
+      "choices": [
+        {
+          "value": "避難情報を待たずに済む",
+          "display": "避難情報を待たずに済む"
+        },
+        {
+          "value": "災害の発生を止められる",
+          "display": "災害の発生を止められる"
+        },
+        {
+          "value": "迷わず行動しやすい",
+          "display": "迷わず行動しやすい"
+        }
+      ],
+      "answer": "迷わず行動しやすい",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・地域防災",
+        "sourceFile": "nyushi_shakai_bousai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai_bousai-025",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "災害情報と避難",
+      "prompt": "土砂崩れの危険箇所を通る避難路はどうする？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「危険箇所を通らない経路を選ぶ」がこの場合の適切な答えです。",
+      "choices": [
+        {
+          "value": "危険箇所を通らない経路を選ぶ",
+          "display": "危険箇所を通らない経路を選ぶ"
+        },
+        {
+          "value": "最短の崖沿いの道を選ぶ",
+          "display": "最短の崖沿いの道を選ぶ"
+        },
+        {
+          "value": "増水した橋を渡る",
+          "display": "増水した橋を渡る"
+        }
+      ],
+      "answer": "危険箇所を通らない経路を選ぶ",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・地域防災",
+        "sourceFile": "nyushi_shakai_bousai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai_bousai-026",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "災害情報と避難",
+      "prompt": "土砂災害が迫り、外へ出るのが危険なとき、屋内で移る場所は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "外へ移動する方が危険な場合は、崖から離れた上階で身の安全を確保します。",
+      "choices": [
+        {
+          "value": "崖に面した1階の部屋",
+          "display": "崖に面した1階の部屋"
+        },
+        {
+          "value": "崖から離れた2階以上の部屋",
+          "display": "崖から離れた2階以上の部屋"
+        },
+        {
+          "value": "半地下の車庫",
+          "display": "半地下の車庫"
+        }
+      ],
+      "answer": "崖から離れた2階以上の部屋",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・地域防災",
+        "sourceFile": "nyushi_shakai_bousai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai_bousai-027",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "災害情報と避難",
+      "prompt": "指定緊急避難場所と指定避難所の役割を確かめる理由は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「災害時に必要な機能が異なる」がこの場合の適切な答えです。",
+      "choices": [
+        {
+          "value": "どちらも同じ役割だから",
+          "display": "どちらも同じ役割だから"
+        },
+        {
+          "value": "どちらも行政手続きの窓口だから",
+          "display": "どちらも行政手続きの窓口だから"
+        },
+        {
+          "value": "災害時に必要な機能が異なる",
+          "display": "災害時に必要な機能が異なる"
+        }
+      ],
+      "answer": "災害時に必要な機能が異なる",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・地域防災",
+        "sourceFile": "nyushi_shakai_bousai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai_bousai-028",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "災害情報と避難",
+      "prompt": "警報解除後に危険地域へ戻る前にすることは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "警報解除後も、自治体などの安全情報を確認してから行動します。",
+      "choices": [
+        {
+          "value": "自治体等の安全情報を待つ",
+          "display": "自治体等の安全情報を待つ"
+        },
+        {
+          "value": "安全確認なしで急いで戻る",
+          "display": "安全確認なしで急いで戻る"
+        },
+        {
+          "value": "うわさだけを信じて戻る",
+          "display": "うわさだけを信じて戻る"
+        }
+      ],
+      "answer": "自治体等の安全情報を待つ",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・地域防災",
+        "sourceFile": "nyushi_shakai_bousai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai_bousai-029",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "災害情報と避難",
+      "prompt": "大雨時に崖や川沿いの経路を避ける理由は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "崖や川の近くは、土砂災害や洪水に巻き込まれる危険があります。",
+      "choices": [
+        {
+          "value": "店が早く閉まることが多い",
+          "display": "店が早く閉まることが多い"
+        },
+        {
+          "value": "土砂や洪水の危険がある",
+          "display": "土砂や洪水の危険がある"
+        },
+        {
+          "value": "歩く距離を短くできる",
+          "display": "歩く距離を短くできる"
+        }
+      ],
+      "answer": "土砂や洪水の危険がある",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・地域防災",
+        "sourceFile": "nyushi_shakai_bousai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai_bousai-030",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "災害情報と避難",
+      "prompt": "浸水した道路をどうしても歩く場合に適した履物は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "脱げにくい靴は、歩行中に足を取られる危険を減らします。",
+      "choices": [
+        {
+          "value": "脱げやすい長靴",
+          "display": "脱げやすい長靴"
+        },
+        {
+          "value": "裸足やサンダル",
+          "display": "裸足やサンダル"
+        },
+        {
+          "value": "ひもで結べる運動靴",
+          "display": "ひもで結べる運動靴"
+        }
+      ],
+      "answer": "ひもで結べる運動靴",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・地域防災",
+        "sourceFile": "nyushi_shakai_bousai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai_bousai-031",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "家庭の備え",
+      "prompt": "飲料水の備蓄量の目安としてよく示されるのは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "家庭では「一人一日約3リットル」を選びます。",
+      "choices": [
+        {
+          "value": "一人一日約3リットル",
+          "display": "一人一日約3リットル"
+        },
+        {
+          "value": "一人一日約1リットル",
+          "display": "一人一日約1リットル"
+        },
+        {
+          "value": "一人一日約5リットル",
+          "display": "一人一日約5リットル"
+        }
+      ],
+      "answer": "一人一日約3リットル",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・地域防災",
+        "sourceFile": "nyushi_shakai_bousai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai_bousai-032",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "家庭の備え",
+      "prompt": "水や食料を無理なく備蓄する方法は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "使った分を買い足すローリングストックが適切です。",
+      "choices": [
+        {
+          "value": "一度に大量購入して期限を見ない",
+          "display": "一度に大量購入して期限を見ない"
+        },
+        {
+          "value": "使った分を買い足すローリングストック",
+          "display": "使った分を買い足すローリングストック"
+        },
+        {
+          "value": "災害が起きてから買い始める",
+          "display": "災害が起きてから買い始める"
+        }
+      ],
+      "answer": "使った分を買い足すローリングストック",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・地域防災",
+        "sourceFile": "nyushi_shakai_bousai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai_bousai-033",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "家庭の備え",
+      "prompt": "給水所から水を持ち帰る備えとして適する物は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "清潔でふたが閉まる容器なら、水を衛生的に運びやすくなります。",
+      "choices": [
+        {
+          "value": "口の開いた段ボール箱",
+          "display": "口の開いた段ボール箱"
+        },
+        {
+          "value": "穴や汚れのある容器",
+          "display": "穴や汚れのある容器"
+        },
+        {
+          "value": "ふたの閉まる清潔な給水容器",
+          "display": "ふたの閉まる清潔な給水容器"
+        }
+      ],
+      "answer": "ふたの閉まる清潔な給水容器",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・地域防災",
+        "sourceFile": "nyushi_shakai_bousai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai_bousai-034",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "家庭の備え",
+      "prompt": "家庭の備蓄食に向く食品の条件は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「常温で保存でき食べ慣れている」がこの場合の適切な答えです。",
+      "choices": [
+        {
+          "value": "常温で保存でき食べ慣れている",
+          "display": "常温で保存でき食べ慣れている"
+        },
+        {
+          "value": "冷蔵保存が必要で加熱必須",
+          "display": "冷蔵保存が必要で加熱必須"
+        },
+        {
+          "value": "期限が短くすぐ傷む",
+          "display": "期限が短くすぐ傷む"
+        }
+      ],
+      "answer": "常温で保存でき食べ慣れている",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・地域防災",
+        "sourceFile": "nyushi_shakai_bousai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai_bousai-035",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "家庭の備え",
+      "prompt": "停電に備えて用意する持ち運べる明かりは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "家庭では「懐中電灯」を選びます。",
+      "choices": [
+        {
+          "value": "電気スタンド",
+          "display": "電気スタンド"
+        },
+        {
+          "value": "懐中電灯",
+          "display": "懐中電灯"
+        },
+        {
+          "value": "天井の照明器具",
+          "display": "天井の照明器具"
+        }
+      ],
+      "answer": "懐中電灯",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・地域防災",
+        "sourceFile": "nyushi_shakai_bousai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai_bousai-036",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "家庭の備え",
+      "prompt": "乾電池式の懐中電灯と一緒に備えるものは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "家庭では「予備電池」を選びます。",
+      "choices": [
+        {
+          "value": "充電ケーブル",
+          "display": "充電ケーブル"
+        },
+        {
+          "value": "モバイルWi-Fi",
+          "display": "モバイルWi-Fi"
+        },
+        {
+          "value": "予備電池",
+          "display": "予備電池"
+        }
+      ],
+      "answer": "予備電池",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・地域防災",
+        "sourceFile": "nyushi_shakai_bousai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai_bousai-037",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "家庭の備え",
+      "prompt": "断水時に水洗トイレが使えない場合に備える用品は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "家庭では「携帯トイレ」を選びます。",
+      "choices": [
+        {
+          "value": "携帯トイレ",
+          "display": "携帯トイレ"
+        },
+        {
+          "value": "ウェットティッシュ",
+          "display": "ウェットティッシュ"
+        },
+        {
+          "value": "消臭剤",
+          "display": "消臭剤"
+        }
+      ],
+      "answer": "携帯トイレ",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・地域防災",
+        "sourceFile": "nyushi_shakai_bousai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai_bousai-038",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "家庭の備え",
+      "prompt": "持病のある人が避難袋に用意する医薬品は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "家庭では「常用薬と薬の情報」を選びます。",
+      "choices": [
+        {
+          "value": "包帯とばんそうこう",
+          "display": "包帯とばんそうこう"
+        },
+        {
+          "value": "常用薬と薬の情報",
+          "display": "常用薬と薬の情報"
+        },
+        {
+          "value": "消毒液とガーゼ",
+          "display": "消毒液とガーゼ"
+        }
+      ],
+      "answer": "常用薬と薬の情報",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・地域防災",
+        "sourceFile": "nyushi_shakai_bousai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai_bousai-039",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "家庭の備え",
+      "prompt": "乳幼児のいる家庭で備蓄するものは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "家庭では「乳児用ミルクとおむつ」を選びます。",
+      "choices": [
+        {
+          "value": "介護用おむつ",
+          "display": "介護用おむつ"
+        },
+        {
+          "value": "ペット用フード",
+          "display": "ペット用フード"
+        },
+        {
+          "value": "乳児用ミルクとおむつ",
+          "display": "乳児用ミルクとおむつ"
+        }
+      ],
+      "answer": "乳児用ミルクとおむつ",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・地域防災",
+        "sourceFile": "nyushi_shakai_bousai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai_bousai-040",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "家庭の備え",
+      "prompt": "補聴器を使う人が避難袋に備える品は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "家庭では「補聴器の予備電池」を選びます。",
+      "choices": [
+        {
+          "value": "補聴器の予備電池",
+          "display": "補聴器の予備電池"
+        },
+        {
+          "value": "乳児用ミルク",
+          "display": "乳児用ミルク"
+        },
+        {
+          "value": "ペット用リード",
+          "display": "ペット用リード"
+        }
+      ],
+      "answer": "補聴器の予備電池",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・地域防災",
+        "sourceFile": "nyushi_shakai_bousai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai_bousai-041",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "家庭の備え",
+      "prompt": "避難時にペットを運ぶための用具は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "家庭では「ケージ」を選びます。",
+      "choices": [
+        {
+          "value": "ペットフード",
+          "display": "ペットフード"
+        },
+        {
+          "value": "ケージ",
+          "display": "ケージ"
+        },
+        {
+          "value": "水入れ",
+          "display": "水入れ"
+        }
+      ],
+      "answer": "ケージ",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・地域防災",
+        "sourceFile": "nyushi_shakai_bousai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai_bousai-042",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "家庭の備え",
+      "prompt": "停電時に携帯電話の充電を補う備えは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "家庭では「携帯型充電器」を選びます。",
+      "choices": [
+        {
+          "value": "電池式ラジオ",
+          "display": "電池式ラジオ"
+        },
+        {
+          "value": "懐中電灯",
+          "display": "懐中電灯"
+        },
+        {
+          "value": "携帯型充電器",
+          "display": "携帯型充電器"
+        }
+      ],
+      "answer": "携帯型充電器",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・地域防災",
+        "sourceFile": "nyushi_shakai_bousai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai_bousai-043",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "家庭の備え",
+      "prompt": "家でガス臭い時、してはいけない行動は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "ガス臭い時は火気を使わず、電気のスイッチを操作せず、窓や戸を開けて屋外へ出て連絡します。",
+      "choices": [
+        {
+          "value": "電灯や換気扇のスイッチを操作",
+          "display": "電灯や換気扇のスイッチを操作"
+        },
+        {
+          "value": "窓や戸を開ける",
+          "display": "窓や戸を開ける"
+        },
+        {
+          "value": "屋外へ出てガス会社へ連絡",
+          "display": "屋外へ出てガス会社へ連絡"
+        }
+      ],
+      "answer": "電灯や換気扇のスイッチを操作",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "都市ガスの漏えい時の対応",
+        "sourceFile": "nyushi_shakai_bousai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai_bousai-044",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "家庭の備え",
+      "prompt": "寝室の安全を高める家具の置き方は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "家庭では「寝床のそばに高い家具を置かない」を選びます。",
+      "choices": [
+        {
+          "value": "窓際に高い棚を置く",
+          "display": "窓際に高い棚を置く"
+        },
+        {
+          "value": "寝床のそばに高い家具を置かない",
+          "display": "寝床のそばに高い家具を置かない"
+        },
+        {
+          "value": "出口の前に家具を置く",
+          "display": "出口の前に家具を置く"
+        }
+      ],
+      "answer": "寝床のそばに高い家具を置かない",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・地域防災",
+        "sourceFile": "nyushi_shakai_bousai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai_bousai-045",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "家庭の備え",
+      "prompt": "地震時に避難口を確保するため、してはいけないことは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「家具を出入口に置く」がこの場合の適切な答えです。",
+      "choices": [
+        {
+          "value": "出入口付近を整理する",
+          "display": "出入口付近を整理する"
+        },
+        {
+          "value": "家具を壁に固定する",
+          "display": "家具を壁に固定する"
+        },
+        {
+          "value": "家具を出入口に置く",
+          "display": "家具を出入口に置く"
+        }
+      ],
+      "answer": "家具を出入口に置く",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・地域防災",
+        "sourceFile": "nyushi_shakai_bousai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai_bousai-046",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "家庭の備え",
+      "prompt": "火災の早期発見に役立つ住宅設備は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "家庭では「住宅用火災警報器」を選びます。",
+      "choices": [
+        {
+          "value": "住宅用火災警報器",
+          "display": "住宅用火災警報器"
+        },
+        {
+          "value": "消火器",
+          "display": "消火器"
+        },
+        {
+          "value": "ガス漏れ警報器",
+          "display": "ガス漏れ警報器"
+        }
+      ],
+      "answer": "住宅用火災警報器",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・地域防災",
+        "sourceFile": "nyushi_shakai_bousai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai_bousai-047",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "家庭の備え",
+      "prompt": "避難用の靴を玄関に用意する理由は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "理由は「破片から足を守る」です。",
+      "choices": [
+        {
+          "value": "頭を守る",
+          "display": "頭を守る"
+        },
+        {
+          "value": "破片から足を守る",
+          "display": "破片から足を守る"
+        },
+        {
+          "value": "手を守る",
+          "display": "手を守る"
+        }
+      ],
+      "answer": "破片から足を守る",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・地域防災",
+        "sourceFile": "nyushi_shakai_bousai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai_bousai-048",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "家庭の備え",
+      "prompt": "避難食でアレルギーを避けるため確認する表示は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "家庭では「アレルギー物質の表示」を選びます。",
+      "choices": [
+        {
+          "value": "賞味期限",
+          "display": "賞味期限"
+        },
+        {
+          "value": "保存方法",
+          "display": "保存方法"
+        },
+        {
+          "value": "アレルギー物質の表示",
+          "display": "アレルギー物質の表示"
+        }
+      ],
+      "answer": "アレルギー物質の表示",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・地域防災",
+        "sourceFile": "nyushi_shakai_bousai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai_bousai-049",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "家庭の備え",
+      "prompt": "備蓄品の期限切れを防ぐ方法は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "方法は「定期的に点検する」です。",
+      "choices": [
+        {
+          "value": "定期的に点検する",
+          "display": "定期的に点検する"
+        },
+        {
+          "value": "袋を封じたまま確認しない",
+          "display": "袋を封じたまま確認しない"
+        },
+        {
+          "value": "使い切るまで補充しない",
+          "display": "使い切るまで補充しない"
+        }
+      ],
+      "answer": "定期的に点検する",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・地域防災",
+        "sourceFile": "nyushi_shakai_bousai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai_bousai-050",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "家庭の備え",
+      "prompt": "非常用持ち出し袋を置く場所は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「出口近くのすぐ持ち出せる場所」がこの場合の適切な答えです。",
+      "choices": [
+        {
+          "value": "鍵のかかる物置の奥",
+          "display": "鍵のかかる物置の奥"
+        },
+        {
+          "value": "出口近くのすぐ持ち出せる場所",
+          "display": "出口近くのすぐ持ち出せる場所"
+        },
+        {
+          "value": "床下収納の奥",
+          "display": "床下収納の奥"
+        }
+      ],
+      "answer": "出口近くのすぐ持ち出せる場所",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・地域防災",
+        "sourceFile": "nyushi_shakai_bousai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai_bousai-051",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "家庭の備え",
+      "prompt": "停電時に食事を加熱する器具は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "家庭では「カセットこんろ」を選びます。",
+      "choices": [
+        {
+          "value": "電気ポット",
+          "display": "電気ポット"
+        },
+        {
+          "value": "電子レンジ",
+          "display": "電子レンジ"
+        },
+        {
+          "value": "カセットこんろ",
+          "display": "カセットこんろ"
+        }
+      ],
+      "answer": "カセットこんろ",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・地域防災",
+        "sourceFile": "nyushi_shakai_bousai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai_bousai-052",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "家庭の備え",
+      "prompt": "カセットコンロの燃料として備えるものは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "カセットボンベが適切です。",
+      "choices": [
+        {
+          "value": "カセットボンベ",
+          "display": "カセットボンベ"
+        },
+        {
+          "value": "単一乾電池",
+          "display": "単一乾電池"
+        },
+        {
+          "value": "飲料水",
+          "display": "飲料水"
+        }
+      ],
+      "answer": "カセットボンベ",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・地域防災",
+        "sourceFile": "nyushi_shakai_bousai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai_bousai-053",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "家庭の備え",
+      "prompt": "停電中に冷蔵庫の冷気を保つには？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「扉の開閉を減らす」がこの場合の適切な答えです。",
+      "choices": [
+        {
+          "value": "扉を開けたままにする",
+          "display": "扉を開けたままにする"
+        },
+        {
+          "value": "扉の開閉を減らす",
+          "display": "扉の開閉を減らす"
+        },
+        {
+          "value": "食品を何度も出し入れする",
+          "display": "食品を何度も出し入れする"
+        }
+      ],
+      "answer": "扉の開閉を減らす",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・地域防災",
+        "sourceFile": "nyushi_shakai_bousai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai_bousai-054",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "家庭の備え",
+      "prompt": "避難袋の重さを決める基準は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「自分で安全に運べる重さ」がこの場合の適切な答えです。",
+      "choices": [
+        {
+          "value": "家にある備蓄品すべての合計",
+          "display": "家にある備蓄品すべての合計"
+        },
+        {
+          "value": "過去の袋の平均重量",
+          "display": "過去の袋の平均重量"
+        },
+        {
+          "value": "自分で安全に運べる重さ",
+          "display": "自分で安全に運べる重さ"
+        }
+      ],
+      "answer": "自分で安全に運べる重さ",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・地域防災",
+        "sourceFile": "nyushi_shakai_bousai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai_bousai-055",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "家庭の備え",
+      "prompt": "備蓄を複数の場所に分ける利点は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「一か所が被害を受けても他に残る」がこの場合の適切な答えです。",
+      "choices": [
+        {
+          "value": "一か所が被害を受けても他に残る",
+          "display": "一か所が被害を受けても他に残る"
+        },
+        {
+          "value": "移動距離を必ず短くできる",
+          "display": "移動距離を必ず短くできる"
+        },
+        {
+          "value": "どの災害でも備蓄が不要になる",
+          "display": "どの災害でも備蓄が不要になる"
+        }
+      ],
+      "answer": "一か所が被害を受けても他に残る",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・地域防災",
+        "sourceFile": "nyushi_shakai_bousai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai_bousai-056",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "家庭の備え",
+      "prompt": "在宅避難を考える時、家で確かめることは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「建物と周辺の安全、備蓄品」がこの場合の適切な答えです。",
+      "choices": [
+        {
+          "value": "旅行先の予約状況",
+          "display": "旅行先の予約状況"
+        },
+        {
+          "value": "建物と周辺の安全、備蓄品",
+          "display": "建物と周辺の安全、備蓄品"
+        },
+        {
+          "value": "通勤時間の平均",
+          "display": "通勤時間の平均"
+        }
+      ],
+      "answer": "建物と周辺の安全、備蓄品",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・地域防災",
+        "sourceFile": "nyushi_shakai_bousai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai_bousai-057",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "家庭の備え",
+      "prompt": "断水時に水を使わず体の汚れを拭き取る用品は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "体拭きシートは水が使えない時の清潔保持に役立ちます。",
+      "choices": [
+        {
+          "value": "電気ストーブ",
+          "display": "電気ストーブ"
+        },
+        {
+          "value": "乾燥剤",
+          "display": "乾燥剤"
+        },
+        {
+          "value": "体拭きシート",
+          "display": "体拭きシート"
+        }
+      ],
+      "answer": "体拭きシート",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・地域防災",
+        "sourceFile": "nyushi_shakai_bousai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai_bousai-058",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "家庭の備え",
+      "prompt": "簡易トイレと合わせて備える衛生用品は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "トイレットペーパーが適切です。",
+      "choices": [
+        {
+          "value": "トイレットペーパー",
+          "display": "トイレットペーパー"
+        },
+        {
+          "value": "家具固定金具",
+          "display": "家具固定金具"
+        },
+        {
+          "value": "ハザードマップ",
+          "display": "ハザードマップ"
+        }
+      ],
+      "answer": "トイレットペーパー",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・地域防災",
+        "sourceFile": "nyushi_shakai_bousai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai_bousai-059",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "家庭の備え",
+      "prompt": "夜間の避難や作業で両手を空けられる照明器具は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "頭に装着するライトなら、両手を使いながら足元を照らせます。",
+      "choices": [
+        {
+          "value": "電気スタンド",
+          "display": "電気スタンド"
+        },
+        {
+          "value": "ヘッドライト",
+          "display": "ヘッドライト"
+        },
+        {
+          "value": "ろうそく",
+          "display": "ろうそく"
+        }
+      ],
+      "answer": "ヘッドライト",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・地域防災",
+        "sourceFile": "nyushi_shakai_bousai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai_bousai-060",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "家庭の備え",
+      "prompt": "非常用持ち出し袋の中身を水ぬれから守る工夫は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "密閉できる袋で小分けすると、中身がぬれる危険を減らせます。",
+      "choices": [
+        {
+          "value": "袋の口を開けたままにする",
+          "display": "袋の口を開けたままにする"
+        },
+        {
+          "value": "紙袋に直接まとめる",
+          "display": "紙袋に直接まとめる"
+        },
+        {
+          "value": "ジッパー付き袋などで小分けする",
+          "display": "ジッパー付き袋などで小分けする"
+        }
+      ],
+      "answer": "ジッパー付き袋などで小分けする",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・地域防災",
+        "sourceFile": "nyushi_shakai_bousai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai_bousai-061",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "地域の助け合い",
+      "prompt": "家族の人数に合わせて備蓄量を決める品目は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "飲料水や食料が適切です。",
+      "choices": [
+        {
+          "value": "飲料水や食料",
+          "display": "飲料水や食料"
+        },
+        {
+          "value": "家具の固定金具",
+          "display": "家具の固定金具"
+        },
+        {
+          "value": "避難経路の標識",
+          "display": "避難経路の標識"
+        }
+      ],
+      "answer": "飲料水や食料",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・地域防災",
+        "sourceFile": "nyushi_shakai_bousai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai_bousai-062",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "地域の助け合い",
+      "prompt": "窓ガラスの飛散によるけがを防ぐ対策は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "飛散防止フィルムを貼るが適切です。",
+      "choices": [
+        {
+          "value": "窓を開けたままにする",
+          "display": "窓を開けたままにする"
+        },
+        {
+          "value": "飛散防止フィルムを貼る",
+          "display": "飛散防止フィルムを貼る"
+        },
+        {
+          "value": "窓辺に重い物を置く",
+          "display": "窓辺に重い物を置く"
+        }
+      ],
+      "answer": "飛散防止フィルムを貼る",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・地域防災",
+        "sourceFile": "nyushi_shakai_bousai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai_bousai-063",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "地域の助け合い",
+      "prompt": "地震で食器棚から皿が飛び出すのを防ぐ器具は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "耐震ラッチは揺れで棚の扉が開くのを抑えます。",
+      "choices": [
+        {
+          "value": "延長コード",
+          "display": "延長コード"
+        },
+        {
+          "value": "カーテンレール",
+          "display": "カーテンレール"
+        },
+        {
+          "value": "扉の耐震ラッチ",
+          "display": "扉の耐震ラッチ"
+        }
+      ],
+      "answer": "扉の耐震ラッチ",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・地域防災",
+        "sourceFile": "nyushi_shakai_bousai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai_bousai-064",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "地域の助け合い",
+      "prompt": "地震のとき古いブロック塀から離れる理由は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "古い塀は地震で倒れることがあり、近くにいると危険です。",
+      "choices": [
+        {
+          "value": "塀が倒れて下敷きになるおそれ",
+          "display": "塀が倒れて下敷きになるおそれ"
+        },
+        {
+          "value": "道路が広くて迷いやすい",
+          "display": "道路が広くて迷いやすい"
+        },
+        {
+          "value": "信号が消えやすい",
+          "display": "信号が消えやすい"
+        }
+      ],
+      "answer": "塀が倒れて下敷きになるおそれ",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・地域防災",
+        "sourceFile": "nyushi_shakai_bousai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai_bousai-065",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "地域の助け合い",
+      "prompt": "地域住民が自主的に防災活動をする組織は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "自主防災組織は、地域住民が協力して防災活動を行う組織です。",
+      "choices": [
+        {
+          "value": "地域の観光協会",
+          "display": "地域の観光協会"
+        },
+        {
+          "value": "自主防災組織",
+          "display": "自主防災組織"
+        },
+        {
+          "value": "民間の警備会社",
+          "display": "民間の警備会社"
+        }
+      ],
+      "answer": "自主防災組織",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・地域防災",
+        "sourceFile": "nyushi_shakai_bousai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai_bousai-066",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "地域の助け合い",
+      "prompt": "行政が行う支援を何という？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "公助が適切です。",
+      "choices": [
+        {
+          "value": "自助",
+          "display": "自助"
+        },
+        {
+          "value": "共助",
+          "display": "共助"
+        },
+        {
+          "value": "公助",
+          "display": "公助"
+        }
+      ],
+      "answer": "公助",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・地域防災",
+        "sourceFile": "nyushi_shakai_bousai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai_bousai-067",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "地域の助け合い",
+      "prompt": "自治体が地域に設置し、毛布や資機材を保管する施設は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "防災備蓄倉庫には、災害時に使う物資や資機材を保管します。",
+      "choices": [
+        {
+          "value": "防災備蓄倉庫",
+          "display": "防災備蓄倉庫"
+        },
+        {
+          "value": "観光物産館",
+          "display": "観光物産館"
+        },
+        {
+          "value": "公共図書館",
+          "display": "公共図書館"
+        }
+      ],
+      "answer": "防災備蓄倉庫",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・地域防災",
+        "sourceFile": "nyushi_shakai_bousai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai_bousai-068",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "地域の助け合い",
+      "prompt": "災害時に自分の命を自分で守る取り組みを何という？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "自助は、自分や家族の安全を自分で守る取り組みです。",
+      "choices": [
+        {
+          "value": "共助",
+          "display": "共助"
+        },
+        {
+          "value": "自助",
+          "display": "自助"
+        },
+        {
+          "value": "公助",
+          "display": "公助"
+        }
+      ],
+      "answer": "自助",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・地域防災",
+        "sourceFile": "nyushi_shakai_bousai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai_bousai-069",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "地域の助け合い",
+      "prompt": "自治体間の災害時相互応援協定で可能となる支援は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "相互応援協定により、災害時に職員派遣や物資提供などを行えます。",
+      "choices": [
+        {
+          "value": "災害発生時刻の事前予測",
+          "display": "災害発生時刻の事前予測"
+        },
+        {
+          "value": "他自治体への避難情報発令",
+          "display": "他自治体への避難情報発令"
+        },
+        {
+          "value": "応援職員の派遣や救援物資の提供",
+          "display": "応援職員の派遣や救援物資の提供"
+        }
+      ],
+      "answer": "応援職員の派遣や救援物資の提供",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・地域防災",
+        "sourceFile": "nyushi_shakai_bousai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai_bousai-070",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "地域の助け合い",
+      "prompt": "自助・共助・公助が連携する地域の防災活動で大切なのは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "役割を確かめて協力するが適切です。",
+      "choices": [
+        {
+          "value": "役割を確かめて協力する",
+          "display": "役割を確かめて協力する"
+        },
+        {
+          "value": "連絡を避けて別々に動く",
+          "display": "連絡を避けて別々に動く"
+        },
+        {
+          "value": "支援の情報を共有しない",
+          "display": "支援の情報を共有しない"
+        }
+      ],
+      "answer": "役割を確かめて協力する",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・地域防災",
+        "sourceFile": "nyushi_shakai_bousai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai_bousai-071",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "地域の助け合い",
+      "prompt": "近所で安否を確かめ合う目的は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「支援が必要な人を見つける」が目的・利点です。",
+      "choices": [
+        {
+          "value": "訓練の日程を決める",
+          "display": "訓練の日程を決める"
+        },
+        {
+          "value": "支援が必要な人を見つける",
+          "display": "支援が必要な人を見つける"
+        },
+        {
+          "value": "道路の通行量を調べる",
+          "display": "道路の通行量を調べる"
+        }
+      ],
+      "answer": "支援が必要な人を見つける",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・地域防災",
+        "sourceFile": "nyushi_shakai_bousai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai_bousai-072",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "地域の助け合い",
+      "prompt": "避難に支援が必要な人へ平時に行うことは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "本人の希望や状況を聞いて支援方法を決めます。",
+      "choices": [
+        {
+          "value": "本人に知らせず方法を決める",
+          "display": "本人に知らせず方法を決める"
+        },
+        {
+          "value": "避難先を一方的に決める",
+          "display": "避難先を一方的に決める"
+        },
+        {
+          "value": "本人と支援方法を相談する",
+          "display": "本人と支援方法を相談する"
+        }
+      ],
+      "answer": "本人と支援方法を相談する",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・地域防災",
+        "sourceFile": "nyushi_shakai_bousai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai_bousai-073",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "地域の助け合い",
+      "prompt": "住民が避難所運営に加わる利点は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「住民が必要とする運営を話し合える」が目的・利点です。",
+      "choices": [
+        {
+          "value": "住民が必要とする運営を話し合える",
+          "display": "住民が必要とする運営を話し合える"
+        },
+        {
+          "value": "運営者が意見を聞かずに決められる",
+          "display": "運営者が意見を聞かずに決められる"
+        },
+        {
+          "value": "訓練の回数を減らせる",
+          "display": "訓練の回数を減らせる"
+        }
+      ],
+      "answer": "住民が必要とする運営を話し合える",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・地域防災",
+        "sourceFile": "nyushi_shakai_bousai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai_bousai-074",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "地域の助け合い",
+      "prompt": "災害ボランティアに参加する前に確認することは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "活動の受付場所と方法が適切です。",
+      "choices": [
+        {
+          "value": "観光施設の営業時間",
+          "display": "観光施設の営業時間"
+        },
+        {
+          "value": "活動の受付場所と方法",
+          "display": "活動の受付場所と方法"
+        },
+        {
+          "value": "個人の寄付額の順位",
+          "display": "個人の寄付額の順位"
+        }
+      ],
+      "answer": "活動の受付場所と方法",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・地域防災",
+        "sourceFile": "nyushi_shakai_bousai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai_bousai-075",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "地域の助け合い",
+      "prompt": "物資を被災地へ送る前に確認することは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「必要とされる品と受け入れ方法」がこの場合の適切な答えです。",
+      "choices": [
+        {
+          "value": "送付先の観光名所",
+          "display": "送付先の観光名所"
+        },
+        {
+          "value": "物資の色や包装の好み",
+          "display": "物資の色や包装の好み"
+        },
+        {
+          "value": "必要とされる品と受け入れ方法",
+          "display": "必要とされる品と受け入れ方法"
+        }
+      ],
+      "answer": "必要とされる品と受け入れ方法",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・地域防災",
+        "sourceFile": "nyushi_shakai_bousai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai_bousai-076",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "地域の助け合い",
+      "prompt": "火災や救助が必要な緊急時に連絡する先は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "火災や救助の緊急通報は消防の119番です。",
+      "choices": [
+        {
+          "value": "消防（119番）",
+          "display": "消防（119番）"
+        },
+        {
+          "value": "観光案内所",
+          "display": "観光案内所"
+        },
+        {
+          "value": "天気予報の窓口",
+          "display": "天気予報の窓口"
+        }
+      ],
+      "answer": "消防（119番）",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・地域防災",
+        "sourceFile": "nyushi_shakai_bousai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai_bousai-077",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "地域の助け合い",
+      "prompt": "緊急車両の通行を妨げないためにすることは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "道路に物を置かないが適切です。",
+      "choices": [
+        {
+          "value": "道路に車を止め続ける",
+          "display": "道路に車を止め続ける"
+        },
+        {
+          "value": "道路に物を置かない",
+          "display": "道路に物を置かない"
+        },
+        {
+          "value": "道路の中央に荷物を置く",
+          "display": "道路の中央に荷物を置く"
+        }
+      ],
+      "answer": "道路に物を置かない",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・地域防災",
+        "sourceFile": "nyushi_shakai_bousai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai_bousai-078",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "地域の助け合い",
+      "prompt": "自治体の避難行動要支援者名簿の目的は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "名簿は、避難に支援が必要な人を把握し支援に役立てます。",
+      "choices": [
+        {
+          "value": "地域の住民税を計算する",
+          "display": "地域の住民税を計算する"
+        },
+        {
+          "value": "観光客の宿泊先を案内する",
+          "display": "観光客の宿泊先を案内する"
+        },
+        {
+          "value": "自力避難が難しい人の支援に役立てる",
+          "display": "自力避難が難しい人の支援に役立てる"
+        }
+      ],
+      "answer": "自力避難が難しい人の支援に役立てる",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・地域防災",
+        "sourceFile": "nyushi_shakai_bousai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai_bousai-079",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "地域の助け合い",
+      "prompt": "地域の防災訓練で参加者が確かめることは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「近隣との協力方法」がこの場合の適切な答えです。",
+      "choices": [
+        {
+          "value": "近隣との協力方法",
+          "display": "近隣との協力方法"
+        },
+        {
+          "value": "買い物の支払い方法",
+          "display": "買い物の支払い方法"
+        },
+        {
+          "value": "通学路の交通量だけ",
+          "display": "通学路の交通量だけ"
+        }
+      ],
+      "answer": "近隣との協力方法",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・地域防災",
+        "sourceFile": "nyushi_shakai_bousai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai_bousai-080",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "地域の助け合い",
+      "prompt": "防災計画に地域住民の意見を入れる理由は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "理由は「地域の危険や支援の事情を反映できる」です。",
+      "choices": [
+        {
+          "value": "全国の計画をそのまま使える",
+          "display": "全国の計画をそのまま使える"
+        },
+        {
+          "value": "地域の危険や支援の事情を反映できる",
+          "display": "地域の危険や支援の事情を反映できる"
+        },
+        {
+          "value": "住民の参加をなくせる",
+          "display": "住民の参加をなくせる"
+        }
+      ],
+      "answer": "地域の危険や支援の事情を反映できる",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・地域防災",
+        "sourceFile": "nyushi_shakai_bousai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai_bousai-081",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "地域の助け合い",
+      "prompt": "避難を呼びかけられた時、近所で行う助け合いは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「声をかけて安全に避難する」がこの場合の適切な答えです。",
+      "choices": [
+        {
+          "value": "出所不明の情報を広める",
+          "display": "出所不明の情報を広める"
+        },
+        {
+          "value": "避難経路に荷物を置く",
+          "display": "避難経路に荷物を置く"
+        },
+        {
+          "value": "声をかけて安全に避難する",
+          "display": "声をかけて安全に避難する"
+        }
+      ],
+      "answer": "声をかけて安全に避難する",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・地域防災",
+        "sourceFile": "nyushi_shakai_bousai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai_bousai-082",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "地域の助け合い",
+      "prompt": "道路の被害を見つけた時に自治体へ伝える情報は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "場所と被害の状況が分かると、管理者が対応しやすくなります。",
+      "choices": [
+        {
+          "value": "場所と被害の状況",
+          "display": "場所と被害の状況"
+        },
+        {
+          "value": "周囲の気温と風速",
+          "display": "周囲の気温と風速"
+        },
+        {
+          "value": "通行人の服装",
+          "display": "通行人の服装"
+        }
+      ],
+      "answer": "場所と被害の状況",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・地域防災",
+        "sourceFile": "nyushi_shakai_bousai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai_bousai-083",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "地域の助け合い",
+      "prompt": "大地震の避難時に自家用車の使用を控える理由は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "車の渋滞は、消防車や救急車の通行を妨げるおそれがあります。",
+      "choices": [
+        {
+          "value": "駐車場が無料になるため",
+          "display": "駐車場が無料になるため"
+        },
+        {
+          "value": "渋滞で緊急車両の通行を妨げる",
+          "display": "渋滞で緊急車両の通行を妨げる"
+        },
+        {
+          "value": "歩行者が減るため",
+          "display": "歩行者が減るため"
+        }
+      ],
+      "answer": "渋滞で緊急車両の通行を妨げる",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・地域防災",
+        "sourceFile": "nyushi_shakai_bousai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai_bousai-084",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "地域の助け合い",
+      "prompt": "被災者へ支援を申し出る時に大切な姿勢は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "地域では「本人の希望を聞き個人情報を守る」を選びます。",
+      "choices": [
+        {
+          "value": "本人に聞かず作業を決める",
+          "display": "本人に聞かず作業を決める"
+        },
+        {
+          "value": "記録写真を公開する",
+          "display": "記録写真を公開する"
+        },
+        {
+          "value": "本人の希望を聞き個人情報を守る",
+          "display": "本人の希望を聞き個人情報を守る"
+        }
+      ],
+      "answer": "本人の希望を聞き個人情報を守る",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・地域防災",
+        "sourceFile": "nyushi_shakai_bousai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai_bousai-085",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "地域の助け合い",
+      "prompt": "要配慮者の名簿を扱う時に守ることは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「個人情報を必要な範囲で守る」がこの場合の適切な答えです。",
+      "choices": [
+        {
+          "value": "個人情報を必要な範囲で守る",
+          "display": "個人情報を必要な範囲で守る"
+        },
+        {
+          "value": "名簿を誰でも見られる所に置く",
+          "display": "名簿を誰でも見られる所に置く"
+        },
+        {
+          "value": "実名をSNSに投稿する",
+          "display": "実名をSNSに投稿する"
+        }
+      ],
+      "answer": "個人情報を必要な範囲で守る",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・地域防災",
+        "sourceFile": "nyushi_shakai_bousai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai_bousai-086",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "地域の助け合い",
+      "prompt": "自主防災組織が平時に行う活動の例は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "訓練や備蓄確認を平時に行うと、災害時の活動に備えられます。",
+      "choices": [
+        {
+          "value": "災害情報の出所を隠す",
+          "display": "災害情報の出所を隠す"
+        },
+        {
+          "value": "訓練と備蓄の確認",
+          "display": "訓練と備蓄の確認"
+        },
+        {
+          "value": "避難経路をふさぐ",
+          "display": "避難経路をふさぐ"
+        }
+      ],
+      "answer": "訓練と備蓄の確認",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・地域防災",
+        "sourceFile": "nyushi_shakai_bousai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai_bousai-087",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "地域の助け合い",
+      "prompt": "日本語が十分でない人にも避難情報を伝える工夫は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "多言語で案内するが適切です。",
+      "choices": [
+        {
+          "value": "専門用語だけで案内する",
+          "display": "専門用語だけで案内する"
+        },
+        {
+          "value": "文字を小さくして掲示する",
+          "display": "文字を小さくして掲示する"
+        },
+        {
+          "value": "多言語で案内する",
+          "display": "多言語で案内する"
+        }
+      ],
+      "answer": "多言語で案内する",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・地域防災",
+        "sourceFile": "nyushi_shakai_bousai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai_bousai-088",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "地域の助け合い",
+      "prompt": "車いす利用者が避難しやすい経路に必要なのは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "段差が少なく幅のある道が適切です。",
+      "choices": [
+        {
+          "value": "段差が少なく幅のある道",
+          "display": "段差が少なく幅のある道"
+        },
+        {
+          "value": "階段だけで続く道",
+          "display": "階段だけで続く道"
+        },
+        {
+          "value": "通行止めの道",
+          "display": "通行止めの道"
+        }
+      ],
+      "answer": "段差が少なく幅のある道",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・地域防災",
+        "sourceFile": "nyushi_shakai_bousai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai_bousai-089",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "地域の助け合い",
+      "prompt": "視覚障害のある人を避難時に手伝う最初の行動は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「声をかけて希望を聞く」がこの場合の適切な答えです。",
+      "choices": [
+        {
+          "value": "腕を引いて無言で動かす",
+          "display": "腕を引いて無言で動かす"
+        },
+        {
+          "value": "声をかけて希望を聞く",
+          "display": "声をかけて希望を聞く"
+        },
+        {
+          "value": "本人に聞かず荷物を持ち去る",
+          "display": "本人に聞かず荷物を持ち去る"
+        }
+      ],
+      "answer": "声をかけて希望を聞く",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・地域防災",
+        "sourceFile": "nyushi_shakai_bousai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai_bousai-090",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "地域の助け合い",
+      "prompt": "避難所で粉ミルクの調乳などに欠かせない配慮は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "調乳には衛生的な水とお湯が必要です。",
+      "choices": [
+        {
+          "value": "冷たい炭酸水の配布",
+          "display": "冷たい炭酸水の配布"
+        },
+        {
+          "value": "屋外での立ち入り制限",
+          "display": "屋外での立ち入り制限"
+        },
+        {
+          "value": "衛生的な水とお湯の確保",
+          "display": "衛生的な水とお湯の確保"
+        }
+      ],
+      "answer": "衛生的な水とお湯の確保",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・地域防災",
+        "sourceFile": "nyushi_shakai_bousai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai_bousai-091",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "地域の助け合い",
+      "prompt": "大きな揺れを感知すると自動で電気を止める装置は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "感震ブレーカーは地震の揺れを感知して電気を遮断します。",
+      "choices": [
+        {
+          "value": "感震ブレーカー",
+          "display": "感震ブレーカー"
+        },
+        {
+          "value": "住宅用火災警報器",
+          "display": "住宅用火災警報器"
+        },
+        {
+          "value": "非常用発電機",
+          "display": "非常用発電機"
+        }
+      ],
+      "answer": "感震ブレーカー",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・地域防災",
+        "sourceFile": "nyushi_shakai_bousai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai_bousai-092",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "地域の助け合い",
+      "prompt": "避難所の生活ルールを掲示する目的は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「利用方法を全員で共有する」がこの場合の適切な答えです。",
+      "choices": [
+        {
+          "value": "利用者を一律に制限する",
+          "display": "利用者を一律に制限する"
+        },
+        {
+          "value": "利用方法を全員で共有する",
+          "display": "利用方法を全員で共有する"
+        },
+        {
+          "value": "運営の担当者をなくす",
+          "display": "運営の担当者をなくす"
+        }
+      ],
+      "answer": "利用方法を全員で共有する",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・地域防災",
+        "sourceFile": "nyushi_shakai_bousai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai_bousai-093",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "地域の助け合い",
+      "prompt": "被災地でボランティアの受付や調整を行う拠点は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "災害ボランティアセンターが参加受付や活動調整を行います。",
+      "choices": [
+        {
+          "value": "観光協会の案内所",
+          "display": "観光協会の案内所"
+        },
+        {
+          "value": "税務署の相談窓口",
+          "display": "税務署の相談窓口"
+        },
+        {
+          "value": "災害ボランティアセンター",
+          "display": "災害ボランティアセンター"
+        }
+      ],
+      "answer": "災害ボランティアセンター",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・地域防災",
+        "sourceFile": "nyushi_shakai_bousai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai_bousai-094",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "地域の助け合い",
+      "prompt": "地域の消防団が担う役割の例は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "消防団は地域で消火や救助などの活動を行います。",
+      "choices": [
+        {
+          "value": "地域の消火・救助活動",
+          "display": "地域の消火・救助活動"
+        },
+        {
+          "value": "住民票の発行",
+          "display": "住民票の発行"
+        },
+        {
+          "value": "電力料金の徴収",
+          "display": "電力料金の徴収"
+        }
+      ],
+      "answer": "地域の消火・救助活動",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・地域防災",
+        "sourceFile": "nyushi_shakai_bousai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai_bousai-095",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "地域の助け合い",
+      "prompt": "緊急地震速報を見聞きしたとき、屋内ですぐとる行動は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "強い揺れに備え、頭を守って安全な場所に身を寄せます。",
+      "choices": [
+        {
+          "value": "すぐエレベーターで外に出る",
+          "display": "すぐエレベーターで外に出る"
+        },
+        {
+          "value": "頭を守り丈夫な机の下に入る",
+          "display": "頭を守り丈夫な机の下に入る"
+        },
+        {
+          "value": "窓ガラスのそばに集まる",
+          "display": "窓ガラスのそばに集まる"
+        }
+      ],
+      "answer": "頭を守り丈夫な机の下に入る",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・地域防災",
+        "sourceFile": "nyushi_shakai_bousai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai_bousai-096",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "地域の助け合い",
+      "prompt": "避難所で物資の配分量を決める前に把握するのは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "避難者数と必要量が適切です。",
+      "choices": [
+        {
+          "value": "物資の色と包装",
+          "display": "物資の色と包装"
+        },
+        {
+          "value": "避難所からの距離だけ",
+          "display": "避難所からの距離だけ"
+        },
+        {
+          "value": "避難者数と必要量",
+          "display": "避難者数と必要量"
+        }
+      ],
+      "answer": "避難者数と必要量",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・地域防災",
+        "sourceFile": "nyushi_shakai_bousai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai_bousai-097",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "地域の助け合い",
+      "prompt": "一般の避難所での生活が難しい要配慮者のための施設は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "福祉避難所は、一般の避難所での生活が難しい人を受け入れる施設です。",
+      "choices": [
+        {
+          "value": "福祉避難所",
+          "display": "福祉避難所"
+        },
+        {
+          "value": "観光案内所",
+          "display": "観光案内所"
+        },
+        {
+          "value": "防災備蓄倉庫",
+          "display": "防災備蓄倉庫"
+        }
+      ],
+      "answer": "福祉避難所",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・地域防災",
+        "sourceFile": "nyushi_shakai_bousai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai_bousai-098",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "地域の助け合い",
+      "prompt": "地域で要配慮者を見守り、関係機関とつなぐ役職の例は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "民生委員は地域住民の相談や見守りを担います。",
+      "choices": [
+        {
+          "value": "税関職員",
+          "display": "税関職員"
+        },
+        {
+          "value": "民生委員",
+          "display": "民生委員"
+        },
+        {
+          "value": "観光ガイド",
+          "display": "観光ガイド"
+        }
+      ],
+      "answer": "民生委員",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・地域防災",
+        "sourceFile": "nyushi_shakai_bousai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai_bousai-099",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "地域の助け合い",
+      "prompt": "通行止めの道路を見つけた時に連絡する相手は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "道路管理者や自治体に知らせると通行規制などの対応につながります。",
+      "choices": [
+        {
+          "value": "観光施設の受付",
+          "display": "観光施設の受付"
+        },
+        {
+          "value": "近くの商店の担当者",
+          "display": "近くの商店の担当者"
+        },
+        {
+          "value": "道路管理者や自治体の窓口",
+          "display": "道路管理者や自治体の窓口"
+        }
+      ],
+      "answer": "道路管理者や自治体の窓口",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・地域防災",
+        "sourceFile": "nyushi_shakai_bousai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai_bousai-100",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "地域の助け合い",
+      "prompt": "地域住民が防災知識を学び共有する活動は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「防災訓練や説明会」がこの場合の適切な答えです。",
+      "choices": [
+        {
+          "value": "防災訓練や説明会",
+          "display": "防災訓練や説明会"
+        },
+        {
+          "value": "住民票の交付",
+          "display": "住民票の交付"
+        },
+        {
+          "value": "税の申告受付",
+          "display": "税の申告受付"
+        }
+      ],
+      "answer": "防災訓練や説明会",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・地域防災",
+        "sourceFile": "nyushi_shakai_bousai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai_bousai-101",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "避難所と支援",
+      "prompt": "指定緊急避難場所の主な目的は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "指定緊急避難場所は、危険から逃れて命を守るための場所です。",
+      "choices": [
+        {
+          "value": "被災後に一定期間生活する",
+          "display": "被災後に一定期間生活する"
+        },
+        {
+          "value": "命を守るため危険から逃れる",
+          "display": "命を守るため危険から逃れる"
+        },
+        {
+          "value": "物資を長期保管する",
+          "display": "物資を長期保管する"
+        }
+      ],
+      "answer": "命を守るため危険から逃れる",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・地域防災",
+        "sourceFile": "nyushi_shakai_bousai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai_bousai-102",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "避難所と支援",
+      "prompt": "指定避難所の主な目的は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「被災後に一定期間生活する」が目的・利点です。",
+      "choices": [
+        {
+          "value": "物資を長期保管する",
+          "display": "物資を長期保管する"
+        },
+        {
+          "value": "危険から一時的に逃れる",
+          "display": "危険から一時的に逃れる"
+        },
+        {
+          "value": "被災後に一定期間生活する",
+          "display": "被災後に一定期間生活する"
+        }
+      ],
+      "answer": "被災後に一定期間生活する",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・地域防災",
+        "sourceFile": "nyushi_shakai_bousai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai_bousai-103",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "避難所と支援",
+      "prompt": "避難所でプライバシーを守る工夫は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "仕切りを使うと、避難所でも視線を遮りやすくなります。",
+      "choices": [
+        {
+          "value": "仕切りを設ける",
+          "display": "仕切りを設ける"
+        },
+        {
+          "value": "照明を消して暗くする",
+          "display": "照明を消して暗くする"
+        },
+        {
+          "value": "出入口をすべてふさぐ",
+          "display": "出入口をすべてふさぐ"
+        }
+      ],
+      "answer": "仕切りを設ける",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・地域防災",
+        "sourceFile": "nyushi_shakai_bousai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai_bousai-104",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "避難所と支援",
+      "prompt": "避難所で感染症を防ぐ基本は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "手洗いと換気は感染症を防ぐ基本です。",
+      "choices": [
+        {
+          "value": "窓を閉め切って密閉する",
+          "display": "窓を閉め切って密閉する"
+        },
+        {
+          "value": "手洗いと換気",
+          "display": "手洗いと換気"
+        },
+        {
+          "value": "タオルの共用を広げる",
+          "display": "タオルの共用を広げる"
+        }
+      ],
+      "answer": "手洗いと換気",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・地域防災",
+        "sourceFile": "nyushi_shakai_bousai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai_bousai-105",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "避難所と支援",
+      "prompt": "避難所のトイレを衛生的に使うには？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "清掃とルールの順守がトイレの衛生を保ちます。",
+      "choices": [
+        {
+          "value": "ゴミを便器に流す",
+          "display": "ゴミを便器に流す"
+        },
+        {
+          "value": "手を洗わずに外へ出る",
+          "display": "手を洗わずに外へ出る"
+        },
+        {
+          "value": "清掃と利用ルールを守る",
+          "display": "清掃と利用ルールを守る"
+        }
+      ],
+      "answer": "清掃と利用ルールを守る",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・地域防災",
+        "sourceFile": "nyushi_shakai_bousai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai_bousai-106",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "避難所と支援",
+      "prompt": "聴覚障害のある人に避難所の呼びかけを伝える方法は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "文字や掲示を使うと、音声を聞き取りにくい人にも情報が届きます。",
+      "choices": [
+        {
+          "value": "文字や掲示で伝える",
+          "display": "文字や掲示で伝える"
+        },
+        {
+          "value": "音声放送だけで伝える",
+          "display": "音声放送だけで伝える"
+        },
+        {
+          "value": "音量だけを上げて伝える",
+          "display": "音量だけを上げて伝える"
+        }
+      ],
+      "answer": "文字や掲示で伝える",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・地域防災",
+        "sourceFile": "nyushi_shakai_bousai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai_bousai-107",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "避難所と支援",
+      "prompt": "避難所で授乳する人のため確保する空間は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「授乳用の専用スペース」がこの場合の適切な答えです。",
+      "choices": [
+        {
+          "value": "物資を積む倉庫",
+          "display": "物資を積む倉庫"
+        },
+        {
+          "value": "授乳用の専用スペース",
+          "display": "授乳用の専用スペース"
+        },
+        {
+          "value": "通行人の待合所",
+          "display": "通行人の待合所"
+        }
+      ],
+      "answer": "授乳用の専用スペース",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・地域防災",
+        "sourceFile": "nyushi_shakai_bousai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai_bousai-108",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "避難所と支援",
+      "prompt": "避難所の段差で移動が難しい時に整えるものは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「段差を避けて通れる安全な通路」がこの場合の適切な答えです。",
+      "choices": [
+        {
+          "value": "段差の前に荷物を積む",
+          "display": "段差の前に荷物を積む"
+        },
+        {
+          "value": "通路を狭くする仕切り",
+          "display": "通路を狭くする仕切り"
+        },
+        {
+          "value": "段差を避けて通れる安全な通路",
+          "display": "段差を避けて通れる安全な通路"
+        }
+      ],
+      "answer": "段差を避けて通れる安全な通路",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・地域防災",
+        "sourceFile": "nyushi_shakai_bousai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai_bousai-109",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "避難所と支援",
+      "prompt": "ペット同伴避難で先に確認することは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "避難先ごとにペット受け入れの可否やルールが異なります。",
+      "choices": [
+        {
+          "value": "施設の受け入れ可否や飼育ルール",
+          "display": "施設の受け入れ可否や飼育ルール"
+        },
+        {
+          "value": "ペット用品の割引日",
+          "display": "ペット用品の割引日"
+        },
+        {
+          "value": "公園遊具の利用時間",
+          "display": "公園遊具の利用時間"
+        }
+      ],
+      "answer": "施設の受け入れ可否や飼育ルール",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・地域防災",
+        "sourceFile": "nyushi_shakai_bousai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai_bousai-110",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "避難所と支援",
+      "prompt": "避難所で子どもに配慮する工夫は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "子どもが安心して過ごせる場所を整えることが支援になります。",
+      "choices": [
+        {
+          "value": "大人と同じ大盛りの食事だけ配る",
+          "display": "大人と同じ大盛りの食事だけ配る"
+        },
+        {
+          "value": "安心して過ごせる居場所の確保",
+          "display": "安心して過ごせる居場所の確保"
+        },
+        {
+          "value": "遊びや会話を全面禁止する",
+          "display": "遊びや会話を全面禁止する"
+        }
+      ],
+      "answer": "安心して過ごせる居場所の確保",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・地域防災",
+        "sourceFile": "nyushi_shakai_bousai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai_bousai-111",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "避難所と支援",
+      "prompt": "住宅が大きな被害を受けた世帯への支援制度は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "被災者生活再建支援制度は、一定の住宅被害を受けた世帯を支援します。",
+      "choices": [
+        {
+          "value": "国民年金制度",
+          "display": "国民年金制度"
+        },
+        {
+          "value": "雇用保険制度",
+          "display": "雇用保険制度"
+        },
+        {
+          "value": "被災者生活再建支援制度",
+          "display": "被災者生活再建支援制度"
+        }
+      ],
+      "answer": "被災者生活再建支援制度",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・地域防災",
+        "sourceFile": "nyushi_shakai_bousai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai_bousai-112",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "避難所と支援",
+      "prompt": "火災で炎が天井に届きそうなとき、優先する行動は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "炎が天井に届くほど広がった火災は、消火より避難を優先します。",
+      "choices": [
+        {
+          "value": "消火をあきらめすぐ避難する",
+          "display": "消火をあきらめすぐ避難する"
+        },
+        {
+          "value": "コップの水をかけ続ける",
+          "display": "コップの水をかけ続ける"
+        },
+        {
+          "value": "窓を全部開けて煙を散らす",
+          "display": "窓を全部開けて煙を散らす"
+        }
+      ],
+      "answer": "消火をあきらめすぐ避難する",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・地域防災",
+        "sourceFile": "nyushi_shakai_bousai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai_bousai-113",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "避難所と支援",
+      "prompt": "損傷した自宅へ戻る前に確認する建物の点は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "避難所や支援の場では「構造上の安全」を選びます。",
+      "choices": [
+        {
+          "value": "部屋の広さ",
+          "display": "部屋の広さ"
+        },
+        {
+          "value": "構造上の安全",
+          "display": "構造上の安全"
+        },
+        {
+          "value": "壁紙の色",
+          "display": "壁紙の色"
+        }
+      ],
+      "answer": "構造上の安全",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・地域防災",
+        "sourceFile": "nyushi_shakai_bousai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai_bousai-114",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "避難所と支援",
+      "prompt": "住家の被害認定調査を行う主体は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "住家被害認定調査は自治体が実施します。",
+      "choices": [
+        {
+          "value": "保険会社の営業担当",
+          "display": "保険会社の営業担当"
+        },
+        {
+          "value": "住宅販売会社の担当者",
+          "display": "住宅販売会社の担当者"
+        },
+        {
+          "value": "自治体の調査員",
+          "display": "自治体の調査員"
+        }
+      ],
+      "answer": "自治体の調査員",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・地域防災",
+        "sourceFile": "nyushi_shakai_bousai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai_bousai-115",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "避難所と支援",
+      "prompt": "住家被害の確認を受ける自治体の書類は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "避難所や支援の場では「罹災証明書」を選びます。",
+      "choices": [
+        {
+          "value": "罹災証明書",
+          "display": "罹災証明書"
+        },
+        {
+          "value": "災害用伝言板",
+          "display": "災害用伝言板"
+        },
+        {
+          "value": "自主防災組織",
+          "display": "自主防災組織"
+        }
+      ],
+      "answer": "罹災証明書",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・地域防災",
+        "sourceFile": "nyushi_shakai_bousai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai_bousai-116",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "避難所と支援",
+      "prompt": "自分が公的支援の対象か確かめるには？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "制度ごとに対象の被害や世帯条件が定められているため、その条件を確認します。",
+      "choices": [
+        {
+          "value": "近所の避難所の利用人数",
+          "display": "近所の避難所の利用人数"
+        },
+        {
+          "value": "対象となる被害や世帯の条件",
+          "display": "対象となる被害や世帯の条件"
+        },
+        {
+          "value": "制度を知った広告の数",
+          "display": "制度を知った広告の数"
+        }
+      ],
+      "answer": "対象となる被害や世帯の条件",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・地域防災",
+        "sourceFile": "nyushi_shakai_bousai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai_bousai-117",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "避難所と支援",
+      "prompt": "学校の再開日を確認する情報源は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "学校から家庭への連絡が適切です。",
+      "choices": [
+        {
+          "value": "匿名投稿だけ",
+          "display": "匿名投稿だけ"
+        },
+        {
+          "value": "広告の案内",
+          "display": "広告の案内"
+        },
+        {
+          "value": "学校から家庭への連絡",
+          "display": "学校から家庭への連絡"
+        }
+      ],
+      "answer": "学校から家庭への連絡",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・地域防災",
+        "sourceFile": "nyushi_shakai_bousai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai_bousai-118",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "避難所と支援",
+      "prompt": "避難時に通電火災を防ぐために行うことは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "安全を確かめて電気を遮断すると、停電復旧時の火災を防ぎやすくなります。",
+      "choices": [
+        {
+          "value": "安全を確認してブレーカーを切る",
+          "display": "安全を確認してブレーカーを切る"
+        },
+        {
+          "value": "暖房器具をつけたまま出る",
+          "display": "暖房器具をつけたまま出る"
+        },
+        {
+          "value": "濡れた手でコンセントに触る",
+          "display": "濡れた手でコンセントに触る"
+        }
+      ],
+      "answer": "安全を確認してブレーカーを切る",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・地域防災",
+        "sourceFile": "nyushi_shakai_bousai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai_bousai-119",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "避難所と支援",
+      "prompt": "断水の復旧見込みを確認する情報源は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "水道事業者や自治体の公式発信が適切です。",
+      "choices": [
+        {
+          "value": "匿名の個人投稿",
+          "display": "匿名の個人投稿"
+        },
+        {
+          "value": "水道事業者や自治体の公式発信",
+          "display": "水道事業者や自治体の公式発信"
+        },
+        {
+          "value": "商品の広告",
+          "display": "商品の広告"
+        }
+      ],
+      "answer": "水道事業者や自治体の公式発信",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・地域防災",
+        "sourceFile": "nyushi_shakai_bousai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai_bousai-120",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "避難所と支援",
+      "prompt": "災害ごみの分別方法を確認する資料は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「自治体の分別案内」がこの場合の適切な答えです。",
+      "choices": [
+        {
+          "value": "避難所の生活時間表",
+          "display": "避難所の生活時間表"
+        },
+        {
+          "value": "水道の復旧予定表",
+          "display": "水道の復旧予定表"
+        },
+        {
+          "value": "自治体の分別案内",
+          "display": "自治体の分別案内"
+        }
+      ],
+      "answer": "自治体の分別案内",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・地域防災",
+        "sourceFile": "nyushi_shakai_bousai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai_bousai-121",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "避難所と支援",
+      "prompt": "地震や大雨のあと、道路のマンホール周辺を避ける理由は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "地震や浸水でマンホールのふたが外れていることがあります。",
+      "choices": [
+        {
+          "value": "ふたが外れて転落するおそれ",
+          "display": "ふたが外れて転落するおそれ"
+        },
+        {
+          "value": "道路が滑りにくくなるため",
+          "display": "道路が滑りにくくなるため"
+        },
+        {
+          "value": "通行料金がかかるため",
+          "display": "通行料金がかかるため"
+        }
+      ],
+      "answer": "ふたが外れて転落するおそれ",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・地域防災",
+        "sourceFile": "nyushi_shakai_bousai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai_bousai-122",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "避難所と支援",
+      "prompt": "災害後のガス供給の停止・再開を確かめる情報源は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「ガス事業者の公式案内」がこの場合の適切な答えです。",
+      "choices": [
+        {
+          "value": "水道事業者の公式案内",
+          "display": "水道事業者の公式案内"
+        },
+        {
+          "value": "ガス事業者の公式案内",
+          "display": "ガス事業者の公式案内"
+        },
+        {
+          "value": "道路管理者の通行案内",
+          "display": "道路管理者の通行案内"
+        }
+      ],
+      "answer": "ガス事業者の公式案内",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・地域防災",
+        "sourceFile": "nyushi_shakai_bousai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai_bousai-123",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "避難所と支援",
+      "prompt": "切れた電線を見つけた時の安全な対応は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "避難所や支援の場では「近づかず電力会社へ知らせる」を選びます。",
+      "choices": [
+        {
+          "value": "道路管理者へ知らせる",
+          "display": "道路管理者へ知らせる"
+        },
+        {
+          "value": "水道事業者へ知らせる",
+          "display": "水道事業者へ知らせる"
+        },
+        {
+          "value": "近づかず電力会社へ知らせる",
+          "display": "近づかず電力会社へ知らせる"
+        }
+      ],
+      "answer": "近づかず電力会社へ知らせる",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・地域防災",
+        "sourceFile": "nyushi_shakai_bousai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai_bousai-124",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "避難所と支援",
+      "prompt": "復旧作業でヘルメットを使う理由は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "理由は「落下物から頭を守る」です。",
+      "choices": [
+        {
+          "value": "落下物から頭を守る",
+          "display": "落下物から頭を守る"
+        },
+        {
+          "value": "破片から足を守る",
+          "display": "破片から足を守る"
+        },
+        {
+          "value": "個人情報を守る",
+          "display": "個人情報を守る"
+        }
+      ],
+      "answer": "落下物から頭を守る",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・地域防災",
+        "sourceFile": "nyushi_shakai_bousai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai_bousai-125",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "避難所と支援",
+      "prompt": "地震保険などの契約内容を平時に確認する利点は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "契約を確かめると、どの被害が補償対象か分かります。",
+      "choices": [
+        {
+          "value": "地震の発生時刻を予測できる",
+          "display": "地震の発生時刻を予測できる"
+        },
+        {
+          "value": "補償の対象と限度を知る",
+          "display": "補償の対象と限度を知る"
+        },
+        {
+          "value": "建物の耐震工事が不要になる",
+          "display": "建物の耐震工事が不要になる"
+        }
+      ],
+      "answer": "補償の対象と限度を知る",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・地域防災",
+        "sourceFile": "nyushi_shakai_bousai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai_bousai-126",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "避難所と支援",
+      "prompt": "被災状況を後から説明できる写真を撮るときに役立つのは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "被害の全体と細部を撮るが適切です。",
+      "choices": [
+        {
+          "value": "撮影場所を記録しない",
+          "display": "撮影場所を記録しない"
+        },
+        {
+          "value": "被害箇所を片づけた後だけ撮る",
+          "display": "被害箇所を片づけた後だけ撮る"
+        },
+        {
+          "value": "被害の全体と細部を撮る",
+          "display": "被害の全体と細部を撮る"
+        }
+      ],
+      "answer": "被害の全体と細部を撮る",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・地域防災",
+        "sourceFile": "nyushi_shakai_bousai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai_bousai-127",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "避難所と支援",
+      "prompt": "災害時に119番や110番の回線を塞がないため避けることは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "緊急通報回線は、命や安全に関わる通報のために空けます。",
+      "choices": [
+        {
+          "value": "緊急でない問い合わせの電話",
+          "display": "緊急でない問い合わせの電話"
+        },
+        {
+          "value": "けが人の救助要請",
+          "display": "けが人の救助要請"
+        },
+        {
+          "value": "火災発生の通報",
+          "display": "火災発生の通報"
+        }
+      ],
+      "answer": "緊急でない問い合わせの電話",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・地域防災",
+        "sourceFile": "nyushi_shakai_bousai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai_bousai-128",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "避難所と支援",
+      "prompt": "長い避難生活で血栓を防ぐ工夫は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "適度に体を動かし水分を取ると、血栓の予防に役立ちます。",
+      "choices": [
+        {
+          "value": "同じ姿勢のまま動かずにいる",
+          "display": "同じ姿勢のまま動かずにいる"
+        },
+        {
+          "value": "体を動かし水分を取る",
+          "display": "体を動かし水分を取る"
+        },
+        {
+          "value": "水分をできるだけ控える",
+          "display": "水分をできるだけ控える"
+        }
+      ],
+      "answer": "体を動かし水分を取る",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・地域防災",
+        "sourceFile": "nyushi_shakai_bousai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai_bousai-129",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "避難所と支援",
+      "prompt": "災害後の強い不安や不眠が続く時に相談する先は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「保健師や医療機関の相談窓口」がこの場合の適切な答えです。",
+      "choices": [
+        {
+          "value": "観光案内所",
+          "display": "観光案内所"
+        },
+        {
+          "value": "道路の管理窓口",
+          "display": "道路の管理窓口"
+        },
+        {
+          "value": "保健師や医療機関の相談窓口",
+          "display": "保健師や医療機関の相談窓口"
+        }
+      ],
+      "answer": "保健師や医療機関の相談窓口",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・地域防災",
+        "sourceFile": "nyushi_shakai_bousai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai_bousai-130",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "避難所と支援",
+      "prompt": "復旧作業を始める前に二次災害を防ぐ行動は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「現場の危険を確かめ保護具を使う」がこの場合の適切な答えです。",
+      "choices": [
+        {
+          "value": "現場の危険を確かめ保護具を使う",
+          "display": "現場の危険を確かめ保護具を使う"
+        },
+        {
+          "value": "安全確認なしで作業を始める",
+          "display": "安全確認なしで作業を始める"
+        },
+        {
+          "value": "壊れた建物に一人で入る",
+          "display": "壊れた建物に一人で入る"
+        }
+      ],
+      "answer": "現場の危険を確かめ保護具を使う",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・地域防災",
+        "sourceFile": "nyushi_shakai_bousai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai_bousai-131",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "復旧と生活再建",
+      "prompt": "支援制度の最新条件を確認する情報源は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「自治体の公式な最新案内」がこの場合の適切な答えです。",
+      "choices": [
+        {
+          "value": "数年前の新聞記事",
+          "display": "数年前の新聞記事"
+        },
+        {
+          "value": "自治体の公式な最新案内",
+          "display": "自治体の公式な最新案内"
+        },
+        {
+          "value": "出所不明の個人ブログ",
+          "display": "出所不明の個人ブログ"
+        }
+      ],
+      "answer": "自治体の公式な最新案内",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・地域防災",
+        "sourceFile": "nyushi_shakai_bousai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai_bousai-132",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "復旧と生活再建",
+      "prompt": "避難所で床からの冷えを防ぎ体温を保つ工夫は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "床との間に段ボールやマットを敷くと、冷えを和らげられます。",
+      "choices": [
+        {
+          "value": "窓を開け放したまま眠る",
+          "display": "窓を開け放したまま眠る"
+        },
+        {
+          "value": "ぬれた服のまま過ごす",
+          "display": "ぬれた服のまま過ごす"
+        },
+        {
+          "value": "段ボールやマットを床に敷く",
+          "display": "段ボールやマットを床に敷く"
+        }
+      ],
+      "answer": "段ボールやマットを床に敷く",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・地域防災",
+        "sourceFile": "nyushi_shakai_bousai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai_bousai-133",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "復旧と生活再建",
+      "prompt": "避難所で食料が不足しているとき、まず伝える先は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "避難所の運営担当者が適切です。",
+      "choices": [
+        {
+          "value": "避難所の運営担当者",
+          "display": "避難所の運営担当者"
+        },
+        {
+          "value": "観光施設の受付",
+          "display": "観光施設の受付"
+        },
+        {
+          "value": "遠方の商店の広告窓口",
+          "display": "遠方の商店の広告窓口"
+        }
+      ],
+      "answer": "避難所の運営担当者",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・地域防災",
+        "sourceFile": "nyushi_shakai_bousai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai_bousai-134",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "復旧と生活再建",
+      "prompt": "災害ごみを川へ捨ててはいけない理由は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "川へ捨てたごみは水を汚し、下流にも被害を及ぼします。",
+      "choices": [
+        {
+          "value": "ごみの分別が簡単になるため",
+          "display": "ごみの分別が簡単になるため"
+        },
+        {
+          "value": "水環境や下流に被害が及ぶ",
+          "display": "水環境や下流に被害が及ぶ"
+        },
+        {
+          "value": "川の水位がすぐ下がるため",
+          "display": "川の水位がすぐ下がるため"
+        }
+      ],
+      "answer": "水環境や下流に被害が及ぶ",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・地域防災",
+        "sourceFile": "nyushi_shakai_bousai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai_bousai-135",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "復旧と生活再建",
+      "prompt": "災害で出た廃棄物を一時的に集める場所は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "災害廃棄物を一時的に集める場所を仮置場といいます。",
+      "choices": [
+        {
+          "value": "指定避難所",
+          "display": "指定避難所"
+        },
+        {
+          "value": "防災備蓄倉庫",
+          "display": "防災備蓄倉庫"
+        },
+        {
+          "value": "仮置場",
+          "display": "仮置場"
+        }
+      ],
+      "answer": "仮置場",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "環境省・災害廃棄物対策情報サイト",
+        "sourceFile": "nyushi_shakai_bousai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai_bousai-136",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "復旧と生活再建",
+      "prompt": "災害後の電気の安全確認を相談する先は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "電気設備の安全は電力事業者に相談します。",
+      "choices": [
+        {
+          "value": "電力事業者",
+          "display": "電力事業者"
+        },
+        {
+          "value": "水道事業者",
+          "display": "水道事業者"
+        },
+        {
+          "value": "道路管理者",
+          "display": "道路管理者"
+        }
+      ],
+      "answer": "電力事業者",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・地域防災",
+        "sourceFile": "nyushi_shakai_bousai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai_bousai-137",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "復旧と生活再建",
+      "prompt": "避難所の運営を改善するために集める声は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "避難所の利用者の意見は、実際の運営改善に役立ちます。",
+      "choices": [
+        {
+          "value": "遠方の観光客の感想",
+          "display": "遠方の観光客の感想"
+        },
+        {
+          "value": "利用者の意見",
+          "display": "利用者の意見"
+        },
+        {
+          "value": "広告会社の宣伝文句",
+          "display": "広告会社の宣伝文句"
+        }
+      ],
+      "answer": "利用者の意見",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・地域防災",
+        "sourceFile": "nyushi_shakai_bousai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai_bousai-138",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "復旧と生活再建",
+      "prompt": "災害後、生活を支えるため優先して復旧するものは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "水道・電気・道路は、生活や救援活動を支える基盤です。",
+      "choices": [
+        {
+          "value": "観光施設の看板",
+          "display": "観光施設の看板"
+        },
+        {
+          "value": "イベント会場の飾り",
+          "display": "イベント会場の飾り"
+        },
+        {
+          "value": "水道・電気・道路などのインフラ",
+          "display": "水道・電気・道路などのインフラ"
+        }
+      ],
+      "answer": "水道・電気・道路などのインフラ",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・地域防災",
+        "sourceFile": "nyushi_shakai_bousai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai_bousai-139",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "復旧と生活再建",
+      "prompt": "被災地の写真を公開するときに必要な配慮は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "写った人の同意と個人情報が適切です。",
+      "choices": [
+        {
+          "value": "写った人の同意と個人情報",
+          "display": "写った人の同意と個人情報"
+        },
+        {
+          "value": "画像のファイル形式だけ",
+          "display": "画像のファイル形式だけ"
+        },
+        {
+          "value": "撮影機器のメーカー",
+          "display": "撮影機器のメーカー"
+        }
+      ],
+      "answer": "写った人の同意と個人情報",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・地域防災",
+        "sourceFile": "nyushi_shakai_bousai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai_bousai-140",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "復旧と生活再建",
+      "prompt": "がれきや土砂の片付けでほこりを吸い込まないための装備は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "防じんマスクと保護めがねは、粉じんから呼吸器や目を守ります。",
+      "choices": [
+        {
+          "value": "サングラスとマフラー",
+          "display": "サングラスとマフラー"
+        },
+        {
+          "value": "防じんマスクと保護めがね",
+          "display": "防じんマスクと保護めがね"
+        },
+        {
+          "value": "サンダルと半袖",
+          "display": "サンダルと半袖"
+        }
+      ],
+      "answer": "防じんマスクと保護めがね",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・地域防災",
+        "sourceFile": "nyushi_shakai_bousai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai_bousai-141",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "復旧と生活再建",
+      "prompt": "罹災証明書が証明する内容は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "罹災証明書は災害による住家の被害程度を証明します。",
+      "choices": [
+        {
+          "value": "避難所で過ごした日数",
+          "display": "避難所で過ごした日数"
+        },
+        {
+          "value": "世帯の預金額",
+          "display": "世帯の預金額"
+        },
+        {
+          "value": "災害による住家の被害程度",
+          "display": "災害による住家の被害程度"
+        }
+      ],
+      "answer": "災害による住家の被害程度",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・地域防災",
+        "sourceFile": "nyushi_shakai_bousai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai_bousai-142",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "復旧と生活再建",
+      "prompt": "避難所で持病の薬が足りなくなったとき、まず相談する先は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "薬の相談は医療救護班や医療機関にします。",
+      "choices": [
+        {
+          "value": "医療救護班や医療機関",
+          "display": "医療救護班や医療機関"
+        },
+        {
+          "value": "仮設住宅の相談窓口",
+          "display": "仮設住宅の相談窓口"
+        },
+        {
+          "value": "罹災証明書の申請窓口",
+          "display": "罹災証明書の申請窓口"
+        }
+      ],
+      "answer": "医療救護班や医療機関",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・地域防災",
+        "sourceFile": "nyushi_shakai_bousai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai_bousai-143",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "復旧と生活再建",
+      "prompt": "被災後、点検商法の訪問を受けたら？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "その場で契約せず、消費生活センターなどへ相談します。",
+      "choices": [
+        {
+          "value": "その場で契約する",
+          "display": "その場で契約する"
+        },
+        {
+          "value": "契約せず消費生活センターへ",
+          "display": "契約せず消費生活センターへ"
+        },
+        {
+          "value": "すぐ現金を支払う",
+          "display": "すぐ現金を支払う"
+        }
+      ],
+      "answer": "契約せず消費生活センターへ",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・地域防災",
+        "sourceFile": "nyushi_shakai_bousai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai_bousai-144",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "復旧と生活再建",
+      "prompt": "小売店の営業再開日を確かめる情報源は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "情報は「事業者の公式発信」で確かめます。",
+      "choices": [
+        {
+          "value": "学校の配布物",
+          "display": "学校の配布物"
+        },
+        {
+          "value": "裁判所の公告",
+          "display": "裁判所の公告"
+        },
+        {
+          "value": "事業者の公式発信",
+          "display": "事業者の公式発信"
+        }
+      ],
+      "answer": "事業者の公式発信",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・地域防災",
+        "sourceFile": "nyushi_shakai_bousai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai_bousai-145",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "復旧と生活再建",
+      "prompt": "義援金を寄付する前に確かめることは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「受け付ける団体と送金方法」がこの場合の適切な答えです。",
+      "choices": [
+        {
+          "value": "受け付ける団体と送金方法",
+          "display": "受け付ける団体と送金方法"
+        },
+        {
+          "value": "被災地の観光施設",
+          "display": "被災地の観光施設"
+        },
+        {
+          "value": "寄付先担当者の個人SNSだけ",
+          "display": "寄付先担当者の個人SNSだけ"
+        }
+      ],
+      "answer": "受け付ける団体と送金方法",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・地域防災",
+        "sourceFile": "nyushi_shakai_bousai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai_bousai-146",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "復旧と生活再建",
+      "prompt": "地下水を含む砂地盤が強い揺れで液体状になる現象は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "地下水を含むゆるい砂地盤に強い揺れが加わると、地層が液体状になります。",
+      "choices": [
+        {
+          "value": "高潮",
+          "display": "高潮"
+        },
+        {
+          "value": "液状化現象",
+          "display": "液状化現象"
+        },
+        {
+          "value": "土石流",
+          "display": "土石流"
+        }
+      ],
+      "answer": "液状化現象",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・地域防災",
+        "sourceFile": "nyushi_shakai_bousai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai_bousai-147",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "復旧と生活再建",
+      "prompt": "避難所運営で多様な困りごとを反映する工夫は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "さまざまな立場の人の参加が、幅広い要望の反映につながります。",
+      "choices": [
+        {
+          "value": "特定の人の意見だけで決める",
+          "display": "特定の人の意見だけで決める"
+        },
+        {
+          "value": "利用者の要望を受け付けない",
+          "display": "利用者の要望を受け付けない"
+        },
+        {
+          "value": "多様な立場の人が運営に参加する",
+          "display": "多様な立場の人が運営に参加する"
+        }
+      ],
+      "answer": "多様な立場の人が運営に参加する",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・地域防災",
+        "sourceFile": "nyushi_shakai_bousai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai_bousai-148",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "復旧と生活再建",
+      "prompt": "自宅に住めなくなった被災者が一時的に暮らす公的な住まいは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "応急仮設住宅は、災害で住まいを失った人の一時的な住居です。",
+      "choices": [
+        {
+          "value": "応急仮設住宅",
+          "display": "応急仮設住宅"
+        },
+        {
+          "value": "指定緊急避難場所",
+          "display": "指定緊急避難場所"
+        },
+        {
+          "value": "防災備蓄倉庫",
+          "display": "防災備蓄倉庫"
+        }
+      ],
+      "answer": "応急仮設住宅",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・地域防災",
+        "sourceFile": "nyushi_shakai_bousai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai_bousai-149",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "復旧と生活再建",
+      "prompt": "避難所から別の場所へ移る時、支援継続のため確認することは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「支援窓口と連絡先」がこの場合の適切な答えです。",
+      "choices": [
+        {
+          "value": "掲示板の位置",
+          "display": "掲示板の位置"
+        },
+        {
+          "value": "支援窓口と連絡先",
+          "display": "支援窓口と連絡先"
+        },
+        {
+          "value": "炊き出しの献立",
+          "display": "炊き出しの献立"
+        }
+      ],
+      "answer": "支援窓口と連絡先",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・地域防災",
+        "sourceFile": "nyushi_shakai_bousai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai_bousai-150",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "復旧と生活再建",
+      "prompt": "罹災証明や保険申請に役立つ記録は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「住まいと被害の記録」がこの場合の適切な答えです。",
+      "choices": [
+        {
+          "value": "買い物の履歴だけ",
+          "display": "買い物の履歴だけ"
+        },
+        {
+          "value": "勤務予定表だけ",
+          "display": "勤務予定表だけ"
+        },
+        {
+          "value": "住まいと被害の記録",
+          "display": "住まいと被害の記録"
+        }
+      ],
+      "answer": "住まいと被害の記録",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・地域防災",
+        "sourceFile": "nyushi_shakai_bousai.json"
+      }
+    }
+  ]
+}

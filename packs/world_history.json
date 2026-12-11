@@ -1,0 +1,2814 @@
+{
+  "schemaVersion": 1,
+  "pack": {
+    "id": "study.content.world_history",
+    "version": 1,
+    "title": "世界史",
+    "mode": "single",
+    "gradeBand": [
+      "中2",
+      "中3",
+      "高1"
+    ],
+    "settings": {
+      "choiceCount": 3,
+      "shuffleEachPresentation": true
+    },
+    "source": {
+      "path": "content/world_history.json",
+      "adoptionStatus": "DONE"
+    }
+  },
+  "items": [
+    {
+      "id": "world_history-001",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "古代",
+      "prompt": "古代エジプト文明が栄えた大河は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "エジプト文明は、毎年定期的に増水して肥沃な土をもたらすナイル川流域で発展しました。チグリス川はメソポタミア文明、インダス川はインダス文明の大河です。",
+      "choices": [
+        {
+          "value": "ナイル川",
+          "display": "ナイル川"
+        },
+        {
+          "value": "チグリス川",
+          "display": "チグリス川"
+        },
+        {
+          "value": "インダス川",
+          "display": "インダス川"
+        }
+      ],
+      "answer": "ナイル川",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学歴史教科書（四大文明・エジプト文明）",
+        "sourceFile": "world_history.json"
+      }
+    },
+    {
+      "id": "world_history-002",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "古代",
+      "prompt": "古代中国（殷）で、占いの結果を亀の甲や動物の骨に刻んだ文字は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "殷の時代に占いの記録として使われた甲骨文字は、現在の漢字のもとになったとされています。楔形文字は古代メソポタミアで使われた文字です。",
+      "choices": [
+        {
+          "value": "楔形文字",
+          "display": "楔形文字"
+        },
+        {
+          "value": "甲骨文字",
+          "display": "甲骨文字"
+        },
+        {
+          "value": "アルファベット",
+          "display": "アルファベット"
+        }
+      ],
+      "answer": "甲骨文字",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学歴史教科書（四大文明・中国文明）",
+        "sourceFile": "world_history.json"
+      }
+    },
+    {
+      "id": "world_history-003",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "古代",
+      "prompt": "紀元前3世紀に中国を初めて統一し、万里の長城を修築した皇帝は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "秦の始皇帝は文字・貨幣・度量衡を統一し、北方の遊牧民族に備えて万里の長城を整えました。高祖（劉邦）は前漢を開いた皇帝で、武帝は前漢の第7代皇帝です。",
+      "choices": [
+        {
+          "value": "武帝",
+          "display": "武帝"
+        },
+        {
+          "value": "高祖",
+          "display": "高祖"
+        },
+        {
+          "value": "始皇帝",
+          "display": "始皇帝"
+        }
+      ],
+      "answer": "始皇帝",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学歴史教科書（秦の統一）",
+        "sourceFile": "world_history.json"
+      }
+    },
+    {
+      "id": "world_history-004",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "古代",
+      "prompt": "古代エジプトで、王の墓として築かれた巨大な石造建築は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "古代エジプトでは太陽神の子とされた王（ファラオ）の墓としてピラミッドが築かれました。パルテノン神殿はアテネの神殿、コロッセオはローマの闘技場です。",
+      "choices": [
+        {
+          "value": "ピラミッド",
+          "display": "ピラミッド"
+        },
+        {
+          "value": "パルテノン神殿",
+          "display": "パルテノン神殿"
+        },
+        {
+          "value": "コロッセオ",
+          "display": "コロッセオ"
+        }
+      ],
+      "answer": "ピラミッド",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学歴史教科書（エジプト文明）",
+        "sourceFile": "world_history.json"
+      }
+    },
+    {
+      "id": "world_history-005",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "古代",
+      "prompt": "古代インドで始まり、のちに中国や日本にも広く伝わった宗教は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "仏教は紀元前5世紀ごろにインドで始まり、アジア各地へ広まりました。キリスト教は西アジアのパレスチナ地方で、儒教（儒学）は中国で生まれました。",
+      "choices": [
+        {
+          "value": "キリスト教",
+          "display": "キリスト教"
+        },
+        {
+          "value": "仏教",
+          "display": "仏教"
+        },
+        {
+          "value": "儒教",
+          "display": "儒教"
+        }
+      ],
+      "answer": "仏教",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学歴史教科書（世界の宗教）",
+        "sourceFile": "world_history.json"
+      }
+    },
+    {
+      "id": "world_history-006",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "古代",
+      "prompt": "紀元前6世紀ごろの中国で「仁」や礼を重んじる教えを説き、儒学の祖とされる人物は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "孔子は家族や社会の秩序を重んじる教えを説き、その言行はのちに『論語』にまとめられました。孟子は孔子より後の時代の儒学者、老子は道家思想の代表です。",
+      "choices": [
+        {
+          "value": "孟子",
+          "display": "孟子"
+        },
+        {
+          "value": "老子",
+          "display": "老子"
+        },
+        {
+          "value": "孔子",
+          "display": "孔子"
+        }
+      ],
+      "answer": "孔子",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学歴史教科書（古代中国の思想）",
+        "sourceFile": "world_history.json"
+      }
+    },
+    {
+      "id": "world_history-007",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "古代",
+      "prompt": "チグリス川とユーフラテス川の流域で栄えた古代文明は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "現在のイラク周辺にあたる2つの大河の間で栄えたのがメソポタミア文明で、六十進法や太陰暦などが発達しました。",
+      "choices": [
+        {
+          "value": "メソポタミア文明",
+          "display": "メソポタミア文明"
+        },
+        {
+          "value": "インダス文明",
+          "display": "インダス文明"
+        },
+        {
+          "value": "エジプト文明",
+          "display": "エジプト文明"
+        }
+      ],
+      "answer": "メソポタミア文明",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学歴史教科書（四大文明・メソポタミア）",
+        "sourceFile": "world_history.json"
+      }
+    },
+    {
+      "id": "world_history-008",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "古代",
+      "prompt": "古代中国と西域・地中海世界を結び、絹などが運ばれた交易路は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "中国の絹織物が西方のローマなどへ運ばれたことから、この陸上の交易路はシルクロード（絹の道）と呼ばれます。三角貿易は近世の大西洋を中心とした貿易です。",
+      "choices": [
+        {
+          "value": "大西洋航路",
+          "display": "大西洋航路"
+        },
+        {
+          "value": "シルクロード",
+          "display": "シルクロード"
+        },
+        {
+          "value": "三角貿易",
+          "display": "三角貿易"
+        }
+      ],
+      "answer": "シルクロード",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学歴史教科書（東西の交流）",
+        "sourceFile": "world_history.json"
+      }
+    },
+    {
+      "id": "world_history-009",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "古代",
+      "prompt": "秦の始皇帝の墓の近くから出土した、等身大の兵士や馬の素焼きの人形は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "兵馬俑は始皇帝の死後を守るため墓のそばに埋められた多数の素焼きの像です。ロゼッタ・ストーンはエジプトの石碑で、黄金のマスクはツタンカーメン王の副葬品です。",
+      "choices": [
+        {
+          "value": "ロゼッタ・ストーン",
+          "display": "ロゼッタ・ストーン"
+        },
+        {
+          "value": "黄金のマスク",
+          "display": "黄金のマスク"
+        },
+        {
+          "value": "兵馬俑",
+          "display": "兵馬俑"
+        }
+      ],
+      "answer": "兵馬俑",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学歴史教科書（秦の統一）",
+        "sourceFile": "world_history.json"
+      }
+    },
+    {
+      "id": "world_history-010",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "古代",
+      "prompt": "古代アテネの丘アクロポリスに建てられた、アテナ神をまつる神殿は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "パルテノン神殿は紀元前5世紀のアテネの繁栄を示す大理石の神殿です。コロッセオはローマの闘技場、万里の長城は中国の防衛施設です。",
+      "choices": [
+        {
+          "value": "パルテノン神殿",
+          "display": "パルテノン神殿"
+        },
+        {
+          "value": "コロッセオ",
+          "display": "コロッセオ"
+        },
+        {
+          "value": "万里の長城",
+          "display": "万里の長城"
+        }
+      ],
+      "answer": "パルテノン神殿",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学歴史教科書（古代地中海世界）",
+        "sourceFile": "world_history.json"
+      }
+    },
+    {
+      "id": "world_history-011",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "古代",
+      "prompt": "前漢の時代に都とされ、シルクロードの東の起点となった都市は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "前漢の都は長安（現在の西安）で、西域との交易の出発点となりました。洛陽は後漢の都、北京は後の明や清の都として栄えました。",
+      "choices": [
+        {
+          "value": "洛陽",
+          "display": "洛陽"
+        },
+        {
+          "value": "長安",
+          "display": "長安"
+        },
+        {
+          "value": "北京",
+          "display": "北京"
+        }
+      ],
+      "answer": "長安",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学歴史教科書・高校歴史総合（漢の時代）",
+        "sourceFile": "world_history.json"
+      }
+    },
+    {
+      "id": "world_history-012",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "古代",
+      "prompt": "古代ローマで、剣闘士の試合などが行われた円形闘技場は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "コロッセオはローマ帝政期に建てられた巨大な円形闘技場です。フォロ・ロマーノはローマの政治・商業の中心となった広場を指します。",
+      "choices": [
+        {
+          "value": "パルテノン神殿",
+          "display": "パルテノン神殿"
+        },
+        {
+          "value": "フォロ・ロマーノ",
+          "display": "フォロ・ロマーノ"
+        },
+        {
+          "value": "コロッセオ",
+          "display": "コロッセオ"
+        }
+      ],
+      "answer": "コロッセオ",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学歴史教科書（ローマ帝国）",
+        "sourceFile": "world_history.json"
+      }
+    },
+    {
+      "id": "world_history-013",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "古代",
+      "prompt": "古代メソポタミアで、粘土板に芦のペンで書かれた文字は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "メソポタミアでは柔らかい粘土板に芦の先を押し当てて楔形文字（くさびがたもじ）を記しました。甲骨文字は中国の亀甲や獣骨の文字です。",
+      "choices": [
+        {
+          "value": "楔形文字",
+          "display": "楔形文字"
+        },
+        {
+          "value": "甲骨文字",
+          "display": "甲骨文字"
+        },
+        {
+          "value": "アルファベット",
+          "display": "アルファベット"
+        }
+      ],
+      "answer": "楔形文字",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "山川『詳説世界史』（古代オリエント）",
+        "sourceFile": "world_history.json"
+      }
+    },
+    {
+      "id": "world_history-014",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "古代",
+      "prompt": "前漢の第7代皇帝で、儒学を官学とし、西域に張騫を派遣した人物は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "前漢の武帝は匈奴に対抗するため張騫を西域へ送り、これがシルクロード開拓につながりました。始皇帝は秦、光武帝は後漢を建てた皇帝です。",
+      "choices": [
+        {
+          "value": "始皇帝",
+          "display": "始皇帝"
+        },
+        {
+          "value": "武帝",
+          "display": "武帝"
+        },
+        {
+          "value": "光武帝",
+          "display": "光武帝"
+        }
+      ],
+      "answer": "武帝",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "山川『詳説世界史』（漢の武帝）",
+        "sourceFile": "world_history.json"
+      }
+    },
+    {
+      "id": "world_history-015",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "古代",
+      "prompt": "古代アテネの哲学者で、「無知の知」を説き対話を通じて真理を求めた人物は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "ソクラテスは自ら何も知らないことを自覚する「無知の知」を出発点に、人々との問答を重視しました。プラトンはソクラテスの弟子、アリストテレスはプラトンの弟子にあたる哲学者です。",
+      "choices": [
+        {
+          "value": "プラトン",
+          "display": "プラトン"
+        },
+        {
+          "value": "アリストテレス",
+          "display": "アリストテレス"
+        },
+        {
+          "value": "ソクラテス",
+          "display": "ソクラテス"
+        }
+      ],
+      "answer": "ソクラテス",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "山川『詳説世界史』（古代地中海文化）",
+        "sourceFile": "world_history.json"
+      }
+    },
+    {
+      "id": "world_history-016",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "古代",
+      "prompt": "ソクラテスの弟子で、イデア論を唱え『国家』などを著した哲学者は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "プラトンは師ソクラテスの死後、学園アカデメイアを開いてイデア論を説きました。ソクラテスはプラトンの師、アリストテレスはプラトンの弟子にあたります。",
+      "choices": [
+        {
+          "value": "プラトン",
+          "display": "プラトン"
+        },
+        {
+          "value": "ソクラテス",
+          "display": "ソクラテス"
+        },
+        {
+          "value": "アリストテレス",
+          "display": "アリストテレス"
+        }
+      ],
+      "answer": "プラトン",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "山川『詳説世界史』（古代地中海文化）",
+        "sourceFile": "world_history.json"
+      }
+    },
+    {
+      "id": "world_history-017",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "古代",
+      "prompt": "プラトンの弟子で、「万学の祖」と呼ばれ『政治学』などを著した哲学者は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "アリストテレスは哲学だけでなく論理学や自然科学など幅広い学問を体系化し、「万学の祖」と呼ばれました。ソクラテスは問答法、プラトンはイデア論で知られます。",
+      "choices": [
+        {
+          "value": "ソクラテス",
+          "display": "ソクラテス"
+        },
+        {
+          "value": "アリストテレス",
+          "display": "アリストテレス"
+        },
+        {
+          "value": "プラトン",
+          "display": "プラトン"
+        }
+      ],
+      "answer": "アリストテレス",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "山川『詳説世界史』（古代地中海文化）",
+        "sourceFile": "world_history.json"
+      }
+    },
+    {
+      "id": "world_history-018",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "古代",
+      "prompt": "395年に東西に分かれたローマ帝国のうち、476年に滅亡した西側の帝国は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "西ローマ帝国はゲルマン人の大移動による混乱の中で476年に滅びました。一方、コンスタンティノープルを都とした東ローマ帝国は1453年まで続きました。",
+      "choices": [
+        {
+          "value": "東ローマ帝国",
+          "display": "東ローマ帝国"
+        },
+        {
+          "value": "アケメネス朝",
+          "display": "アケメネス朝"
+        },
+        {
+          "value": "西ローマ帝国",
+          "display": "西ローマ帝国"
+        }
+      ],
+      "answer": "西ローマ帝国",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "山川『詳説世界史』（ローマ帝国の分裂と滅亡）",
+        "sourceFile": "world_history.json"
+      }
+    },
+    {
+      "id": "world_history-019",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "中世",
+      "prompt": "11世紀末から、キリスト教の聖地エルサレムの回復を目指して西欧から派遣された遠征軍は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "ローマ教皇の呼びかけで派遣された十字軍は、西欧に東方世界の文化や商業をもたらしました。無敵艦隊は16世紀スペインの艦隊、ハンザ同盟は北ドイツの都市同盟です。",
+      "choices": [
+        {
+          "value": "十字軍",
+          "display": "十字軍"
+        },
+        {
+          "value": "無敵艦隊",
+          "display": "無敵艦隊"
+        },
+        {
+          "value": "ハンザ同盟",
+          "display": "ハンザ同盟"
+        }
+      ],
+      "answer": "十字軍",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学歴史教科書（中世ヨーロッパ）",
+        "sourceFile": "world_history.json"
+      }
+    },
+    {
+      "id": "world_history-020",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "中世",
+      "prompt": "13世紀に建国され、ユーラシア大陸の広大な地域を支配した遊牧帝国は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "モンゴル帝国は東アジアから東ヨーロッパ付近に及ぶ広大な領域を支配し、駅伝制を通じて東西交通を活性化させました。フランク王国は西欧、オスマン帝国は西アジア中心の帝国です。",
+      "choices": [
+        {
+          "value": "フランク王国",
+          "display": "フランク王国"
+        },
+        {
+          "value": "モンゴル帝国",
+          "display": "モンゴル帝国"
+        },
+        {
+          "value": "オスマン帝国",
+          "display": "オスマン帝国"
+        }
+      ],
+      "answer": "モンゴル帝国",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学歴史教科書（モンゴル帝国）",
+        "sourceFile": "world_history.json"
+      }
+    },
+    {
+      "id": "world_history-021",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "中世",
+      "prompt": "元に滞在した見聞をもとに『東方見聞録』を伝え、ヨーロッパに「ジパング」の名を紹介した人物は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "マルコ・ポーロが語ったアジアの豊かな様子は『東方見聞録』として広まり、後の大航海時代の航海者たちに影響を与えました。コロンブスは1492年にカリブ海へ到達し、マゼランの船団は1522年に世界一周を達成しました。",
+      "choices": [
+        {
+          "value": "コロンブス",
+          "display": "コロンブス"
+        },
+        {
+          "value": "マゼラン",
+          "display": "マゼラン"
+        },
+        {
+          "value": "マルコ・ポーロ",
+          "display": "マルコ・ポーロ"
+        }
+      ],
+      "answer": "マルコ・ポーロ",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学歴史教科書（元の時代・大航海時代の背景）",
+        "sourceFile": "world_history.json"
+      }
+    },
+    {
+      "id": "world_history-022",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "中世",
+      "prompt": "隋の時代に始まり、唐や宋の時代に整備された、試験によって官僚を選ぶ中国の制度は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "科挙は儒学などの試験を通じて官僚を選ぶ制度で、清末まで長く続きました。封建制は中世ヨーロッパなどの主従関係の仕組みで、荘園制は領主による土地支配の仕組みです。",
+      "choices": [
+        {
+          "value": "科挙",
+          "display": "科挙"
+        },
+        {
+          "value": "封建制",
+          "display": "封建制"
+        },
+        {
+          "value": "荘園制",
+          "display": "荘園制"
+        }
+      ],
+      "answer": "科挙",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学歴史教科書・高校歴史総合（中国の王朝）",
+        "sourceFile": "world_history.json"
+      }
+    },
+    {
+      "id": "world_history-023",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "中世",
+      "prompt": "12世紀に現在のカンボジアに建てられた、巨大な石造の寺院遺跡は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "アンコール・ワットは12世紀にヒンドゥー教寺院として建てられ、のちに仏教寺院となりました。パルテノン神殿はアテネ、ボロブドゥールはインドネシアの遺跡です。",
+      "choices": [
+        {
+          "value": "パルテノン神殿",
+          "display": "パルテノン神殿"
+        },
+        {
+          "value": "アンコール・ワット",
+          "display": "アンコール・ワット"
+        },
+        {
+          "value": "ボロブドゥール",
+          "display": "ボロブドゥール"
+        }
+      ],
+      "answer": "アンコール・ワット",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学歴史教科書（東南アジアの文化）",
+        "sourceFile": "world_history.json"
+      }
+    },
+    {
+      "id": "world_history-024",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "中世",
+      "prompt": "百年戦争でフランス軍を鼓舞してオルレアンを解放し、のちに処刑された少女は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "ジャンヌ・ダルクの活躍によってフランスは戦況を立て直し、王権を強めました。エリザベス1世は16世紀イングランドの女王、マリー・アントワネットはフランス革命期の王妃です。",
+      "choices": [
+        {
+          "value": "エリザベス1世",
+          "display": "エリザベス1世"
+        },
+        {
+          "value": "マリー・アントワネット",
+          "display": "マリー・アントワネット"
+        },
+        {
+          "value": "ジャンヌ・ダルク",
+          "display": "ジャンヌ・ダルク"
+        }
+      ],
+      "answer": "ジャンヌ・ダルク",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学歴史教科書・高校世界史（百年戦争）",
+        "sourceFile": "world_history.json"
+      }
+    },
+    {
+      "id": "world_history-025",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "中世",
+      "prompt": "800年にローマ教皇から「西ローマ皇帝」の冠を授けられたフランク王国の王は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "カール大帝（シャルルマーニュ）の戴冠は、西ヨーロッパ世界のまとまりを象徴する出来事とされます。アウグストゥスは古代ローマ初代皇帝、ナポレオンは近代フランスの皇帝です。",
+      "choices": [
+        {
+          "value": "カール大帝",
+          "display": "カール大帝"
+        },
+        {
+          "value": "アウグストゥス",
+          "display": "アウグストゥス"
+        },
+        {
+          "value": "ナポレオン",
+          "display": "ナポレオン"
+        }
+      ],
+      "answer": "カール大帝",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "山川『詳説世界史』（西欧世界の形成）",
+        "sourceFile": "world_history.json"
+      }
+    },
+    {
+      "id": "world_history-026",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "中世",
+      "prompt": "1215年にイギリスの貴族たちが国王ジョンに認めさせた、王権を制限する大憲章は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "マグナ・カルタでは王であっても法に従うべきことが確認され、後の立憲政治の原点となりました。権利の章典は1689年、人権宣言は1789年に出された文書です。",
+      "choices": [
+        {
+          "value": "権利の章典",
+          "display": "権利の章典"
+        },
+        {
+          "value": "マグナ・カルタ",
+          "display": "マグナ・カルタ"
+        },
+        {
+          "value": "人権宣言",
+          "display": "人権宣言"
+        }
+      ],
+      "answer": "マグナ・カルタ",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学歴史教科書・高校歴史総合（イギリスの議会政治）",
+        "sourceFile": "world_history.json"
+      }
+    },
+    {
+      "id": "world_history-027",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "中世",
+      "prompt": "6世紀末に中国を約300年ぶりに再統一し、大運河の建設などを行った王朝は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "隋は南北朝時代の分裂を終結させて大運河や科挙の整備を進めましたが、短命に終わり唐へ引き継がれました。宋は10世紀に成立した王朝です。",
+      "choices": [
+        {
+          "value": "唐",
+          "display": "唐"
+        },
+        {
+          "value": "宋",
+          "display": "宋"
+        },
+        {
+          "value": "隋",
+          "display": "隋"
+        }
+      ],
+      "answer": "隋",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学歴史教科書（東アジアの世界）",
+        "sourceFile": "world_history.json"
+      }
+    },
+    {
+      "id": "world_history-028",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "中世",
+      "prompt": "960年に建国され、武人より文官を重んじる文治主義をとった中国の王朝は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "宋は武断政治による混乱を避けるため文官を優遇し、科挙による官僚登用を徹底しました。唐は7〜10世紀初め、元はモンゴル人が建てた13〜14世紀の王朝です。",
+      "choices": [
+        {
+          "value": "宋",
+          "display": "宋"
+        },
+        {
+          "value": "唐",
+          "display": "唐"
+        },
+        {
+          "value": "元",
+          "display": "元"
+        }
+      ],
+      "answer": "宋",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学歴史教科書・高校世界史（宋の時代）",
+        "sourceFile": "world_history.json"
+      }
+    },
+    {
+      "id": "world_history-029",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "中世",
+      "prompt": "宋の時代に航海への実用化が進み、遠洋航海の発展を大きく促した発明は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "磁針を用いた羅針盤は宋の時代に航海へ使われるようになり、のちにヨーロッパへ伝わって大航海時代を支えました。蒸気機関は18世紀の動力機械で、望遠鏡は17世紀ごろに広まった観測器具です。",
+      "choices": [
+        {
+          "value": "蒸気機関",
+          "display": "蒸気機関"
+        },
+        {
+          "value": "羅針盤",
+          "display": "羅針盤"
+        },
+        {
+          "value": "望遠鏡",
+          "display": "望遠鏡"
+        }
+      ],
+      "answer": "羅針盤",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学歴史教科書（宋の文化と技術）",
+        "sourceFile": "world_history.json"
+      }
+    },
+    {
+      "id": "world_history-030",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "中世",
+      "prompt": "中世ヨーロッパの都市で、商人や手工業者が利益や独占権を守るために作った同業組合は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "ギルドは商品の価格や品質を統制し、組合員以外の営業を制限して都市の商工業を支えました。コルホーズはソ連の集団農場、コンツェルンは近代の企業集団です。",
+      "choices": [
+        {
+          "value": "コルホーズ",
+          "display": "コルホーズ"
+        },
+        {
+          "value": "コンツェルン",
+          "display": "コンツェルン"
+        },
+        {
+          "value": "ギルド",
+          "display": "ギルド"
+        }
+      ],
+      "answer": "ギルド",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校世界史・歴史総合（中世ヨーロッパの都市）",
+        "sourceFile": "world_history.json"
+      }
+    },
+    {
+      "id": "world_history-031",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "中世",
+      "prompt": "750年に成立し、バグダードを都として国際的な文化が栄え『千夜一夜物語』の舞台にもなった王朝は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "アッバース朝はバグダードを都とし、国際的な都市文化が栄えました。ウマイヤ朝はダマスクスを都としました。",
+      "choices": [
+        {
+          "value": "アッバース朝",
+          "display": "アッバース朝"
+        },
+        {
+          "value": "ウマイヤ朝",
+          "display": "ウマイヤ朝"
+        },
+        {
+          "value": "ササン朝",
+          "display": "ササン朝"
+        }
+      ],
+      "answer": "アッバース朝",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "山川『詳説世界史』（西アジアの王朝）",
+        "sourceFile": "world_history.json"
+      }
+    },
+    {
+      "id": "world_history-032",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "中世",
+      "prompt": "1077年に神聖ローマ皇帝ハインリヒ4世が、ローマ教皇に破門を解いてもらうため雪の中で謝罪した出来事は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "カノッサの屈辱は、中世ヨーロッパでローマ教皇の権威が皇帝を上回った象徴的な出来事です。ナントの勅令は1598年の宗教寛容令、マグナ・カルタは1215年のイギリスの憲章です。",
+      "choices": [
+        {
+          "value": "ナントの勅令",
+          "display": "ナントの勅令"
+        },
+        {
+          "value": "カノッサの屈辱",
+          "display": "カノッサの屈辱"
+        },
+        {
+          "value": "マグナ・カルタ",
+          "display": "マグナ・カルタ"
+        }
+      ],
+      "answer": "カノッサの屈辱",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "山川『詳説世界史』（教皇権の伸長）",
+        "sourceFile": "world_history.json"
+      }
+    },
+    {
+      "id": "world_history-033",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "中世",
+      "prompt": "1337年から1453年にかけて、フランス王位継承などをめぐってイギリスとフランスが戦った戦争は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "百年戦争を通じてイギリスとフランスでそれぞれ国民意識や王権の強化が進みました。三十年戦争は17世紀のドイツ中心の戦争、七年戦争は18世紀の戦争です。",
+      "choices": [
+        {
+          "value": "三十年戦争",
+          "display": "三十年戦争"
+        },
+        {
+          "value": "七年戦争",
+          "display": "七年戦争"
+        },
+        {
+          "value": "百年戦争",
+          "display": "百年戦争"
+        }
+      ],
+      "answer": "百年戦争",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "山川『詳説世界史』（中世末期の西欧）",
+        "sourceFile": "world_history.json"
+      }
+    },
+    {
+      "id": "world_history-034",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "中世",
+      "prompt": "7世紀後半に唐と結び、百済や高句麗を滅ぼして朝鮮半島をほぼ統一した国は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "新羅は朝鮮半島の三国時代を終わらせて統一を果たし、唐の制度や仏教文化を取り入れました。高麗は10世紀の王朝、渤海は中国東北部から朝鮮北部にかけて栄えた国です。",
+      "choices": [
+        {
+          "value": "新羅",
+          "display": "新羅"
+        },
+        {
+          "value": "高麗",
+          "display": "高麗"
+        },
+        {
+          "value": "渤海",
+          "display": "渤海"
+        }
+      ],
+      "answer": "新羅",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学歴史・山川『詳説世界史』（朝鮮半島の歴史）",
+        "sourceFile": "world_history.json"
+      }
+    },
+    {
+      "id": "world_history-035",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "中世",
+      "prompt": "10世紀前半に王建が建国し、開城を都として朝鮮半島を統一した王朝は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "高麗では青磁や金属活字印刷、大蔵経の刊行など優れた文化が花開きました。新羅は前の時代の統一王朝、朝鮮王朝（李氏朝鮮）は1392年に成立した次の王朝です。",
+      "choices": [
+        {
+          "value": "新羅",
+          "display": "新羅"
+        },
+        {
+          "value": "高麗",
+          "display": "高麗"
+        },
+        {
+          "value": "朝鮮王朝",
+          "display": "朝鮮王朝"
+        }
+      ],
+      "answer": "高麗",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学歴史・山川『詳説世界史』（高麗の成立）",
+        "sourceFile": "world_history.json"
+      }
+    },
+    {
+      "id": "world_history-036",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "中世",
+      "prompt": "14世紀なかばのヨーロッパで大流行し、黒死病とも呼ばれて社会に大きな影響を与えた感染症は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "ペストの大流行によってヨーロッパの人口は大きく減少し、農奴の解放や封建社会の動揺につながりました。コレラは19世紀の世界的流行、スペインかぜは1918年ごろの流行です。",
+      "choices": [
+        {
+          "value": "コレラ",
+          "display": "コレラ"
+        },
+        {
+          "value": "スペインかぜ",
+          "display": "スペインかぜ"
+        },
+        {
+          "value": "ペスト",
+          "display": "ペスト"
+        }
+      ],
+      "answer": "ペスト",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "山川『詳説世界史』（14世紀の危機）",
+        "sourceFile": "world_history.json"
+      }
+    },
+    {
+      "id": "world_history-037",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "近世",
+      "prompt": "14世紀からイタリアを中心に始まり、古代の古典文化を復興して人間性を重んじた文化運動は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "ルネサンスは古代ギリシャ・ローマの文化を学び直し、人間の能力や個性にも注目した芸術・学問の動きです。宗教改革は16世紀の教会改革、産業革命は18世紀以降の経済・産業の変化です。",
+      "choices": [
+        {
+          "value": "ルネサンス",
+          "display": "ルネサンス"
+        },
+        {
+          "value": "宗教改革",
+          "display": "宗教改革"
+        },
+        {
+          "value": "産業革命",
+          "display": "産業革命"
+        }
+      ],
+      "answer": "ルネサンス",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学歴史教科書（ヨーロッパの変革）",
+        "sourceFile": "world_history.json"
+      }
+    },
+    {
+      "id": "world_history-038",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "近世",
+      "prompt": "1492年にスペインの援助を受けて大西洋を横断し、西インド諸島に到達した航海者は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "コロンブスは西回り航路でアジアを目指し、1492年にカリブ海の島々（西インド諸島）へたどり着きました。マゼランは後の世界一周航海の指揮者、マルコ・ポーロは13世紀の旅行者です。",
+      "choices": [
+        {
+          "value": "マゼラン",
+          "display": "マゼラン"
+        },
+        {
+          "value": "コロンブス",
+          "display": "コロンブス"
+        },
+        {
+          "value": "マルコ・ポーロ",
+          "display": "マルコ・ポーロ"
+        }
+      ],
+      "answer": "コロンブス",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学歴史教科書（大航海時代）",
+        "sourceFile": "world_history.json"
+      }
+    },
+    {
+      "id": "world_history-039",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "近世",
+      "prompt": "1519年にスペインを出発し、その船団が初めて世界一周を達成した航海者は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "マゼラン自身は途中のフィリピンで亡くなりましたが、残った船が1522年にスペインへ帰還して世界一周を達成しました。クックは18世紀に太平洋を探検したイギリスの航海者です。",
+      "choices": [
+        {
+          "value": "コロンブス",
+          "display": "コロンブス"
+        },
+        {
+          "value": "クック",
+          "display": "クック"
+        },
+        {
+          "value": "マゼラン",
+          "display": "マゼラン"
+        }
+      ],
+      "answer": "マゼラン",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学歴史教科書（大航海時代）",
+        "sourceFile": "world_history.json"
+      }
+    },
+    {
+      "id": "world_history-040",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "近世",
+      "prompt": "1517年に「九十五か条の論題」を発表し、宗教改革を始めたドイツの神学者は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "ルターはローマ教会の免罪符（贖宥状）販売などを批判して聖書中心の信仰を説き、プロテスタント誕生のきっかけを作りました。ロックは『統治二論』、ルソーは『社会契約論』を著した思想家です。",
+      "choices": [
+        {
+          "value": "ルター",
+          "display": "ルター"
+        },
+        {
+          "value": "ルソー",
+          "display": "ルソー"
+        },
+        {
+          "value": "ロック",
+          "display": "ロック"
+        }
+      ],
+      "answer": "ルター",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学歴史教科書（宗教改革）",
+        "sourceFile": "world_history.json"
+      }
+    },
+    {
+      "id": "world_history-041",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "近世",
+      "prompt": "15世紀なかばに金属活字を用いた活版印刷術を実用化したドイツの人物は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "グーテンベルクによる活版印刷術の実用化は聖書や書物の普及を早め、ルネサンスや宗教改革の広がりを支えました。ワットは蒸気機関の改良、ニュートンは万有引力で知られる人物です。",
+      "choices": [
+        {
+          "value": "ワット",
+          "display": "ワット"
+        },
+        {
+          "value": "グーテンベルク",
+          "display": "グーテンベルク"
+        },
+        {
+          "value": "ニュートン",
+          "display": "ニュートン"
+        }
+      ],
+      "answer": "グーテンベルク",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学歴史教科書（ルネサンス三大発明）",
+        "sourceFile": "world_history.json"
+      }
+    },
+    {
+      "id": "world_history-042",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "近世",
+      "prompt": "1776年、13植民地がイギリスからの独立を表明した文書は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "アメリカ独立宣言では基本的人権や抵抗権がうたわれ、のちに各国の憲法や革命に大きな影響を与えました。人権宣言は1789年のフランス、権利の章典は1689年のイギリスの文書です。",
+      "choices": [
+        {
+          "value": "人権宣言",
+          "display": "人権宣言"
+        },
+        {
+          "value": "権利の章典",
+          "display": "権利の章典"
+        },
+        {
+          "value": "アメリカ独立宣言",
+          "display": "アメリカ独立宣言"
+        }
+      ],
+      "answer": "アメリカ独立宣言",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学歴史教科書（アメリカ独立戦争）",
+        "sourceFile": "world_history.json"
+      }
+    },
+    {
+      "id": "world_history-043",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "近世",
+      "prompt": "フランシスコ・ザビエルが所属した修道会は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "イエズス会は厳しい規律と教育活動でカトリックの勢力を回復し、アジア各地へ宣教師を送りました。東インド会社は貿易会社、ハンザ同盟は中世の都市同盟です。",
+      "choices": [
+        {
+          "value": "イエズス会",
+          "display": "イエズス会"
+        },
+        {
+          "value": "東インド会社",
+          "display": "東インド会社"
+        },
+        {
+          "value": "ハンザ同盟",
+          "display": "ハンザ同盟"
+        }
+      ],
+      "answer": "イエズス会",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学歴史教科書（宗教改革・大航海時代）",
+        "sourceFile": "world_history.json"
+      }
+    },
+    {
+      "id": "world_history-044",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "近世",
+      "prompt": "ルネサンス期のイタリアの芸術家で、システィーナ礼拝堂の天井画や『最後の審判』などを描いた人物は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "ミケランジェロは彫刻・絵画・建築の分野で活躍したルネサンスの代表的芸術家です。ラファエロは『アテネの学堂』で知られる同時代の画家、ロダンは19世紀末のフランスの彫刻家です。",
+      "choices": [
+        {
+          "value": "ラファエロ",
+          "display": "ラファエロ"
+        },
+        {
+          "value": "ミケランジェロ",
+          "display": "ミケランジェロ"
+        },
+        {
+          "value": "ロダン",
+          "display": "ロダン"
+        }
+      ],
+      "answer": "ミケランジェロ",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学歴史・高校世界史（ルネサンスの美術）",
+        "sourceFile": "world_history.json"
+      }
+    },
+    {
+      "id": "world_history-045",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "近世",
+      "prompt": "望遠鏡で天体観測を行い、地動説を支持したことで知られるイタリアの科学者は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "ガリレオ・ガリレイは木星の衛星などを観測して地動説の正しさを確信し、近代科学の方法を築きました。コペルニクスは地動説を唱えたポーランドの天文学者、ニュートンは万有引力を発見した科学者です。",
+      "choices": [
+        {
+          "value": "コペルニクス",
+          "display": "コペルニクス"
+        },
+        {
+          "value": "ニュートン",
+          "display": "ニュートン"
+        },
+        {
+          "value": "ガリレオ・ガリレイ",
+          "display": "ガリレオ・ガリレイ"
+        }
+      ],
+      "answer": "ガリレオ・ガリレイ",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学歴史・高校世界史（科学革命）",
+        "sourceFile": "world_history.json"
+      }
+    },
+    {
+      "id": "world_history-046",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "近世",
+      "prompt": "万有引力の法則を発見し、『プリンキピア』を著して近代物理学の基礎を築いたイギリスの科学者は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "ニュートンは天体の動きと地上の物体の運動を万有引力という統一された法則で説明しました。ガリレオ・ガリレイは天体観測や落体の研究、ワットは蒸気機関の改良で知られます。",
+      "choices": [
+        {
+          "value": "ニュートン",
+          "display": "ニュートン"
+        },
+        {
+          "value": "ガリレオ・ガリレイ",
+          "display": "ガリレオ・ガリレイ"
+        },
+        {
+          "value": "ワット",
+          "display": "ワット"
+        }
+      ],
+      "answer": "ニュートン",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学歴史・高校世界史（科学革命）",
+        "sourceFile": "world_history.json"
+      }
+    },
+    {
+      "id": "world_history-047",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "近世",
+      "prompt": "1688年に始まり、翌年、議会がウィリアムとメアリに王位を提供したイギリスの革命は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "名誉革命の後、議会の優位が強まり、翌年の権利の章典によって立憲君主制の基礎が整いました。清教徒革命（ピューリタン革命）は1640年代の内戦、フランス革命は1789年に始まった革命です。",
+      "choices": [
+        {
+          "value": "清教徒革命",
+          "display": "清教徒革命"
+        },
+        {
+          "value": "名誉革命",
+          "display": "名誉革命"
+        },
+        {
+          "value": "フランス革命",
+          "display": "フランス革命"
+        }
+      ],
+      "answer": "名誉革命",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学歴史教科書（イギリスの市民革命）",
+        "sourceFile": "world_history.json"
+      }
+    },
+    {
+      "id": "world_history-048",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "近世",
+      "prompt": "1689年にイギリス議会が制定し、議会の同意なしの課税などを禁じて立憲君主制の基礎を築いた法典は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "権利の章典は名誉革命の成果として定められ、議会の権限と国民の権利を明文化しました。マグナ・カルタは1215年の憲章、アメリカ独立宣言は1776年の文書です。",
+      "choices": [
+        {
+          "value": "マグナ・カルタ",
+          "display": "マグナ・カルタ"
+        },
+        {
+          "value": "アメリカ独立宣言",
+          "display": "アメリカ独立宣言"
+        },
+        {
+          "value": "権利の章典",
+          "display": "権利の章典"
+        }
+      ],
+      "answer": "権利の章典",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学歴史教科書（イギリスの市民革命）",
+        "sourceFile": "world_history.json"
+      }
+    },
+    {
+      "id": "world_history-049",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "近世",
+      "prompt": "17世紀初めごろにイギリスやオランダなどが設立し、アジアとの貿易を独占した特許会社は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "東インド会社は香辛料や茶・綿織物などのアジア貿易を担い、のちに植民地支配の拠点ともなりました。ハンザ同盟は中世の商業都市同盟、南満州鉄道は近代日本の国策会社です。",
+      "choices": [
+        {
+          "value": "東インド会社",
+          "display": "東インド会社"
+        },
+        {
+          "value": "ハンザ同盟",
+          "display": "ハンザ同盟"
+        },
+        {
+          "value": "南満州鉄道",
+          "display": "南満州鉄道"
+        }
+      ],
+      "answer": "東インド会社",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校歴史総合・山川『詳説世界史』（ヨーロッパのアジア進出）",
+        "sourceFile": "world_history.json"
+      }
+    },
+    {
+      "id": "world_history-050",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "近世",
+      "prompt": "17世紀にムガル帝国第5代皇帝が亡き王妃のために建てた、白大理石の霊廟は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "インド北部のアグラにあるタージ・マハルは、ペルシア様式とインド様式が融合したムガル建築の代表作です。アンコール・ワットはカンボジア、パルテノン神殿はアテネの遺跡です。",
+      "choices": [
+        {
+          "value": "アンコール・ワット",
+          "display": "アンコール・ワット"
+        },
+        {
+          "value": "タージ・マハル",
+          "display": "タージ・マハル"
+        },
+        {
+          "value": "パルテノン神殿",
+          "display": "パルテノン神殿"
+        }
+      ],
+      "answer": "タージ・マハル",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "山川『詳説世界史』（ムガル帝国）",
+        "sourceFile": "world_history.json"
+      }
+    },
+    {
+      "id": "world_history-051",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "近世",
+      "prompt": "1453年にコンスタンティノープルを攻略し、西アジアから北アフリカ・東ヨーロッパまで広がった大帝国は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "オスマン帝国は、現在はイスタンブールと呼ばれるコンスタンティノープルを都とし、16世紀に全盛期を迎えました。ササン朝は古代ペルシア、ムガル帝国はインドの王朝です。",
+      "choices": [
+        {
+          "value": "ササン朝",
+          "display": "ササン朝"
+        },
+        {
+          "value": "ムガル帝国",
+          "display": "ムガル帝国"
+        },
+        {
+          "value": "オスマン帝国",
+          "display": "オスマン帝国"
+        }
+      ],
+      "answer": "オスマン帝国",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "山川『詳説世界史』（オスマン帝国）",
+        "sourceFile": "world_history.json"
+      }
+    },
+    {
+      "id": "world_history-052",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "近世",
+      "prompt": "17〜18世紀にヨーロッパ・アフリカ・アメリカ大陸を結び、工業製品や奴隷、砂糖などを取引した貿易は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "大西洋をはさんで行われた三角貿易はヨーロッパに大きな富をもたらした一方、アフリカやアメリカ大陸の先住民・黒人奴隷に過酷な被害を与えました。朝貢貿易は東アジアの外交・交易形式です。",
+      "choices": [
+        {
+          "value": "三角貿易",
+          "display": "三角貿易"
+        },
+        {
+          "value": "朝貢貿易",
+          "display": "朝貢貿易"
+        },
+        {
+          "value": "自由貿易",
+          "display": "自由貿易"
+        }
+      ],
+      "answer": "三角貿易",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校歴史総合（大西洋世界の形成）",
+        "sourceFile": "world_history.json"
+      }
+    },
+    {
+      "id": "world_history-053",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "近世",
+      "prompt": "『法の精神』を著し、立法・行政・司法の三権分立を説いたフランスの思想家は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "モンテスキューは権力の集中による専制を防ぐため、三権を分けて互いに抑制し合う仕組みを主張しました。ルソーは『社会契約論』、ロックは『統治二論』を著した思想家です。",
+      "choices": [
+        {
+          "value": "ルソー",
+          "display": "ルソー"
+        },
+        {
+          "value": "モンテスキュー",
+          "display": "モンテスキュー"
+        },
+        {
+          "value": "ロック",
+          "display": "ロック"
+        }
+      ],
+      "answer": "モンテスキュー",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学歴史・高校歴史総合（啓蒙思想）",
+        "sourceFile": "world_history.json"
+      }
+    },
+    {
+      "id": "world_history-054",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "近世",
+      "prompt": "『社会契約論』を著し、人民主権の思想を説いてフランス革命などに影響を与えた思想家は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "ルソーは政治権力の基礎を人民の合意に求め、主権は人民にあると論じました。モンテスキューは『法の精神』で三権分立を説き、ロックは『統治二論』で抵抗権を説いた思想家です。",
+      "choices": [
+        {
+          "value": "モンテスキュー",
+          "display": "モンテスキュー"
+        },
+        {
+          "value": "ロック",
+          "display": "ロック"
+        },
+        {
+          "value": "ルソー",
+          "display": "ルソー"
+        }
+      ],
+      "answer": "ルソー",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学歴史・高校歴史総合（啓蒙思想）",
+        "sourceFile": "world_history.json"
+      }
+    },
+    {
+      "id": "world_history-055",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "近代",
+      "prompt": "18世紀後半にイギリスで始まり、機械の発明と動力革新によって工場制機械工業へ移り変わった変革は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "産業革命により大量生産が可能となり、資本主義経済や都市化が急速に進みました。フランス革命は政治体制の変革、宗教改革は16世紀のキリスト教会の改革です。",
+      "choices": [
+        {
+          "value": "産業革命",
+          "display": "産業革命"
+        },
+        {
+          "value": "フランス革命",
+          "display": "フランス革命"
+        },
+        {
+          "value": "宗教改革",
+          "display": "宗教改革"
+        }
+      ],
+      "answer": "産業革命",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学歴史教科書（産業革命）",
+        "sourceFile": "world_history.json"
+      }
+    },
+    {
+      "id": "world_history-056",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "近代",
+      "prompt": "1789年にパリのバスティーユ牢獄の襲撃などから始まり、絶対王政を倒した市民革命は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "フランス革命では封建的特権が廃止され、自由と平等を掲げる近代社会への道が開かれました。名誉革命は1688年のイギリス、ロシア革命は1917年のロシアの革命です。",
+      "choices": [
+        {
+          "value": "名誉革命",
+          "display": "名誉革命"
+        },
+        {
+          "value": "フランス革命",
+          "display": "フランス革命"
+        },
+        {
+          "value": "ロシア革命",
+          "display": "ロシア革命"
+        }
+      ],
+      "answer": "フランス革命",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学歴史教科書（フランス革命）",
+        "sourceFile": "world_history.json"
+      }
+    },
+    {
+      "id": "world_history-057",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "近代",
+      "prompt": "1789年のフランス革命で、自由と平等を掲げた宣言は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "人権宣言（フランス人権宣言）は国民主権や所有権の不可侵なども掲げました。アメリカ独立宣言は1776年、世界人権宣言は1948年の国際連合の宣言です。",
+      "choices": [
+        {
+          "value": "アメリカ独立宣言",
+          "display": "アメリカ独立宣言"
+        },
+        {
+          "value": "世界人権宣言",
+          "display": "世界人権宣言"
+        },
+        {
+          "value": "人権宣言",
+          "display": "人権宣言"
+        }
+      ],
+      "answer": "人権宣言",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学歴史教科書（フランス革命）",
+        "sourceFile": "world_history.json"
+      }
+    },
+    {
+      "id": "world_history-058",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "近代",
+      "prompt": "18世紀後半に蒸気機関を改良し、工場の動力化と産業革命の発展に貢献した技術者は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "イギリスのジェームズ・ワットが蒸気機関の効率を大きく高めたことで、工場や交通への利用が広がりました。ライト兄弟は飛行機、エジソンは電球や蓄音機などの実用化で知られます。",
+      "choices": [
+        {
+          "value": "ワット",
+          "display": "ワット"
+        },
+        {
+          "value": "ライト兄弟",
+          "display": "ライト兄弟"
+        },
+        {
+          "value": "エジソン",
+          "display": "エジソン"
+        }
+      ],
+      "answer": "ワット",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学歴史教科書（産業革命）",
+        "sourceFile": "world_history.json"
+      }
+    },
+    {
+      "id": "world_history-059",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "近代",
+      "prompt": "1804年にフランス皇帝となり、法典の整備やヨーロッパ各地への遠征を行った人物は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "ナポレオンはフランス革命後の混乱を収めて法の下の平等などを法典化し、遠征を通じて自由主義の思想を欧州各地へ広めました。ルイ16世は革命で処刑された国王、ビスマルクはドイツ統一の宰相です。",
+      "choices": [
+        {
+          "value": "ルイ16世",
+          "display": "ルイ16世"
+        },
+        {
+          "value": "ナポレオン",
+          "display": "ナポレオン"
+        },
+        {
+          "value": "ビスマルク",
+          "display": "ビスマルク"
+        }
+      ],
+      "answer": "ナポレオン",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学歴史教科書（ナポレオンの時代）",
+        "sourceFile": "world_history.json"
+      }
+    },
+    {
+      "id": "world_history-060",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "近代",
+      "prompt": "1929年にアメリカ・ニューヨークの株価大暴落をきっかけに始まり、世界中に広がった大不況は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "世界恐慌では多くの企業が倒産して失業者が急増し、各国がブロック経済などの対策をとる中で国際対立が深まりました。石油危機は1970年代の経済危機です。",
+      "choices": [
+        {
+          "value": "石油危機",
+          "display": "石油危機"
+        },
+        {
+          "value": "産業革命",
+          "display": "産業革命"
+        },
+        {
+          "value": "世界恐慌",
+          "display": "世界恐慌"
+        }
+      ],
+      "answer": "世界恐慌",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学歴史教科書（世界恐慌）",
+        "sourceFile": "world_history.json"
+      }
+    },
+    {
+      "id": "world_history-061",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "近代",
+      "prompt": "1840年から1842年にかけて、イギリスと清の間で起きた戦争は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "清によるアヘン取り締まりを機に始まったアヘン戦争にイギリスが勝利し、1842年の南京条約で香港島が割譲されました。アロー戦争は1856〜1860年の戦争、太平天国の乱は清国内の反乱です。",
+      "choices": [
+        {
+          "value": "アヘン戦争",
+          "display": "アヘン戦争"
+        },
+        {
+          "value": "アロー戦争",
+          "display": "アロー戦争"
+        },
+        {
+          "value": "太平天国の乱",
+          "display": "太平天国の乱"
+        }
+      ],
+      "answer": "アヘン戦争",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学歴史教科書（アヘン戦争）",
+        "sourceFile": "world_history.json"
+      }
+    },
+    {
+      "id": "world_history-062",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "近代",
+      "prompt": "1861年から1865年にかけて、奴隷制などをめぐりアメリカ合衆国の北部と南部が戦った内戦は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "産業資本が発展した北部と奴隷制の大農場（プランテーション）に頼る南部が対立し、北部の勝利によって連邦の統一が守られました。アメリカ独立戦争は1775〜1783年のイギリスとの戦争です。",
+      "choices": [
+        {
+          "value": "アメリカ独立戦争",
+          "display": "アメリカ独立戦争"
+        },
+        {
+          "value": "南北戦争",
+          "display": "南北戦争"
+        },
+        {
+          "value": "百年戦争",
+          "display": "百年戦争"
+        }
+      ],
+      "answer": "南北戦争",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学歴史教科書（アメリカの近代化）",
+        "sourceFile": "world_history.json"
+      }
+    },
+    {
+      "id": "world_history-063",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "近代",
+      "prompt": "1911年に中国で起き、清の滅亡と中華民国の成立につながった革命は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "辛亥革命によって2000年以上続いた中国の皇帝による王朝支配が終わり、共和政の中華民国が誕生しました。五・四運動は1919年の民衆運動、ロシア革命は1917年の革命です。",
+      "choices": [
+        {
+          "value": "五・四運動",
+          "display": "五・四運動"
+        },
+        {
+          "value": "ロシア革命",
+          "display": "ロシア革命"
+        },
+        {
+          "value": "辛亥革命",
+          "display": "辛亥革命"
+        }
+      ],
+      "answer": "辛亥革命",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学歴史教科書（辛亥革命）",
+        "sourceFile": "world_history.json"
+      }
+    },
+    {
+      "id": "world_history-064",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "近代",
+      "prompt": "1917年にペトログラードの蜂起から始まり、皇帝の政治を倒して社会主義政権が成立した革命は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "第一次世界大戦による疲弊の中でロシア革命が起き、レーニンらの指導で社会主義政権（のちのソ連）が生まれました。フランス革命は1789年、辛亥革命は1911年の出来事です。",
+      "choices": [
+        {
+          "value": "ロシア革命",
+          "display": "ロシア革命"
+        },
+        {
+          "value": "フランス革命",
+          "display": "フランス革命"
+        },
+        {
+          "value": "辛亥革命",
+          "display": "辛亥革命"
+        }
+      ],
+      "answer": "ロシア革命",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学歴史教科書（ロシア革命）",
+        "sourceFile": "world_history.json"
+      }
+    },
+    {
+      "id": "world_history-065",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "近代",
+      "prompt": "1920年にジュネーブに本部を置いて設立された、第一次世界大戦後の国際平和機構は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "国際連盟はアメリカ大統領ウィルソンの提案をもとに設立されましたが、アメリカが不参加となるなど限界もありました。国際連合は1945年設立の平和機関で、NATOは1949年結成の軍事同盟です。",
+      "choices": [
+        {
+          "value": "国際連合",
+          "display": "国際連合"
+        },
+        {
+          "value": "国際連盟",
+          "display": "国際連盟"
+        },
+        {
+          "value": "北大西洋条約機構（NATO）",
+          "display": "北大西洋条約機構（NATO）"
+        }
+      ],
+      "answer": "国際連盟",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学歴史教科書（第一次世界大戦後の世界）",
+        "sourceFile": "world_history.json"
+      }
+    },
+    {
+      "id": "world_history-066",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "近代",
+      "prompt": "世界恐慌の対策として、1933年からアメリカ政府が公共事業や社会保障などを進めた経済政策は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "ニューディール（新規まき直し）政策ではダム建設などの公共事業で雇用を増やし、労働者の権利保護も進めました。五カ年計画はソ連の経済計画、ブロック経済は植民地などと経済圏を囲い込む政策です。",
+      "choices": [
+        {
+          "value": "五カ年計画",
+          "display": "五カ年計画"
+        },
+        {
+          "value": "ブロック経済",
+          "display": "ブロック経済"
+        },
+        {
+          "value": "ニューディール政策",
+          "display": "ニューディール政策"
+        }
+      ],
+      "answer": "ニューディール政策",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学歴史教科書（世界恐慌と各国）",
+        "sourceFile": "world_history.json"
+      }
+    },
+    {
+      "id": "world_history-067",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "近代",
+      "prompt": "ナポレオン戦争後の秩序を決めた1814〜15年の会議は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "ウィーン会議では革命前の王政や領土を回復する正統主義などが確認され、欧州の協調体制（ウィーン体制）が築かれました。ヤルタ会談は1945年2月、ポツダム会談は同年7〜8月に開かれた会談です。",
+      "choices": [
+        {
+          "value": "ウィーン会議",
+          "display": "ウィーン会議"
+        },
+        {
+          "value": "ヤルタ会談",
+          "display": "ヤルタ会談"
+        },
+        {
+          "value": "ポツダム会談",
+          "display": "ポツダム会談"
+        }
+      ],
+      "answer": "ウィーン会議",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校歴史総合・山川『詳説世界史』（ウィーン体制）",
+        "sourceFile": "world_history.json"
+      }
+    },
+    {
+      "id": "world_history-068",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "近代",
+      "prompt": "「鉄血政策」を進めて軍備を整え、1871年のドイツ帝国成立を主導したプロイセンの宰相は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "ビスマルクはデンマーク・オーストリア・フランスとの戦争に勝利し、ドイツ統一を実現しました。メッテルニヒはウィーン会議を主導したオーストリアの外相です。",
+      "choices": [
+        {
+          "value": "メッテルニヒ",
+          "display": "メッテルニヒ"
+        },
+        {
+          "value": "ビスマルク",
+          "display": "ビスマルク"
+        },
+        {
+          "value": "ナポレオン",
+          "display": "ナポレオン"
+        }
+      ],
+      "answer": "ビスマルク",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校歴史総合・山川『詳説世界史』（ドイツ統一）",
+        "sourceFile": "world_history.json"
+      }
+    },
+    {
+      "id": "world_history-069",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "近代",
+      "prompt": "「三民主義」を唱え、1912年に発足した中華民国の初代臨時大総統となった人物は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "孫文は民族・民権・民生の三民主義を掲げて革命運動を導き、中華民国の臨時大総統に就きました。袁世凱は孫文の後に臨時大総統や大総統となった人物、毛沢東は1949年に中華人民共和国を建国した人物です。",
+      "choices": [
+        {
+          "value": "毛沢東",
+          "display": "毛沢東"
+        },
+        {
+          "value": "袁世凱",
+          "display": "袁世凱"
+        },
+        {
+          "value": "孫文",
+          "display": "孫文"
+        }
+      ],
+      "answer": "孫文",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校歴史総合・中学歴史（辛亥革命）",
+        "sourceFile": "world_history.json"
+      }
+    },
+    {
+      "id": "world_history-070",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "近代",
+      "prompt": "1919年5月4日に北京の学生を中心に始まり、反帝国主義を掲げて中国全土へ広がった運動は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "五・四運動はパリ講和会議での山東省権益の扱いに反発して起き、商工業者や労働者も参加する国民運動へと広がりました。辛亥革命は1911年、義和団事件は1900年の出来事です。",
+      "choices": [
+        {
+          "value": "五・四運動",
+          "display": "五・四運動"
+        },
+        {
+          "value": "辛亥革命",
+          "display": "辛亥革命"
+        },
+        {
+          "value": "義和団事件",
+          "display": "義和団事件"
+        }
+      ],
+      "answer": "五・四運動",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校歴史総合・中学歴史（第一次世界大戦後のアジア）",
+        "sourceFile": "world_history.json"
+      }
+    },
+    {
+      "id": "world_history-071",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "近代",
+      "prompt": "1914年にヨーロッパの同盟国と連合国の対立から始まり、新兵器も使われる総力戦となった戦争は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "第一次世界大戦では毒ガス・戦車・飛行機などの新兵器が登場し、国民や資源を総動員する総力戦となりました。クリミア戦争は1853〜1856年、第二次世界大戦は1939〜1945年の戦争です。",
+      "choices": [
+        {
+          "value": "クリミア戦争",
+          "display": "クリミア戦争"
+        },
+        {
+          "value": "第一次世界大戦",
+          "display": "第一次世界大戦"
+        },
+        {
+          "value": "第二次世界大戦",
+          "display": "第二次世界大戦"
+        }
+      ],
+      "answer": "第一次世界大戦",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校歴史総合・中学歴史（第一次世界大戦）",
+        "sourceFile": "world_history.json"
+      }
+    },
+    {
+      "id": "world_history-072",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "近代",
+      "prompt": "1928年からソ連がスターリンの指導のもとで始め、重工業の育成や農業集団化を進めた経済計画は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "ソ連は五カ年計画によって世界恐慌の影響を受けにくい工業化を進めましたが、農業集団化に伴う混乱も生じました。ニューディール政策は米国国内の恐慌対策、マーシャル・プランは戦後の欧州復興援助です。",
+      "choices": [
+        {
+          "value": "ニューディール政策",
+          "display": "ニューディール政策"
+        },
+        {
+          "value": "マーシャル・プラン",
+          "display": "マーシャル・プラン"
+        },
+        {
+          "value": "五カ年計画",
+          "display": "五カ年計画"
+        }
+      ],
+      "answer": "五カ年計画",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校歴史総合・山川『詳説世界史』（戦間期のソ連）",
+        "sourceFile": "world_history.json"
+      }
+    },
+    {
+      "id": "world_history-073",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "現代",
+      "prompt": "1945年10月24日、憲章の発効をもって正式に発足した国際機関は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "国連憲章は同年6月のサンフランシスコ会議で採択され、10月24日に発効して国際連合が発足しました。国際連盟は第一次世界大戦後の機関、欧州連合（EU）はヨーロッパの地域統合組織です。",
+      "choices": [
+        {
+          "value": "国際連合",
+          "display": "国際連合"
+        },
+        {
+          "value": "国際連盟",
+          "display": "国際連盟"
+        },
+        {
+          "value": "欧州連合（EU）",
+          "display": "欧州連合（EU）"
+        }
+      ],
+      "answer": "国際連合",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学歴史・公民教科書（国際社会）",
+        "sourceFile": "world_history.json"
+      }
+    },
+    {
+      "id": "world_history-074",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "現代",
+      "prompt": "1948年の国際連合総会で採択された、すべての人々の基本的人権の保障をうたった宣言は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "世界人権宣言は第二次世界大戦の反省を踏まえて採択され、のちの国際人権規約へと受け継がれました。人権宣言は1789年のフランス、アメリカ独立宣言は1776年の文書です。",
+      "choices": [
+        {
+          "value": "人権宣言",
+          "display": "人権宣言"
+        },
+        {
+          "value": "世界人権宣言",
+          "display": "世界人権宣言"
+        },
+        {
+          "value": "アメリカ独立宣言",
+          "display": "アメリカ独立宣言"
+        }
+      ],
+      "answer": "世界人権宣言",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学歴史・公民教科書（基本的人権）",
+        "sourceFile": "world_history.json"
+      }
+    },
+    {
+      "id": "world_history-075",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "現代",
+      "prompt": "第二次大戦後の米ソを中心とする陣営の対立を何という？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "冷戦では資本主義陣営（西側）と社会主義陣営（東側）が核兵器の開発競争や地域の紛争を通じて対立しました。世界恐慌は1929年に始まった大不況で、ブロック経済はその対策として大国が築いた経済圏です。",
+      "choices": [
+        {
+          "value": "ブロック経済",
+          "display": "ブロック経済"
+        },
+        {
+          "value": "世界恐慌",
+          "display": "世界恐慌"
+        },
+        {
+          "value": "冷戦",
+          "display": "冷戦"
+        }
+      ],
+      "answer": "冷戦",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学歴史教科書（東西冷戦）",
+        "sourceFile": "world_history.json"
+      }
+    },
+    {
+      "id": "world_history-076",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "現代",
+      "prompt": "1989年11月に東西の往来が自由化され、冷戦の終結を象徴する出来事となったものは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "1961年に築かれたベルリンの壁が1989年に市民によって突破されたことで、翌年のドイツ統一や冷戦終結が大きく進みました。ベルリン封鎖は1948〜1949年の出来事です。",
+      "choices": [
+        {
+          "value": "ベルリンの壁の崩壊",
+          "display": "ベルリンの壁の崩壊"
+        },
+        {
+          "value": "ベルリン封鎖",
+          "display": "ベルリン封鎖"
+        },
+        {
+          "value": "鉄のカーテン",
+          "display": "鉄のカーテン"
+        }
+      ],
+      "answer": "ベルリンの壁の崩壊",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学歴史教科書（冷戦の終結）",
+        "sourceFile": "world_history.json"
+      }
+    },
+    {
+      "id": "world_history-077",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "現代",
+      "prompt": "1993年にマーストリヒト条約の発効によって発足し、ヨーロッパの統合を進める組織は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "欧州連合（EU）は欧州共同体（EC）を土台に発足し、域内の人や物の自由な移動や共通通貨ユーロの導入を進めました。NATOは軍事同盟、ASEANは東南アジアの地域協力機構です。",
+      "choices": [
+        {
+          "value": "北大西洋条約機構（NATO）",
+          "display": "北大西洋条約機構（NATO）"
+        },
+        {
+          "value": "欧州連合（EU）",
+          "display": "欧州連合（EU）"
+        },
+        {
+          "value": "東南アジア諸国連合（ASEAN）",
+          "display": "東南アジア諸国連合（ASEAN）"
+        }
+      ],
+      "answer": "欧州連合（EU）",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学歴史・公民教科書（地域統合）",
+        "sourceFile": "world_history.json"
+      }
+    },
+    {
+      "id": "world_history-078",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "現代",
+      "prompt": "1967年にタイやインドネシアなど5か国が設立し、地域の経済成長や安定を目指す協力機構は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "東南アジア諸国連合（ASEAN）は加盟国の拡大を経て、域内の経済協力や平和の維持を進めています。欧州連合（EU）はヨーロッパの統合組織、NATOは欧米中心の軍事同盟です。",
+      "choices": [
+        {
+          "value": "欧州連合（EU）",
+          "display": "欧州連合（EU）"
+        },
+        {
+          "value": "北大西洋条約機構（NATO）",
+          "display": "北大西洋条約機構（NATO）"
+        },
+        {
+          "value": "東南アジア諸国連合（ASEAN）",
+          "display": "東南アジア諸国連合（ASEAN）"
+        }
+      ],
+      "answer": "東南アジア諸国連合（ASEAN）",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学歴史・公民教科書（地域協力）",
+        "sourceFile": "world_history.json"
+      }
+    },
+    {
+      "id": "world_history-079",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "現代",
+      "prompt": "1949年10月に毛沢東を指導者として北京で建国が宣言された国は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "国共内戦に勝利した中国共産党が1949年に中華人民共和国を樹立し、中国国民党政府は台湾へ移りました。中華民国は1912年に建国された国家です。",
+      "choices": [
+        {
+          "value": "中華人民共和国",
+          "display": "中華人民共和国"
+        },
+        {
+          "value": "中華民国",
+          "display": "中華民国"
+        },
+        {
+          "value": "朝鮮民主主義人民共和国",
+          "display": "朝鮮民主主義人民共和国"
+        }
+      ],
+      "answer": "中華人民共和国",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学歴史教科書（戦後のアジア）",
+        "sourceFile": "world_history.json"
+      }
+    },
+    {
+      "id": "world_history-080",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "現代",
+      "prompt": "1955年、平和十原則を採択したバンドンでの会議は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "アジア・アフリカ会議では東西どちらの陣営にも属さない非同盟の動きや植民地主義反対が示されました。ウィーン会議は1814〜1815年、ヤルタ会談は1945年の会議です。",
+      "choices": [
+        {
+          "value": "ウィーン会議",
+          "display": "ウィーン会議"
+        },
+        {
+          "value": "アジア・アフリカ会議（バンドン会議）",
+          "display": "アジア・アフリカ会議（バンドン会議）"
+        },
+        {
+          "value": "ヤルタ会談",
+          "display": "ヤルタ会談"
+        }
+      ],
+      "answer": "アジア・アフリカ会議（バンドン会議）",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学歴史教科書・高校歴史総合（第三世界の台頭）",
+        "sourceFile": "world_history.json"
+      }
+    },
+    {
+      "id": "world_history-081",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "現代",
+      "prompt": "1960年にサハラ以南の地域を中心に17の国が相次いで独立したことから、この年を指す呼び名は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "1960年は1年間に多くのアフリカ諸国が独立を果たしたため「アフリカの年」と呼ばれ、国際連合での発言力も大きく高まりました。",
+      "choices": [
+        {
+          "value": "植民地の年",
+          "display": "植民地の年"
+        },
+        {
+          "value": "冷戦終結の年",
+          "display": "冷戦終結の年"
+        },
+        {
+          "value": "アフリカの年",
+          "display": "アフリカの年"
+        }
+      ],
+      "answer": "アフリカの年",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学歴史教科書・高校歴史総合（アジア・アフリカの独立）",
+        "sourceFile": "world_history.json"
+      }
+    },
+    {
+      "id": "world_history-082",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "現代",
+      "prompt": "1990年10月に東と西に分かれていた中欧の国家がひとつになった出来事は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "ドイツ民主共和国（東ドイツ）がドイツ連邦共和国（西ドイツ）に加わる形で東西ドイツの統一が実現しました。ベルリン封鎖は1948年、ソ連の解体は1991年の出来事です。",
+      "choices": [
+        {
+          "value": "東西ドイツの統一",
+          "display": "東西ドイツの統一"
+        },
+        {
+          "value": "ベルリン封鎖",
+          "display": "ベルリン封鎖"
+        },
+        {
+          "value": "ソ連の解体",
+          "display": "ソ連の解体"
+        }
+      ],
+      "answer": "東西ドイツの統一",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学歴史教科書（冷戦の終結）",
+        "sourceFile": "world_history.json"
+      }
+    },
+    {
+      "id": "world_history-083",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "現代",
+      "prompt": "1991年12月に15の共和国からなる社会主義連邦国家が消滅した出来事は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "1991年12月、ソビエト連邦を構成していた共和国が相次いで独立し、ソ連は解体しました。この出来事は、1989年以降に進んだ冷戦終結の過程における大きな節目です。ロシア革命は1917年、ベルリンの壁の崩壊は1989年です。",
+      "choices": [
+        {
+          "value": "ロシア革命",
+          "display": "ロシア革命"
+        },
+        {
+          "value": "ソ連の解体",
+          "display": "ソ連の解体"
+        },
+        {
+          "value": "ベルリンの壁の崩壊",
+          "display": "ベルリンの壁の崩壊"
+        }
+      ],
+      "answer": "ソ連の解体",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学歴史教科書（冷戦の終結）",
+        "sourceFile": "world_history.json"
+      }
+    },
+    {
+      "id": "world_history-084",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "現代",
+      "prompt": "南アフリカ共和国で1990年代初めまで法制化されていた、白人政権による人種隔離政策は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "アパルトヘイトは居住地や参政権などで厳しく人種を分ける政策で、国際的な批判と国内の抵抗運動を受けて1991年までに主要法が廃止されました。カースト制はインドの伝統的な身分制度です。",
+      "choices": [
+        {
+          "value": "カースト制",
+          "display": "カースト制"
+        },
+        {
+          "value": "鎖国",
+          "display": "鎖国"
+        },
+        {
+          "value": "アパルトヘイト",
+          "display": "アパルトヘイト"
+        }
+      ],
+      "answer": "アパルトヘイト",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学歴史・高校歴史総合（人権と現代史）",
+        "sourceFile": "world_history.json"
+      }
+    },
+    {
+      "id": "world_history-085",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "現代",
+      "prompt": "1949年にアメリカと西ヨーロッパ諸国などが結成した集団防衛の軍事同盟は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "北大西洋条約機構（NATO）は西側陣営の集団防衛のために設立されました。ワルシャワ条約機構は東側陣営の軍事同盟、国際連合は世界の平和機構です。",
+      "choices": [
+        {
+          "value": "北大西洋条約機構（NATO）",
+          "display": "北大西洋条約機構（NATO）"
+        },
+        {
+          "value": "ワルシャワ条約機構",
+          "display": "ワルシャワ条約機構"
+        },
+        {
+          "value": "国際連合",
+          "display": "国際連合"
+        }
+      ],
+      "answer": "北大西洋条約機構（NATO）",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校歴史総合・山川『詳説世界史』（冷戦の展開）",
+        "sourceFile": "world_history.json"
+      }
+    },
+    {
+      "id": "world_history-086",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "現代",
+      "prompt": "1955年にソ連と東ヨーロッパの社会主義諸国が結成した軍事同盟は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "ワルシャワ条約機構は西ドイツのNATO加盟に対抗して結成され、1991年に解散しました。NATOは西側陣営の同盟、欧州連合（EU）はヨーロッパの統合組織です。",
+      "choices": [
+        {
+          "value": "北大西洋条約機構（NATO）",
+          "display": "北大西洋条約機構（NATO）"
+        },
+        {
+          "value": "ワルシャワ条約機構",
+          "display": "ワルシャワ条約機構"
+        },
+        {
+          "value": "欧州連合（EU）",
+          "display": "欧州連合（EU）"
+        }
+      ],
+      "answer": "ワルシャワ条約機構",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校歴史総合・山川『詳説世界史』（冷戦の展開）",
+        "sourceFile": "world_history.json"
+      }
+    },
+    {
+      "id": "world_history-087",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "現代",
+      "prompt": "1962年、ソ連のミサイル基地建設をめぐる米ソ対立は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "キューバ危機の回避をきっかけに、アメリカとソ連の間で直通通信線（ホットライン）の設置や核実験制限の話し合いが進みました。ベルリン封鎖は1948年、石油危機は1970年代の出来事です。",
+      "choices": [
+        {
+          "value": "ベルリン封鎖",
+          "display": "ベルリン封鎖"
+        },
+        {
+          "value": "石油危機（オイルショック）",
+          "display": "石油危機（オイルショック）"
+        },
+        {
+          "value": "キューバ危機",
+          "display": "キューバ危機"
+        }
+      ],
+      "answer": "キューバ危機",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校歴史総合・山川『詳説世界史』（冷戦と緊張緩和）",
+        "sourceFile": "world_history.json"
+      }
+    },
+    {
+      "id": "world_history-088",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "現代",
+      "prompt": "1970年代、原油価格の急騰で世界経済に打撃を与えた出来事は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "石油危機をきっかけに先進国では省エネルギーや産業構造の転換が進みました。世界恐慌は1929年に始まった大不況で、ブロック経済は大国が自国と植民地で経済圏を固めた政策です。",
+      "choices": [
+        {
+          "value": "石油危機（オイルショック）",
+          "display": "石油危機（オイルショック）"
+        },
+        {
+          "value": "世界恐慌",
+          "display": "世界恐慌"
+        },
+        {
+          "value": "ブロック経済",
+          "display": "ブロック経済"
+        }
+      ],
+      "answer": "石油危機（オイルショック）",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校歴史総合・中学歴史（戦後の世界経済）",
+        "sourceFile": "world_history.json"
+      }
+    },
+    {
+      "id": "world_history-089",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "現代",
+      "prompt": "1980年代後半にソ連で「ペレストロイカ」や「グラスノスチ」などの改革を進めた指導者は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "ゴルバチョフは経済・政治の立て直しと情報公開を進め、アメリカとの軍縮合意や冷戦終結につなげました。レーニンは建国期の指導者、スターリンは五カ年計画などを進めた指導者です。",
+      "choices": [
+        {
+          "value": "レーニン",
+          "display": "レーニン"
+        },
+        {
+          "value": "ゴルバチョフ",
+          "display": "ゴルバチョフ"
+        },
+        {
+          "value": "スターリン",
+          "display": "スターリン"
+        }
+      ],
+      "answer": "ゴルバチョフ",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校歴史総合・中学歴史（冷戦の終結）",
+        "sourceFile": "world_history.json"
+      }
+    },
+    {
+      "id": "world_history-090",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "現代",
+      "prompt": "1994年に南アフリカ共和国初の全人種参加の選挙で大統領に就任し、人種融和を進めた人物は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "長年の投獄を経て大統領となったネルソン・マンデラは、アパルトヘイト後の国民和解に力を尽くしました。ゴルバチョフはソ連の指導者、チャーチルは第二次世界大戦期のイギリスの首相です。",
+      "choices": [
+        {
+          "value": "ゴルバチョフ",
+          "display": "ゴルバチョフ"
+        },
+        {
+          "value": "チャーチル",
+          "display": "チャーチル"
+        },
+        {
+          "value": "ネルソン・マンデラ",
+          "display": "ネルソン・マンデラ"
+        }
+      ],
+      "answer": "ネルソン・マンデラ",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校歴史総合・山川『詳説世界史』（現代の国際社会）",
+        "sourceFile": "world_history.json"
+      }
+    }
+  ]
+}

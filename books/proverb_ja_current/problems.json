@@ -1,0 +1,5871 @@
+{
+  "schemaVersion": 1,
+  "pack": {
+    "id": "proverb.ja.current",
+    "version": 1,
+    "title": "ことわざ",
+    "mode": "sequence",
+    "gradeBand": [
+      "中2",
+      "中3",
+      "高1"
+    ],
+    "settings": {
+      "choiceCount": 4,
+      "sequencePolicy": "segmentOrder",
+      "shuffleEachPresentation": true
+    },
+    "source": {
+      "path": "v3/kotowaza.json",
+      "edition": "current",
+      "metadataSources": [
+        "v3_content/categories.json",
+        "v3_content/hints.json",
+        "v3_content/kanji.json",
+        "v3_content/reader_labels.json",
+        "v3_content/examples.json",
+        "v3_content/trivia.json",
+        "v3_content/meaning_quiz.json",
+        "v3_content/curriculum.json"
+      ]
+    }
+  },
+  "items": [
+    {
+      "id": "inu-arukeba",
+      "kind": "fixed",
+      "grade": null,
+      "difficulty": 3,
+      "category": "どうぶつ",
+      "prompt": "ことわざの つづきを えらぼう",
+      "meaning": "そとへ でると、あたらしい はっけんに であえる。",
+      "hint": "そとへ でかけて みると、すてきな ことに であえるよ / わんちゃんが さんぽの とちゅうで なにかに であうよ",
+      "explanation": "そとへ でると、あたらしい はっけんに であえる。",
+      "choices": [],
+      "answer": "いぬもあるけばぼうにあたる",
+      "sequence": {
+        "parts": [
+          {
+            "answer": "いぬも",
+            "choices": [
+              {
+                "value": "いぬも",
+                "display": "いぬも"
+              },
+              {
+                "value": "ねこの",
+                "display": "ねこの"
+              },
+              {
+                "value": "りんご",
+                "display": "りんご"
+              },
+              {
+                "value": "いそがば",
+                "display": "いそがば"
+              }
+            ]
+          },
+          {
+            "answer": "あるけば",
+            "choices": [
+              {
+                "value": "あるけば",
+                "display": "あるけば"
+              },
+              {
+                "value": "わらう",
+                "display": "わらう"
+              },
+              {
+                "value": "つもれば",
+                "display": "つもれば"
+              },
+              {
+                "value": "ふくが",
+                "display": "ふくが"
+              }
+            ]
+          },
+          {
+            "answer": "ぼうに",
+            "choices": [
+              {
+                "value": "ぼうに",
+                "display": "ぼうに"
+              },
+              {
+                "value": "ちりも",
+                "display": "ちりも"
+              },
+              {
+                "value": "いしの",
+                "display": "いしの"
+              },
+              {
+                "value": "さんねん",
+                "display": "さんねん"
+              }
+            ]
+          },
+          {
+            "answer": "あたる",
+            "choices": [
+              {
+                "value": "あたる",
+                "display": "あたる"
+              },
+              {
+                "value": "きたる",
+                "display": "きたる"
+              },
+              {
+                "value": "まわれ",
+                "display": "まわれ"
+              },
+              {
+                "value": "やおき",
+                "display": "やおき"
+              }
+            ]
+          }
+        ],
+        "completionValue": "いぬもあるけばぼうにあたる"
+      },
+      "source": {
+        "sourceId": "inu-arukeba",
+        "edition": "current",
+        "difficultyRaw": 3,
+        "categoryRaw": "doubutsu"
+      },
+      "bookRef": "inu-arukeba",
+      "bookPath": "proverb_ja_current/book/aW51LWFydWtlYmE.json"
+    },
+    {
+      "id": "ishi-sannen",
+      "kind": "fixed",
+      "grade": null,
+      "difficulty": 2,
+      "category": "がんばる",
+      "prompt": "ことわざの つづきを えらぼう",
+      "meaning": "すぐに あきらめず つづけると、できることが ふえる。",
+      "hint": "あきらめずに ながく つづけると、できるようになるよ / かたい つめたい ものに ながく すわる たとえ",
+      "explanation": "すぐに あきらめず つづけると、できることが ふえる。",
+      "choices": [],
+      "answer": "いしのうえにもさんねん",
+      "sequence": {
+        "parts": [
+          {
+            "answer": "いしの",
+            "choices": [
+              {
+                "value": "いしの",
+                "display": "いしの"
+              },
+              {
+                "value": "いぬも",
+                "display": "いぬも"
+              },
+              {
+                "value": "りんご",
+                "display": "りんご"
+              },
+              {
+                "value": "ちりも",
+                "display": "ちりも"
+              }
+            ]
+          },
+          {
+            "answer": "うえにも",
+            "choices": [
+              {
+                "value": "うえにも",
+                "display": "うえにも"
+              },
+              {
+                "value": "ななころび",
+                "display": "ななころび"
+              },
+              {
+                "value": "かどには",
+                "display": "かどには"
+              },
+              {
+                "value": "まわれ",
+                "display": "まわれ"
+              }
+            ]
+          },
+          {
+            "answer": "さんねん",
+            "choices": [
+              {
+                "value": "さんねん",
+                "display": "さんねん"
+              },
+              {
+                "value": "ぼうに",
+                "display": "ぼうに"
+              },
+              {
+                "value": "ふくが",
+                "display": "ふくが"
+              },
+              {
+                "value": "やまと",
+                "display": "やまと"
+              }
+            ]
+          }
+        ],
+        "completionValue": "いしのうえにもさんねん"
+      },
+      "source": {
+        "sourceId": "ishi-sannen",
+        "edition": "current",
+        "difficultyRaw": 2,
+        "categoryRaw": "ganbaru"
+      },
+      "bookRef": "ishi-sannen",
+      "bookPath": "proverb_ja_current/book/aXNoaS1zYW5uZW4.json"
+    },
+    {
+      "id": "isogaba-maware",
+      "kind": "fixed",
+      "grade": null,
+      "difficulty": 1,
+      "category": "くらし",
+      "prompt": "ことわざの つづきを えらぼう",
+      "meaning": "あわてず たしかめると、うまく できることがある。",
+      "hint": "あわてないで ていねいに すすむ ほうが はやいときもある / ちかみちより ゆっくり とおみちを しよう という ことば",
+      "explanation": "あわてず たしかめると、うまく できることがある。",
+      "choices": [],
+      "answer": "いそがばまわれ",
+      "sequence": {
+        "parts": [
+          {
+            "answer": "いそがば",
+            "choices": [
+              {
+                "value": "いそがば",
+                "display": "いそがば"
+              },
+              {
+                "value": "おにぎり",
+                "display": "おにぎり"
+              },
+              {
+                "value": "いしの",
+                "display": "いしの"
+              },
+              {
+                "value": "りんご",
+                "display": "りんご"
+              }
+            ]
+          },
+          {
+            "answer": "まわれ",
+            "choices": [
+              {
+                "value": "まわれ",
+                "display": "まわれ"
+              },
+              {
+                "value": "わらう",
+                "display": "わらう"
+              },
+              {
+                "value": "つもれば",
+                "display": "つもれば"
+              },
+              {
+                "value": "あたる",
+                "display": "あたる"
+              }
+            ]
+          }
+        ],
+        "completionValue": "いそがばまわれ"
+      },
+      "source": {
+        "sourceId": "isogaba-maware",
+        "edition": "current",
+        "difficultyRaw": 1,
+        "categoryRaw": "kurashi"
+      },
+      "bookRef": "isogaba-maware",
+      "bookPath": "proverb_ja_current/book/aXNvZ2FiYS1tYXdhcmU.json"
+    },
+    {
+      "id": "chiri-yama",
+      "kind": "fixed",
+      "grade": null,
+      "difficulty": 3,
+      "category": "がんばる",
+      "prompt": "ことわざの つづきを えらぼう",
+      "meaning": "ちいさなことも つづけると、おおきな ことに なる。",
+      "hint": "ちいさな ことも まいにち ためると おおきく そだつよ / ちいさな ほこりが たかく たまって いく ようすだよ",
+      "explanation": "ちいさなことも つづけると、おおきな ことに なる。",
+      "choices": [],
+      "answer": "ちりもつもればやまとなる",
+      "sequence": {
+        "parts": [
+          {
+            "answer": "ちりも",
+            "choices": [
+              {
+                "value": "ちりも",
+                "display": "ちりも"
+              },
+              {
+                "value": "ねこの",
+                "display": "ねこの"
+              },
+              {
+                "value": "りんご",
+                "display": "りんご"
+              },
+              {
+                "value": "いそがば",
+                "display": "いそがば"
+              }
+            ]
+          },
+          {
+            "answer": "つもれば",
+            "choices": [
+              {
+                "value": "つもれば",
+                "display": "つもれば"
+              },
+              {
+                "value": "ひまわりの",
+                "display": "ひまわりの"
+              },
+              {
+                "value": "ぼうに",
+                "display": "ぼうに"
+              },
+              {
+                "value": "ふくが",
+                "display": "ふくが"
+              }
+            ]
+          },
+          {
+            "answer": "やまと",
+            "choices": [
+              {
+                "value": "やまと",
+                "display": "やまと"
+              },
+              {
+                "value": "きたる",
+                "display": "きたる"
+              },
+              {
+                "value": "わらう",
+                "display": "わらう"
+              },
+              {
+                "value": "かりたい",
+                "display": "かりたい"
+              }
+            ]
+          },
+          {
+            "answer": "なる",
+            "choices": [
+              {
+                "value": "なる",
+                "display": "なる"
+              },
+              {
+                "value": "まわれ",
+                "display": "まわれ"
+              },
+              {
+                "value": "やおき",
+                "display": "やおき"
+              },
+              {
+                "value": "あたる",
+                "display": "あたる"
+              }
+            ]
+          }
+        ],
+        "completionValue": "ちりもつもればやまとなる"
+      },
+      "source": {
+        "sourceId": "chiri-yama",
+        "edition": "current",
+        "difficultyRaw": 3,
+        "categoryRaw": "ganbaru"
+      },
+      "bookRef": "chiri-yama",
+      "bookPath": "proverb_ja_current/book/Y2hpcmkteWFtYQ.json"
+    },
+    {
+      "id": "warau-kado",
+      "kind": "fixed",
+      "grade": null,
+      "difficulty": 3,
+      "category": "ともだち・なかま",
+      "prompt": "ことわざの つづきを えらぼう",
+      "meaning": "にこにこ すごすと、うれしいことが やってくる。",
+      "hint": "いつも にこにこ していると、いいことが やってくるよ / あかるい おうちの いりぐちに しあわせが とどくよ",
+      "explanation": "にこにこ すごすと、うれしいことが やってくる。",
+      "choices": [],
+      "answer": "わらうかどにはふくきたる",
+      "sequence": {
+        "parts": [
+          {
+            "answer": "わらう",
+            "choices": [
+              {
+                "value": "わらう",
+                "display": "わらう"
+              },
+              {
+                "value": "いしの",
+                "display": "いしの"
+              },
+              {
+                "value": "ねこの",
+                "display": "ねこの"
+              },
+              {
+                "value": "りんご",
+                "display": "りんご"
+              }
+            ]
+          },
+          {
+            "answer": "かどには",
+            "choices": [
+              {
+                "value": "かどには",
+                "display": "かどには"
+              },
+              {
+                "value": "あたる",
+                "display": "あたる"
+              },
+              {
+                "value": "まわれ",
+                "display": "まわれ"
+              },
+              {
+                "value": "つもれば",
+                "display": "つもれば"
+              }
+            ]
+          },
+          {
+            "answer": "ふく",
+            "choices": [
+              {
+                "value": "ふく",
+                "display": "ふく"
+              },
+              {
+                "value": "ぼたもち",
+                "display": "ぼたもち"
+              },
+              {
+                "value": "さんねん",
+                "display": "さんねん"
+              },
+              {
+                "value": "やおき",
+                "display": "やおき"
+              }
+            ]
+          },
+          {
+            "answer": "きたる",
+            "choices": [
+              {
+                "value": "きたる",
+                "display": "きたる"
+              },
+              {
+                "value": "いぬも",
+                "display": "いぬも"
+              },
+              {
+                "value": "えびで",
+                "display": "えびで"
+              },
+              {
+                "value": "すきこそ",
+                "display": "すきこそ"
+              }
+            ]
+          }
+        ],
+        "completionValue": "わらうかどにはふくきたる"
+      },
+      "source": {
+        "sourceId": "warau-kado",
+        "edition": "current",
+        "difficultyRaw": 3,
+        "categoryRaw": "tomodachi"
+      },
+      "bookRef": "warau-kado",
+      "bookPath": "proverb_ja_current/book/d2FyYXUta2Fkbw.json"
+    },
+    {
+      "id": "nana-yaoki",
+      "kind": "fixed",
+      "grade": null,
+      "difficulty": 1,
+      "category": "がんばる",
+      "prompt": "ことわざの つづきを えらぼう",
+      "meaning": "しっぱいしても、また やってみれば だいじょうぶ。",
+      "hint": "なんど しっぱいしても、あきらめず たちあがろう / すうじが ふたつ でてきて、なんども たちあがる ようす",
+      "explanation": "しっぱいしても、また やってみれば だいじょうぶ。",
+      "choices": [],
+      "answer": "ななころびやおき",
+      "sequence": {
+        "parts": [
+          {
+            "answer": "ななころび",
+            "choices": [
+              {
+                "value": "ななころび",
+                "display": "ななころび"
+              },
+              {
+                "value": "ひまわりの",
+                "display": "ひまわりの"
+              },
+              {
+                "value": "いしの",
+                "display": "いしの"
+              },
+              {
+                "value": "りんご",
+                "display": "りんご"
+              }
+            ]
+          },
+          {
+            "answer": "やおき",
+            "choices": [
+              {
+                "value": "やおき",
+                "display": "やおき"
+              },
+              {
+                "value": "じょうずなれ",
+                "display": "じょうずなれ"
+              },
+              {
+                "value": "かどには",
+                "display": "かどには"
+              },
+              {
+                "value": "まわれ",
+                "display": "まわれ"
+              }
+            ]
+          }
+        ],
+        "completionValue": "ななころびやおき"
+      },
+      "source": {
+        "sourceId": "nana-yaoki",
+        "edition": "current",
+        "difficultyRaw": 1,
+        "categoryRaw": "ganbaru"
+      },
+      "bookRef": "nana-yaoki",
+      "bookPath": "proverb_ja_current/book/bmFuYS15YW9raQ.json"
+    },
+    {
+      "id": "suki-jozu",
+      "kind": "fixed",
+      "grade": null,
+      "difficulty": 3,
+      "category": "がんばる",
+      "prompt": "ことわざの つづきを えらぼう",
+      "meaning": "すきなことは、たのしみながら どんどん うまくなる。",
+      "hint": "たのしいと おもう ことは、どんどん とくいに なるよ / たのしむ きもちが うまくなる こつ ということば",
+      "explanation": "すきなことは、たのしみながら どんどん うまくなる。",
+      "choices": [],
+      "answer": "すきこそもののじょうずなれ",
+      "sequence": {
+        "parts": [
+          {
+            "answer": "すきこそ",
+            "choices": [
+              {
+                "value": "すきこそ",
+                "display": "すきこそ"
+              },
+              {
+                "value": "いそがば",
+                "display": "いそがば"
+              },
+              {
+                "value": "ねこの",
+                "display": "ねこの"
+              },
+              {
+                "value": "りんご",
+                "display": "りんご"
+              }
+            ]
+          },
+          {
+            "answer": "ものの",
+            "choices": [
+              {
+                "value": "ものの",
+                "display": "ものの"
+              },
+              {
+                "value": "まわれ",
+                "display": "まわれ"
+              },
+              {
+                "value": "つもれば",
+                "display": "つもれば"
+              },
+              {
+                "value": "いしの",
+                "display": "いしの"
+              }
+            ]
+          },
+          {
+            "answer": "じょうず",
+            "choices": [
+              {
+                "value": "じょうず",
+                "display": "じょうず"
+              },
+              {
+                "value": "ぼうに",
+                "display": "ぼうに"
+              },
+              {
+                "value": "ふくが",
+                "display": "ふくが"
+              },
+              {
+                "value": "やまと",
+                "display": "やまと"
+              }
+            ]
+          },
+          {
+            "answer": "なれ",
+            "choices": [
+              {
+                "value": "なれ",
+                "display": "なれ"
+              },
+              {
+                "value": "きたる",
+                "display": "きたる"
+              },
+              {
+                "value": "あたる",
+                "display": "あたる"
+              },
+              {
+                "value": "やおき",
+                "display": "やおき"
+              }
+            ]
+          }
+        ],
+        "completionValue": "すきこそもののじょうずなれ"
+      },
+      "source": {
+        "sourceId": "suki-jozu",
+        "edition": "current",
+        "difficultyRaw": 3,
+        "categoryRaw": "ganbaru"
+      },
+      "bookRef": "suki-jozu",
+      "bookPath": "proverb_ja_current/book/c3VraS1qb3p1.json"
+    },
+    {
+      "id": "hayaoki-toku",
+      "kind": "fixed",
+      "grade": null,
+      "difficulty": 2,
+      "category": "くらし",
+      "prompt": "ことわざの つづきを えらぼう",
+      "meaning": "はやく おきると、いちにちを たっぷり つかえる。",
+      "hint": "いつもより はやく おきると、じかんが たっぷり / あさの じかんと、むかしの おかねの ことばが でてくるよ",
+      "explanation": "はやく おきると、いちにちを たっぷり つかえる。",
+      "choices": [],
+      "answer": "はやおきはさんもんのとく",
+      "sequence": {
+        "parts": [
+          {
+            "answer": "はやおきは",
+            "choices": [
+              {
+                "value": "はやおきは",
+                "display": "はやおきは"
+              },
+              {
+                "value": "ひまわりの",
+                "display": "ひまわりの"
+              },
+              {
+                "value": "かどには",
+                "display": "かどには"
+              },
+              {
+                "value": "やまと",
+                "display": "やまと"
+              }
+            ]
+          },
+          {
+            "answer": "さんもんの",
+            "choices": [
+              {
+                "value": "さんもんの",
+                "display": "さんもんの"
+              },
+              {
+                "value": "ねこの",
+                "display": "ねこの"
+              },
+              {
+                "value": "あたる",
+                "display": "あたる"
+              },
+              {
+                "value": "やおき",
+                "display": "やおき"
+              }
+            ]
+          },
+          {
+            "answer": "とく",
+            "choices": [
+              {
+                "value": "とく",
+                "display": "とく"
+              },
+              {
+                "value": "ちりも",
+                "display": "ちりも"
+              },
+              {
+                "value": "まわれ",
+                "display": "まわれ"
+              },
+              {
+                "value": "いぬも",
+                "display": "いぬも"
+              }
+            ]
+          }
+        ],
+        "completionValue": "はやおきはさんもんのとく"
+      },
+      "source": {
+        "sourceId": "hayaoki-toku",
+        "edition": "current",
+        "difficultyRaw": 2,
+        "categoryRaw": "kurashi"
+      },
+      "bookRef": "hayaoki-toku",
+      "bookPath": "proverb_ja_current/book/aGF5YW9raS10b2t1.json"
+    },
+    {
+      "id": "neko-te",
+      "kind": "fixed",
+      "grade": null,
+      "difficulty": 2,
+      "category": "ねこ",
+      "prompt": "ことわざの つづきを えらぼう",
+      "meaning": "とても いそがしいとき、だれかに てつだって ほしい。",
+      "hint": "いそがしくて、だれでも いいから てつだって ほしいとき / にゃんちゃんの からだの どこかだよ",
+      "explanation": "とても いそがしいとき、だれかに てつだって ほしい。",
+      "choices": [],
+      "answer": "ねこのてもかりたい",
+      "sequence": {
+        "parts": [
+          {
+            "answer": "ねこの",
+            "choices": [
+              {
+                "value": "ねこの",
+                "display": "ねこの"
+              },
+              {
+                "value": "いぬも",
+                "display": "いぬも"
+              },
+              {
+                "value": "すきこそ",
+                "display": "すきこそ"
+              },
+              {
+                "value": "りんご",
+                "display": "りんご"
+              }
+            ]
+          },
+          {
+            "answer": "ても",
+            "choices": [
+              {
+                "value": "ても",
+                "display": "ても"
+              },
+              {
+                "value": "かどには",
+                "display": "かどには"
+              },
+              {
+                "value": "つもれば",
+                "display": "つもれば"
+              },
+              {
+                "value": "やおき",
+                "display": "やおき"
+              }
+            ]
+          },
+          {
+            "answer": "かりたい",
+            "choices": [
+              {
+                "value": "かりたい",
+                "display": "かりたい"
+              },
+              {
+                "value": "ふくが",
+                "display": "ふくが"
+              },
+              {
+                "value": "なれ",
+                "display": "なれ"
+              },
+              {
+                "value": "ぼうに",
+                "display": "ぼうに"
+              }
+            ]
+          }
+        ],
+        "completionValue": "ねこのてもかりたい"
+      },
+      "source": {
+        "sourceId": "neko-te",
+        "edition": "current",
+        "difficultyRaw": 2,
+        "categoryRaw": "neko"
+      },
+      "bookRef": "neko-te",
+      "bookPath": "proverb_ja_current/book/bmVrby10ZQ.json"
+    },
+    {
+      "id": "ebi-tai",
+      "kind": "fixed",
+      "grade": null,
+      "difficulty": 2,
+      "category": "どうぶつ",
+      "prompt": "ことわざの つづきを えらぼう",
+      "meaning": "ちいさな くふうで、おおきな うれしいことに つながる。",
+      "hint": "ちいさな もので、おおきな たからものを てにいれる こと / ちいさな うみの いきもので おいわいの さかなを ねらう",
+      "explanation": "ちいさな くふうで、おおきな うれしいことに つながる。",
+      "choices": [],
+      "answer": "えびでたいをつる",
+      "sequence": {
+        "parts": [
+          {
+            "answer": "えびで",
+            "choices": [
+              {
+                "value": "えびで",
+                "display": "えびで"
+              },
+              {
+                "value": "ぼうに",
+                "display": "ぼうに"
+              },
+              {
+                "value": "ふくが",
+                "display": "ふくが"
+              },
+              {
+                "value": "やおき",
+                "display": "やおき"
+              }
+            ]
+          },
+          {
+            "answer": "たいを",
+            "choices": [
+              {
+                "value": "たいを",
+                "display": "たいを"
+              },
+              {
+                "value": "いしの",
+                "display": "いしの"
+              },
+              {
+                "value": "まわれ",
+                "display": "まわれ"
+              },
+              {
+                "value": "わらう",
+                "display": "わらう"
+              }
+            ]
+          },
+          {
+            "answer": "つる",
+            "choices": [
+              {
+                "value": "つる",
+                "display": "つる"
+              },
+              {
+                "value": "ちりも",
+                "display": "ちりも"
+              },
+              {
+                "value": "いぬも",
+                "display": "いぬも"
+              },
+              {
+                "value": "かりたい",
+                "display": "かりたい"
+              }
+            ]
+          }
+        ],
+        "completionValue": "えびでたいをつる"
+      },
+      "source": {
+        "sourceId": "ebi-tai",
+        "edition": "current",
+        "difficultyRaw": 2,
+        "categoryRaw": "doubutsu"
+      },
+      "bookRef": "ebi-tai",
+      "bookPath": "proverb_ja_current/book/ZWJpLXRhaQ.json"
+    },
+    {
+      "id": "tana-botamochi",
+      "kind": "fixed",
+      "grade": null,
+      "difficulty": 1,
+      "category": "たべもの",
+      "prompt": "ことわざの つづきを えらぼう",
+      "meaning": "おもいがけず、うれしいことが おこる。",
+      "hint": "おもいがけない ときに、いいことが やってくる こと / うえの ほうから おいしそうな あまい おやつが おちる",
+      "explanation": "おもいがけず、うれしいことが おこる。",
+      "choices": [],
+      "answer": "たなからぼたもち",
+      "sequence": {
+        "parts": [
+          {
+            "answer": "たなから",
+            "choices": [
+              {
+                "value": "たなから",
+                "display": "たなから"
+              },
+              {
+                "value": "おにぎり",
+                "display": "おにぎり"
+              },
+              {
+                "value": "ものの",
+                "display": "ものの"
+              },
+              {
+                "value": "ひまわりの",
+                "display": "ひまわりの"
+              }
+            ]
+          },
+          {
+            "answer": "ぼたもち",
+            "choices": [
+              {
+                "value": "ぼたもち",
+                "display": "ぼたもち"
+              },
+              {
+                "value": "きたる",
+                "display": "きたる"
+              },
+              {
+                "value": "ねこの",
+                "display": "ねこの"
+              },
+              {
+                "value": "やおき",
+                "display": "やおき"
+              }
+            ]
+          }
+        ],
+        "completionValue": "たなからぼたもち"
+      },
+      "source": {
+        "sourceId": "tana-botamochi",
+        "edition": "current",
+        "difficultyRaw": 1,
+        "categoryRaw": "tabemono"
+      },
+      "bookRef": "tana-botamochi",
+      "bookPath": "proverb_ja_current/book/dGFuYS1ib3RhbW9jaGk.json"
+    },
+    {
+      "id": "neko-matatabi",
+      "kind": "fixed",
+      "grade": null,
+      "difficulty": 1,
+      "category": "ねこ",
+      "prompt": "ことわざの つづきを えらぼう",
+      "meaning": "だいすきで むちゅうに なる もの。",
+      "hint": "もう だいすきすぎて、むちゅうに なってしまう こと / にゃんちゃんが よろこぶ いいにおいの しょくぶつ のこと",
+      "explanation": "だいすきで むちゅうに なる もの。",
+      "choices": [],
+      "answer": "ねこにまたたび",
+      "sequence": {
+        "parts": [
+          {
+            "answer": "ねこに",
+            "choices": [
+              {
+                "value": "ねこに",
+                "display": "ねこに"
+              },
+              {
+                "value": "かおを",
+                "display": "かおを"
+              },
+              {
+                "value": "うちに",
+                "display": "うちに"
+              },
+              {
+                "value": "ものの",
+                "display": "ものの"
+              }
+            ]
+          },
+          {
+            "answer": "またたび",
+            "choices": [
+              {
+                "value": "またたび",
+                "display": "またたび"
+              },
+              {
+                "value": "ぼたもち",
+                "display": "ぼたもち"
+              },
+              {
+                "value": "だんご",
+                "display": "だんご"
+              },
+              {
+                "value": "ちから",
+                "display": "ちから"
+              }
+            ]
+          }
+        ],
+        "completionValue": "ねこにまたたび"
+      },
+      "source": {
+        "sourceId": "neko-matatabi",
+        "edition": "current",
+        "difficultyRaw": 1,
+        "categoryRaw": "neko"
+      },
+      "bookRef": "neko-matatabi",
+      "bookPath": "proverb_ja_current/book/bmVrby1tYXRhdGFiaQ.json"
+    },
+    {
+      "id": "neko-hitai",
+      "kind": "fixed",
+      "grade": null,
+      "difficulty": 1,
+      "category": "ねこ",
+      "prompt": "ことわざの つづきを えらぼう",
+      "meaning": "ばしょや へやが とても せまい こと。",
+      "hint": "おへやや ばしょが、とっても ちいさくて せまい こと / にゃんちゃんの おでこ みたいに せまい ところだよ",
+      "explanation": "ばしょや へやが とても せまい こと。",
+      "choices": [],
+      "answer": "ねこのひたい",
+      "sequence": {
+        "parts": [
+          {
+            "answer": "ねこの",
+            "choices": [
+              {
+                "value": "ねこの",
+                "display": "ねこの"
+              },
+              {
+                "value": "ぼうに",
+                "display": "ぼうに"
+              },
+              {
+                "value": "きから",
+                "display": "きから"
+              },
+              {
+                "value": "たいを",
+                "display": "たいを"
+              }
+            ]
+          },
+          {
+            "answer": "ひたい",
+            "choices": [
+              {
+                "value": "ひたい",
+                "display": "ひたい"
+              },
+              {
+                "value": "だんご",
+                "display": "だんご"
+              },
+              {
+                "value": "ちから",
+                "display": "ちから"
+              },
+              {
+                "value": "おどり",
+                "display": "おどり"
+              }
+            ]
+          }
+        ],
+        "completionValue": "ねこのひたい"
+      },
+      "source": {
+        "sourceId": "neko-hitai",
+        "edition": "current",
+        "difficultyRaw": 1,
+        "categoryRaw": "neko"
+      },
+      "bookRef": "neko-hitai",
+      "bookPath": "proverb_ja_current/book/bmVrby1oaXRhaQ.json"
+    },
+    {
+      "id": "kitsune-tsumamareru",
+      "kind": "fixed",
+      "grade": null,
+      "difficulty": 1,
+      "category": "どうぶつ",
+      "prompt": "ことわざの つづきを えらぼう",
+      "meaning": "ふしぎな ことが おきて、わけが わからなくなる。",
+      "hint": "ふしぎすぎて、どうしてか ぜんぜん わからない きもち / もりの どうぶつの ふしぎな ちからに おどろく ようす",
+      "explanation": "ふしぎな ことが おきて、わけが わからなくなる。",
+      "choices": [],
+      "answer": "きつねにつままれる",
+      "sequence": {
+        "parts": [
+          {
+            "answer": "きつねに",
+            "choices": [
+              {
+                "value": "きつねに",
+                "display": "きつねに"
+              },
+              {
+                "value": "あるけば",
+                "display": "あるけば"
+              },
+              {
+                "value": "うえにも",
+                "display": "うえにも"
+              },
+              {
+                "value": "かどには",
+                "display": "かどには"
+              }
+            ]
+          },
+          {
+            "answer": "つままれる",
+            "choices": [
+              {
+                "value": "つままれる",
+                "display": "つままれる"
+              },
+              {
+                "value": "かりて",
+                "display": "かりて"
+              },
+              {
+                "value": "あたる",
+                "display": "あたる"
+              },
+              {
+                "value": "おちる",
+                "display": "おちる"
+              }
+            ]
+          }
+        ],
+        "completionValue": "きつねにつままれる"
+      },
+      "source": {
+        "sourceId": "kitsune-tsumamareru",
+        "edition": "current",
+        "difficultyRaw": 1,
+        "categoryRaw": "doubutsu"
+      },
+      "bookRef": "kitsune-tsumamareru",
+      "bookPath": "proverb_ja_current/book/a2l0c3VuZS10c3VtYW1hcmVydQ.json"
+    },
+    {
+      "id": "karite-neko",
+      "kind": "fixed",
+      "grade": null,
+      "difficulty": 2,
+      "category": "ねこ",
+      "prompt": "ことわざの つづきを えらぼう",
+      "meaning": "なれない ばしょで きゅうに おとなしくなる。",
+      "hint": "はじめての ばしょで、きゅうに しずかに なること / よその おうちから おねがいして おむかえした にゃんちゃん",
+      "explanation": "なれない ばしょで きゅうに おとなしくなる。",
+      "choices": [],
+      "answer": "かりてきたねこ",
+      "sequence": {
+        "parts": [
+          {
+            "answer": "かりて",
+            "choices": [
+              {
+                "value": "かりて",
+                "display": "かりて"
+              },
+              {
+                "value": "まわれ",
+                "display": "まわれ"
+              },
+              {
+                "value": "かおを",
+                "display": "かおを"
+              },
+              {
+                "value": "うちに",
+                "display": "うちに"
+              }
+            ]
+          },
+          {
+            "answer": "きた",
+            "choices": [
+              {
+                "value": "きた",
+                "display": "きた"
+              },
+              {
+                "value": "えた",
+                "display": "えた"
+              },
+              {
+                "value": "なる",
+                "display": "なる"
+              },
+              {
+                "value": "ふく",
+                "display": "ふく"
+              }
+            ]
+          },
+          {
+            "answer": "ねこ",
+            "choices": [
+              {
+                "value": "ねこ",
+                "display": "ねこ"
+              },
+              {
+                "value": "うお",
+                "display": "うお"
+              },
+              {
+                "value": "つえ",
+                "display": "つえ"
+              },
+              {
+                "value": "あめ",
+                "display": "あめ"
+              }
+            ]
+          }
+        ],
+        "completionValue": "かりてきたねこ"
+      },
+      "source": {
+        "sourceId": "karite-neko",
+        "edition": "current",
+        "difficultyRaw": 2,
+        "categoryRaw": "neko"
+      },
+      "bookRef": "karite-neko",
+      "bookPath": "proverb_ja_current/book/a2FyaXRlLW5la28.json"
+    },
+    {
+      "id": "neko-me",
+      "kind": "fixed",
+      "grade": null,
+      "difficulty": 2,
+      "category": "ねこ",
+      "prompt": "ことわざの つづきを えらぼう",
+      "meaning": "てんきや きもちが ころころ かわること。",
+      "hint": "きもちや おてんきが、ころころと つぎつぎ ちがうようになる / にゃんちゃんの ひとみみたいに すぐ ようすが ちがってくる",
+      "explanation": "てんきや きもちが ころころ かわること。",
+      "choices": [],
+      "answer": "ねこのめのようにかわる",
+      "sequence": {
+        "parts": [
+          {
+            "answer": "ねこの",
+            "choices": [
+              {
+                "value": "ねこの",
+                "display": "ねこの"
+              },
+              {
+                "value": "ものの",
+                "display": "ものの"
+              },
+              {
+                "value": "ぼうに",
+                "display": "ぼうに"
+              },
+              {
+                "value": "たいを",
+                "display": "たいを"
+              }
+            ]
+          },
+          {
+            "answer": "めのように",
+            "choices": [
+              {
+                "value": "めのように",
+                "display": "めのように"
+              },
+              {
+                "value": "うえにも",
+                "display": "うえにも"
+              },
+              {
+                "value": "かどには",
+                "display": "かどには"
+              },
+              {
+                "value": "ひゃくまで",
+                "display": "ひゃくまで"
+              }
+            ]
+          },
+          {
+            "answer": "かわる",
+            "choices": [
+              {
+                "value": "かわる",
+                "display": "かわる"
+              },
+              {
+                "value": "あたる",
+                "display": "あたる"
+              },
+              {
+                "value": "おちる",
+                "display": "おちる"
+              },
+              {
+                "value": "きたる",
+                "display": "きたる"
+              }
+            ]
+          }
+        ],
+        "completionValue": "ねこのめのようにかわる"
+      },
+      "source": {
+        "sourceId": "neko-me",
+        "edition": "current",
+        "difficultyRaw": 2,
+        "categoryRaw": "neko"
+      },
+      "bookRef": "neko-me",
+      "bookPath": "proverb_ja_current/book/bmVrby1tZQ.json"
+    },
+    {
+      "id": "neko-shakushi",
+      "kind": "fixed",
+      "grade": null,
+      "difficulty": 1,
+      "category": "ねこ",
+      "prompt": "ことわざの つづきを えらぼう",
+      "meaning": "だれも かれも、みんな という こと。",
+      "hint": "だれも かれも、ひとり のこらず みんな ということ / かわいい どうぶつと ごはんを よそう どうぐが でるよ",
+      "explanation": "だれも かれも、みんな という こと。",
+      "choices": [],
+      "answer": "ねこもしゃくしも",
+      "sequence": {
+        "parts": [
+          {
+            "answer": "ねこも",
+            "choices": [
+              {
+                "value": "ねこも",
+                "display": "ねこも"
+              },
+              {
+                "value": "かおを",
+                "display": "かおを"
+              },
+              {
+                "value": "さきの",
+                "display": "さきの"
+              },
+              {
+                "value": "みちも",
+                "display": "みちも"
+              }
+            ]
+          },
+          {
+            "answer": "しゃくしも",
+            "choices": [
+              {
+                "value": "しゃくしも",
+                "display": "しゃくしも"
+              },
+              {
+                "value": "ちりも",
+                "display": "ちりも"
+              },
+              {
+                "value": "みちも",
+                "display": "みちも"
+              },
+              {
+                "value": "うえにも",
+                "display": "うえにも"
+              }
+            ]
+          }
+        ],
+        "completionValue": "ねこもしゃくしも"
+      },
+      "source": {
+        "sourceId": "neko-shakushi",
+        "edition": "current",
+        "difficultyRaw": 1,
+        "categoryRaw": "neko"
+      },
+      "bookRef": "neko-shakushi",
+      "bookPath": "proverb_ja_current/book/bmVrby1zaGFrdXNoaQ.json"
+    },
+    {
+      "id": "neko-kao",
+      "kind": "fixed",
+      "grade": null,
+      "difficulty": 3,
+      "category": "ねこ",
+      "prompt": "ことわざの つづきを えらぼう",
+      "meaning": "ねこが かおを あらうと、あめが ふる という いいつたえ。",
+      "hint": "おてんきが かわる おしらせを つたえる むかしのはなし / にゃんちゃんが きれいに すると そらから ふってくるよ",
+      "explanation": "ねこが かおを あらうと、あめが ふる という いいつたえ。",
+      "choices": [],
+      "answer": "ねこがかおをあらうとあめ",
+      "sequence": {
+        "parts": [
+          {
+            "answer": "ねこが",
+            "choices": [
+              {
+                "value": "ねこが",
+                "display": "ねこが"
+              },
+              {
+                "value": "たかは",
+                "display": "たかは"
+              },
+              {
+                "value": "かめは",
+                "display": "かめは"
+              },
+              {
+                "value": "うちに",
+                "display": "うちに"
+              }
+            ]
+          },
+          {
+            "answer": "かおを",
+            "choices": [
+              {
+                "value": "かおを",
+                "display": "かおを"
+              },
+              {
+                "value": "たいを",
+                "display": "たいを"
+              },
+              {
+                "value": "つめを",
+                "display": "つめを"
+              },
+              {
+                "value": "ふでを",
+                "display": "ふでを"
+              }
+            ]
+          },
+          {
+            "answer": "あらうと",
+            "choices": [
+              {
+                "value": "あらうと",
+                "display": "あらうと"
+              },
+              {
+                "value": "あるけば",
+                "display": "あるけば"
+              },
+              {
+                "value": "つもれば",
+                "display": "つもれば"
+              },
+              {
+                "value": "いそがば",
+                "display": "いそがば"
+              }
+            ]
+          },
+          {
+            "answer": "あめ",
+            "choices": [
+              {
+                "value": "あめ",
+                "display": "あめ"
+              },
+              {
+                "value": "つえ",
+                "display": "つえ"
+              },
+              {
+                "value": "ちえ",
+                "display": "ちえ"
+              },
+              {
+                "value": "うお",
+                "display": "うお"
+              }
+            ]
+          }
+        ],
+        "completionValue": "ねこがかおをあらうとあめ"
+      },
+      "source": {
+        "sourceId": "neko-kao",
+        "edition": "current",
+        "difficultyRaw": 3,
+        "categoryRaw": "neko"
+      },
+      "bookRef": "neko-kao",
+      "bookPath": "proverb_ja_current/book/bmVrby1rYW8.json"
+    },
+    {
+      "id": "inu-hito-neko-ie",
+      "kind": "fixed",
+      "grade": null,
+      "difficulty": 3,
+      "category": "ねこ",
+      "prompt": "ことわざの つづきを えらぼう",
+      "meaning": "いぬは ひとに なつき、ねこは いえに なじむ。",
+      "hint": "ふたつの どうぶつは、すきに なる ものが ちがうよ / わんちゃんは みんなが、にゃんちゃんは おうちが すき",
+      "explanation": "いぬは ひとに なつき、ねこは いえに なじむ。",
+      "choices": [],
+      "answer": "いぬはひとにつきねこはいえにつく",
+      "sequence": {
+        "parts": [
+          {
+            "answer": "いぬは",
+            "choices": [
+              {
+                "value": "いぬは",
+                "display": "いぬは"
+              },
+              {
+                "value": "かおを",
+                "display": "かおを"
+              },
+              {
+                "value": "うちに",
+                "display": "うちに"
+              },
+              {
+                "value": "ものの",
+                "display": "ものの"
+              }
+            ]
+          },
+          {
+            "answer": "ひとにつき",
+            "choices": [
+              {
+                "value": "ひとにつき",
+                "display": "ひとにつき"
+              },
+              {
+                "value": "ひゃくまで",
+                "display": "ひゃくまで"
+              },
+              {
+                "value": "めのように",
+                "display": "めのように"
+              },
+              {
+                "value": "あしたの",
+                "display": "あしたの"
+              }
+            ]
+          },
+          {
+            "answer": "ねこは",
+            "choices": [
+              {
+                "value": "ねこは",
+                "display": "ねこは"
+              },
+              {
+                "value": "たかは",
+                "display": "たかは"
+              },
+              {
+                "value": "かめは",
+                "display": "かめは"
+              },
+              {
+                "value": "かぜが",
+                "display": "かぜが"
+              }
+            ]
+          },
+          {
+            "answer": "いえにつく",
+            "choices": [
+              {
+                "value": "いえにつく",
+                "display": "いえにつく"
+              },
+              {
+                "value": "つままれる",
+                "display": "つままれる"
+              },
+              {
+                "value": "えらばず",
+                "display": "えらばず"
+              },
+              {
+                "value": "じかたまる",
+                "display": "じかたまる"
+              }
+            ]
+          }
+        ],
+        "completionValue": "いぬはひとにつきねこはいえにつく"
+      },
+      "source": {
+        "sourceId": "inu-hito-neko-ie",
+        "edition": "current",
+        "difficultyRaw": 3,
+        "categoryRaw": "neko"
+      },
+      "bookRef": "inu-hito-neko-ie",
+      "bookPath": "proverb_ja_current/book/aW51LWhpdG8tbmVrby1pZQ.json"
+    },
+    {
+      "id": "saru-ki",
+      "kind": "fixed",
+      "grade": null,
+      "difficulty": 2,
+      "category": "どうぶつ",
+      "prompt": "ことわざの つづきを えらぼう",
+      "meaning": "とくいな ことでも、ときには しっぱいする。",
+      "hint": "いつも とくいな ことでも、たまに まちがえる ことが ある / のぼるのが じょうずな どうぶつも したへ おっこちるよ",
+      "explanation": "とくいな ことでも、ときには しっぱいする。",
+      "choices": [],
+      "answer": "さるもきからおちる",
+      "sequence": {
+        "parts": [
+          {
+            "answer": "さるも",
+            "choices": [
+              {
+                "value": "さるも",
+                "display": "さるも"
+              },
+              {
+                "value": "たかは",
+                "display": "たかは"
+              },
+              {
+                "value": "かめは",
+                "display": "かめは"
+              },
+              {
+                "value": "ぼうに",
+                "display": "ぼうに"
+              }
+            ]
+          },
+          {
+            "answer": "きから",
+            "choices": [
+              {
+                "value": "きから",
+                "display": "きから"
+              },
+              {
+                "value": "たなから",
+                "display": "たなから"
+              },
+              {
+                "value": "うえにも",
+                "display": "うえにも"
+              },
+              {
+                "value": "ぼうに",
+                "display": "ぼうに"
+              }
+            ]
+          },
+          {
+            "answer": "おちる",
+            "choices": [
+              {
+                "value": "おちる",
+                "display": "おちる"
+              },
+              {
+                "value": "あたる",
+                "display": "あたる"
+              },
+              {
+                "value": "きたる",
+                "display": "きたる"
+              },
+              {
+                "value": "わらう",
+                "display": "わらう"
+              }
+            ]
+          }
+        ],
+        "completionValue": "さるもきからおちる"
+      },
+      "source": {
+        "sourceId": "saru-ki",
+        "edition": "current",
+        "difficultyRaw": 2,
+        "categoryRaw": "doubutsu"
+      },
+      "bookRef": "saru-ki",
+      "bookPath": "proverb_ja_current/book/c2FydS1raQ.json"
+    },
+    {
+      "id": "uma-au",
+      "kind": "fixed",
+      "grade": null,
+      "difficulty": 1,
+      "category": "どうぶつ",
+      "prompt": "ことわざの つづきを えらぼう",
+      "meaning": "きもちが ぴったり あって なかが よい。",
+      "hint": "きもちが ぴったりで、とても なかよしな ふたり のこと / ひとどうしが ぴったりな のを、はしる どうぶつに たとえる",
+      "explanation": "きもちが ぴったり あって なかが よい。",
+      "choices": [],
+      "answer": "うまがあう",
+      "sequence": {
+        "parts": [
+          {
+            "answer": "うまが",
+            "choices": [
+              {
+                "value": "うまが",
+                "display": "うまが"
+              },
+              {
+                "value": "かぜが",
+                "display": "かぜが"
+              },
+              {
+                "value": "たかは",
+                "display": "たかは"
+              },
+              {
+                "value": "かおを",
+                "display": "かおを"
+              }
+            ]
+          },
+          {
+            "answer": "あう",
+            "choices": [
+              {
+                "value": "あう",
+                "display": "あう"
+              },
+              {
+                "value": "ふく",
+                "display": "ふく"
+              },
+              {
+                "value": "なる",
+                "display": "なる"
+              },
+              {
+                "value": "おちる",
+                "display": "おちる"
+              }
+            ]
+          }
+        ],
+        "completionValue": "うまがあう"
+      },
+      "source": {
+        "sourceId": "uma-au",
+        "edition": "current",
+        "difficultyRaw": 1,
+        "categoryRaw": "doubutsu"
+      },
+      "bookRef": "uma-au",
+      "bookPath": "proverb_ja_current/book/dW1hLWF1.json"
+    },
+    {
+      "id": "ishibashi-tataku",
+      "kind": "fixed",
+      "grade": null,
+      "difficulty": 2,
+      "category": "くらし",
+      "prompt": "ことわざの つづきを えらぼう",
+      "meaning": "あぶなく ないように、よく たしかめてから やる。",
+      "hint": "しんぱいが ないように、まえもって よく たしかめる こと / じょうぶな みちでも、こつこつ たしかめて あるくよ",
+      "explanation": "あぶなく ないように、よく たしかめてから やる。",
+      "choices": [],
+      "answer": "いしばしをたたいてわたる",
+      "sequence": {
+        "parts": [
+          {
+            "answer": "いしばしを",
+            "choices": [
+              {
+                "value": "いしばしを",
+                "display": "いしばしを"
+              },
+              {
+                "value": "めのように",
+                "display": "めのように"
+              },
+              {
+                "value": "ひゃくまで",
+                "display": "ひゃくまで"
+              },
+              {
+                "value": "つままれる",
+                "display": "つままれる"
+              }
+            ]
+          },
+          {
+            "answer": "たたいて",
+            "choices": [
+              {
+                "value": "たたいて",
+                "display": "たたいて"
+              },
+              {
+                "value": "かりて",
+                "display": "かりて"
+              },
+              {
+                "value": "あるけば",
+                "display": "あるけば"
+              },
+              {
+                "value": "いそがば",
+                "display": "いそがば"
+              }
+            ]
+          },
+          {
+            "answer": "わたる",
+            "choices": [
+              {
+                "value": "わたる",
+                "display": "わたる"
+              },
+              {
+                "value": "あたる",
+                "display": "あたる"
+              },
+              {
+                "value": "おちる",
+                "display": "おちる"
+              },
+              {
+                "value": "かわる",
+                "display": "かわる"
+              }
+            ]
+          }
+        ],
+        "completionValue": "いしばしをたたいてわたる"
+      },
+      "source": {
+        "sourceId": "ishibashi-tataku",
+        "edition": "current",
+        "difficultyRaw": 2,
+        "categoryRaw": "kurashi"
+      },
+      "bookRef": "ishibashi-tataku",
+      "bookPath": "proverb_ja_current/book/aXNoaWJhc2hpLXRhdGFrdQ.json"
+    },
+    {
+      "id": "mizu-uo",
+      "kind": "fixed",
+      "grade": null,
+      "difficulty": 2,
+      "category": "どうぶつ",
+      "prompt": "ことわざの つづきを えらぼう",
+      "meaning": "じぶんに ぴったりの ばしょで げんきになる。",
+      "hint": "じぶんに あった ばしょで、いきいき げんきに なること / かわや うみの いきものが、のびのび げんきに およぐよ",
+      "explanation": "じぶんに ぴったりの ばしょで げんきになる。",
+      "choices": [],
+      "answer": "みずをえたうお",
+      "sequence": {
+        "parts": [
+          {
+            "answer": "みずを",
+            "choices": [
+              {
+                "value": "みずを",
+                "display": "みずを"
+              },
+              {
+                "value": "たいを",
+                "display": "たいを"
+              },
+              {
+                "value": "つめを",
+                "display": "つめを"
+              },
+              {
+                "value": "ふでを",
+                "display": "ふでを"
+              }
+            ]
+          },
+          {
+            "answer": "えた",
+            "choices": [
+              {
+                "value": "えた",
+                "display": "えた"
+              },
+              {
+                "value": "きた",
+                "display": "きた"
+              },
+              {
+                "value": "つる",
+                "display": "つる"
+              },
+              {
+                "value": "ふく",
+                "display": "ふく"
+              }
+            ]
+          },
+          {
+            "answer": "うお",
+            "choices": [
+              {
+                "value": "うお",
+                "display": "うお"
+              },
+              {
+                "value": "ねこ",
+                "display": "ねこ"
+              },
+              {
+                "value": "つえ",
+                "display": "つえ"
+              },
+              {
+                "value": "あめ",
+                "display": "あめ"
+              }
+            ]
+          }
+        ],
+        "completionValue": "みずをえたうお"
+      },
+      "source": {
+        "sourceId": "mizu-uo",
+        "edition": "current",
+        "difficultyRaw": 2,
+        "categoryRaw": "doubutsu"
+      },
+      "bookRef": "mizu-uo",
+      "bookPath": "proverb_ja_current/book/bWl6dS11bw.json"
+    },
+    {
+      "id": "tsuru-kame",
+      "kind": "fixed",
+      "grade": null,
+      "difficulty": 3,
+      "category": "どうぶつ",
+      "prompt": "ことわざの つづきを えらぼう",
+      "meaning": "ながいきで とても めでたい ことの たとえ。",
+      "hint": "ずっと ながいき で、とても おめでたい ことの たとえ / しろい とりと こうらの どうぶつが ながく いきるよ",
+      "explanation": "ながいきで とても めでたい ことの たとえ。",
+      "choices": [],
+      "answer": "つるはせんねんかめはまんねん",
+      "sequence": {
+        "parts": [
+          {
+            "answer": "つるは",
+            "choices": [
+              {
+                "value": "つるは",
+                "display": "つるは"
+              },
+              {
+                "value": "かめは",
+                "display": "かめは"
+              },
+              {
+                "value": "たかは",
+                "display": "たかは"
+              },
+              {
+                "value": "うちに",
+                "display": "うちに"
+              }
+            ]
+          },
+          {
+            "answer": "せんねん",
+            "choices": [
+              {
+                "value": "せんねん",
+                "display": "せんねん"
+              },
+              {
+                "value": "ぼたもち",
+                "display": "ぼたもち"
+              },
+              {
+                "value": "じょうず",
+                "display": "じょうず"
+              },
+              {
+                "value": "ひゃくまで",
+                "display": "ひゃくまで"
+              }
+            ]
+          },
+          {
+            "answer": "かめは",
+            "choices": [
+              {
+                "value": "かめは",
+                "display": "かめは"
+              },
+              {
+                "value": "さるも",
+                "display": "さるも"
+              },
+              {
+                "value": "ねこも",
+                "display": "ねこも"
+              },
+              {
+                "value": "ときは",
+                "display": "ときは"
+              }
+            ]
+          },
+          {
+            "answer": "まんねん",
+            "choices": [
+              {
+                "value": "まんねん",
+                "display": "まんねん"
+              },
+              {
+                "value": "さんねん",
+                "display": "さんねん"
+              },
+              {
+                "value": "いっぽから",
+                "display": "いっぽから"
+              },
+              {
+                "value": "だんご",
+                "display": "だんご"
+              }
+            ]
+          }
+        ],
+        "completionValue": "つるはせんねんかめはまんねん"
+      },
+      "source": {
+        "sourceId": "tsuru-kame",
+        "edition": "current",
+        "difficultyRaw": 3,
+        "categoryRaw": "doubutsu"
+      },
+      "bookRef": "tsuru-kame",
+      "bookPath": "proverb_ja_current/book/dHN1cnUta2FtZQ.json"
+    },
+    {
+      "id": "noaru-taka",
+      "kind": "fixed",
+      "grade": null,
+      "difficulty": 3,
+      "category": "どうぶつ",
+      "prompt": "ことわざの つづきを えらぼう",
+      "meaning": "ほんとうに すごい ひとは、じまんしない。",
+      "hint": "ほんとうに ちからが ある ひとは、じまんを しないよ / そらを とぶ とりが、ゆびさきの するどい ところを しまう",
+      "explanation": "ほんとうに すごい ひとは、じまんしない。",
+      "choices": [],
+      "answer": "のうあるたかはつめをかくす",
+      "sequence": {
+        "parts": [
+          {
+            "answer": "のうある",
+            "choices": [
+              {
+                "value": "のうある",
+                "display": "のうある"
+              },
+              {
+                "value": "あしたの",
+                "display": "あしたの"
+              },
+              {
+                "value": "あるけば",
+                "display": "あるけば"
+              },
+              {
+                "value": "つもれば",
+                "display": "つもれば"
+              }
+            ]
+          },
+          {
+            "answer": "たかは",
+            "choices": [
+              {
+                "value": "たかは",
+                "display": "たかは"
+              },
+              {
+                "value": "つるは",
+                "display": "つるは"
+              },
+              {
+                "value": "もちは",
+                "display": "もちは"
+              },
+              {
+                "value": "さるも",
+                "display": "さるも"
+              }
+            ]
+          },
+          {
+            "answer": "つめを",
+            "choices": [
+              {
+                "value": "つめを",
+                "display": "つめを"
+              },
+              {
+                "value": "たいを",
+                "display": "たいを"
+              },
+              {
+                "value": "かおを",
+                "display": "かおを"
+              },
+              {
+                "value": "ふでを",
+                "display": "ふでを"
+              }
+            ]
+          },
+          {
+            "answer": "かくす",
+            "choices": [
+              {
+                "value": "かくす",
+                "display": "かくす"
+              },
+              {
+                "value": "わたる",
+                "display": "わたる"
+              },
+              {
+                "value": "かりたい",
+                "display": "かりたい"
+              },
+              {
+                "value": "えらばず",
+                "display": "えらばず"
+              }
+            ]
+          }
+        ],
+        "completionValue": "のうあるたかはつめをかくす"
+      },
+      "source": {
+        "sourceId": "noaru-taka",
+        "edition": "current",
+        "difficultyRaw": 3,
+        "categoryRaw": "doubutsu"
+      },
+      "bookRef": "noaru-taka",
+      "bookPath": "proverb_ja_current/book/bm9hcnUtdGFrYQ.json"
+    },
+    {
+      "id": "suzume-hyaku",
+      "kind": "fixed",
+      "grade": null,
+      "difficulty": 3,
+      "category": "どうぶつ",
+      "prompt": "ことわざの つづきを えらぼう",
+      "meaning": "こどものころの くせは、おとなに なっても のこる。",
+      "hint": "ちいさい ころの くせは、おおきく なっても のこるよ / ちゅんちゅん とぶ とりが、ずっと うごきを おぼえている",
+      "explanation": "こどものころの くせは、おとなに なっても のこる。",
+      "choices": [],
+      "answer": "すずめひゃくまでおどりわすれず",
+      "sequence": {
+        "parts": [
+          {
+            "answer": "すずめ",
+            "choices": [
+              {
+                "value": "すずめ",
+                "display": "すずめ"
+              },
+              {
+                "value": "たかは",
+                "display": "たかは"
+              },
+              {
+                "value": "かめは",
+                "display": "かめは"
+              },
+              {
+                "value": "きから",
+                "display": "きから"
+              }
+            ]
+          },
+          {
+            "answer": "ひゃくまで",
+            "choices": [
+              {
+                "value": "ひゃくまで",
+                "display": "ひゃくまで"
+              },
+              {
+                "value": "さんねん",
+                "display": "さんねん"
+              },
+              {
+                "value": "せんねん",
+                "display": "せんねん"
+              },
+              {
+                "value": "めのように",
+                "display": "めのように"
+              }
+            ]
+          },
+          {
+            "answer": "おどり",
+            "choices": [
+              {
+                "value": "おどり",
+                "display": "おどり"
+              },
+              {
+                "value": "だんご",
+                "display": "だんご"
+              },
+              {
+                "value": "ちから",
+                "display": "ちから"
+              },
+              {
+                "value": "ひたい",
+                "display": "ひたい"
+              }
+            ]
+          },
+          {
+            "answer": "わすれず",
+            "choices": [
+              {
+                "value": "わすれず",
+                "display": "わすれず"
+              },
+              {
+                "value": "えらばず",
+                "display": "えらばず"
+              },
+              {
+                "value": "かくす",
+                "display": "かくす"
+              },
+              {
+                "value": "わたる",
+                "display": "わたる"
+              }
+            ]
+          }
+        ],
+        "completionValue": "すずめひゃくまでおどりわすれず"
+      },
+      "source": {
+        "sourceId": "suzume-hyaku",
+        "edition": "current",
+        "difficultyRaw": 3,
+        "categoryRaw": "doubutsu"
+      },
+      "bookRef": "suzume-hyaku",
+      "bookPath": "proverb_ja_current/book/c3V6dW1lLWh5YWt1.json"
+    },
+    {
+      "id": "shippai-seiko",
+      "kind": "fixed",
+      "grade": null,
+      "difficulty": 2,
+      "category": "がんばる",
+      "prompt": "ことわざの つづきを えらぼう",
+      "meaning": "まちがえても、そこから まなべば うまくいく。",
+      "hint": "まちがえた ことから まなぶと、つぎは うまく いくよ / うまく いかなかった ことが、よい ことの はじまりだよ",
+      "explanation": "まちがえても、そこから まなべば うまくいく。",
+      "choices": [],
+      "answer": "しっぱいはせいこうのもと",
+      "sequence": {
+        "parts": [
+          {
+            "answer": "しっぱいは",
+            "choices": [
+              {
+                "value": "しっぱいは",
+                "display": "しっぱいは"
+              },
+              {
+                "value": "めのように",
+                "display": "めのように"
+              },
+              {
+                "value": "ひゃくまで",
+                "display": "ひゃくまで"
+              },
+              {
+                "value": "いっぽから",
+                "display": "いっぽから"
+              }
+            ]
+          },
+          {
+            "answer": "せいこうの",
+            "choices": [
+              {
+                "value": "せいこうの",
+                "display": "せいこうの"
+              },
+              {
+                "value": "もんじゅの",
+                "display": "もんじゅの"
+              },
+              {
+                "value": "あしたの",
+                "display": "あしたの"
+              },
+              {
+                "value": "せんりの",
+                "display": "せんりの"
+              }
+            ]
+          },
+          {
+            "answer": "もと",
+            "choices": [
+              {
+                "value": "もと",
+                "display": "もと"
+              },
+              {
+                "value": "つえ",
+                "display": "つえ"
+              },
+              {
+                "value": "ちえ",
+                "display": "ちえ"
+              },
+              {
+                "value": "うお",
+                "display": "うお"
+              }
+            ]
+          }
+        ],
+        "completionValue": "しっぱいはせいこうのもと"
+      },
+      "source": {
+        "sourceId": "shippai-seiko",
+        "edition": "current",
+        "difficultyRaw": 2,
+        "categoryRaw": "ganbaru"
+      },
+      "bookRef": "shippai-seiko",
+      "bookPath": "proverb_ja_current/book/c2hpcHBhaS1zZWlrbw.json"
+    },
+    {
+      "id": "toki-kane",
+      "kind": "fixed",
+      "grade": null,
+      "difficulty": 1,
+      "category": "くらし",
+      "prompt": "ことわざの つづきを えらぼう",
+      "meaning": "じかんは とても たいせつな たからもの。",
+      "hint": "じかんは たからもの みたいに だいじに しようね / とけいが しめす ものと、おかいもので つかう ものだよ",
+      "explanation": "じかんは とても たいせつな たからもの。",
+      "choices": [],
+      "answer": "ときはかねなり",
+      "sequence": {
+        "parts": [
+          {
+            "answer": "ときは",
+            "choices": [
+              {
+                "value": "ときは",
+                "display": "ときは"
+              },
+              {
+                "value": "うちに",
+                "display": "うちに"
+              },
+              {
+                "value": "かおを",
+                "display": "かおを"
+              },
+              {
+                "value": "ものの",
+                "display": "ものの"
+              }
+            ]
+          },
+          {
+            "answer": "かねなり",
+            "choices": [
+              {
+                "value": "かねなり",
+                "display": "かねなり"
+              },
+              {
+                "value": "ぼたもち",
+                "display": "ぼたもち"
+              },
+              {
+                "value": "さんねん",
+                "display": "さんねん"
+              },
+              {
+                "value": "せんねん",
+                "display": "せんねん"
+              }
+            ]
+          }
+        ],
+        "completionValue": "ときはかねなり"
+      },
+      "source": {
+        "sourceId": "toki-kane",
+        "edition": "current",
+        "difficultyRaw": 1,
+        "categoryRaw": "kurashi"
+      },
+      "bookRef": "toki-kane",
+      "bookPath": "proverb_ja_current/book/dG9raS1rYW5l.json"
+    },
+    {
+      "id": "hana-dango",
+      "kind": "fixed",
+      "grade": null,
+      "difficulty": 1,
+      "category": "たべもの",
+      "prompt": "ことわざの つづきを えらぼう",
+      "meaning": "きれいな ものより、やくに たつ ものを えらぶ。",
+      "hint": "みためが きれいな ものより、やくに たつ ものを えらぶ / さくらを みるより、おいしい おやつを たべたい なあ",
+      "explanation": "きれいな ものより、やくに たつ ものを えらぶ。",
+      "choices": [],
+      "answer": "はなよりだんご",
+      "sequence": {
+        "parts": [
+          {
+            "answer": "はなより",
+            "choices": [
+              {
+                "value": "はなより",
+                "display": "はなより"
+              },
+              {
+                "value": "うえにも",
+                "display": "うえにも"
+              },
+              {
+                "value": "かどには",
+                "display": "かどには"
+              },
+              {
+                "value": "あしたの",
+                "display": "あしたの"
+              }
+            ]
+          },
+          {
+            "answer": "だんご",
+            "choices": [
+              {
+                "value": "だんご",
+                "display": "だんご"
+              },
+              {
+                "value": "ひたい",
+                "display": "ひたい"
+              },
+              {
+                "value": "ちから",
+                "display": "ちから"
+              },
+              {
+                "value": "おどり",
+                "display": "おどり"
+              }
+            ]
+          }
+        ],
+        "completionValue": "はなよりだんご"
+      },
+      "source": {
+        "sourceId": "hana-dango",
+        "edition": "current",
+        "difficultyRaw": 1,
+        "categoryRaw": "tabemono"
+      },
+      "bookRef": "hana-dango",
+      "bookPath": "proverb_ja_current/book/aGFuYS1kYW5nbw.json"
+    },
+    {
+      "id": "mochi-mochiya",
+      "kind": "fixed",
+      "grade": null,
+      "difficulty": 1,
+      "category": "たべもの",
+      "prompt": "ことわざの つづきを えらぼう",
+      "meaning": "どんな ことでも、じょうずな ひとに まかせる。",
+      "hint": "その ことを いちばん よく しっている ひとに まかせよう / おしょうがつに たべる しろい たべものと、その おみせ",
+      "explanation": "どんな ことでも、じょうずな ひとに まかせる。",
+      "choices": [],
+      "answer": "もちはもちや",
+      "sequence": {
+        "parts": [
+          {
+            "answer": "もちは",
+            "choices": [
+              {
+                "value": "もちは",
+                "display": "もちは"
+              },
+              {
+                "value": "かおを",
+                "display": "かおを"
+              },
+              {
+                "value": "うちに",
+                "display": "うちに"
+              },
+              {
+                "value": "ぼうに",
+                "display": "ぼうに"
+              }
+            ]
+          },
+          {
+            "answer": "もちや",
+            "choices": [
+              {
+                "value": "もちや",
+                "display": "もちや"
+              },
+              {
+                "value": "だんご",
+                "display": "だんご"
+              },
+              {
+                "value": "ちから",
+                "display": "ちから"
+              },
+              {
+                "value": "ひたい",
+                "display": "ひたい"
+              }
+            ]
+          }
+        ],
+        "completionValue": "もちはもちや"
+      },
+      "source": {
+        "sourceId": "mochi-mochiya",
+        "edition": "current",
+        "difficultyRaw": 1,
+        "categoryRaw": "tabemono"
+      },
+      "bookRef": "mochi-mochiya",
+      "bookPath": "proverb_ja_current/book/bW9jaGktbW9jaGl5YQ.json"
+    },
+    {
+      "id": "ashita-kaze",
+      "kind": "fixed",
+      "grade": null,
+      "difficulty": 3,
+      "category": "てんき・しぜん",
+      "prompt": "ことわざの つづきを えらぼう",
+      "meaning": "きょう うまく いかなくても、あした があるよ。",
+      "hint": "きょう うまく いかなくても、つぎの ひが まってるよ / つぎの ひには、そよそよと そらの くうきが ながれるよ",
+      "explanation": "きょう うまく いかなくても、あした があるよ。",
+      "choices": [],
+      "answer": "あしたはあしたのかぜがふく",
+      "sequence": {
+        "parts": [
+          {
+            "answer": "あしたは",
+            "choices": [
+              {
+                "value": "あしたは",
+                "display": "あしたは"
+              },
+              {
+                "value": "あるけば",
+                "display": "あるけば"
+              },
+              {
+                "value": "つもれば",
+                "display": "つもれば"
+              },
+              {
+                "value": "たたいて",
+                "display": "たたいて"
+              }
+            ]
+          },
+          {
+            "answer": "あしたの",
+            "choices": [
+              {
+                "value": "あしたの",
+                "display": "あしたの"
+              },
+              {
+                "value": "せんりの",
+                "display": "せんりの"
+              },
+              {
+                "value": "ひまわりの",
+                "display": "ひまわりの"
+              },
+              {
+                "value": "もんじゅの",
+                "display": "もんじゅの"
+              }
+            ]
+          },
+          {
+            "answer": "かぜが",
+            "choices": [
+              {
+                "value": "かぜが",
+                "display": "かぜが"
+              },
+              {
+                "value": "うまが",
+                "display": "うまが"
+              },
+              {
+                "value": "ふくが",
+                "display": "ふくが"
+              },
+              {
+                "value": "ちりも",
+                "display": "ちりも"
+              }
+            ]
+          },
+          {
+            "answer": "ふく",
+            "choices": [
+              {
+                "value": "ふく",
+                "display": "ふく"
+              },
+              {
+                "value": "あう",
+                "display": "あう"
+              },
+              {
+                "value": "なる",
+                "display": "なる"
+              },
+              {
+                "value": "おちる",
+                "display": "おちる"
+              }
+            ]
+          }
+        ],
+        "completionValue": "あしたはあしたのかぜがふく"
+      },
+      "source": {
+        "sourceId": "ashita-kaze",
+        "edition": "current",
+        "difficultyRaw": 3,
+        "categoryRaw": "shizen"
+      },
+      "bookRef": "ashita-kaze",
+      "bookPath": "proverb_ja_current/book/YXNoaXRhLWthemU.json"
+    },
+    {
+      "id": "zen-isoge",
+      "kind": "fixed",
+      "grade": null,
+      "difficulty": 1,
+      "category": "がんばる",
+      "prompt": "ことわざの つづきを えらぼう",
+      "meaning": "よいと おもった ことは、すぐ やってみよう。",
+      "hint": "いいなと おもった ことは、すぐに やってみようね / やさしい おこないは、あとまわしに せず はやく しよう",
+      "explanation": "よいと おもった ことは、すぐ やってみよう。",
+      "choices": [],
+      "answer": "ぜんはいそげ",
+      "sequence": {
+        "parts": [
+          {
+            "answer": "ぜんは",
+            "choices": [
+              {
+                "value": "ぜんは",
+                "display": "ぜんは"
+              },
+              {
+                "value": "さきの",
+                "display": "さきの"
+              },
+              {
+                "value": "みちも",
+                "display": "みちも"
+              },
+              {
+                "value": "きから",
+                "display": "きから"
+              }
+            ]
+          },
+          {
+            "answer": "いそげ",
+            "choices": [
+              {
+                "value": "いそげ",
+                "display": "いそげ"
+              },
+              {
+                "value": "まわれ",
+                "display": "まわれ"
+              },
+              {
+                "value": "なれろ",
+                "display": "なれろ"
+              },
+              {
+                "value": "うて",
+                "display": "うて"
+              }
+            ]
+          }
+        ],
+        "completionValue": "ぜんはいそげ"
+      },
+      "source": {
+        "sourceId": "zen-isoge",
+        "edition": "current",
+        "difficultyRaw": 1,
+        "categoryRaw": "ganbaru"
+      },
+      "bookRef": "zen-isoge",
+      "bookPath": "proverb_ja_current/book/emVuLWlzb2dl.json"
+    },
+    {
+      "id": "narau-narero",
+      "kind": "fixed",
+      "grade": null,
+      "difficulty": 2,
+      "category": "がんばる",
+      "prompt": "ことわざの つづきを えらぼう",
+      "meaning": "おそわる だけでなく、じぶんで やってみよう。",
+      "hint": "きいて おぼえる だけでなく、じぶんで やってみよう / じぶんで なんども やると、からだで おぼえられるよ",
+      "explanation": "おそわる だけでなく、じぶんで やってみよう。",
+      "choices": [],
+      "answer": "ならうよりなれろ",
+      "sequence": {
+        "parts": [
+          {
+            "answer": "ならう",
+            "choices": [
+              {
+                "value": "ならう",
+                "display": "ならう"
+              },
+              {
+                "value": "まわれ",
+                "display": "まわれ"
+              },
+              {
+                "value": "あたる",
+                "display": "あたる"
+              },
+              {
+                "value": "おちる",
+                "display": "おちる"
+              }
+            ]
+          },
+          {
+            "answer": "より",
+            "choices": [
+              {
+                "value": "より",
+                "display": "より"
+              },
+              {
+                "value": "うちに",
+                "display": "うちに"
+              },
+              {
+                "value": "ものの",
+                "display": "ものの"
+              },
+              {
+                "value": "うえにも",
+                "display": "うえにも"
+              }
+            ]
+          },
+          {
+            "answer": "なれろ",
+            "choices": [
+              {
+                "value": "なれろ",
+                "display": "なれろ"
+              },
+              {
+                "value": "まわれ",
+                "display": "まわれ"
+              },
+              {
+                "value": "いそげ",
+                "display": "いそげ"
+              },
+              {
+                "value": "うて",
+                "display": "うて"
+              }
+            ]
+          }
+        ],
+        "completionValue": "ならうよりなれろ"
+      },
+      "source": {
+        "sourceId": "narau-narero",
+        "edition": "current",
+        "difficultyRaw": 2,
+        "categoryRaw": "ganbaru"
+      },
+      "bookRef": "narau-narero",
+      "bookPath": "proverb_ja_current/book/bmFyYXUtbmFyZXJv.json"
+    },
+    {
+      "id": "senri-ippo",
+      "kind": "fixed",
+      "grade": null,
+      "difficulty": 2,
+      "category": "がんばる",
+      "prompt": "ことわざの つづきを えらぼう",
+      "meaning": "おおきな ことも、さいしょの いっぽから はじまる。",
+      "hint": "おおきな ゆめも、まずは さいしょの ひとつから はじまる / とても ながい どうろも、あしを まえへ だす ところから",
+      "explanation": "おおきな ことも、さいしょの いっぽから はじまる。",
+      "choices": [],
+      "answer": "せんりのみちもいっぽから",
+      "sequence": {
+        "parts": [
+          {
+            "answer": "せんりの",
+            "choices": [
+              {
+                "value": "せんりの",
+                "display": "せんりの"
+              },
+              {
+                "value": "あしたの",
+                "display": "あしたの"
+              },
+              {
+                "value": "うえにも",
+                "display": "うえにも"
+              },
+              {
+                "value": "かどには",
+                "display": "かどには"
+              }
+            ]
+          },
+          {
+            "answer": "みちも",
+            "choices": [
+              {
+                "value": "みちも",
+                "display": "みちも"
+              },
+              {
+                "value": "ちりも",
+                "display": "ちりも"
+              },
+              {
+                "value": "ねこも",
+                "display": "ねこも"
+              },
+              {
+                "value": "さるも",
+                "display": "さるも"
+              }
+            ]
+          },
+          {
+            "answer": "いっぽから",
+            "choices": [
+              {
+                "value": "いっぽから",
+                "display": "いっぽから"
+              },
+              {
+                "value": "ひゃくまで",
+                "display": "ひゃくまで"
+              },
+              {
+                "value": "たなから",
+                "display": "たなから"
+              },
+              {
+                "value": "きから",
+                "display": "きから"
+              }
+            ]
+          }
+        ],
+        "completionValue": "せんりのみちもいっぽから"
+      },
+      "source": {
+        "sourceId": "senri-ippo",
+        "edition": "current",
+        "difficultyRaw": 2,
+        "categoryRaw": "ganbaru"
+      },
+      "bookRef": "senri-ippo",
+      "bookPath": "proverb_ja_current/book/c2VucmktaXBwbw.json"
+    },
+    {
+      "id": "ame-katamaru",
+      "kind": "fixed",
+      "grade": null,
+      "difficulty": 1,
+      "category": "てんき・しぜん",
+      "prompt": "ことわざの つづきを えらぼう",
+      "meaning": "こまった ことの あとは、まえより よくなる。",
+      "hint": "こまった ことが すぎた あとは、まえより よくなるよ / そらから しずくが おちた あと、じめんが しっかりするよ",
+      "explanation": "こまった ことの あとは、まえより よくなる。",
+      "choices": [],
+      "answer": "あめふってじかたまる",
+      "sequence": {
+        "parts": [
+          {
+            "answer": "あめふって",
+            "choices": [
+              {
+                "value": "あめふって",
+                "display": "あめふって"
+              },
+              {
+                "value": "いっぽから",
+                "display": "いっぽから"
+              },
+              {
+                "value": "めのように",
+                "display": "めのように"
+              },
+              {
+                "value": "ひゃくまで",
+                "display": "ひゃくまで"
+              }
+            ]
+          },
+          {
+            "answer": "じかたまる",
+            "choices": [
+              {
+                "value": "じかたまる",
+                "display": "じかたまる"
+              },
+              {
+                "value": "つままれる",
+                "display": "つままれる"
+              },
+              {
+                "value": "わすれず",
+                "display": "わすれず"
+              },
+              {
+                "value": "えらばず",
+                "display": "えらばず"
+              }
+            ]
+          }
+        ],
+        "completionValue": "あめふってじかたまる"
+      },
+      "source": {
+        "sourceId": "ame-katamaru",
+        "edition": "current",
+        "difficultyRaw": 1,
+        "categoryRaw": "shizen"
+      },
+      "bookRef": "ame-katamaru",
+      "bookPath": "proverb_ja_current/book/YW1lLWthdGFtYXJ1.json"
+    },
+    {
+      "id": "sannin-chie",
+      "kind": "fixed",
+      "grade": null,
+      "difficulty": 3,
+      "category": "ともだち・なかま",
+      "prompt": "ことわざの つづきを えらぼう",
+      "meaning": "みんなで かんがえると、いい ちえが うかぶ。",
+      "hint": "ひとりより みんなで かんがえると、いい かんがえが うかぶ / ふたりの つぎの かずで あつまると、かしこく なれるよ",
+      "explanation": "みんなで かんがえると、いい ちえが うかぶ。",
+      "choices": [],
+      "answer": "さんにんよればもんじゅのちえ",
+      "sequence": {
+        "parts": [
+          {
+            "answer": "さんにん",
+            "choices": [
+              {
+                "value": "さんにん",
+                "display": "さんにん"
+              },
+              {
+                "value": "さんねん",
+                "display": "さんねん"
+              },
+              {
+                "value": "せんねん",
+                "display": "せんねん"
+              },
+              {
+                "value": "まんねん",
+                "display": "まんねん"
+              }
+            ]
+          },
+          {
+            "answer": "よれば",
+            "choices": [
+              {
+                "value": "よれば",
+                "display": "よれば"
+              },
+              {
+                "value": "あるけば",
+                "display": "あるけば"
+              },
+              {
+                "value": "つもれば",
+                "display": "つもれば"
+              },
+              {
+                "value": "いそがば",
+                "display": "いそがば"
+              }
+            ]
+          },
+          {
+            "answer": "もんじゅの",
+            "choices": [
+              {
+                "value": "もんじゅの",
+                "display": "もんじゅの"
+              },
+              {
+                "value": "せいこうの",
+                "display": "せいこうの"
+              },
+              {
+                "value": "あしたの",
+                "display": "あしたの"
+              },
+              {
+                "value": "ひまわりの",
+                "display": "ひまわりの"
+              }
+            ]
+          },
+          {
+            "answer": "ちえ",
+            "choices": [
+              {
+                "value": "ちえ",
+                "display": "ちえ"
+              },
+              {
+                "value": "うお",
+                "display": "うお"
+              },
+              {
+                "value": "つえ",
+                "display": "つえ"
+              },
+              {
+                "value": "もと",
+                "display": "もと"
+              }
+            ]
+          }
+        ],
+        "completionValue": "さんにんよればもんじゅのちえ"
+      },
+      "source": {
+        "sourceId": "sannin-chie",
+        "edition": "current",
+        "difficultyRaw": 3,
+        "categoryRaw": "tomodachi"
+      },
+      "bookRef": "sannin-chie",
+      "bookPath": "proverb_ja_current/book/c2FubmluLWNoaWU.json"
+    },
+    {
+      "id": "keizoku-chikara",
+      "kind": "fixed",
+      "grade": null,
+      "difficulty": 2,
+      "category": "がんばる",
+      "prompt": "ことわざの つづきを えらぼう",
+      "meaning": "まいにち こつこつ つづけると、ちからに なる。",
+      "hint": "まいにち こつこつ つづけると、じょうずに なっていくよ / まいにち つづける ことが、すごい できることに つながるよ",
+      "explanation": "まいにち こつこつ つづけると、ちからに なる。",
+      "choices": [],
+      "answer": "けいぞくはちからなり",
+      "sequence": {
+        "parts": [
+          {
+            "answer": "けいぞくは",
+            "choices": [
+              {
+                "value": "けいぞくは",
+                "display": "けいぞくは"
+              },
+              {
+                "value": "つままれる",
+                "display": "つままれる"
+              },
+              {
+                "value": "じかたまる",
+                "display": "じかたまる"
+              },
+              {
+                "value": "ひとにつき",
+                "display": "ひとにつき"
+              }
+            ]
+          },
+          {
+            "answer": "ちから",
+            "choices": [
+              {
+                "value": "ちから",
+                "display": "ちから"
+              },
+              {
+                "value": "だんご",
+                "display": "だんご"
+              },
+              {
+                "value": "ひたい",
+                "display": "ひたい"
+              },
+              {
+                "value": "おどり",
+                "display": "おどり"
+              }
+            ]
+          },
+          {
+            "answer": "なり",
+            "choices": [
+              {
+                "value": "なり",
+                "display": "なり"
+              },
+              {
+                "value": "なる",
+                "display": "なる"
+              },
+              {
+                "value": "ふく",
+                "display": "ふく"
+              },
+              {
+                "value": "あう",
+                "display": "あう"
+              }
+            ]
+          }
+        ],
+        "completionValue": "けいぞくはちからなり"
+      },
+      "source": {
+        "sourceId": "keizoku-chikara",
+        "edition": "current",
+        "difficultyRaw": 2,
+        "categoryRaw": "ganbaru"
+      },
+      "bookRef": "keizoku-chikara",
+      "bookPath": "proverb_ja_current/book/a2Vpem9rdS1jaGlrYXJh.json"
+    },
+    {
+      "id": "jyunin-toiro",
+      "kind": "fixed",
+      "grade": null,
+      "difficulty": 1,
+      "category": "ともだち・なかま",
+      "prompt": "ことわざの つづきを えらぼう",
+      "meaning": "ひとり ひとり、すきな ことや かんがえが ちがう。",
+      "hint": "ひとり ひとり、すきな ことや かんがえかたが ちがうよ / ての ゆびと おなじ かずの ひとが、べつべつの いろ",
+      "explanation": "ひとり ひとり、すきな ことや かんがえが ちがう。",
+      "choices": [],
+      "answer": "じゅうにんといろ",
+      "sequence": {
+        "parts": [
+          {
+            "answer": "じゅうにん",
+            "choices": [
+              {
+                "value": "じゅうにん",
+                "display": "じゅうにん"
+              },
+              {
+                "value": "ひとにつき",
+                "display": "ひとにつき"
+              },
+              {
+                "value": "いえにつく",
+                "display": "いえにつく"
+              },
+              {
+                "value": "いっぽから",
+                "display": "いっぽから"
+              }
+            ]
+          },
+          {
+            "answer": "といろ",
+            "choices": [
+              {
+                "value": "といろ",
+                "display": "といろ"
+              },
+              {
+                "value": "さんねん",
+                "display": "さんねん"
+              },
+              {
+                "value": "せんねん",
+                "display": "せんねん"
+              },
+              {
+                "value": "ちから",
+                "display": "ちから"
+              }
+            ]
+          }
+        ],
+        "completionValue": "じゅうにんといろ"
+      },
+      "source": {
+        "sourceId": "jyunin-toiro",
+        "edition": "current",
+        "difficultyRaw": 1,
+        "categoryRaw": "tomodachi"
+      },
+      "bookRef": "jyunin-toiro",
+      "bookPath": "proverb_ja_current/book/anl1bmluLXRvaXJv.json"
+    },
+    {
+      "id": "korobanu-tsue",
+      "kind": "fixed",
+      "grade": null,
+      "difficulty": 2,
+      "category": "くらし",
+      "prompt": "ことわざの つづきを えらぼう",
+      "meaning": "こまらない ように、まえもって じゅんびする。",
+      "hint": "こまらない ように、まえもって じゅんびを しておこう / つまずく まえに もっておく、あるく ときの ささえだよ",
+      "explanation": "こまらない ように、まえもって じゅんびする。",
+      "choices": [],
+      "answer": "ころばぬさきのつえ",
+      "sequence": {
+        "parts": [
+          {
+            "answer": "ころばぬ",
+            "choices": [
+              {
+                "value": "ころばぬ",
+                "display": "ころばぬ"
+              },
+              {
+                "value": "あるけば",
+                "display": "あるけば"
+              },
+              {
+                "value": "つもれば",
+                "display": "つもれば"
+              },
+              {
+                "value": "あしたの",
+                "display": "あしたの"
+              }
+            ]
+          },
+          {
+            "answer": "さきの",
+            "choices": [
+              {
+                "value": "さきの",
+                "display": "さきの"
+              },
+              {
+                "value": "いしの",
+                "display": "いしの"
+              },
+              {
+                "value": "ねこの",
+                "display": "ねこの"
+              },
+              {
+                "value": "ものの",
+                "display": "ものの"
+              }
+            ]
+          },
+          {
+            "answer": "つえ",
+            "choices": [
+              {
+                "value": "つえ",
+                "display": "つえ"
+              },
+              {
+                "value": "うお",
+                "display": "うお"
+              },
+              {
+                "value": "もと",
+                "display": "もと"
+              },
+              {
+                "value": "ちえ",
+                "display": "ちえ"
+              }
+            ]
+          }
+        ],
+        "completionValue": "ころばぬさきのつえ"
+      },
+      "source": {
+        "sourceId": "korobanu-tsue",
+        "edition": "current",
+        "difficultyRaw": 2,
+        "categoryRaw": "kurashi"
+      },
+      "bookRef": "korobanu-tsue",
+      "bookPath": "proverb_ja_current/book/a29yb2JhbnUtdHN1ZQ.json"
+    },
+    {
+      "id": "tetsu-atsui",
+      "kind": "fixed",
+      "grade": null,
+      "difficulty": 3,
+      "category": "がんばる",
+      "prompt": "ことわざの つづきを えらぼう",
+      "meaning": "やるきが ある うちに、はやく やってみよう。",
+      "hint": "やるきが ある ときに、すぐ やってみよう / あつあつで やわらかい ときに かたちを つくるよ",
+      "explanation": "やるきが ある うちに、はやく やってみよう。",
+      "choices": [],
+      "answer": "てつはあついうちにうて",
+      "sequence": {
+        "parts": [
+          {
+            "answer": "てつは",
+            "choices": [
+              {
+                "value": "てつは",
+                "display": "てつは"
+              },
+              {
+                "value": "かめは",
+                "display": "かめは"
+              },
+              {
+                "value": "たかは",
+                "display": "たかは"
+              },
+              {
+                "value": "かぜが",
+                "display": "かぜが"
+              }
+            ]
+          },
+          {
+            "answer": "あつい",
+            "choices": [
+              {
+                "value": "あつい",
+                "display": "あつい"
+              },
+              {
+                "value": "わらう",
+                "display": "わらう"
+              },
+              {
+                "value": "かわる",
+                "display": "かわる"
+              },
+              {
+                "value": "おちる",
+                "display": "おちる"
+              }
+            ]
+          },
+          {
+            "answer": "うちに",
+            "choices": [
+              {
+                "value": "うちに",
+                "display": "うちに"
+              },
+              {
+                "value": "ぼうに",
+                "display": "ぼうに"
+              },
+              {
+                "value": "うえにも",
+                "display": "うえにも"
+              },
+              {
+                "value": "かどには",
+                "display": "かどには"
+              }
+            ]
+          },
+          {
+            "answer": "うて",
+            "choices": [
+              {
+                "value": "うて",
+                "display": "うて"
+              },
+              {
+                "value": "まわれ",
+                "display": "まわれ"
+              },
+              {
+                "value": "いそげ",
+                "display": "いそげ"
+              },
+              {
+                "value": "なれろ",
+                "display": "なれろ"
+              }
+            ]
+          }
+        ],
+        "completionValue": "てつはあついうちにうて"
+      },
+      "source": {
+        "sourceId": "tetsu-atsui",
+        "edition": "current",
+        "difficultyRaw": 3,
+        "categoryRaw": "ganbaru"
+      },
+      "bookRef": "tetsu-atsui",
+      "bookPath": "proverb_ja_current/book/dGV0c3UtYXRzdWk.json"
+    },
+    {
+      "id": "kobo-fude",
+      "kind": "fixed",
+      "grade": null,
+      "difficulty": 2,
+      "category": "がんばる",
+      "prompt": "ことわざの つづきを えらぼう",
+      "meaning": "じょうずな ひとは、どんな どうぐでも うまくできる。",
+      "hint": "ほんとうに じょうずな ひとは、どんな どうぐでも できる / じが うまい むかしの ひとは、どんな どうぐでも じょうず",
+      "explanation": "じょうずな ひとは、どんな どうぐでも うまくできる。",
+      "choices": [],
+      "answer": "こうぼうふでをえらばず",
+      "sequence": {
+        "parts": [
+          {
+            "answer": "こうぼう",
+            "choices": [
+              {
+                "value": "こうぼう",
+                "display": "こうぼう"
+              },
+              {
+                "value": "さんねん",
+                "display": "さんねん"
+              },
+              {
+                "value": "せんねん",
+                "display": "せんねん"
+              },
+              {
+                "value": "ぼたもち",
+                "display": "ぼたもち"
+              }
+            ]
+          },
+          {
+            "answer": "ふでを",
+            "choices": [
+              {
+                "value": "ふでを",
+                "display": "ふでを"
+              },
+              {
+                "value": "つめを",
+                "display": "つめを"
+              },
+              {
+                "value": "たいを",
+                "display": "たいを"
+              },
+              {
+                "value": "かおを",
+                "display": "かおを"
+              }
+            ]
+          },
+          {
+            "answer": "えらばず",
+            "choices": [
+              {
+                "value": "えらばず",
+                "display": "えらばず"
+              },
+              {
+                "value": "わすれず",
+                "display": "わすれず"
+              },
+              {
+                "value": "かくす",
+                "display": "かくす"
+              },
+              {
+                "value": "わたる",
+                "display": "わたる"
+              }
+            ]
+          }
+        ],
+        "completionValue": "こうぼうふでをえらばず"
+      },
+      "source": {
+        "sourceId": "kobo-fude",
+        "edition": "current",
+        "difficultyRaw": 2,
+        "categoryRaw": "ganbaru"
+      },
+      "bookRef": "kobo-fude",
+      "bookPath": "proverb_ja_current/book/a29iby1mdWRl.json"
+    },
+    {
+      "id": "naseba-naru",
+      "kind": "fixed",
+      "grade": null,
+      "difficulty": 1,
+      "category": "がんばる",
+      "prompt": "ことわざの つづきを えらぼう",
+      "meaning": "むずかしいことも、あきらめずに やれば できる。",
+      "hint": "むずかしく みえても、あきらめず やれば できるよ / じぶんで やって みれば、うまく いく ものだよ",
+      "explanation": "むずかしいことも、あきらめずに やれば できる。",
+      "choices": [],
+      "answer": "なせばなる",
+      "sequence": {
+        "parts": [
+          {
+            "answer": "なせば",
+            "choices": [
+              {
+                "value": "なせば",
+                "display": "なせば"
+              },
+              {
+                "value": "うちに",
+                "display": "うちに"
+              },
+              {
+                "value": "ものの",
+                "display": "ものの"
+              },
+              {
+                "value": "さきの",
+                "display": "さきの"
+              }
+            ]
+          },
+          {
+            "answer": "なる",
+            "choices": [
+              {
+                "value": "なる",
+                "display": "なる"
+              },
+              {
+                "value": "あう",
+                "display": "あう"
+              },
+              {
+                "value": "ふく",
+                "display": "ふく"
+              },
+              {
+                "value": "とく",
+                "display": "とく"
+              }
+            ]
+          }
+        ],
+        "completionValue": "なせばなる"
+      },
+      "source": {
+        "sourceId": "naseba-naru",
+        "edition": "current",
+        "difficultyRaw": 1,
+        "categoryRaw": "ganbaru"
+      },
+      "bookRef": "naseba-naru",
+      "bookPath": "proverb_ja_current/book/bmFzZWJhLW5hcnU.json"
+    },
+    {
+      "id": "asameshi-mae",
+      "kind": "fixed",
+      "grade": null,
+      "difficulty": 1,
+      "category": "たべもの",
+      "prompt": "ことわざの つづきを えらぼう",
+      "meaning": "あさごはんの まえに できそうなほど かんたん。",
+      "hint": "とっても かんたんで、すぐ できちゃう ということ / あさごはんを たべる までに できるほど かんたん",
+      "explanation": "あさごはんの まえに できそうなほど かんたん。",
+      "choices": [],
+      "answer": "あさめしまえ",
+      "sequence": {
+        "parts": [
+          {
+            "answer": "あさめし",
+            "choices": [
+              {
+                "value": "あさめし",
+                "display": "あさめし"
+              },
+              {
+                "value": "うえにも",
+                "display": "うえにも"
+              },
+              {
+                "value": "かどには",
+                "display": "かどには"
+              },
+              {
+                "value": "ぼたもち",
+                "display": "ぼたもち"
+              }
+            ]
+          },
+          {
+            "answer": "まえ",
+            "choices": [
+              {
+                "value": "まえ",
+                "display": "まえ"
+              },
+              {
+                "value": "かち",
+                "display": "かち"
+              },
+              {
+                "value": "みず",
+                "display": "みず"
+              },
+              {
+                "value": "さく",
+                "display": "さく"
+              }
+            ]
+          }
+        ],
+        "completionValue": "あさめしまえ"
+      },
+      "source": {
+        "sourceId": "asameshi-mae",
+        "edition": "current",
+        "difficultyRaw": 1,
+        "categoryRaw": "tabemono"
+      },
+      "bookRef": "asameshi-mae",
+      "bookPath": "proverb_ja_current/book/YXNhbWVzaGktbWFl.json"
+    },
+    {
+      "id": "oteno-mono",
+      "kind": "fixed",
+      "grade": null,
+      "difficulty": 1,
+      "category": "がんばる",
+      "prompt": "ことわざの つづきを えらぼう",
+      "meaning": "とても とくいで、じょうずに できる こと。",
+      "hint": "いつも やっていて、とっても とくいな ことだよ / じぶんの からだの つかいなれた ところ みたいに じょうず",
+      "explanation": "とても とくいで、じょうずに できる こと。",
+      "choices": [],
+      "answer": "おてのもの",
+      "sequence": {
+        "parts": [
+          {
+            "answer": "おての",
+            "choices": [
+              {
+                "value": "おての",
+                "display": "おての"
+              },
+              {
+                "value": "かおを",
+                "display": "かおを"
+              },
+              {
+                "value": "きから",
+                "display": "きから"
+              },
+              {
+                "value": "たいを",
+                "display": "たいを"
+              }
+            ]
+          },
+          {
+            "answer": "もの",
+            "choices": [
+              {
+                "value": "もの",
+                "display": "もの"
+              },
+              {
+                "value": "つる",
+                "display": "つる"
+              },
+              {
+                "value": "うお",
+                "display": "うお"
+              },
+              {
+                "value": "とく",
+                "display": "とく"
+              }
+            ]
+          }
+        ],
+        "completionValue": "おてのもの"
+      },
+      "source": {
+        "sourceId": "oteno-mono",
+        "edition": "current",
+        "difficultyRaw": 1,
+        "categoryRaw": "ganbaru"
+      },
+      "bookRef": "oteno-mono",
+      "bookPath": "proverb_ja_current/book/b3Rlbm8tbW9ubw.json"
+    },
+    {
+      "id": "hoppeta-ochiru",
+      "kind": "fixed",
+      "grade": null,
+      "difficulty": 1,
+      "category": "たべもの",
+      "prompt": "ことわざの つづきを えらぼう",
+      "meaning": "おどろくほど とっても おいしい こと。",
+      "hint": "おどろく ほど、とっても おいしい たべものの こと / かおの ぷにぷにした ところを おさえたくなる おいしさ",
+      "explanation": "おどろくほど とっても おいしい こと。",
+      "choices": [],
+      "answer": "ほっぺたがおちる",
+      "sequence": {
+        "parts": [
+          {
+            "answer": "ほっぺたが",
+            "choices": [
+              {
+                "value": "ほっぺたが",
+                "display": "ほっぺたが"
+              },
+              {
+                "value": "おでかけの",
+                "display": "おでかけの"
+              },
+              {
+                "value": "あしたの",
+                "display": "あしたの"
+              },
+              {
+                "value": "せいこうの",
+                "display": "せいこうの"
+              }
+            ]
+          },
+          {
+            "answer": "おちる",
+            "choices": [
+              {
+                "value": "おちる",
+                "display": "おちる"
+              },
+              {
+                "value": "まわる",
+                "display": "まわる"
+              },
+              {
+                "value": "わたる",
+                "display": "わたる"
+              },
+              {
+                "value": "かわる",
+                "display": "かわる"
+              }
+            ]
+          }
+        ],
+        "completionValue": "ほっぺたがおちる"
+      },
+      "source": {
+        "sourceId": "hoppeta-ochiru",
+        "edition": "current",
+        "difficultyRaw": 1,
+        "categoryRaw": "tabemono"
+      },
+      "bookRef": "hoppeta-ochiru",
+      "bookPath": "proverb_ja_current/book/aG9wcGV0YS1vY2hpcnU.json"
+    },
+    {
+      "id": "mimi-sumasu",
+      "kind": "fixed",
+      "grade": null,
+      "difficulty": 1,
+      "category": "くらし",
+      "prompt": "ことわざの つづきを えらぼう",
+      "meaning": "しずかにして、おとや こえを よく きくこと。",
+      "hint": "しずかに して、ちいさな おとや こえを よく きくこと / おとを きく ところに きもちを あつめるよ",
+      "explanation": "しずかにして、おとや こえを よく きくこと。",
+      "choices": [],
+      "answer": "みみをすます",
+      "sequence": {
+        "parts": [
+          {
+            "answer": "みみを",
+            "choices": [
+              {
+                "value": "みみを",
+                "display": "みみを"
+              },
+              {
+                "value": "つめを",
+                "display": "つめを"
+              },
+              {
+                "value": "ふでを",
+                "display": "ふでを"
+              },
+              {
+                "value": "あせを",
+                "display": "あせを"
+              }
+            ]
+          },
+          {
+            "answer": "すます",
+            "choices": [
+              {
+                "value": "すます",
+                "display": "すます"
+              },
+              {
+                "value": "かわる",
+                "display": "かわる"
+              },
+              {
+                "value": "わたる",
+                "display": "わたる"
+              },
+              {
+                "value": "まわる",
+                "display": "まわる"
+              }
+            ]
+          }
+        ],
+        "completionValue": "みみをすます"
+      },
+      "source": {
+        "sourceId": "mimi-sumasu",
+        "edition": "current",
+        "difficultyRaw": 1,
+        "categoryRaw": "kurashi"
+      },
+      "bookRef": "mimi-sumasu",
+      "bookPath": "proverb_ja_current/book/bWltaS1zdW1hc3U.json"
+    },
+    {
+      "id": "atama-hineru",
+      "kind": "fixed",
+      "grade": null,
+      "difficulty": 1,
+      "category": "がんばる",
+      "prompt": "ことわざの つづきを えらぼう",
+      "meaning": "いい かんがえが でるように、うんと かんがえる。",
+      "hint": "いい こたえが でるように、うんと かんがえる こと / かみのけの ある ところを すこし かたむけて かんがえる",
+      "explanation": "いい かんがえが でるように、うんと かんがえる。",
+      "choices": [],
+      "answer": "あたまをひねる",
+      "sequence": {
+        "parts": [
+          {
+            "answer": "あたまを",
+            "choices": [
+              {
+                "value": "あたまを",
+                "display": "あたまを"
+              },
+              {
+                "value": "てがみを",
+                "display": "てがみを"
+              },
+              {
+                "value": "おかしを",
+                "display": "おかしを"
+              },
+              {
+                "value": "つくえを",
+                "display": "つくえを"
+              }
+            ]
+          },
+          {
+            "answer": "ひねる",
+            "choices": [
+              {
+                "value": "ひねる",
+                "display": "ひねる"
+              },
+              {
+                "value": "すます",
+                "display": "すます"
+              },
+              {
+                "value": "わたる",
+                "display": "わたる"
+              },
+              {
+                "value": "まわる",
+                "display": "まわる"
+              }
+            ]
+          }
+        ],
+        "completionValue": "あたまをひねる"
+      },
+      "source": {
+        "sourceId": "atama-hineru",
+        "edition": "current",
+        "difficultyRaw": 1,
+        "categoryRaw": "ganbaru"
+      },
+      "bookRef": "atama-hineru",
+      "bookPath": "proverb_ja_current/book/YXRhbWEtaGluZXJ1.json"
+    },
+    {
+      "id": "ude-migaku",
+      "kind": "fixed",
+      "grade": null,
+      "difficulty": 1,
+      "category": "がんばる",
+      "prompt": "ことわざの つづきを えらぼう",
+      "meaning": "れんしゅうして、もっと じょうずに なること。",
+      "hint": "たくさん れんしゅうして、もっと じょうずに なること / てを うごかす わざを きらきら きれいに きたえるよ",
+      "explanation": "れんしゅうして、もっと じょうずに なること。",
+      "choices": [],
+      "answer": "うでをみがく",
+      "sequence": {
+        "parts": [
+          {
+            "answer": "うでを",
+            "choices": [
+              {
+                "value": "うでを",
+                "display": "うでを"
+              },
+              {
+                "value": "たいを",
+                "display": "たいを"
+              },
+              {
+                "value": "ともを",
+                "display": "ともを"
+              },
+              {
+                "value": "そらを",
+                "display": "そらを"
+              }
+            ]
+          },
+          {
+            "answer": "みがく",
+            "choices": [
+              {
+                "value": "みがく",
+                "display": "みがく"
+              },
+              {
+                "value": "すます",
+                "display": "すます"
+              },
+              {
+                "value": "かわる",
+                "display": "かわる"
+              },
+              {
+                "value": "おちる",
+                "display": "おちる"
+              }
+            ]
+          }
+        ],
+        "completionValue": "うでをみがく"
+      },
+      "source": {
+        "sourceId": "ude-migaku",
+        "edition": "current",
+        "difficultyRaw": 1,
+        "categoryRaw": "ganbaru"
+      },
+      "bookRef": "ude-migaku",
+      "bookPath": "proverb_ja_current/book/dWRlLW1pZ2FrdQ.json"
+    },
+    {
+      "id": "chie-shiboru",
+      "kind": "fixed",
+      "grade": null,
+      "difficulty": 1,
+      "category": "がんばる",
+      "prompt": "ことわざの つづきを えらぼう",
+      "meaning": "いっしょうけんめい あたまを つかって かんがえる。",
+      "hint": "いっしょうけんめい あたまを つかって かんがえる こと / よい かんがえを ぎゅっと だす みたいな ようすだよ",
+      "explanation": "いっしょうけんめい あたまを つかって かんがえる。",
+      "choices": [],
+      "answer": "ちえをしぼる",
+      "sequence": {
+        "parts": [
+          {
+            "answer": "ちえを",
+            "choices": [
+              {
+                "value": "ちえを",
+                "display": "ちえを"
+              },
+              {
+                "value": "ふでを",
+                "display": "ふでを"
+              },
+              {
+                "value": "かおを",
+                "display": "かおを"
+              },
+              {
+                "value": "ともを",
+                "display": "ともを"
+              }
+            ]
+          },
+          {
+            "answer": "しぼる",
+            "choices": [
+              {
+                "value": "しぼる",
+                "display": "しぼる"
+              },
+              {
+                "value": "すます",
+                "display": "すます"
+              },
+              {
+                "value": "おちる",
+                "display": "おちる"
+              },
+              {
+                "value": "わたる",
+                "display": "わたる"
+              }
+            ]
+          }
+        ],
+        "completionValue": "ちえをしぼる"
+      },
+      "source": {
+        "sourceId": "chie-shiboru",
+        "edition": "current",
+        "difficultyRaw": 1,
+        "categoryRaw": "ganbaru"
+      },
+      "bookRef": "chie-shiboru",
+      "bookPath": "proverb_ja_current/book/Y2hpZS1zaGlib3J1.json"
+    },
+    {
+      "id": "senaka-osu",
+      "kind": "fixed",
+      "grade": null,
+      "difficulty": 1,
+      "category": "ともだち・なかま",
+      "prompt": "ことわざの つづきを えらぼう",
+      "meaning": "がんばってねと、おうえんして はげますこと。",
+      "hint": "がんばってねと、やさしく おうえんして はげます こと / おともだちの うしろから そっと ちからを かす ようす",
+      "explanation": "がんばってねと、おうえんして はげますこと。",
+      "choices": [],
+      "answer": "せなかをおす",
+      "sequence": {
+        "parts": [
+          {
+            "answer": "せなかを",
+            "choices": [
+              {
+                "value": "せなかを",
+                "display": "せなかを"
+              },
+              {
+                "value": "てんきを",
+                "display": "てんきを"
+              },
+              {
+                "value": "あさひを",
+                "display": "あさひを"
+              },
+              {
+                "value": "けしきを",
+                "display": "けしきを"
+              }
+            ]
+          },
+          {
+            "answer": "おす",
+            "choices": [
+              {
+                "value": "おす",
+                "display": "おす"
+              },
+              {
+                "value": "なる",
+                "display": "なる"
+              },
+              {
+                "value": "あう",
+                "display": "あう"
+              },
+              {
+                "value": "よぶ",
+                "display": "よぶ"
+              }
+            ]
+          }
+        ],
+        "completionValue": "せなかをおす"
+      },
+      "source": {
+        "sourceId": "senaka-osu",
+        "edition": "current",
+        "difficultyRaw": 1,
+        "categoryRaw": "tomodachi"
+      },
+      "bookRef": "senaka-osu",
+      "bookPath": "proverb_ja_current/book/c2VuYWthLW9zdQ.json"
+    },
+    {
+      "id": "kao-hiroi",
+      "kind": "fixed",
+      "grade": null,
+      "difficulty": 1,
+      "category": "ともだち・なかま",
+      "prompt": "ことわざの つづきを えらぼう",
+      "meaning": "いろいろな ところに しりあいが たくさん いる。",
+      "hint": "いろいろな ところに おともだちや しりあいが たくさん / おめめや おくちの ある ところが おおきい たとえだよ",
+      "explanation": "いろいろな ところに しりあいが たくさん いる。",
+      "choices": [],
+      "answer": "かおがひろい",
+      "sequence": {
+        "parts": [
+          {
+            "answer": "かおが",
+            "choices": [
+              {
+                "value": "かおが",
+                "display": "かおが"
+              },
+              {
+                "value": "はなが",
+                "display": "はなが"
+              },
+              {
+                "value": "みみが",
+                "display": "みみが"
+              },
+              {
+                "value": "うでが",
+                "display": "うでが"
+              }
+            ]
+          },
+          {
+            "answer": "ひろい",
+            "choices": [
+              {
+                "value": "ひろい",
+                "display": "ひろい"
+              },
+              {
+                "value": "おどり",
+                "display": "おどり"
+              },
+              {
+                "value": "なみだ",
+                "display": "なみだ"
+              },
+              {
+                "value": "ちから",
+                "display": "ちから"
+              }
+            ]
+          }
+        ],
+        "completionValue": "かおがひろい"
+      },
+      "source": {
+        "sourceId": "kao-hiroi",
+        "edition": "current",
+        "difficultyRaw": 1,
+        "categoryRaw": "tomodachi"
+      },
+      "bookRef": "kao-hiroi",
+      "bookPath": "proverb_ja_current/book/a2FvLWhpcm9p.json"
+    },
+    {
+      "id": "kuchi-katai",
+      "kind": "fixed",
+      "grade": null,
+      "difficulty": 1,
+      "category": "ともだち・なかま",
+      "prompt": "ことわざの つづきを えらぼう",
+      "meaning": "ひみつを ほかの ひとに はなさないこと。",
+      "hint": "だいじな ひみつを ほかの ひとには いわない こと / おしゃべり する ところが ぎゅっと とじて ひらかないよ",
+      "explanation": "ひみつを ほかの ひとに はなさないこと。",
+      "choices": [],
+      "answer": "くちがかたい",
+      "sequence": {
+        "parts": [
+          {
+            "answer": "くちが",
+            "choices": [
+              {
+                "value": "くちが",
+                "display": "くちが"
+              },
+              {
+                "value": "みみが",
+                "display": "みみが"
+              },
+              {
+                "value": "はなが",
+                "display": "はなが"
+              },
+              {
+                "value": "うでが",
+                "display": "うでが"
+              }
+            ]
+          },
+          {
+            "answer": "かたい",
+            "choices": [
+              {
+                "value": "かたい",
+                "display": "かたい"
+              },
+              {
+                "value": "なみだ",
+                "display": "なみだ"
+              },
+              {
+                "value": "だんご",
+                "display": "だんご"
+              },
+              {
+                "value": "おどり",
+                "display": "おどり"
+              }
+            ]
+          }
+        ],
+        "completionValue": "くちがかたい"
+      },
+      "source": {
+        "sourceId": "kuchi-katai",
+        "edition": "current",
+        "difficultyRaw": 1,
+        "categoryRaw": "tomodachi"
+      },
+      "bookRef": "kuchi-katai",
+      "bookPath": "proverb_ja_current/book/a3VjaGkta2F0YWk.json"
+    },
+    {
+      "id": "isseki-nichou",
+      "kind": "fixed",
+      "grade": null,
+      "difficulty": 1,
+      "category": "どうぶつ",
+      "prompt": "ことわざの つづきを えらぼう",
+      "meaning": "ひとつの ことで、ふたつの よいことが ある。",
+      "hint": "ひとつの ことで、ふたつの うれしい ことが あるよ / ちいさな いし ひとつと、とりが ふたわ でてくるよ",
+      "explanation": "ひとつの ことで、ふたつの よいことが ある。",
+      "choices": [],
+      "answer": "いっせきにちょう",
+      "sequence": {
+        "parts": [
+          {
+            "answer": "いっせき",
+            "choices": [
+              {
+                "value": "いっせき",
+                "display": "いっせき"
+              },
+              {
+                "value": "さんねん",
+                "display": "さんねん"
+              },
+              {
+                "value": "せんねん",
+                "display": "せんねん"
+              },
+              {
+                "value": "ぼたもち",
+                "display": "ぼたもち"
+              }
+            ]
+          },
+          {
+            "answer": "にちょう",
+            "choices": [
+              {
+                "value": "にちょう",
+                "display": "にちょう"
+              },
+              {
+                "value": "まんねん",
+                "display": "まんねん"
+              },
+              {
+                "value": "じょうず",
+                "display": "じょうず"
+              },
+              {
+                "value": "おにぎり",
+                "display": "おにぎり"
+              }
+            ]
+          }
+        ],
+        "completionValue": "いっせきにちょう"
+      },
+      "source": {
+        "sourceId": "isseki-nichou",
+        "edition": "current",
+        "difficultyRaw": 1,
+        "categoryRaw": "doubutsu"
+      },
+      "bookRef": "isseki-nichou",
+      "bookPath": "proverb_ja_current/book/aXNzZWtpLW5pY2hvdQ.json"
+    },
+    {
+      "id": "kodomo-kazenoko",
+      "kind": "fixed",
+      "grade": null,
+      "difficulty": 1,
+      "category": "てんき・しぜん",
+      "prompt": "ことわざの つづきを えらぼう",
+      "meaning": "さむい ひでも、こどもは そとで げんきいっぱい。",
+      "hint": "さむい ひでも、そとで げんきいっぱい あそべるよ / げんきな みんなは、ふゆの そとの くうきと なかよしだよ",
+      "explanation": "さむい ひでも、こどもは そとで げんきいっぱい。",
+      "choices": [],
+      "answer": "こどもはかぜのこ",
+      "sequence": {
+        "parts": [
+          {
+            "answer": "こどもは",
+            "choices": [
+              {
+                "value": "こどもは",
+                "display": "こどもは"
+              },
+              {
+                "value": "あしたの",
+                "display": "あしたの"
+              },
+              {
+                "value": "うえにも",
+                "display": "うえにも"
+              },
+              {
+                "value": "かどには",
+                "display": "かどには"
+              }
+            ]
+          },
+          {
+            "answer": "かぜのこ",
+            "choices": [
+              {
+                "value": "かぜのこ",
+                "display": "かぜのこ"
+              },
+              {
+                "value": "せいこう",
+                "display": "せいこう"
+              },
+              {
+                "value": "まんねん",
+                "display": "まんねん"
+              },
+              {
+                "value": "じょうず",
+                "display": "じょうず"
+              }
+            ]
+          }
+        ],
+        "completionValue": "こどもはかぜのこ"
+      },
+      "source": {
+        "sourceId": "kodomo-kazenoko",
+        "edition": "current",
+        "difficultyRaw": 1,
+        "categoryRaw": "shizen"
+      },
+      "bookRef": "kodomo-kazenoko",
+      "bookPath": "proverb_ja_current/book/a29kb21vLWthemVub2tv.json"
+    },
+    {
+      "id": "ichinichi-ichizen",
+      "kind": "fixed",
+      "grade": null,
+      "difficulty": 1,
+      "category": "くらし",
+      "prompt": "ことわざの つづきを えらぼう",
+      "meaning": "まいにち ひとつ、よい ことを すること。",
+      "hint": "まいにち ひとつずつ、だれかが うれしくなる ことをしよう / まいにち かならず ひとつ、やさしい おこないを するよ",
+      "explanation": "まいにち ひとつ、よい ことを すること。",
+      "choices": [],
+      "answer": "いちにちいちぜん",
+      "sequence": {
+        "parts": [
+          {
+            "answer": "いちにち",
+            "choices": [
+              {
+                "value": "いちにち",
+                "display": "いちにち"
+              },
+              {
+                "value": "ぼたもち",
+                "display": "ぼたもち"
+              },
+              {
+                "value": "つもれば",
+                "display": "つもれば"
+              },
+              {
+                "value": "かりたい",
+                "display": "かりたい"
+              }
+            ]
+          },
+          {
+            "answer": "いちぜん",
+            "choices": [
+              {
+                "value": "いちぜん",
+                "display": "いちぜん"
+              },
+              {
+                "value": "にちょう",
+                "display": "にちょう"
+              },
+              {
+                "value": "もとくらし",
+                "display": "もとくらし"
+              },
+              {
+                "value": "しょうじき",
+                "display": "しょうじき"
+              }
+            ]
+          }
+        ],
+        "completionValue": "いちにちいちぜん"
+      },
+      "source": {
+        "sourceId": "ichinichi-ichizen",
+        "edition": "current",
+        "difficultyRaw": 1,
+        "categoryRaw": "kurashi"
+      },
+      "bookRef": "ichinichi-ichizen",
+      "bookPath": "proverb_ja_current/book/aWNoaW5pY2hpLWljaGl6ZW4.json"
+    },
+    {
+      "id": "todai-motokurashi",
+      "kind": "fixed",
+      "grade": null,
+      "difficulty": 1,
+      "category": "くらし",
+      "prompt": "ことわざの つづきを えらぼう",
+      "meaning": "すぐ ちかくの ことほど、かえって きがつかない。",
+      "hint": "すぐ ちかくに ある ものほど、かえって きがつかないよ / むかしの あかりを のせた だいの したは くらいよ",
+      "explanation": "すぐ ちかくの ことほど、かえって きがつかない。",
+      "choices": [],
+      "answer": "とうだいもとくらし",
+      "sequence": {
+        "parts": [
+          {
+            "answer": "とうだい",
+            "choices": [
+              {
+                "value": "とうだい",
+                "display": "とうだい"
+              },
+              {
+                "value": "ぼたもち",
+                "display": "ぼたもち"
+              },
+              {
+                "value": "つもれば",
+                "display": "つもれば"
+              },
+              {
+                "value": "かりたい",
+                "display": "かりたい"
+              }
+            ]
+          },
+          {
+            "answer": "もとくらし",
+            "choices": [
+              {
+                "value": "もとくらし",
+                "display": "もとくらし"
+              },
+              {
+                "value": "かたつむり",
+                "display": "かたつむり"
+              },
+              {
+                "value": "しょうじき",
+                "display": "しょうじき"
+              },
+              {
+                "value": "さくらんぼ",
+                "display": "さくらんぼ"
+              }
+            ]
+          }
+        ],
+        "completionValue": "とうだいもとくらし"
+      },
+      "source": {
+        "sourceId": "todai-motokurashi",
+        "edition": "current",
+        "difficultyRaw": 1,
+        "categoryRaw": "kurashi"
+      },
+      "bookRef": "todai-motokurashi",
+      "bookPath": "proverb_ja_current/book/dG9kYWktbW90b2t1cmFzaGk.json"
+    },
+    {
+      "id": "sandome-shojiki",
+      "kind": "fixed",
+      "grade": null,
+      "difficulty": 1,
+      "category": "がんばる",
+      "prompt": "ことわざの つづきを えらぼう",
+      "meaning": "にど だめでも、さんどめは うまくいくことが おおい。",
+      "hint": "にかい まちがえても、つぎの かいは うまく いくよ / いちかい、にかい、その つぎは うまく いきやすいよ",
+      "explanation": "にど だめでも、さんどめは うまくいくことが おおい。",
+      "choices": [],
+      "answer": "さんどめのしょうじき",
+      "sequence": {
+        "parts": [
+          {
+            "answer": "さんどめの",
+            "choices": [
+              {
+                "value": "さんどめの",
+                "display": "さんどめの"
+              },
+              {
+                "value": "おでかけの",
+                "display": "おでかけの"
+              },
+              {
+                "value": "せいこうの",
+                "display": "せいこうの"
+              },
+              {
+                "value": "ひまわりの",
+                "display": "ひまわりの"
+              }
+            ]
+          },
+          {
+            "answer": "しょうじき",
+            "choices": [
+              {
+                "value": "しょうじき",
+                "display": "しょうじき"
+              },
+              {
+                "value": "あさごはん",
+                "display": "あさごはん"
+              },
+              {
+                "value": "もとくらし",
+                "display": "もとくらし"
+              },
+              {
+                "value": "さくらんぼ",
+                "display": "さくらんぼ"
+              }
+            ]
+          }
+        ],
+        "completionValue": "さんどめのしょうじき"
+      },
+      "source": {
+        "sourceId": "sandome-shojiki",
+        "edition": "current",
+        "difficultyRaw": 1,
+        "categoryRaw": "ganbaru"
+      },
+      "bookRef": "sandome-shojiki",
+      "bookPath": "proverb_ja_current/book/c2FuZG9tZS1zaG9qaWtp.json"
+    },
+    {
+      "id": "suzume-namida",
+      "kind": "fixed",
+      "grade": null,
+      "difficulty": 1,
+      "category": "どうぶつ",
+      "prompt": "ことわざの つづきを えらぼう",
+      "meaning": "ほんの すこしだけ、ちょっぴり しかないこと。",
+      "hint": "ほんの すこしだけ、ちょっぴり しか ない ようす / ちいさな とりの めに うかぶ しずく くらい ちいさい",
+      "explanation": "ほんの すこしだけ、ちょっぴり しかないこと。",
+      "choices": [],
+      "answer": "すずめのなみだ",
+      "sequence": {
+        "parts": [
+          {
+            "answer": "すずめの",
+            "choices": [
+              {
+                "value": "すずめの",
+                "display": "すずめの"
+              },
+              {
+                "value": "あしたの",
+                "display": "あしたの"
+              },
+              {
+                "value": "うえにも",
+                "display": "うえにも"
+              },
+              {
+                "value": "かどには",
+                "display": "かどには"
+              }
+            ]
+          },
+          {
+            "answer": "なみだ",
+            "choices": [
+              {
+                "value": "なみだ",
+                "display": "なみだ"
+              },
+              {
+                "value": "ちから",
+                "display": "ちから"
+              },
+              {
+                "value": "おどり",
+                "display": "おどり"
+              },
+              {
+                "value": "だんご",
+                "display": "だんご"
+              }
+            ]
+          }
+        ],
+        "completionValue": "すずめのなみだ"
+      },
+      "source": {
+        "sourceId": "suzume-namida",
+        "edition": "current",
+        "difficultyRaw": 1,
+        "categoryRaw": "doubutsu"
+      },
+      "bookRef": "suzume-namida",
+      "bookPath": "proverb_ja_current/book/c3V6dW1lLW5hbWlkYQ.json"
+    },
+    {
+      "id": "karasu-gyozui",
+      "kind": "fixed",
+      "grade": null,
+      "difficulty": 1,
+      "category": "どうぶつ",
+      "prompt": "ことわざの つづきを えらぼう",
+      "meaning": "おふろに はいって、あっというまに でること。",
+      "hint": "おふろに はいって、あっというまに でてくる こと / くろい とりが みずあびを さっと すませる ようすだよ",
+      "explanation": "おふろに はいって、あっというまに でること。",
+      "choices": [],
+      "answer": "からすのぎょうずい",
+      "sequence": {
+        "parts": [
+          {
+            "answer": "からすの",
+            "choices": [
+              {
+                "value": "からすの",
+                "display": "からすの"
+              },
+              {
+                "value": "あしたの",
+                "display": "あしたの"
+              },
+              {
+                "value": "おでかけの",
+                "display": "おでかけの"
+              },
+              {
+                "value": "ひまわりの",
+                "display": "ひまわりの"
+              }
+            ]
+          },
+          {
+            "answer": "ぎょうずい",
+            "choices": [
+              {
+                "value": "ぎょうずい",
+                "display": "ぎょうずい"
+              },
+              {
+                "value": "おまつりの",
+                "display": "おまつりの"
+              },
+              {
+                "value": "もとくらし",
+                "display": "もとくらし"
+              },
+              {
+                "value": "しょうじき",
+                "display": "しょうじき"
+              }
+            ]
+          }
+        ],
+        "completionValue": "からすのぎょうずい"
+      },
+      "source": {
+        "sourceId": "karasu-gyozui",
+        "edition": "current",
+        "difficultyRaw": 1,
+        "categoryRaw": "doubutsu"
+      },
+      "bookRef": "karasu-gyozui",
+      "bookPath": "proverb_ja_current/book/a2FyYXN1LWd5b3p1aQ.json"
+    },
+    {
+      "id": "makeru-kachi",
+      "kind": "fixed",
+      "grade": null,
+      "difficulty": 1,
+      "category": "ともだち・なかま",
+      "prompt": "ことわざの つづきを えらぼう",
+      "meaning": "むりに あらそわず ゆずるほうが、よい ことに なる。",
+      "hint": "むりに あらそわず ゆずるほうが、よい ことに なる / いちど ゆずって あげると、あとから うまく いくよ",
+      "explanation": "むりに あらそわず ゆずるほうが、よい ことに なる。",
+      "choices": [],
+      "answer": "まけるがかち",
+      "sequence": {
+        "parts": [
+          {
+            "answer": "まけるが",
+            "choices": [
+              {
+                "value": "まけるが",
+                "display": "まけるが"
+              },
+              {
+                "value": "つもれば",
+                "display": "つもれば"
+              },
+              {
+                "value": "かりたい",
+                "display": "かりたい"
+              },
+              {
+                "value": "うえにも",
+                "display": "うえにも"
+              }
+            ]
+          },
+          {
+            "answer": "かち",
+            "choices": [
+              {
+                "value": "かち",
+                "display": "かち"
+              },
+              {
+                "value": "うお",
+                "display": "うお"
+              },
+              {
+                "value": "つえ",
+                "display": "つえ"
+              },
+              {
+                "value": "あめ",
+                "display": "あめ"
+              }
+            ]
+          }
+        ],
+        "completionValue": "まけるがかち"
+      },
+      "source": {
+        "sourceId": "makeru-kachi",
+        "edition": "current",
+        "difficultyRaw": 1,
+        "categoryRaw": "tomodachi"
+      },
+      "bookRef": "makeru-kachi",
+      "bookPath": "proverb_ja_current/book/bWFrZXJ1LWthY2hp.json"
+    },
+    {
+      "id": "mochitsu-motaretsu",
+      "kind": "fixed",
+      "grade": null,
+      "difficulty": 1,
+      "category": "ともだち・なかま",
+      "prompt": "ことわざの つづきを えらぼう",
+      "meaning": "おたがいに たすけあいながら くらしていくこと。",
+      "hint": "おたがいに たすけあいながら なかよく すごす こと / ひとりでは たいへんでも、ささえあえば だいじょうぶ",
+      "explanation": "おたがいに たすけあいながら くらしていくこと。",
+      "choices": [],
+      "answer": "もちつもたれつ",
+      "sequence": {
+        "parts": [
+          {
+            "answer": "もちつ",
+            "choices": [
+              {
+                "value": "もちつ",
+                "display": "もちつ"
+              },
+              {
+                "value": "うちに",
+                "display": "うちに"
+              },
+              {
+                "value": "ものの",
+                "display": "ものの"
+              },
+              {
+                "value": "さきの",
+                "display": "さきの"
+              }
+            ]
+          },
+          {
+            "answer": "もたれつ",
+            "choices": [
+              {
+                "value": "もたれつ",
+                "display": "もたれつ"
+              },
+              {
+                "value": "つもれば",
+                "display": "つもれば"
+              },
+              {
+                "value": "かりたい",
+                "display": "かりたい"
+              },
+              {
+                "value": "ぼたもち",
+                "display": "ぼたもち"
+              }
+            ]
+          }
+        ],
+        "completionValue": "もちつもたれつ"
+      },
+      "source": {
+        "sourceId": "mochitsu-motaretsu",
+        "edition": "current",
+        "difficultyRaw": 1,
+        "categoryRaw": "tomodachi"
+      },
+      "bookRef": "mochitsu-motaretsu",
+      "bookPath": "proverb_ja_current/book/bW9jaGl0c3UtbW90YXJldHN1.json"
+    },
+    {
+      "id": "nemimi-mizu",
+      "kind": "fixed",
+      "grade": null,
+      "difficulty": 1,
+      "category": "くらし",
+      "prompt": "ことわざの つづきを えらぼう",
+      "meaning": "おもわぬ しらせや できごとに びっくりすること。",
+      "hint": "おもわぬ しらせや できごとに どきっと おどろくこと / ぐっすり ねている ときに、つめたい ものが かかる みたい",
+      "explanation": "おもわぬ しらせや できごとに びっくりすること。",
+      "choices": [],
+      "answer": "ねみみにみず",
+      "sequence": {
+        "parts": [
+          {
+            "answer": "ねみみに",
+            "choices": [
+              {
+                "value": "ねみみに",
+                "display": "ねみみに"
+              },
+              {
+                "value": "うえにも",
+                "display": "うえにも"
+              },
+              {
+                "value": "かどには",
+                "display": "かどには"
+              },
+              {
+                "value": "ぼたもち",
+                "display": "ぼたもち"
+              }
+            ]
+          },
+          {
+            "answer": "みず",
+            "choices": [
+              {
+                "value": "みず",
+                "display": "みず"
+              },
+              {
+                "value": "つえ",
+                "display": "つえ"
+              },
+              {
+                "value": "うお",
+                "display": "うお"
+              },
+              {
+                "value": "ちえ",
+                "display": "ちえ"
+              }
+            ]
+          }
+        ],
+        "completionValue": "ねみみにみず"
+      },
+      "source": {
+        "sourceId": "nemimi-mizu",
+        "edition": "current",
+        "difficultyRaw": 1,
+        "categoryRaw": "kurashi"
+      },
+      "bookRef": "nemimi-mizu",
+      "bookPath": "proverb_ja_current/book/bmVtaW1pLW1penU.json"
+    },
+    {
+      "id": "te-ase-nigiru",
+      "kind": "fixed",
+      "grade": null,
+      "difficulty": 2,
+      "category": "くらし",
+      "prompt": "ことわざの つづきを えらぼう",
+      "meaning": "みたり きいたりして、とても どきどきすること。",
+      "hint": "みたり きいたり して、とっても どきどき すること / どきどきして、ての ひらが しっとりするよ",
+      "explanation": "みたり きいたりして、とても どきどきすること。",
+      "choices": [],
+      "answer": "てにあせをにぎる",
+      "sequence": {
+        "parts": [
+          {
+            "answer": "てに",
+            "choices": [
+              {
+                "value": "てに",
+                "display": "てに"
+              },
+              {
+                "value": "きに",
+                "display": "きに"
+              },
+              {
+                "value": "ひに",
+                "display": "ひに"
+              },
+              {
+                "value": "うちに",
+                "display": "うちに"
+              }
+            ]
+          },
+          {
+            "answer": "あせを",
+            "choices": [
+              {
+                "value": "あせを",
+                "display": "あせを"
+              },
+              {
+                "value": "かおを",
+                "display": "かおを"
+              },
+              {
+                "value": "つめを",
+                "display": "つめを"
+              },
+              {
+                "value": "うたを",
+                "display": "うたを"
+              }
+            ]
+          },
+          {
+            "answer": "にぎる",
+            "choices": [
+              {
+                "value": "にぎる",
+                "display": "にぎる"
+              },
+              {
+                "value": "すます",
+                "display": "すます"
+              },
+              {
+                "value": "ひねる",
+                "display": "ひねる"
+              },
+              {
+                "value": "みがく",
+                "display": "みがく"
+              }
+            ]
+          }
+        ],
+        "completionValue": "てにあせをにぎる"
+      },
+      "source": {
+        "sourceId": "te-ase-nigiru",
+        "edition": "current",
+        "difficultyRaw": 2,
+        "categoryRaw": "kurashi"
+      },
+      "bookRef": "te-ase-nigiru",
+      "bookPath": "proverb_ja_current/book/dGUtYXNlLW5pZ2lydQ.json"
+    },
+    {
+      "id": "me-maruku-suru",
+      "kind": "fixed",
+      "grade": null,
+      "difficulty": 2,
+      "category": "くらし",
+      "prompt": "ことわざの つづきを えらぼう",
+      "meaning": "とても びっくりして、おおきく めを あける。",
+      "hint": "とっても おどろいて、びっくりした かおに なること / びっくりして、おめめが おおきく まんまるに ひらくよ",
+      "explanation": "とても びっくりして、おおきく めを あける。",
+      "choices": [],
+      "answer": "めをまるくする",
+      "sequence": {
+        "parts": [
+          {
+            "answer": "めを",
+            "choices": [
+              {
+                "value": "めを",
+                "display": "めを"
+              },
+              {
+                "value": "きに",
+                "display": "きに"
+              },
+              {
+                "value": "ひに",
+                "display": "ひに"
+              },
+              {
+                "value": "うたを",
+                "display": "うたを"
+              }
+            ]
+          },
+          {
+            "answer": "まるく",
+            "choices": [
+              {
+                "value": "まるく",
+                "display": "まるく"
+              },
+              {
+                "value": "あまく",
+                "display": "あまく"
+              },
+              {
+                "value": "かたく",
+                "display": "かたく"
+              },
+              {
+                "value": "おそく",
+                "display": "おそく"
+              }
+            ]
+          },
+          {
+            "answer": "する",
+            "choices": [
+              {
+                "value": "する",
+                "display": "する"
+              },
+              {
+                "value": "なる",
+                "display": "なる"
+              },
+              {
+                "value": "あう",
+                "display": "あう"
+              },
+              {
+                "value": "ふく",
+                "display": "ふく"
+              }
+            ]
+          }
+        ],
+        "completionValue": "めをまるくする"
+      },
+      "source": {
+        "sourceId": "me-maruku-suru",
+        "edition": "current",
+        "difficultyRaw": 2,
+        "categoryRaw": "kurashi"
+      },
+      "bookRef": "me-maruku-suru",
+      "bookPath": "proverb_ja_current/book/bWUtbWFydWt1LXN1cnU.json"
+    },
+    {
+      "id": "nodo-te-deru",
+      "kind": "fixed",
+      "grade": null,
+      "difficulty": 2,
+      "category": "くらし",
+      "prompt": "ことわざの つづきを えらぼう",
+      "meaning": "どうしても ほしくて たまらない きもち。",
+      "hint": "どうしても ほしくて、たまらない きもちの たとえ / ほしい ものに、いますぐ てを のばしたく なるよ",
+      "explanation": "どうしても ほしくて たまらない きもち。",
+      "choices": [],
+      "answer": "のどからてがでる",
+      "sequence": {
+        "parts": [
+          {
+            "answer": "のどから",
+            "choices": [
+              {
+                "value": "のどから",
+                "display": "のどから"
+              },
+              {
+                "value": "ぼたもち",
+                "display": "ぼたもち"
+              },
+              {
+                "value": "うえにも",
+                "display": "うえにも"
+              },
+              {
+                "value": "かどには",
+                "display": "かどには"
+              }
+            ]
+          },
+          {
+            "answer": "てが",
+            "choices": [
+              {
+                "value": "てが",
+                "display": "てが"
+              },
+              {
+                "value": "めが",
+                "display": "めが"
+              },
+              {
+                "value": "きが",
+                "display": "きが"
+              },
+              {
+                "value": "はが",
+                "display": "はが"
+              }
+            ]
+          },
+          {
+            "answer": "でる",
+            "choices": [
+              {
+                "value": "でる",
+                "display": "でる"
+              },
+              {
+                "value": "なる",
+                "display": "なる"
+              },
+              {
+                "value": "あう",
+                "display": "あう"
+              },
+              {
+                "value": "ふく",
+                "display": "ふく"
+              }
+            ]
+          }
+        ],
+        "completionValue": "のどからてがでる"
+      },
+      "source": {
+        "sourceId": "nodo-te-deru",
+        "edition": "current",
+        "difficultyRaw": 2,
+        "categoryRaw": "kurashi"
+      },
+      "bookRef": "nodo-te-deru",
+      "bookPath": "proverb_ja_current/book/bm9kby10ZS1kZXJ1.json"
+    },
+    {
+      "id": "me-uroko-ochiru",
+      "kind": "fixed",
+      "grade": null,
+      "difficulty": 2,
+      "category": "くらし",
+      "prompt": "ことわざの つづきを えらぼう",
+      "meaning": "なるほどと、きゅうに わかって はっと すること。",
+      "hint": "なるほどと、きゅうに わかって はっと すること / おさかなの からだに ある ものが、ひとみから とれるよ",
+      "explanation": "なるほどと、きゅうに わかって はっと すること。",
+      "choices": [],
+      "answer": "めからうろこがおちる",
+      "sequence": {
+        "parts": [
+          {
+            "answer": "めから",
+            "choices": [
+              {
+                "value": "めから",
+                "display": "めから"
+              },
+              {
+                "value": "きから",
+                "display": "きから"
+              },
+              {
+                "value": "ぼうに",
+                "display": "ぼうに"
+              },
+              {
+                "value": "うちに",
+                "display": "うちに"
+              }
+            ]
+          },
+          {
+            "answer": "うろこが",
+            "choices": [
+              {
+                "value": "うろこが",
+                "display": "うろこが"
+              },
+              {
+                "value": "ぼたもち",
+                "display": "ぼたもち"
+              },
+              {
+                "value": "かりたい",
+                "display": "かりたい"
+              },
+              {
+                "value": "つもれば",
+                "display": "つもれば"
+              }
+            ]
+          },
+          {
+            "answer": "おちる",
+            "choices": [
+              {
+                "value": "おちる",
+                "display": "おちる"
+              },
+              {
+                "value": "あたる",
+                "display": "あたる"
+              },
+              {
+                "value": "まわる",
+                "display": "まわる"
+              },
+              {
+                "value": "かわる",
+                "display": "かわる"
+              }
+            ]
+          }
+        ],
+        "completionValue": "めからうろこがおちる"
+      },
+      "source": {
+        "sourceId": "me-uroko-ochiru",
+        "edition": "current",
+        "difficultyRaw": 2,
+        "categoryRaw": "kurashi"
+      },
+      "bookRef": "me-uroko-ochiru",
+      "bookPath": "proverb_ja_current/book/bWUtdXJva28tb2NoaXJ1.json"
+    },
+    {
+      "id": "hanashi-hana-saku",
+      "kind": "fixed",
+      "grade": null,
+      "difficulty": 2,
+      "category": "ともだち・なかま",
+      "prompt": "ことわざの つづきを えらぼう",
+      "meaning": "おしゃべりが とっても たのしく もりあがること。",
+      "hint": "おしゃべりが とっても たのしく もりあがる こと / おしゃべりの とちゅうに、きれいな しょくぶつが ひらくよ",
+      "explanation": "おしゃべりが とっても たのしく もりあがること。",
+      "choices": [],
+      "answer": "はなしにはながさく",
+      "sequence": {
+        "parts": [
+          {
+            "answer": "はなしに",
+            "choices": [
+              {
+                "value": "はなしに",
+                "display": "はなしに"
+              },
+              {
+                "value": "うえにも",
+                "display": "うえにも"
+              },
+              {
+                "value": "かどには",
+                "display": "かどには"
+              },
+              {
+                "value": "あしたの",
+                "display": "あしたの"
+              }
+            ]
+          },
+          {
+            "answer": "はなが",
+            "choices": [
+              {
+                "value": "はなが",
+                "display": "はなが"
+              },
+              {
+                "value": "すいか",
+                "display": "すいか"
+              },
+              {
+                "value": "かぜが",
+                "display": "かぜが"
+              },
+              {
+                "value": "てが",
+                "display": "てが"
+              }
+            ]
+          },
+          {
+            "answer": "さく",
+            "choices": [
+              {
+                "value": "さく",
+                "display": "さく"
+              },
+              {
+                "value": "なる",
+                "display": "なる"
+              },
+              {
+                "value": "ふく",
+                "display": "ふく"
+              },
+              {
+                "value": "つる",
+                "display": "つる"
+              }
+            ]
+          }
+        ],
+        "completionValue": "はなしにはながさく"
+      },
+      "source": {
+        "sourceId": "hanashi-hana-saku",
+        "edition": "current",
+        "difficultyRaw": 2,
+        "categoryRaw": "tomodachi"
+      },
+      "bookRef": "hanashi-hana-saku",
+      "bookPath": "proverb_ja_current/book/aGFuYXNoaS1oYW5hLXNha3U.json"
+    },
+    {
+      "id": "makanu-tane-haenu",
+      "kind": "fixed",
+      "grade": null,
+      "difficulty": 2,
+      "category": "てんき・しぜん",
+      "prompt": "ことわざの つづきを えらぼう",
+      "meaning": "じぶんで がんばらないと、よい ことは おきないよ。",
+      "hint": "じぶんで がんばらないと、よい ことは おきないよ / つちに うえなければ、かわいい めは のびて こないよ",
+      "explanation": "じぶんで がんばらないと、よい ことは おきないよ。",
+      "choices": [],
+      "answer": "まかぬたねははえぬ",
+      "sequence": {
+        "parts": [
+          {
+            "answer": "まかぬ",
+            "choices": [
+              {
+                "value": "まかぬ",
+                "display": "まかぬ"
+              },
+              {
+                "value": "ものの",
+                "display": "ものの"
+              },
+              {
+                "value": "さきの",
+                "display": "さきの"
+              },
+              {
+                "value": "うちに",
+                "display": "うちに"
+              }
+            ]
+          },
+          {
+            "answer": "たねは",
+            "choices": [
+              {
+                "value": "たねは",
+                "display": "たねは"
+              },
+              {
+                "value": "かめは",
+                "display": "かめは"
+              },
+              {
+                "value": "たかは",
+                "display": "たかは"
+              },
+              {
+                "value": "かぜが",
+                "display": "かぜが"
+              }
+            ]
+          },
+          {
+            "answer": "はえぬ",
+            "choices": [
+              {
+                "value": "はえぬ",
+                "display": "はえぬ"
+              },
+              {
+                "value": "おちる",
+                "display": "おちる"
+              },
+              {
+                "value": "わたる",
+                "display": "わたる"
+              },
+              {
+                "value": "かわる",
+                "display": "かわる"
+              }
+            ]
+          }
+        ],
+        "completionValue": "まかぬたねははえぬ"
+      },
+      "source": {
+        "sourceId": "makanu-tane-haenu",
+        "edition": "current",
+        "difficultyRaw": 2,
+        "categoryRaw": "shizen"
+      },
+      "bookRef": "makanu-tane-haenu",
+      "bookPath": "proverb_ja_current/book/bWFrYW51LXRhbmUtaGFlbnU.json"
+    },
+    {
+      "id": "rui-tomo-yobu",
+      "kind": "fixed",
+      "grade": null,
+      "difficulty": 2,
+      "category": "ともだち・なかま",
+      "prompt": "ことわざの つづきを えらぼう",
+      "meaning": "にた ものどうしが、しぜんと あつまること。",
+      "hint": "にた ものどうしが、しぜんと あつまって くること / すきな ことが おなじ なかまが あつまるよ",
+      "explanation": "にた ものどうしが、しぜんと あつまること。",
+      "choices": [],
+      "answer": "るいはともをよぶ",
+      "sequence": {
+        "parts": [
+          {
+            "answer": "るいは",
+            "choices": [
+              {
+                "value": "るいは",
+                "display": "るいは"
+              },
+              {
+                "value": "かめは",
+                "display": "かめは"
+              },
+              {
+                "value": "たかは",
+                "display": "たかは"
+              },
+              {
+                "value": "うちに",
+                "display": "うちに"
+              }
+            ]
+          },
+          {
+            "answer": "ともを",
+            "choices": [
+              {
+                "value": "ともを",
+                "display": "ともを"
+              },
+              {
+                "value": "かおを",
+                "display": "かおを"
+              },
+              {
+                "value": "つめを",
+                "display": "つめを"
+              },
+              {
+                "value": "ふでを",
+                "display": "ふでを"
+              }
+            ]
+          },
+          {
+            "answer": "よぶ",
+            "choices": [
+              {
+                "value": "よぶ",
+                "display": "よぶ"
+              },
+              {
+                "value": "つる",
+                "display": "つる"
+              },
+              {
+                "value": "ふく",
+                "display": "ふく"
+              },
+              {
+                "value": "さく",
+                "display": "さく"
+              }
+            ]
+          }
+        ],
+        "completionValue": "るいはともをよぶ"
+      },
+      "source": {
+        "sourceId": "rui-tomo-yobu",
+        "edition": "current",
+        "difficultyRaw": 2,
+        "categoryRaw": "tomodachi"
+      },
+      "bookRef": "rui-tomo-yobu",
+      "bookPath": "proverb_ja_current/book/cnVpLXRvbW8teW9idQ.json"
+    },
+    {
+      "id": "nen-nen-ireyo",
+      "kind": "fixed",
+      "grade": null,
+      "difficulty": 2,
+      "category": "くらし",
+      "prompt": "ことわざの つづきを えらぼう",
+      "meaning": "まちがいの ないように、なんども たしかめよう。",
+      "hint": "まちがいの ないように、なんども たしかめて みよう / いちど だけじゃ なく、もう いちど かさねて みよう",
+      "explanation": "まちがいの ないように、なんども たしかめよう。",
+      "choices": [],
+      "answer": "ねんにはねんをいれよ",
+      "sequence": {
+        "parts": [
+          {
+            "answer": "ねんには",
+            "choices": [
+              {
+                "value": "ねんには",
+                "display": "ねんには"
+              },
+              {
+                "value": "かどには",
+                "display": "かどには"
+              },
+              {
+                "value": "うえにも",
+                "display": "うえにも"
+              },
+              {
+                "value": "あしたの",
+                "display": "あしたの"
+              }
+            ]
+          },
+          {
+            "answer": "ねんを",
+            "choices": [
+              {
+                "value": "ねんを",
+                "display": "ねんを"
+              },
+              {
+                "value": "たいを",
+                "display": "たいを"
+              },
+              {
+                "value": "ともを",
+                "display": "ともを"
+              },
+              {
+                "value": "あせを",
+                "display": "あせを"
+              }
+            ]
+          },
+          {
+            "answer": "いれよ",
+            "choices": [
+              {
+                "value": "いれよ",
+                "display": "いれよ"
+              },
+              {
+                "value": "おちる",
+                "display": "おちる"
+              },
+              {
+                "value": "わたる",
+                "display": "わたる"
+              },
+              {
+                "value": "なれろ",
+                "display": "なれろ"
+              }
+            ]
+          }
+        ],
+        "completionValue": "ねんにはねんをいれよ"
+      },
+      "source": {
+        "sourceId": "nen-nen-ireyo",
+        "edition": "current",
+        "difficultyRaw": 2,
+        "categoryRaw": "kurashi"
+      },
+      "bookRef": "nen-nen-ireyo",
+      "bookPath": "proverb_ja_current/book/bmVuLW5lbi1pcmV5bw.json"
+    },
+    {
+      "id": "ashi-bo-naru",
+      "kind": "fixed",
+      "grade": null,
+      "difficulty": 2,
+      "category": "くらし",
+      "prompt": "ことわざの つづきを えらぼう",
+      "meaning": "ながく たったり あるいたりして、あしが とても つかれる。",
+      "hint": "ながく あるいたり たったりして、とっても つかれること / くつを はく ところが、まっすぐ かたい ものに かんじる",
+      "explanation": "ながく たったり あるいたりして、あしが とても つかれる。",
+      "choices": [],
+      "answer": "あしがぼうになる",
+      "sequence": {
+        "parts": [
+          {
+            "answer": "あしが",
+            "choices": [
+              {
+                "value": "あしが",
+                "display": "あしが"
+              },
+              {
+                "value": "はなが",
+                "display": "はなが"
+              },
+              {
+                "value": "みみが",
+                "display": "みみが"
+              },
+              {
+                "value": "ほしが",
+                "display": "ほしが"
+              }
+            ]
+          },
+          {
+            "answer": "ぼうに",
+            "choices": [
+              {
+                "value": "ぼうに",
+                "display": "ぼうに"
+              },
+              {
+                "value": "さきの",
+                "display": "さきの"
+              },
+              {
+                "value": "みちも",
+                "display": "みちも"
+              },
+              {
+                "value": "きから",
+                "display": "きから"
+              }
+            ]
+          },
+          {
+            "answer": "なる",
+            "choices": [
+              {
+                "value": "なる",
+                "display": "なる"
+              },
+              {
+                "value": "あう",
+                "display": "あう"
+              },
+              {
+                "value": "ふく",
+                "display": "ふく"
+              },
+              {
+                "value": "さく",
+                "display": "さく"
+              }
+            ]
+          }
+        ],
+        "completionValue": "あしがぼうになる"
+      },
+      "source": {
+        "sourceId": "ashi-bo-naru",
+        "edition": "current",
+        "difficultyRaw": 2,
+        "categoryRaw": "kurashi"
+      },
+      "bookRef": "ashi-bo-naru",
+      "bookPath": "proverb_ja_current/book/YXNoaS1iby1uYXJ1.json"
+    }
+  ]
+}

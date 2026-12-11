@@ -1,0 +1,3000 @@
+{
+  "schemaVersion": 1,
+  "pack": {
+    "id": "study.content.keigo",
+    "version": 1,
+    "title": "敬語",
+    "mode": "single",
+    "gradeBand": [
+      "中2",
+      "中3",
+      "高1"
+    ],
+    "settings": {
+      "choiceCount": 3,
+      "shuffleEachPresentation": true
+    },
+    "source": {
+      "path": "content/keigo.json",
+      "adoptionStatus": "DONE"
+    }
+  },
+  "items": [
+    {
+      "id": "keigo-001",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "尊敬語",
+      "prompt": "「先生が【来る】」を尊敬語にすると？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「いらっしゃる」は相手の動作を高める「来る」の尊敬語です。「参る」は謙譲語、「来ます」は丁寧語にあたります。",
+      "choices": [
+        {
+          "value": "いらっしゃる",
+          "display": "いらっしゃる"
+        },
+        {
+          "value": "参る",
+          "display": "参る"
+        },
+        {
+          "value": "来ます",
+          "display": "来ます"
+        }
+      ],
+      "answer": "いらっしゃる",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学国語教科書・文化庁『敬語の指針』",
+        "sourceFile": "keigo.json"
+      }
+    },
+    {
+      "id": "keigo-002",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "尊敬語",
+      "prompt": "「先生が【言う】」を尊敬語にすると？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「おっしゃる」は「言う」の尊敬語です。「申す」は自分の動作に使う謙譲語、「言います」は丁寧語です。",
+      "choices": [
+        {
+          "value": "申す",
+          "display": "申す"
+        },
+        {
+          "value": "おっしゃる",
+          "display": "おっしゃる"
+        },
+        {
+          "value": "言います",
+          "display": "言います"
+        }
+      ],
+      "answer": "おっしゃる",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学国語教科書・文化庁『敬語の指針』",
+        "sourceFile": "keigo.json"
+      }
+    },
+    {
+      "id": "keigo-003",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "尊敬語",
+      "prompt": "「先生が【見る】」を尊敬語にすると？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「ご覧になる」は相手の動作を高める「見る」の尊敬語です。「拝見する」は謙譲語、「見ます」は丁寧語です。",
+      "choices": [
+        {
+          "value": "拝見する",
+          "display": "拝見する"
+        },
+        {
+          "value": "見ます",
+          "display": "見ます"
+        },
+        {
+          "value": "ご覧になる",
+          "display": "ご覧になる"
+        }
+      ],
+      "answer": "ご覧になる",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学国語教科書・文化庁『敬語の指針』",
+        "sourceFile": "keigo.json"
+      }
+    },
+    {
+      "id": "keigo-004",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "尊敬語",
+      "prompt": "「先生が【食べる】」を尊敬語にすると？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「召し上がる」は「食べる・飲む」の尊敬語です。「いただく」は謙譲語、「食べます」は丁寧語として使います。",
+      "choices": [
+        {
+          "value": "召し上がる",
+          "display": "召し上がる"
+        },
+        {
+          "value": "いただく",
+          "display": "いただく"
+        },
+        {
+          "value": "食べます",
+          "display": "食べます"
+        }
+      ],
+      "answer": "召し上がる",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学国語教科書・文化庁『敬語の指針』",
+        "sourceFile": "keigo.json"
+      }
+    },
+    {
+      "id": "keigo-005",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "尊敬語",
+      "prompt": "「先生が【する】」を尊敬語にすると？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「なさる」は相手の動作を高める「する」の尊敬語です。「いたす」は謙譲語、「します」は丁寧語にあたります。",
+      "choices": [
+        {
+          "value": "いたす",
+          "display": "いたす"
+        },
+        {
+          "value": "なさる",
+          "display": "なさる"
+        },
+        {
+          "value": "します",
+          "display": "します"
+        }
+      ],
+      "answer": "なさる",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学国語教科書・文化庁『敬語の指針』",
+        "sourceFile": "keigo.json"
+      }
+    },
+    {
+      "id": "keigo-006",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "尊敬語",
+      "prompt": "「召し上がる」は何という敬語？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「召し上がる」は食べる・飲むという動作の主を高めて敬意を表す尊敬語です。謙譲語は「いただく」、丁寧語は「食べます」にあたります。",
+      "choices": [
+        {
+          "value": "謙譲語",
+          "display": "謙譲語"
+        },
+        {
+          "value": "丁寧語",
+          "display": "丁寧語"
+        },
+        {
+          "value": "尊敬語",
+          "display": "尊敬語"
+        }
+      ],
+      "answer": "尊敬語",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学国語教科書・一般的な国語辞典",
+        "sourceFile": "keigo.json"
+      }
+    },
+    {
+      "id": "keigo-007",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "尊敬語",
+      "prompt": "「ご覧になる」は何という敬語？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「ご覧になる」は見る側の相手を高める尊敬語です。謙譲語は「拝見する」、丁寧語は「見ます」です。",
+      "choices": [
+        {
+          "value": "尊敬語",
+          "display": "尊敬語"
+        },
+        {
+          "value": "謙譲語",
+          "display": "謙譲語"
+        },
+        {
+          "value": "丁寧語",
+          "display": "丁寧語"
+        }
+      ],
+      "answer": "尊敬語",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学国語教科書・一般的な国語辞典",
+        "sourceFile": "keigo.json"
+      }
+    },
+    {
+      "id": "keigo-008",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "尊敬語",
+      "prompt": "「先生が【読む】」を「お〜になる」の形の尊敬語にすると？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「読む」は「お〜になる」の形で「お読みになる」と尊敬語で表せます。「お読みする」は和語の「お〜する」で表す謙譲語、「拝読する」は漢語の謙譲語です。",
+      "choices": [
+        {
+          "value": "拝読する",
+          "display": "拝読する"
+        },
+        {
+          "value": "お読みになる",
+          "display": "お読みになる"
+        },
+        {
+          "value": "お読みする",
+          "display": "お読みする"
+        }
+      ],
+      "answer": "お読みになる",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学国語教科書・文化庁『敬語の指針』",
+        "sourceFile": "keigo.json"
+      }
+    },
+    {
+      "id": "keigo-009",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "尊敬語",
+      "prompt": "「先生が【知っている】」を尊敬語にすると？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「ご存じだ」は「知っている」の尊敬語です。「存じる」は謙譲語、「知っています」は丁寧語にあたります。",
+      "choices": [
+        {
+          "value": "存じる",
+          "display": "存じる"
+        },
+        {
+          "value": "知っています",
+          "display": "知っています"
+        },
+        {
+          "value": "ご存じだ",
+          "display": "ご存じだ"
+        }
+      ],
+      "answer": "ご存じだ",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学国語教科書・文化庁『敬語の指針』",
+        "sourceFile": "keigo.json"
+      }
+    },
+    {
+      "id": "keigo-010",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "尊敬語",
+      "prompt": "「先生が【くれる】」を尊敬語にすると？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「くださる」は相手が与えてくれることを高める尊敬語です。「いただく」はもらう側の謙譲語、「差し上げる」は与える側の謙譲語です。",
+      "choices": [
+        {
+          "value": "くださる",
+          "display": "くださる"
+        },
+        {
+          "value": "いただく",
+          "display": "いただく"
+        },
+        {
+          "value": "差し上げる",
+          "display": "差し上げる"
+        }
+      ],
+      "answer": "くださる",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学国語教科書・文化庁『敬語の指針』",
+        "sourceFile": "keigo.json"
+      }
+    },
+    {
+      "id": "keigo-011",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "尊敬語",
+      "prompt": "「先生が【寝る】」を尊敬語にすると？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「お休みになる」は「寝る」や「休む」を表す尊敬語です。「お休みする」は「休む」の謙譲語、「寝ます」は丁寧語です。",
+      "choices": [
+        {
+          "value": "お休みする",
+          "display": "お休みする"
+        },
+        {
+          "value": "お休みになる",
+          "display": "お休みになる"
+        },
+        {
+          "value": "寝ます",
+          "display": "寝ます"
+        }
+      ],
+      "answer": "お休みになる",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学国語教科書・一般的な国語辞典",
+        "sourceFile": "keigo.json"
+      }
+    },
+    {
+      "id": "keigo-012",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "尊敬語",
+      "prompt": "「先生が着物を【着る】」を尊敬語にすると？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「お召しになる」は衣類などを身につける動作の尊敬語です。「お着せする」は着せる側の謙譲語、「着ます」は丁寧語にあたります。",
+      "choices": [
+        {
+          "value": "お着せする",
+          "display": "お着せする"
+        },
+        {
+          "value": "着ます",
+          "display": "着ます"
+        },
+        {
+          "value": "お召しになる",
+          "display": "お召しになる"
+        }
+      ],
+      "answer": "お召しになる",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学国語教科書・一般的な国語辞典",
+        "sourceFile": "keigo.json"
+      }
+    },
+    {
+      "id": "keigo-013",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "尊敬語",
+      "prompt": "尊敬語「おっしゃる」の元の動詞は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「おっしゃる」は「言う」の尊敬語です。「聞く」の尊敬語は「お聞きになる」、「行く」の尊敬語には「いらっしゃる」などがあります。",
+      "choices": [
+        {
+          "value": "言う",
+          "display": "言う"
+        },
+        {
+          "value": "聞く",
+          "display": "聞く"
+        },
+        {
+          "value": "行く",
+          "display": "行く"
+        }
+      ],
+      "answer": "言う",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学国語教科書・一般的な国語辞典",
+        "sourceFile": "keigo.json"
+      }
+    },
+    {
+      "id": "keigo-014",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "尊敬語",
+      "prompt": "「なさる」は何という敬語？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「なさる」は「する」という相手の動作を高める尊敬語です。謙譲語は「いたす」、丁寧語は「します」にあたります。",
+      "choices": [
+        {
+          "value": "謙譲語",
+          "display": "謙譲語"
+        },
+        {
+          "value": "尊敬語",
+          "display": "尊敬語"
+        },
+        {
+          "value": "丁寧語",
+          "display": "丁寧語"
+        }
+      ],
+      "answer": "尊敬語",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学国語教科書・一般的な国語辞典",
+        "sourceFile": "keigo.json"
+      }
+    },
+    {
+      "id": "keigo-015",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "尊敬語",
+      "prompt": "「椅子にお掛けください」の「お掛け（になる）」はどんな動作の尊敬語？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「お掛けになる」は椅子などに「座る・腰かける」動作を高める尊敬語です。「立つ」や「歩く」の動作を表す表現ではありません。",
+      "choices": [
+        {
+          "value": "立つ",
+          "display": "立つ"
+        },
+        {
+          "value": "歩く",
+          "display": "歩く"
+        },
+        {
+          "value": "座る",
+          "display": "座る"
+        }
+      ],
+      "answer": "座る",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学国語教科書・一般的な国語辞典",
+        "sourceFile": "keigo.json"
+      }
+    },
+    {
+      "id": "keigo-016",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "尊敬語",
+      "prompt": "「先生が名前を【書く】」を「お〜になる」の形の尊敬語にすると？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「お書きになる」は相手の書く動作を高める尊敬語です。「お書きする」は自分の動作に使う謙譲語、「書きます」は丁寧語です。",
+      "choices": [
+        {
+          "value": "お書きになる",
+          "display": "お書きになる"
+        },
+        {
+          "value": "お書きする",
+          "display": "お書きする"
+        },
+        {
+          "value": "書きます",
+          "display": "書きます"
+        }
+      ],
+      "answer": "お書きになる",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学国語教科書・文化庁『敬語の指針』",
+        "sourceFile": "keigo.json"
+      }
+    },
+    {
+      "id": "keigo-017",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "尊敬語",
+      "prompt": "「先生がこちらの会場へ来る」ことを敬って言う表現は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「お越しになる」は、目上の人がこちらへ来ることを敬って表す尊敬語です。「参る」は自分の「行く・来る」をへりくだる謙譲語、「伺う」は目上の人の所へ行く・尋ねる自分の動作をへりくだる語です。",
+      "choices": [
+        {
+          "value": "参る",
+          "display": "参る"
+        },
+        {
+          "value": "お越しになる",
+          "display": "お越しになる"
+        },
+        {
+          "value": "伺う",
+          "display": "伺う"
+        }
+      ],
+      "answer": "お越しになる",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校国語教科書・文化庁『敬語の指針』",
+        "sourceFile": "keigo.json"
+      }
+    },
+    {
+      "id": "keigo-018",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "尊敬語",
+      "prompt": "「先生が【聞く】」を「お〜になる」の形の尊敬語にすると？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「お聞きになる」は相手の聞く動作を高める尊敬語です。「拝聴する」は謹んで聞く謙譲語、「伺う」は聞く・訪ねる意味の謙譲語です。",
+      "choices": [
+        {
+          "value": "拝聴する",
+          "display": "拝聴する"
+        },
+        {
+          "value": "伺う",
+          "display": "伺う"
+        },
+        {
+          "value": "お聞きになる",
+          "display": "お聞きになる"
+        }
+      ],
+      "answer": "お聞きになる",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校国語教科書・文化庁『敬語の指針』",
+        "sourceFile": "keigo.json"
+      }
+    },
+    {
+      "id": "keigo-019",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "尊敬語",
+      "prompt": "次のうち「言う」の尊敬語はどれ？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「仰せになる」は目上の人が言うことを表す改まった尊敬語です。「申し上げる」は相手に向けて言う謙譲語、「申す」は自分の言う動作の謙譲語です。",
+      "choices": [
+        {
+          "value": "仰せになる",
+          "display": "仰せになる"
+        },
+        {
+          "value": "申し上げる",
+          "display": "申し上げる"
+        },
+        {
+          "value": "申す",
+          "display": "申す"
+        }
+      ],
+      "answer": "仰せになる",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校国語教科書・一般的な国語辞典",
+        "sourceFile": "keigo.json"
+      }
+    },
+    {
+      "id": "keigo-020",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "尊敬語",
+      "prompt": "「死ぬ・亡くなる」の尊敬語として使われる表現は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「お亡くなりになる」は相手や第三者の死を敬って表す尊敬語です。「他界する」は死を直接言わない婉曲表現、「死去する」は通常の漢語表現です。",
+      "choices": [
+        {
+          "value": "他界する",
+          "display": "他界する"
+        },
+        {
+          "value": "お亡くなりになる",
+          "display": "お亡くなりになる"
+        },
+        {
+          "value": "死去する",
+          "display": "死去する"
+        }
+      ],
+      "answer": "お亡くなりになる",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "一般的な国語辞典・文化庁『敬語の指針』",
+        "sourceFile": "keigo.json"
+      }
+    },
+    {
+      "id": "keigo-021",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "尊敬語",
+      "prompt": "「年をとる」の尊敬語として使われる表現は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「お年を召す」は相手が年齢を重ねることを敬って表す尊敬語です。「老います」は丁寧語、「年をいただく」という表現は一般的ではありません。",
+      "choices": [
+        {
+          "value": "年をいただく",
+          "display": "年をいただく"
+        },
+        {
+          "value": "老います",
+          "display": "老います"
+        },
+        {
+          "value": "お年を召す",
+          "display": "お年を召す"
+        }
+      ],
+      "answer": "お年を召す",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "一般的な国語辞典",
+        "sourceFile": "keigo.json"
+      }
+    },
+    {
+      "id": "keigo-022",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "尊敬語",
+      "prompt": "「ご高覧（こうらん）」は誰の「見る」動作を高める言葉？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「ご高覧」は相手や目上の人が見ることを敬う尊敬の名詞です。自分の見る動作や、社外に対して自分の家族の動作を高める場面では使いません。",
+      "choices": [
+        {
+          "value": "相手や目上の人",
+          "display": "相手や目上の人"
+        },
+        {
+          "value": "自分自身",
+          "display": "自分自身"
+        },
+        {
+          "value": "自分の家族",
+          "display": "自分の家族"
+        }
+      ],
+      "answer": "相手や目上の人",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校国語教科書・一般的な国語辞典",
+        "sourceFile": "keigo.json"
+      }
+    },
+    {
+      "id": "keigo-023",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "尊敬語",
+      "prompt": "「ご来臨（らいりん）」は何の動作を表す尊敬語？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「ご来臨」は来賓や目上の人が会場などへ来ることを敬う表現です。手紙を読むことは「ご一読」、お礼の気持ちには「感謝」などの語を用います。",
+      "choices": [
+        {
+          "value": "手紙を読むこと",
+          "display": "手紙を読むこと"
+        },
+        {
+          "value": "会場などへ来ること",
+          "display": "会場などへ来ること"
+        },
+        {
+          "value": "お礼を言うこと",
+          "display": "お礼を言うこと"
+        }
+      ],
+      "answer": "会場などへ来ること",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "一般的な国語辞典",
+        "sourceFile": "keigo.json"
+      }
+    },
+    {
+      "id": "keigo-024",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "尊敬語",
+      "prompt": "「お召し物（めしもの）」は何を表す尊敬語？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「お召し物」は「着る」の尊敬語「召す」に由来し、相手や目上の人の衣服を指す尊敬語です。自分の食事や持ち物を指す語ではありません。",
+      "choices": [
+        {
+          "value": "自分の食事",
+          "display": "自分の食事"
+        },
+        {
+          "value": "自分の持ち物",
+          "display": "自分の持ち物"
+        },
+        {
+          "value": "相手や目上の人の衣服",
+          "display": "相手や目上の人の衣服"
+        }
+      ],
+      "answer": "相手や目上の人の衣服",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "一般的な国語辞典",
+        "sourceFile": "keigo.json"
+      }
+    },
+    {
+      "id": "keigo-025",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "謙譲語",
+      "prompt": "「私が先生の家へ【行く】」を謙譲語にすると？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「伺う」は目上の人の家などへ行くことをへりくだって表す謙譲語です。「いらっしゃる」は尊敬語、「行きます」は丁寧語です。",
+      "choices": [
+        {
+          "value": "伺う",
+          "display": "伺う"
+        },
+        {
+          "value": "いらっしゃる",
+          "display": "いらっしゃる"
+        },
+        {
+          "value": "行きます",
+          "display": "行きます"
+        }
+      ],
+      "answer": "伺う",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学国語教科書・文化庁『敬語の指針』",
+        "sourceFile": "keigo.json"
+      }
+    },
+    {
+      "id": "keigo-026",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "謙譲語",
+      "prompt": "「私が先生に【言う】」を謙譲語にすると？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「申し上げる」は相手に向けて「言う」ことをへりくだって表す謙譲語です。「おっしゃる」は尊敬語、「言います」は丁寧語です。",
+      "choices": [
+        {
+          "value": "おっしゃる",
+          "display": "おっしゃる"
+        },
+        {
+          "value": "申し上げる",
+          "display": "申し上げる"
+        },
+        {
+          "value": "言います",
+          "display": "言います"
+        }
+      ],
+      "answer": "申し上げる",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学国語教科書・文化庁『敬語の指針』",
+        "sourceFile": "keigo.json"
+      }
+    },
+    {
+      "id": "keigo-027",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "謙譲語",
+      "prompt": "「私が先生の絵を【見る】」を謙譲語にすると？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「拝見する」は相手のものなどを「見る」ことをへりくだって表す謙譲語です。「ご覧になる」は尊敬語、「見ます」は丁寧語です。",
+      "choices": [
+        {
+          "value": "ご覧になる",
+          "display": "ご覧になる"
+        },
+        {
+          "value": "見ます",
+          "display": "見ます"
+        },
+        {
+          "value": "拝見する",
+          "display": "拝見する"
+        }
+      ],
+      "answer": "拝見する",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学国語教科書・文化庁『敬語の指針』",
+        "sourceFile": "keigo.json"
+      }
+    },
+    {
+      "id": "keigo-028",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "謙譲語",
+      "prompt": "「私が先生から本を【もらう】」を謙譲語にすると？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「いただく」は相手から「もらう」ことをへりくだって表す謙譲語です。「くださる」は相手が「くれる」尊敬語、「もらいます」は丁寧語です。",
+      "choices": [
+        {
+          "value": "いただく",
+          "display": "いただく"
+        },
+        {
+          "value": "くださる",
+          "display": "くださる"
+        },
+        {
+          "value": "もらいます",
+          "display": "もらいます"
+        }
+      ],
+      "answer": "いただく",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学国語教科書・文化庁『敬語の指針』",
+        "sourceFile": "keigo.json"
+      }
+    },
+    {
+      "id": "keigo-029",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "謙譲語",
+      "prompt": "「私がお世話を【する】」を謙譲語にすると？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「いたす」は「する」の謙譲語です。「なさる」は相手の動作を高める尊敬語、「します」は聞き手に配慮する丁寧語です。",
+      "choices": [
+        {
+          "value": "なさる",
+          "display": "なさる"
+        },
+        {
+          "value": "いたす",
+          "display": "いたす"
+        },
+        {
+          "value": "します",
+          "display": "します"
+        }
+      ],
+      "answer": "いたす",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学国語教科書・文化庁『敬語の指針』",
+        "sourceFile": "keigo.json"
+      }
+    },
+    {
+      "id": "keigo-030",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "謙譲語",
+      "prompt": "「参る」は何という敬語？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「参る」は「行く・来る」をへりくだって表す謙譲語です。尊敬語は「いらっしゃる」、丁寧語は「行きます・来ます」にあたります。",
+      "choices": [
+        {
+          "value": "尊敬語",
+          "display": "尊敬語"
+        },
+        {
+          "value": "丁寧語",
+          "display": "丁寧語"
+        },
+        {
+          "value": "謙譲語",
+          "display": "謙譲語"
+        }
+      ],
+      "answer": "謙譲語",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学国語教科書・一般的な国語辞典",
+        "sourceFile": "keigo.json"
+      }
+    },
+    {
+      "id": "keigo-031",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "謙譲語",
+      "prompt": "「私はいま教室に（　）ます。」に入る「いる」の謙譲語は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「おる」は「いる」をへりくだって表す謙譲語で、丁寧語の「ます」を付けて「おります」とします。「いらっしゃる」は相手の「いる・来る・行く」を高める尊敬語です。「おいでになる」も尊敬語で、「いる・来る・行く」を表します。",
+      "choices": [
+        {
+          "value": "おり",
+          "display": "おり"
+        },
+        {
+          "value": "いらっしゃい",
+          "display": "いらっしゃい"
+        },
+        {
+          "value": "おいでになり",
+          "display": "おいでになり"
+        }
+      ],
+      "answer": "おり",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学国語教科書・文化庁『敬語の指針』",
+        "sourceFile": "keigo.json"
+      }
+    },
+    {
+      "id": "keigo-032",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "謙譲語",
+      "prompt": "「私が先生に手紙を【渡す】」を「お〜する」の形の謙譲語にすると？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "先生に手紙を渡す場面では、「お〜する」の形で「お渡しする」と受け手への敬意を表す謙譲語にできます。「お渡しになる」は尊敬語、「渡します」は丁寧語です。",
+      "choices": [
+        {
+          "value": "お渡しになる",
+          "display": "お渡しになる"
+        },
+        {
+          "value": "お渡しする",
+          "display": "お渡しする"
+        },
+        {
+          "value": "渡します",
+          "display": "渡します"
+        }
+      ],
+      "answer": "お渡しする",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学国語教科書・文化庁『敬語の指針』",
+        "sourceFile": "keigo.json"
+      }
+    },
+    {
+      "id": "keigo-033",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "謙譲語",
+      "prompt": "「私が先生に【会う】」を謙譲語にすると？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「お目にかかる」は目上の人に「会う」ことをへりくだって表す謙譲語です。「お会いになる」は尊敬語、「会います」は丁寧語にあたります。",
+      "choices": [
+        {
+          "value": "お会いになる",
+          "display": "お会いになる"
+        },
+        {
+          "value": "会います",
+          "display": "会います"
+        },
+        {
+          "value": "お目にかかる",
+          "display": "お目にかかる"
+        }
+      ],
+      "answer": "お目にかかる",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学国語教科書・文化庁『敬語の指針』",
+        "sourceFile": "keigo.json"
+      }
+    },
+    {
+      "id": "keigo-034",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "謙譲語",
+      "prompt": "「私が先生に花束を【あげる】」を謙譲語にすると？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「差し上げる」は目上の人に「あげる」ことをへりくだって表す謙譲語です。「くださる」は「くれる」の尊敬語、「あげます」は丁寧語です。",
+      "choices": [
+        {
+          "value": "差し上げる",
+          "display": "差し上げる"
+        },
+        {
+          "value": "くださる",
+          "display": "くださる"
+        },
+        {
+          "value": "あげます",
+          "display": "あげます"
+        }
+      ],
+      "answer": "差し上げる",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学国語教科書・文化庁『敬語の指針』",
+        "sourceFile": "keigo.json"
+      }
+    },
+    {
+      "id": "keigo-035",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "謙譲語",
+      "prompt": "「私が先生のお話を【聞く】」を謙譲語にすると？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「拝聴する」は「聞く」をへりくだって表す謙譲語です。「お聞きになる」は尊敬語、「聞きます」は丁寧語にあたります。",
+      "choices": [
+        {
+          "value": "お聞きになる",
+          "display": "お聞きになる"
+        },
+        {
+          "value": "拝聴する",
+          "display": "拝聴する"
+        },
+        {
+          "value": "聞きます",
+          "display": "聞きます"
+        }
+      ],
+      "answer": "拝聴する",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学国語教科書・一般的な国語辞典",
+        "sourceFile": "keigo.json"
+      }
+    },
+    {
+      "id": "keigo-036",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "謙譲語",
+      "prompt": "「私が先生の本を【読む】」を謙譲語にすると？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「拝読する」は相手の本や手紙などを「読む」ことをへりくだって表す謙譲語です。「お読みになる」は尊敬語、「読みます」は丁寧語です。",
+      "choices": [
+        {
+          "value": "お読みになる",
+          "display": "お読みになる"
+        },
+        {
+          "value": "読みます",
+          "display": "読みます"
+        },
+        {
+          "value": "拝読する",
+          "display": "拝読する"
+        }
+      ],
+      "answer": "拝読する",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学国語教科書・一般的な国語辞典",
+        "sourceFile": "keigo.json"
+      }
+    },
+    {
+      "id": "keigo-037",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "謙譲語",
+      "prompt": "「私が先生の住所を【知っている】」を謙譲語にすると？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「存じている」は事柄などを「知っている」の謙譲語です。「ご存じだ」は尊敬語、「知っています」は丁寧語として使います。",
+      "choices": [
+        {
+          "value": "存じている",
+          "display": "存じている"
+        },
+        {
+          "value": "ご存じだ",
+          "display": "ご存じだ"
+        },
+        {
+          "value": "知っています",
+          "display": "知っています"
+        }
+      ],
+      "answer": "存じている",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学国語教科書・文化庁『敬語の指針』",
+        "sourceFile": "keigo.json"
+      }
+    },
+    {
+      "id": "keigo-038",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "謙譲語",
+      "prompt": "「私が先生に道を【尋ねる】」を「お〜する」の形の謙譲語にすると？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「お尋ねする」は相手に聞く動作をへりくだって表す謙譲語です。「お尋ねになる」は尊敬語、「尋ねます」は丁寧語です。",
+      "choices": [
+        {
+          "value": "お尋ねになる",
+          "display": "お尋ねになる"
+        },
+        {
+          "value": "お尋ねする",
+          "display": "お尋ねする"
+        },
+        {
+          "value": "尋ねます",
+          "display": "尋ねます"
+        }
+      ],
+      "answer": "お尋ねする",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学国語教科書・文化庁『敬語の指針』",
+        "sourceFile": "keigo.json"
+      }
+    },
+    {
+      "id": "keigo-039",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "謙譲語",
+      "prompt": "「拝見する」は何という敬語？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「拝見する」は「見る」をへりくだって相手のものを見る謙譲語です。「ご覧になる」は尊敬語、「見ます」は丁寧語です。",
+      "choices": [
+        {
+          "value": "尊敬語",
+          "display": "尊敬語"
+        },
+        {
+          "value": "丁寧語",
+          "display": "丁寧語"
+        },
+        {
+          "value": "謙譲語",
+          "display": "謙譲語"
+        }
+      ],
+      "answer": "謙譲語",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学国語教科書・一般的な国語辞典",
+        "sourceFile": "keigo.json"
+      }
+    },
+    {
+      "id": "keigo-040",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "謙譲語",
+      "prompt": "謙譲語「拝見する」の元の動詞は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「拝見する」は「見る」の謙譲語です。「聞く」の謙譲語には「拝聴する」、「読む」の謙譲語には「拝読する」があります。",
+      "choices": [
+        {
+          "value": "見る",
+          "display": "見る"
+        },
+        {
+          "value": "聞く",
+          "display": "聞く"
+        },
+        {
+          "value": "読む",
+          "display": "読む"
+        }
+      ],
+      "answer": "見る",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学国語教科書・一般的な国語辞典",
+        "sourceFile": "keigo.json"
+      }
+    },
+    {
+      "id": "keigo-041",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "謙譲語",
+      "prompt": "「私が先生から賞品を【受け取る】」を漢語の謙譲語にすると？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「拝受する」は目上の人から謹んで受け取ることを表す謙譲語です。「授与する」は授け与える側、「受領する」は敬語ではない通常の漢語です。",
+      "choices": [
+        {
+          "value": "授与する",
+          "display": "授与する"
+        },
+        {
+          "value": "拝受する",
+          "display": "拝受する"
+        },
+        {
+          "value": "受領する",
+          "display": "受領する"
+        }
+      ],
+      "answer": "拝受する",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校国語教科書・一般的な国語辞典",
+        "sourceFile": "keigo.json"
+      }
+    },
+    {
+      "id": "keigo-042",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "謙譲語",
+      "prompt": "「私が先生のお宅を【訪ねる】」を漢語の謙譲語にすると？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「参上する」は目上の人のもとへ出向くことをへりくだって表す謙譲語です。「訪問する」は通常の訪ねる表現、「来訪する」は相手が訪れる側の表現です。",
+      "choices": [
+        {
+          "value": "来訪する",
+          "display": "来訪する"
+        },
+        {
+          "value": "訪問する",
+          "display": "訪問する"
+        },
+        {
+          "value": "参上する",
+          "display": "参上する"
+        }
+      ],
+      "answer": "参上する",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "一般的な国語辞典",
+        "sourceFile": "keigo.json"
+      }
+    },
+    {
+      "id": "keigo-043",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "謙譲語",
+      "prompt": "「私がその先生を【知っている】」を人に対する謙譲語にすると？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「存じ上げる」は目上の人のことを知っているときに使う謙譲語です。「ご存じだ」は相手の知識を敬う尊敬語、「お知りになる」は相手が知る動作を高める尊敬語です。",
+      "choices": [
+        {
+          "value": "存じ上げる",
+          "display": "存じ上げる"
+        },
+        {
+          "value": "ご存じだ",
+          "display": "ご存じだ"
+        },
+        {
+          "value": "お知りになる",
+          "display": "お知りになる"
+        }
+      ],
+      "answer": "存じ上げる",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校国語教科書・文化庁『敬語の指針』",
+        "sourceFile": "keigo.json"
+      }
+    },
+    {
+      "id": "keigo-044",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "謙譲語",
+      "prompt": "「私が【借りる】」を改まった漢語の謙譲語にすると？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「拝借する」は目上の人から借りることをへりくだって表す謙譲語です。「借用する」は通常の漢語表現、「貸与する」は貸し与える意味の語です。",
+      "choices": [
+        {
+          "value": "貸与する",
+          "display": "貸与する"
+        },
+        {
+          "value": "拝借する",
+          "display": "拝借する"
+        },
+        {
+          "value": "借用する",
+          "display": "借用する"
+        }
+      ],
+      "answer": "拝借する",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "一般的な国語辞典",
+        "sourceFile": "keigo.json"
+      }
+    },
+    {
+      "id": "keigo-045",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "謙譲語",
+      "prompt": "「拝命（はいめい）する」はどんな動作を表す謙譲語？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「拝命する」は上位の者や組織から命令・役職・辞令を謹んで受けることを表す謙譲語です。命令を下す側や案内の動作には使いません。",
+      "choices": [
+        {
+          "value": "部下に命令を出すこと",
+          "display": "部下に命令を出すこと"
+        },
+        {
+          "value": "相手を会場へ案内すること",
+          "display": "相手を会場へ案内すること"
+        },
+        {
+          "value": "役目や辞令を受けること",
+          "display": "役目や辞令を受けること"
+        }
+      ],
+      "answer": "役目や辞令を受けること",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "一般的な国語辞典",
+        "sourceFile": "keigo.json"
+      }
+    },
+    {
+      "id": "keigo-046",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "謙譲語",
+      "prompt": "「ご〜する」の形で「私が相手を【案内する】」を謙譲語にすると？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "相手を案内する場合は、「ご〜する」の形で「ご案内する」と謙譲語で表せます。「ご案内になる」は相手の動作を高める尊敬語、「案内します」は丁寧語です。",
+      "choices": [
+        {
+          "value": "ご案内する",
+          "display": "ご案内する"
+        },
+        {
+          "value": "ご案内になる",
+          "display": "ご案内になる"
+        },
+        {
+          "value": "案内します",
+          "display": "案内します"
+        }
+      ],
+      "answer": "ご案内する",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校国語教科書・文化庁『敬語の指針』",
+        "sourceFile": "keigo.json"
+      }
+    },
+    {
+      "id": "keigo-047",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "謙譲語",
+      "prompt": "「私が先生の荷物を【持つ】」を「お〜いたす」の形の謙譲語にすると？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "自分が先生の荷物を持つ動作を、先生に対する謙譲語で表すと「お持ちいたす」となります。「お持ちになる」は持つ人を高める尊敬語、「持ちます」は聞き手に丁寧に伝える表現です。",
+      "choices": [
+        {
+          "value": "お持ちになる",
+          "display": "お持ちになる"
+        },
+        {
+          "value": "お持ちいたす",
+          "display": "お持ちいたす"
+        },
+        {
+          "value": "持ちます",
+          "display": "持ちます"
+        }
+      ],
+      "answer": "お持ちいたす",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校国語教科書・文化庁『敬語の指針』",
+        "sourceFile": "keigo.json"
+      }
+    },
+    {
+      "id": "keigo-048",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "謙譲語",
+      "prompt": "「愚見（ぐけん）」は誰の意見を表す謙譲の表現？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「愚見」は「つまらない意見」という意味から、自分の意見をへりくだって表す謙譲表現です。目上の人の意見には「ご高見」などを使います。",
+      "choices": [
+        {
+          "value": "目上の人の意見",
+          "display": "目上の人の意見"
+        },
+        {
+          "value": "先生への質問",
+          "display": "先生への質問"
+        },
+        {
+          "value": "自分の意見",
+          "display": "自分の意見"
+        }
+      ],
+      "answer": "自分の意見",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "一般的な国語辞典",
+        "sourceFile": "keigo.json"
+      }
+    },
+    {
+      "id": "keigo-049",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "丁寧語",
+      "prompt": "「です」「ます」は何という敬語？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「です」「ます」は話の内容を聞き手に丁寧に伝える丁寧語です。動作主を高める尊敬語や、自分をへりくだる謙譲語とは働きが異なります。",
+      "choices": [
+        {
+          "value": "丁寧語",
+          "display": "丁寧語"
+        },
+        {
+          "value": "尊敬語",
+          "display": "尊敬語"
+        },
+        {
+          "value": "謙譲語",
+          "display": "謙譲語"
+        }
+      ],
+      "answer": "丁寧語",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学国語教科書・文化庁『敬語の指針』",
+        "sourceFile": "keigo.json"
+      }
+    },
+    {
+      "id": "keigo-050",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "丁寧語",
+      "prompt": "「こちらは図書館でございます」の「ございます」は何という敬語？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「ございます」は「あります」をより改まった形で表す丁寧語です。尊敬語や謙譲語ではなく、聞き手に対して丁寧さを表します。",
+      "choices": [
+        {
+          "value": "尊敬語",
+          "display": "尊敬語"
+        },
+        {
+          "value": "丁寧語",
+          "display": "丁寧語"
+        },
+        {
+          "value": "謙譲語",
+          "display": "謙譲語"
+        }
+      ],
+      "answer": "丁寧語",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学国語教科書・文化庁『敬語の指針』",
+        "sourceFile": "keigo.json"
+      }
+    },
+    {
+      "id": "keigo-051",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "丁寧語",
+      "prompt": "「今日は晴れだ」を丁寧語にすると？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "断定の助動詞「だ」を「です」に変えると丁寧語になります。「である」は文章語的な常体、「だった」は過去の常体で丁寧語ではありません。",
+      "choices": [
+        {
+          "value": "今日は晴れである",
+          "display": "今日は晴れである"
+        },
+        {
+          "value": "今日は晴れだった",
+          "display": "今日は晴れだった"
+        },
+        {
+          "value": "今日は晴れです",
+          "display": "今日は晴れです"
+        }
+      ],
+      "answer": "今日は晴れです",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学国語教科書・一般的な国語辞典",
+        "sourceFile": "keigo.json"
+      }
+    },
+    {
+      "id": "keigo-052",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "丁寧語",
+      "prompt": "「私は本を読む」を丁寧語だけの文にすると？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "動詞に助動詞「ます」を付けた「読みます」は丁寧語です。「お読みになる」は尊敬語、「拝読する」は謙譲語であり、丁寧語だけではありません。",
+      "choices": [
+        {
+          "value": "私は本を読みます",
+          "display": "私は本を読みます"
+        },
+        {
+          "value": "私は本をお読みになる",
+          "display": "私は本をお読みになる"
+        },
+        {
+          "value": "私は本を拝読する",
+          "display": "私は本を拝読する"
+        }
+      ],
+      "answer": "私は本を読みます",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学国語教科書・文化庁『敬語の指針』",
+        "sourceFile": "keigo.json"
+      }
+    },
+    {
+      "id": "keigo-053",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "丁寧語",
+      "prompt": "「ある」をより改まった丁寧語にすると？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「ございます」は「ある」を改まって表す丁寧語です。「いらっしゃる」は「いる・来る・行く」の尊敬語、「おる」は「いる」の謙譲語です。",
+      "choices": [
+        {
+          "value": "いらっしゃる",
+          "display": "いらっしゃる"
+        },
+        {
+          "value": "ございます",
+          "display": "ございます"
+        },
+        {
+          "value": "おる",
+          "display": "おる"
+        }
+      ],
+      "answer": "ございます",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学国語教科書・文化庁『敬語の指針』",
+        "sourceFile": "keigo.json"
+      }
+    },
+    {
+      "id": "keigo-054",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "丁寧語",
+      "prompt": "「会議室は3階です」を、場所について改まった丁寧語で伝える表現は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「でございます」は「です」を改まって述べる丁寧語です。場所を表す「会議室」に「でいらっしゃいます」を使うのは適切でなく、「と申します」は名前などを自称する表現です。",
+      "choices": [
+        {
+          "value": "会議室は3階でございます",
+          "display": "会議室は3階でございます"
+        },
+        {
+          "value": "会議室は3階でいらっしゃいます",
+          "display": "会議室は3階でいらっしゃいます"
+        },
+        {
+          "value": "会議室は3階と申します",
+          "display": "会議室は3階と申します"
+        }
+      ],
+      "answer": "会議室は3階でございます",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学国語教科書・一般的な国語辞典",
+        "sourceFile": "keigo.json"
+      }
+    },
+    {
+      "id": "keigo-055",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "丁寧語",
+      "prompt": "「静かだ」を丁寧語にすると？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "形容動詞「静かだ」の語幹に「です」を付けた「静かです」が丁寧語です。「静かます」という接続はなく、「静かである」は常体です。",
+      "choices": [
+        {
+          "value": "静かです",
+          "display": "静かです"
+        },
+        {
+          "value": "静かます",
+          "display": "静かます"
+        },
+        {
+          "value": "静かである",
+          "display": "静かである"
+        }
+      ],
+      "answer": "静かです",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学国語教科書・一般的な国語辞典",
+        "sourceFile": "keigo.json"
+      }
+    },
+    {
+      "id": "keigo-056",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "丁寧語",
+      "prompt": "「おはようございます」の「ございます」は何という敬語？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「おはようございます」の「ございます」は、あいさつを丁寧に伝える丁寧語です。特定の人の動作を高めたりへりくだったりする語ではありません。",
+      "choices": [
+        {
+          "value": "尊敬語",
+          "display": "尊敬語"
+        },
+        {
+          "value": "丁寧語",
+          "display": "丁寧語"
+        },
+        {
+          "value": "謙譲語",
+          "display": "謙譲語"
+        }
+      ],
+      "answer": "丁寧語",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学国語教科書・一般的な国語辞典",
+        "sourceFile": "keigo.json"
+      }
+    },
+    {
+      "id": "keigo-057",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "丁寧語",
+      "prompt": "次のうち、丁寧語だけが使われている文はどれ？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「駅に着きました」には丁寧語の「ました（ます）」だけが使われています。「来られた」は尊敬語、「伺った」は謙譲語で丁寧語は含まれません。",
+      "choices": [
+        {
+          "value": "先生が来られた",
+          "display": "先生が来られた"
+        },
+        {
+          "value": "私が伺った",
+          "display": "私が伺った"
+        },
+        {
+          "value": "駅に着きました",
+          "display": "駅に着きました"
+        }
+      ],
+      "answer": "駅に着きました",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学国語教科書・文化庁『敬語の指針』",
+        "sourceFile": "keigo.json"
+      }
+    },
+    {
+      "id": "keigo-058",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "丁寧語",
+      "prompt": "「いいえ、違います」の「ます」は誰への敬意を表す？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "丁寧語は、話題の中の人物を高めるのではなく、話を聞く相手や文章の読み手に対して直接敬意を表す敬語です。",
+      "choices": [
+        {
+          "value": "聞き手や読み手",
+          "display": "聞き手や読み手"
+        },
+        {
+          "value": "話題の中の人物",
+          "display": "話題の中の人物"
+        },
+        {
+          "value": "動作を受ける相手",
+          "display": "動作を受ける相手"
+        }
+      ],
+      "answer": "聞き手や読み手",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学国語教科書・文化庁『敬語の指針』",
+        "sourceFile": "keigo.json"
+      }
+    },
+    {
+      "id": "keigo-059",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "丁寧語",
+      "prompt": "「先生はお忙しいです」の中で、丁寧語にあたる部分はどれ？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "この文では「お忙しい」が先生の状態を高める尊敬の表現、文末の「です」が聞き手に丁寧に伝える丁寧語です。",
+      "choices": [
+        {
+          "value": "先生",
+          "display": "先生"
+        },
+        {
+          "value": "です",
+          "display": "です"
+        },
+        {
+          "value": "お忙しい",
+          "display": "お忙しい"
+        }
+      ],
+      "answer": "です",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学国語教科書・文化庁『敬語の指針』",
+        "sourceFile": "keigo.json"
+      }
+    },
+    {
+      "id": "keigo-060",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "丁寧語",
+      "prompt": "「先生がいらっしゃいます」の「ます」は何という敬語？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「いらっしゃいます」は「いらっしゃる（尊敬語）」に「ます（丁寧語）」が組み合わさった表現です。「ます」自体は丁寧語にあたります。",
+      "choices": [
+        {
+          "value": "尊敬語",
+          "display": "尊敬語"
+        },
+        {
+          "value": "謙譲語",
+          "display": "謙譲語"
+        },
+        {
+          "value": "丁寧語",
+          "display": "丁寧語"
+        }
+      ],
+      "answer": "丁寧語",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学国語教科書・文化庁『敬語の指針』",
+        "sourceFile": "keigo.json"
+      }
+    },
+    {
+      "id": "keigo-061",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "丁寧語",
+      "prompt": "「ただいま参ります」の「ます」は何という敬語？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「参ります」は「参る（謙譲語）」と「ます（丁寧語）」が結びついた形です。「ます」の部分は聞き手への配慮を表す丁寧語です。",
+      "choices": [
+        {
+          "value": "丁寧語",
+          "display": "丁寧語"
+        },
+        {
+          "value": "尊敬語",
+          "display": "尊敬語"
+        },
+        {
+          "value": "謙譲語",
+          "display": "謙譲語"
+        }
+      ],
+      "answer": "丁寧語",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学国語教科書・文化庁『敬語の指針』",
+        "sourceFile": "keigo.json"
+      }
+    },
+    {
+      "id": "keigo-062",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "丁寧語",
+      "prompt": "「よく分かりました」の中で、丁寧語にあたる部分はどれ？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「分かりました」の「まし」は丁寧の助動詞「ます」の連用形で、「た」は過去を表す助動詞です。「よく」は副詞、「分かり」は動詞の連用形です。",
+      "choices": [
+        {
+          "value": "よく",
+          "display": "よく"
+        },
+        {
+          "value": "まし",
+          "display": "まし"
+        },
+        {
+          "value": "分かり",
+          "display": "分かり"
+        }
+      ],
+      "answer": "まし",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学国語教科書・一般的な国語辞典",
+        "sourceFile": "keigo.json"
+      }
+    },
+    {
+      "id": "keigo-063",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "丁寧語",
+      "prompt": "形容詞「高い」を丁寧語にする正しい形はどれ？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "形容詞を丁寧語にするときは終止形に「です」を付けて「高いです」とします。「ます」は形容詞には付きません。助動詞「ます」は動詞や、一部の助動詞（「れる・られる」など）の連用形に付きます。",
+      "choices": [
+        {
+          "value": "高います",
+          "display": "高います"
+        },
+        {
+          "value": "高だ",
+          "display": "高だ"
+        },
+        {
+          "value": "高いです",
+          "display": "高いです"
+        }
+      ],
+      "answer": "高いです",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学国語教科書・一般的な国語辞典",
+        "sourceFile": "keigo.json"
+      }
+    },
+    {
+      "id": "keigo-064",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "丁寧語",
+      "prompt": "「です」「ます」を使って、聞き手に丁寧に伝える敬語は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「です」「ます」を使い、聞き手に丁寧に伝える敬語は丁寧語です。尊敬語は動作をする人などを高め、謙譲語は自分の動作をへりくだって表します。",
+      "choices": [
+        {
+          "value": "丁寧語",
+          "display": "丁寧語"
+        },
+        {
+          "value": "尊敬語",
+          "display": "尊敬語"
+        },
+        {
+          "value": "謙譲語",
+          "display": "謙譲語"
+        }
+      ],
+      "answer": "丁寧語",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学国語教科書・文化庁『敬語の指針』",
+        "sourceFile": "keigo.json"
+      }
+    },
+    {
+      "id": "keigo-065",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "丁寧語",
+      "prompt": "「明日は図書館へ参ります」を、謙譲語を含まない丁寧語だけの文にすると？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「参ります」は自分の「行く」をへりくだる謙譲語なので、丁寧語だけにする場合は普通の動詞「行く」に「ます」を付けて「行きます」とします。「伺います」は謙譲語、「いらっしゃいます」は尊敬語を含みます。",
+      "choices": [
+        {
+          "value": "明日は図書館へ伺います",
+          "display": "明日は図書館へ伺います"
+        },
+        {
+          "value": "明日は図書館へ行きます",
+          "display": "明日は図書館へ行きます"
+        },
+        {
+          "value": "明日は図書館へいらっしゃいます",
+          "display": "明日は図書館へいらっしゃいます"
+        }
+      ],
+      "answer": "明日は図書館へ行きます",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校国語教科書・文化庁『敬語の指針』",
+        "sourceFile": "keigo.json"
+      }
+    },
+    {
+      "id": "keigo-066",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "丁寧語",
+      "prompt": "「おっしゃいます」を、尊敬語を含まない丁寧語だけにすると？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「おっしゃいます」は尊敬語「おっしゃる」と丁寧語「ます」の組み合わせで、丁寧語だけにすると「言います」です。「申します」は謙譲語、「仰せになります」は尊敬語を含みます。",
+      "choices": [
+        {
+          "value": "申します",
+          "display": "申します"
+        },
+        {
+          "value": "仰せになります",
+          "display": "仰せになります"
+        },
+        {
+          "value": "言います",
+          "display": "言います"
+        }
+      ],
+      "answer": "言います",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校国語教科書・文化庁『敬語の指針』",
+        "sourceFile": "keigo.json"
+      }
+    },
+    {
+      "id": "keigo-067",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "丁寧語",
+      "prompt": "「昼食を召し上がります」を、尊敬語を含まない丁寧語だけの文にすると？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「昼食を召し上がる」は昼食を食べる動作を高める尊敬語です。尊敬語を使わず丁寧語だけにすると「昼食を食べます」となります。「いただきます」は食べる側の謙譲語、「お食べになります」は尊敬語を含みます。",
+      "choices": [
+        {
+          "value": "昼食を食べます",
+          "display": "昼食を食べます"
+        },
+        {
+          "value": "昼食をいただきます",
+          "display": "昼食をいただきます"
+        },
+        {
+          "value": "昼食をお食べになります",
+          "display": "昼食をお食べになります"
+        }
+      ],
+      "answer": "昼食を食べます",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校国語教科書・文化庁『敬語の指針』",
+        "sourceFile": "keigo.json"
+      }
+    },
+    {
+      "id": "keigo-068",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "丁寧語",
+      "prompt": "「ご覧になります」を、尊敬語を含まない丁寧語だけにすると？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「ご覧になります」から尊敬語を除いて丁寧語だけにすると「見ます」です。「拝見します」は「見る」の謙譲語、「お目にかかります」は「会う」の謙譲語を含みます。",
+      "choices": [
+        {
+          "value": "拝見します",
+          "display": "拝見します"
+        },
+        {
+          "value": "見ます",
+          "display": "見ます"
+        },
+        {
+          "value": "お目にかかります",
+          "display": "お目にかかります"
+        }
+      ],
+      "answer": "見ます",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校国語教科書・文化庁『敬語の指針』",
+        "sourceFile": "keigo.json"
+      }
+    },
+    {
+      "id": "keigo-069",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "丁寧語",
+      "prompt": "「ない」を改まった丁寧語にすると？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「ない」を改まって表す丁寧語は「ございません」です。「いらっしゃいません」は「いない」の尊敬語、「存じません」は「知らない」の謙譲語です。",
+      "choices": [
+        {
+          "value": "いらっしゃいません",
+          "display": "いらっしゃいません"
+        },
+        {
+          "value": "存じません",
+          "display": "存じません"
+        },
+        {
+          "value": "ございません",
+          "display": "ございません"
+        }
+      ],
+      "answer": "ございません",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "一般的な国語辞典・文化庁『敬語の指針』",
+        "sourceFile": "keigo.json"
+      }
+    },
+    {
+      "id": "keigo-070",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "丁寧語",
+      "prompt": "「よろしいですか」をより改まった丁寧語にすると？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「よろしい」に「ございます」が続くとウ音便で「よろしゅうございます」になります。誤答は尊敬語・謙譲語の不自然な接続です。",
+      "choices": [
+        {
+          "value": "よろしゅうございますか",
+          "display": "よろしゅうございますか"
+        },
+        {
+          "value": "よろしくいらっしゃいますか",
+          "display": "よろしくいらっしゃいますか"
+        },
+        {
+          "value": "よろしく申し上げますか",
+          "display": "よろしく申し上げますか"
+        }
+      ],
+      "answer": "よろしゅうございますか",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "一般的な国語辞典",
+        "sourceFile": "keigo.json"
+      }
+    },
+    {
+      "id": "keigo-071",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "丁寧語",
+      "prompt": "文章の文体を「〜である」調から「〜です・ます」調へ変えるときに使う敬語は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「〜です・ます」調（敬体）は丁寧語を用いて読み手への配慮を示す文体です。尊敬語は人物の動作を高め、謙譲語は自分をへりくだって表します。",
+      "choices": [
+        {
+          "value": "尊敬語",
+          "display": "尊敬語"
+        },
+        {
+          "value": "丁寧語",
+          "display": "丁寧語"
+        },
+        {
+          "value": "謙譲語",
+          "display": "謙譲語"
+        }
+      ],
+      "answer": "丁寧語",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校国語教科書・文化庁『敬語の指針』",
+        "sourceFile": "keigo.json"
+      }
+    },
+    {
+      "id": "keigo-072",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "丁寧語",
+      "prompt": "次の語のうち、敬語の3分類（尊敬語・謙譲語・丁寧語）で「丁寧語」に当てはまるのはどれ？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「ございます」は聞き手への配慮を示す丁寧語です。「いらっしゃる」は尊敬語、「申す」は謙譲語に分類されます。なお「いらっしゃいます」のように尊敬語と丁寧語（ます）は併用できますが、語そのものの分類は尊敬語です。",
+      "choices": [
+        {
+          "value": "いらっしゃる",
+          "display": "いらっしゃる"
+        },
+        {
+          "value": "申す",
+          "display": "申す"
+        },
+        {
+          "value": "ございます",
+          "display": "ございます"
+        }
+      ],
+      "answer": "ございます",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学・高校国語教科書・文化庁『敬語の指針』",
+        "sourceFile": "keigo.json"
+      }
+    },
+    {
+      "id": "keigo-073",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "使い分け",
+      "prompt": "「先生が話を（　）ました。」【言う】の敬語として正しいのは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "動作の主が「先生」なので、尊敬語「おっしゃる」の過去形「おっしゃいました」を使います。「申す」は自分の言う動作、「申し上げる」は相手に向けて言う自分の動作をへりくだる謙譲語です。",
+      "choices": [
+        {
+          "value": "おっしゃい",
+          "display": "おっしゃい"
+        },
+        {
+          "value": "申し",
+          "display": "申し"
+        },
+        {
+          "value": "申し上げ",
+          "display": "申し上げ"
+        }
+      ],
+      "answer": "おっしゃい",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学国語教科書・文化庁『敬語の指針』",
+        "sourceFile": "keigo.json"
+      }
+    },
+    {
+      "id": "keigo-074",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "使い分け",
+      "prompt": "「私が先生の作品を（　）します。」【見る】の敬語として正しいのは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "動作の主が「私」で先生の作品を見るため、謙譲語の「拝見します」を使います。「ご覧」は相手の見る動作に「ご覧になる」の形で使う尊敬語です。",
+      "choices": [
+        {
+          "value": "ご覧",
+          "display": "ご覧"
+        },
+        {
+          "value": "拝見",
+          "display": "拝見"
+        },
+        {
+          "value": "お見",
+          "display": "お見"
+        }
+      ],
+      "answer": "拝見",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学国語教科書・文化庁『敬語の指針』",
+        "sourceFile": "keigo.json"
+      }
+    },
+    {
+      "id": "keigo-075",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "使い分け",
+      "prompt": "「先生が私の作文を（　）になりました。」【見る】の敬語として正しいのは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "動作の主が「先生」なので尊敬語の「ご覧になりました」を使います。「拝見」は自分が見る謙譲語、「拝読」は自分が読む謙譲語です。",
+      "choices": [
+        {
+          "value": "拝見",
+          "display": "拝見"
+        },
+        {
+          "value": "拝読",
+          "display": "拝読"
+        },
+        {
+          "value": "ご覧",
+          "display": "ご覧"
+        }
+      ],
+      "answer": "ご覧",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学国語教科書・文化庁『敬語の指針』",
+        "sourceFile": "keigo.json"
+      }
+    },
+    {
+      "id": "keigo-076",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "使い分け",
+      "prompt": "「私が先生のお宅へ（　）ます。」【行く】の敬語として正しいのは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「私」が先生のお宅へ行くため、謙譲語の「伺います」を使います。「いらっしゃる」は相手が来る・行くことを表す尊敬語、「お越しになる」は相手がこちらへ来ることなどを高める尊敬語です。",
+      "choices": [
+        {
+          "value": "伺い",
+          "display": "伺い"
+        },
+        {
+          "value": "いらっしゃい",
+          "display": "いらっしゃい"
+        },
+        {
+          "value": "お越しになり",
+          "display": "お越しになり"
+        }
+      ],
+      "answer": "伺い",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学国語教科書・文化庁『敬語の指針』",
+        "sourceFile": "keigo.json"
+      }
+    },
+    {
+      "id": "keigo-077",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "使い分け",
+      "prompt": "「先生から本を（　）ました。」【もらう】の敬語として正しいのは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "自分が先生から本をもらう場面なので、もらう側の謙譲語「いただきました」を使います。「くださる」は先生側からの「くれる」の尊敬語、「差し上げる」は「あげる」の謙譲語です。",
+      "choices": [
+        {
+          "value": "くださり",
+          "display": "くださり"
+        },
+        {
+          "value": "いただき",
+          "display": "いただき"
+        },
+        {
+          "value": "差し上げ",
+          "display": "差し上げ"
+        }
+      ],
+      "answer": "いただき",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学国語教科書・文化庁『敬語の指針』",
+        "sourceFile": "keigo.json"
+      }
+    },
+    {
+      "id": "keigo-078",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "使い分け",
+      "prompt": "「先生が私に本を（　）ました。」【くれる】の敬語として正しいのは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "動作の主が「先生」で私にくれる場面なので、尊敬語の「くださいました」を使います。「いただく」はもらう側、「差し上げる」はあげる側の謙譲語です。",
+      "choices": [
+        {
+          "value": "いただき",
+          "display": "いただき"
+        },
+        {
+          "value": "差し上げ",
+          "display": "差し上げ"
+        },
+        {
+          "value": "ください",
+          "display": "ください"
+        }
+      ],
+      "answer": "ください",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学国語教科書・文化庁『敬語の指針』",
+        "sourceFile": "keigo.json"
+      }
+    },
+    {
+      "id": "keigo-079",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "使い分け",
+      "prompt": "この選択肢の中で、一般に「お〜」の形で使う語はどれ？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「名前」は一般に「お名前」と言います。この選択肢では「案内」「連絡」は「ご案内」「ご連絡」とするのが一般的です。「お」「ご」の使い方には語ごとの慣用もあります。",
+      "choices": [
+        {
+          "value": "名前",
+          "display": "名前"
+        },
+        {
+          "value": "案内",
+          "display": "案内"
+        },
+        {
+          "value": "連絡",
+          "display": "連絡"
+        }
+      ],
+      "answer": "名前",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学国語教科書・文化庁『敬語の指針』",
+        "sourceFile": "keigo.json"
+      }
+    },
+    {
+      "id": "keigo-080",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "使い分け",
+      "prompt": "この選択肢の中で、一般に「ご〜」の形で使う語はどれ？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「説明」は一般に「ご説明」と言います。「名前」は「お名前」、「部屋」は「お部屋」とするのが一般的です。",
+      "choices": [
+        {
+          "value": "説明",
+          "display": "説明"
+        },
+        {
+          "value": "名前",
+          "display": "名前"
+        },
+        {
+          "value": "部屋",
+          "display": "部屋"
+        }
+      ],
+      "answer": "説明",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学国語教科書・文化庁『敬語の指針』",
+        "sourceFile": "keigo.json"
+      }
+    },
+    {
+      "id": "keigo-081",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "使い分け",
+      "prompt": "「二重敬語」になっていて、避けたほうがよい表現はどれ？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「おっしゃられる」は尊敬語「おっしゃる」に尊敬の助動詞「られる」を重ねた二重敬語です。「おっしゃる」は正しい尊敬語、「申し上げる」は正しい謙譲語です。",
+      "choices": [
+        {
+          "value": "おっしゃる",
+          "display": "おっしゃる"
+        },
+        {
+          "value": "申し上げる",
+          "display": "申し上げる"
+        },
+        {
+          "value": "おっしゃられる",
+          "display": "おっしゃられる"
+        }
+      ],
+      "answer": "おっしゃられる",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学国語教科書・文化庁『敬語の指針』",
+        "sourceFile": "keigo.json"
+      }
+    },
+    {
+      "id": "keigo-082",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "使い分け",
+      "prompt": "「ご覧になる」が二重敬語になっている誤りの例はどれ？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「ご覧になられる」は尊敬語「ご覧になる」に尊敬の助動詞「られる」を足した二重敬語です。「ご覧になる」や「ご覧になります」が適切な形です。",
+      "choices": [
+        {
+          "value": "ご覧になられる",
+          "display": "ご覧になられる"
+        },
+        {
+          "value": "ご覧になる",
+          "display": "ご覧になる"
+        },
+        {
+          "value": "ご覧になります",
+          "display": "ご覧になります"
+        }
+      ],
+      "answer": "ご覧になられる",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学国語教科書・文化庁『敬語の指針』",
+        "sourceFile": "keigo.json"
+      }
+    },
+    {
+      "id": "keigo-083",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "使い分け",
+      "prompt": "「先生が（　）でしょうか。」【知っている】の敬語として正しいのは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "先生に対して知っているか尋ねる場面なので、尊敬語の「ご存じでしょうか」を使います。「存じ上げている」は人に対する謙譲語、「存じておる」は事柄に対する謙譲語です。",
+      "choices": [
+        {
+          "value": "存じ上げている",
+          "display": "存じ上げている"
+        },
+        {
+          "value": "ご存じ",
+          "display": "ご存じ"
+        },
+        {
+          "value": "存じておる",
+          "display": "存じておる"
+        }
+      ],
+      "answer": "ご存じ",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学国語教科書・文化庁『敬語の指針』",
+        "sourceFile": "keigo.json"
+      }
+    },
+    {
+      "id": "keigo-084",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "使い分け",
+      "prompt": "「明日、私が校長室で先生に（　）ます。」【会う】の敬語として正しいのは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "自分が先生に会う動作をへりくだるため、謙譲語の「お目にかかります」を使います。「お会いになる」は会う側を高める尊敬語、「ご覧になる」は見る動作の尊敬語です。",
+      "choices": [
+        {
+          "value": "お会いになり",
+          "display": "お会いになり"
+        },
+        {
+          "value": "ご覧になり",
+          "display": "ご覧になり"
+        },
+        {
+          "value": "お目にかかり",
+          "display": "お目にかかり"
+        }
+      ],
+      "answer": "お目にかかり",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学国語教科書・文化庁『敬語の指針』",
+        "sourceFile": "keigo.json"
+      }
+    },
+    {
+      "id": "keigo-085",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "使い分け",
+      "prompt": "「先生が教室へ（　）ました。」【来る】の敬語として正しいのは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "動作の主が「先生」なので尊敬語の「いらっしゃいました」を使います。「参る」は行く・来るの謙譲語、「伺う」は目上の人の所へ行く謙譲語です。",
+      "choices": [
+        {
+          "value": "いらっしゃい",
+          "display": "いらっしゃい"
+        },
+        {
+          "value": "参り",
+          "display": "参り"
+        },
+        {
+          "value": "伺い",
+          "display": "伺い"
+        }
+      ],
+      "answer": "いらっしゃい",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学国語教科書・文化庁『敬語の指針』",
+        "sourceFile": "keigo.json"
+      }
+    },
+    {
+      "id": "keigo-086",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "使い分け",
+      "prompt": "「昨日、私が図書館へ（　）ました。」【行く】の謙譲表現として正しいのは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "自分の行く動作を改まって述べるため、謙譲語の「参りました」を使います。「いらっしゃる」は相手が行く・来ることを表す尊敬語、「お越しになる」は目上の人が訪れることを表す尊敬語です。",
+      "choices": [
+        {
+          "value": "いらっしゃい",
+          "display": "いらっしゃい"
+        },
+        {
+          "value": "参り",
+          "display": "参り"
+        },
+        {
+          "value": "お越しになり",
+          "display": "お越しになり"
+        }
+      ],
+      "answer": "参り",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学国語教科書・文化庁『敬語の指針』",
+        "sourceFile": "keigo.json"
+      }
+    },
+    {
+      "id": "keigo-087",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "使い分け",
+      "prompt": "「先生、私がその荷物を（　）ます。」【持つ】の敬語として正しいのは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "自分が先生の荷物を持つ場面なので、謙譲語の「お持ちします」を使います。「お持ちになり」は尊敬語、「お持ちください」は相手が持つことを促す表現です。",
+      "choices": [
+        {
+          "value": "お持ちになり",
+          "display": "お持ちになり"
+        },
+        {
+          "value": "お持ちください",
+          "display": "お持ちください"
+        },
+        {
+          "value": "お持ちし",
+          "display": "お持ちし"
+        }
+      ],
+      "answer": "お持ちし",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学国語教科書・文化庁『敬語の指針』",
+        "sourceFile": "keigo.json"
+      }
+    },
+    {
+      "id": "keigo-088",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "使い分け",
+      "prompt": "「先生がお帰りになられた」を二重敬語でない正しい尊敬語に直すと？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「お帰りになる」だけで尊敬語となるため「先生がお帰りになった」が適切です。「先生がお帰りした」は「お〜する」の謙譲の形、「先生がお帰り申し上げた」は「申し上げる」を含む謙譲表現になり、先生の動作には合いません。",
+      "choices": [
+        {
+          "value": "先生がお帰りになった",
+          "display": "先生がお帰りになった"
+        },
+        {
+          "value": "先生がお帰りした",
+          "display": "先生がお帰りした"
+        },
+        {
+          "value": "先生がお帰り申し上げた",
+          "display": "先生がお帰り申し上げた"
+        }
+      ],
+      "answer": "先生がお帰りになった",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学国語教科書・文化庁『敬語の指針』",
+        "sourceFile": "keigo.json"
+      }
+    },
+    {
+      "id": "keigo-089",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "使い分け",
+      "prompt": "取引先の人に、自分の会社の社長について伝えるとき正しいのは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "社外の相手に自社の社長のことを伝えるときは、社長を高める尊敬語ではなく、「おります」のような謙譲語II（丁重語）で述べます。",
+      "choices": [
+        {
+          "value": "社長は外出していらっしゃいます",
+          "display": "社長は外出していらっしゃいます"
+        },
+        {
+          "value": "社長は外出しております",
+          "display": "社長は外出しております"
+        },
+        {
+          "value": "社長は外出なされました",
+          "display": "社長は外出なされました"
+        }
+      ],
+      "answer": "社長は外出しております",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校国語教科書・文化庁『敬語の指針』",
+        "sourceFile": "keigo.json"
+      }
+    },
+    {
+      "id": "keigo-090",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "使い分け",
+      "prompt": "他人の前で、自分の父親が言ったことを伝えるとき正しいのは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "家族は自分の身内にあたるため、外部の人には謙譲語を用いて「父が申しておりました」と伝えます。「おっしゃる」は目上の人が言うことを表す尊敬語、「仰せになる」は相手の言いつけや発言を高めて表す尊敬語です。",
+      "choices": [
+        {
+          "value": "父がそうおっしゃいました",
+          "display": "父がそうおっしゃいました"
+        },
+        {
+          "value": "父がそう仰せになりました",
+          "display": "父がそう仰せになりました"
+        },
+        {
+          "value": "父がそう申しておりました",
+          "display": "父がそう申しておりました"
+        }
+      ],
+      "answer": "父がそう申しておりました",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校国語教科書・文化庁『敬語の指針』",
+        "sourceFile": "keigo.json"
+      }
+    },
+    {
+      "id": "keigo-091",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "使い分け",
+      "prompt": "他人の父親についてその人に尋ねるとき、敬称として適切なのは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "相手の家族には敬意を込めて「お父様」などの敬称を使います。「父」は自分の父親を指す呼び方、「愚父」は自分の父をへりくだって言う表現です。",
+      "choices": [
+        {
+          "value": "お父様",
+          "display": "お父様"
+        },
+        {
+          "value": "父",
+          "display": "父"
+        },
+        {
+          "value": "愚父",
+          "display": "愚父"
+        }
+      ],
+      "answer": "お父様",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "一般的な国語辞典・文化庁『敬語の指針』",
+        "sourceFile": "keigo.json"
+      }
+    },
+    {
+      "id": "keigo-092",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "使い分け",
+      "prompt": "「乗る」の二重敬語を避けた尊敬語は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "乗客が乗る動作を高める尊敬語は「ご乗車になる」です。「ご乗車になられる」は尊敬の表現を重ねた形です。「乗車いたします」は話し手側が乗る動作をへりくだる謙譲表現です。",
+      "choices": [
+        {
+          "value": "ご乗車になります",
+          "display": "ご乗車になります"
+        },
+        {
+          "value": "ご乗車になられます",
+          "display": "ご乗車になられます"
+        },
+        {
+          "value": "乗車いたします",
+          "display": "乗車いたします"
+        }
+      ],
+      "answer": "ご乗車になります",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校国語教科書・文化庁『敬語の指針』",
+        "sourceFile": "keigo.json"
+      }
+    },
+    {
+      "id": "keigo-093",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "使い分け",
+      "prompt": "相手側の会社を指すとき、「話し言葉（会話）」で主に使うのは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「御社（おんしゃ）」は相手の会社を主に話し言葉で呼ぶ敬語です。「貴社（きしゃ）」は主に書き言葉で相手を指し、「弊社（へいしゃ）」は自分の会社をへりくだって言う語です。",
+      "choices": [
+        {
+          "value": "貴社",
+          "display": "貴社"
+        },
+        {
+          "value": "弊社",
+          "display": "弊社"
+        },
+        {
+          "value": "御社",
+          "display": "御社"
+        }
+      ],
+      "answer": "御社",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "一般的な国語辞典",
+        "sourceFile": "keigo.json"
+      }
+    },
+    {
+      "id": "keigo-094",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "使い分け",
+      "prompt": "相手の健康を気づかって手紙の結びなどに書く正しい表現は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「自愛」には自分の体を大切にする意味が含まれるため「ご自愛ください」が適切です。「お体を〜」は意味が重複し、「いたす」は謙譲語なので相手には使いません。",
+      "choices": [
+        {
+          "value": "ご自愛ください",
+          "display": "ご自愛ください"
+        },
+        {
+          "value": "お体をご自愛ください",
+          "display": "お体をご自愛ください"
+        },
+        {
+          "value": "ご自愛いたしてください",
+          "display": "ご自愛いたしてください"
+        }
+      ],
+      "answer": "ご自愛ください",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "一般的な国語辞典・敬語解説",
+        "sourceFile": "keigo.json"
+      }
+    },
+    {
+      "id": "keigo-095",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "使い分け",
+      "prompt": "目上の人への言葉遣いとして適切なのはどれ？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「お帰りになりました」は「お〜になる」を用いた正しい尊敬語です。「お帰りになられました」は二重敬語、「参りました」は謙譲語のため目上の人の動作には適しません。",
+      "choices": [
+        {
+          "value": "先生はすでにお帰りになられました",
+          "display": "先生はすでにお帰りになられました"
+        },
+        {
+          "value": "先生はすでにお帰りになりました",
+          "display": "先生はすでにお帰りになりました"
+        },
+        {
+          "value": "先生はすでに帰って参りました",
+          "display": "先生はすでに帰って参りました"
+        }
+      ],
+      "answer": "先生はすでにお帰りになりました",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校国語教科書・文化庁『敬語の指針』",
+        "sourceFile": "keigo.json"
+      }
+    },
+    {
+      "id": "keigo-096",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "使い分け",
+      "prompt": "「私が先生のお話を（　）ました。」【聞く】の謙譲語として正しいのは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "自分が先生のお話を聞く動作なので、謙譲語の「伺いました」を使います。「お聞きになる」は相手が聞く動作を高める尊敬語、「聞かれ」は受身や尊敬の「れる」が付いた形で、自分の聞く動作の謙譲語にはなりません。",
+      "choices": [
+        {
+          "value": "お聞きになり",
+          "display": "お聞きになり"
+        },
+        {
+          "value": "聞かれ",
+          "display": "聞かれ"
+        },
+        {
+          "value": "伺い",
+          "display": "伺い"
+        }
+      ],
+      "answer": "伺い",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校国語教科書・文化庁『敬語の指針』",
+        "sourceFile": "keigo.json"
+      }
+    }
+  ]
+}

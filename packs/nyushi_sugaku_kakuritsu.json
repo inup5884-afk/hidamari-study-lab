@@ -1,0 +1,4672 @@
+{
+  "schemaVersion": 1,
+  "pack": {
+    "id": "study.content.nyushi_sugaku_kakuritsu",
+    "version": 1,
+    "title": "高校入試 確率とデータ",
+    "mode": "single",
+    "gradeBand": [
+      "中3"
+    ],
+    "settings": {
+      "choiceCount": 3,
+      "shuffleEachPresentation": true
+    },
+    "source": {
+      "path": "content/nyushi_sugaku_kakuritsu.json",
+      "adoptionStatus": "DONE"
+    }
+  },
+  "items": [
+    {
+      "id": "nyushi_sugaku_kakuritsu-001",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "さいころ",
+      "prompt": "サイコロ1回で偶数の確率は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "偶数は2,4,6の3通りなので 3/6＝1/2 です。",
+      "choices": [
+        {
+          "value": "1/2",
+          "display": "1/2"
+        },
+        {
+          "value": "1/4",
+          "display": "1/4"
+        },
+        {
+          "value": "1/3",
+          "display": "1/3"
+        }
+      ],
+      "answer": "1/2",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・さいころ",
+        "sourceFile": "nyushi_sugaku_kakuritsu.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_kakuritsu-002",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "さいころ",
+      "prompt": "サイコロ1回で奇数の確率は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "奇数は1,3,5の3通りなので 3/6＝1/2 です。",
+      "choices": [
+        {
+          "value": "1/3",
+          "display": "1/3"
+        },
+        {
+          "value": "1/2",
+          "display": "1/2"
+        },
+        {
+          "value": "2/3",
+          "display": "2/3"
+        }
+      ],
+      "answer": "1/2",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・さいころ",
+        "sourceFile": "nyushi_sugaku_kakuritsu.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_kakuritsu-003",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "さいころ",
+      "prompt": "サイコロ1回で3の倍数の確率は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "3の倍数は3と6の2通りなので 2/6＝1/3 です。",
+      "choices": [
+        {
+          "value": "1/2",
+          "display": "1/2"
+        },
+        {
+          "value": "1/6",
+          "display": "1/6"
+        },
+        {
+          "value": "1/3",
+          "display": "1/3"
+        }
+      ],
+      "answer": "1/3",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・さいころ",
+        "sourceFile": "nyushi_sugaku_kakuritsu.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_kakuritsu-004",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "さいころ",
+      "prompt": "サイコロ1回で4の目の確率は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "4の目は1通りなので 1/6 です。",
+      "choices": [
+        {
+          "value": "1/6",
+          "display": "1/6"
+        },
+        {
+          "value": "1/2",
+          "display": "1/2"
+        },
+        {
+          "value": "1/3",
+          "display": "1/3"
+        }
+      ],
+      "answer": "1/6",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・さいころ",
+        "sourceFile": "nyushi_sugaku_kakuritsu.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_kakuritsu-005",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "さいころ",
+      "prompt": "サイコロ1回で1の目の確率は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "1の目は1通りなので 1/6 です。",
+      "choices": [
+        {
+          "value": "1/2",
+          "display": "1/2"
+        },
+        {
+          "value": "1/6",
+          "display": "1/6"
+        },
+        {
+          "value": "1/3",
+          "display": "1/3"
+        }
+      ],
+      "answer": "1/6",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・さいころ",
+        "sourceFile": "nyushi_sugaku_kakuritsu.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_kakuritsu-006",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "さいころ",
+      "prompt": "サイコロ1回で6の目の確率は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "6の目は1通りなので 1/6 です。",
+      "choices": [
+        {
+          "value": "1/2",
+          "display": "1/2"
+        },
+        {
+          "value": "1/3",
+          "display": "1/3"
+        },
+        {
+          "value": "1/6",
+          "display": "1/6"
+        }
+      ],
+      "answer": "1/6",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・さいころ",
+        "sourceFile": "nyushi_sugaku_kakuritsu.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_kakuritsu-007",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "さいころ",
+      "prompt": "サイコロ1回で2の目の確率は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "2の目は1通りなので 1/6 です。",
+      "choices": [
+        {
+          "value": "1/6",
+          "display": "1/6"
+        },
+        {
+          "value": "1/2",
+          "display": "1/2"
+        },
+        {
+          "value": "1/3",
+          "display": "1/3"
+        }
+      ],
+      "answer": "1/6",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・さいころ",
+        "sourceFile": "nyushi_sugaku_kakuritsu.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_kakuritsu-008",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "さいころ",
+      "prompt": "サイコロ1回で5の目の確率は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "5の目は1通りなので 1/6 です。",
+      "choices": [
+        {
+          "value": "1/2",
+          "display": "1/2"
+        },
+        {
+          "value": "1/6",
+          "display": "1/6"
+        },
+        {
+          "value": "1/3",
+          "display": "1/3"
+        }
+      ],
+      "answer": "1/6",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・さいころ",
+        "sourceFile": "nyushi_sugaku_kakuritsu.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_kakuritsu-009",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "さいころ",
+      "prompt": "サイコロ1回で3以下の確率は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "3以下は3通りなので 3/6＝1/2 です。",
+      "choices": [
+        {
+          "value": "1/3",
+          "display": "1/3"
+        },
+        {
+          "value": "2/3",
+          "display": "2/3"
+        },
+        {
+          "value": "1/2",
+          "display": "1/2"
+        }
+      ],
+      "answer": "1/2",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・さいころ",
+        "sourceFile": "nyushi_sugaku_kakuritsu.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_kakuritsu-010",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "さいころ",
+      "prompt": "サイコロ1回で4以上の確率は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "4以上は3通りなので 3/6＝1/2 です。",
+      "choices": [
+        {
+          "value": "1/2",
+          "display": "1/2"
+        },
+        {
+          "value": "1/3",
+          "display": "1/3"
+        },
+        {
+          "value": "2/3",
+          "display": "2/3"
+        }
+      ],
+      "answer": "1/2",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・さいころ",
+        "sourceFile": "nyushi_sugaku_kakuritsu.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_kakuritsu-011",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "さいころ",
+      "prompt": "サイコロ2個の和が7の確率は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "和7になる組は6通りなので 6÷36＝1/6 です。",
+      "choices": [
+        {
+          "value": "1/12",
+          "display": "1/12"
+        },
+        {
+          "value": "1/6",
+          "display": "1/6"
+        },
+        {
+          "value": "5/36",
+          "display": "5/36"
+        }
+      ],
+      "answer": "1/6",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・さいころ2個",
+        "sourceFile": "nyushi_sugaku_kakuritsu.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_kakuritsu-012",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "さいころ",
+      "prompt": "サイコロ2個の和が8の確率は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "和8になる組は5通りなので 5÷36＝5/36 です。",
+      "choices": [
+        {
+          "value": "1/6",
+          "display": "1/6"
+        },
+        {
+          "value": "1/12",
+          "display": "1/12"
+        },
+        {
+          "value": "5/36",
+          "display": "5/36"
+        }
+      ],
+      "answer": "5/36",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・さいころ2個",
+        "sourceFile": "nyushi_sugaku_kakuritsu.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_kakuritsu-013",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "さいころ",
+      "prompt": "サイコロ2個の和が9の確率は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "和9になる組は4通りなので 4÷36＝1/9 です。",
+      "choices": [
+        {
+          "value": "1/9",
+          "display": "1/9"
+        },
+        {
+          "value": "1/12",
+          "display": "1/12"
+        },
+        {
+          "value": "5/36",
+          "display": "5/36"
+        }
+      ],
+      "answer": "1/9",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・さいころ2個",
+        "sourceFile": "nyushi_sugaku_kakuritsu.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_kakuritsu-014",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "さいころ",
+      "prompt": "サイコロ2個の和が10の確率は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "和10になる組は3通りなので 3÷36＝1/12 です。",
+      "choices": [
+        {
+          "value": "1/6",
+          "display": "1/6"
+        },
+        {
+          "value": "1/12",
+          "display": "1/12"
+        },
+        {
+          "value": "5/36",
+          "display": "5/36"
+        }
+      ],
+      "answer": "1/12",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・さいころ2個",
+        "sourceFile": "nyushi_sugaku_kakuritsu.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_kakuritsu-015",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "さいころ",
+      "prompt": "サイコロ2個の和が11の確率は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "和11になる組は2通りなので 2÷36＝1/18 です。",
+      "choices": [
+        {
+          "value": "1/12",
+          "display": "1/12"
+        },
+        {
+          "value": "5/36",
+          "display": "5/36"
+        },
+        {
+          "value": "1/18",
+          "display": "1/18"
+        }
+      ],
+      "answer": "1/18",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・さいころ2個",
+        "sourceFile": "nyushi_sugaku_kakuritsu.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_kakuritsu-016",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "さいころ",
+      "prompt": "サイコロ2個の和が12の確率は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "和12になる組は1通りなので 1÷36＝1/36 です。",
+      "choices": [
+        {
+          "value": "1/36",
+          "display": "1/36"
+        },
+        {
+          "value": "1/12",
+          "display": "1/12"
+        },
+        {
+          "value": "5/36",
+          "display": "5/36"
+        }
+      ],
+      "answer": "1/36",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・さいころ2個",
+        "sourceFile": "nyushi_sugaku_kakuritsu.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_kakuritsu-017",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "さいころ",
+      "prompt": "サイコロ2個の和が4の確率は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "和4になる組は3通りなので 3÷36＝1/12 です。",
+      "choices": [
+        {
+          "value": "1/6",
+          "display": "1/6"
+        },
+        {
+          "value": "1/12",
+          "display": "1/12"
+        },
+        {
+          "value": "5/36",
+          "display": "5/36"
+        }
+      ],
+      "answer": "1/12",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・さいころ2個",
+        "sourceFile": "nyushi_sugaku_kakuritsu.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_kakuritsu-018",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "さいころ",
+      "prompt": "サイコロ2個の和が5の確率は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "和5になる組は4通りなので 4÷36＝1/9 です。",
+      "choices": [
+        {
+          "value": "1/12",
+          "display": "1/12"
+        },
+        {
+          "value": "5/36",
+          "display": "5/36"
+        },
+        {
+          "value": "1/9",
+          "display": "1/9"
+        }
+      ],
+      "answer": "1/9",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・さいころ2個",
+        "sourceFile": "nyushi_sugaku_kakuritsu.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_kakuritsu-019",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "さいころ",
+      "prompt": "サイコロ2個の和が6の確率は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "和6になる組は5通りなので 5÷36＝5/36 です。",
+      "choices": [
+        {
+          "value": "5/36",
+          "display": "5/36"
+        },
+        {
+          "value": "1/6",
+          "display": "1/6"
+        },
+        {
+          "value": "1/12",
+          "display": "1/12"
+        }
+      ],
+      "answer": "5/36",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・さいころ2個",
+        "sourceFile": "nyushi_sugaku_kakuritsu.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_kakuritsu-020",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "さいころ",
+      "prompt": "サイコロ2個の和が3の確率は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "和3になる組は2通りなので 2÷36＝1/18 です。",
+      "choices": [
+        {
+          "value": "1/12",
+          "display": "1/12"
+        },
+        {
+          "value": "1/18",
+          "display": "1/18"
+        },
+        {
+          "value": "5/36",
+          "display": "5/36"
+        }
+      ],
+      "answer": "1/18",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・さいころ2個",
+        "sourceFile": "nyushi_sugaku_kakuritsu.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_kakuritsu-021",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "さいころ",
+      "prompt": "サイコロ2個で同じ目の確率は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "同じ目は6通りなので 6/36＝1/6 です。",
+      "choices": [
+        {
+          "value": "1/4",
+          "display": "1/4"
+        },
+        {
+          "value": "1/3",
+          "display": "1/3"
+        },
+        {
+          "value": "1/6",
+          "display": "1/6"
+        }
+      ],
+      "answer": "1/6",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・さいころ2個",
+        "sourceFile": "nyushi_sugaku_kakuritsu.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_kakuritsu-022",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "さいころ",
+      "prompt": "サイコロ2個で異なる目の確率は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "異なる目は30通りなので 30/36＝5/6 です。",
+      "choices": [
+        {
+          "value": "5/6",
+          "display": "5/6"
+        },
+        {
+          "value": "1/2",
+          "display": "1/2"
+        },
+        {
+          "value": "2/3",
+          "display": "2/3"
+        }
+      ],
+      "answer": "5/6",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・さいころ2個",
+        "sourceFile": "nyushi_sugaku_kakuritsu.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_kakuritsu-023",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "さいころ",
+      "prompt": "サイコロ2個の大きい方が6の確率は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "大きい方が6になるのは11通りなので 11/36 です。",
+      "choices": [
+        {
+          "value": "1/4",
+          "display": "1/4"
+        },
+        {
+          "value": "11/36",
+          "display": "11/36"
+        },
+        {
+          "value": "7/36",
+          "display": "7/36"
+        }
+      ],
+      "answer": "11/36",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・さいころ2個",
+        "sourceFile": "nyushi_sugaku_kakuritsu.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_kakuritsu-024",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "さいころ",
+      "prompt": "サイコロ2個の大きい方が5の確率は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "大きい方が5になるのは9通りなので 9/36＝1/4 です。",
+      "choices": [
+        {
+          "value": "1/6",
+          "display": "1/6"
+        },
+        {
+          "value": "7/36",
+          "display": "7/36"
+        },
+        {
+          "value": "1/4",
+          "display": "1/4"
+        }
+      ],
+      "answer": "1/4",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・さいころ2個",
+        "sourceFile": "nyushi_sugaku_kakuritsu.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_kakuritsu-025",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "さいころ",
+      "prompt": "サイコロ2個の大きい方が4の確率は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "大きい方が4になるのは7通りなので 7/36 です。",
+      "choices": [
+        {
+          "value": "7/36",
+          "display": "7/36"
+        },
+        {
+          "value": "1/12",
+          "display": "1/12"
+        },
+        {
+          "value": "1/6",
+          "display": "1/6"
+        }
+      ],
+      "answer": "7/36",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・さいころ2個",
+        "sourceFile": "nyushi_sugaku_kakuritsu.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_kakuritsu-026",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "さいころ",
+      "prompt": "サイコロ2個の大きい方が3の確率は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "大きい方が3になるのは5通りなので 5/36 です。",
+      "choices": [
+        {
+          "value": "1/6",
+          "display": "1/6"
+        },
+        {
+          "value": "5/36",
+          "display": "5/36"
+        },
+        {
+          "value": "7/36",
+          "display": "7/36"
+        }
+      ],
+      "answer": "5/36",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・さいころ2個",
+        "sourceFile": "nyushi_sugaku_kakuritsu.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_kakuritsu-027",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "さいころ",
+      "prompt": "サイコロ2個の和が2の確率は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "和2になる組は1通りなので 1÷36＝1/36 です。",
+      "choices": [
+        {
+          "value": "1/12",
+          "display": "1/12"
+        },
+        {
+          "value": "5/36",
+          "display": "5/36"
+        },
+        {
+          "value": "1/36",
+          "display": "1/36"
+        }
+      ],
+      "answer": "1/36",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・さいころ2個",
+        "sourceFile": "nyushi_sugaku_kakuritsu.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_kakuritsu-028",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "さいころ",
+      "prompt": "サイコロ2個の和が13の確率は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "和13になる組は0通りなので 0 です。",
+      "choices": [
+        {
+          "value": "0",
+          "display": "0"
+        },
+        {
+          "value": "1/36",
+          "display": "1/36"
+        },
+        {
+          "value": "1/12",
+          "display": "1/12"
+        }
+      ],
+      "answer": "0",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・さいころ2個",
+        "sourceFile": "nyushi_sugaku_kakuritsu.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_kakuritsu-029",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "さいころ",
+      "prompt": "サイコロ1回で素数の目の確率は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "素数は2,3,5の3通りなので 3/6＝1/2 です。",
+      "choices": [
+        {
+          "value": "1/4",
+          "display": "1/4"
+        },
+        {
+          "value": "1/2",
+          "display": "1/2"
+        },
+        {
+          "value": "1/3",
+          "display": "1/3"
+        }
+      ],
+      "answer": "1/2",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・さいころ",
+        "sourceFile": "nyushi_sugaku_kakuritsu.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_kakuritsu-030",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "さいころ",
+      "prompt": "サイコロ1回で5以上の確率は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "5以上は2通りなので 2/6＝1/3 です。",
+      "choices": [
+        {
+          "value": "1/2",
+          "display": "1/2"
+        },
+        {
+          "value": "2/3",
+          "display": "2/3"
+        },
+        {
+          "value": "1/3",
+          "display": "1/3"
+        }
+      ],
+      "answer": "1/3",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・さいころ",
+        "sourceFile": "nyushi_sugaku_kakuritsu.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_kakuritsu-031",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "さいころ",
+      "prompt": "サイコロ2個の和が14の確率は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "和14になる組は0通りなので 0 です。",
+      "choices": [
+        {
+          "value": "0",
+          "display": "0"
+        },
+        {
+          "value": "1/36",
+          "display": "1/36"
+        },
+        {
+          "value": "1/12",
+          "display": "1/12"
+        }
+      ],
+      "answer": "0",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・さいころ2個",
+        "sourceFile": "nyushi_sugaku_kakuritsu.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_kakuritsu-032",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "硬貨",
+      "prompt": "硬貨1回で表の確率は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "表か裏の2通りのうち1通りなので 1/2 です。",
+      "choices": [
+        {
+          "value": "1/4",
+          "display": "1/4"
+        },
+        {
+          "value": "1/2",
+          "display": "1/2"
+        },
+        {
+          "value": "1/3",
+          "display": "1/3"
+        }
+      ],
+      "answer": "1/2",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・硬貨",
+        "sourceFile": "nyushi_sugaku_kakuritsu.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_kakuritsu-033",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "硬貨",
+      "prompt": "硬貨2回とも表の確率は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "表が2回続くので (1/2)^2＝1/4 です。",
+      "choices": [
+        {
+          "value": "1/2",
+          "display": "1/2"
+        },
+        {
+          "value": "1/8",
+          "display": "1/8"
+        },
+        {
+          "value": "1/4",
+          "display": "1/4"
+        }
+      ],
+      "answer": "1/4",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・硬貨",
+        "sourceFile": "nyushi_sugaku_kakuritsu.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_kakuritsu-034",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "硬貨",
+      "prompt": "硬貨3回とも表の確率は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "表が3回続くので (1/2)^3＝1/8 です。",
+      "choices": [
+        {
+          "value": "1/8",
+          "display": "1/8"
+        },
+        {
+          "value": "1/2",
+          "display": "1/2"
+        },
+        {
+          "value": "3/8",
+          "display": "3/8"
+        }
+      ],
+      "answer": "1/8",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・硬貨",
+        "sourceFile": "nyushi_sugaku_kakuritsu.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_kakuritsu-035",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "硬貨",
+      "prompt": "硬貨2回で表がちょうど1回の確率は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "表が1回の並びは2通りなので 1/2 です。",
+      "choices": [
+        {
+          "value": "1/4",
+          "display": "1/4"
+        },
+        {
+          "value": "1/2",
+          "display": "1/2"
+        },
+        {
+          "value": "1/3",
+          "display": "1/3"
+        }
+      ],
+      "answer": "1/2",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・硬貨",
+        "sourceFile": "nyushi_sugaku_kakuritsu.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_kakuritsu-036",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "硬貨",
+      "prompt": "硬貨3回で表がちょうど1回の確率は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "表が1回の並びは3通りなので 3/8 です。",
+      "choices": [
+        {
+          "value": "1/8",
+          "display": "1/8"
+        },
+        {
+          "value": "1/9",
+          "display": "1/9"
+        },
+        {
+          "value": "3/8",
+          "display": "3/8"
+        }
+      ],
+      "answer": "3/8",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・硬貨",
+        "sourceFile": "nyushi_sugaku_kakuritsu.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_kakuritsu-037",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "硬貨",
+      "prompt": "硬貨4回で表がちょうど1回の確率は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "表が1回の並びは16通りのうち4通りなので 4/16＝1/4 です。",
+      "choices": [
+        {
+          "value": "1/4",
+          "display": "1/4"
+        },
+        {
+          "value": "1/8",
+          "display": "1/8"
+        },
+        {
+          "value": "1/16",
+          "display": "1/16"
+        }
+      ],
+      "answer": "1/4",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・硬貨",
+        "sourceFile": "nyushi_sugaku_kakuritsu.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_kakuritsu-038",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "硬貨",
+      "prompt": "硬貨1回で裏の確率は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "裏は2通りのうち1通りなので 1/2 です。",
+      "choices": [
+        {
+          "value": "1/4",
+          "display": "1/4"
+        },
+        {
+          "value": "1/2",
+          "display": "1/2"
+        },
+        {
+          "value": "1/3",
+          "display": "1/3"
+        }
+      ],
+      "answer": "1/2",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・硬貨",
+        "sourceFile": "nyushi_sugaku_kakuritsu.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_kakuritsu-039",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "硬貨",
+      "prompt": "硬貨2回で裏が2回の確率は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "裏が2回続くのは4通りのうち1通りなので 1/4 です。",
+      "choices": [
+        {
+          "value": "1/2",
+          "display": "1/2"
+        },
+        {
+          "value": "1/8",
+          "display": "1/8"
+        },
+        {
+          "value": "1/4",
+          "display": "1/4"
+        }
+      ],
+      "answer": "1/4",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・硬貨",
+        "sourceFile": "nyushi_sugaku_kakuritsu.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_kakuritsu-040",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "硬貨",
+      "prompt": "硬貨3回で裏が3回の確率は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "裏が3回続くのは8通りのうち1通りなので 1/8 です。",
+      "choices": [
+        {
+          "value": "1/8",
+          "display": "1/8"
+        },
+        {
+          "value": "1/2",
+          "display": "1/2"
+        },
+        {
+          "value": "3/8",
+          "display": "3/8"
+        }
+      ],
+      "answer": "1/8",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・硬貨",
+        "sourceFile": "nyushi_sugaku_kakuritsu.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_kakuritsu-041",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "硬貨",
+      "prompt": "硬貨2回で表と裏が1回ずつの確率は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "表裏と裏表の2通りなので 2÷4＝1/2 です。",
+      "choices": [
+        {
+          "value": "1/4",
+          "display": "1/4"
+        },
+        {
+          "value": "1/2",
+          "display": "1/2"
+        },
+        {
+          "value": "1/3",
+          "display": "1/3"
+        }
+      ],
+      "answer": "1/2",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・硬貨",
+        "sourceFile": "nyushi_sugaku_kakuritsu.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_kakuritsu-042",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "硬貨",
+      "prompt": "硬貨4回とも表の確率は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "表が4回続くので (1/2)^4＝1/16 です。",
+      "choices": [
+        {
+          "value": "1/2",
+          "display": "1/2"
+        },
+        {
+          "value": "1/4",
+          "display": "1/4"
+        },
+        {
+          "value": "1/16",
+          "display": "1/16"
+        }
+      ],
+      "answer": "1/16",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・硬貨",
+        "sourceFile": "nyushi_sugaku_kakuritsu.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_kakuritsu-043",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "硬貨",
+      "prompt": "硬貨4回で裏が1回以上の確率は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "裏0回以外なので 1−1/16＝15/16 です。",
+      "choices": [
+        {
+          "value": "15/16",
+          "display": "15/16"
+        },
+        {
+          "value": "1/2",
+          "display": "1/2"
+        },
+        {
+          "value": "1/4",
+          "display": "1/4"
+        }
+      ],
+      "answer": "15/16",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・硬貨",
+        "sourceFile": "nyushi_sugaku_kakuritsu.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_kakuritsu-044",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "硬貨",
+      "prompt": "硬貨3回で表がちょうど2回の確率は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "表が2回の並びは3通りなので 3/8 です。",
+      "choices": [
+        {
+          "value": "1/8",
+          "display": "1/8"
+        },
+        {
+          "value": "3/8",
+          "display": "3/8"
+        },
+        {
+          "value": "1/9",
+          "display": "1/9"
+        }
+      ],
+      "answer": "3/8",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・硬貨",
+        "sourceFile": "nyushi_sugaku_kakuritsu.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_kakuritsu-045",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "硬貨",
+      "prompt": "硬貨5回とも表の確率は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "表が5回続くので (1/2)^5＝1/32 です。",
+      "choices": [
+        {
+          "value": "1/2",
+          "display": "1/2"
+        },
+        {
+          "value": "5/32",
+          "display": "5/32"
+        },
+        {
+          "value": "1/32",
+          "display": "1/32"
+        }
+      ],
+      "answer": "1/32",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・硬貨",
+        "sourceFile": "nyushi_sugaku_kakuritsu.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_kakuritsu-046",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "玉とカード",
+      "prompt": "赤1個白1個の袋で赤を取る確率は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "赤は2個のうち1個なので 1/2 です。",
+      "choices": [
+        {
+          "value": "1/2",
+          "display": "1/2"
+        },
+        {
+          "value": "1/4",
+          "display": "1/4"
+        },
+        {
+          "value": "1/3",
+          "display": "1/3"
+        }
+      ],
+      "answer": "1/2",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・袋",
+        "sourceFile": "nyushi_sugaku_kakuritsu.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_kakuritsu-047",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "玉とカード",
+      "prompt": "赤1個白1個の袋で白を取る確率は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "白は2個のうち1個なので 1/2 です。",
+      "choices": [
+        {
+          "value": "1/4",
+          "display": "1/4"
+        },
+        {
+          "value": "1/2",
+          "display": "1/2"
+        },
+        {
+          "value": "1/3",
+          "display": "1/3"
+        }
+      ],
+      "answer": "1/2",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・袋",
+        "sourceFile": "nyushi_sugaku_kakuritsu.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_kakuritsu-048",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "玉とカード",
+      "prompt": "赤1個白2個の袋で赤を取る確率は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "赤は3個のうち1個なので 1/3 です。",
+      "choices": [
+        {
+          "value": "1/4",
+          "display": "1/4"
+        },
+        {
+          "value": "2/3",
+          "display": "2/3"
+        },
+        {
+          "value": "1/3",
+          "display": "1/3"
+        }
+      ],
+      "answer": "1/3",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・袋",
+        "sourceFile": "nyushi_sugaku_kakuritsu.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_kakuritsu-049",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "玉とカード",
+      "prompt": "赤1個白2個の袋で白を取る確率は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "白は3個のうち2個なので 2/3 です。",
+      "choices": [
+        {
+          "value": "2/3",
+          "display": "2/3"
+        },
+        {
+          "value": "1/4",
+          "display": "1/4"
+        },
+        {
+          "value": "1/3",
+          "display": "1/3"
+        }
+      ],
+      "answer": "2/3",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・袋",
+        "sourceFile": "nyushi_sugaku_kakuritsu.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_kakuritsu-050",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "玉とカード",
+      "prompt": "赤2個白1個の袋で赤を取る確率は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "赤は3個のうち2個なので 2/3 です。",
+      "choices": [
+        {
+          "value": "1/2",
+          "display": "1/2"
+        },
+        {
+          "value": "2/3",
+          "display": "2/3"
+        },
+        {
+          "value": "1/3",
+          "display": "1/3"
+        }
+      ],
+      "answer": "2/3",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・袋",
+        "sourceFile": "nyushi_sugaku_kakuritsu.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_kakuritsu-051",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "玉とカード",
+      "prompt": "赤2個白1個の袋で白を取る確率は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "白は3個のうち1個なので 1/3 です。",
+      "choices": [
+        {
+          "value": "1/4",
+          "display": "1/4"
+        },
+        {
+          "value": "2/3",
+          "display": "2/3"
+        },
+        {
+          "value": "1/3",
+          "display": "1/3"
+        }
+      ],
+      "answer": "1/3",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・袋",
+        "sourceFile": "nyushi_sugaku_kakuritsu.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_kakuritsu-052",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "玉とカード",
+      "prompt": "赤2個白3個の袋で赤を取る確率は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "赤は5個のうち2個なので 2/5 です。",
+      "choices": [
+        {
+          "value": "2/5",
+          "display": "2/5"
+        },
+        {
+          "value": "3/5",
+          "display": "3/5"
+        },
+        {
+          "value": "1/5",
+          "display": "1/5"
+        }
+      ],
+      "answer": "2/5",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・袋",
+        "sourceFile": "nyushi_sugaku_kakuritsu.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_kakuritsu-053",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "玉とカード",
+      "prompt": "赤2個白3個の袋で白を取る確率は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "白は5個のうち3個なので 3/5 です。",
+      "choices": [
+        {
+          "value": "4/5",
+          "display": "4/5"
+        },
+        {
+          "value": "3/5",
+          "display": "3/5"
+        },
+        {
+          "value": "2/5",
+          "display": "2/5"
+        }
+      ],
+      "answer": "3/5",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・袋",
+        "sourceFile": "nyushi_sugaku_kakuritsu.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_kakuritsu-054",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "玉とカード",
+      "prompt": "赤3個白2個の袋で赤を取る確率は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "赤は5個のうち3個なので 3/5 です。",
+      "choices": [
+        {
+          "value": "4/5",
+          "display": "4/5"
+        },
+        {
+          "value": "2/5",
+          "display": "2/5"
+        },
+        {
+          "value": "3/5",
+          "display": "3/5"
+        }
+      ],
+      "answer": "3/5",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・袋",
+        "sourceFile": "nyushi_sugaku_kakuritsu.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_kakuritsu-055",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "玉とカード",
+      "prompt": "赤3個白2個の袋で白を取る確率は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "白は5個のうち2個なので 2/5 です。",
+      "choices": [
+        {
+          "value": "2/5",
+          "display": "2/5"
+        },
+        {
+          "value": "3/5",
+          "display": "3/5"
+        },
+        {
+          "value": "1/5",
+          "display": "1/5"
+        }
+      ],
+      "answer": "2/5",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・袋",
+        "sourceFile": "nyushi_sugaku_kakuritsu.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_kakuritsu-056",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "玉とカード",
+      "prompt": "赤1個白4個の袋で赤を取る確率は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "赤は5個のうち1個なので 1/5 です。",
+      "choices": [
+        {
+          "value": "1/6",
+          "display": "1/6"
+        },
+        {
+          "value": "1/5",
+          "display": "1/5"
+        },
+        {
+          "value": "4/5",
+          "display": "4/5"
+        }
+      ],
+      "answer": "1/5",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・袋",
+        "sourceFile": "nyushi_sugaku_kakuritsu.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_kakuritsu-057",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "玉とカード",
+      "prompt": "赤1個白4個の袋で白を取る確率は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "白は5個のうち4個なので 4/5 です。",
+      "choices": [
+        {
+          "value": "1/5",
+          "display": "1/5"
+        },
+        {
+          "value": "1/6",
+          "display": "1/6"
+        },
+        {
+          "value": "4/5",
+          "display": "4/5"
+        }
+      ],
+      "answer": "4/5",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・袋",
+        "sourceFile": "nyushi_sugaku_kakuritsu.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_kakuritsu-058",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "玉とカード",
+      "prompt": "赤4個白1個の袋で赤を取る確率は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "赤は5個のうち4個なので 4/5 です。",
+      "choices": [
+        {
+          "value": "4/5",
+          "display": "4/5"
+        },
+        {
+          "value": "1/5",
+          "display": "1/5"
+        },
+        {
+          "value": "2/3",
+          "display": "2/3"
+        }
+      ],
+      "answer": "4/5",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・袋",
+        "sourceFile": "nyushi_sugaku_kakuritsu.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_kakuritsu-059",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "玉とカード",
+      "prompt": "赤4個白1個の袋で白を取る確率は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "白は5個のうち1個なので 1/5 です。",
+      "choices": [
+        {
+          "value": "1/6",
+          "display": "1/6"
+        },
+        {
+          "value": "1/5",
+          "display": "1/5"
+        },
+        {
+          "value": "4/5",
+          "display": "4/5"
+        }
+      ],
+      "answer": "1/5",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・袋",
+        "sourceFile": "nyushi_sugaku_kakuritsu.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_kakuritsu-060",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "玉とカード",
+      "prompt": "赤2個白5個の袋で赤を取る確率は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "赤は7個のうち2個なので 2/7 です。",
+      "choices": [
+        {
+          "value": "3/7",
+          "display": "3/7"
+        },
+        {
+          "value": "1/7",
+          "display": "1/7"
+        },
+        {
+          "value": "2/7",
+          "display": "2/7"
+        }
+      ],
+      "answer": "2/7",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・袋",
+        "sourceFile": "nyushi_sugaku_kakuritsu.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_kakuritsu-061",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "玉とカード",
+      "prompt": "赤2個白5個の袋で白を取る確率は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "白は7個のうち5個なので 5/7 です。",
+      "choices": [
+        {
+          "value": "5/7",
+          "display": "5/7"
+        },
+        {
+          "value": "6/7",
+          "display": "6/7"
+        },
+        {
+          "value": "4/7",
+          "display": "4/7"
+        }
+      ],
+      "answer": "5/7",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・袋",
+        "sourceFile": "nyushi_sugaku_kakuritsu.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_kakuritsu-062",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "玉とカード",
+      "prompt": "赤5個白2個の袋で赤を取る確率は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "赤は7個のうち5個なので 5/7 です。",
+      "choices": [
+        {
+          "value": "6/7",
+          "display": "6/7"
+        },
+        {
+          "value": "5/7",
+          "display": "5/7"
+        },
+        {
+          "value": "4/7",
+          "display": "4/7"
+        }
+      ],
+      "answer": "5/7",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・袋",
+        "sourceFile": "nyushi_sugaku_kakuritsu.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_kakuritsu-063",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "玉とカード",
+      "prompt": "赤5個白2個の袋で白を取る確率は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "白は7個のうち2個なので 2/7 です。",
+      "choices": [
+        {
+          "value": "3/7",
+          "display": "3/7"
+        },
+        {
+          "value": "1/7",
+          "display": "1/7"
+        },
+        {
+          "value": "2/7",
+          "display": "2/7"
+        }
+      ],
+      "answer": "2/7",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・袋",
+        "sourceFile": "nyushi_sugaku_kakuritsu.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_kakuritsu-064",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "玉とカード",
+      "prompt": "赤3個白4個の袋で赤を取る確率は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "赤は7個のうち3個なので 3/7 です。",
+      "choices": [
+        {
+          "value": "3/7",
+          "display": "3/7"
+        },
+        {
+          "value": "4/7",
+          "display": "4/7"
+        },
+        {
+          "value": "2/7",
+          "display": "2/7"
+        }
+      ],
+      "answer": "3/7",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・袋",
+        "sourceFile": "nyushi_sugaku_kakuritsu.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_kakuritsu-065",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "玉とカード",
+      "prompt": "赤3個白4個の袋で白を取る確率は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "白は7個のうち4個なので 4/7 です。",
+      "choices": [
+        {
+          "value": "5/7",
+          "display": "5/7"
+        },
+        {
+          "value": "4/7",
+          "display": "4/7"
+        },
+        {
+          "value": "3/7",
+          "display": "3/7"
+        }
+      ],
+      "answer": "4/7",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・袋",
+        "sourceFile": "nyushi_sugaku_kakuritsu.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_kakuritsu-066",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "玉とカード",
+      "prompt": "1〜10のカードで2の倍数の確率は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "倍数は5枚なので 5/10＝1/2 です。",
+      "choices": [
+        {
+          "value": "1/4",
+          "display": "1/4"
+        },
+        {
+          "value": "1/3",
+          "display": "1/3"
+        },
+        {
+          "value": "1/2",
+          "display": "1/2"
+        }
+      ],
+      "answer": "1/2",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・カード",
+        "sourceFile": "nyushi_sugaku_kakuritsu.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_kakuritsu-067",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "玉とカード",
+      "prompt": "1〜10のカードで5の倍数の確率は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "倍数は2枚なので 2/10＝1/5 です。",
+      "choices": [
+        {
+          "value": "1/5",
+          "display": "1/5"
+        },
+        {
+          "value": "1/4",
+          "display": "1/4"
+        },
+        {
+          "value": "1/3",
+          "display": "1/3"
+        }
+      ],
+      "answer": "1/5",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・カード",
+        "sourceFile": "nyushi_sugaku_kakuritsu.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_kakuritsu-068",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "玉とカード",
+      "prompt": "1〜12のカードで3の倍数の確率は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "倍数は4枚なので 4/12＝1/3 です。",
+      "choices": [
+        {
+          "value": "1/2",
+          "display": "1/2"
+        },
+        {
+          "value": "1/3",
+          "display": "1/3"
+        },
+        {
+          "value": "2/3",
+          "display": "2/3"
+        }
+      ],
+      "answer": "1/3",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・カード",
+        "sourceFile": "nyushi_sugaku_kakuritsu.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_kakuritsu-069",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "玉とカード",
+      "prompt": "1〜12のカードで4の倍数の確率は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "倍数は3枚なので 3/12＝1/4 です。",
+      "choices": [
+        {
+          "value": "1/2",
+          "display": "1/2"
+        },
+        {
+          "value": "1/3",
+          "display": "1/3"
+        },
+        {
+          "value": "1/4",
+          "display": "1/4"
+        }
+      ],
+      "answer": "1/4",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・カード",
+        "sourceFile": "nyushi_sugaku_kakuritsu.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_kakuritsu-070",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "玉とカード",
+      "prompt": "1〜9のカードで3の倍数の確率は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "倍数は3枚なので 3/9＝1/3 です。",
+      "choices": [
+        {
+          "value": "1/3",
+          "display": "1/3"
+        },
+        {
+          "value": "1/2",
+          "display": "1/2"
+        },
+        {
+          "value": "2/3",
+          "display": "2/3"
+        }
+      ],
+      "answer": "1/3",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・カード",
+        "sourceFile": "nyushi_sugaku_kakuritsu.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_kakuritsu-071",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "玉とカード",
+      "prompt": "1〜8のカードで2の倍数の確率は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "倍数は4枚なので 4/8＝1/2 です。",
+      "choices": [
+        {
+          "value": "1/4",
+          "display": "1/4"
+        },
+        {
+          "value": "1/2",
+          "display": "1/2"
+        },
+        {
+          "value": "1/3",
+          "display": "1/3"
+        }
+      ],
+      "answer": "1/2",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・カード",
+        "sourceFile": "nyushi_sugaku_kakuritsu.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_kakuritsu-072",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "玉とカード",
+      "prompt": "1〜8のカードで4の倍数の確率は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "倍数は2枚なので 2/8＝1/4 です。",
+      "choices": [
+        {
+          "value": "1/2",
+          "display": "1/2"
+        },
+        {
+          "value": "1/3",
+          "display": "1/3"
+        },
+        {
+          "value": "1/4",
+          "display": "1/4"
+        }
+      ],
+      "answer": "1/4",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・カード",
+        "sourceFile": "nyushi_sugaku_kakuritsu.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_kakuritsu-073",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "玉とカード",
+      "prompt": "1〜15のカードで3の倍数の確率は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "倍数は5枚なので 5/15＝1/3 です。",
+      "choices": [
+        {
+          "value": "1/3",
+          "display": "1/3"
+        },
+        {
+          "value": "1/2",
+          "display": "1/2"
+        },
+        {
+          "value": "2/3",
+          "display": "2/3"
+        }
+      ],
+      "answer": "1/3",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・カード",
+        "sourceFile": "nyushi_sugaku_kakuritsu.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_kakuritsu-074",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "玉とカード",
+      "prompt": "1〜15のカードで5の倍数の確率は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "倍数は3枚なので 3/15＝1/5 です。",
+      "choices": [
+        {
+          "value": "1/4",
+          "display": "1/4"
+        },
+        {
+          "value": "1/5",
+          "display": "1/5"
+        },
+        {
+          "value": "1/3",
+          "display": "1/3"
+        }
+      ],
+      "answer": "1/5",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・カード",
+        "sourceFile": "nyushi_sugaku_kakuritsu.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_kakuritsu-075",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "玉とカード",
+      "prompt": "1〜8のカードで3の倍数の確率は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "倍数は2枚なので 2/8＝1/4 です。",
+      "choices": [
+        {
+          "value": "1/2",
+          "display": "1/2"
+        },
+        {
+          "value": "1/3",
+          "display": "1/3"
+        },
+        {
+          "value": "1/4",
+          "display": "1/4"
+        }
+      ],
+      "answer": "1/4",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・カード",
+        "sourceFile": "nyushi_sugaku_kakuritsu.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_kakuritsu-076",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "玉とカード",
+      "prompt": "1〜10のカードで1〜5の確率は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "1〜5が5枚÷10枚＝1/2 です。",
+      "choices": [
+        {
+          "value": "1/2",
+          "display": "1/2"
+        },
+        {
+          "value": "1/4",
+          "display": "1/4"
+        },
+        {
+          "value": "1/3",
+          "display": "1/3"
+        }
+      ],
+      "answer": "1/2",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・カード",
+        "sourceFile": "nyushi_sugaku_kakuritsu.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_kakuritsu-077",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "玉とカード",
+      "prompt": "1〜12のカードで7〜12の確率は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "7〜12が6枚÷12枚＝1/2 です。",
+      "choices": [
+        {
+          "value": "1/4",
+          "display": "1/4"
+        },
+        {
+          "value": "1/2",
+          "display": "1/2"
+        },
+        {
+          "value": "1/3",
+          "display": "1/3"
+        }
+      ],
+      "answer": "1/2",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・カード",
+        "sourceFile": "nyushi_sugaku_kakuritsu.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_kakuritsu-078",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "玉とカード",
+      "prompt": "2〜11のカードで2〜6の確率は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "2〜6が5枚÷10枚＝1/2 です。",
+      "choices": [
+        {
+          "value": "1/4",
+          "display": "1/4"
+        },
+        {
+          "value": "1/3",
+          "display": "1/3"
+        },
+        {
+          "value": "1/2",
+          "display": "1/2"
+        }
+      ],
+      "answer": "1/2",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・カード",
+        "sourceFile": "nyushi_sugaku_kakuritsu.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_kakuritsu-079",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "玉とカード",
+      "prompt": "1〜8のカードで4以上の確率は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "4以上は5枚なので 5/8 です。",
+      "choices": [
+        {
+          "value": "5/8",
+          "display": "5/8"
+        },
+        {
+          "value": "1/2",
+          "display": "1/2"
+        },
+        {
+          "value": "1/3",
+          "display": "1/3"
+        }
+      ],
+      "answer": "5/8",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・カード",
+        "sourceFile": "nyushi_sugaku_kakuritsu.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_kakuritsu-080",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "玉とカード",
+      "prompt": "1〜9のカードで奇数の確率は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "奇数は5枚なので 5/9 です。",
+      "choices": [
+        {
+          "value": "1/2",
+          "display": "1/2"
+        },
+        {
+          "value": "5/9",
+          "display": "5/9"
+        },
+        {
+          "value": "1/3",
+          "display": "1/3"
+        }
+      ],
+      "answer": "5/9",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・カード",
+        "sourceFile": "nyushi_sugaku_kakuritsu.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_kakuritsu-081",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "場合の数",
+      "prompt": "5人から2人を選ぶ通りは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "5×4÷2＝10通りです。",
+      "choices": [
+        {
+          "value": "20",
+          "display": "20"
+        },
+        {
+          "value": "9",
+          "display": "9"
+        },
+        {
+          "value": "10",
+          "display": "10"
+        }
+      ],
+      "answer": "10",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・組合せ",
+        "sourceFile": "nyushi_sugaku_kakuritsu.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_kakuritsu-082",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "場合の数",
+      "prompt": "6人から2人を選ぶ通りは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "6×5÷2＝15通りです。",
+      "choices": [
+        {
+          "value": "15",
+          "display": "15"
+        },
+        {
+          "value": "36",
+          "display": "36"
+        },
+        {
+          "value": "30",
+          "display": "30"
+        }
+      ],
+      "answer": "15",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・組合せ",
+        "sourceFile": "nyushi_sugaku_kakuritsu.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_kakuritsu-083",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "場合の数",
+      "prompt": "7人から2人を選ぶ通りは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "7×6÷2＝21通りです。",
+      "choices": [
+        {
+          "value": "42",
+          "display": "42"
+        },
+        {
+          "value": "21",
+          "display": "21"
+        },
+        {
+          "value": "49",
+          "display": "49"
+        }
+      ],
+      "answer": "21",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・組合せ",
+        "sourceFile": "nyushi_sugaku_kakuritsu.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_kakuritsu-084",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "場合の数",
+      "prompt": "8人から2人を選ぶ通りは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "8×7÷2＝28通りです。",
+      "choices": [
+        {
+          "value": "56",
+          "display": "56"
+        },
+        {
+          "value": "64",
+          "display": "64"
+        },
+        {
+          "value": "28",
+          "display": "28"
+        }
+      ],
+      "answer": "28",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・組合せ",
+        "sourceFile": "nyushi_sugaku_kakuritsu.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_kakuritsu-085",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "場合の数",
+      "prompt": "5人から3人を選ぶ通りは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "5×4×3÷6＝10通りです。",
+      "choices": [
+        {
+          "value": "10",
+          "display": "10"
+        },
+        {
+          "value": "60",
+          "display": "60"
+        },
+        {
+          "value": "12",
+          "display": "12"
+        }
+      ],
+      "answer": "10",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・組合せ",
+        "sourceFile": "nyushi_sugaku_kakuritsu.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_kakuritsu-086",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "場合の数",
+      "prompt": "6人から3人を選ぶ通りは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "6×5×4÷6＝20通りです。",
+      "choices": [
+        {
+          "value": "120",
+          "display": "120"
+        },
+        {
+          "value": "20",
+          "display": "20"
+        },
+        {
+          "value": "60",
+          "display": "60"
+        }
+      ],
+      "answer": "20",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・組合せ",
+        "sourceFile": "nyushi_sugaku_kakuritsu.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_kakuritsu-087",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "場合の数",
+      "prompt": "7人から3人を選ぶ通りは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "7×6×5÷6＝35通りです。",
+      "choices": [
+        {
+          "value": "49",
+          "display": "49"
+        },
+        {
+          "value": "42",
+          "display": "42"
+        },
+        {
+          "value": "35",
+          "display": "35"
+        }
+      ],
+      "answer": "35",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・組合せ",
+        "sourceFile": "nyushi_sugaku_kakuritsu.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_kakuritsu-088",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "場合の数",
+      "prompt": "10人から2人を選ぶ通りは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "10×9÷2＝45通りです。",
+      "choices": [
+        {
+          "value": "45",
+          "display": "45"
+        },
+        {
+          "value": "90",
+          "display": "90"
+        },
+        {
+          "value": "100",
+          "display": "100"
+        }
+      ],
+      "answer": "45",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・組合せ",
+        "sourceFile": "nyushi_sugaku_kakuritsu.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_kakuritsu-089",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "場合の数",
+      "prompt": "4人から2人を選ぶ通りは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "4×3÷2＝6通りです。",
+      "choices": [
+        {
+          "value": "12",
+          "display": "12"
+        },
+        {
+          "value": "6",
+          "display": "6"
+        },
+        {
+          "value": "16",
+          "display": "16"
+        }
+      ],
+      "answer": "6",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・組合せ",
+        "sourceFile": "nyushi_sugaku_kakuritsu.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_kakuritsu-090",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "場合の数",
+      "prompt": "9人から2人を選ぶ通りは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "9×8÷2＝36通りです。",
+      "choices": [
+        {
+          "value": "72",
+          "display": "72"
+        },
+        {
+          "value": "81",
+          "display": "81"
+        },
+        {
+          "value": "36",
+          "display": "36"
+        }
+      ],
+      "answer": "36",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・組合せ",
+        "sourceFile": "nyushi_sugaku_kakuritsu.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_kakuritsu-091",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "場合の数",
+      "prompt": "シャツ3種類とズボン4種類の組合せは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "3×4＝12通りです。",
+      "choices": [
+        {
+          "value": "12",
+          "display": "12"
+        },
+        {
+          "value": "7",
+          "display": "7"
+        },
+        {
+          "value": "11",
+          "display": "11"
+        }
+      ],
+      "answer": "12",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・積の法則",
+        "sourceFile": "nyushi_sugaku_kakuritsu.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_kakuritsu-092",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "場合の数",
+      "prompt": "帽子2種類と手袋5種類の組合せは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "2×5＝10通りです。",
+      "choices": [
+        {
+          "value": "7",
+          "display": "7"
+        },
+        {
+          "value": "10",
+          "display": "10"
+        },
+        {
+          "value": "9",
+          "display": "9"
+        }
+      ],
+      "answer": "10",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・積の法則",
+        "sourceFile": "nyushi_sugaku_kakuritsu.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_kakuritsu-093",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "場合の数",
+      "prompt": "パン4種類と飲み物3種類の組合せは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "4×3＝12通りです。",
+      "choices": [
+        {
+          "value": "7",
+          "display": "7"
+        },
+        {
+          "value": "11",
+          "display": "11"
+        },
+        {
+          "value": "12",
+          "display": "12"
+        }
+      ],
+      "answer": "12",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・積の法則",
+        "sourceFile": "nyushi_sugaku_kakuritsu.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_kakuritsu-094",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "場合の数",
+      "prompt": "文房具3種類と色紙3種類の組合せは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "3×3＝9通りです。",
+      "choices": [
+        {
+          "value": "9",
+          "display": "9"
+        },
+        {
+          "value": "8",
+          "display": "8"
+        },
+        {
+          "value": "11",
+          "display": "11"
+        }
+      ],
+      "answer": "9",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・積の法則",
+        "sourceFile": "nyushi_sugaku_kakuritsu.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_kakuritsu-095",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "場合の数",
+      "prompt": "靴5種類と鞄2種類の組合せは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "5×2＝10通りです。",
+      "choices": [
+        {
+          "value": "9",
+          "display": "9"
+        },
+        {
+          "value": "10",
+          "display": "10"
+        },
+        {
+          "value": "12",
+          "display": "12"
+        }
+      ],
+      "answer": "10",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・積の法則",
+        "sourceFile": "nyushi_sugaku_kakuritsu.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_kakuritsu-096",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "場合の数",
+      "prompt": "味2種類とトッピング6種類の組合せは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "2×6＝12通りです。",
+      "choices": [
+        {
+          "value": "11",
+          "display": "11"
+        },
+        {
+          "value": "14",
+          "display": "14"
+        },
+        {
+          "value": "12",
+          "display": "12"
+        }
+      ],
+      "answer": "12",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・積の法則",
+        "sourceFile": "nyushi_sugaku_kakuritsu.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_kakuritsu-097",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "場合の数",
+      "prompt": "前置詞4種類と動詞5種類の組合せは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "4×5＝20通りです。",
+      "choices": [
+        {
+          "value": "20",
+          "display": "20"
+        },
+        {
+          "value": "19",
+          "display": "19"
+        },
+        {
+          "value": "22",
+          "display": "22"
+        }
+      ],
+      "answer": "20",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・積の法則",
+        "sourceFile": "nyushi_sugaku_kakuritsu.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_kakuritsu-098",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "場合の数",
+      "prompt": "駅3種類と出口5種類の組合せは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "3×5＝15通りです。",
+      "choices": [
+        {
+          "value": "17",
+          "display": "17"
+        },
+        {
+          "value": "15",
+          "display": "15"
+        },
+        {
+          "value": "14",
+          "display": "14"
+        }
+      ],
+      "answer": "15",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・積の法則",
+        "sourceFile": "nyushi_sugaku_kakuritsu.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_kakuritsu-099",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "場合の数",
+      "prompt": "弁当2種類とおかず4種類の組合せは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "2×4＝8通りです。",
+      "choices": [
+        {
+          "value": "6",
+          "display": "6"
+        },
+        {
+          "value": "9",
+          "display": "9"
+        },
+        {
+          "value": "8",
+          "display": "8"
+        }
+      ],
+      "answer": "8",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・積の法則",
+        "sourceFile": "nyushi_sugaku_kakuritsu.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_kakuritsu-100",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "場合の数",
+      "prompt": "部活6種類と曜日3種類の組合せは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "6×3＝18通りです。",
+      "choices": [
+        {
+          "value": "18",
+          "display": "18"
+        },
+        {
+          "value": "17",
+          "display": "17"
+        },
+        {
+          "value": "20",
+          "display": "20"
+        }
+      ],
+      "answer": "18",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・積の法則",
+        "sourceFile": "nyushi_sugaku_kakuritsu.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_kakuritsu-101",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "代表値",
+      "prompt": "平均値が12のデータが4個ある。合計はいくつ？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "平均12×4個＝48 です。",
+      "choices": [
+        {
+          "value": "44",
+          "display": "44"
+        },
+        {
+          "value": "48",
+          "display": "48"
+        },
+        {
+          "value": "52",
+          "display": "52"
+        }
+      ],
+      "answer": "48",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・代表値",
+        "sourceFile": "nyushi_sugaku_kakuritsu.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_kakuritsu-102",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "代表値",
+      "prompt": "6個のデータの合計が54。平均値はいくつ？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "54÷6＝9 です。",
+      "choices": [
+        {
+          "value": "8",
+          "display": "8"
+        },
+        {
+          "value": "9",
+          "display": "9"
+        },
+        {
+          "value": "10",
+          "display": "10"
+        }
+      ],
+      "answer": "9",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・代表値",
+        "sourceFile": "nyushi_sugaku_kakuritsu.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_kakuritsu-103",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "代表値",
+      "prompt": "5個の平均が10。値10を1個加えた後の平均は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "合計60を6で割って 10 です。",
+      "choices": [
+        {
+          "value": "9",
+          "display": "9"
+        },
+        {
+          "value": "10",
+          "display": "10"
+        },
+        {
+          "value": "11",
+          "display": "11"
+        }
+      ],
+      "answer": "10",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・代表値",
+        "sourceFile": "nyushi_sugaku_kakuritsu.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_kakuritsu-104",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "代表値",
+      "prompt": "4個の平均が7。5個に増やすと平均が8。加えた値は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "増えた後の合計差から求めて 12 です。",
+      "choices": [
+        {
+          "value": "10",
+          "display": "10"
+        },
+        {
+          "value": "12",
+          "display": "12"
+        },
+        {
+          "value": "14",
+          "display": "14"
+        }
+      ],
+      "answer": "12",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・代表値",
+        "sourceFile": "nyushi_sugaku_kakuritsu.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_kakuritsu-105",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "代表値",
+      "prompt": "5個の平均が10。1個を18に替えると平均12。元の値は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "合計の差し替えで元の値は 8 です。",
+      "choices": [
+        {
+          "value": "6",
+          "display": "6"
+        },
+        {
+          "value": "8",
+          "display": "8"
+        },
+        {
+          "value": "10",
+          "display": "10"
+        }
+      ],
+      "answer": "8",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・代表値",
+        "sourceFile": "nyushi_sugaku_kakuritsu.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_kakuritsu-106",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "代表値",
+      "prompt": "4個のデータの平均は8。全てに3を足すと平均は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "平均も3だけ増えて 11 です。",
+      "choices": [
+        {
+          "value": "8",
+          "display": "8"
+        },
+        {
+          "value": "11",
+          "display": "11"
+        },
+        {
+          "value": "14",
+          "display": "14"
+        }
+      ],
+      "answer": "11",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・代表値",
+        "sourceFile": "nyushi_sugaku_kakuritsu.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_kakuritsu-107",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "代表値",
+      "prompt": "5個のデータの平均は6。全てを2倍すると平均は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "平均も2倍で 6×2＝12 です。",
+      "choices": [
+        {
+          "value": "13",
+          "display": "13"
+        },
+        {
+          "value": "12",
+          "display": "12"
+        },
+        {
+          "value": "14",
+          "display": "14"
+        }
+      ],
+      "answer": "12",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・代表値",
+        "sourceFile": "nyushi_sugaku_kakuritsu.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_kakuritsu-108",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "代表値",
+      "prompt": "A組4人の平均70点、B組4人の平均80点。全体の平均は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "合計600÷8＝75 です。",
+      "choices": [
+        {
+          "value": "70",
+          "display": "70"
+        },
+        {
+          "value": "75",
+          "display": "75"
+        },
+        {
+          "value": "80",
+          "display": "80"
+        }
+      ],
+      "answer": "75",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・代表値",
+        "sourceFile": "nyushi_sugaku_kakuritsu.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_kakuritsu-109",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "代表値",
+      "prompt": "A組3人の平均60点、B組6人の平均75点。全体の平均は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "合計630÷9＝70 です。",
+      "choices": [
+        {
+          "value": "65",
+          "display": "65"
+        },
+        {
+          "value": "70",
+          "display": "70"
+        },
+        {
+          "value": "75",
+          "display": "75"
+        }
+      ],
+      "answer": "70",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・代表値",
+        "sourceFile": "nyushi_sugaku_kakuritsu.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_kakuritsu-110",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "代表値",
+      "prompt": "5回の平均点は72点。最初の4回の合計が280点なら5回目は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "合計360−280＝80 です。",
+      "choices": [
+        {
+          "value": "76",
+          "display": "76"
+        },
+        {
+          "value": "80",
+          "display": "80"
+        },
+        {
+          "value": "84",
+          "display": "84"
+        }
+      ],
+      "answer": "80",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・代表値",
+        "sourceFile": "nyushi_sugaku_kakuritsu.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_kakuritsu-111",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "代表値",
+      "prompt": "4個のデータの平均は10。1個の値を8増やすと平均は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "平均は8÷4だけ増えて 12 です。",
+      "choices": [
+        {
+          "value": "13",
+          "display": "13"
+        },
+        {
+          "value": "12",
+          "display": "12"
+        },
+        {
+          "value": "14",
+          "display": "14"
+        }
+      ],
+      "answer": "12",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・代表値",
+        "sourceFile": "nyushi_sugaku_kakuritsu.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_kakuritsu-112",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "代表値",
+      "prompt": "3,4,8,10,100の100を500に替えた後の中央値は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "100→500に替えて並べた中央は 8 です。",
+      "choices": [
+        {
+          "value": "9",
+          "display": "9"
+        },
+        {
+          "value": "8",
+          "display": "8"
+        },
+        {
+          "value": "10",
+          "display": "10"
+        }
+      ],
+      "answer": "8",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・代表値",
+        "sourceFile": "nyushi_sugaku_kakuritsu.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_kakuritsu-113",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "代表値",
+      "prompt": "2,4,6,8,10の2を12に替えた後の中央値は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "2→12に替えて並べた中央は 8 です。",
+      "choices": [
+        {
+          "value": "6",
+          "display": "6"
+        },
+        {
+          "value": "8",
+          "display": "8"
+        },
+        {
+          "value": "10",
+          "display": "10"
+        }
+      ],
+      "answer": "8",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・代表値",
+        "sourceFile": "nyushi_sugaku_kakuritsu.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_kakuritsu-114",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "代表値",
+      "prompt": "1,4,5,8,9に7を加えた後の中央値は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "データに7を1つ加えて中央を求め 6 です。",
+      "choices": [
+        {
+          "value": "5",
+          "display": "5"
+        },
+        {
+          "value": "6",
+          "display": "6"
+        },
+        {
+          "value": "7",
+          "display": "7"
+        }
+      ],
+      "answer": "6",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・代表値",
+        "sourceFile": "nyushi_sugaku_kakuritsu.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_kakuritsu-115",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "代表値",
+      "prompt": "2,2,3,3,3,4,4に2を加えると最頻値は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "2を1つ加えて数え直すと 2と3 です。",
+      "choices": [
+        {
+          "value": "2のみ",
+          "display": "2のみ"
+        },
+        {
+          "value": "3のみ",
+          "display": "3のみ"
+        },
+        {
+          "value": "2と3",
+          "display": "2と3"
+        }
+      ],
+      "answer": "2と3",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・代表値",
+        "sourceFile": "nyushi_sugaku_kakuritsu.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_kakuritsu-116",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "代表値",
+      "prompt": "1,2,2,3,4,4の最頻値は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "2と4がどちらも2個で一番多いです。",
+      "choices": [
+        {
+          "value": "2のみ",
+          "display": "2のみ"
+        },
+        {
+          "value": "4のみ",
+          "display": "4のみ"
+        },
+        {
+          "value": "2と4",
+          "display": "2と4"
+        }
+      ],
+      "answer": "2と4",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・代表値",
+        "sourceFile": "nyushi_sugaku_kakuritsu.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_kakuritsu-117",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "代表値",
+      "prompt": "2,2,3,3,3,4,4から3を1個除く。最頻値は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "3を1つ除いて数え直すと 2と3と4 です。",
+      "choices": [
+        {
+          "value": "2のみ",
+          "display": "2のみ"
+        },
+        {
+          "value": "3のみ",
+          "display": "3のみ"
+        },
+        {
+          "value": "2と3と4",
+          "display": "2と3と4"
+        }
+      ],
+      "answer": "2と3と4",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・代表値",
+        "sourceFile": "nyushi_sugaku_kakuritsu.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_kakuritsu-118",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "代表値",
+      "prompt": "5,5,6,7,7,8の最頻値は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "5と7がどちらも2個で一番多いです。",
+      "choices": [
+        {
+          "value": "5のみ",
+          "display": "5のみ"
+        },
+        {
+          "value": "7のみ",
+          "display": "7のみ"
+        },
+        {
+          "value": "5と7",
+          "display": "5と7"
+        }
+      ],
+      "answer": "5と7",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・代表値",
+        "sourceFile": "nyushi_sugaku_kakuritsu.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_kakuritsu-119",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "代表値",
+      "prompt": "1,3,3,5,5,5,7から5を1個除く。最頻値は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "5を1つ除いて数え直すと 3と5 です。",
+      "choices": [
+        {
+          "value": "3のみ",
+          "display": "3のみ"
+        },
+        {
+          "value": "5のみ",
+          "display": "5のみ"
+        },
+        {
+          "value": "3と5",
+          "display": "3と5"
+        }
+      ],
+      "answer": "3と5",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・代表値",
+        "sourceFile": "nyushi_sugaku_kakuritsu.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_kakuritsu-120",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "代表値",
+      "prompt": "2,5,8の範囲は6。全てに10を足した後の範囲は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "全てに同じ数を足しても差は変わらず 6 です。",
+      "choices": [
+        {
+          "value": "6",
+          "display": "6"
+        },
+        {
+          "value": "4",
+          "display": "4"
+        },
+        {
+          "value": "8",
+          "display": "8"
+        }
+      ],
+      "answer": "6",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・代表値",
+        "sourceFile": "nyushi_sugaku_kakuritsu.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_kakuritsu-121",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "代表値",
+      "prompt": "1,4,7の範囲は6。全てを3倍した後の範囲は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "範囲も3倍で 6×3＝18 です。",
+      "choices": [
+        {
+          "value": "19",
+          "display": "19"
+        },
+        {
+          "value": "18",
+          "display": "18"
+        },
+        {
+          "value": "20",
+          "display": "20"
+        }
+      ],
+      "answer": "18",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・代表値",
+        "sourceFile": "nyushi_sugaku_kakuritsu.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_kakuritsu-122",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "代表値",
+      "prompt": "最小値4、範囲12のデータの最大値は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "最小4＋範囲12＝16 です。",
+      "choices": [
+        {
+          "value": "8",
+          "display": "8"
+        },
+        {
+          "value": "12",
+          "display": "12"
+        },
+        {
+          "value": "16",
+          "display": "16"
+        }
+      ],
+      "answer": "16",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・代表値",
+        "sourceFile": "nyushi_sugaku_kakuritsu.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_kakuritsu-123",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "代表値",
+      "prompt": "−3,0,2,9から最大の9を除く。残りの範囲は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "最大を除いて最大−最小で 5 です。",
+      "choices": [
+        {
+          "value": "3",
+          "display": "3"
+        },
+        {
+          "value": "5",
+          "display": "5"
+        },
+        {
+          "value": "6",
+          "display": "6"
+        }
+      ],
+      "answer": "5",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・代表値",
+        "sourceFile": "nyushi_sugaku_kakuritsu.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_kakuritsu-124",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "代表値",
+      "prompt": "2,6,10に20を加えた後の範囲は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "最大20−最小2＝18 です。",
+      "choices": [
+        {
+          "value": "16",
+          "display": "16"
+        },
+        {
+          "value": "18",
+          "display": "18"
+        },
+        {
+          "value": "19",
+          "display": "19"
+        }
+      ],
+      "answer": "18",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・代表値",
+        "sourceFile": "nyushi_sugaku_kakuritsu.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_kakuritsu-125",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "代表値",
+      "prompt": "3,8,10,14,19から最小の3を除く。残りの範囲は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "最小を除いて最大−最小で 11 です。",
+      "choices": [
+        {
+          "value": "9",
+          "display": "9"
+        },
+        {
+          "value": "11",
+          "display": "11"
+        },
+        {
+          "value": "12",
+          "display": "12"
+        }
+      ],
+      "answer": "11",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・代表値",
+        "sourceFile": "nyushi_sugaku_kakuritsu.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_kakuritsu-126",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "四分位数と箱ひげ図",
+      "prompt": "Q1=2,Q3=8の四分位範囲は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "Q3−Q1で 8−2＝6 です。",
+      "choices": [
+        {
+          "value": "2",
+          "display": "2"
+        },
+        {
+          "value": "7",
+          "display": "7"
+        },
+        {
+          "value": "6",
+          "display": "6"
+        }
+      ],
+      "answer": "6",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・四分位範囲",
+        "sourceFile": "nyushi_sugaku_kakuritsu.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_kakuritsu-127",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "四分位数と箱ひげ図",
+      "prompt": "Q1=3,Q3=9の四分位範囲は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "Q3−Q1で 9−3＝6 です。",
+      "choices": [
+        {
+          "value": "6",
+          "display": "6"
+        },
+        {
+          "value": "3",
+          "display": "3"
+        },
+        {
+          "value": "7",
+          "display": "7"
+        }
+      ],
+      "answer": "6",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・四分位範囲",
+        "sourceFile": "nyushi_sugaku_kakuritsu.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_kakuritsu-128",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "四分位数と箱ひげ図",
+      "prompt": "Q1=4,Q3=10の四分位範囲は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "Q3−Q1で 10−4＝6 です。",
+      "choices": [
+        {
+          "value": "10",
+          "display": "10"
+        },
+        {
+          "value": "6",
+          "display": "6"
+        },
+        {
+          "value": "7",
+          "display": "7"
+        }
+      ],
+      "answer": "6",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・四分位範囲",
+        "sourceFile": "nyushi_sugaku_kakuritsu.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_kakuritsu-129",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "四分位数と箱ひげ図",
+      "prompt": "Q1=1,Q3=7の四分位範囲は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "Q3−Q1で 7−1＝6 です。",
+      "choices": [
+        {
+          "value": "7",
+          "display": "7"
+        },
+        {
+          "value": "8",
+          "display": "8"
+        },
+        {
+          "value": "6",
+          "display": "6"
+        }
+      ],
+      "answer": "6",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・四分位範囲",
+        "sourceFile": "nyushi_sugaku_kakuritsu.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_kakuritsu-130",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "四分位数と箱ひげ図",
+      "prompt": "Q1=5,Q3=15の四分位範囲は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "Q3−Q1で 15−5＝10 です。",
+      "choices": [
+        {
+          "value": "10",
+          "display": "10"
+        },
+        {
+          "value": "11",
+          "display": "11"
+        },
+        {
+          "value": "15",
+          "display": "15"
+        }
+      ],
+      "answer": "10",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・四分位範囲",
+        "sourceFile": "nyushi_sugaku_kakuritsu.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_kakuritsu-131",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "四分位数と箱ひげ図",
+      "prompt": "Q1=6,Q3=14の四分位範囲は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "Q3−Q1で 14−6＝8 です。",
+      "choices": [
+        {
+          "value": "9",
+          "display": "9"
+        },
+        {
+          "value": "8",
+          "display": "8"
+        },
+        {
+          "value": "14",
+          "display": "14"
+        }
+      ],
+      "answer": "8",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・四分位範囲",
+        "sourceFile": "nyushi_sugaku_kakuritsu.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_kakuritsu-132",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "四分位数と箱ひげ図",
+      "prompt": "Q1=2,Q3=6の四分位範囲は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "Q3−Q1で 6−2＝4 です。",
+      "choices": [
+        {
+          "value": "5",
+          "display": "5"
+        },
+        {
+          "value": "6",
+          "display": "6"
+        },
+        {
+          "value": "4",
+          "display": "4"
+        }
+      ],
+      "answer": "4",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・四分位範囲",
+        "sourceFile": "nyushi_sugaku_kakuritsu.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_kakuritsu-133",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "四分位数と箱ひげ図",
+      "prompt": "Q1=8,Q3=16の四分位範囲は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "Q3−Q1で 16−8＝8 です。",
+      "choices": [
+        {
+          "value": "8",
+          "display": "8"
+        },
+        {
+          "value": "16",
+          "display": "16"
+        },
+        {
+          "value": "9",
+          "display": "9"
+        }
+      ],
+      "answer": "8",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・四分位範囲",
+        "sourceFile": "nyushi_sugaku_kakuritsu.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_kakuritsu-134",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "四分位数と箱ひげ図",
+      "prompt": "箱ひげ図で最小1最大9の範囲は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "最大−最小 9−1＝8 です。",
+      "choices": [
+        {
+          "value": "11",
+          "display": "11"
+        },
+        {
+          "value": "8",
+          "display": "8"
+        },
+        {
+          "value": "14",
+          "display": "14"
+        }
+      ],
+      "answer": "8",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・箱ひげ図",
+        "sourceFile": "nyushi_sugaku_kakuritsu.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_kakuritsu-135",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "四分位数と箱ひげ図",
+      "prompt": "箱ひげ図で最小2最大12の範囲は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "最大−最小 12−2＝10 です。",
+      "choices": [
+        {
+          "value": "11",
+          "display": "11"
+        },
+        {
+          "value": "12",
+          "display": "12"
+        },
+        {
+          "value": "10",
+          "display": "10"
+        }
+      ],
+      "answer": "10",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・箱ひげ図",
+        "sourceFile": "nyushi_sugaku_kakuritsu.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_kakuritsu-136",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "四分位数と箱ひげ図",
+      "prompt": "箱ひげ図で最小0最大20の範囲は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "最大−最小 20−0＝20 です。",
+      "choices": [
+        {
+          "value": "20",
+          "display": "20"
+        },
+        {
+          "value": "23",
+          "display": "23"
+        },
+        {
+          "value": "26",
+          "display": "26"
+        }
+      ],
+      "answer": "20",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・箱ひげ図",
+        "sourceFile": "nyushi_sugaku_kakuritsu.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_kakuritsu-137",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "四分位数と箱ひげ図",
+      "prompt": "箱ひげ図で最小5最大25の範囲は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "最大−最小 25−5＝20 です。",
+      "choices": [
+        {
+          "value": "25",
+          "display": "25"
+        },
+        {
+          "value": "20",
+          "display": "20"
+        },
+        {
+          "value": "21",
+          "display": "21"
+        }
+      ],
+      "answer": "20",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・箱ひげ図",
+        "sourceFile": "nyushi_sugaku_kakuritsu.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_kakuritsu-138",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "四分位数と箱ひげ図",
+      "prompt": "箱ひげ図で最小3最大11の範囲は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "最大−最小 11−3＝8 です。",
+      "choices": [
+        {
+          "value": "3",
+          "display": "3"
+        },
+        {
+          "value": "9",
+          "display": "9"
+        },
+        {
+          "value": "8",
+          "display": "8"
+        }
+      ],
+      "answer": "8",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・箱ひげ図",
+        "sourceFile": "nyushi_sugaku_kakuritsu.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_kakuritsu-139",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "四分位数と箱ひげ図",
+      "prompt": "箱ひげ図で最小4最大14の範囲は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "最大−最小 14−4＝10 です。",
+      "choices": [
+        {
+          "value": "10",
+          "display": "10"
+        },
+        {
+          "value": "11",
+          "display": "11"
+        },
+        {
+          "value": "4",
+          "display": "4"
+        }
+      ],
+      "answer": "10",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・箱ひげ図",
+        "sourceFile": "nyushi_sugaku_kakuritsu.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_kakuritsu-140",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "四分位数と箱ひげ図",
+      "prompt": "箱ひげ図で最小10最大30の範囲は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "最大−最小 30−10＝20 です。",
+      "choices": [
+        {
+          "value": "10",
+          "display": "10"
+        },
+        {
+          "value": "20",
+          "display": "20"
+        },
+        {
+          "value": "21",
+          "display": "21"
+        }
+      ],
+      "answer": "20",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・箱ひげ図",
+        "sourceFile": "nyushi_sugaku_kakuritsu.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_kakuritsu-141",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "標本調査",
+      "prompt": "母集団120人から12人調べる割合は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "12/120＝1/10 です。",
+      "choices": [
+        {
+          "value": "1/4",
+          "display": "1/4"
+        },
+        {
+          "value": "1/5",
+          "display": "1/5"
+        },
+        {
+          "value": "1/10",
+          "display": "1/10"
+        }
+      ],
+      "answer": "1/10",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・標本割合",
+        "sourceFile": "nyushi_sugaku_kakuritsu.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_kakuritsu-142",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "標本調査",
+      "prompt": "母集団200人から20人調べる割合は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "20/200＝1/10 です。",
+      "choices": [
+        {
+          "value": "1/10",
+          "display": "1/10"
+        },
+        {
+          "value": "1/4",
+          "display": "1/4"
+        },
+        {
+          "value": "1/5",
+          "display": "1/5"
+        }
+      ],
+      "answer": "1/10",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・標本割合",
+        "sourceFile": "nyushi_sugaku_kakuritsu.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_kakuritsu-143",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "標本調査",
+      "prompt": "母集団80人から16人調べる割合は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "16/80＝1/5 です。",
+      "choices": [
+        {
+          "value": "1/4",
+          "display": "1/4"
+        },
+        {
+          "value": "1/5",
+          "display": "1/5"
+        },
+        {
+          "value": "1/10",
+          "display": "1/10"
+        }
+      ],
+      "answer": "1/5",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・標本割合",
+        "sourceFile": "nyushi_sugaku_kakuritsu.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_kakuritsu-144",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "標本調査",
+      "prompt": "母集団150人から30人調べる割合は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "30/150＝1/5 です。",
+      "choices": [
+        {
+          "value": "1/4",
+          "display": "1/4"
+        },
+        {
+          "value": "1/10",
+          "display": "1/10"
+        },
+        {
+          "value": "1/5",
+          "display": "1/5"
+        }
+      ],
+      "answer": "1/5",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・標本割合",
+        "sourceFile": "nyushi_sugaku_kakuritsu.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_kakuritsu-145",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "標本調査",
+      "prompt": "母集団60人から6人調べる割合は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "6/60＝1/10 です。",
+      "choices": [
+        {
+          "value": "1/10",
+          "display": "1/10"
+        },
+        {
+          "value": "1/4",
+          "display": "1/4"
+        },
+        {
+          "value": "1/5",
+          "display": "1/5"
+        }
+      ],
+      "answer": "1/10",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・標本割合",
+        "sourceFile": "nyushi_sugaku_kakuritsu.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_kakuritsu-146",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "標本調査",
+      "prompt": "母集団500人から50人調べる割合は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "50/500＝1/10 です。",
+      "choices": [
+        {
+          "value": "1/4",
+          "display": "1/4"
+        },
+        {
+          "value": "1/10",
+          "display": "1/10"
+        },
+        {
+          "value": "1/5",
+          "display": "1/5"
+        }
+      ],
+      "answer": "1/10",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・標本割合",
+        "sourceFile": "nyushi_sugaku_kakuritsu.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_kakuritsu-147",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "標本調査",
+      "prompt": "母集団90人から9人調べる割合は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "9/90＝1/10 です。",
+      "choices": [
+        {
+          "value": "1/5",
+          "display": "1/5"
+        },
+        {
+          "value": "1/11",
+          "display": "1/11"
+        },
+        {
+          "value": "1/10",
+          "display": "1/10"
+        }
+      ],
+      "answer": "1/10",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・標本割合",
+        "sourceFile": "nyushi_sugaku_kakuritsu.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_kakuritsu-148",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "標本調査",
+      "prompt": "母集団200人の10%を調べる人数は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "200×10%＝20人 です。",
+      "choices": [
+        {
+          "value": "20",
+          "display": "20"
+        },
+        {
+          "value": "18",
+          "display": "18"
+        },
+        {
+          "value": "21",
+          "display": "21"
+        }
+      ],
+      "answer": "20",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・標本人数",
+        "sourceFile": "nyushi_sugaku_kakuritsu.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_kakuritsu-149",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "標本調査",
+      "prompt": "母集団400人の25%を調べる人数は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "400×25%＝100人 です。",
+      "choices": [
+        {
+          "value": "98",
+          "display": "98"
+        },
+        {
+          "value": "100",
+          "display": "100"
+        },
+        {
+          "value": "101",
+          "display": "101"
+        }
+      ],
+      "answer": "100",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・標本人数",
+        "sourceFile": "nyushi_sugaku_kakuritsu.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_kakuritsu-150",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "標本調査",
+      "prompt": "母集団80人の5%を調べる人数は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "80×5%＝4人 です。",
+      "choices": [
+        {
+          "value": "2",
+          "display": "2"
+        },
+        {
+          "value": "5",
+          "display": "5"
+        },
+        {
+          "value": "4",
+          "display": "4"
+        }
+      ],
+      "answer": "4",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・標本人数",
+        "sourceFile": "nyushi_sugaku_kakuritsu.json"
+      }
+    }
+  ]
+}

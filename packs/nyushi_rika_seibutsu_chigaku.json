@@ -1,0 +1,6222 @@
+{
+  "schemaVersion": 1,
+  "pack": {
+    "id": "study.content.nyushi_rika_seibutsu_chigaku",
+    "version": 1,
+    "title": "高校入試 生物・地学",
+    "mode": "single",
+    "gradeBand": [
+      "中3"
+    ],
+    "settings": {
+      "choiceCount": 3,
+      "shuffleEachPresentation": true
+    },
+    "source": {
+      "path": "content/nyushi_rika_seibutsu_chigaku.json",
+      "adoptionStatus": "DONE"
+    }
+  },
+  "items": [
+    {
+      "id": "nyushi_rika_seibutsu_chigaku-001",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "細胞",
+      "prompt": "動物細胞にあって植物細胞にないのは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "中心体は動物細胞の細胞分裂に関わります。植物細胞にはありません。",
+      "choices": [
+        {
+          "value": "葉緑体",
+          "display": "葉緑体"
+        },
+        {
+          "value": "細胞壁",
+          "display": "細胞壁"
+        },
+        {
+          "value": "中心体",
+          "display": "中心体"
+        }
+      ],
+      "answer": "中心体",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・細胞",
+        "sourceFile": "nyushi_rika_seibutsu_chigaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_chigaku-002",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "細胞",
+      "prompt": "植物細胞の細胞壁の主な成分は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "細胞壁はセルロースなどででき、形を保ちます。",
+      "choices": [
+        {
+          "value": "デンプン",
+          "display": "デンプン"
+        },
+        {
+          "value": "セルロース",
+          "display": "セルロース"
+        },
+        {
+          "value": "タンパク質",
+          "display": "タンパク質"
+        }
+      ],
+      "answer": "セルロース",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・細胞",
+        "sourceFile": "nyushi_rika_seibutsu_chigaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_chigaku-003",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "細胞",
+      "prompt": "核の主なはたらきは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "核にはDNAがあり、生命の設計図をもちます。",
+      "choices": [
+        {
+          "value": "光合成を行う",
+          "display": "光合成を行う"
+        },
+        {
+          "value": "酸素を運ぶ",
+          "display": "酸素を運ぶ"
+        },
+        {
+          "value": "遺伝情報をもつ",
+          "display": "遺伝情報をもつ"
+        }
+      ],
+      "answer": "遺伝情報をもつ",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・細胞",
+        "sourceFile": "nyushi_rika_seibutsu_chigaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_chigaku-004",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "細胞",
+      "prompt": "ミトコンドリアの主なはたらきは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "ミトコンドリアでは呼吸が行われ、養分からエネルギーが取り出されます。",
+      "choices": [
+        {
+          "value": "光合成を行う",
+          "display": "光合成を行う"
+        },
+        {
+          "value": "呼吸でエネルギーを取り出す",
+          "display": "呼吸でエネルギーを取り出す"
+        },
+        {
+          "value": "水を蓄える",
+          "display": "水を蓄える"
+        }
+      ],
+      "answer": "呼吸でエネルギーを取り出す",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・細胞",
+        "sourceFile": "nyushi_rika_seibutsu_chigaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_chigaku-005",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "細胞",
+      "prompt": "葉緑体の主なはたらきは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "葉緑体では光エネルギーを使って養分をつくります。",
+      "choices": [
+        {
+          "value": "呼吸のみ",
+          "display": "呼吸のみ"
+        },
+        {
+          "value": "光合成",
+          "display": "光合成"
+        },
+        {
+          "value": "消化",
+          "display": "消化"
+        }
+      ],
+      "answer": "光合成",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・細胞",
+        "sourceFile": "nyushi_rika_seibutsu_chigaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_chigaku-006",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "細胞",
+      "prompt": "細胞膜の役割として正しいのは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "細胞膜は選択的透過性があり、物質の出入りを調節します。",
+      "choices": [
+        {
+          "value": "遺伝子を複製する",
+          "display": "遺伝子を複製する"
+        },
+        {
+          "value": "光を吸収する",
+          "display": "光を吸収する"
+        },
+        {
+          "value": "物質の出入りを調節する",
+          "display": "物質の出入りを調節する"
+        }
+      ],
+      "answer": "物質の出入りを調節する",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・細胞",
+        "sourceFile": "nyushi_rika_seibutsu_chigaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_chigaku-007",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "細胞",
+      "prompt": "真核細胞の特徴は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "真核細胞は核が核膜に囲まれています。",
+      "choices": [
+        {
+          "value": "核膜で核が区切られている",
+          "display": "核膜で核が区切られている"
+        },
+        {
+          "value": "核がない",
+          "display": "核がない"
+        },
+        {
+          "value": "細胞壁がない",
+          "display": "細胞壁がない"
+        }
+      ],
+      "answer": "核膜で核が区切られている",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・細胞",
+        "sourceFile": "nyushi_rika_seibutsu_chigaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_chigaku-008",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "細胞",
+      "prompt": "原核細胞の例は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "細菌は核膜のない原核細胞です。",
+      "choices": [
+        {
+          "value": "ヒト",
+          "display": "ヒト"
+        },
+        {
+          "value": "大腸菌",
+          "display": "大腸菌"
+        },
+        {
+          "value": "スギ",
+          "display": "スギ"
+        }
+      ],
+      "answer": "大腸菌",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・細胞",
+        "sourceFile": "nyushi_rika_seibutsu_chigaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_chigaku-009",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "細胞",
+      "prompt": "一細胞生物の例は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "アメーバは1個の細胞で生活する生物です。",
+      "choices": [
+        {
+          "value": "ヒト",
+          "display": "ヒト"
+        },
+        {
+          "value": "マツ",
+          "display": "マツ"
+        },
+        {
+          "value": "アメーバ",
+          "display": "アメーバ"
+        }
+      ],
+      "answer": "アメーバ",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・細胞",
+        "sourceFile": "nyushi_rika_seibutsu_chigaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_chigaku-010",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "細胞",
+      "prompt": "多細胞生物の体は何でできている？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "植物や動物は多くの細胞が機能分担して体をつくります。",
+      "choices": [
+        {
+          "value": "多数の細胞",
+          "display": "多数の細胞"
+        },
+        {
+          "value": "1個の巨大細胞",
+          "display": "1個の巨大細胞"
+        },
+        {
+          "value": "細胞壁だけ",
+          "display": "細胞壁だけ"
+        }
+      ],
+      "answer": "多数の細胞",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・細胞",
+        "sourceFile": "nyushi_rika_seibutsu_chigaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_chigaku-011",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "細胞",
+      "prompt": "顕微鏡で細胞を大きく見るのは何を利用する？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "対物・接眼レンズの倍率で拡大して観察します。",
+      "choices": [
+        {
+          "value": "細胞の色",
+          "display": "細胞の色"
+        },
+        {
+          "value": "レンズの倍率",
+          "display": "レンズの倍率"
+        },
+        {
+          "value": "重力",
+          "display": "重力"
+        }
+      ],
+      "answer": "レンズの倍率",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・細胞",
+        "sourceFile": "nyushi_rika_seibutsu_chigaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_chigaku-012",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "細胞",
+      "prompt": "細胞を染める主な目的は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "染色すると細胞膜や核などの境界が見やすくなります。",
+      "choices": [
+        {
+          "value": "細胞を大きくする",
+          "display": "細胞を大きくする"
+        },
+        {
+          "value": "細胞を増やす",
+          "display": "細胞を増やす"
+        },
+        {
+          "value": "構造を見やすくする",
+          "display": "構造を見やすくする"
+        }
+      ],
+      "answer": "構造を見やすくする",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・細胞",
+        "sourceFile": "nyushi_rika_seibutsu_chigaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_chigaku-013",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "細胞",
+      "prompt": "リボソームのはたらきは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "リボソームはアミノ酸からタンパク質を合成します。",
+      "choices": [
+        {
+          "value": "タンパク質をつくる",
+          "display": "タンパク質をつくる"
+        },
+        {
+          "value": "デンプンをつくる",
+          "display": "デンプンをつくる"
+        },
+        {
+          "value": "エネルギーを貯める",
+          "display": "エネルギーを貯める"
+        }
+      ],
+      "answer": "タンパク質をつくる",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・細胞",
+        "sourceFile": "nyushi_rika_seibutsu_chigaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_chigaku-014",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "細胞",
+      "prompt": "液胞が大きいのは主にどの細胞？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "植物細胞では液胞が大きく、水や養分を貯めます。",
+      "choices": [
+        {
+          "value": "動物細胞",
+          "display": "動物細胞"
+        },
+        {
+          "value": "植物細胞",
+          "display": "植物細胞"
+        },
+        {
+          "value": "細菌",
+          "display": "細菌"
+        }
+      ],
+      "answer": "植物細胞",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・細胞",
+        "sourceFile": "nyushi_rika_seibutsu_chigaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_chigaku-015",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "細胞",
+      "prompt": "細胞内の物質を運ぶ小器官の例は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "小胞体などが細胞内で物質の合成・運搬に関わります。",
+      "choices": [
+        {
+          "value": "葉緑体",
+          "display": "葉緑体"
+        },
+        {
+          "value": "小胞体",
+          "display": "小胞体"
+        },
+        {
+          "value": "リボソーム",
+          "display": "リボソーム"
+        }
+      ],
+      "answer": "小胞体",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・細胞",
+        "sourceFile": "nyushi_rika_seibutsu_chigaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_chigaku-016",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "細胞",
+      "prompt": "細胞の大きさをμmで表すのはなぜ？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "細胞は肉眼では見えないほど小さいためμm単位を使います。",
+      "choices": [
+        {
+          "value": "細胞は非常に小さい",
+          "display": "細胞は非常に小さい"
+        },
+        {
+          "value": "細胞が大きい",
+          "display": "細胞が大きい"
+        },
+        {
+          "value": "重さを測るため",
+          "display": "重さを測るため"
+        }
+      ],
+      "answer": "細胞は非常に小さい",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・細胞",
+        "sourceFile": "nyushi_rika_seibutsu_chigaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_chigaku-017",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "細胞",
+      "prompt": "電子顕微鏡で見やすくなるのは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "電子顕微鏡は高い分解能で細胞内部の微細構造を観察できます。",
+      "choices": [
+        {
+          "value": "天体",
+          "display": "天体"
+        },
+        {
+          "value": "細胞内の微細構造",
+          "display": "細胞内の微細構造"
+        },
+        {
+          "value": "地層全体",
+          "display": "地層全体"
+        }
+      ],
+      "answer": "細胞内の微細構造",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・細胞",
+        "sourceFile": "nyushi_rika_seibutsu_chigaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_chigaku-018",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "細胞",
+      "prompt": "体細胞分裂の前と後で、染色体の数はどうなる？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "分裂前に染色体が複製され、分裂後の細胞には元と同じ数が分配されます。",
+      "choices": [
+        {
+          "value": "半分になる",
+          "display": "半分になる"
+        },
+        {
+          "value": "2倍のままになる",
+          "display": "2倍のままになる"
+        },
+        {
+          "value": "変わらない",
+          "display": "変わらない"
+        }
+      ],
+      "answer": "変わらない",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・細胞",
+        "sourceFile": "nyushi_rika_seibutsu_chigaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_chigaku-019",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "植物のつくり",
+      "prompt": "根の先端をおおう細胞のはたらきは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "根冠は伸びる根先を土の摩擦から守ります。",
+      "choices": [
+        {
+          "value": "土の摩擦から守る",
+          "display": "土の摩擦から守る"
+        },
+        {
+          "value": "光合成を行う",
+          "display": "光合成を行う"
+        },
+        {
+          "value": "花をつける",
+          "display": "花をつける"
+        }
+      ],
+      "answer": "土の摩擦から守る",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・植物のつくり",
+        "sourceFile": "nyushi_rika_seibutsu_chigaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_chigaku-020",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "植物のつくり",
+      "prompt": "双子葉類の茎で維管束はどう並ぶ？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "双子葉類の茎断面では維管束が輪状に並びます。",
+      "choices": [
+        {
+          "value": "ばらばらに散らばる",
+          "display": "ばらばらに散らばる"
+        },
+        {
+          "value": "輪のように並ぶ",
+          "display": "輪のように並ぶ"
+        },
+        {
+          "value": "1本だけ",
+          "display": "1本だけ"
+        }
+      ],
+      "answer": "輪のように並ぶ",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・植物のつくり",
+        "sourceFile": "nyushi_rika_seibutsu_chigaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_chigaku-021",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "植物のつくり",
+      "prompt": "単子葉類の茎で維管束はどう並ぶ？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "単子葉類では維管束が茎の断面に散らばって並びます。",
+      "choices": [
+        {
+          "value": "輪状",
+          "display": "輪状"
+        },
+        {
+          "value": "根の中だけ",
+          "display": "根の中だけ"
+        },
+        {
+          "value": "全体に散らばる",
+          "display": "全体に散らばる"
+        }
+      ],
+      "answer": "全体に散らばる",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・植物のつくり",
+        "sourceFile": "nyushi_rika_seibutsu_chigaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_chigaku-022",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "植物のつくり",
+      "prompt": "道管の主な運搬物は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "道管は根から吸い上げた水を葉へ運びます。",
+      "choices": [
+        {
+          "value": "水",
+          "display": "水"
+        },
+        {
+          "value": "デンプン",
+          "display": "デンプン"
+        },
+        {
+          "value": "酸素",
+          "display": "酸素"
+        }
+      ],
+      "answer": "水",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・植物のつくり",
+        "sourceFile": "nyushi_rika_seibutsu_chigaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_chigaku-023",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "植物のつくり",
+      "prompt": "師管の主な運搬物は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "師管は葉で作られた養分を全身へ運びます。",
+      "choices": [
+        {
+          "value": "水だけ",
+          "display": "水だけ"
+        },
+        {
+          "value": "葉でつくった養分",
+          "display": "葉でつくった養分"
+        },
+        {
+          "value": "二酸化炭素",
+          "display": "二酸化炭素"
+        }
+      ],
+      "answer": "葉でつくった養分",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・植物のつくり",
+        "sourceFile": "nyushi_rika_seibutsu_chigaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_chigaku-024",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "植物のつくり",
+      "prompt": "気孔が多いのは葉のどちら？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "多くの植物で葉裏に気孔が多く、蒸散やガス交換に使われます。",
+      "choices": [
+        {
+          "value": "表側だけ",
+          "display": "表側だけ"
+        },
+        {
+          "value": "葉柄",
+          "display": "葉柄"
+        },
+        {
+          "value": "裏側",
+          "display": "裏側"
+        }
+      ],
+      "answer": "裏側",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・植物のつくり",
+        "sourceFile": "nyushi_rika_seibutsu_chigaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_chigaku-025",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "植物のつくり",
+      "prompt": "花粉が風で運ばれる植物の特徴は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "風媒花は小さく目立たず、花粉を大量に出します。",
+      "choices": [
+        {
+          "value": "花が目立たない",
+          "display": "花が目立たない"
+        },
+        {
+          "value": "大きな香りのある花",
+          "display": "大きな香りのある花"
+        },
+        {
+          "value": "虫のみ受粉",
+          "display": "虫のみ受粉"
+        }
+      ],
+      "answer": "花が目立たない",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・植物のつくり",
+        "sourceFile": "nyushi_rika_seibutsu_chigaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_chigaku-026",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "植物のつくり",
+      "prompt": "昆虫に受粉を助けてもらう花に多い特徴は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "虫媒花は昆虫を引き寄せる蜜や香り、目立つ花びらをもつものが多いです。",
+      "choices": [
+        {
+          "value": "花粉が風で運ばれる",
+          "display": "花粉が風で運ばれる"
+        },
+        {
+          "value": "花が目立たない",
+          "display": "花が目立たない"
+        },
+        {
+          "value": "蜜や香りがある",
+          "display": "蜜や香りがある"
+        }
+      ],
+      "answer": "蜜や香りがある",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・植物のつくり",
+        "sourceFile": "nyushi_rika_seibutsu_chigaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_chigaku-027",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "植物のつくり",
+      "prompt": "被子植物の種子ができる場所は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "受粉後、胚珠が発育して種子となり、子房は果実になります。",
+      "choices": [
+        {
+          "value": "胞子のう",
+          "display": "胞子のう"
+        },
+        {
+          "value": "根の中",
+          "display": "根の中"
+        },
+        {
+          "value": "子房の中",
+          "display": "子房の中"
+        }
+      ],
+      "answer": "子房の中",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・植物のつくり",
+        "sourceFile": "nyushi_rika_seibutsu_chigaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_chigaku-028",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "植物のつくり",
+      "prompt": "裸子植物の胚珠はどのようについている？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "裸子植物の胚珠は子房に包まれず、外にむき出しについています。",
+      "choices": [
+        {
+          "value": "子房に包まれず、むき出し",
+          "display": "子房に包まれず、むき出し"
+        },
+        {
+          "value": "子房に包まれている",
+          "display": "子房に包まれている"
+        },
+        {
+          "value": "胞子のうの中にある",
+          "display": "胞子のうの中にある"
+        }
+      ],
+      "answer": "子房に包まれず、むき出し",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・植物のつくり",
+        "sourceFile": "nyushi_rika_seibutsu_chigaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_chigaku-029",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "植物のつくり",
+      "prompt": "コケ植物は体のどこから水を取り入れる？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "コケ植物には根・茎・葉の区別がなく、体の表面から水を吸収します。",
+      "choices": [
+        {
+          "value": "体の表面",
+          "display": "体の表面"
+        },
+        {
+          "value": "道管だけ",
+          "display": "道管だけ"
+        },
+        {
+          "value": "仮根だけ",
+          "display": "仮根だけ"
+        }
+      ],
+      "answer": "体の表面",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・植物のつくり",
+        "sourceFile": "nyushi_rika_seibutsu_chigaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_chigaku-030",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "植物のつくり",
+      "prompt": "シダ植物は何によってふえる？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "シダ植物は胞子をつくり、そこから新しい個体が育ちます。",
+      "choices": [
+        {
+          "value": "胞子",
+          "display": "胞子"
+        },
+        {
+          "value": "種子",
+          "display": "種子"
+        },
+        {
+          "value": "花粉",
+          "display": "花粉"
+        }
+      ],
+      "answer": "胞子",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・植物のつくり",
+        "sourceFile": "nyushi_rika_seibutsu_chigaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_chigaku-031",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "ヒトの呼吸",
+      "prompt": "気管支の先にあり、酸素と二酸化炭素の交換を行う小さな袋状の部分は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "肺胞は気管支の先にある小さな袋で、周囲の毛細血管との間で酸素と二酸化炭素を交換します。",
+      "choices": [
+        {
+          "value": "気管支",
+          "display": "気管支"
+        },
+        {
+          "value": "肺胞",
+          "display": "肺胞"
+        },
+        {
+          "value": "横隔膜",
+          "display": "横隔膜"
+        }
+      ],
+      "answer": "肺胞",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・差し替え問題",
+        "sourceFile": "nyushi_rika_seibutsu_chigaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_chigaku-032",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "植物のつくり",
+      "prompt": "植物の表皮のはたらきは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "表皮やクチクラは蒸発を抑え、内部を守ります。",
+      "choices": [
+        {
+          "value": "光合成のみ",
+          "display": "光合成のみ"
+        },
+        {
+          "value": "水分の蒸発を防ぐ",
+          "display": "水分の蒸発を防ぐ"
+        },
+        {
+          "value": "種子を作る",
+          "display": "種子を作る"
+        }
+      ],
+      "answer": "水分の蒸発を防ぐ",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・植物のつくり",
+        "sourceFile": "nyushi_rika_seibutsu_chigaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_chigaku-033",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "植物のつくり",
+      "prompt": "網状の葉脈が多いのは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "双子葉類は網状脈、単子葉類は平行脈が多いです。",
+      "choices": [
+        {
+          "value": "単子葉類",
+          "display": "単子葉類"
+        },
+        {
+          "value": "シダだけ",
+          "display": "シダだけ"
+        },
+        {
+          "value": "双子葉類",
+          "display": "双子葉類"
+        }
+      ],
+      "answer": "双子葉類",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・植物のつくり",
+        "sourceFile": "nyushi_rika_seibutsu_chigaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_chigaku-034",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "植物のつくり",
+      "prompt": "主根と側根からなる根の型は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "ダイコンなどは太い主根から枝分かれする直根です。",
+      "choices": [
+        {
+          "value": "直根",
+          "display": "直根"
+        },
+        {
+          "value": "鬚根",
+          "display": "鬚根"
+        },
+        {
+          "value": "呼吸根",
+          "display": "呼吸根"
+        }
+      ],
+      "answer": "直根",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・植物のつくり",
+        "sourceFile": "nyushi_rika_seibutsu_chigaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_chigaku-035",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "植物のつくり",
+      "prompt": "イネは単子葉類と双子葉類のどちら？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "イネは発芽時に子葉が1枚の単子葉類です。",
+      "choices": [
+        {
+          "value": "双子葉類",
+          "display": "双子葉類"
+        },
+        {
+          "value": "裸子植物",
+          "display": "裸子植物"
+        },
+        {
+          "value": "単子葉類",
+          "display": "単子葉類"
+        }
+      ],
+      "answer": "単子葉類",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・植物のつくり",
+        "sourceFile": "nyushi_rika_seibutsu_chigaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_chigaku-036",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "植物のつくり",
+      "prompt": "花のつくりで受粉に関わる雄の部分は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "おしべの葯についた花粉が受粉に関わります。",
+      "choices": [
+        {
+          "value": "めしべ",
+          "display": "めしべ"
+        },
+        {
+          "value": "がく",
+          "display": "がく"
+        },
+        {
+          "value": "おしべ",
+          "display": "おしべ"
+        }
+      ],
+      "answer": "おしべ",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・植物のつくり",
+        "sourceFile": "nyushi_rika_seibutsu_chigaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_chigaku-037",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "消化と吸収",
+      "prompt": "だ液に含まれ、デンプンを麦芽糖にする酵素は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "だ液のアミラーゼはデンプンを麦芽糖まで分解します。",
+      "choices": [
+        {
+          "value": "アミラーゼ",
+          "display": "アミラーゼ"
+        },
+        {
+          "value": "プロテアーゼ",
+          "display": "プロテアーゼ"
+        },
+        {
+          "value": "リパーゼ",
+          "display": "リパーゼ"
+        }
+      ],
+      "answer": "アミラーゼ",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・消化と吸収",
+        "sourceFile": "nyushi_rika_seibutsu_chigaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_chigaku-038",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "消化と吸収",
+      "prompt": "胃で主に消化されるのは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "胃液のプロテアーゼがタンパク質をペプトンなどに分解します。",
+      "choices": [
+        {
+          "value": "デンプン",
+          "display": "デンプン"
+        },
+        {
+          "value": "タンパク質",
+          "display": "タンパク質"
+        },
+        {
+          "value": "ビタミンC",
+          "display": "ビタミンC"
+        }
+      ],
+      "answer": "タンパク質",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・消化と吸収",
+        "sourceFile": "nyushi_rika_seibutsu_chigaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_chigaku-039",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "消化と吸収",
+      "prompt": "脂肪を小さな粒に分け、リパーゼのはたらきを助ける消化液は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "胆汁は脂肪を乳化して細かい粒にし、消化酵素リパーゼのはたらきを助けます。",
+      "choices": [
+        {
+          "value": "胃液",
+          "display": "胃液"
+        },
+        {
+          "value": "胆汁",
+          "display": "胆汁"
+        },
+        {
+          "value": "だ液",
+          "display": "だ液"
+        }
+      ],
+      "answer": "胆汁",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・消化と吸収",
+        "sourceFile": "nyushi_rika_seibutsu_chigaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_chigaku-040",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "消化と吸収",
+      "prompt": "栄養が小腸から吸収される主な形は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "消化により単糖・アミノ酸などに分解されてから吸収されます。",
+      "choices": [
+        {
+          "value": "ブドウ糖など",
+          "display": "ブドウ糖など"
+        },
+        {
+          "value": "デンプン",
+          "display": "デンプン"
+        },
+        {
+          "value": "タンパク質そのまま",
+          "display": "タンパク質そのまま"
+        }
+      ],
+      "answer": "ブドウ糖など",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・消化と吸収",
+        "sourceFile": "nyushi_rika_seibutsu_chigaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_chigaku-041",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "消化と吸収",
+      "prompt": "小腸の内壁に突起がある理由は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "絨毛で表面積が増え、栄養の吸収がはかどります。",
+      "choices": [
+        {
+          "value": "呼吸を助ける",
+          "display": "呼吸を助ける"
+        },
+        {
+          "value": "吸収面積を広げる",
+          "display": "吸収面積を広げる"
+        },
+        {
+          "value": "音を出す",
+          "display": "音を出す"
+        }
+      ],
+      "answer": "吸収面積を広げる",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・消化と吸収",
+        "sourceFile": "nyushi_rika_seibutsu_chigaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_chigaku-042",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "消化と吸収",
+      "prompt": "肝臓がつくるものは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "肝臓は胆汁をつくり、十二指腸へ送ります。",
+      "choices": [
+        {
+          "value": "尿酸",
+          "display": "尿酸"
+        },
+        {
+          "value": "インスリン",
+          "display": "インスリン"
+        },
+        {
+          "value": "胆汁",
+          "display": "胆汁"
+        }
+      ],
+      "answer": "胆汁",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・消化と吸収",
+        "sourceFile": "nyushi_rika_seibutsu_chigaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_chigaku-043",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "消化と吸収",
+      "prompt": "すい液がはたらく主な場所は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "すい液は十二指腸に分泌され、デンプン・タンパク質・脂肪を分解します。",
+      "choices": [
+        {
+          "value": "十二指腸",
+          "display": "十二指腸"
+        },
+        {
+          "value": "口腔",
+          "display": "口腔"
+        },
+        {
+          "value": "胃だけ",
+          "display": "胃だけ"
+        }
+      ],
+      "answer": "十二指腸",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・消化と吸収",
+        "sourceFile": "nyushi_rika_seibutsu_chigaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_chigaku-044",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "消化と吸収",
+      "prompt": "口腔で主に消化されるのは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "だ液のアミラーゼがデンプンの消化を始めます。",
+      "choices": [
+        {
+          "value": "脂肪",
+          "display": "脂肪"
+        },
+        {
+          "value": "デンプン",
+          "display": "デンプン"
+        },
+        {
+          "value": "タンパク質",
+          "display": "タンパク質"
+        }
+      ],
+      "answer": "デンプン",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・消化と吸収",
+        "sourceFile": "nyushi_rika_seibutsu_chigaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_chigaku-045",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "消化と吸収",
+      "prompt": "大腸の主なはたらきは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "大腸では主に水分と電解質の吸収と便の形成が行われます。",
+      "choices": [
+        {
+          "value": "デンプンを分解する",
+          "display": "デンプンを分解する"
+        },
+        {
+          "value": "酸素を取り入れる",
+          "display": "酸素を取り入れる"
+        },
+        {
+          "value": "水分を吸収する",
+          "display": "水分を吸収する"
+        }
+      ],
+      "answer": "水分を吸収する",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・消化と吸収",
+        "sourceFile": "nyushi_rika_seibutsu_chigaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_chigaku-046",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "消化と吸収",
+      "prompt": "ペプシンが働くのは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "胃液は酸性で、ペプシンはこの環境でタンパク質を分解します。",
+      "choices": [
+        {
+          "value": "胃の強い酸性",
+          "display": "胃の強い酸性"
+        },
+        {
+          "value": "中性",
+          "display": "中性"
+        },
+        {
+          "value": "アルカリ性だけ",
+          "display": "アルカリ性だけ"
+        }
+      ],
+      "answer": "胃の強い酸性",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・消化と吸収",
+        "sourceFile": "nyushi_rika_seibutsu_chigaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_chigaku-047",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "消化と吸収",
+      "prompt": "アミノ酸が吸収されたあとの主な行き先は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "肝臓を経て血液に入り、細胞の材料になります。",
+      "choices": [
+        {
+          "value": "大腸に戻る",
+          "display": "大腸に戻る"
+        },
+        {
+          "value": "全身の細胞",
+          "display": "全身の細胞"
+        },
+        {
+          "value": "肺へ",
+          "display": "肺へ"
+        }
+      ],
+      "answer": "全身の細胞",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・消化と吸収",
+        "sourceFile": "nyushi_rika_seibutsu_chigaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_chigaku-048",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "消化と吸収",
+      "prompt": "ビタミンやミネラルは主にどこで吸収？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "多くのビタミンやミネラルは小腸で吸収されます。",
+      "choices": [
+        {
+          "value": "胃",
+          "display": "胃"
+        },
+        {
+          "value": "口腔",
+          "display": "口腔"
+        },
+        {
+          "value": "小腸",
+          "display": "小腸"
+        }
+      ],
+      "answer": "小腸",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・消化と吸収",
+        "sourceFile": "nyushi_rika_seibutsu_chigaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_chigaku-049",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "消化と吸収",
+      "prompt": "食道の主なはたらきは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "食道は筋の運動で食べ物を胃へ送ります。",
+      "choices": [
+        {
+          "value": "食物を胃へ運ぶ",
+          "display": "食物を胃へ運ぶ"
+        },
+        {
+          "value": "消化する",
+          "display": "消化する"
+        },
+        {
+          "value": "養分を吸収する",
+          "display": "養分を吸収する"
+        }
+      ],
+      "answer": "食物を胃へ運ぶ",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・消化と吸収",
+        "sourceFile": "nyushi_rika_seibutsu_chigaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_chigaku-050",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "消化と吸収",
+      "prompt": "栄養素1gあたりのエネルギー量が最も大きいのは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "脂肪は同じ質量あたりエネルギーが大きいです。",
+      "choices": [
+        {
+          "value": "炭水化物",
+          "display": "炭水化物"
+        },
+        {
+          "value": "脂肪",
+          "display": "脂肪"
+        },
+        {
+          "value": "タンパク質",
+          "display": "タンパク質"
+        }
+      ],
+      "answer": "脂肪",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・消化と吸収",
+        "sourceFile": "nyushi_rika_seibutsu_chigaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_chigaku-051",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "消化と吸収",
+      "prompt": "デンプンが最終的に吸収される形は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "消化の結果、ブドウ糖など単糖として吸収されます。",
+      "choices": [
+        {
+          "value": "麦芽糖のまま",
+          "display": "麦芽糖のまま"
+        },
+        {
+          "value": "アミノ酸",
+          "display": "アミノ酸"
+        },
+        {
+          "value": "ブドウ糖",
+          "display": "ブドウ糖"
+        }
+      ],
+      "answer": "ブドウ糖",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・消化と吸収",
+        "sourceFile": "nyushi_rika_seibutsu_chigaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_chigaku-052",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "消化と吸収",
+      "prompt": "胃液に含まれ、殺菌に役立つ成分は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "強い酸性の塩酸は細菌を弱めます。",
+      "choices": [
+        {
+          "value": "塩酸",
+          "display": "塩酸"
+        },
+        {
+          "value": "アミラーゼ",
+          "display": "アミラーゼ"
+        },
+        {
+          "value": "胆汁",
+          "display": "胆汁"
+        }
+      ],
+      "answer": "塩酸",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・消化と吸収",
+        "sourceFile": "nyushi_rika_seibutsu_chigaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_chigaku-053",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "消化と吸収",
+      "prompt": "小腸での脂肪の吸収経路は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "吸収された脂肪は主にリンパ管を通って血液へ入ります。",
+      "choices": [
+        {
+          "value": "肺胞へ",
+          "display": "肺胞へ"
+        },
+        {
+          "value": "リンパ管へ",
+          "display": "リンパ管へ"
+        },
+        {
+          "value": "尿管へ",
+          "display": "尿管へ"
+        }
+      ],
+      "answer": "リンパ管へ",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・消化と吸収",
+        "sourceFile": "nyushi_rika_seibutsu_chigaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_chigaku-054",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "消化と吸収",
+      "prompt": "食物が小腸へ運ばれる前に通るのは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "口腔・食道を経て胃で貯められ、小腸へ送られます。",
+      "choices": [
+        {
+          "value": "肺",
+          "display": "肺"
+        },
+        {
+          "value": "心臓",
+          "display": "心臓"
+        },
+        {
+          "value": "胃",
+          "display": "胃"
+        }
+      ],
+      "answer": "胃",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・消化と吸収",
+        "sourceFile": "nyushi_rika_seibutsu_chigaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_chigaku-055",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "血液循環",
+      "prompt": "赤血球の主な成分は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "ヘモグロビンが酸素を運びます。",
+      "choices": [
+        {
+          "value": "ヘモグロビン",
+          "display": "ヘモグロビン"
+        },
+        {
+          "value": "血しょうのみ",
+          "display": "血しょうのみ"
+        },
+        {
+          "value": "白血球",
+          "display": "白血球"
+        }
+      ],
+      "answer": "ヘモグロビン",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・血液循環",
+        "sourceFile": "nyushi_rika_seibutsu_chigaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_chigaku-056",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "血液循環",
+      "prompt": "動脈血の特徴は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "肺で酸素を取り入れた血液は動脈血です。",
+      "choices": [
+        {
+          "value": "二酸化炭素だけ多い",
+          "display": "二酸化炭素だけ多い"
+        },
+        {
+          "value": "酸素が多い",
+          "display": "酸素が多い"
+        },
+        {
+          "value": "血しょうがない",
+          "display": "血しょうがない"
+        }
+      ],
+      "answer": "酸素が多い",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・血液循環",
+        "sourceFile": "nyushi_rika_seibutsu_chigaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_chigaku-057",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "血液循環",
+      "prompt": "静脈血の特徴は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "組織で二酸化炭素を受け取った血液は静脈血です。",
+      "choices": [
+        {
+          "value": "酸素が多い",
+          "display": "酸素が多い"
+        },
+        {
+          "value": "血小板がない",
+          "display": "血小板がない"
+        },
+        {
+          "value": "二酸化炭素が多い",
+          "display": "二酸化炭素が多い"
+        }
+      ],
+      "answer": "二酸化炭素が多い",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・血液循環",
+        "sourceFile": "nyushi_rika_seibutsu_chigaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_chigaku-058",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "血液循環",
+      "prompt": "左心室から出る血液は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "左心室は体全体へ動脈血を送り出します。",
+      "choices": [
+        {
+          "value": "全身動脈血",
+          "display": "全身動脈血"
+        },
+        {
+          "value": "肺へ向かう静脈血",
+          "display": "肺へ向かう静脈血"
+        },
+        {
+          "value": "静脈のみ",
+          "display": "静脈のみ"
+        }
+      ],
+      "answer": "全身動脈血",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・血液循環",
+        "sourceFile": "nyushi_rika_seibutsu_chigaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_chigaku-059",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "血液循環",
+      "prompt": "右心室から出る血液は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "右心室は肺へ血液を送り、ガス交換させます。",
+      "choices": [
+        {
+          "value": "全身動脈血",
+          "display": "全身動脈血"
+        },
+        {
+          "value": "肺動脈血",
+          "display": "肺動脈血"
+        },
+        {
+          "value": "左心室へ",
+          "display": "左心室へ"
+        }
+      ],
+      "answer": "肺動脈血",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・血液循環",
+        "sourceFile": "nyushi_rika_seibutsu_chigaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_chigaku-060",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "血液循環",
+      "prompt": "肺で起こる主なガス交換は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "肺胞で血液から二酸化炭素を出し、酸素を取り入れます。",
+      "choices": [
+        {
+          "value": "逆だけ",
+          "display": "逆だけ"
+        },
+        {
+          "value": "窒素のみ交換",
+          "display": "窒素のみ交換"
+        },
+        {
+          "value": "酸素を取り入れ二酸化炭素を出す",
+          "display": "酸素を取り入れ二酸化炭素を出す"
+        }
+      ],
+      "answer": "酸素を取り入れ二酸化炭素を出す",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・血液循環",
+        "sourceFile": "nyushi_rika_seibutsu_chigaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_chigaku-061",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "血液循環",
+      "prompt": "血小板の主なはたらきは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "血小板は傷口で凝固を助けます。",
+      "choices": [
+        {
+          "value": "酸素を運ぶ",
+          "display": "酸素を運ぶ"
+        },
+        {
+          "value": "抗体をつくる",
+          "display": "抗体をつくる"
+        },
+        {
+          "value": "血液を固める",
+          "display": "血液を固める"
+        }
+      ],
+      "answer": "血液を固める",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・血液循環",
+        "sourceFile": "nyushi_rika_seibutsu_chigaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_chigaku-062",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "血液循環",
+      "prompt": "白血球の主なはたらきは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "白血球は免疫に関わり、異物を除去します。",
+      "choices": [
+        {
+          "value": "酸素を運ぶ",
+          "display": "酸素を運ぶ"
+        },
+        {
+          "value": "病原体と戦う",
+          "display": "病原体と戦う"
+        },
+        {
+          "value": "養分を運ぶ",
+          "display": "養分を運ぶ"
+        }
+      ],
+      "answer": "病原体と戦う",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・血液循環",
+        "sourceFile": "nyushi_rika_seibutsu_chigaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_chigaku-063",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "血液循環",
+      "prompt": "心臓の弁のはたらきは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "心臓の弁は血液が逆流しないように開閉します。",
+      "choices": [
+        {
+          "value": "血液の逆流を防ぐ",
+          "display": "血液の逆流を防ぐ"
+        },
+        {
+          "value": "血液に酸素を加える",
+          "display": "血液に酸素を加える"
+        },
+        {
+          "value": "血液から老廃物を取り除く",
+          "display": "血液から老廃物を取り除く"
+        }
+      ],
+      "answer": "血液の逆流を防ぐ",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・血液循環",
+        "sourceFile": "nyushi_rika_seibutsu_chigaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_chigaku-064",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "血液循環",
+      "prompt": "毛細血管の特徴は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "毛細血管は壁が薄く、物質の出入りが活発です。",
+      "choices": [
+        {
+          "value": "物質交換に適している",
+          "display": "物質交換に適している"
+        },
+        {
+          "value": "壁が厚く耐圧",
+          "display": "壁が厚く耐圧"
+        },
+        {
+          "value": "弁がある",
+          "display": "弁がある"
+        }
+      ],
+      "answer": "物質交換に適している",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・血液循環",
+        "sourceFile": "nyushi_rika_seibutsu_chigaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_chigaku-065",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "血液循環",
+      "prompt": "消化管から吸収された養分を多く含む血液がまず通る臓器は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "小腸で吸収された養分を含む血液は、門脈を通って肝臓へ運ばれます。",
+      "choices": [
+        {
+          "value": "肝臓",
+          "display": "肝臓"
+        },
+        {
+          "value": "肺",
+          "display": "肺"
+        },
+        {
+          "value": "心臓",
+          "display": "心臓"
+        }
+      ],
+      "answer": "肝臓",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・血液循環",
+        "sourceFile": "nyushi_rika_seibutsu_chigaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_chigaku-066",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "血液循環",
+      "prompt": "腎臓の主なはたらきは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "腎臓は血液を濾過し、老廃物を尿として排出します。",
+      "choices": [
+        {
+          "value": "酸素をつくる",
+          "display": "酸素をつくる"
+        },
+        {
+          "value": "胆汁をつくる",
+          "display": "胆汁をつくる"
+        },
+        {
+          "value": "老廃物を尿に出す",
+          "display": "老廃物を尿に出す"
+        }
+      ],
+      "answer": "老廃物を尿に出す",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・血液循環",
+        "sourceFile": "nyushi_rika_seibutsu_chigaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_chigaku-067",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "血液循環",
+      "prompt": "運動すると脈拍が速くなる理由は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "活動が増えると筋へ酸素や養分を供給する必要が増えます。",
+      "choices": [
+        {
+          "value": "筋に酸素を多く送る",
+          "display": "筋に酸素を多く送る"
+        },
+        {
+          "value": "血圧を下げる",
+          "display": "血圧を下げる"
+        },
+        {
+          "value": "体温を下げる",
+          "display": "体温を下げる"
+        }
+      ],
+      "answer": "筋に酸素を多く送る",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・血液循環",
+        "sourceFile": "nyushi_rika_seibutsu_chigaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_chigaku-068",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "血液循環",
+      "prompt": "血圧計のカフで圧迫して測る血管は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "血圧は心臓から送り出された血液が動脈の壁を押す圧力です。",
+      "choices": [
+        {
+          "value": "静脈",
+          "display": "静脈"
+        },
+        {
+          "value": "動脈",
+          "display": "動脈"
+        },
+        {
+          "value": "毛細血管",
+          "display": "毛細血管"
+        }
+      ],
+      "answer": "動脈",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・血液循環",
+        "sourceFile": "nyushi_rika_seibutsu_chigaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_chigaku-069",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "血液循環",
+      "prompt": "リンパの役割の一つは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "リンパ管は組織液などを回収し免疫にも関わります。",
+      "choices": [
+        {
+          "value": "酸素を運ぶ主役",
+          "display": "酸素を運ぶ主役"
+        },
+        {
+          "value": "胆汁をつくる",
+          "display": "胆汁をつくる"
+        },
+        {
+          "value": "組織液を回収する",
+          "display": "組織液を回収する"
+        }
+      ],
+      "answer": "組織液を回収する",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・血液循環",
+        "sourceFile": "nyushi_rika_seibutsu_chigaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_chigaku-070",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "血液循環",
+      "prompt": "肺循環の目的は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "肺循環で静脈血が動脈血に変わります。",
+      "choices": [
+        {
+          "value": "血液に酸素を与える",
+          "display": "血液に酸素を与える"
+        },
+        {
+          "value": "全身に熱を送る",
+          "display": "全身に熱を送る"
+        },
+        {
+          "value": "尿をつくる",
+          "display": "尿をつくる"
+        }
+      ],
+      "answer": "血液に酸素を与える",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・血液循環",
+        "sourceFile": "nyushi_rika_seibutsu_chigaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_chigaku-071",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "血液循環",
+      "prompt": "大動脈の特徴は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "大動脈は左心室から出た血液を全身へ運びます。",
+      "choices": [
+        {
+          "value": "肺へだけ送る",
+          "display": "肺へだけ送る"
+        },
+        {
+          "value": "全身へ血液を送る太い血管",
+          "display": "全身へ血液を送る太い血管"
+        },
+        {
+          "value": "毛細血管",
+          "display": "毛細血管"
+        }
+      ],
+      "answer": "全身へ血液を送る太い血管",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・血液循環",
+        "sourceFile": "nyushi_rika_seibutsu_chigaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_chigaku-072",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "血液循環",
+      "prompt": "ヘモグロビンが酸素を放つ場所は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "組織で酸素が必要なため、ヘモグロビンから酸素が離れます。",
+      "choices": [
+        {
+          "value": "肺胞",
+          "display": "肺胞"
+        },
+        {
+          "value": "腎臓のみ",
+          "display": "腎臓のみ"
+        },
+        {
+          "value": "組織の毛細血管",
+          "display": "組織の毛細血管"
+        }
+      ],
+      "answer": "組織の毛細血管",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・血液循環",
+        "sourceFile": "nyushi_rika_seibutsu_chigaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_chigaku-073",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "刺激と反応",
+      "prompt": "神経細胞の中を伝わる信号は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "神経細胞の中では電気的な信号が伝わります。",
+      "choices": [
+        {
+          "value": "電気的な信号",
+          "display": "電気的な信号"
+        },
+        {
+          "value": "光",
+          "display": "光"
+        },
+        {
+          "value": "音",
+          "display": "音"
+        }
+      ],
+      "answer": "電気的な信号",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・刺激と反応",
+        "sourceFile": "nyushi_rika_seibutsu_chigaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_chigaku-074",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "刺激と反応",
+      "prompt": "反射の経路で最初に働くのは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "刺激を感じる受容器から神経が反応します。",
+      "choices": [
+        {
+          "value": "筋",
+          "display": "筋"
+        },
+        {
+          "value": "受容器",
+          "display": "受容器"
+        },
+        {
+          "value": "骨",
+          "display": "骨"
+        }
+      ],
+      "answer": "受容器",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・刺激と反応",
+        "sourceFile": "nyushi_rika_seibutsu_chigaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_chigaku-075",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "刺激と反応",
+      "prompt": "脊髄を通る反射の例は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "膝を叩くと足が動くのは膝腱反射です。",
+      "choices": [
+        {
+          "value": "記憶",
+          "display": "記憶"
+        },
+        {
+          "value": "言語",
+          "display": "言語"
+        },
+        {
+          "value": "膝腱反射",
+          "display": "膝腱反射"
+        }
+      ],
+      "answer": "膝腱反射",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・刺激と反応",
+        "sourceFile": "nyushi_rika_seibutsu_chigaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_chigaku-076",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "刺激と反応",
+      "prompt": "脳が関わる反応の例は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "視覚情報を脳で処理し筋を動かす反応です。",
+      "choices": [
+        {
+          "value": "ボールを見て避ける",
+          "display": "ボールを見て避ける"
+        },
+        {
+          "value": "膝腱反射のみ",
+          "display": "膝腱反射のみ"
+        },
+        {
+          "value": "心臓の自動鼓動のみ",
+          "display": "心臓の自動鼓動のみ"
+        }
+      ],
+      "answer": "ボールを見て避ける",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・刺激と反応",
+        "sourceFile": "nyushi_rika_seibutsu_chigaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_chigaku-077",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "刺激と反応",
+      "prompt": "眼球の水晶体の役割は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "水晶体が光を屈折させ、網膜に像を結びます。",
+      "choices": [
+        {
+          "value": "色をつける",
+          "display": "色をつける"
+        },
+        {
+          "value": "光を屈折させ像を結ぶ",
+          "display": "光を屈折させ像を結ぶ"
+        },
+        {
+          "value": "血液をろ過する",
+          "display": "血液をろ過する"
+        }
+      ],
+      "answer": "光を屈折させ像を結ぶ",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・刺激と反応",
+        "sourceFile": "nyushi_rika_seibutsu_chigaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_chigaku-078",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "刺激と反応",
+      "prompt": "網膜の役割は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "網膜の視細胞が光刺激を受け取ります。",
+      "choices": [
+        {
+          "value": "音を感じる",
+          "display": "音を感じる"
+        },
+        {
+          "value": "味を感じる",
+          "display": "味を感じる"
+        },
+        {
+          "value": "光を感じる",
+          "display": "光を感じる"
+        }
+      ],
+      "answer": "光を感じる",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・刺激と反応",
+        "sourceFile": "nyushi_rika_seibutsu_chigaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_chigaku-079",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "刺激と反応",
+      "prompt": "耳のうちの三半規管の役割は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "三半規管は頭の動きや平衡を感じます。",
+      "choices": [
+        {
+          "value": "体のバランス",
+          "display": "体のバランス"
+        },
+        {
+          "value": "音の大きさ",
+          "display": "音の大きさ"
+        },
+        {
+          "value": "嗅覚",
+          "display": "嗅覚"
+        }
+      ],
+      "answer": "体のバランス",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・刺激と反応",
+        "sourceFile": "nyushi_rika_seibutsu_chigaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_chigaku-080",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "刺激と反応",
+      "prompt": "筋肉を動かすため、細胞が養分からエネルギーを得るはたらきは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "細胞は呼吸によって養分から活動に使うエネルギーを取り出します。",
+      "choices": [
+        {
+          "value": "光合成",
+          "display": "光合成"
+        },
+        {
+          "value": "呼吸",
+          "display": "呼吸"
+        },
+        {
+          "value": "消化",
+          "display": "消化"
+        }
+      ],
+      "answer": "呼吸",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・刺激と反応",
+        "sourceFile": "nyushi_rika_seibutsu_chigaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_chigaku-081",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "刺激と反応",
+      "prompt": "上腕二頭筋がちぢむと肘は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "上腕二頭筋は肘を曲げる働きがあります。",
+      "choices": [
+        {
+          "value": "まっすぐ伸びる",
+          "display": "まっすぐ伸びる"
+        },
+        {
+          "value": "回転だけする",
+          "display": "回転だけする"
+        },
+        {
+          "value": "曲がる",
+          "display": "曲がる"
+        }
+      ],
+      "answer": "曲がる",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・刺激と反応",
+        "sourceFile": "nyushi_rika_seibutsu_chigaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_chigaku-082",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "刺激と反応",
+      "prompt": "インスリンの主なはたらきは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "インスリンはブドウ糖を細胞に取り込ませ血糖を下げます。",
+      "choices": [
+        {
+          "value": "血糖値を下げる",
+          "display": "血糖値を下げる"
+        },
+        {
+          "value": "体温を上げる",
+          "display": "体温を上げる"
+        },
+        {
+          "value": "血圧だけ上げる",
+          "display": "血圧だけ上げる"
+        }
+      ],
+      "answer": "血糖値を下げる",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・刺激と反応",
+        "sourceFile": "nyushi_rika_seibutsu_chigaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_chigaku-083",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "刺激と反応",
+      "prompt": "アドレナリンが分泌される状況は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "アドレナリンは闘争・逃走反応を助けます。",
+      "choices": [
+        {
+          "value": "安静時のみ",
+          "display": "安静時のみ"
+        },
+        {
+          "value": "危険を感じたとき",
+          "display": "危険を感じたとき"
+        },
+        {
+          "value": "睡眠中だけ",
+          "display": "睡眠中だけ"
+        }
+      ],
+      "answer": "危険を感じたとき",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・刺激と反応",
+        "sourceFile": "nyushi_rika_seibutsu_chigaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_chigaku-084",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "刺激と反応",
+      "prompt": "ホルモンが分泌されてから標的器官に届く経路は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "ホルモンは血液にのって、はたらく器官まで運ばれます。",
+      "choices": [
+        {
+          "value": "神経だけ",
+          "display": "神経だけ"
+        },
+        {
+          "value": "消化管",
+          "display": "消化管"
+        },
+        {
+          "value": "血液",
+          "display": "血液"
+        }
+      ],
+      "answer": "血液",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・刺激と反応",
+        "sourceFile": "nyushi_rika_seibutsu_chigaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_chigaku-085",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "刺激と反応",
+      "prompt": "目の瞳孔が明るいとき小さくなる理由は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "瞳孔が小さくなると強い光が網膜を傷めにくくなります。",
+      "choices": [
+        {
+          "value": "入る光を減らす",
+          "display": "入る光を減らす"
+        },
+        {
+          "value": "像を大きくする",
+          "display": "像を大きくする"
+        },
+        {
+          "value": "色を変える",
+          "display": "色を変える"
+        }
+      ],
+      "answer": "入る光を減らす",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・刺激と反応",
+        "sourceFile": "nyushi_rika_seibutsu_chigaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_chigaku-086",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "刺激と反応",
+      "prompt": "運動神経の信号を受け取って動く器官は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "運動神経から信号を受け取った筋肉が縮み、体を動かします。",
+      "choices": [
+        {
+          "value": "皮膚",
+          "display": "皮膚"
+        },
+        {
+          "value": "筋肉",
+          "display": "筋肉"
+        },
+        {
+          "value": "骨",
+          "display": "骨"
+        }
+      ],
+      "answer": "筋肉",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・刺激と反応",
+        "sourceFile": "nyushi_rika_seibutsu_chigaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_chigaku-087",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "刺激と反応",
+      "prompt": "反射の神経の通り道は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "受容器→神経→脊髄→運動神経→効果器の順に伝わります。",
+      "choices": [
+        {
+          "value": "骨だけ",
+          "display": "骨だけ"
+        },
+        {
+          "value": "受容器から効果器へ",
+          "display": "受容器から効果器へ"
+        },
+        {
+          "value": "筋だけ",
+          "display": "筋だけ"
+        }
+      ],
+      "answer": "受容器から効果器へ",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・刺激と反応",
+        "sourceFile": "nyushi_rika_seibutsu_chigaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_chigaku-088",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "刺激と反応",
+      "prompt": "触覚の受容器は主に？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "皮膚に圧や温度などの受容器があります。",
+      "choices": [
+        {
+          "value": "皮膚",
+          "display": "皮膚"
+        },
+        {
+          "value": "骨",
+          "display": "骨"
+        },
+        {
+          "value": "肺",
+          "display": "肺"
+        }
+      ],
+      "answer": "皮膚",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・刺激と反応",
+        "sourceFile": "nyushi_rika_seibutsu_chigaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_chigaku-089",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "刺激と反応",
+      "prompt": "においを感じ取る感覚器官は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "鼻の奥にある受容器が、空気中のにおいの刺激を受け取ります。",
+      "choices": [
+        {
+          "value": "鼻",
+          "display": "鼻"
+        },
+        {
+          "value": "舌",
+          "display": "舌"
+        },
+        {
+          "value": "耳",
+          "display": "耳"
+        }
+      ],
+      "answer": "鼻",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・刺激と反応",
+        "sourceFile": "nyushi_rika_seibutsu_chigaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_chigaku-090",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "刺激と反応",
+      "prompt": "呼吸や心拍など生命維持の調節に関わる脳の部分は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "脳幹は呼吸や心拍など、生命維持に必要なはたらきを調節します。",
+      "choices": [
+        {
+          "value": "大脳",
+          "display": "大脳"
+        },
+        {
+          "value": "小脳",
+          "display": "小脳"
+        },
+        {
+          "value": "脳幹",
+          "display": "脳幹"
+        }
+      ],
+      "answer": "脳幹",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・刺激と反応",
+        "sourceFile": "nyushi_rika_seibutsu_chigaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_chigaku-091",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "遺伝",
+      "prompt": "遺伝子は主に何からできている？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "遺伝情報はDNAの塩基配列として記録されます。",
+      "choices": [
+        {
+          "value": "DNA",
+          "display": "DNA"
+        },
+        {
+          "value": "RNAのみ",
+          "display": "RNAのみ"
+        },
+        {
+          "value": "脂肪",
+          "display": "脂肪"
+        }
+      ],
+      "answer": "DNA",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・遺伝",
+        "sourceFile": "nyushi_rika_seibutsu_chigaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_chigaku-092",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "遺伝",
+      "prompt": "体細胞の染色体数が一定なのは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "体細胞分裂では複製後、同数が子細胞へ分けられます。",
+      "choices": [
+        {
+          "value": "減数分裂で倍になる",
+          "display": "減数分裂で倍になる"
+        },
+        {
+          "value": "体細胞分裂で分配される",
+          "display": "体細胞分裂で分配される"
+        },
+        {
+          "value": "受精で半分になるだけ",
+          "display": "受精で半分になるだけ"
+        }
+      ],
+      "answer": "体細胞分裂で分配される",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・遺伝",
+        "sourceFile": "nyushi_rika_seibutsu_chigaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_chigaku-093",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "遺伝",
+      "prompt": "減数分裂の結果生じる生殖細胞の染色体数は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "減数分裂で染色体数が半分になります。",
+      "choices": [
+        {
+          "value": "体細胞と同じ",
+          "display": "体細胞と同じ"
+        },
+        {
+          "value": "体細胞の2倍",
+          "display": "体細胞の2倍"
+        },
+        {
+          "value": "体細胞の半分",
+          "display": "体細胞の半分"
+        }
+      ],
+      "answer": "体細胞の半分",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・遺伝",
+        "sourceFile": "nyushi_rika_seibutsu_chigaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_chigaku-094",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "遺伝",
+      "prompt": "受精の結果できるものは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "精子と卵が融合して受精卵ができます。",
+      "choices": [
+        {
+          "value": "受精卵",
+          "display": "受精卵"
+        },
+        {
+          "value": "胞子",
+          "display": "胞子"
+        },
+        {
+          "value": "種子だけ",
+          "display": "種子だけ"
+        }
+      ],
+      "answer": "受精卵",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・遺伝",
+        "sourceFile": "nyushi_rika_seibutsu_chigaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_chigaku-095",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "遺伝",
+      "prompt": "優性と劣性の関係で正しいのは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "異型接合では優性形質が現れます。",
+      "choices": [
+        {
+          "value": "劣性だけ表れる",
+          "display": "劣性だけ表れる"
+        },
+        {
+          "value": "両方持っても優性が表れる",
+          "display": "両方持っても優性が表れる"
+        },
+        {
+          "value": "どちらも表れない",
+          "display": "どちらも表れない"
+        }
+      ],
+      "answer": "両方持っても優性が表れる",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・遺伝",
+        "sourceFile": "nyushi_rika_seibutsu_chigaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_chigaku-096",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "遺伝",
+      "prompt": "赤緑色覚異常に関わる遺伝子がある染色体は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "色覚に関係する遺伝子はX染色体上にあり、男子は1つだけもつため形質が現れやすいです。",
+      "choices": [
+        {
+          "value": "Y染色体",
+          "display": "Y染色体"
+        },
+        {
+          "value": "常染色体",
+          "display": "常染色体"
+        },
+        {
+          "value": "X染色体",
+          "display": "X染色体"
+        }
+      ],
+      "answer": "X染色体",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・遺伝",
+        "sourceFile": "nyushi_rika_seibutsu_chigaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_chigaku-097",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "遺伝",
+      "prompt": "体細胞分裂の前に、染色体はどうなる？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "分裂の前に染色体が複製され、同じ遺伝情報が2つの細胞に分配されます。",
+      "choices": [
+        {
+          "value": "複製される",
+          "display": "複製される"
+        },
+        {
+          "value": "半分になる",
+          "display": "半分になる"
+        },
+        {
+          "value": "なくなる",
+          "display": "なくなる"
+        }
+      ],
+      "answer": "複製される",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・遺伝",
+        "sourceFile": "nyushi_rika_seibutsu_chigaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_chigaku-098",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "遺伝",
+      "prompt": "AaとAaをかけ合わせたとき、子の遺伝子の組合せがaaになる割合は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "それぞれの親からaを受け取る組合せは、4通りのうち1通りです。",
+      "choices": [
+        {
+          "value": "2分の1",
+          "display": "2分の1"
+        },
+        {
+          "value": "4分の1",
+          "display": "4分の1"
+        },
+        {
+          "value": "4分の3",
+          "display": "4分の3"
+        }
+      ],
+      "answer": "4分の1",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・遺伝",
+        "sourceFile": "nyushi_rika_seibutsu_chigaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_chigaku-099",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "遺伝",
+      "prompt": "AAとaaをかけ合わせたとき、子は親からどんな遺伝子を1つずつ受け取る？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "一方の親から優性の遺伝子、もう一方の親から劣性の遺伝子を受け取ります。",
+      "choices": [
+        {
+          "value": "優性の遺伝子を2つ",
+          "display": "優性の遺伝子を2つ"
+        },
+        {
+          "value": "優性と劣性を1つずつ",
+          "display": "優性と劣性を1つずつ"
+        },
+        {
+          "value": "劣性の遺伝子を2つ",
+          "display": "劣性の遺伝子を2つ"
+        }
+      ],
+      "answer": "優性と劣性を1つずつ",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・遺伝",
+        "sourceFile": "nyushi_rika_seibutsu_chigaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_chigaku-100",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "遺伝",
+      "prompt": "AaとAaをかけ合わせ、Aが優性のとき優性形質を示す子の割合は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "遺伝子型はAA・Aa・Aa・aaとなり、優性形質は4つ中3つで現れます。",
+      "choices": [
+        {
+          "value": "4分の1",
+          "display": "4分の1"
+        },
+        {
+          "value": "2分の1",
+          "display": "2分の1"
+        },
+        {
+          "value": "4分の3",
+          "display": "4分の3"
+        }
+      ],
+      "answer": "4分の3",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・遺伝",
+        "sourceFile": "nyushi_rika_seibutsu_chigaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_chigaku-101",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "遺伝",
+      "prompt": "単性雑種の特徴は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "Aa×Aaなど1組の対立形質についての雑種です。",
+      "choices": [
+        {
+          "value": "すべて同じ形",
+          "display": "すべて同じ形"
+        },
+        {
+          "value": "1組の対立形質の雑種",
+          "display": "1組の対立形質の雑種"
+        },
+        {
+          "value": "生殖しない",
+          "display": "生殖しない"
+        }
+      ],
+      "answer": "1組の対立形質の雑種",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・遺伝",
+        "sourceFile": "nyushi_rika_seibutsu_chigaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_chigaku-102",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "遺伝",
+      "prompt": "栄養生殖の例は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "体の一部が新個体になる無性生殖です。",
+      "choices": [
+        {
+          "value": "受精",
+          "display": "受精"
+        },
+        {
+          "value": "減数分裂のみ",
+          "display": "減数分裂のみ"
+        },
+        {
+          "value": "タマネギの鱗茎",
+          "display": "タマネギの鱗茎"
+        }
+      ],
+      "answer": "タマネギの鱗茎",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・遺伝",
+        "sourceFile": "nyushi_rika_seibutsu_chigaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_chigaku-103",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "遺伝",
+      "prompt": "遺伝子が並んでいる細胞内の構造は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "遺伝子は細胞核にある染色体上に並んでいます。",
+      "choices": [
+        {
+          "value": "染色体",
+          "display": "染色体"
+        },
+        {
+          "value": "液胞",
+          "display": "液胞"
+        },
+        {
+          "value": "細胞膜",
+          "display": "細胞膜"
+        }
+      ],
+      "answer": "染色体",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・遺伝",
+        "sourceFile": "nyushi_rika_seibutsu_chigaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_chigaku-104",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "遺伝",
+      "prompt": "Aがaに対して優性なら、遺伝子型Aaで表れる形質は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "Aがaに対して優性なので、Aaでは優性のAの形質が表れます。",
+      "choices": [
+        {
+          "value": "aの形質のみ",
+          "display": "aの形質のみ"
+        },
+        {
+          "value": "Aの形質",
+          "display": "Aの形質"
+        },
+        {
+          "value": "両方の形質",
+          "display": "両方の形質"
+        }
+      ],
+      "answer": "Aの形質",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・遺伝",
+        "sourceFile": "nyushi_rika_seibutsu_chigaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_chigaku-105",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "遺伝",
+      "prompt": "Aが優性のとき、劣性形質が現れる遺伝子の組合せは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "劣性形質は、劣性の遺伝子を両親から1つずつ受け取ったときに現れます。",
+      "choices": [
+        {
+          "value": "優性の遺伝子を2つ",
+          "display": "優性の遺伝子を2つ"
+        },
+        {
+          "value": "優性と劣性を1つずつ",
+          "display": "優性と劣性を1つずつ"
+        },
+        {
+          "value": "劣性の遺伝子を2つ",
+          "display": "劣性の遺伝子を2つ"
+        }
+      ],
+      "answer": "劣性の遺伝子を2つ",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・遺伝",
+        "sourceFile": "nyushi_rika_seibutsu_chigaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_chigaku-106",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "遺伝",
+      "prompt": "性決定で人の男子になる組合せは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "人ではY染色体があると男子に発育します。",
+      "choices": [
+        {
+          "value": "XY",
+          "display": "XY"
+        },
+        {
+          "value": "XX",
+          "display": "XX"
+        },
+        {
+          "value": "YYのみ",
+          "display": "YYのみ"
+        }
+      ],
+      "answer": "XY",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・遺伝",
+        "sourceFile": "nyushi_rika_seibutsu_chigaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_chigaku-107",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "遺伝",
+      "prompt": "遺伝子と形質の関係で正しいのは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "遺伝子の働きが形質として現れます。",
+      "choices": [
+        {
+          "value": "形質が遺伝子を作る",
+          "display": "形質が遺伝子を作る"
+        },
+        {
+          "value": "遺伝子が形質の素地",
+          "display": "遺伝子が形質の素地"
+        },
+        {
+          "value": "無関係",
+          "display": "無関係"
+        }
+      ],
+      "answer": "遺伝子が形質の素地",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・遺伝",
+        "sourceFile": "nyushi_rika_seibutsu_chigaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_chigaku-108",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "遺伝",
+      "prompt": "家系図で一般に正方形が表すのは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "一般的に正方形は男子、円は女子です。",
+      "choices": [
+        {
+          "value": "男子",
+          "display": "男子"
+        },
+        {
+          "value": "女子",
+          "display": "女子"
+        },
+        {
+          "value": "性別不明",
+          "display": "性別不明"
+        }
+      ],
+      "answer": "男子",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・遺伝",
+        "sourceFile": "nyushi_rika_seibutsu_chigaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_chigaku-109",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "生態系",
+      "prompt": "生産者の例は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "植物は光合成で有機物をつくる生産者です。",
+      "choices": [
+        {
+          "value": "植物",
+          "display": "植物"
+        },
+        {
+          "value": "ヒト",
+          "display": "ヒト"
+        },
+        {
+          "value": "カビだけ",
+          "display": "カビだけ"
+        }
+      ],
+      "answer": "植物",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・生態系",
+        "sourceFile": "nyushi_rika_seibutsu_chigaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_chigaku-110",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "生態系",
+      "prompt": "分解者の例は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "分解者は死骸を分解し物質を循環させます。",
+      "choices": [
+        {
+          "value": "ライオン",
+          "display": "ライオン"
+        },
+        {
+          "value": "細菌やカビ",
+          "display": "細菌やカビ"
+        },
+        {
+          "value": "ウサギ",
+          "display": "ウサギ"
+        }
+      ],
+      "answer": "細菌やカビ",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・生態系",
+        "sourceFile": "nyushi_rika_seibutsu_chigaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_chigaku-111",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "生態系",
+      "prompt": "食物連鎖で、利用できるエネルギーは次の段階へ進むと？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "生物は活動や呼吸でエネルギーを使うため、次の段階へ渡る量は少なくなります。",
+      "choices": [
+        {
+          "value": "少なくなる",
+          "display": "少なくなる"
+        },
+        {
+          "value": "多くなる",
+          "display": "多くなる"
+        },
+        {
+          "value": "変わらない",
+          "display": "変わらない"
+        }
+      ],
+      "answer": "少なくなる",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・生態系",
+        "sourceFile": "nyushi_rika_seibutsu_chigaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_chigaku-112",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "生態系",
+      "prompt": "生物多様性が高いとは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "多くの種が共存している状態です。",
+      "choices": [
+        {
+          "value": "種類が豊富",
+          "display": "種類が豊富"
+        },
+        {
+          "value": "1種だけ",
+          "display": "1種だけ"
+        },
+        {
+          "value": "個体数ゼロ",
+          "display": "個体数ゼロ"
+        }
+      ],
+      "answer": "種類が豊富",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・生態系",
+        "sourceFile": "nyushi_rika_seibutsu_chigaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_chigaku-113",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "生態系",
+      "prompt": "酸性雨の主な原因物質は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "化石燃料の燃焼で硫黄・窒素酸化物が発生します。",
+      "choices": [
+        {
+          "value": "酸素だけ",
+          "display": "酸素だけ"
+        },
+        {
+          "value": "硫黄酸化物など",
+          "display": "硫黄酸化物など"
+        },
+        {
+          "value": "窒素だけ",
+          "display": "窒素だけ"
+        }
+      ],
+      "answer": "硫黄酸化物など",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・生態系",
+        "sourceFile": "nyushi_rika_seibutsu_chigaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_chigaku-114",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "生態系",
+      "prompt": "富栄養化で湖に起こりやすいのは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "栄養塩の増加でプランクトンが異常増殖します。",
+      "choices": [
+        {
+          "value": "魚だけ増える",
+          "display": "魚だけ増える"
+        },
+        {
+          "value": "水が凍る",
+          "display": "水が凍る"
+        },
+        {
+          "value": "アオコの増殖",
+          "display": "アオコの増殖"
+        }
+      ],
+      "answer": "アオコの増殖",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・生態系",
+        "sourceFile": "nyushi_rika_seibutsu_chigaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_chigaku-115",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "生態系",
+      "prompt": "温室効果ガスの例は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "CO₂などが熱を逃がしにくくします。",
+      "choices": [
+        {
+          "value": "二酸化炭素",
+          "display": "二酸化炭素"
+        },
+        {
+          "value": "酸素",
+          "display": "酸素"
+        },
+        {
+          "value": "窒素",
+          "display": "窒素"
+        }
+      ],
+      "answer": "二酸化炭素",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・生態系",
+        "sourceFile": "nyushi_rika_seibutsu_chigaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_chigaku-116",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "生態系",
+      "prompt": "オゾン層破壊に関係する物質は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "フロンなどがオゾンを破壊します。",
+      "choices": [
+        {
+          "value": "水蒸気のみ",
+          "display": "水蒸気のみ"
+        },
+        {
+          "value": "フロン類",
+          "display": "フロン類"
+        },
+        {
+          "value": "酸素",
+          "display": "酸素"
+        }
+      ],
+      "answer": "フロン類",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・生態系",
+        "sourceFile": "nyushi_rika_seibutsu_chigaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_chigaku-117",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "生態系",
+      "prompt": "外来種問題の例は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "外来種が繁殖すると在来種や生態系に影響します。",
+      "choices": [
+        {
+          "value": "必ず有益",
+          "display": "必ず有益"
+        },
+        {
+          "value": "変化しない",
+          "display": "変化しない"
+        },
+        {
+          "value": "在来種を脅かす",
+          "display": "在来種を脅かす"
+        }
+      ],
+      "answer": "在来種を脅かす",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・生態系",
+        "sourceFile": "nyushi_rika_seibutsu_chigaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_chigaku-118",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "生態系",
+      "prompt": "炭素循環で植物が関わるのは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "植物は光合成で大気のCO₂を利用します。",
+      "choices": [
+        {
+          "value": "光合成でCO₂を取り込む",
+          "display": "光合成でCO₂を取り込む"
+        },
+        {
+          "value": "CO₂だけ出す",
+          "display": "CO₂だけ出す"
+        },
+        {
+          "value": "窒素固定のみ",
+          "display": "窒素固定のみ"
+        }
+      ],
+      "answer": "光合成でCO₂を取り込む",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・生態系",
+        "sourceFile": "nyushi_rika_seibutsu_chigaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_chigaku-119",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "生態系",
+      "prompt": "食物網とは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "実際の生態系では多くの種が複雑に結びつきます。",
+      "choices": [
+        {
+          "value": "1本の鎖だけ",
+          "display": "1本の鎖だけ"
+        },
+        {
+          "value": "複数の食物連鎖が結ばれたもの",
+          "display": "複数の食物連鎖が結ばれたもの"
+        },
+        {
+          "value": "水循環",
+          "display": "水循環"
+        }
+      ],
+      "answer": "複数の食物連鎖が結ばれたもの",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・生態系",
+        "sourceFile": "nyushi_rika_seibutsu_chigaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_chigaku-120",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "生態系",
+      "prompt": "一次消費者の例は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "生産者を食べる動物が一次消費者です。",
+      "choices": [
+        {
+          "value": "植物",
+          "display": "植物"
+        },
+        {
+          "value": "分解者",
+          "display": "分解者"
+        },
+        {
+          "value": "草食動物",
+          "display": "草食動物"
+        }
+      ],
+      "answer": "草食動物",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・生態系",
+        "sourceFile": "nyushi_rika_seibutsu_chigaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_chigaku-121",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "生態系",
+      "prompt": "食物連鎖を表す矢印が示す向きは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "矢印は、食べられる生物から食べる生物へ、物質やエネルギーが移る向きを示します。",
+      "choices": [
+        {
+          "value": "食べる生物から食べられる生物へ",
+          "display": "食べる生物から食べられる生物へ"
+        },
+        {
+          "value": "食べられる生物から食べる生物へ",
+          "display": "食べられる生物から食べる生物へ"
+        },
+        {
+          "value": "太陽から生産者へ",
+          "display": "太陽から生産者へ"
+        }
+      ],
+      "answer": "食べられる生物から食べる生物へ",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・生態系",
+        "sourceFile": "nyushi_rika_seibutsu_chigaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_chigaku-122",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "生態系",
+      "prompt": "海洋で光合成を行うのは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "微小な植物プランクトンが海中でも光合成します。",
+      "choices": [
+        {
+          "value": "魚すべて",
+          "display": "魚すべて"
+        },
+        {
+          "value": "プランクトン",
+          "display": "プランクトン"
+        },
+        {
+          "value": "クジラのみ",
+          "display": "クジラのみ"
+        }
+      ],
+      "answer": "プランクトン",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・生態系",
+        "sourceFile": "nyushi_rika_seibutsu_chigaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_chigaku-123",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "生態系",
+      "prompt": "土壌の腐植質が増える主因は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "落ち葉などが分解され土壌が豊かになります。",
+      "choices": [
+        {
+          "value": "火山灰だけ",
+          "display": "火山灰だけ"
+        },
+        {
+          "value": "地震",
+          "display": "地震"
+        },
+        {
+          "value": "分解者のはたらき",
+          "display": "分解者のはたらき"
+        }
+      ],
+      "answer": "分解者のはたらき",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・生態系",
+        "sourceFile": "nyushi_rika_seibutsu_chigaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_chigaku-124",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "生態系",
+      "prompt": "落ち葉などが分解されてできる土壌中の有機物は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "落ち葉や生物の死がいが分解されると、土壌中に腐植ができます。",
+      "choices": [
+        {
+          "value": "腐植",
+          "display": "腐植"
+        },
+        {
+          "value": "火山灰",
+          "display": "火山灰"
+        },
+        {
+          "value": "砂れき",
+          "display": "砂れき"
+        }
+      ],
+      "answer": "腐植",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・生態系",
+        "sourceFile": "nyushi_rika_seibutsu_chigaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_chigaku-125",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "生態系",
+      "prompt": "保全の目的は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "生物多様性と環境を守り持続可能にします。",
+      "choices": [
+        {
+          "value": "種を全滅させる",
+          "display": "種を全滅させる"
+        },
+        {
+          "value": "生態系のバランス維持",
+          "display": "生態系のバランス維持"
+        },
+        {
+          "value": "資源を枯渇させる",
+          "display": "資源を枯渇させる"
+        }
+      ],
+      "answer": "生態系のバランス維持",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・生態系",
+        "sourceFile": "nyushi_rika_seibutsu_chigaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_chigaku-126",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "生態系",
+      "prompt": "都市化で減りやすいのは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "舗装や開発で生物の住む環境が失われます。",
+      "choices": [
+        {
+          "value": "二酸化炭素のみ",
+          "display": "二酸化炭素のみ"
+        },
+        {
+          "value": "月の光",
+          "display": "月の光"
+        },
+        {
+          "value": "自然生態系",
+          "display": "自然生態系"
+        }
+      ],
+      "answer": "自然生態系",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・生態系",
+        "sourceFile": "nyushi_rika_seibutsu_chigaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_chigaku-127",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "火山と岩石",
+      "prompt": "流紋岩と同じように、石英を多く含む深成岩は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "花こう岩は流紋岩と同じく、石英を多く含む酸性の火成岩です。",
+      "choices": [
+        {
+          "value": "花こう岩",
+          "display": "花こう岩"
+        },
+        {
+          "value": "せん緑岩",
+          "display": "せん緑岩"
+        },
+        {
+          "value": "はんれい岩",
+          "display": "はんれい岩"
+        }
+      ],
+      "answer": "花こう岩",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・火山と岩石",
+        "sourceFile": "nyushi_rika_seibutsu_chigaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_chigaku-128",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "火山と岩石",
+      "prompt": "斑状組織で、大きく目立つ結晶を何という？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "斑状組織では大きな結晶を斑晶、その周りの細かな部分を石基といいます。",
+      "choices": [
+        {
+          "value": "石基",
+          "display": "石基"
+        },
+        {
+          "value": "層理",
+          "display": "層理"
+        },
+        {
+          "value": "斑晶",
+          "display": "斑晶"
+        }
+      ],
+      "answer": "斑晶",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・火山と岩石",
+        "sourceFile": "nyushi_rika_seibutsu_chigaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_chigaku-129",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "火山と岩石",
+      "prompt": "粘り気の強いマグマの噴火は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "粘度が高いとガスが逃げにくく爆発的になります。",
+      "choices": [
+        {
+          "value": "必ず静か",
+          "display": "必ず静か"
+        },
+        {
+          "value": "水だけ出る",
+          "display": "水だけ出る"
+        },
+        {
+          "value": "爆発的になりやすい",
+          "display": "爆発的になりやすい"
+        }
+      ],
+      "answer": "爆発的になりやすい",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・火山と岩石",
+        "sourceFile": "nyushi_rika_seibutsu_chigaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_chigaku-130",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "火山と岩石",
+      "prompt": "流紋岩に多く含まれる鉱物は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "流紋岩は酸性岩で石英を多く含みます。",
+      "choices": [
+        {
+          "value": "石英",
+          "display": "石英"
+        },
+        {
+          "value": "かんらん石",
+          "display": "かんらん石"
+        },
+        {
+          "value": "石灰岩",
+          "display": "石灰岩"
+        }
+      ],
+      "answer": "石英",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・火山と岩石",
+        "sourceFile": "nyushi_rika_seibutsu_chigaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_chigaku-131",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "火山と岩石",
+      "prompt": "玄武岩の色として適切なのは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "玄武岩は輝石やかんらん石などを含み、黒っぽい色をしています。",
+      "choices": [
+        {
+          "value": "白っぽい",
+          "display": "白っぽい"
+        },
+        {
+          "value": "黒っぽい",
+          "display": "黒っぽい"
+        },
+        {
+          "value": "赤色だけ",
+          "display": "赤色だけ"
+        }
+      ],
+      "answer": "黒っぽい",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・火山と岩石",
+        "sourceFile": "nyushi_rika_seibutsu_chigaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_chigaku-132",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "火山と岩石",
+      "prompt": "火山灰が広がると空は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "細かい灰が大気中に長く浮かぶと日光が遮られます。",
+      "choices": [
+        {
+          "value": "必ず晴れる",
+          "display": "必ず晴れる"
+        },
+        {
+          "value": "色が青一色",
+          "display": "色が青一色"
+        },
+        {
+          "value": "暗くなりやすい",
+          "display": "暗くなりやすい"
+        }
+      ],
+      "answer": "暗くなりやすい",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・火山と岩石",
+        "sourceFile": "nyushi_rika_seibutsu_chigaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_chigaku-133",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "火山と岩石",
+      "prompt": "火山灰が積もって固まった岩石は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "火山灰が積もって固まると、堆積岩の一種である凝灰岩になります。",
+      "choices": [
+        {
+          "value": "砂岩",
+          "display": "砂岩"
+        },
+        {
+          "value": "石灰岩",
+          "display": "石灰岩"
+        },
+        {
+          "value": "凝灰岩",
+          "display": "凝灰岩"
+        }
+      ],
+      "answer": "凝灰岩",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・火山と岩石",
+        "sourceFile": "nyushi_rika_seibutsu_chigaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_chigaku-134",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "火山と岩石",
+      "prompt": "火山灰と溶岩が重なってできた円すい形の火山は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "噴火で出た溶岩や火山灰が積み重なると、円すい形の成層火山ができます。",
+      "choices": [
+        {
+          "value": "盾状火山",
+          "display": "盾状火山"
+        },
+        {
+          "value": "成層火山",
+          "display": "成層火山"
+        },
+        {
+          "value": "溶岩ドーム",
+          "display": "溶岩ドーム"
+        }
+      ],
+      "answer": "成層火山",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・火山と岩石",
+        "sourceFile": "nyushi_rika_seibutsu_chigaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_chigaku-135",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "火山と岩石",
+      "prompt": "変成岩の例は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "岩石が熱や圧で変化して変成岩になります。",
+      "choices": [
+        {
+          "value": "砂岩",
+          "display": "砂岩"
+        },
+        {
+          "value": "玄武岩",
+          "display": "玄武岩"
+        },
+        {
+          "value": "大理石",
+          "display": "大理石"
+        }
+      ],
+      "answer": "大理石",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・火山と岩石",
+        "sourceFile": "nyushi_rika_seibutsu_chigaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_chigaku-136",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "火山と岩石",
+      "prompt": "石灰岩が酸に触れると？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "炭酸カルシウムは酸と反応してCO₂を発生します。",
+      "choices": [
+        {
+          "value": "二酸化炭素が出る",
+          "display": "二酸化炭素が出る"
+        },
+        {
+          "value": "酸素だけ出る",
+          "display": "酸素だけ出る"
+        },
+        {
+          "value": "変化しない",
+          "display": "変化しない"
+        }
+      ],
+      "answer": "二酸化炭素が出る",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・火山と岩石",
+        "sourceFile": "nyushi_rika_seibutsu_chigaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_chigaku-137",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "火山と岩石",
+      "prompt": "斑状組織の意味は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "深部と浅部で冷え方が異なると斑状組織になります。",
+      "choices": [
+        {
+          "value": "化石のみ",
+          "display": "化石のみ"
+        },
+        {
+          "value": "大小の結晶が混在",
+          "display": "大小の結晶が混在"
+        },
+        {
+          "value": "層だけ",
+          "display": "層だけ"
+        }
+      ],
+      "answer": "大小の結晶が混在",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・火山と岩石",
+        "sourceFile": "nyushi_rika_seibutsu_chigaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_chigaku-138",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "火山と岩石",
+      "prompt": "溶岩が広い範囲に流れて固まりできる地形は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "流動性の高い溶岩が広がって固まると、溶岩台地ができます。",
+      "choices": [
+        {
+          "value": "溶岩台地",
+          "display": "溶岩台地"
+        },
+        {
+          "value": "カルデラ湖",
+          "display": "カルデラ湖"
+        },
+        {
+          "value": "扇状地",
+          "display": "扇状地"
+        }
+      ],
+      "answer": "溶岩台地",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・火山と岩石",
+        "sourceFile": "nyushi_rika_seibutsu_chigaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_chigaku-139",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "火山と岩石",
+      "prompt": "火山ガスに含まれるのは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "火山から多くの水蒸気や硫黄化合物が出ます。",
+      "choices": [
+        {
+          "value": "水蒸気や二酸化硫黄",
+          "display": "水蒸気や二酸化硫黄"
+        },
+        {
+          "value": "酸素だけ",
+          "display": "酸素だけ"
+        },
+        {
+          "value": "窒素だけ",
+          "display": "窒素だけ"
+        }
+      ],
+      "answer": "水蒸気や二酸化硫黄",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・火山と岩石",
+        "sourceFile": "nyushi_rika_seibutsu_chigaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_chigaku-140",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "火山と岩石",
+      "prompt": "火成岩と堆積岩の違いは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "火成岩はマグマや溶岩から、堆積岩は堆積物からできます。",
+      "choices": [
+        {
+          "value": "色だけ",
+          "display": "色だけ"
+        },
+        {
+          "value": "マグマ由来か堆積か",
+          "display": "マグマ由来か堆積か"
+        },
+        {
+          "value": "硬度だけ",
+          "display": "硬度だけ"
+        }
+      ],
+      "answer": "マグマ由来か堆積か",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・火山と岩石",
+        "sourceFile": "nyushi_rika_seibutsu_chigaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_chigaku-141",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "火山と岩石",
+      "prompt": "石英を多く含む岩は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "花崗岩など酸性岩は石英を多く含みます。",
+      "choices": [
+        {
+          "value": "石灰岩",
+          "display": "石灰岩"
+        },
+        {
+          "value": "塩岩",
+          "display": "塩岩"
+        },
+        {
+          "value": "酸性火成岩",
+          "display": "酸性火成岩"
+        }
+      ],
+      "answer": "酸性火成岩",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・火山と岩石",
+        "sourceFile": "nyushi_rika_seibutsu_chigaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_chigaku-142",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "地震",
+      "prompt": "P波の別名は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "P波は媒質の振動が進行方向と平行な縦波です。",
+      "choices": [
+        {
+          "value": "縦波",
+          "display": "縦波"
+        },
+        {
+          "value": "横波",
+          "display": "横波"
+        },
+        {
+          "value": "表面波だけ",
+          "display": "表面波だけ"
+        }
+      ],
+      "answer": "縦波",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・地震",
+        "sourceFile": "nyushi_rika_seibutsu_chigaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_chigaku-143",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "地震",
+      "prompt": "S波の別名は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "S波は振動が進行に垂直な横波で、液体を通りません。",
+      "choices": [
+        {
+          "value": "縦波",
+          "display": "縦波"
+        },
+        {
+          "value": "横波",
+          "display": "横波"
+        },
+        {
+          "value": "光波",
+          "display": "光波"
+        }
+      ],
+      "answer": "横波",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・地震",
+        "sourceFile": "nyushi_rika_seibutsu_chigaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_chigaku-144",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "地震",
+      "prompt": "震源はどこを指す？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "震源は地震の発生源となる地下の位置です。",
+      "choices": [
+        {
+          "value": "地表の観測点",
+          "display": "地表の観測点"
+        },
+        {
+          "value": "津波の高さ",
+          "display": "津波の高さ"
+        },
+        {
+          "value": "地震が始まった地下の点",
+          "display": "地震が始まった地下の点"
+        }
+      ],
+      "answer": "地震が始まった地下の点",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・地震",
+        "sourceFile": "nyushi_rika_seibutsu_chigaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_chigaku-145",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "地震",
+      "prompt": "震央は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "震央は震源の真上の地表の点です。",
+      "choices": [
+        {
+          "value": "震源の真上の地表",
+          "display": "震源の真上の地表"
+        },
+        {
+          "value": "震源より深い点",
+          "display": "震源より深い点"
+        },
+        {
+          "value": "外国の海岸",
+          "display": "外国の海岸"
+        }
+      ],
+      "answer": "震源の真上の地表",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・地震",
+        "sourceFile": "nyushi_rika_seibutsu_chigaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_chigaku-146",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "地震",
+      "prompt": "震度は何を表す？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "震度は観測点での揺れの体感・影響の強さです。",
+      "choices": [
+        {
+          "value": "地震のエネルギー全体",
+          "display": "地震のエネルギー全体"
+        },
+        {
+          "value": "ある地点の揺れの強さ",
+          "display": "ある地点の揺れの強さ"
+        },
+        {
+          "value": "津波の高さ",
+          "display": "津波の高さ"
+        }
+      ],
+      "answer": "ある地点の揺れの強さ",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・地震",
+        "sourceFile": "nyushi_rika_seibutsu_chigaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_chigaku-147",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "地震",
+      "prompt": "マグニチュードは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "マグニチュードは地震そのものの規模を表します。",
+      "choices": [
+        {
+          "value": "震度7固定",
+          "display": "震度7固定"
+        },
+        {
+          "value": "降水量",
+          "display": "降水量"
+        },
+        {
+          "value": "地震のエネルギーの大きさ",
+          "display": "地震のエネルギーの大きさ"
+        }
+      ],
+      "answer": "地震のエネルギーの大きさ",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・地震",
+        "sourceFile": "nyushi_rika_seibutsu_chigaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_chigaku-148",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "地震",
+      "prompt": "液状化が起こりやすい地盤は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "地下水を含む砂質の地盤は揺れで強度が低下します。",
+      "choices": [
+        {
+          "value": "埋立地など",
+          "display": "埋立地など"
+        },
+        {
+          "value": "花崗岩",
+          "display": "花崗岩"
+        },
+        {
+          "value": "基盤岩のみ",
+          "display": "基盤岩のみ"
+        }
+      ],
+      "answer": "埋立地など",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・地震",
+        "sourceFile": "nyushi_rika_seibutsu_chigaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_chigaku-149",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "地震",
+      "prompt": "プレート境界の地震は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "日本周辺はプレートがぶつかる境界で地震が多発します。",
+      "choices": [
+        {
+          "value": "ない",
+          "display": "ない"
+        },
+        {
+          "value": "多い",
+          "display": "多い"
+        },
+        {
+          "value": "天体のみ原因",
+          "display": "天体のみ原因"
+        }
+      ],
+      "answer": "多い",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・地震",
+        "sourceFile": "nyushi_rika_seibutsu_chigaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_chigaku-150",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "地震",
+      "prompt": "津波警報で逃げるべきは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "津波は海岸沿いを襲うため高台へ避難します。",
+      "choices": [
+        {
+          "value": "海岸に近づく",
+          "display": "海岸に近づく"
+        },
+        {
+          "value": "地下街に入る",
+          "display": "地下街に入る"
+        },
+        {
+          "value": "高い場所",
+          "display": "高い場所"
+        }
+      ],
+      "answer": "高い場所",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・地震",
+        "sourceFile": "nyushi_rika_seibutsu_chigaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_chigaku-151",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "地震",
+      "prompt": "初期微動の後に来るのは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "P波による初期微動のあとS波などで揺れが強まります。",
+      "choices": [
+        {
+          "value": "主要動",
+          "display": "主要動"
+        },
+        {
+          "value": "別の地震のP波だけ",
+          "display": "別の地震のP波だけ"
+        },
+        {
+          "value": "津波のみ",
+          "display": "津波のみ"
+        }
+      ],
+      "answer": "主要動",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・地震",
+        "sourceFile": "nyushi_rika_seibutsu_chigaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_chigaku-152",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "地震",
+      "prompt": "震央距離が小さいと？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "同規模でも近いほど揺れは大きくなります。",
+      "choices": [
+        {
+          "value": "必ず弱い",
+          "display": "必ず弱い"
+        },
+        {
+          "value": "揺れが強く感じやすい",
+          "display": "揺れが強く感じやすい"
+        },
+        {
+          "value": "関係ない",
+          "display": "関係ない"
+        }
+      ],
+      "answer": "揺れが強く感じやすい",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・地震",
+        "sourceFile": "nyushi_rika_seibutsu_chigaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_chigaku-153",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "地震",
+      "prompt": "地震計が記録するのは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "地震計は地動を記録する装置です。",
+      "choices": [
+        {
+          "value": "気温",
+          "display": "気温"
+        },
+        {
+          "value": "雨量",
+          "display": "雨量"
+        },
+        {
+          "value": "地面の揺れ",
+          "display": "地面の揺れ"
+        }
+      ],
+      "answer": "地面の揺れ",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・地震",
+        "sourceFile": "nyushi_rika_seibutsu_chigaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_chigaku-154",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "地震",
+      "prompt": "内陸で起こる地震の多くは、どこで発生する？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "内陸の地震は、地下の活断層がずれて発生することがあります。",
+      "choices": [
+        {
+          "value": "活断層の付近",
+          "display": "活断層の付近"
+        },
+        {
+          "value": "海底の火山だけ",
+          "display": "海底の火山だけ"
+        },
+        {
+          "value": "大気中",
+          "display": "大気中"
+        }
+      ],
+      "answer": "活断層の付近",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・地震",
+        "sourceFile": "nyushi_rika_seibutsu_chigaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_chigaku-155",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "地震",
+      "prompt": "断層とは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "地震で岩盤が動き、ずれた面が断層です。",
+      "choices": [
+        {
+          "value": "層の重なりだけ",
+          "display": "層の重なりだけ"
+        },
+        {
+          "value": "岩石がずれた面",
+          "display": "岩石がずれた面"
+        },
+        {
+          "value": "星座",
+          "display": "星座"
+        }
+      ],
+      "answer": "岩石がずれた面",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・地震",
+        "sourceFile": "nyushi_rika_seibutsu_chigaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_chigaku-156",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "地震",
+      "prompt": "防災で家具固定の目的は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "固定して転倒を防ぎ、けがを減らします。",
+      "choices": [
+        {
+          "value": "地震を防ぐ",
+          "display": "地震を防ぐ"
+        },
+        {
+          "value": "津波を消す",
+          "display": "津波を消す"
+        },
+        {
+          "value": "転倒を防ぐ",
+          "display": "転倒を防ぐ"
+        }
+      ],
+      "answer": "転倒を防ぐ",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・地震",
+        "sourceFile": "nyushi_rika_seibutsu_chigaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_chigaku-157",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "地層",
+      "prompt": "水中で堆積物が積もるとき、地層はどう積もる？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "堆積物は重力の影響で、ふつうほぼ水平に積もります。",
+      "choices": [
+        {
+          "value": "ほぼ水平に積もる",
+          "display": "ほぼ水平に積もる"
+        },
+        {
+          "value": "常に垂直に積もる",
+          "display": "常に垂直に積もる"
+        },
+        {
+          "value": "必ず逆さに積もる",
+          "display": "必ず逆さに積もる"
+        }
+      ],
+      "answer": "ほぼ水平に積もる",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・地層",
+        "sourceFile": "nyushi_rika_seibutsu_chigaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_chigaku-158",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "地層",
+      "prompt": "上の地層が下より新しい法則は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "割れない限り上の層ほど新しいと考えます。",
+      "choices": [
+        {
+          "value": "地震の法則",
+          "display": "地震の法則"
+        },
+        {
+          "value": "地層累重の法則",
+          "display": "地層累重の法則"
+        },
+        {
+          "value": "生物進化のみ",
+          "display": "生物進化のみ"
+        }
+      ],
+      "answer": "地層累重の法則",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・地層",
+        "sourceFile": "nyushi_rika_seibutsu_chigaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_chigaku-159",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "地層",
+      "prompt": "地層の不整合とは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "浸食などで古い層の上に新しい層が載ると不整合になります。",
+      "choices": [
+        {
+          "value": "必ず水平",
+          "display": "必ず水平"
+        },
+        {
+          "value": "化石がない",
+          "display": "化石がない"
+        },
+        {
+          "value": "層の連続が途切れている",
+          "display": "層の連続が途切れている"
+        }
+      ],
+      "answer": "層の連続が途切れている",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・地層",
+        "sourceFile": "nyushi_rika_seibutsu_chigaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_chigaku-160",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "地層",
+      "prompt": "礫岩の特徴は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "川などで運ばれた礫がくっついて礫岩になります。",
+      "choices": [
+        {
+          "value": "丸い礫が固まっている",
+          "display": "丸い礫が固まっている"
+        },
+        {
+          "value": "生物だけ",
+          "display": "生物だけ"
+        },
+        {
+          "value": "塩だけ",
+          "display": "塩だけ"
+        }
+      ],
+      "answer": "丸い礫が固まっている",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・地層",
+        "sourceFile": "nyushi_rika_seibutsu_chigaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_chigaku-161",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "地層",
+      "prompt": "泥岩をつくる粒の大きさは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "泥岩は泥が固まってできた岩石で、砂岩より粒が細かいです。",
+      "choices": [
+        {
+          "value": "砂より細かい",
+          "display": "砂より細かい"
+        },
+        {
+          "value": "砂より大きい",
+          "display": "砂より大きい"
+        },
+        {
+          "value": "丸い小石ほど",
+          "display": "丸い小石ほど"
+        }
+      ],
+      "answer": "砂より細かい",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・地層",
+        "sourceFile": "nyushi_rika_seibutsu_chigaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_chigaku-162",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "地層",
+      "prompt": "石灰岩ができやすい環境は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "サンゴなどの石灰質の殻が、暖かく浅い海で堆積して石灰岩になります。",
+      "choices": [
+        {
+          "value": "暖かく浅い海",
+          "display": "暖かく浅い海"
+        },
+        {
+          "value": "深い湖の底だけ",
+          "display": "深い湖の底だけ"
+        },
+        {
+          "value": "乾燥した砂漠",
+          "display": "乾燥した砂漠"
+        }
+      ],
+      "answer": "暖かく浅い海",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・地層",
+        "sourceFile": "nyushi_rika_seibutsu_chigaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_chigaku-163",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "地層",
+      "prompt": "示準化石になる生物の特徴は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "広い地域に分布し、生息した時代が短い生物の化石は地層の年代を知る手がかりです。",
+      "choices": [
+        {
+          "value": "広い地域に短期間だけ生息",
+          "display": "広い地域に短期間だけ生息"
+        },
+        {
+          "value": "狭い地域に長期間生息",
+          "display": "狭い地域に長期間生息"
+        },
+        {
+          "value": "現在も世界中に生息",
+          "display": "現在も世界中に生息"
+        }
+      ],
+      "answer": "広い地域に短期間だけ生息",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・地層",
+        "sourceFile": "nyushi_rika_seibutsu_chigaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_chigaku-164",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "地層",
+      "prompt": "アンモナイトの化石が示す地質時代は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "アンモナイトは中生代を代表する示準化石です。",
+      "choices": [
+        {
+          "value": "古生代",
+          "display": "古生代"
+        },
+        {
+          "value": "中生代",
+          "display": "中生代"
+        },
+        {
+          "value": "新生代",
+          "display": "新生代"
+        }
+      ],
+      "answer": "中生代",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・地層",
+        "sourceFile": "nyushi_rika_seibutsu_chigaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_chigaku-165",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "地層",
+      "prompt": "鍵層の役割は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "広範囲で認識できる層で地層を対比します。",
+      "choices": [
+        {
+          "value": "地震の震源",
+          "display": "地震の震源"
+        },
+        {
+          "value": "天気予報",
+          "display": "天気予報"
+        },
+        {
+          "value": "地層対比の基準",
+          "display": "地層対比の基準"
+        }
+      ],
+      "answer": "地層対比の基準",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・地層",
+        "sourceFile": "nyushi_rika_seibutsu_chigaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_chigaku-166",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "地層",
+      "prompt": "堆積岩に多いのは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "堆積の過程で層状の層理ができます。",
+      "choices": [
+        {
+          "value": "層理",
+          "display": "層理"
+        },
+        {
+          "value": "斑状組織だけ",
+          "display": "斑状組織だけ"
+        },
+        {
+          "value": "気泡だけ",
+          "display": "気泡だけ"
+        }
+      ],
+      "answer": "層理",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・地層",
+        "sourceFile": "nyushi_rika_seibutsu_chigaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_chigaku-167",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "地層",
+      "prompt": "川の下流で堆積しやすい粒は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "川の流れが弱まる下流では、粒の細かい泥などが堆積しやすくなります。",
+      "choices": [
+        {
+          "value": "細かい粒",
+          "display": "細かい粒"
+        },
+        {
+          "value": "大きな礫",
+          "display": "大きな礫"
+        },
+        {
+          "value": "岩のかたまり",
+          "display": "岩のかたまり"
+        }
+      ],
+      "answer": "細かい粒",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・地層",
+        "sourceFile": "nyushi_rika_seibutsu_chigaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_chigaku-168",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "地層",
+      "prompt": "海岸の砂浜の主成分は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "風化した岩石の砂粒が堆積します。",
+      "choices": [
+        {
+          "value": "石灰岩だけ",
+          "display": "石灰岩だけ"
+        },
+        {
+          "value": "マグマ",
+          "display": "マグマ"
+        },
+        {
+          "value": "石英などの砂粒",
+          "display": "石英などの砂粒"
+        }
+      ],
+      "answer": "石英などの砂粒",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・地層",
+        "sourceFile": "nyushi_rika_seibutsu_chigaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_chigaku-169",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "地層",
+      "prompt": "地層に化石が残る条件は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "生物が堆積物に素早く覆われると化石化しやすいです。",
+      "choices": [
+        {
+          "value": "素早く堆積で埋もれる",
+          "display": "素早く堆積で埋もれる"
+        },
+        {
+          "value": "常に燃える",
+          "display": "常に燃える"
+        },
+        {
+          "value": "必ず溶ける",
+          "display": "必ず溶ける"
+        }
+      ],
+      "answer": "素早く堆積で埋もれる",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・地層",
+        "sourceFile": "nyushi_rika_seibutsu_chigaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_chigaku-170",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "地層",
+      "prompt": "褶曲ができる力は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "地層が横圧で曲がって褶曲します。",
+      "choices": [
+        {
+          "value": "重力だけ",
+          "display": "重力だけ"
+        },
+        {
+          "value": "横からの圧力",
+          "display": "横からの圧力"
+        },
+        {
+          "value": "月の引力だけ",
+          "display": "月の引力だけ"
+        }
+      ],
+      "answer": "横からの圧力",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・地層",
+        "sourceFile": "nyushi_rika_seibutsu_chigaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_chigaku-171",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "地層",
+      "prompt": "断層の地層のずれから読み取れるのは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "断層面や地層のずれを調べると、岩盤が動いた向きが分かります。",
+      "choices": [
+        {
+          "value": "その日の天気",
+          "display": "その日の天気"
+        },
+        {
+          "value": "星の動き",
+          "display": "星の動き"
+        },
+        {
+          "value": "地層が動いた向き",
+          "display": "地層が動いた向き"
+        }
+      ],
+      "answer": "地層が動いた向き",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・地層",
+        "sourceFile": "nyushi_rika_seibutsu_chigaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_chigaku-172",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "天気",
+      "prompt": "低気圧の中心付近では？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "低気圧では空気が上昇し雲が発達しやすいです。",
+      "choices": [
+        {
+          "value": "上昇気流で曇りやすい",
+          "display": "上昇気流で曇りやすい"
+        },
+        {
+          "value": "下降気流で晴れ",
+          "display": "下降気流で晴れ"
+        },
+        {
+          "value": "風が止む",
+          "display": "風が止む"
+        }
+      ],
+      "answer": "上昇気流で曇りやすい",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・天気",
+        "sourceFile": "nyushi_rika_seibutsu_chigaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_chigaku-173",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "天気",
+      "prompt": "高気圧の特徴は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "高気圧では空気が沈み、雲ができにくいです。",
+      "choices": [
+        {
+          "value": "必ず豪雨",
+          "display": "必ず豪雨"
+        },
+        {
+          "value": "下降気流で晴れやすい",
+          "display": "下降気流で晴れやすい"
+        },
+        {
+          "value": "台風が発達",
+          "display": "台風が発達"
+        }
+      ],
+      "answer": "下降気流で晴れやすい",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・天気",
+        "sourceFile": "nyushi_rika_seibutsu_chigaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_chigaku-174",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "天気",
+      "prompt": "前線とは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "冷暖の空気がぶつかる境界が前線です。",
+      "choices": [
+        {
+          "value": "地震の境界",
+          "display": "地震の境界"
+        },
+        {
+          "value": "プレート",
+          "display": "プレート"
+        },
+        {
+          "value": "性質の違う空気の境界",
+          "display": "性質の違う空気の境界"
+        }
+      ],
+      "answer": "性質の違う空気の境界",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・天気",
+        "sourceFile": "nyushi_rika_seibutsu_chigaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_chigaku-175",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "天気",
+      "prompt": "寒冷前線の通過後は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "冷たい空気塊が進むと気温が下がります。",
+      "choices": [
+        {
+          "value": "気温が下がりやすい",
+          "display": "気温が下がりやすい"
+        },
+        {
+          "value": "必ず上昇",
+          "display": "必ず上昇"
+        },
+        {
+          "value": "変化しない",
+          "display": "変化しない"
+        }
+      ],
+      "answer": "気温が下がりやすい",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・天気",
+        "sourceFile": "nyushi_rika_seibutsu_chigaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_chigaku-176",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "天気",
+      "prompt": "温暖前線の特徴は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "暖気が冷気の上に上り、広い雲域をつくります。",
+      "choices": [
+        {
+          "value": "必ず晴天",
+          "display": "必ず晴天"
+        },
+        {
+          "value": "上昇しながらゆっくり進む",
+          "display": "上昇しながらゆっくり進む"
+        },
+        {
+          "value": "雪だけ",
+          "display": "雪だけ"
+        }
+      ],
+      "answer": "上昇しながらゆっくり進む",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・天気",
+        "sourceFile": "nyushi_rika_seibutsu_chigaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_chigaku-177",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "天気",
+      "prompt": "梅雨前線が停滞すると？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "前線がほぼ同じ位置に留まると降水が続きます。",
+      "choices": [
+        {
+          "value": "乾燥する",
+          "display": "乾燥する"
+        },
+        {
+          "value": "地震する",
+          "display": "地震する"
+        },
+        {
+          "value": "長雨になりやすい",
+          "display": "長雨になりやすい"
+        }
+      ],
+      "answer": "長雨になりやすい",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・天気",
+        "sourceFile": "nyushi_rika_seibutsu_chigaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_chigaku-178",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "天気",
+      "prompt": "台風のエネルギー源は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "海上の高温多湿な空気が台風を維持します。",
+      "choices": [
+        {
+          "value": "温かい海の水蒸気",
+          "display": "温かい海の水蒸気"
+        },
+        {
+          "value": "火山灰",
+          "display": "火山灰"
+        },
+        {
+          "value": "地震波",
+          "display": "地震波"
+        }
+      ],
+      "answer": "温かい海の水蒸気",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・天気",
+        "sourceFile": "nyushi_rika_seibutsu_chigaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_chigaku-179",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "天気",
+      "prompt": "露点とは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "空気を冷やすと結露が始まる温度です。",
+      "choices": [
+        {
+          "value": "沸点",
+          "display": "沸点"
+        },
+        {
+          "value": "水蒸気が結露する温度",
+          "display": "水蒸気が結露する温度"
+        },
+        {
+          "value": "融点",
+          "display": "融点"
+        }
+      ],
+      "answer": "水蒸気が結露する温度",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・天気",
+        "sourceFile": "nyushi_rika_seibutsu_chigaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_chigaku-180",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "天気",
+      "prompt": "相対湿度100%に近いと？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "飽和に近いと水蒸気が水滴になります。",
+      "choices": [
+        {
+          "value": "必ず晴れ",
+          "display": "必ず晴れ"
+        },
+        {
+          "value": "風が止む",
+          "display": "風が止む"
+        },
+        {
+          "value": "結露しやすい",
+          "display": "結露しやすい"
+        }
+      ],
+      "answer": "結露しやすい",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・天気",
+        "sourceFile": "nyushi_rika_seibutsu_chigaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_chigaku-181",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "天気",
+      "prompt": "海陸風で、夜に陸から海へ吹く風は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "夜は陸の方が海より早く冷えるため、陸から海へ陸風が吹きます。",
+      "choices": [
+        {
+          "value": "海風",
+          "display": "海風"
+        },
+        {
+          "value": "陸風",
+          "display": "陸風"
+        },
+        {
+          "value": "季節風",
+          "display": "季節風"
+        }
+      ],
+      "answer": "陸風",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・天気",
+        "sourceFile": "nyushi_rika_seibutsu_chigaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_chigaku-182",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "天気",
+      "prompt": "フェーン現象で山の風下は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "山を越えて下降する風は断熱的に温まり乾燥します。",
+      "choices": [
+        {
+          "value": "寒冷湿潤",
+          "display": "寒冷湿潤"
+        },
+        {
+          "value": "高温乾燥になりやすい",
+          "display": "高温乾燥になりやすい"
+        },
+        {
+          "value": "常に雪",
+          "display": "常に雪"
+        }
+      ],
+      "answer": "高温乾燥になりやすい",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・天気",
+        "sourceFile": "nyushi_rika_seibutsu_chigaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_chigaku-183",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "天気",
+      "prompt": "偏西風の影響で日本の天気は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "偏西風の下で移動性高気圧・低気圧が通過します。",
+      "choices": [
+        {
+          "value": "プレートのみ",
+          "display": "プレートのみ"
+        },
+        {
+          "value": "潮汐のみ",
+          "display": "潮汐のみ"
+        },
+        {
+          "value": "移動性高気圧・低気圧",
+          "display": "移動性高気圧・低気圧"
+        }
+      ],
+      "answer": "移動性高気圧・低気圧",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・天気",
+        "sourceFile": "nyushi_rika_seibutsu_chigaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_chigaku-184",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "天気",
+      "prompt": "積雲が発達すると？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "強い上昇気流で積乱雲となり急な雨をもたらします。",
+      "choices": [
+        {
+          "value": "にわか雨や雷雨",
+          "display": "にわか雨や雷雨"
+        },
+        {
+          "value": "必ず晴天",
+          "display": "必ず晴天"
+        },
+        {
+          "value": "地震",
+          "display": "地震"
+        }
+      ],
+      "answer": "にわか雨や雷雨",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・天気",
+        "sourceFile": "nyushi_rika_seibutsu_chigaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_chigaku-185",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "天気",
+      "prompt": "冬の日本海側が雪多い理由は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "北西季節風が日本海で水蒸気を得て降雪します。",
+      "choices": [
+        {
+          "value": "高気圧のみ",
+          "display": "高気圧のみ"
+        },
+        {
+          "value": "季節風で湿った空気",
+          "display": "季節風で湿った空気"
+        },
+        {
+          "value": "低緯度",
+          "display": "低緯度"
+        }
+      ],
+      "answer": "季節風で湿った空気",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・天気",
+        "sourceFile": "nyushi_rika_seibutsu_chigaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_chigaku-186",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "天気",
+      "prompt": "天気図の等圧線が密だと？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "気圧の傾きが急で風速が大きくなります。",
+      "choices": [
+        {
+          "value": "無風",
+          "display": "無風"
+        },
+        {
+          "value": "湿度0",
+          "display": "湿度0"
+        },
+        {
+          "value": "風が強い",
+          "display": "風が強い"
+        }
+      ],
+      "answer": "風が強い",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・天気",
+        "sourceFile": "nyushi_rika_seibutsu_chigaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_chigaku-187",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "天体",
+      "prompt": "地球が自転する周期は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "地球の自転周期は約24時間です。",
+      "choices": [
+        {
+          "value": "約1日",
+          "display": "約1日"
+        },
+        {
+          "value": "約1年",
+          "display": "約1年"
+        },
+        {
+          "value": "約1時間",
+          "display": "約1時間"
+        }
+      ],
+      "answer": "約1日",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・天体",
+        "sourceFile": "nyushi_rika_seibutsu_chigaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_chigaku-188",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "天体",
+      "prompt": "地球が公転する周期は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "太陽の周りを約365日で1周します。",
+      "choices": [
+        {
+          "value": "約1日",
+          "display": "約1日"
+        },
+        {
+          "value": "約1年",
+          "display": "約1年"
+        },
+        {
+          "value": "約1週間",
+          "display": "約1週間"
+        }
+      ],
+      "answer": "約1年",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・天体",
+        "sourceFile": "nyushi_rika_seibutsu_chigaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_chigaku-189",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "天体",
+      "prompt": "北回帰線より北の地点では、夏至ごろの太陽の南中高度は一年でどうなる？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "北回帰線より北では、夏至ごろに太陽の赤緯が最も北になり、南中高度が一年で最も高くなります。",
+      "choices": [
+        {
+          "value": "一年で最も高くなる",
+          "display": "一年で最も高くなる"
+        },
+        {
+          "value": "一年で最も低くなる",
+          "display": "一年で最も低くなる"
+        },
+        {
+          "value": "毎日同じ",
+          "display": "毎日同じ"
+        }
+      ],
+      "answer": "一年で最も高くなる",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・天体",
+        "sourceFile": "nyushi_rika_seibutsu_chigaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_chigaku-190",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "天体",
+      "prompt": "地軸の傾きがあると？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "傾きにより日照時間と高度が季節で変わります。",
+      "choices": [
+        {
+          "value": "季節の変化ができる",
+          "display": "季節の変化ができる"
+        },
+        {
+          "value": "自転が止む",
+          "display": "自転が止む"
+        },
+        {
+          "value": "月が消える",
+          "display": "月が消える"
+        }
+      ],
+      "answer": "季節の変化ができる",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・天体",
+        "sourceFile": "nyushi_rika_seibutsu_chigaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_chigaku-191",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "天体",
+      "prompt": "新月のとき月は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "新月は月が太陽と同じ方角にあり見えにくいです。",
+      "choices": [
+        {
+          "value": "地球の反対",
+          "display": "地球の反対"
+        },
+        {
+          "value": "太陽とほぼ同じ方向",
+          "display": "太陽とほぼ同じ方向"
+        },
+        {
+          "value": "必ず皆既食",
+          "display": "必ず皆既食"
+        }
+      ],
+      "answer": "太陽とほぼ同じ方向",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・天体",
+        "sourceFile": "nyushi_rika_seibutsu_chigaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_chigaku-192",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "天体",
+      "prompt": "満月のとき地球から見ると？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "太陽の光が月全面を照らす配置です。",
+      "choices": [
+        {
+          "value": "新月同様見えない",
+          "display": "新月同様見えない"
+        },
+        {
+          "value": "日食",
+          "display": "日食"
+        },
+        {
+          "value": "月全体が明るい",
+          "display": "月全体が明るい"
+        }
+      ],
+      "answer": "月全体が明るい",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・天体",
+        "sourceFile": "nyushi_rika_seibutsu_chigaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_chigaku-193",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "天体",
+      "prompt": "日食が起こるのは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "新月で月が太陽と地球の間に入るときです。",
+      "choices": [
+        {
+          "value": "新月で月が太陽を隠す",
+          "display": "新月で月が太陽を隠す"
+        },
+        {
+          "value": "満月",
+          "display": "満月"
+        },
+        {
+          "value": "冬至だけ",
+          "display": "冬至だけ"
+        }
+      ],
+      "answer": "新月で月が太陽を隠す",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・天体",
+        "sourceFile": "nyushi_rika_seibutsu_chigaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_chigaku-194",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "天体",
+      "prompt": "月食が起こるのは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "満月で月が地球の影に入るときです。",
+      "choices": [
+        {
+          "value": "新月",
+          "display": "新月"
+        },
+        {
+          "value": "満月で地球の影に入る",
+          "display": "満月で地球の影に入る"
+        },
+        {
+          "value": "夏至だけ",
+          "display": "夏至だけ"
+        }
+      ],
+      "answer": "満月で地球の影に入る",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・天体",
+        "sourceFile": "nyushi_rika_seibutsu_chigaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_chigaku-195",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "天体",
+      "prompt": "日本で北極星の高度とほぼ等しいのは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "北半球では北極星の高度から観測地の緯度をおよそ求められます。",
+      "choices": [
+        {
+          "value": "観測地の緯度",
+          "display": "観測地の緯度"
+        },
+        {
+          "value": "観測地の経度",
+          "display": "観測地の経度"
+        },
+        {
+          "value": "月の高度",
+          "display": "月の高度"
+        }
+      ],
+      "answer": "観測地の緯度",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・天体",
+        "sourceFile": "nyushi_rika_seibutsu_chigaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_chigaku-196",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "天体",
+      "prompt": "星座の年周運動の原因は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "地球が太陽の周りを動くため星座の見える方角が変わります。",
+      "choices": [
+        {
+          "value": "地球の公転",
+          "display": "地球の公転"
+        },
+        {
+          "value": "星座の自転",
+          "display": "星座の自転"
+        },
+        {
+          "value": "月の自転",
+          "display": "月の自転"
+        }
+      ],
+      "answer": "地球の公転",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・天体",
+        "sourceFile": "nyushi_rika_seibutsu_chigaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_chigaku-197",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "天体",
+      "prompt": "恒星の日周運動の原因は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "地球が西から東へ自転するため星が動いて見えます。",
+      "choices": [
+        {
+          "value": "恒星の公転",
+          "display": "恒星の公転"
+        },
+        {
+          "value": "地球の自転",
+          "display": "地球の自転"
+        },
+        {
+          "value": "月の満ち欠け",
+          "display": "月の満ち欠け"
+        }
+      ],
+      "answer": "地球の自転",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・天体",
+        "sourceFile": "nyushi_rika_seibutsu_chigaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_chigaku-198",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "天体",
+      "prompt": "太陽の黒点は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "黒点は太陽表面の活動領域で比較的低温です。",
+      "choices": [
+        {
+          "value": "穴",
+          "display": "穴"
+        },
+        {
+          "value": "別の星",
+          "display": "別の星"
+        },
+        {
+          "value": "温度がやや低い部分",
+          "display": "温度がやや低い部分"
+        }
+      ],
+      "answer": "温度がやや低い部分",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・天体",
+        "sourceFile": "nyushi_rika_seibutsu_chigaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_chigaku-199",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "天体",
+      "prompt": "季節が進むと、同じ時刻に見える星座はどちらへ動いて見える？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "地球が太陽のまわりを公転するため、同じ時刻の星座は少しずつ西へずれて見えます。",
+      "choices": [
+        {
+          "value": "東",
+          "display": "東"
+        },
+        {
+          "value": "西",
+          "display": "西"
+        },
+        {
+          "value": "南",
+          "display": "南"
+        }
+      ],
+      "answer": "西",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・天体",
+        "sourceFile": "nyushi_rika_seibutsu_chigaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_chigaku-200",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "天体",
+      "prompt": "惑星と恒星の違いは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "恒星は核融合で光り、惑星は反射光です。",
+      "choices": [
+        {
+          "value": "惑星だけ光る",
+          "display": "惑星だけ光る"
+        },
+        {
+          "value": "恒星は自ら光る",
+          "display": "恒星は自ら光る"
+        },
+        {
+          "value": "同じ",
+          "display": "同じ"
+        }
+      ],
+      "answer": "恒星は自ら光る",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・天体",
+        "sourceFile": "nyushi_rika_seibutsu_chigaku.json"
+      }
+    }
+  ]
+}

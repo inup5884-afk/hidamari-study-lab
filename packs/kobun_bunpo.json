@@ -1,0 +1,3000 @@
+{
+  "schemaVersion": 1,
+  "pack": {
+    "id": "study.content.kobun_bunpo",
+    "version": 1,
+    "title": "古文文法",
+    "mode": "single",
+    "gradeBand": [
+      "中2",
+      "中3",
+      "高1"
+    ],
+    "settings": {
+      "choiceCount": 3,
+      "shuffleEachPresentation": true
+    },
+    "source": {
+      "path": "content/kobun_bunpo.json",
+      "adoptionStatus": "DONE"
+    }
+  },
+  "items": [
+    {
+      "id": "kobun_bunpo-001",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "係り結び",
+      "prompt": "係助詞「ぞ」が文中に使われたとき、文末の活用形は原則として何形になる？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "係助詞「ぞ」は強調を表し、係り結びが成立する基本形では文末を連体形で結びます。已然形で結ぶのは「こそ」、係助詞がない通常の言い切りは終止形です。",
+      "choices": [
+        {
+          "value": "連体形",
+          "display": "連体形"
+        },
+        {
+          "value": "已然形",
+          "display": "已然形"
+        },
+        {
+          "value": "終止形",
+          "display": "終止形"
+        }
+      ],
+      "answer": "連体形",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学国語教科書・古典のきまり（係り結び）",
+        "sourceFile": "kobun_bunpo.json"
+      }
+    },
+    {
+      "id": "kobun_bunpo-002",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "係り結び",
+      "prompt": "係助詞「なむ」が文中に使われたとき、文末の活用形は原則として何形になる？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "係助詞「なむ」は穏やかな強調を表し、係り結びが成立する基本形では文末を連体形で結びます。已然形で結ぶのは「こそ」です。",
+      "choices": [
+        {
+          "value": "已然形",
+          "display": "已然形"
+        },
+        {
+          "value": "連体形",
+          "display": "連体形"
+        },
+        {
+          "value": "未然形",
+          "display": "未然形"
+        }
+      ],
+      "answer": "連体形",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学国語教科書・古典のきまり（係り結び）",
+        "sourceFile": "kobun_bunpo.json"
+      }
+    },
+    {
+      "id": "kobun_bunpo-003",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "係り結び",
+      "prompt": "係助詞「や」が文中に使われたとき、文末の活用形は原則として何形になる？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "係助詞「や」が文中に置かれると、文末は連体形で結びます。已然形で結ぶのは「こそ」、命令を表すのは命令形です。",
+      "choices": [
+        {
+          "value": "已然形",
+          "display": "已然形"
+        },
+        {
+          "value": "命令形",
+          "display": "命令形"
+        },
+        {
+          "value": "連体形",
+          "display": "連体形"
+        }
+      ],
+      "answer": "連体形",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学国語教科書・古典のきまり（係り結び）",
+        "sourceFile": "kobun_bunpo.json"
+      }
+    },
+    {
+      "id": "kobun_bunpo-004",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "係り結び",
+      "prompt": "係助詞「か」が文中に使われたとき、文末の活用形は原則として何形になる？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "係助詞「か」が文中に置かれると、文末は連体形で結びます。已然形で結ぶのは「こそ」です。",
+      "choices": [
+        {
+          "value": "連体形",
+          "display": "連体形"
+        },
+        {
+          "value": "已然形",
+          "display": "已然形"
+        },
+        {
+          "value": "連用形",
+          "display": "連用形"
+        }
+      ],
+      "answer": "連体形",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学国語教科書・古典のきまり（係り結び）",
+        "sourceFile": "kobun_bunpo.json"
+      }
+    },
+    {
+      "id": "kobun_bunpo-005",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "係り結び",
+      "prompt": "係助詞「こそ」が文中に使われたとき、文末の活用形は原則として何形になる？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "係助詞「こそ」は強い強調を表し、係り結びが成立する基本形では文末を已然形で結びます。連体形で結ぶ係助詞は「ぞ」「なむ」「や」「か」です。",
+      "choices": [
+        {
+          "value": "連体形",
+          "display": "連体形"
+        },
+        {
+          "value": "已然形",
+          "display": "已然形"
+        },
+        {
+          "value": "終止形",
+          "display": "終止形"
+        }
+      ],
+      "answer": "已然形",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学国語教科書・古典のきまり（係り結び）",
+        "sourceFile": "kobun_bunpo.json"
+      }
+    },
+    {
+      "id": "kobun_bunpo-006",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "係り結び",
+      "prompt": "次のうち、文末を「已然形」で結ぶ係助詞はどれ？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "文末を已然形で結ぶ係助詞は「こそ」です。「ぞ」は強調を表して連体形で結び、「や」は疑問や反語を表して連体形で結びます。",
+      "choices": [
+        {
+          "value": "ぞ",
+          "display": "ぞ"
+        },
+        {
+          "value": "や",
+          "display": "や"
+        },
+        {
+          "value": "こそ",
+          "display": "こそ"
+        }
+      ],
+      "answer": "こそ",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学国語教科書・古典のきまり（係り結び）",
+        "sourceFile": "kobun_bunpo.json"
+      }
+    },
+    {
+      "id": "kobun_bunpo-007",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "係り結び",
+      "prompt": "次のうち、文末を「連体形」で結ぶ係助詞はどれ？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「なむ」は文末を連体形で結ぶ係助詞です。「こそ」は已然形で結ぶ係助詞であり、「ば」は条件などを表す接続助詞です。",
+      "choices": [
+        {
+          "value": "なむ",
+          "display": "なむ"
+        },
+        {
+          "value": "こそ",
+          "display": "こそ"
+        },
+        {
+          "value": "ば",
+          "display": "ば"
+        }
+      ],
+      "answer": "なむ",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学国語教科書・古典のきまり（係り結び）",
+        "sourceFile": "kobun_bunpo.json"
+      }
+    },
+    {
+      "id": "kobun_bunpo-008",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "係り結び",
+      "prompt": "『竹取物語』「その竹の中に、もと光る竹なむ一筋ありける」の結び「ける」は何形？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "係助詞「なむ」を受けて結んでいるため、過去の助動詞「けり」が連体形「ける」になっています。終止形は「けり」、已然形は「けれ」です。",
+      "choices": [
+        {
+          "value": "已然形",
+          "display": "已然形"
+        },
+        {
+          "value": "連体形",
+          "display": "連体形"
+        },
+        {
+          "value": "終止形",
+          "display": "終止形"
+        }
+      ],
+      "answer": "連体形",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学国語教科書・竹取物語",
+        "sourceFile": "kobun_bunpo.json"
+      }
+    },
+    {
+      "id": "kobun_bunpo-009",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "係り結び",
+      "prompt": "『徒然草』「世は定めなきこそいみじけれ」で、結びの語「いみじけれ」の活用形は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "係助詞「こそ」を受けているため、形容詞「いみじ」が已然形「いみじけれ」で結ばれています。連体形は「いみじき」、終止形は「いみじ」です。",
+      "choices": [
+        {
+          "value": "連体形",
+          "display": "連体形"
+        },
+        {
+          "value": "終止形",
+          "display": "終止形"
+        },
+        {
+          "value": "已然形",
+          "display": "已然形"
+        }
+      ],
+      "answer": "已然形",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学国語教科書・徒然草",
+        "sourceFile": "kobun_bunpo.json"
+      }
+    },
+    {
+      "id": "kobun_bunpo-010",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "係り結び",
+      "prompt": "『徒然草』「あやしうこそものぐるほしけれ」の係助詞「こそ」に対する結びの語はどれ？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "係助詞「こそ」の結びは、文末にある形容詞「ものぐるほし」の已然形「ものぐるほしけれ」です。",
+      "choices": [
+        {
+          "value": "ものぐるほしけれ",
+          "display": "ものぐるほしけれ"
+        },
+        {
+          "value": "あやしう",
+          "display": "あやしう"
+        },
+        {
+          "value": "こそ",
+          "display": "こそ"
+        }
+      ],
+      "answer": "ものぐるほしけれ",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学国語教科書・徒然草 序段",
+        "sourceFile": "kobun_bunpo.json"
+      }
+    },
+    {
+      "id": "kobun_bunpo-011",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "係り結び",
+      "prompt": "係助詞「ぞ・なむ・や・か・こそ」のうち、主に疑問や反語の意味を表す係助詞の組み合わせは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「や」と「か」は主に疑問や反語を表します。「ぞ」は強め、「なむ」は穏やかな強調、「こそ」は強い強調を表す係助詞です。",
+      "choices": [
+        {
+          "value": "ぞ・なむ",
+          "display": "ぞ・なむ"
+        },
+        {
+          "value": "や・か",
+          "display": "や・か"
+        },
+        {
+          "value": "なむ・こそ",
+          "display": "なむ・こそ"
+        }
+      ],
+      "answer": "や・か",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校「言語文化」検定教科書・古典文法",
+        "sourceFile": "kobun_bunpo.json"
+      }
+    },
+    {
+      "id": "kobun_bunpo-012",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "係り結び",
+      "prompt": "係助詞「ぞ・なむ・や・か・こそ」のうち、主に強め（強調）を表す係助詞の組み合わせは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「ぞ」は強調、「なむ」は穏やかな強調、「こそ」は強い強調を表します。「や」と「か」は主に疑問や反語に用いられます。",
+      "choices": [
+        {
+          "value": "や・か・こそ",
+          "display": "や・か・こそ"
+        },
+        {
+          "value": "ぞ・や・か",
+          "display": "ぞ・や・か"
+        },
+        {
+          "value": "ぞ・なむ・こそ",
+          "display": "ぞ・なむ・こそ"
+        }
+      ],
+      "answer": "ぞ・なむ・こそ",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校「言語文化」検定教科書・古典文法",
+        "sourceFile": "kobun_bunpo.json"
+      }
+    },
+    {
+      "id": "kobun_bunpo-013",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "係り結び",
+      "prompt": "『竹取物語』「今はとて天の羽衣着る折ぞ君をあはれと思ひ出でける」で、「ぞ」の結びの活用形は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "係助詞「ぞ」を受けているため、過去の助動詞「けり」が連体形「ける」になっています。終止形は「けり」、已然形は「けれ」です。",
+      "choices": [
+        {
+          "value": "連体形",
+          "display": "連体形"
+        },
+        {
+          "value": "已然形",
+          "display": "已然形"
+        },
+        {
+          "value": "終止形",
+          "display": "終止形"
+        }
+      ],
+      "answer": "連体形",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学国語教科書・竹取物語",
+        "sourceFile": "kobun_bunpo.json"
+      }
+    },
+    {
+      "id": "kobun_bunpo-014",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "係り結び",
+      "prompt": "『古今和歌集』「月見れば千々にものこそ悲しけれ」で、「悲しけれ」の活用形は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "係助詞「こそ」の結びにあたるため、形容詞「悲し」が已然形「悲しけれ」になっています。連体形は「悲しき」、終止形は「悲し」です。",
+      "choices": [
+        {
+          "value": "連体形",
+          "display": "連体形"
+        },
+        {
+          "value": "已然形",
+          "display": "已然形"
+        },
+        {
+          "value": "終止形",
+          "display": "終止形"
+        }
+      ],
+      "answer": "已然形",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校「言語文化」検定教科書・古今和歌集",
+        "sourceFile": "kobun_bunpo.json"
+      }
+    },
+    {
+      "id": "kobun_bunpo-015",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "係り結び",
+      "prompt": "「花ぞ咲く」を、係助詞「こそ」を使った正しい係り結びの文に言い換えるとどれ？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「こそ」の結びは已然形になるため、四段活用の動詞「咲く」の已然形「咲け」を用います。",
+      "choices": [
+        {
+          "value": "花こそ咲く",
+          "display": "花こそ咲く"
+        },
+        {
+          "value": "花こそ咲き",
+          "display": "花こそ咲き"
+        },
+        {
+          "value": "花こそ咲け",
+          "display": "花こそ咲け"
+        }
+      ],
+      "answer": "花こそ咲け",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学国語教科書・古典のきまり（係り結び）",
+        "sourceFile": "kobun_bunpo.json"
+      }
+    },
+    {
+      "id": "kobun_bunpo-016",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "係り結び",
+      "prompt": "「人なむ来る」を、係助詞「こそ」を使った正しい係り結びの文に言い換えるとどれ？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「こそ」の結びは已然形になるため、カ行変格活用の動詞「来（く）」の已然形「来れ（くれ）」にします。",
+      "choices": [
+        {
+          "value": "人こそ来れ",
+          "display": "人こそ来れ"
+        },
+        {
+          "value": "人こそ来る",
+          "display": "人こそ来る"
+        },
+        {
+          "value": "人こそ来",
+          "display": "人こそ来"
+        }
+      ],
+      "answer": "人こそ来れ",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校「言語文化」検定教科書・古典文法",
+        "sourceFile": "kobun_bunpo.json"
+      }
+    },
+    {
+      "id": "kobun_bunpo-017",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "係り結び",
+      "prompt": "「雨こそ降らね、風は吹く」の前半は、後半にどうつながる？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「こそ〜已然形」の形で文が終わらずに次の文へ続く場合は、「〜ではあるけれど」という逆接の前提になる用法がよく見られます。",
+      "choices": [
+        {
+          "value": "順接（〜ので）",
+          "display": "順接（〜ので）"
+        },
+        {
+          "value": "逆接（〜けれど）",
+          "display": "逆接（〜けれど）"
+        },
+        {
+          "value": "並列（〜たり）",
+          "display": "並列（〜たり）"
+        }
+      ],
+      "answer": "逆接（〜けれど）",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校「言語文化」検定教科書・古典文法（係り結びの用法）",
+        "sourceFile": "kobun_bunpo.json"
+      }
+    },
+    {
+      "id": "kobun_bunpo-018",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "係り結び",
+      "prompt": "「それこそよからめ」のように、「こそ」の結びで「め」と結ばれるときの元の助動詞は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「こそ」の結びは已然形になるため、助動詞「む」が已然形「め」の形をとっています。「まし」の已然形は「ましか」、「らむ」の已然形は「らめ」です。",
+      "choices": [
+        {
+          "value": "まし",
+          "display": "まし"
+        },
+        {
+          "value": "らむ",
+          "display": "らむ"
+        },
+        {
+          "value": "む",
+          "display": "む"
+        }
+      ],
+      "answer": "む",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校「言語文化」検定教科書・古典文法",
+        "sourceFile": "kobun_bunpo.json"
+      }
+    },
+    {
+      "id": "kobun_bunpo-019",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "係り結び",
+      "prompt": "「などか見ざらむ」は「どうして見ないだろうか、いや見る」という意味。この表現は何？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「などか見ざらむ」は、疑問の形で実際には見ると強調する反語です。「などか〜む」は前後の文脈と訳の方向を合わせて判断します。",
+      "choices": [
+        {
+          "value": "反語",
+          "display": "反語"
+        },
+        {
+          "value": "願望",
+          "display": "願望"
+        },
+        {
+          "value": "禁止",
+          "display": "禁止"
+        }
+      ],
+      "answer": "反語",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校「言語文化」検定教科書・古典文法",
+        "sourceFile": "kobun_bunpo.json"
+      }
+    },
+    {
+      "id": "kobun_bunpo-020",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "係り結び",
+      "prompt": "「花こそ咲きたれ」の「たれ」は、どの助動詞の何形？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "係助詞「こそ」の結びにあたるため、完了・存続の助動詞「たり」が已然形「たれ」になっています。「たり」の連体形は「たる」、「けり」の已然形は「けれ」です。",
+      "choices": [
+        {
+          "value": "「たり」の連体形",
+          "display": "「たり」の連体形"
+        },
+        {
+          "value": "「たり」の已然形",
+          "display": "「たり」の已然形"
+        },
+        {
+          "value": "「けり」の已然形",
+          "display": "「けり」の已然形"
+        }
+      ],
+      "answer": "「たり」の已然形",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校「言語文化」検定教科書・古典文法",
+        "sourceFile": "kobun_bunpo.json"
+      }
+    },
+    {
+      "id": "kobun_bunpo-021",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "係り結び",
+      "prompt": "結びとなるはずの語が接続助詞を伴って後ろへ続く形を何という？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "係り結びで結びとなるはずの語が、結びの形で文を終えず、接続助詞を伴って後ろへ続くことを「結びの流れ（結びの消滅）」といいます。",
+      "choices": [
+        {
+          "value": "結びの省略",
+          "display": "結びの省略"
+        },
+        {
+          "value": "掛詞",
+          "display": "掛詞"
+        },
+        {
+          "value": "結びの流れ（結びの消滅）",
+          "display": "結びの流れ（結びの消滅）"
+        }
+      ],
+      "answer": "結びの流れ（結びの消滅）",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校「言語文化」検定教科書・古典文法（係り結びの破格）",
+        "sourceFile": "kobun_bunpo.json"
+      }
+    },
+    {
+      "id": "kobun_bunpo-022",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "係り結び",
+      "prompt": "「これなむ都鳥」のように、係助詞のあとに結びの述語を言わずに体言で文を言い切る形を何という？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「これなむ都鳥（なる）」のように、結びにあたる「なる」「ある」などの語が省かれている形を「結びの省略」といいます。",
+      "choices": [
+        {
+          "value": "結びの省略",
+          "display": "結びの省略"
+        },
+        {
+          "value": "結びの流れ",
+          "display": "結びの流れ"
+        },
+        {
+          "value": "擬人法",
+          "display": "擬人法"
+        }
+      ],
+      "answer": "結びの省略",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校「言語文化」検定教科書・古典文法（係り結びの破格）",
+        "sourceFile": "kobun_bunpo.json"
+      }
+    },
+    {
+      "id": "kobun_bunpo-023",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "係り結び",
+      "prompt": "係助詞に強めの助詞「は」が付いた「やは」「かは」は、主にどのような意味を表す？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「やは」「かは」は「どうして〜だろうか、いや〜ない」という反語を表すことが多い語です。",
+      "choices": [
+        {
+          "value": "伝聞",
+          "display": "伝聞"
+        },
+        {
+          "value": "反語",
+          "display": "反語"
+        },
+        {
+          "value": "推量",
+          "display": "推量"
+        }
+      ],
+      "answer": "反語",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校「言語文化」検定教科書・古典文法",
+        "sourceFile": "kobun_bunpo.json"
+      }
+    },
+    {
+      "id": "kobun_bunpo-024",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "係り結び",
+      "prompt": "係助詞「こそ」に対して、過去の助動詞「き」で正しく結んだ形はどれ？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "過去の助動詞「き」の已然形は「しか」です。「し」は連体形、「き」は終止形にあたるため、「こそ」の結びには「しか」を用います。",
+      "choices": [
+        {
+          "value": "君こそ行きし",
+          "display": "君こそ行きし"
+        },
+        {
+          "value": "君こそ行きき",
+          "display": "君こそ行きき"
+        },
+        {
+          "value": "君こそ行きしか",
+          "display": "君こそ行きしか"
+        }
+      ],
+      "answer": "君こそ行きしか",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校「言語文化」検定教科書・古典文法",
+        "sourceFile": "kobun_bunpo.json"
+      }
+    },
+    {
+      "id": "kobun_bunpo-025",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "助動詞",
+      "prompt": "次のうち、打消の意味を表す助動詞はどれ？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「ず」は「〜ない」という打消を表す助動詞です。「き」は直接経験の過去、「けり」は間接的な過去や気づきなどを表します。",
+      "choices": [
+        {
+          "value": "ず",
+          "display": "ず"
+        },
+        {
+          "value": "き",
+          "display": "き"
+        },
+        {
+          "value": "けり",
+          "display": "けり"
+        }
+      ],
+      "answer": "ず",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学国語教科書・古典のきまり",
+        "sourceFile": "kobun_bunpo.json"
+      }
+    },
+    {
+      "id": "kobun_bunpo-026",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "助動詞",
+      "prompt": "『伊勢物語』「昔、男ありけり」の「けり」が表す主な文法的な意味はどれ？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "物語の語り出しなどでよく使われる「けり」は、過去の出来事や語り伝えを表す助動詞です。",
+      "choices": [
+        {
+          "value": "打消",
+          "display": "打消"
+        },
+        {
+          "value": "過去",
+          "display": "過去"
+        },
+        {
+          "value": "推量",
+          "display": "推量"
+        }
+      ],
+      "answer": "過去",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学国語教科書・伊勢物語",
+        "sourceFile": "kobun_bunpo.json"
+      }
+    },
+    {
+      "id": "kobun_bunpo-027",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "助動詞",
+      "prompt": "「きのふ、山に登りき」の「き」が表す意味はどれ？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「き」は話し手が直接経験した出来事を振り返る過去の助動詞です。",
+      "choices": [
+        {
+          "value": "打消",
+          "display": "打消"
+        },
+        {
+          "value": "願望",
+          "display": "願望"
+        },
+        {
+          "value": "過去",
+          "display": "過去"
+        }
+      ],
+      "answer": "過去",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学国語教科書・古典のきまり",
+        "sourceFile": "kobun_bunpo.json"
+      }
+    },
+    {
+      "id": "kobun_bunpo-028",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "助動詞",
+      "prompt": "「雪さらに降らず」の「ず」が表す意味はどれ？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「ず」は動詞などの未然形に付き、「〜ない」という打消の意味を表します。",
+      "choices": [
+        {
+          "value": "打消",
+          "display": "打消"
+        },
+        {
+          "value": "過去",
+          "display": "過去"
+        },
+        {
+          "value": "完了",
+          "display": "完了"
+        }
+      ],
+      "answer": "打消",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学国語教科書・古典のきまり",
+        "sourceFile": "kobun_bunpo.json"
+      }
+    },
+    {
+      "id": "kobun_bunpo-029",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "助動詞",
+      "prompt": "「花咲かぬ春はなし」の「ぬ」の元の形（終止形）はどれ？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "直前の「咲か」が未然形であるため、この「ぬ」は打消の助動詞「ず」の連体形です。完了の助動詞「ぬ」は連用形に付きます。",
+      "choices": [
+        {
+          "value": "ぬ",
+          "display": "ぬ"
+        },
+        {
+          "value": "ず",
+          "display": "ず"
+        },
+        {
+          "value": "き",
+          "display": "き"
+        }
+      ],
+      "answer": "ず",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学国語教科書・古典のきまり",
+        "sourceFile": "kobun_bunpo.json"
+      }
+    },
+    {
+      "id": "kobun_bunpo-030",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "助動詞",
+      "prompt": "「秋になりぬ」のように動詞の連用形に付く「ぬ」が表す意味は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「なり」は動詞「なる」の連用形であり、連用形に付く「ぬ」は「〜てしまった・〜た」という完了を表す助動詞です。",
+      "choices": [
+        {
+          "value": "打消",
+          "display": "打消"
+        },
+        {
+          "value": "推量",
+          "display": "推量"
+        },
+        {
+          "value": "完了",
+          "display": "完了"
+        }
+      ],
+      "answer": "完了",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学国語教科書・古典のきまり",
+        "sourceFile": "kobun_bunpo.json"
+      }
+    },
+    {
+      "id": "kobun_bunpo-031",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "助動詞",
+      "prompt": "打消の助動詞「ず」の本活用の連体形として正しいものは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "打消の助動詞「ず」の本活用の連体形は「ぬ」です。「ず」は未然形・連用形・終止形に、「ね」は已然形に使われます。",
+      "choices": [
+        {
+          "value": "ぬ",
+          "display": "ぬ"
+        },
+        {
+          "value": "ず",
+          "display": "ず"
+        },
+        {
+          "value": "ね",
+          "display": "ね"
+        }
+      ],
+      "answer": "ぬ",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学国語教科書・古典のきまり",
+        "sourceFile": "kobun_bunpo.json"
+      }
+    },
+    {
+      "id": "kobun_bunpo-032",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "助動詞",
+      "prompt": "過去の助動詞「き」の連体形として正しいものは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "過去の助動詞「き」の連体形は「し」です。「き」は終止形、「せ」は未然形にあたります。",
+      "choices": [
+        {
+          "value": "き",
+          "display": "き"
+        },
+        {
+          "value": "し",
+          "display": "し"
+        },
+        {
+          "value": "せ",
+          "display": "せ"
+        }
+      ],
+      "answer": "し",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学国語教科書・古典のきまり",
+        "sourceFile": "kobun_bunpo.json"
+      }
+    },
+    {
+      "id": "kobun_bunpo-033",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "助動詞",
+      "prompt": "「われ、花を見む」のように主語が話し手自身（「われ」）である文の「む」が表す意味は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "助動詞「む」は文脈によって意味が定まりますが、一人称（「われ」など）を主語として自らの行動を述べるときは「〜しよう」という意志を表します。",
+      "choices": [
+        {
+          "value": "打消",
+          "display": "打消"
+        },
+        {
+          "value": "過去",
+          "display": "過去"
+        },
+        {
+          "value": "意志",
+          "display": "意志"
+        }
+      ],
+      "answer": "意志",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校「言語文化」検定教科書・古典文法",
+        "sourceFile": "kobun_bunpo.json"
+      }
+    },
+    {
+      "id": "kobun_bunpo-034",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "助動詞",
+      "prompt": "「明日は雪降らむ」のように自然現象を述べる文の「む」が表す意味は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "三人称の事柄や自然現象について述べるとき、助動詞「む」は「〜だろう」という推量の意味を表します。",
+      "choices": [
+        {
+          "value": "推量",
+          "display": "推量"
+        },
+        {
+          "value": "意志",
+          "display": "意志"
+        },
+        {
+          "value": "打消",
+          "display": "打消"
+        }
+      ],
+      "answer": "推量",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校「言語文化」検定教科書・古典文法",
+        "sourceFile": "kobun_bunpo.json"
+      }
+    },
+    {
+      "id": "kobun_bunpo-035",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "助動詞",
+      "prompt": "「都は静かなる所なり」の文末の「なり」は、体言（名詞）に付いて何を表す助動詞？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "体言（名詞）や連体形に付く「なり」は「〜である」という断定の助動詞です。終止形（ラ変型は連体形）に付く「なり」は伝聞・推定を表します。",
+      "choices": [
+        {
+          "value": "伝聞",
+          "display": "伝聞"
+        },
+        {
+          "value": "断定",
+          "display": "断定"
+        },
+        {
+          "value": "打消",
+          "display": "打消"
+        }
+      ],
+      "answer": "断定",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校「言語文化」検定教科書・古典文法",
+        "sourceFile": "kobun_bunpo.json"
+      }
+    },
+    {
+      "id": "kobun_bunpo-036",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "助動詞",
+      "prompt": "「雪の降るごとし」の「ごとし」が表す意味は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「ごとし」は「〜のようだ」「〜と同じだ」と例えて比べる比況の助動詞です。",
+      "choices": [
+        {
+          "value": "過去（〜た）",
+          "display": "過去（〜た）"
+        },
+        {
+          "value": "打消（〜ない）",
+          "display": "打消（〜ない）"
+        },
+        {
+          "value": "比況（〜のようだ）",
+          "display": "比況（〜のようだ）"
+        }
+      ],
+      "answer": "比況（〜のようだ）",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校「言語文化」検定教科書・古典文法",
+        "sourceFile": "kobun_bunpo.json"
+      }
+    },
+    {
+      "id": "kobun_bunpo-037",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "助動詞",
+      "prompt": "「昨日の夜、雨降りけむ」のように、過去の事柄を「〜ただろう」と推し量る助動詞はどれ？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「けむ」は過去推量（「〜ただろう」）を表す助動詞です。「らむ」は現在推量、「き」は過去の事実を表す助動詞です。",
+      "choices": [
+        {
+          "value": "けむ",
+          "display": "けむ"
+        },
+        {
+          "value": "らむ",
+          "display": "らむ"
+        },
+        {
+          "value": "き",
+          "display": "き"
+        }
+      ],
+      "answer": "けむ",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校「言語文化」検定教科書・古典文法",
+        "sourceFile": "kobun_bunpo.json"
+      }
+    },
+    {
+      "id": "kobun_bunpo-038",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "助動詞",
+      "prompt": "「今ごろ都には雪降るらむ」の「らむ」が表す意味は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「らむ」は目に見えない現在の様子を「今ごろ〜ているだろう」と推し量る現在推量の助動詞です。過去の推量には「けむ」を使います。",
+      "choices": [
+        {
+          "value": "過去の推量（〜ただろう）",
+          "display": "過去の推量（〜ただろう）"
+        },
+        {
+          "value": "現在の推量（今ごろ〜ているだろう）",
+          "display": "現在の推量（今ごろ〜ているだろう）"
+        },
+        {
+          "value": "打消（〜ない）",
+          "display": "打消（〜ない）"
+        }
+      ],
+      "answer": "現在の推量（今ごろ〜ているだろう）",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校「言語文化」検定教科書・古典文法",
+        "sourceFile": "kobun_bunpo.json"
+      }
+    },
+    {
+      "id": "kobun_bunpo-039",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "助動詞",
+      "prompt": "「花を折りつ」のように動詞の連用形に付く「つ」が表す主な意味は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "動詞の連用形に付く助動詞「つ」は、「〜てしまった・〜た」という完了（文脈により強意）を表します。",
+      "choices": [
+        {
+          "value": "打消",
+          "display": "打消"
+        },
+        {
+          "value": "比況",
+          "display": "比況"
+        },
+        {
+          "value": "完了",
+          "display": "完了"
+        }
+      ],
+      "answer": "完了",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校「言語文化」検定教科書・古典文法",
+        "sourceFile": "kobun_bunpo.json"
+      }
+    },
+    {
+      "id": "kobun_bunpo-040",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "助動詞",
+      "prompt": "打消の助動詞「ず」の本活用の已然形として正しいものは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "打消の助動詞「ず」の本活用の已然形は「ね」です。「ぬ」は本活用の連体形、「ざり」は補助活用の連用形です。",
+      "choices": [
+        {
+          "value": "ね",
+          "display": "ね"
+        },
+        {
+          "value": "ぬ",
+          "display": "ぬ"
+        },
+        {
+          "value": "ざり",
+          "display": "ざり"
+        }
+      ],
+      "answer": "ね",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校「言語文化」検定教科書・古典文法",
+        "sourceFile": "kobun_bunpo.json"
+      }
+    },
+    {
+      "id": "kobun_bunpo-041",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "助動詞",
+      "prompt": "完了・存続の助動詞「り」が接続できる動詞の活用の種類は、原則としてサ変と何活用？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "助動詞「り」はサ行変格活用の未然形と、四段活用の已然形（命令形とする立場もあります）に接続します。そのため活用の種類はサ変と四段活用に限られます。",
+      "choices": [
+        {
+          "value": "上一段活用",
+          "display": "上一段活用"
+        },
+        {
+          "value": "四段活用",
+          "display": "四段活用"
+        },
+        {
+          "value": "下二段活用",
+          "display": "下二段活用"
+        }
+      ],
+      "answer": "四段活用",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校「言語文化」検定教科書・古典文法",
+        "sourceFile": "kobun_bunpo.json"
+      }
+    },
+    {
+      "id": "kobun_bunpo-042",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "助動詞",
+      "prompt": "「遠くより笛の音聞こゆなり」の「なり」は、断定と伝聞・推定のどちら？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "聴覚で判断する「なり」は伝聞・推定です。体言・連体形に付く「なり」は断定・存在を表します。",
+      "choices": [
+        {
+          "value": "断定・存在",
+          "display": "断定・存在"
+        },
+        {
+          "value": "打消・禁止",
+          "display": "打消・禁止"
+        },
+        {
+          "value": "伝聞・推定",
+          "display": "伝聞・推定"
+        }
+      ],
+      "answer": "伝聞・推定",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校「言語文化」検定教科書・古典文法",
+        "sourceFile": "kobun_bunpo.json"
+      }
+    },
+    {
+      "id": "kobun_bunpo-043",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "助動詞",
+      "prompt": "助動詞「べし」は、ラ変型の語を除いて原則として活用語の何形に接続する？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "助動詞「べし」は、原則として活用語の終止形に接続します（ラ変型の語に続くときは連体形に接続します）。",
+      "choices": [
+        {
+          "value": "終止形",
+          "display": "終止形"
+        },
+        {
+          "value": "未然形",
+          "display": "未然形"
+        },
+        {
+          "value": "連用形",
+          "display": "連用形"
+        }
+      ],
+      "answer": "終止形",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校「言語文化」検定教科書・古典文法",
+        "sourceFile": "kobun_bunpo.json"
+      }
+    },
+    {
+      "id": "kobun_bunpo-044",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "助動詞",
+      "prompt": "過去の助動詞「き」と「けり」のうち、話し手が直接見聞きした経験の過去を表すのが基本とされているのは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「き」は話し手が直接経験した事実を回想する過去を表し、「けり」は人づてに聞いた過去や物語の語りなどに用いられるのが基本です。",
+      "choices": [
+        {
+          "value": "けり",
+          "display": "けり"
+        },
+        {
+          "value": "き",
+          "display": "き"
+        },
+        {
+          "value": "つ",
+          "display": "つ"
+        }
+      ],
+      "answer": "き",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校「言語文化」検定教科書・古典文法",
+        "sourceFile": "kobun_bunpo.json"
+      }
+    },
+    {
+      "id": "kobun_bunpo-045",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "助動詞",
+      "prompt": "助動詞「まほし」が表す意味として正しいものは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「まほし」は未然形に付き、「〜たい・〜てほしい」という話し手の願望を表す助動詞です。",
+      "choices": [
+        {
+          "value": "打消（〜ない）",
+          "display": "打消（〜ない）"
+        },
+        {
+          "value": "比況（〜のようだ）",
+          "display": "比況（〜のようだ）"
+        },
+        {
+          "value": "願望（〜たい）",
+          "display": "願望（〜たい）"
+        }
+      ],
+      "answer": "願望（〜たい）",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校「言語文化」検定教科書・古典文法",
+        "sourceFile": "kobun_bunpo.json"
+      }
+    },
+    {
+      "id": "kobun_bunpo-046",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "助動詞",
+      "prompt": "連用形に接続する助動詞「たし」が表す意味として正しいものは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「たし」は連用形に付き、「〜たい」という願望を表す助動詞で、現代語の「〜たい」のもとになりました。",
+      "choices": [
+        {
+          "value": "願望（〜たい）",
+          "display": "願望（〜たい）"
+        },
+        {
+          "value": "過去（〜た）",
+          "display": "過去（〜た）"
+        },
+        {
+          "value": "推量（〜だろう）",
+          "display": "推量（〜だろう）"
+        }
+      ],
+      "answer": "願望（〜たい）",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校「言語文化」検定教科書・古典文法",
+        "sourceFile": "kobun_bunpo.json"
+      }
+    },
+    {
+      "id": "kobun_bunpo-047",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "助動詞",
+      "prompt": "打消推量・打消意志などを表す助動詞「じ」は、活用語の何形に接続する？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "助動詞「じ」は活用語の未然形に接続し、「〜ないだろう（打消推量）」「〜まい（打消意志）」などを表します。",
+      "choices": [
+        {
+          "value": "連用形",
+          "display": "連用形"
+        },
+        {
+          "value": "未然形",
+          "display": "未然形"
+        },
+        {
+          "value": "終止形",
+          "display": "終止形"
+        }
+      ],
+      "answer": "未然形",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校「言語文化」検定教科書・古典文法",
+        "sourceFile": "kobun_bunpo.json"
+      }
+    },
+    {
+      "id": "kobun_bunpo-048",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "助動詞",
+      "prompt": "受身・尊敬などを表す助動詞「る」「らる」のうち、四段・ナ変・ラ変の未然形に付くのはどれ？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「る」は四段・ナ変・ラ変の動詞の未然形に付き、「らる」はそれ以外の活用の動詞の未然形に付きます。「す」は使役や尊敬を表す別の助動詞です。",
+      "choices": [
+        {
+          "value": "らる",
+          "display": "らる"
+        },
+        {
+          "value": "す",
+          "display": "す"
+        },
+        {
+          "value": "る",
+          "display": "る"
+        }
+      ],
+      "answer": "る",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校「言語文化」検定教科書・古典文法",
+        "sourceFile": "kobun_bunpo.json"
+      }
+    },
+    {
+      "id": "kobun_bunpo-049",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "動詞の活用",
+      "prompt": "古文の動詞の活用形は、未然・連用・終止・連体・命令と、あと 1 つは何形？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "古文の動詞は「未然・連用・終止・連体・已然・命令」の 6 つの活用形を持ちます。仮定形は現代語の文法で使われる名称です。",
+      "choices": [
+        {
+          "value": "已然形",
+          "display": "已然形"
+        },
+        {
+          "value": "仮定形",
+          "display": "仮定形"
+        },
+        {
+          "value": "志向形",
+          "display": "志向形"
+        }
+      ],
+      "answer": "已然形",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学国語教科書・古典のきまり",
+        "sourceFile": "kobun_bunpo.json"
+      }
+    },
+    {
+      "id": "kobun_bunpo-050",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "動詞の活用",
+      "prompt": "「書か・書き・書く・書く・書け・書け」のようにア・イ・ウ・エの 4 つの段で変化する古文の活用は何活用？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "古文の「書く」はカ行四段活用です。現代語の五段活用と異なり、オ段を含まないア・イ・ウ・エの 4 段で活用します。",
+      "choices": [
+        {
+          "value": "五段活用",
+          "display": "五段活用"
+        },
+        {
+          "value": "四段活用",
+          "display": "四段活用"
+        },
+        {
+          "value": "上二段活用",
+          "display": "上二段活用"
+        }
+      ],
+      "answer": "四段活用",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学国語教科書・古典のきまり",
+        "sourceFile": "kobun_bunpo.json"
+      }
+    },
+    {
+      "id": "kobun_bunpo-051",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "動詞の活用",
+      "prompt": "古文の動詞「咲く」の活用の種類はどれ？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「咲か（ず）・咲き（て）・咲く・咲く（とき）・咲け（ば）・咲け」とア・イ・ウ・エの 4 段に活用するため、カ行四段活用です。",
+      "choices": [
+        {
+          "value": "上一段活用",
+          "display": "上一段活用"
+        },
+        {
+          "value": "下二段活用",
+          "display": "下二段活用"
+        },
+        {
+          "value": "四段活用",
+          "display": "四段活用"
+        }
+      ],
+      "answer": "四段活用",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学国語教科書・古典のきまり",
+        "sourceFile": "kobun_bunpo.json"
+      }
+    },
+    {
+      "id": "kobun_bunpo-052",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "動詞の活用",
+      "prompt": "古文の動詞「来（く）」の活用の種類はどれ？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「来（く）」は「こ・き・く・くる・くれ・こ（こよ）」と変化するカ行変格活用（カ変）の代表的な動詞です。",
+      "choices": [
+        {
+          "value": "カ行変格活用",
+          "display": "カ行変格活用"
+        },
+        {
+          "value": "サ行変格活用",
+          "display": "サ行変格活用"
+        },
+        {
+          "value": "四段活用",
+          "display": "四段活用"
+        }
+      ],
+      "answer": "カ行変格活用",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学国語教科書・古典のきまり",
+        "sourceFile": "kobun_bunpo.json"
+      }
+    },
+    {
+      "id": "kobun_bunpo-053",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "動詞の活用",
+      "prompt": "古文の動詞「す（する）」の活用の種類はどれ？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「す」は「せ・し・す・する・すれ・せよ」と変化するサ行変格活用（サ変）の動詞です。",
+      "choices": [
+        {
+          "value": "カ行変格活用",
+          "display": "カ行変格活用"
+        },
+        {
+          "value": "サ行変格活用",
+          "display": "サ行変格活用"
+        },
+        {
+          "value": "下二段活用",
+          "display": "下二段活用"
+        }
+      ],
+      "answer": "サ行変格活用",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学国語教科書・古典のきまり",
+        "sourceFile": "kobun_bunpo.json"
+      }
+    },
+    {
+      "id": "kobun_bunpo-054",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "動詞の活用",
+      "prompt": "古文の動詞「あり・をり・はべり・いますがり」が属する活用の種類はどれ？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「あり」「をり」「はべり」「いますがり（いまそかり）」の 4 語は、終止形が「り」で終わるラ行変格活用（ラ変）の動詞です。",
+      "choices": [
+        {
+          "value": "ナ行変格活用",
+          "display": "ナ行変格活用"
+        },
+        {
+          "value": "四段活用",
+          "display": "四段活用"
+        },
+        {
+          "value": "ラ行変格活用",
+          "display": "ラ行変格活用"
+        }
+      ],
+      "answer": "ラ行変格活用",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校「言語文化」検定教科書・古典文法",
+        "sourceFile": "kobun_bunpo.json"
+      }
+    },
+    {
+      "id": "kobun_bunpo-055",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "動詞の活用",
+      "prompt": "古文の動詞「死ぬ」「往ぬ（いぬ）」が属する活用の種類はどれ？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「死ぬ」「往ぬ（いぬ）」の 2 語は、「な・に・ぬ・ぬる・ぬれ・ね」と変化するナ行変格活用（ナ変）の動詞です。",
+      "choices": [
+        {
+          "value": "ナ行変格活用",
+          "display": "ナ行変格活用"
+        },
+        {
+          "value": "ラ行変格活用",
+          "display": "ラ行変格活用"
+        },
+        {
+          "value": "四段活用",
+          "display": "四段活用"
+        }
+      ],
+      "answer": "ナ行変格活用",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校「言語文化」検定教科書・古典文法",
+        "sourceFile": "kobun_bunpo.json"
+      }
+    },
+    {
+      "id": "kobun_bunpo-056",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "動詞の活用",
+      "prompt": "ラ行変格活用の動詞「あり」の連体形として正しいものはどれ？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「あり」は「あら・あり・あり・ある・あれ・あれ」と活用するため、連体形は「ある」です。「あり」は連用・終止形、「あれ」は已然・命令形です。",
+      "choices": [
+        {
+          "value": "あり",
+          "display": "あり"
+        },
+        {
+          "value": "ある",
+          "display": "ある"
+        },
+        {
+          "value": "あれ",
+          "display": "あれ"
+        }
+      ],
+      "answer": "ある",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校「言語文化」検定教科書・古典文法",
+        "sourceFile": "kobun_bunpo.json"
+      }
+    },
+    {
+      "id": "kobun_bunpo-057",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "動詞の活用",
+      "prompt": "古文の動詞「見る」の活用の種類はどれ？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「見る」は「み・み・みる・みる・みれ・みよ」とイ段の音だけで活用するため、マ行上一段活用です。",
+      "choices": [
+        {
+          "value": "上二段活用",
+          "display": "上二段活用"
+        },
+        {
+          "value": "四段活用",
+          "display": "四段活用"
+        },
+        {
+          "value": "上一段活用",
+          "display": "上一段活用"
+        }
+      ],
+      "answer": "上一段活用",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校「言語文化」検定教科書・古典文法",
+        "sourceFile": "kobun_bunpo.json"
+      }
+    },
+    {
+      "id": "kobun_bunpo-058",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "動詞の活用",
+      "prompt": "古文で「下一段活用」に属する動詞として教科書で扱われるものはどれ？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "古文の下一段活用の動詞として扱われるのは「蹴る（け・け・ける・ける・けれ・けよ）」です。「寝」はナ行下二段活用、「見る」はマ行上一段活用です。",
+      "choices": [
+        {
+          "value": "蹴る",
+          "display": "蹴る"
+        },
+        {
+          "value": "寝（ぬ）",
+          "display": "寝（ぬ）"
+        },
+        {
+          "value": "見る",
+          "display": "見る"
+        }
+      ],
+      "answer": "蹴る",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校「言語文化」検定教科書・古典文法",
+        "sourceFile": "kobun_bunpo.json"
+      }
+    },
+    {
+      "id": "kobun_bunpo-059",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "動詞の活用",
+      "prompt": "古文の動詞「落つ（おつ）」の活用の種類はどれ？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「落つ」は「おち・おち・おつ・おつる・おつれ・おちよ」とイ段・ウ段の 2 段で変化するため、タ行上二段活用です。",
+      "choices": [
+        {
+          "value": "下二段活用",
+          "display": "下二段活用"
+        },
+        {
+          "value": "上二段活用",
+          "display": "上二段活用"
+        },
+        {
+          "value": "四段活用",
+          "display": "四段活用"
+        }
+      ],
+      "answer": "上二段活用",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校「言語文化」検定教科書・古典文法",
+        "sourceFile": "kobun_bunpo.json"
+      }
+    },
+    {
+      "id": "kobun_bunpo-060",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "動詞の活用",
+      "prompt": "古文の動詞「受く（うく）」の活用の種類はどれ？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「受く」は「うけ・うけ・うく・うくる・うくれ・うけよ」とエ段・ウ段の 2 段で変化するため、カ行下二段活用です。",
+      "choices": [
+        {
+          "value": "上二段活用",
+          "display": "上二段活用"
+        },
+        {
+          "value": "四段活用",
+          "display": "四段活用"
+        },
+        {
+          "value": "下二段活用",
+          "display": "下二段活用"
+        }
+      ],
+      "answer": "下二段活用",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校「言語文化」検定教科書・古典文法",
+        "sourceFile": "kobun_bunpo.json"
+      }
+    },
+    {
+      "id": "kobun_bunpo-061",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "動詞の活用",
+      "prompt": "古文の動詞「過ぐ（すぐ）」に「ず」を付けると「過ぎず」となることから、「過ぐ」の活用の種類はどれ？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「過ぎず」の「ぎ」がイ段の音で、終止形が「過ぐ（ウ段）」であるため、イ・ウ段で変化するガ行上二段活用です。",
+      "choices": [
+        {
+          "value": "上二段活用",
+          "display": "上二段活用"
+        },
+        {
+          "value": "下二段活用",
+          "display": "下二段活用"
+        },
+        {
+          "value": "四段活用",
+          "display": "四段活用"
+        }
+      ],
+      "answer": "上二段活用",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校「言語文化」検定教科書・古典文法",
+        "sourceFile": "kobun_bunpo.json"
+      }
+    },
+    {
+      "id": "kobun_bunpo-062",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "動詞の活用",
+      "prompt": "古文の動詞「忘る（わする）」に「ず」を付けると「忘れず」となることから、「忘る」の活用の種類はどれ？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「忘れず」の「れ」がエ段の音で、終止形が「忘る（ウ段）」であるため、エ・ウ段で変化するラ行下二段活用です。",
+      "choices": [
+        {
+          "value": "上二段活用",
+          "display": "上二段活用"
+        },
+        {
+          "value": "下二段活用",
+          "display": "下二段活用"
+        },
+        {
+          "value": "四段活用",
+          "display": "四段活用"
+        }
+      ],
+      "answer": "下二段活用",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校「言語文化」検定教科書・古典文法",
+        "sourceFile": "kobun_bunpo.json"
+      }
+    },
+    {
+      "id": "kobun_bunpo-063",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "動詞の活用",
+      "prompt": "カ行上二段活用の動詞「起く（おく）」の命令形として正しいものはどれ？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「起く」は「おき・おき・おく・おくる・おくれ・おきよ」と活用する上二段活用の動詞なので、命令形は「起きよ」になります。",
+      "choices": [
+        {
+          "value": "起け",
+          "display": "起け"
+        },
+        {
+          "value": "起き",
+          "display": "起き"
+        },
+        {
+          "value": "起きよ",
+          "display": "起きよ"
+        }
+      ],
+      "answer": "起きよ",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校「言語文化」検定教科書・古典文法",
+        "sourceFile": "kobun_bunpo.json"
+      }
+    },
+    {
+      "id": "kobun_bunpo-064",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "動詞の活用",
+      "prompt": "ダ行下二段活用の動詞「出づ（いづ）」の連体形として正しいものはどれ？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「出づ」は「いで・いで・いづ・いづる・いづれ・いでよ」と活用するため、連体形は「出づる」です。「出づ」は終止形、「出で」は未然形・連用形です。",
+      "choices": [
+        {
+          "value": "出づる",
+          "display": "出づる"
+        },
+        {
+          "value": "出づ",
+          "display": "出づ"
+        },
+        {
+          "value": "出で",
+          "display": "出で"
+        }
+      ],
+      "answer": "出づる",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校「言語文化」検定教科書・古典文法",
+        "sourceFile": "kobun_bunpo.json"
+      }
+    },
+    {
+      "id": "kobun_bunpo-065",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "動詞の活用",
+      "prompt": "古文の動詞「得（う）」の活用の種類はどれ？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「得（う）」は「え・え・う・うる・うれ・えよ」と活用するア行下二段活用の動詞です。ア行に属する動詞の代表として扱われます。",
+      "choices": [
+        {
+          "value": "ア行上二段活用",
+          "display": "ア行上二段活用"
+        },
+        {
+          "value": "ア行下二段活用",
+          "display": "ア行下二段活用"
+        },
+        {
+          "value": "ワ行下二段活用",
+          "display": "ワ行下二段活用"
+        }
+      ],
+      "answer": "ア行下二段活用",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校「言語文化」検定教科書・古典文法",
+        "sourceFile": "kobun_bunpo.json"
+      }
+    },
+    {
+      "id": "kobun_bunpo-066",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "動詞の活用",
+      "prompt": "古文の動詞「報ゆ（むくゆ）」の活用の行と種類はどれ？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「報ゆ」は「むくい・むくい・むくゆ・むくゆる・むくゆれ・むくいよ」と活用するヤ行上二段活用の動詞です。",
+      "choices": [
+        {
+          "value": "ハ行上二段活用",
+          "display": "ハ行上二段活用"
+        },
+        {
+          "value": "ワ行上二段活用",
+          "display": "ワ行上二段活用"
+        },
+        {
+          "value": "ヤ行上二段活用",
+          "display": "ヤ行上二段活用"
+        }
+      ],
+      "answer": "ヤ行上二段活用",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校「言語文化」検定教科書・古典文法",
+        "sourceFile": "kobun_bunpo.json"
+      }
+    },
+    {
+      "id": "kobun_bunpo-067",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "動詞の活用",
+      "prompt": "古文の動詞「植う（うう）」の活用の行と種類はどれ？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「植う」は歴史的仮名遣いで「うゑ・うゑ・うう・ううる・ううれ・うゑよ」と活用するため、ワ行下二段活用になります。",
+      "choices": [
+        {
+          "value": "ワ行下二段活用",
+          "display": "ワ行下二段活用"
+        },
+        {
+          "value": "ア行下二段活用",
+          "display": "ア行下二段活用"
+        },
+        {
+          "value": "ヤ行下二段活用",
+          "display": "ヤ行下二段活用"
+        }
+      ],
+      "answer": "ワ行下二段活用",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校「言語文化」検定教科書・古典文法",
+        "sourceFile": "kobun_bunpo.json"
+      }
+    },
+    {
+      "id": "kobun_bunpo-068",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "動詞の活用",
+      "prompt": "古文の動詞「居る（ゐる）」の活用の行と種類はどれ？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「居る（ゐる）」は「ゐ・ゐ・ゐる・ゐる・ゐれ・ゐよ」とワ行のイ段「ゐ」の音で活用するワ行上一段活用です。",
+      "choices": [
+        {
+          "value": "ヤ行上一段活用",
+          "display": "ヤ行上一段活用"
+        },
+        {
+          "value": "ワ行上一段活用",
+          "display": "ワ行上一段活用"
+        },
+        {
+          "value": "ワ行上二段活用",
+          "display": "ワ行上二段活用"
+        }
+      ],
+      "answer": "ワ行上一段活用",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校「言語文化」検定教科書・古典文法",
+        "sourceFile": "kobun_bunpo.json"
+      }
+    },
+    {
+      "id": "kobun_bunpo-069",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "動詞の活用",
+      "prompt": "サ行変格活用の動詞「す」に、過去の助動詞「き」の連体形「し」が付いた正しい形はどれ？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "サ変「す」に過去の助動詞「き」の連体形「し」が付くときは、未然形「せ」に接続して「せし」となります（終止形「き」が付くときは連用形「し」に接続して「しき」となります）。",
+      "choices": [
+        {
+          "value": "しし",
+          "display": "しし"
+        },
+        {
+          "value": "すし",
+          "display": "すし"
+        },
+        {
+          "value": "せし",
+          "display": "せし"
+        }
+      ],
+      "answer": "せし",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校「言語文化」検定教科書・古典文法",
+        "sourceFile": "kobun_bunpo.json"
+      }
+    },
+    {
+      "id": "kobun_bunpo-070",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "動詞の活用",
+      "prompt": "「花咲けば、鳥鳴く」のように動詞の「已然形＋ば」が表す接続の意味はどれ？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「已然形＋ば」はすでに成立したことや確実なことを受けて「〜ので・〜と・〜といつも」という確定条件を表します。「未然形＋ば」は仮定条件を表します。",
+      "choices": [
+        {
+          "value": "確定条件（〜ので・〜と）",
+          "display": "確定条件（〜ので・〜と）"
+        },
+        {
+          "value": "仮定条件（もし〜ならば）",
+          "display": "仮定条件（もし〜ならば）"
+        },
+        {
+          "value": "逆接（〜けれど）",
+          "display": "逆接（〜けれど）"
+        }
+      ],
+      "answer": "確定条件（〜ので・〜と）",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校「言語文化」検定教科書・古典文法",
+        "sourceFile": "kobun_bunpo.json"
+      }
+    },
+    {
+      "id": "kobun_bunpo-071",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "動詞の活用",
+      "prompt": "「雨降らば、家に居らむ」のように動詞の「未然形＋ば」が表す接続の意味はどれ？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「未然形＋ば」は「もし〜ならば」という仮定条件を表します。「已然形＋ば」は順接の確定条件、「已然形＋ど（ども）」は逆接を表します。",
+      "choices": [
+        {
+          "value": "確定条件（〜ので）",
+          "display": "確定条件（〜ので）"
+        },
+        {
+          "value": "仮定条件（もし〜ならば）",
+          "display": "仮定条件（もし〜ならば）"
+        },
+        {
+          "value": "逆接（〜けれど）",
+          "display": "逆接（〜けれど）"
+        }
+      ],
+      "answer": "仮定条件（もし〜ならば）",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校「言語文化」検定教科書・古典文法",
+        "sourceFile": "kobun_bunpo.json"
+      }
+    },
+    {
+      "id": "kobun_bunpo-072",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "動詞の活用",
+      "prompt": "「山高けれど、道は遠からず」のように「已然形＋ど（ども）」が表す接続の意味はどれ？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「已然形＋ど（ども）」は「〜けれど（も）」という逆接の確定条件を表します。「已然形＋ば」は順接の確定条件、「未然形＋ば」は仮定条件です。",
+      "choices": [
+        {
+          "value": "順接の確定条件（〜ので）",
+          "display": "順接の確定条件（〜ので）"
+        },
+        {
+          "value": "仮定条件（もし〜ならば）",
+          "display": "仮定条件（もし〜ならば）"
+        },
+        {
+          "value": "逆接の確定条件（〜けれど）",
+          "display": "逆接の確定条件（〜けれど）"
+        }
+      ],
+      "answer": "逆接の確定条件（〜けれど）",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校「言語文化」検定教科書・古典文法",
+        "sourceFile": "kobun_bunpo.json"
+      }
+    },
+    {
+      "id": "kobun_bunpo-073",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "敬語",
+      "prompt": "古文の敬語のうち、動作をする人（主語）を高める働きをする敬語はどれ？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "尊敬語は動作の主体（主語）を高める敬語です。謙譲語は動作が向かう相手（客体）を高め、丁寧語は話し手から聞き手への敬意を表します。",
+      "choices": [
+        {
+          "value": "尊敬語",
+          "display": "尊敬語"
+        },
+        {
+          "value": "謙譲語",
+          "display": "謙譲語"
+        },
+        {
+          "value": "丁寧語",
+          "display": "丁寧語"
+        }
+      ],
+      "answer": "尊敬語",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学国語教科書・古典のきまり（敬語）",
+        "sourceFile": "kobun_bunpo.json"
+      }
+    },
+    {
+      "id": "kobun_bunpo-074",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "敬語",
+      "prompt": "「文を書き給ひけり」の「給ひ」は、尊敬の補助動詞「給ふ」の何形？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "尊敬の補助動詞「給ふ」はハ行四段活用で、「給は・給ひ・給ふ・給ふ・給へ・給へ」と活用します。「給ひけり」では連用形「給ひ」に過去の助動詞「けり」が続いています。「書き給ふ」は「お書きになる」の意です。",
+      "choices": [
+        {
+          "value": "連用形",
+          "display": "連用形"
+        },
+        {
+          "value": "連体形",
+          "display": "連体形"
+        },
+        {
+          "value": "未然形",
+          "display": "未然形"
+        }
+      ],
+      "answer": "連用形",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学国語教科書・古典のきまり（敬語）",
+        "sourceFile": "kobun_bunpo.json"
+      }
+    },
+    {
+      "id": "kobun_bunpo-075",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "敬語",
+      "prompt": "古文の敬語のうち、話し手が聞き手に対して改まった丁寧な気持ちを表す敬語はどれ？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "丁寧語は話し手（語り手）から聞き手（読み手）への敬意を表す敬語です。",
+      "choices": [
+        {
+          "value": "尊敬語",
+          "display": "尊敬語"
+        },
+        {
+          "value": "謙譲語",
+          "display": "謙譲語"
+        },
+        {
+          "value": "丁寧語",
+          "display": "丁寧語"
+        }
+      ],
+      "answer": "丁寧語",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学国語教科書・古典のきまり（敬語）",
+        "sourceFile": "kobun_bunpo.json"
+      }
+    },
+    {
+      "id": "kobun_bunpo-076",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "敬語",
+      "prompt": "古文の敬語「のたまふ」が表す敬語の種類はどれ？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「のたまふ」は「言ふ」の尊敬語（「おっしゃる」）で、発言する人物（動作の主体）を高めます。",
+      "choices": [
+        {
+          "value": "尊敬語",
+          "display": "尊敬語"
+        },
+        {
+          "value": "謙譲語",
+          "display": "謙譲語"
+        },
+        {
+          "value": "丁寧語",
+          "display": "丁寧語"
+        }
+      ],
+      "answer": "尊敬語",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学国語教科書・古典のきまり（敬語）",
+        "sourceFile": "kobun_bunpo.json"
+      }
+    },
+    {
+      "id": "kobun_bunpo-077",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "敬語",
+      "prompt": "古文の敬語「おぼす（思す）」が表す敬語の種類はどれ？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「おぼす」は「思ふ」の尊敬語（「お思いになる」）で、思う人（動作の主体）を高めます。",
+      "choices": [
+        {
+          "value": "謙譲語",
+          "display": "謙譲語"
+        },
+        {
+          "value": "尊敬語",
+          "display": "尊敬語"
+        },
+        {
+          "value": "丁寧語",
+          "display": "丁寧語"
+        }
+      ],
+      "answer": "尊敬語",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学国語教科書・古典のきまり（敬語）",
+        "sourceFile": "kobun_bunpo.json"
+      }
+    },
+    {
+      "id": "kobun_bunpo-078",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "敬語",
+      "prompt": "古文の敬語「申す」が表す敬語の種類はどれ？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「申す」は「言ふ」の謙譲語（「申し上げる」）で、言葉を向ける相手（動作の客体）を高めます。",
+      "choices": [
+        {
+          "value": "尊敬語",
+          "display": "尊敬語"
+        },
+        {
+          "value": "丁寧語",
+          "display": "丁寧語"
+        },
+        {
+          "value": "謙譲語",
+          "display": "謙譲語"
+        }
+      ],
+      "answer": "謙譲語",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学国語教科書・古典のきまり（敬語）",
+        "sourceFile": "kobun_bunpo.json"
+      }
+    },
+    {
+      "id": "kobun_bunpo-079",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "敬語",
+      "prompt": "古文の敬語「まゐる（参る）」が「参上する・差し上げる」を表すときの敬語の種類は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「まゐる」が「参上する・差し上げる」を表すときは謙譲語であり、向かう先や受け取る相手を高めます。",
+      "choices": [
+        {
+          "value": "謙譲語",
+          "display": "謙譲語"
+        },
+        {
+          "value": "尊敬語",
+          "display": "尊敬語"
+        },
+        {
+          "value": "丁寧語",
+          "display": "丁寧語"
+        }
+      ],
+      "answer": "謙譲語",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校「言語文化」検定教科書・古典文法（敬語）",
+        "sourceFile": "kobun_bunpo.json"
+      }
+    },
+    {
+      "id": "kobun_bunpo-080",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "敬語",
+      "prompt": "古文の敬語「侍り（はべり）」が「〜です・〜ます」の意味で使われるときの敬語の種類は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「侍り」が「〜です・〜ます・〜ございます」という働きをするときは丁寧語です（本動詞で「貴人のおそばにお仕えする」という意味の謙譲語になる場合もあります）。",
+      "choices": [
+        {
+          "value": "尊敬語",
+          "display": "尊敬語"
+        },
+        {
+          "value": "丁寧語",
+          "display": "丁寧語"
+        },
+        {
+          "value": "謙譲語",
+          "display": "謙譲語"
+        }
+      ],
+      "answer": "丁寧語",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校「言語文化」検定教科書・古典文法（敬語）",
+        "sourceFile": "kobun_bunpo.json"
+      }
+    },
+    {
+      "id": "kobun_bunpo-081",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "敬語",
+      "prompt": "「帝、御覧ず」のように使われる敬語「御覧ず（ごらんず）」の活用の種類と敬語の種類は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「御覧ず」は「見る」の尊敬語（「ご覧になる」）で、サ行変格活用をします。",
+      "choices": [
+        {
+          "value": "サ変の謙譲語",
+          "display": "サ変の謙譲語"
+        },
+        {
+          "value": "四段の尊敬語",
+          "display": "四段の尊敬語"
+        },
+        {
+          "value": "サ変の尊敬語",
+          "display": "サ変の尊敬語"
+        }
+      ],
+      "answer": "サ変の尊敬語",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校「言語文化」検定教科書・古典文法（敬語）",
+        "sourceFile": "kobun_bunpo.json"
+      }
+    },
+    {
+      "id": "kobun_bunpo-082",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "敬語",
+      "prompt": "「帝に文をたてまつる」のように単独で「差し上げる」を表す本動詞「たてまつる」の敬語の種類は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "本動詞の「たてまつる」は「差し上げる」などを意味する謙譲語で、受け取る相手（この例では帝）を高めます。",
+      "choices": [
+        {
+          "value": "謙譲語",
+          "display": "謙譲語"
+        },
+        {
+          "value": "尊敬語",
+          "display": "尊敬語"
+        },
+        {
+          "value": "丁寧語",
+          "display": "丁寧語"
+        }
+      ],
+      "answer": "謙譲語",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校「言語文化」検定教科書・古典文法（敬語）",
+        "sourceFile": "kobun_bunpo.json"
+      }
+    },
+    {
+      "id": "kobun_bunpo-083",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "敬語",
+      "prompt": "「かぐや姫、文を書き給ふ」の「給ふ（たまふ）」は、どの活用で何という敬語？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「書き給ふ」の「給ふ」は「〜なさる」を表す四段活用の尊敬語です。下二段活用の「給ふ」は「見る・聞く・思ふ」などに付く謙譲語です。",
+      "choices": [
+        {
+          "value": "下二段活用の謙譲語",
+          "display": "下二段活用の謙譲語"
+        },
+        {
+          "value": "四段活用の尊敬語",
+          "display": "四段活用の尊敬語"
+        },
+        {
+          "value": "サ変の丁寧語",
+          "display": "サ変の丁寧語"
+        }
+      ],
+      "answer": "四段活用の尊敬語",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校「言語文化」検定教科書・古典文法（敬語）",
+        "sourceFile": "kobun_bunpo.json"
+      }
+    },
+    {
+      "id": "kobun_bunpo-084",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "敬語",
+      "prompt": "「見る」に付いて「拝見する」の意味になる「給ふ」は何活用？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「見る・聞く・思ふ」などに付いて「〜ております・〜させていただく」とへりくだる「給ふ」は「たまふ」と読み、下二段活用の謙譲語です。「たぶ」は別の語形です。",
+      "choices": [
+        {
+          "value": "四段活用の尊敬語",
+          "display": "四段活用の尊敬語"
+        },
+        {
+          "value": "ラ変の丁寧語",
+          "display": "ラ変の丁寧語"
+        },
+        {
+          "value": "下二段活用の謙譲語",
+          "display": "下二段活用の謙譲語"
+        }
+      ],
+      "answer": "下二段活用の謙譲語",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校「言語文化」検定教科書・古典文法（敬語）",
+        "sourceFile": "kobun_bunpo.json"
+      }
+    },
+    {
+      "id": "kobun_bunpo-085",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "敬語",
+      "prompt": "「帝、大臣に御衣を賜ふ（たまふ）」のように、身分の高い人から物を与える本動詞「賜ふ」は何語？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "本動詞の「賜ふ」は「お与えになる・くださる」という意味で、与える人（動作の主体）を高める尊敬語です。",
+      "choices": [
+        {
+          "value": "尊敬語",
+          "display": "尊敬語"
+        },
+        {
+          "value": "謙譲語",
+          "display": "謙譲語"
+        },
+        {
+          "value": "丁寧語",
+          "display": "丁寧語"
+        }
+      ],
+      "answer": "尊敬語",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校「言語文化」検定教科書・古典文法（敬語）",
+        "sourceFile": "kobun_bunpo.json"
+      }
+    },
+    {
+      "id": "kobun_bunpo-086",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "敬語",
+      "prompt": "古文の敬語「聞こゆ」が「申し上げる」という意味で使われるときの敬語の種類は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「聞こゆ」は「申し上げる」を表す謙譲語で、話しかける相手を高めます。他の動詞に付いて補助動詞になることもあります。",
+      "choices": [
+        {
+          "value": "尊敬語",
+          "display": "尊敬語"
+        },
+        {
+          "value": "謙譲語",
+          "display": "謙譲語"
+        },
+        {
+          "value": "丁寧語",
+          "display": "丁寧語"
+        }
+      ],
+      "answer": "謙譲語",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校「言語文化」検定教科書・古典文法（敬語）",
+        "sourceFile": "kobun_bunpo.json"
+      }
+    },
+    {
+      "id": "kobun_bunpo-087",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "敬語",
+      "prompt": "「いとをかしく候ふ（さぶらふ）」のように「〜です・〜ます・〜ございます」を表す「候ふ」は何という敬語？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「候ふ」が「〜です・〜ます・〜ございます」を表すときは丁寧語です（平安後期以降に「侍り」に代わって広く使われるようになりました）。",
+      "choices": [
+        {
+          "value": "尊敬語",
+          "display": "尊敬語"
+        },
+        {
+          "value": "謙譲語",
+          "display": "謙譲語"
+        },
+        {
+          "value": "丁寧語",
+          "display": "丁寧語"
+        }
+      ],
+      "answer": "丁寧語",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校「言語文化」検定教科書・古典文法（敬語）",
+        "sourceFile": "kobun_bunpo.json"
+      }
+    },
+    {
+      "id": "kobun_bunpo-088",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "敬語",
+      "prompt": "地の文「大納言、物語を読み給ふ」で使われている尊敬語「給ふ」は、誰から誰への敬意？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "会話ではない地の文で使われた尊敬語「給ふ」は、作者（語り手）から動作の主体である大納言への敬意を表します。",
+      "choices": [
+        {
+          "value": "作者（語り手）から大納言へ",
+          "display": "作者（語り手）から大納言へ"
+        },
+        {
+          "value": "大納言から物語へ",
+          "display": "大納言から物語へ"
+        },
+        {
+          "value": "読み手から作者へ",
+          "display": "読み手から作者へ"
+        }
+      ],
+      "answer": "作者（語り手）から大納言へ",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校「言語文化」検定教科書・古典文法（敬語の方向）",
+        "sourceFile": "kobun_bunpo.json"
+      }
+    },
+    {
+      "id": "kobun_bunpo-089",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "敬語",
+      "prompt": "「帝、出でさせ給ふ」のように「せ（させ）＋給ふ」や「れ（られ）＋給ふ」の形をとる敬語を何という？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "尊敬の助動詞「す・さす・る・らる」に尊敬の補助動詞「給ふ」を重ねた形は最高敬語（二重尊敬）と呼ばれ、天皇や皇族・上皇など極めて身分の高い人物に用いられます。",
+      "choices": [
+        {
+          "value": "二方面への敬語",
+          "display": "二方面への敬語"
+        },
+        {
+          "value": "最高敬語（二重尊敬）",
+          "display": "最高敬語（二重尊敬）"
+        },
+        {
+          "value": "自敬表現",
+          "display": "自敬表現"
+        }
+      ],
+      "answer": "最高敬語（二重尊敬）",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校「言語文化」検定教科書・古典文法（敬語）",
+        "sourceFile": "kobun_bunpo.json"
+      }
+    },
+    {
+      "id": "kobun_bunpo-090",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "敬語",
+      "prompt": "「大臣、帝に奏し給ふ」で、敬意が向く相手は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「奏す」は動作を受ける帝（客体）への謙譲語、「給ふ」は動作を行う大臣（主体）への尊敬語であるため、二方面への敬意が表されています。",
+      "choices": [
+        {
+          "value": "大臣（主体）だけへの敬意",
+          "display": "大臣（主体）だけへの敬意"
+        },
+        {
+          "value": "聞き手だけへの敬意",
+          "display": "聞き手だけへの敬意"
+        },
+        {
+          "value": "帝（客体）と大臣（主体）の両方への敬意",
+          "display": "帝（客体）と大臣（主体）の両方への敬意"
+        }
+      ],
+      "answer": "帝（客体）と大臣（主体）の両方への敬意",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校「言語文化」検定教科書・古典文法（二方面への敬語）",
+        "sourceFile": "kobun_bunpo.json"
+      }
+    },
+    {
+      "id": "kobun_bunpo-091",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "敬語",
+      "prompt": "天皇や上皇などの話し手が、自分自身の動作や状態に尊敬語を用いる表現を何という？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "天皇や神などの話し手が自らの動作に尊敬語を用いることを自敬表現といいます。最高敬語は主に天皇など非常に高い身分の人について述べる表現です。",
+      "choices": [
+        {
+          "value": "自敬表現",
+          "display": "自敬表現"
+        },
+        {
+          "value": "最高敬語",
+          "display": "最高敬語"
+        },
+        {
+          "value": "謙譲表現",
+          "display": "謙譲表現"
+        }
+      ],
+      "answer": "自敬表現",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校「言語文化」検定教科書・古典文法（敬語）",
+        "sourceFile": "kobun_bunpo.json"
+      }
+    },
+    {
+      "id": "kobun_bunpo-092",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "敬語",
+      "prompt": "「聞こしめす」は尊敬語・謙譲語・丁寧語のどれ？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「聞こしめす」は天皇や貴人など身分の高い人物の動作を高める尊敬語です。",
+      "choices": [
+        {
+          "value": "謙譲語",
+          "display": "謙譲語"
+        },
+        {
+          "value": "尊敬語",
+          "display": "尊敬語"
+        },
+        {
+          "value": "丁寧語",
+          "display": "丁寧語"
+        }
+      ],
+      "answer": "尊敬語",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校「言語文化」検定教科書・古典文法（敬語）",
+        "sourceFile": "kobun_bunpo.json"
+      }
+    },
+    {
+      "id": "kobun_bunpo-093",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "敬語",
+      "prompt": "謙譲語「まかる」は、貴人のもとへ行く？ それとも貴人のもとを退出する？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「まかる」は「貴人のもとから退出する・都から地方へ下る」を表す謙譲語です。逆に「貴人のもとへ参上する」ときは「まゐる」を使います。",
+      "choices": [
+        {
+          "value": "貴人のもとへ参上する",
+          "display": "貴人のもとへ参上する"
+        },
+        {
+          "value": "貴人がお帰りになる",
+          "display": "貴人がお帰りになる"
+        },
+        {
+          "value": "貴人のもとから立ち去る・退出する",
+          "display": "貴人のもとから立ち去る・退出する"
+        }
+      ],
+      "answer": "貴人のもとから立ち去る・退出する",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校「言語文化」検定教科書・古典文法（敬語）",
+        "sourceFile": "kobun_bunpo.json"
+      }
+    },
+    {
+      "id": "kobun_bunpo-094",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "敬語",
+      "prompt": "「御琴を遊ばす」のように使われる敬語「遊ばす」は、どのような種類の敬語？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「遊ばす」は、楽器を弾く・歌を詠む・狩りをするなど、身分の高い人が何かを「なさる」ことを表す尊敬語です。",
+      "choices": [
+        {
+          "value": "尊敬語（貴人が何かを「なさる」）",
+          "display": "尊敬語（貴人が何かを「なさる」）"
+        },
+        {
+          "value": "謙譲語（目下の人が「差し上げる」）",
+          "display": "謙譲語（目下の人が「差し上げる」）"
+        },
+        {
+          "value": "丁寧語（聞き手に「〜です」と伝える）",
+          "display": "丁寧語（聞き手に「〜です」と伝える）"
+        }
+      ],
+      "answer": "尊敬語（貴人が何かを「なさる」）",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校「言語文化」検定教科書・古典文法（敬語）",
+        "sourceFile": "kobun_bunpo.json"
+      }
+    },
+    {
+      "id": "kobun_bunpo-095",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "敬語",
+      "prompt": "「宮に仕うまつる（つかうまつる）」や「〜仕うまつる」の敬語の種類はどれ？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「仕うまつる」は「お仕えする・〜し申し上げる」を表す謙譲語で、お仕えする相手（動作の客体）を高めます。",
+      "choices": [
+        {
+          "value": "尊敬語",
+          "display": "尊敬語"
+        },
+        {
+          "value": "謙譲語",
+          "display": "謙譲語"
+        },
+        {
+          "value": "丁寧語",
+          "display": "丁寧語"
+        }
+      ],
+      "answer": "謙譲語",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校「言語文化」検定教科書・古典文法（敬語）",
+        "sourceFile": "kobun_bunpo.json"
+      }
+    },
+    {
+      "id": "kobun_bunpo-096",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "敬語",
+      "prompt": "「中将、帝に琴を弾き聞かせたてまつり給ふ」の「たてまつり」は本動詞・補助動詞のどちらで、何語？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "動詞「弾き聞かせ」の後ろに付いて「〜申し上げる」という意味を添えているため、補助動詞の謙譲語です。本動詞「たてまつる」は単独で「差し上げる」などを表します。",
+      "choices": [
+        {
+          "value": "本動詞の謙譲語",
+          "display": "本動詞の謙譲語"
+        },
+        {
+          "value": "補助動詞の尊敬語",
+          "display": "補助動詞の尊敬語"
+        },
+        {
+          "value": "補助動詞の謙譲語",
+          "display": "補助動詞の謙譲語"
+        }
+      ],
+      "answer": "補助動詞の謙譲語",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校「言語文化」検定教科書・古典文法（敬語）",
+        "sourceFile": "kobun_bunpo.json"
+      }
+    }
+  ]
+}

@@ -1,0 +1,3000 @@
+{
+  "schemaVersion": 1,
+  "pack": {
+    "id": "study.content.kokugo_bunpo",
+    "version": 1,
+    "title": "国語文法",
+    "mode": "single",
+    "gradeBand": [
+      "中2",
+      "中3",
+      "高1"
+    ],
+    "settings": {
+      "choiceCount": 3,
+      "shuffleEachPresentation": true
+    },
+    "source": {
+      "path": "content/kokugo_bunpo.json",
+      "adoptionStatus": "DONE"
+    }
+  },
+  "items": [
+    {
+      "id": "kokugo_bunpo-001",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "品詞",
+      "prompt": "『静かだ』の品詞は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「静かだ」は性質や状態を表し、基本の形が「〜だ」で終わって活用する形容動詞です。形容詞は「〜い」で終わり、名詞は活用がありません。",
+      "choices": [
+        {
+          "value": "形容動詞",
+          "display": "形容動詞"
+        },
+        {
+          "value": "形容詞",
+          "display": "形容詞"
+        },
+        {
+          "value": "名詞",
+          "display": "名詞"
+        }
+      ],
+      "answer": "形容動詞",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2国語教科書・ことばのきまり（用言の分類）",
+        "sourceFile": "kokugo_bunpo.json"
+      }
+    },
+    {
+      "id": "kokugo_bunpo-002",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "品詞",
+      "prompt": "『美しい』の品詞は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「美しい」はものの様子や性質を表し、言い切りの形が「〜い」で終わって活用する形容詞です。形容動詞は「〜だ」で終わり、動詞は主に動作を表してウ段の音で言い切ります。",
+      "choices": [
+        {
+          "value": "形容動詞",
+          "display": "形容動詞"
+        },
+        {
+          "value": "形容詞",
+          "display": "形容詞"
+        },
+        {
+          "value": "動詞",
+          "display": "動詞"
+        }
+      ],
+      "answer": "形容詞",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2国語教科書・ことばのきまり（用言の分類）",
+        "sourceFile": "kokugo_bunpo.json"
+      }
+    },
+    {
+      "id": "kokugo_bunpo-003",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "品詞",
+      "prompt": "『走る』の品詞は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「走る」は動きを表し、言い切りの形がウ段の音（る）で終わる動詞です。形容詞は「〜い」で終わって性質を表し、副詞は活用せずに主に用言を詳しくします。",
+      "choices": [
+        {
+          "value": "副詞",
+          "display": "副詞"
+        },
+        {
+          "value": "形容詞",
+          "display": "形容詞"
+        },
+        {
+          "value": "動詞",
+          "display": "動詞"
+        }
+      ],
+      "answer": "動詞",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2国語教科書・ことばのきまり（用言の分類）",
+        "sourceFile": "kokugo_bunpo.json"
+      }
+    },
+    {
+      "id": "kokugo_bunpo-004",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "品詞",
+      "prompt": "『とても速く走る』の『とても』の品詞は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「とても」は活用がなく、あとに続く「速く」などの状態や程度を詳しく説明する副詞です。連体詞は名詞だけを詳しくし、形容詞は活用があって「〜い」で終わります。",
+      "choices": [
+        {
+          "value": "副詞",
+          "display": "副詞"
+        },
+        {
+          "value": "連体詞",
+          "display": "連体詞"
+        },
+        {
+          "value": "形容詞",
+          "display": "形容詞"
+        }
+      ],
+      "answer": "副詞",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2国語教科書・ことばのきまり（体言と修飾語）",
+        "sourceFile": "kokugo_bunpo.json"
+      }
+    },
+    {
+      "id": "kokugo_bunpo-005",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "品詞",
+      "prompt": "『この本は面白い』の『この』の品詞は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「この」は活用がなく、あとに続く名詞「本」を修飾する連体詞です。副詞は主に動詞や形容詞を詳しくし、名詞はそれだけで主語になることができます。",
+      "choices": [
+        {
+          "value": "副詞",
+          "display": "副詞"
+        },
+        {
+          "value": "連体詞",
+          "display": "連体詞"
+        },
+        {
+          "value": "名詞",
+          "display": "名詞"
+        }
+      ],
+      "answer": "連体詞",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2国語教科書・ことばのきまり（連体詞）",
+        "sourceFile": "kokugo_bunpo.json"
+      }
+    },
+    {
+      "id": "kokugo_bunpo-006",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "品詞",
+      "prompt": "『雨が降った。だから、遠足は中止だ』の『だから』の品詞は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「だから」は活用のない自立語で、前の文と後ろの文をつなぐ接続詞です。接続助詞は文節どうしをくっつける付属語であり、副詞は文をつなぐのではなく用言などを詳しくします。",
+      "choices": [
+        {
+          "value": "接続詞",
+          "display": "接続詞"
+        },
+        {
+          "value": "接続助詞",
+          "display": "接続助詞"
+        },
+        {
+          "value": "副詞",
+          "display": "副詞"
+        }
+      ],
+      "answer": "接続詞",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2国語教科書・ことばのきまり（接続詞）",
+        "sourceFile": "kokugo_bunpo.json"
+      }
+    },
+    {
+      "id": "kokugo_bunpo-007",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "品詞",
+      "prompt": "『あ、電車が来た』の『あ』の品詞は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「あ」は驚きなどの気持ちを表し、活用がなくそれだけで独立語になる感動詞です。副詞は用言などを詳しくする語であり、接続詞は前後の文や語句をつなぐ語です。",
+      "choices": [
+        {
+          "value": "副詞",
+          "display": "副詞"
+        },
+        {
+          "value": "接続詞",
+          "display": "接続詞"
+        },
+        {
+          "value": "感動詞",
+          "display": "感動詞"
+        }
+      ],
+      "answer": "感動詞",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2国語教科書・ことばのきまり（感動詞）",
+        "sourceFile": "kokugo_bunpo.json"
+      }
+    },
+    {
+      "id": "kokugo_bunpo-008",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "品詞",
+      "prompt": "『桜の花』の『桜』のように、活用がなく主語になれる自立語の品詞は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「桜」のようにものやことの名前を表し、活用がなく「が・は」などを伴って主語になれる自立語が名詞です。連体詞は名詞を修飾する語であり、助詞は自立語に付いて働く付属語です。",
+      "choices": [
+        {
+          "value": "名詞",
+          "display": "名詞"
+        },
+        {
+          "value": "連体詞",
+          "display": "連体詞"
+        },
+        {
+          "value": "助詞",
+          "display": "助詞"
+        }
+      ],
+      "answer": "名詞",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2国語教科書・ことばのきまり（名詞）",
+        "sourceFile": "kokugo_bunpo.json"
+      }
+    },
+    {
+      "id": "kokugo_bunpo-009",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "品詞",
+      "prompt": "『大きな犬が歩いている』の『大きな』の品詞は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「大きな」は「大きだ」「大きく」のように活用せず、名詞「犬」を修飾する働きだけを持つため連体詞です。形容動詞は「静かだ・静かな」と活用し、形容詞は「大きい」のように「〜い」で終わります。",
+      "choices": [
+        {
+          "value": "形容動詞",
+          "display": "形容動詞"
+        },
+        {
+          "value": "連体詞",
+          "display": "連体詞"
+        },
+        {
+          "value": "形容詞",
+          "display": "形容詞"
+        }
+      ],
+      "answer": "連体詞",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3国語教科書・品詞の識別",
+        "sourceFile": "kokugo_bunpo.json"
+      }
+    },
+    {
+      "id": "kokugo_bunpo-010",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "品詞",
+      "prompt": "『教室が静かになる』の『静かに』の品詞は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「静かに」は「静かだ」の連用形なので、品詞は形容動詞です。副詞は活用しない語であり、名詞に格助詞「に」が付く場合と違って「静かだ」と言い切ることができます。",
+      "choices": [
+        {
+          "value": "副詞",
+          "display": "副詞"
+        },
+        {
+          "value": "形容動詞",
+          "display": "形容動詞"
+        },
+        {
+          "value": "名詞",
+          "display": "名詞"
+        }
+      ],
+      "answer": "形容動詞",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3国語教科書・品詞の識別",
+        "sourceFile": "kokugo_bunpo.json"
+      }
+    },
+    {
+      "id": "kokugo_bunpo-011",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "品詞",
+      "prompt": "『ゆっくり歩く』の『ゆっくり』の品詞は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "この文の「ゆっくり」は、動詞「歩く」の様子を詳しくする副詞として働いています。「ゆっくりだ」と言える場合があることだけで、ここでの品詞が形容動詞になるわけではありません。連体詞は名詞を修飾する語です。",
+      "choices": [
+        {
+          "value": "形容動詞",
+          "display": "形容動詞"
+        },
+        {
+          "value": "連体詞",
+          "display": "連体詞"
+        },
+        {
+          "value": "副詞",
+          "display": "副詞"
+        }
+      ],
+      "answer": "副詞",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3国語教科書・品詞の識別",
+        "sourceFile": "kokugo_bunpo.json"
+      }
+    },
+    {
+      "id": "kokugo_bunpo-012",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "品詞",
+      "prompt": "『あらゆる方法を試す』の『あらゆる』の品詞は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「あらゆる」は活用がなく、名詞「方法」を修飾する働きだけを持つ連体詞です。動詞は「書かない・書きます」のように活用し、副詞は主に用言を修飾します。",
+      "choices": [
+        {
+          "value": "連体詞",
+          "display": "連体詞"
+        },
+        {
+          "value": "動詞",
+          "display": "動詞"
+        },
+        {
+          "value": "副詞",
+          "display": "副詞"
+        }
+      ],
+      "answer": "連体詞",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3国語教科書・品詞の識別",
+        "sourceFile": "kokugo_bunpo.json"
+      }
+    },
+    {
+      "id": "kokugo_bunpo-013",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "品詞",
+      "prompt": "『はい、わかりました』の『はい』の品詞は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「はい」は相手への応答を表し、活用がなく独立して使われるため感動詞です。副詞は用言などを詳しくする語であり、接続詞は前後の文をつなぐ語です。",
+      "choices": [
+        {
+          "value": "副詞",
+          "display": "副詞"
+        },
+        {
+          "value": "感動詞",
+          "display": "感動詞"
+        },
+        {
+          "value": "接続詞",
+          "display": "接続詞"
+        }
+      ],
+      "answer": "感動詞",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3国語教科書・品詞の識別",
+        "sourceFile": "kokugo_bunpo.json"
+      }
+    },
+    {
+      "id": "kokugo_bunpo-014",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "品詞",
+      "prompt": "『しかし、計画は変更になった』の『しかし』の品詞は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「しかし」は前後の文を逆接でつなぎ、活用のない自立語なので接続詞です。感動詞は呼びかけや応答を表す語であり、副詞は主に用言などの意味を詳しくする語です。",
+      "choices": [
+        {
+          "value": "感動詞",
+          "display": "感動詞"
+        },
+        {
+          "value": "副詞",
+          "display": "副詞"
+        },
+        {
+          "value": "接続詞",
+          "display": "接続詞"
+        }
+      ],
+      "answer": "接続詞",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3国語教科書・品詞の識別",
+        "sourceFile": "kokugo_bunpo.json"
+      }
+    },
+    {
+      "id": "kokugo_bunpo-015",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "品詞",
+      "prompt": "『きれいな花』の『きれいな』の品詞は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「きれいな」は基本の形が「きれいだ」となり、「きれいだろう・きれいに・きれいだ・きれいな・きれいなら」と活用する形容動詞（連体形）です。形容詞は「〜い」で終わり、連体詞は活用しません。",
+      "choices": [
+        {
+          "value": "形容動詞",
+          "display": "形容動詞"
+        },
+        {
+          "value": "形容詞",
+          "display": "形容詞"
+        },
+        {
+          "value": "連体詞",
+          "display": "連体詞"
+        }
+      ],
+      "answer": "形容動詞",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3国語教科書・品詞の識別",
+        "sourceFile": "kokugo_bunpo.json"
+      }
+    },
+    {
+      "id": "kokugo_bunpo-016",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "品詞",
+      "prompt": "『ある日、古い手紙が届いた』の『ある』の品詞は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「ある日」の「ある」は、ここでは不特定の「日」を修飾する連体詞です。存在を表す動詞「ある」とは、文中での働きが異なります。",
+      "choices": [
+        {
+          "value": "動詞",
+          "display": "動詞"
+        },
+        {
+          "value": "連体詞",
+          "display": "連体詞"
+        },
+        {
+          "value": "形容詞",
+          "display": "形容詞"
+        }
+      ],
+      "answer": "連体詞",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3国語教科書・品詞の識別",
+        "sourceFile": "kokugo_bunpo.json"
+      }
+    },
+    {
+      "id": "kokugo_bunpo-017",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "品詞",
+      "prompt": "『卒業の喜びを分かち合う』の『喜び』の品詞は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "この文の「喜び」は、動詞「喜ぶ」の連用形からできた名詞です。「喜びを」の文節は格助詞「を」を伴い、「分かち合う」にかかる連用修飾語として働いています。「喜ぶ」は動作を表す動詞として使われる形です。",
+      "choices": [
+        {
+          "value": "動詞",
+          "display": "動詞"
+        },
+        {
+          "value": "副詞",
+          "display": "副詞"
+        },
+        {
+          "value": "名詞",
+          "display": "名詞"
+        }
+      ],
+      "answer": "名詞",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校現代文・言語文化（品詞の転成）",
+        "sourceFile": "kokugo_bunpo.json"
+      }
+    },
+    {
+      "id": "kokugo_bunpo-018",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "品詞",
+      "prompt": "『ちょうど三時に待ち合わせる』の『ちょうど』の品詞は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「ちょうど」は時間や数量を限定して示す副詞です。「三時」を程度として詳しくするのではなく、待ち合わせる時刻が三時ぴったりだと表します。",
+      "choices": [
+        {
+          "value": "副詞",
+          "display": "副詞"
+        },
+        {
+          "value": "連体詞",
+          "display": "連体詞"
+        },
+        {
+          "value": "名詞",
+          "display": "名詞"
+        }
+      ],
+      "answer": "副詞",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校現代文・言語文化（現代語文法の整理）",
+        "sourceFile": "kokugo_bunpo.json"
+      }
+    },
+    {
+      "id": "kokugo_bunpo-019",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "品詞",
+      "prompt": "『光が差し込む』の『光』の品詞は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「光」は動詞「光る」の連用形から名詞に転成した語で、格助詞「が」を伴って主語になっています。動詞は言い切りがウ段になり、形容詞は「〜い」で終わります。",
+      "choices": [
+        {
+          "value": "動詞",
+          "display": "動詞"
+        },
+        {
+          "value": "名詞",
+          "display": "名詞"
+        },
+        {
+          "value": "形容詞",
+          "display": "形容詞"
+        }
+      ],
+      "answer": "名詞",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校現代文・言語文化（品詞の転成）",
+        "sourceFile": "kokugo_bunpo.json"
+      }
+    },
+    {
+      "id": "kokugo_bunpo-020",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "品詞",
+      "prompt": "『いわゆる名作と呼ばれる作品』の『いわゆる』の品詞は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「いわゆる」は活用がなく、あとに続く名詞「名作」だけを修飾する連体詞です。副詞は主に用言を修飾し、接続詞は前後の文や語句をつなぎます。",
+      "choices": [
+        {
+          "value": "副詞",
+          "display": "副詞"
+        },
+        {
+          "value": "接続詞",
+          "display": "接続詞"
+        },
+        {
+          "value": "連体詞",
+          "display": "連体詞"
+        }
+      ],
+      "answer": "連体詞",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校現代文・言語文化（連体詞の識別）",
+        "sourceFile": "kokugo_bunpo.json"
+      }
+    },
+    {
+      "id": "kokugo_bunpo-021",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "品詞",
+      "prompt": "『たいした成果を上げた』の『たいした』の品詞は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「たいした」は「たいしない」「たいする」などと活用せず、「かなりの」という意味で名詞「成果」だけを修飾する連体詞です。動詞は活用を持ち、形容詞は「〜い」で言い切ります。",
+      "choices": [
+        {
+          "value": "連体詞",
+          "display": "連体詞"
+        },
+        {
+          "value": "動詞",
+          "display": "動詞"
+        },
+        {
+          "value": "形容詞",
+          "display": "形容詞"
+        }
+      ],
+      "answer": "連体詞",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校現代文・言語文化（連体詞の識別）",
+        "sourceFile": "kokugo_bunpo.json"
+      }
+    },
+    {
+      "id": "kokugo_bunpo-022",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "品詞",
+      "prompt": "『もし雨が降ったら、試合は延期だ』の『もし』の品詞は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「もし」は仮定の「〜たら」と呼応して述語「降ったら」の条件を導く陳述の副詞（呼応の副詞）です。接続詞は文や語句を直接つなぎ、感動詞は独立語として応答や感動を表します。",
+      "choices": [
+        {
+          "value": "接続詞",
+          "display": "接続詞"
+        },
+        {
+          "value": "副詞",
+          "display": "副詞"
+        },
+        {
+          "value": "感動詞",
+          "display": "感動詞"
+        }
+      ],
+      "answer": "副詞",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校現代文・言語文化（副詞の種類）",
+        "sourceFile": "kokugo_bunpo.json"
+      }
+    },
+    {
+      "id": "kokugo_bunpo-023",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "品詞",
+      "prompt": "『けっして約束を破らない』の『けっして』の品詞は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「けっして」は打ち消しの「〜ない」と呼応して述語を詳しくする陳述の副詞（呼応の副詞）です。連体詞は名詞を修飾し、形容動詞は「〜だ」で終わって活用します。",
+      "choices": [
+        {
+          "value": "連体詞",
+          "display": "連体詞"
+        },
+        {
+          "value": "形容動詞",
+          "display": "形容動詞"
+        },
+        {
+          "value": "副詞",
+          "display": "副詞"
+        }
+      ],
+      "answer": "副詞",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校現代文・言語文化（副詞の種類）",
+        "sourceFile": "kokugo_bunpo.json"
+      }
+    },
+    {
+      "id": "kokugo_bunpo-024",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "品詞",
+      "prompt": "「つまり」が前の内容をまとめて次につなぐとき、品詞は何？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「つまり」は前の内容を要約して後ろの文につなぐ働きをする接続詞です。動詞「詰まる」が語源ですが活用せず文をつなぐ点で、用言を詳しくする副詞や事物の名を表す名詞と区別されます。",
+      "choices": [
+        {
+          "value": "接続詞",
+          "display": "接続詞"
+        },
+        {
+          "value": "副詞",
+          "display": "副詞"
+        },
+        {
+          "value": "名詞",
+          "display": "名詞"
+        }
+      ],
+      "answer": "接続詞",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校現代文・言語文化（品詞の識別）",
+        "sourceFile": "kokugo_bunpo.json"
+      }
+    },
+    {
+      "id": "kokugo_bunpo-025",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "動詞の活用",
+      "prompt": "『書く』の活用の種類は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「書く」に「ない」を付けると「書かない」となり、活用語尾がア段（か）に変わるため五段活用です。上一段活用はイ段、下一段活用はエ段の音を中心に活用します。",
+      "choices": [
+        {
+          "value": "上一段活用",
+          "display": "上一段活用"
+        },
+        {
+          "value": "五段活用",
+          "display": "五段活用"
+        },
+        {
+          "value": "下一段活用",
+          "display": "下一段活用"
+        }
+      ],
+      "answer": "五段活用",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2国語教科書・動詞の活用",
+        "sourceFile": "kokugo_bunpo.json"
+      }
+    },
+    {
+      "id": "kokugo_bunpo-026",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "動詞の活用",
+      "prompt": "『起きる』の活用の種類は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「起きる」に「ない」を付けると「起きない」となり、キ（イ段）の音から「ない」に続くため上一段活用です。五段活用は「〜ない」の前がア段に、下一段活用はエ段に変わります。",
+      "choices": [
+        {
+          "value": "五段活用",
+          "display": "五段活用"
+        },
+        {
+          "value": "下一段活用",
+          "display": "下一段活用"
+        },
+        {
+          "value": "上一段活用",
+          "display": "上一段活用"
+        }
+      ],
+      "answer": "上一段活用",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2国語教科書・動詞の活用",
+        "sourceFile": "kokugo_bunpo.json"
+      }
+    },
+    {
+      "id": "kokugo_bunpo-027",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "動詞の活用",
+      "prompt": "『食べる』の活用の種類は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「食べる」に「ない」を付けると「食べない」となり、ベ（エ段）の音から「ない」に続くため下一段活用です。五段活用はア段、上一段活用はイ段を中心に活用します。",
+      "choices": [
+        {
+          "value": "下一段活用",
+          "display": "下一段活用"
+        },
+        {
+          "value": "五段活用",
+          "display": "五段活用"
+        },
+        {
+          "value": "上一段活用",
+          "display": "上一段活用"
+        }
+      ],
+      "answer": "下一段活用",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2国語教科書・動詞の活用",
+        "sourceFile": "kokugo_bunpo.json"
+      }
+    },
+    {
+      "id": "kokugo_bunpo-028",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "動詞の活用",
+      "prompt": "『来る』の活用の種類は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「来る」は「こない・きます・くる・くる・くれ・こい」とカ行で不規則に変化するカ行変格活用です。サ行変格活用は「する」の仲間であり、上一段活用はイ段を中心に規則的に活用します。",
+      "choices": [
+        {
+          "value": "サ行変格活用",
+          "display": "サ行変格活用"
+        },
+        {
+          "value": "カ行変格活用",
+          "display": "カ行変格活用"
+        },
+        {
+          "value": "上一段活用",
+          "display": "上一段活用"
+        }
+      ],
+      "answer": "カ行変格活用",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2国語教科書・動詞の活用",
+        "sourceFile": "kokugo_bunpo.json"
+      }
+    },
+    {
+      "id": "kokugo_bunpo-029",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "動詞の活用",
+      "prompt": "『勉強する』の『する』の活用の種類は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「する」および「〜する」は「しない・します・する・する・すれ・しろ」とサ行で不規則に変化するサ行変格活用です。カ行変格活用は「来る」の仲間であり、五段活用はア〜オの5つの段に変化します。",
+      "choices": [
+        {
+          "value": "カ行変格活用",
+          "display": "カ行変格活用"
+        },
+        {
+          "value": "五段活用",
+          "display": "五段活用"
+        },
+        {
+          "value": "サ行変格活用",
+          "display": "サ行変格活用"
+        }
+      ],
+      "answer": "サ行変格活用",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2国語教科書・動詞の活用",
+        "sourceFile": "kokugo_bunpo.json"
+      }
+    },
+    {
+      "id": "kokugo_bunpo-030",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "動詞の活用",
+      "prompt": "『手紙を書かない』の『書か』の活用形は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "打ち消しの助動詞「ない」に続く形は未然形です。連用形は「書きます・書いた」のように用言や「ます・た」に続き、終止形は「書く」と言い切る形です。",
+      "choices": [
+        {
+          "value": "未然形",
+          "display": "未然形"
+        },
+        {
+          "value": "連用形",
+          "display": "連用形"
+        },
+        {
+          "value": "終止形",
+          "display": "終止形"
+        }
+      ],
+      "answer": "未然形",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2国語教科書・動詞の活用形",
+        "sourceFile": "kokugo_bunpo.json"
+      }
+    },
+    {
+      "id": "kokugo_bunpo-031",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "動詞の活用",
+      "prompt": "『妹が本を読む。』のように文を言い切るときの『読む』の活用形は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "文末で文を言い切る形は終止形です。連体形は「読む本」のように名詞（体言）に続く形、仮定形は「読めば」のように「ば」に続く形です。",
+      "choices": [
+        {
+          "value": "連体形",
+          "display": "連体形"
+        },
+        {
+          "value": "終止形",
+          "display": "終止形"
+        },
+        {
+          "value": "仮定形",
+          "display": "仮定形"
+        }
+      ],
+      "answer": "終止形",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2国語教科書・動詞の活用形",
+        "sourceFile": "kokugo_bunpo.json"
+      }
+    },
+    {
+      "id": "kokugo_bunpo-032",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "動詞の活用",
+      "prompt": "『早く起きれば間に合う』の『起きれ』の活用形は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "接続助詞「ば」に続いて仮定の条件を表す形は仮定形です。連用形は「起きます・起きた」と続く形、命令形は「起きろ・起きよ」と言い切る形です。",
+      "choices": [
+        {
+          "value": "連用形",
+          "display": "連用形"
+        },
+        {
+          "value": "命令形",
+          "display": "命令形"
+        },
+        {
+          "value": "仮定形",
+          "display": "仮定形"
+        }
+      ],
+      "answer": "仮定形",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2国語教科書・動詞の活用形",
+        "sourceFile": "kokugo_bunpo.json"
+      }
+    },
+    {
+      "id": "kokugo_bunpo-033",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "動詞の活用",
+      "prompt": "『走る』の活用の種類は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「走る」に「ない」を付けると「走らない」とア段になるため、ラ行の五段活用です。上一段活用ならイ段の「〜いない」、下一段活用ならエ段の「〜えない」になります。",
+      "choices": [
+        {
+          "value": "五段活用",
+          "display": "五段活用"
+        },
+        {
+          "value": "上一段活用",
+          "display": "上一段活用"
+        },
+        {
+          "value": "下一段活用",
+          "display": "下一段活用"
+        }
+      ],
+      "answer": "五段活用",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3国語教科書・紛らわしい動詞の活用",
+        "sourceFile": "kokugo_bunpo.json"
+      }
+    },
+    {
+      "id": "kokugo_bunpo-034",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "動詞の活用",
+      "prompt": "『家へ帰る』の『帰る』の活用の種類は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「帰る」に「ない」を付けると「帰らない」とア段になるため五段活用です。文字が似ている「変える」は「変えない」となる下一段活用であり、上一段活用は「〜いない」となります。",
+      "choices": [
+        {
+          "value": "上一段活用",
+          "display": "上一段活用"
+        },
+        {
+          "value": "五段活用",
+          "display": "五段活用"
+        },
+        {
+          "value": "下一段活用",
+          "display": "下一段活用"
+        }
+      ],
+      "answer": "五段活用",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3国語教科書・紛らわしい動詞の活用",
+        "sourceFile": "kokugo_bunpo.json"
+      }
+    },
+    {
+      "id": "kokugo_bunpo-035",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "動詞の活用",
+      "prompt": "『鍋で野菜を煮る』の『煮る』の活用の種類は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「煮る」は「煮ない・煮ます・煮る・煮る・煮れ・煮ろ」とナ行イ段の「に」を中心に変化するため上一段活用です。五段活用は「〜ない」の前がア段、下一段活用はエ段になります。",
+      "choices": [
+        {
+          "value": "五段活用",
+          "display": "五段活用"
+        },
+        {
+          "value": "下一段活用",
+          "display": "下一段活用"
+        },
+        {
+          "value": "上一段活用",
+          "display": "上一段活用"
+        }
+      ],
+      "answer": "上一段活用",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3国語教科書・動詞の活用の整理",
+        "sourceFile": "kokugo_bunpo.json"
+      }
+    },
+    {
+      "id": "kokugo_bunpo-036",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "動詞の活用",
+      "prompt": "『公園を歩く人』の『歩く』の活用形は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "名詞（体言）「人」に続くため、この「歩く」は連体形です。終止形は文を言い切る位置で使われ、連用形は「歩き（ます）・歩い（た）」の形になります。",
+      "choices": [
+        {
+          "value": "連体形",
+          "display": "連体形"
+        },
+        {
+          "value": "終止形",
+          "display": "終止形"
+        },
+        {
+          "value": "連用形",
+          "display": "連用形"
+        }
+      ],
+      "answer": "連体形",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3国語教科書・活用形の働き",
+        "sourceFile": "kokugo_bunpo.json"
+      }
+    },
+    {
+      "id": "kokugo_bunpo-037",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "動詞の活用",
+      "prompt": "『音楽を聴いた』の『聴い』の活用形は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "過去の助動詞「た」に続く「聴い」は、五段活用動詞「聴く」の連用形（イ音便）です。未然形は「聴か（ない）・聴こ（う）」、終止形は「聴く」です。",
+      "choices": [
+        {
+          "value": "未然形",
+          "display": "未然形"
+        },
+        {
+          "value": "連用形",
+          "display": "連用形"
+        },
+        {
+          "value": "終止形",
+          "display": "終止形"
+        }
+      ],
+      "answer": "連用形",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3国語教科書・活用形の働き",
+        "sourceFile": "kokugo_bunpo.json"
+      }
+    },
+    {
+      "id": "kokugo_bunpo-038",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "動詞の活用",
+      "prompt": "『明日も頑張ろう』の『頑張ろ』の活用形は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "意志の助動詞「う」に続く「頑張ろ」は、五段活用動詞「頑張る」の未然形です。連用形は「頑張り・頑張っ」、仮定形は「頑張れ（ば）」の形になります。",
+      "choices": [
+        {
+          "value": "連用形",
+          "display": "連用形"
+        },
+        {
+          "value": "仮定形",
+          "display": "仮定形"
+        },
+        {
+          "value": "未然形",
+          "display": "未然形"
+        }
+      ],
+      "answer": "未然形",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3国語教科書・活用形の働き",
+        "sourceFile": "kokugo_bunpo.json"
+      }
+    },
+    {
+      "id": "kokugo_bunpo-039",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "動詞の活用",
+      "prompt": "『大きな声で叫べ！』の『叫べ』の活用形は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "相手に動作を命じて言い切る「叫べ」は命令形です。同じ「叫べ」の形でも「ば」が続けば仮定形になり、未然形は「叫ば（ない）・叫ぼ（う）」です。",
+      "choices": [
+        {
+          "value": "命令形",
+          "display": "命令形"
+        },
+        {
+          "value": "仮定形",
+          "display": "仮定形"
+        },
+        {
+          "value": "未然形",
+          "display": "未然形"
+        }
+      ],
+      "answer": "命令形",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3国語教科書・活用形の働き",
+        "sourceFile": "kokugo_bunpo.json"
+      }
+    },
+    {
+      "id": "kokugo_bunpo-040",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "動詞の活用",
+      "prompt": "『漢字が書ける』の『書ける』の活用の種類は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "五段活用の「書く」から生まれた可能動詞「書ける」は、「書けない・書けます」とケ（エ段）を中心に活用するため下一段活用です。もとの「書く」は五段活用、上一段活用はイ段で活用します。",
+      "choices": [
+        {
+          "value": "五段活用",
+          "display": "五段活用"
+        },
+        {
+          "value": "下一段活用",
+          "display": "下一段活用"
+        },
+        {
+          "value": "上一段活用",
+          "display": "上一段活用"
+        }
+      ],
+      "answer": "下一段活用",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3国語教科書・可能動詞",
+        "sourceFile": "kokugo_bunpo.json"
+      }
+    },
+    {
+      "id": "kokugo_bunpo-041",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "動詞の活用",
+      "prompt": "『早く教室へ来い』の『来い（こい）』の活用形は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「来る」はカ行変格活用で「こ・き・くる・くる・くれ・こい」と変化するため、「来い（こい）」は命令形です。未然形は「こ（ない）」、仮定形は「くれ（ば）」です。",
+      "choices": [
+        {
+          "value": "未然形",
+          "display": "未然形"
+        },
+        {
+          "value": "仮定形",
+          "display": "仮定形"
+        },
+        {
+          "value": "命令形",
+          "display": "命令形"
+        }
+      ],
+      "answer": "命令形",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校現代文・言語文化（変格活用の整理）",
+        "sourceFile": "kokugo_bunpo.json"
+      }
+    },
+    {
+      "id": "kokugo_bunpo-042",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "動詞の活用",
+      "prompt": "『友人が駅まで来る。』のように文を言い切るときの『来る』の活用形は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "文末で言い切っているため終止形です。カ行変格活用の連用形は「来（き）ます」、連体形は「来る人」のように体言に続く場合を指します。",
+      "choices": [
+        {
+          "value": "終止形",
+          "display": "終止形"
+        },
+        {
+          "value": "連用形",
+          "display": "連用形"
+        },
+        {
+          "value": "連体形",
+          "display": "連体形"
+        }
+      ],
+      "answer": "終止形",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校現代文・言語文化（変格活用の整理）",
+        "sourceFile": "kokugo_bunpo.json"
+      }
+    },
+    {
+      "id": "kokugo_bunpo-043",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "動詞の活用",
+      "prompt": "『新しい薬が開発された』の『さ』は『する』のどの活用形？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "サ行変格活用の「する」の未然形には「し（ない）」「せ（ず）」「さ（れる）」の3つがあり、受身の助動詞「れる」に続く「さ」は未然形です。連用形は「し（た）」、仮定形は「すれ（ば）」です。",
+      "choices": [
+        {
+          "value": "連用形",
+          "display": "連用形"
+        },
+        {
+          "value": "未然形",
+          "display": "未然形"
+        },
+        {
+          "value": "仮定形",
+          "display": "仮定形"
+        }
+      ],
+      "answer": "未然形",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校現代文・言語文化（サ変の未然形）",
+        "sourceFile": "kokugo_bunpo.json"
+      }
+    },
+    {
+      "id": "kokugo_bunpo-044",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "動詞の活用",
+      "prompt": "『雨の中を歩いて帰った』の『歩い』に起きている音便は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「歩き＋て」の「き」が「い」に変わる音の変化をイ音便といいます。促音便は「走って」のように「っ」に変わるもの、撥音便は「読んで」のように「ん」に変わるものです。",
+      "choices": [
+        {
+          "value": "促音便",
+          "display": "促音便"
+        },
+        {
+          "value": "撥音便",
+          "display": "撥音便"
+        },
+        {
+          "value": "イ音便",
+          "display": "イ音便"
+        }
+      ],
+      "answer": "イ音便",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校現代文・言語文化（五段活用の音便）",
+        "sourceFile": "kokugo_bunpo.json"
+      }
+    },
+    {
+      "id": "kokugo_bunpo-045",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "動詞の活用",
+      "prompt": "『友だちに手紙を送った』の『送っ』に起きている音便は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「送り＋た」の「り」が小さな「っ」に変わる音の変化を促音便といいます。イ音便は「書い（た）」のように「い」に変わり、撥音便は「呼ん（だ）」のように「ん」に変わります。",
+      "choices": [
+        {
+          "value": "促音便",
+          "display": "促音便"
+        },
+        {
+          "value": "イ音便",
+          "display": "イ音便"
+        },
+        {
+          "value": "撥音便",
+          "display": "撥音便"
+        }
+      ],
+      "answer": "促音便",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校現代文・言語文化（五段活用の音便）",
+        "sourceFile": "kokugo_bunpo.json"
+      }
+    },
+    {
+      "id": "kokugo_bunpo-046",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "動詞の活用",
+      "prompt": "『面白い小説を読んだ』の『読ん』に起きている音便は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「読み＋た」が音便（「み」が「ん」に変わる撥音便）と濁音化（「た」が「だ」になる）によって「読んだ」になります。イ音便は「咲い（た）」のように「い」に変わり、促音便は「立っ（た）」のように「っ」に変わります。",
+      "choices": [
+        {
+          "value": "イ音便",
+          "display": "イ音便"
+        },
+        {
+          "value": "撥音便",
+          "display": "撥音便"
+        },
+        {
+          "value": "促音便",
+          "display": "促音便"
+        }
+      ],
+      "answer": "撥音便",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校現代文・言語文化（五段活用の音便）",
+        "sourceFile": "kokugo_bunpo.json"
+      }
+    },
+    {
+      "id": "kokugo_bunpo-047",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "動詞の活用",
+      "prompt": "『新しいノートを買う』の『買う』の活用行と活用の種類は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「買う」は「買わない」「買います」「買う」「買えば」「買おう」のように、語尾が「わ・い・う・え・お」と変化するためワ行五段活用です。「買わ」の「わ」をア行やハ行と取り違えず、活用する語尾に注目します。",
+      "choices": [
+        {
+          "value": "ア行五段活用",
+          "display": "ア行五段活用"
+        },
+        {
+          "value": "ハ行五段活用",
+          "display": "ハ行五段活用"
+        },
+        {
+          "value": "ワ行五段活用",
+          "display": "ワ行五段活用"
+        }
+      ],
+      "answer": "ワ行五段活用",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校現代文・言語文化（現代語の活用行）",
+        "sourceFile": "kokugo_bunpo.json"
+      }
+    },
+    {
+      "id": "kokugo_bunpo-048",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "動詞の活用",
+      "prompt": "『箱の中にボールが入る（はいる）』の『入る』の活用の種類は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「入る（はいる）」に「ない」を付けると「入らない」とア段の音になるため五段活用です。上一段活用の「居る（いる）→いない」や、下一段活用の「入れる→入れない」とは異なります。",
+      "choices": [
+        {
+          "value": "五段活用",
+          "display": "五段活用"
+        },
+        {
+          "value": "上一段活用",
+          "display": "上一段活用"
+        },
+        {
+          "value": "下一段活用",
+          "display": "下一段活用"
+        }
+      ],
+      "answer": "五段活用",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校現代文・言語文化（紛らわしい動詞の活用）",
+        "sourceFile": "kokugo_bunpo.json"
+      }
+    },
+    {
+      "id": "kokugo_bunpo-049",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "文の成分",
+      "prompt": "『白い花が咲く』の『花が』は文のどの成分？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「何が（だれが）」にあたる「花が」は文の主語です。述語は動作や状態を表す「咲く」にあたり、修飾語は他の文節を詳しくする「白い」にあたります。",
+      "choices": [
+        {
+          "value": "述語",
+          "display": "述語"
+        },
+        {
+          "value": "主語",
+          "display": "主語"
+        },
+        {
+          "value": "修飾語",
+          "display": "修飾語"
+        }
+      ],
+      "answer": "主語",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2国語教科書・文の成分",
+        "sourceFile": "kokugo_bunpo.json"
+      }
+    },
+    {
+      "id": "kokugo_bunpo-050",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "文の成分",
+      "prompt": "『空が青い』の『青い』は文のどの成分？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「どうする・どんなだ・何だ」にあたる「青い」は文の述語です。主語は「空が」にあたり、独立語は他の文節と直接かかわらない「あ、」のような文節です。",
+      "choices": [
+        {
+          "value": "主語",
+          "display": "主語"
+        },
+        {
+          "value": "独立語",
+          "display": "独立語"
+        },
+        {
+          "value": "述語",
+          "display": "述語"
+        }
+      ],
+      "answer": "述語",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2国語教科書・文の成分",
+        "sourceFile": "kokugo_bunpo.json"
+      }
+    },
+    {
+      "id": "kokugo_bunpo-051",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "文の成分",
+      "prompt": "『冷たい風が吹く』の『冷たい』は文のどの成分？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "後ろの名詞「風」がどのようなものかを詳しく説明している「冷たい」は修飾語です。主語は「風が」、述語は「吹く」にあたります。",
+      "choices": [
+        {
+          "value": "修飾語",
+          "display": "修飾語"
+        },
+        {
+          "value": "主語",
+          "display": "主語"
+        },
+        {
+          "value": "述語",
+          "display": "述語"
+        }
+      ],
+      "answer": "修飾語",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2国語教科書・文の成分",
+        "sourceFile": "kokugo_bunpo.json"
+      }
+    },
+    {
+      "id": "kokugo_bunpo-052",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "文の成分",
+      "prompt": "『兄は大学生だ』の『大学生だ』は文のどの成分？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「何だ」にあたる「大学生だ」は文の述語です。主語は「兄は」にあたり、接続語は前後の文節や文をつなぐ「しかし」などの文節です。",
+      "choices": [
+        {
+          "value": "主語",
+          "display": "主語"
+        },
+        {
+          "value": "述語",
+          "display": "述語"
+        },
+        {
+          "value": "接続語",
+          "display": "接続語"
+        }
+      ],
+      "answer": "述語",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2国語教科書・文の成分",
+        "sourceFile": "kokugo_bunpo.json"
+      }
+    },
+    {
+      "id": "kokugo_bunpo-053",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "文の成分",
+      "prompt": "『雨が降った。しかし、試合は行った』の『しかし、』は文のどの成分？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "前の文と後ろの文をつなぐ「しかし、」は接続語です。修飾語は他の文節の意味を詳しくし、独立語は呼びかけや応答などで他の文節と直接結びつきません。",
+      "choices": [
+        {
+          "value": "修飾語",
+          "display": "修飾語"
+        },
+        {
+          "value": "独立語",
+          "display": "独立語"
+        },
+        {
+          "value": "接続語",
+          "display": "接続語"
+        }
+      ],
+      "answer": "接続語",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2国語教科書・文の成分",
+        "sourceFile": "kokugo_bunpo.json"
+      }
+    },
+    {
+      "id": "kokugo_bunpo-054",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "文の成分",
+      "prompt": "『おはよう、今日も元気だね』の『おはよう、』は文のどの成分？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "あいさつや呼びかけを表し、他の文節と直接かかわらない「おはよう、」は独立語です。主語は「何が」にあたる文節であり、接続語は文どうしなどをつなぐ文節です。",
+      "choices": [
+        {
+          "value": "独立語",
+          "display": "独立語"
+        },
+        {
+          "value": "主語",
+          "display": "主語"
+        },
+        {
+          "value": "接続語",
+          "display": "接続語"
+        }
+      ],
+      "answer": "独立語",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2国語教科書・文の成分",
+        "sourceFile": "kokugo_bunpo.json"
+      }
+    },
+    {
+      "id": "kokugo_bunpo-055",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "文の成分",
+      "prompt": "『猫が屋根の上で眠っている』の文の主語は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「眠っている」という動作の主体（何が）を表す「猫が」が主語です。「屋根の」は「上で」を詳しくする修飾語、「眠っている」は述語です。",
+      "choices": [
+        {
+          "value": "屋根の",
+          "display": "屋根の"
+        },
+        {
+          "value": "猫が",
+          "display": "猫が"
+        },
+        {
+          "value": "眠っている",
+          "display": "眠っている"
+        }
+      ],
+      "answer": "猫が",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2国語教科書・文の成分",
+        "sourceFile": "kokugo_bunpo.json"
+      }
+    },
+    {
+      "id": "kokugo_bunpo-056",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "文の成分",
+      "prompt": "『弟がゆっくり歩く』の『ゆっくり』は文のどの成分？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "述語「歩く」の様子を詳しくしている「ゆっくり」は修飾語です。主語は「弟が」にあたり、接続語は前後の文節や文をつなぐ働きをします。",
+      "choices": [
+        {
+          "value": "主語",
+          "display": "主語"
+        },
+        {
+          "value": "接続語",
+          "display": "接続語"
+        },
+        {
+          "value": "修飾語",
+          "display": "修飾語"
+        }
+      ],
+      "answer": "修飾語",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2国語教科書・文の成分",
+        "sourceFile": "kokugo_bunpo.json"
+      }
+    },
+    {
+      "id": "kokugo_bunpo-057",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "文の成分",
+      "prompt": "『赤い帽子をかぶる』の『赤い』は修飾語のうちの何？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "体言（名詞）「帽子」を詳しくしているため「赤い」は連体修飾語です。連用修飾語は動詞などの用言を詳しくし、接続語は前後の文や語句をつなぎます。",
+      "choices": [
+        {
+          "value": "連体修飾語",
+          "display": "連体修飾語"
+        },
+        {
+          "value": "連用修飾語",
+          "display": "連用修飾語"
+        },
+        {
+          "value": "接続語",
+          "display": "接続語"
+        }
+      ],
+      "answer": "連体修飾語",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3国語教科書・文節どうしの関係",
+        "sourceFile": "kokugo_bunpo.json"
+      }
+    },
+    {
+      "id": "kokugo_bunpo-058",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "文の成分",
+      "prompt": "『妹が楽しそうに笑う』の『楽しそうに』は修飾語のうちの何？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "用言（動詞）「笑う」の様子を詳しくしているため「楽しそうに」は連用修飾語です。連体修飾語は名詞を詳しくし、独立語は他の文節と直接かかわらない成分です。",
+      "choices": [
+        {
+          "value": "連体修飾語",
+          "display": "連体修飾語"
+        },
+        {
+          "value": "連用修飾語",
+          "display": "連用修飾語"
+        },
+        {
+          "value": "独立語",
+          "display": "独立語"
+        }
+      ],
+      "answer": "連用修飾語",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3国語教科書・文節どうしの関係",
+        "sourceFile": "kokugo_bunpo.json"
+      }
+    },
+    {
+      "id": "kokugo_bunpo-059",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "文の成分",
+      "prompt": "『公園でサッカーをする』の『公園で』は修飾語のうちの何？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「公園で」は用言「する」の場所を表して詳しくしているため連用修飾語です。連体修飾語は体言を詳しくし、主語は動作の主体「何が・だれが」を表します。",
+      "choices": [
+        {
+          "value": "連体修飾語",
+          "display": "連体修飾語"
+        },
+        {
+          "value": "主語",
+          "display": "主語"
+        },
+        {
+          "value": "連用修飾語",
+          "display": "連用修飾語"
+        }
+      ],
+      "answer": "連用修飾語",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3国語教科書・文節どうしの関係",
+        "sourceFile": "kokugo_bunpo.json"
+      }
+    },
+    {
+      "id": "kokugo_bunpo-060",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "文の成分",
+      "prompt": "『きれいな花が庭に咲いた』の『きれいな』はどの文節を修飾している？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「きれいな」は連体修飾語なので、すぐ後ろにある体言（名詞）を含む文節「花が」を修飾しています。「庭に」や動詞の「咲いた」にはかかりません。",
+      "choices": [
+        {
+          "value": "花が",
+          "display": "花が"
+        },
+        {
+          "value": "庭に",
+          "display": "庭に"
+        },
+        {
+          "value": "咲いた",
+          "display": "咲いた"
+        }
+      ],
+      "answer": "花が",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3国語教科書・文節どうしの関係",
+        "sourceFile": "kokugo_bunpo.json"
+      }
+    },
+    {
+      "id": "kokugo_bunpo-061",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "文の成分",
+      "prompt": "『机の上に本とノートがある』の『本と』と『ノートが』の関係は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「本と」と「ノートが」は同じ資格で対等に並んでいるため、並立の関係です。主語・述語の関係は「ノートが→ある」にあたり、補助の関係は「咲いて→いる」のように後ろの語が意味を添える関係です。",
+      "choices": [
+        {
+          "value": "主語・述語の関係",
+          "display": "主語・述語の関係"
+        },
+        {
+          "value": "並立の関係",
+          "display": "並立の関係"
+        },
+        {
+          "value": "補助の関係",
+          "display": "補助の関係"
+        }
+      ],
+      "answer": "並立の関係",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3国語教科書・文節どうしの関係",
+        "sourceFile": "kokugo_bunpo.json"
+      }
+    },
+    {
+      "id": "kokugo_bunpo-062",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "文の成分",
+      "prompt": "『窓の外で雨が降っている』の『降って』と『いる』の関係は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「いる」が本来の「存在する」という意味を薄めて継続の意味を添えているため、「降って」と「いる」は補助の関係です。修飾・被修飾の関係は「外で→降って」にあたり、並立の関係は対等に並ぶ関係です。",
+      "choices": [
+        {
+          "value": "修飾・被修飾の関係",
+          "display": "修飾・被修飾の関係"
+        },
+        {
+          "value": "並立の関係",
+          "display": "並立の関係"
+        },
+        {
+          "value": "補助の関係",
+          "display": "補助の関係"
+        }
+      ],
+      "answer": "補助の関係",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3国語教科書・文節どうしの関係",
+        "sourceFile": "kokugo_bunpo.json"
+      }
+    },
+    {
+      "id": "kokugo_bunpo-063",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "文の成分",
+      "prompt": "『青や白の旗が揺れている』の『青や』と『白の』の関係は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「青や」と「白の」は同じ立場で「旗」を修飾して対等に並んでいるため、並立の関係です。主語・述語の関係は「旗が→揺れている」にあたり、補助の関係は「揺れて→いる」にあたります。",
+      "choices": [
+        {
+          "value": "並立の関係",
+          "display": "並立の関係"
+        },
+        {
+          "value": "主語・述語の関係",
+          "display": "主語・述語の関係"
+        },
+        {
+          "value": "補助の関係",
+          "display": "補助の関係"
+        }
+      ],
+      "answer": "並立の関係",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3国語教科書・文節どうしの関係",
+        "sourceFile": "kokugo_bunpo.json"
+      }
+    },
+    {
+      "id": "kokugo_bunpo-064",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "文の成分",
+      "prompt": "『遠くに見える青い山が美しい』の文の主語は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「美しい」と述べられている主体（何が）は、1文節の主語としては「山が」にあたります。「青い」は「山が」を詳しくする連体修飾語、「美しい」は述語です。",
+      "choices": [
+        {
+          "value": "青い",
+          "display": "青い"
+        },
+        {
+          "value": "山が",
+          "display": "山が"
+        },
+        {
+          "value": "美しい",
+          "display": "美しい"
+        }
+      ],
+      "answer": "山が",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3国語教科書・文の組み立て",
+        "sourceFile": "kokugo_bunpo.json"
+      }
+    },
+    {
+      "id": "kokugo_bunpo-065",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "文の成分",
+      "prompt": "複数の文節で修飾語の働きをするまとまりを何という？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "2つ以上の文節がまとまって修飾語の働きをする部分を修飾部といいます。主語を含むまとまりは主部、述語を含むまとまりは述部です。",
+      "choices": [
+        {
+          "value": "主部",
+          "display": "主部"
+        },
+        {
+          "value": "述部",
+          "display": "述部"
+        },
+        {
+          "value": "修飾部",
+          "display": "修飾部"
+        }
+      ],
+      "answer": "修飾部",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校現代文・言語文化（連文節）",
+        "sourceFile": "kokugo_bunpo.json"
+      }
+    },
+    {
+      "id": "kokugo_bunpo-066",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "文の成分",
+      "prompt": "『夏休みに家族で海へ行く』の『夏休みに』はどの文節を修飾している？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "いつ行くのかという時間を表しているため、「夏休みに」は述語「行く」を修飾しています。「家族で」はだれと行くか、「海へ」はどこへ行くかを表し、それぞれ「行く」にかかります。",
+      "choices": [
+        {
+          "value": "行く",
+          "display": "行く"
+        },
+        {
+          "value": "家族で",
+          "display": "家族で"
+        },
+        {
+          "value": "海へ",
+          "display": "海へ"
+        }
+      ],
+      "answer": "行く",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校現代文・言語文化（文の組み立て）",
+        "sourceFile": "kokugo_bunpo.json"
+      }
+    },
+    {
+      "id": "kokugo_bunpo-067",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "文の成分",
+      "prompt": "『先生、明日の提出物を忘れないでください』の『先生、』は文のどの成分？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "相手への呼びかけを表す「先生、」は、他の文節と直接かかわらない独立語です。この文では主語は省略されており、連用修飾語は用言を詳しくする成分なので呼びかけにはあたりません。",
+      "choices": [
+        {
+          "value": "主語",
+          "display": "主語"
+        },
+        {
+          "value": "独立語",
+          "display": "独立語"
+        },
+        {
+          "value": "連用修飾語",
+          "display": "連用修飾語"
+        }
+      ],
+      "answer": "独立語",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校現代文・言語文化（文の成分の応用）",
+        "sourceFile": "kokugo_bunpo.json"
+      }
+    },
+    {
+      "id": "kokugo_bunpo-068",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "文の成分",
+      "prompt": "「読んでみる」の「みる」のように、前の動詞に意味を添える動詞を何という？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「読んでみる」の「みる」のように、元の「目で見る」という意味を薄めて「試みに〜する」という意味を添える動詞を補助動詞といいます。可能動詞は「書ける」のように能力・可能を表す動詞、接続詞は文などをつなぐ語です。",
+      "choices": [
+        {
+          "value": "可能動詞",
+          "display": "可能動詞"
+        },
+        {
+          "value": "接続詞",
+          "display": "接続詞"
+        },
+        {
+          "value": "補助動詞",
+          "display": "補助動詞"
+        }
+      ],
+      "answer": "補助動詞",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校現代文・言語文化（補助の関係・補助用言）",
+        "sourceFile": "kokugo_bunpo.json"
+      }
+    },
+    {
+      "id": "kokugo_bunpo-069",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "文の成分",
+      "prompt": "『とても静かな湖のほとりを歩く』の『とても』はどの文節を修飾している？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "程度の副詞「とても」は、どのくらい静かなのかを表すため「静かな」を修飾しています。連用修飾語は動詞だけでなく形容詞や形容動詞も修飾し、「湖の」や「歩く」にはかかりません。",
+      "choices": [
+        {
+          "value": "静かな",
+          "display": "静かな"
+        },
+        {
+          "value": "湖の",
+          "display": "湖の"
+        },
+        {
+          "value": "歩く",
+          "display": "歩く"
+        }
+      ],
+      "answer": "静かな",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校現代文・言語文化（文の組み立て）",
+        "sourceFile": "kokugo_bunpo.json"
+      }
+    },
+    {
+      "id": "kokugo_bunpo-070",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "文の成分",
+      "prompt": "『風が強く吹いて、木の葉が散った』の『強く』の働きは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "形容詞の連用形「強く」は、後ろの動詞「吹いて」の様子を詳しくしているため連用修飾語です。連体修飾語は体言を詳しくし、独立語は他の文節と直接の結びつきを持ちません。",
+      "choices": [
+        {
+          "value": "連体修飾語",
+          "display": "連体修飾語"
+        },
+        {
+          "value": "連用修飾語",
+          "display": "連用修飾語"
+        },
+        {
+          "value": "独立語",
+          "display": "独立語"
+        }
+      ],
+      "answer": "連用修飾語",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校現代文・言語文化（文の組み立て）",
+        "sourceFile": "kokugo_bunpo.json"
+      }
+    },
+    {
+      "id": "kokugo_bunpo-071",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "文の成分",
+      "prompt": "『山の上に建つ古い城が見える』の『主部』にあたるのは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "主語「城が」と、それを修飾する文節「山の上に建つ」「古い」を合わせた「山の上に建つ古い城が」が主部です。述語を含む選択肢は主部ではなく、この文の述部は「見える」です。",
+      "choices": [
+        {
+          "value": "古い城が見える",
+          "display": "古い城が見える"
+        },
+        {
+          "value": "城が見える",
+          "display": "城が見える"
+        },
+        {
+          "value": "山の上に建つ古い城が",
+          "display": "山の上に建つ古い城が"
+        }
+      ],
+      "answer": "山の上に建つ古い城が",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校現代文・言語文化（連文節・主部と述部）",
+        "sourceFile": "kokugo_bunpo.json"
+      }
+    },
+    {
+      "id": "kokugo_bunpo-072",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "文の成分",
+      "prompt": "「着いたら電話する」の「着いたら」と「電話する」の関係は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "条件や理由を表す文節が後の述語にかかる関係も、文節どうしの関係では修飾・被修飾の関係（連用修飾）に分類されます。主語・述語の関係は主体と動作の関係、並立の関係は対等に並ぶ関係です。",
+      "choices": [
+        {
+          "value": "修飾・被修飾の関係",
+          "display": "修飾・被修飾の関係"
+        },
+        {
+          "value": "主語・述語の関係",
+          "display": "主語・述語の関係"
+        },
+        {
+          "value": "並立の関係",
+          "display": "並立の関係"
+        }
+      ],
+      "answer": "修飾・被修飾の関係",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校現代文・言語文化（文節どうしの関係）",
+        "sourceFile": "kokugo_bunpo.json"
+      }
+    },
+    {
+      "id": "kokugo_bunpo-073",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "助詞と助動詞",
+      "prompt": "『リンゴを食べる』の『を』は助詞のどの種類？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "名詞「リンゴ」に付いて動詞「食べる」との関係（対象）を示す「を」は格助詞です。接続助詞は活用語に付いて前後をつなぎ、終助詞は文末で気持ちを表します。",
+      "choices": [
+        {
+          "value": "接続助詞",
+          "display": "接続助詞"
+        },
+        {
+          "value": "格助詞",
+          "display": "格助詞"
+        },
+        {
+          "value": "終助詞",
+          "display": "終助詞"
+        }
+      ],
+      "answer": "格助詞",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2国語教科書・助詞の種類",
+        "sourceFile": "kokugo_bunpo.json"
+      }
+    },
+    {
+      "id": "kokugo_bunpo-074",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "助詞と助動詞",
+      "prompt": "『雨が降るから傘を持つ』の『から』は助詞のどの種類？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "動詞「降る」の終止形に付いて理由で後ろにつなぐ「から」は接続助詞です。「家から出る」のように名詞に付く「から」は格助詞であり、副助詞は「だけ・は」のように意味を添えます。",
+      "choices": [
+        {
+          "value": "格助詞",
+          "display": "格助詞"
+        },
+        {
+          "value": "副助詞",
+          "display": "副助詞"
+        },
+        {
+          "value": "接続助詞",
+          "display": "接続助詞"
+        }
+      ],
+      "answer": "接続助詞",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2国語教科書・助詞の種類",
+        "sourceFile": "kokugo_bunpo.json"
+      }
+    },
+    {
+      "id": "kokugo_bunpo-075",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "助詞と助動詞",
+      "prompt": "『わたしも参加します』の『も』は助詞のどの種類？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「他のものと同様に」という意味を添える「も」は副助詞です。格助詞は「が・を・に」のように語と語の関係を示し、終助詞は文末に付いて疑問や感動などを表します。",
+      "choices": [
+        {
+          "value": "副助詞",
+          "display": "副助詞"
+        },
+        {
+          "value": "格助詞",
+          "display": "格助詞"
+        },
+        {
+          "value": "終助詞",
+          "display": "終助詞"
+        }
+      ],
+      "answer": "副助詞",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2国語教科書・助詞の種類",
+        "sourceFile": "kokugo_bunpo.json"
+      }
+    },
+    {
+      "id": "kokugo_bunpo-076",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "助詞と助動詞",
+      "prompt": "『空がきれいだなあ』の『なあ』は助詞のどの種類？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "文の終わりに付いて詠嘆や感動の気持ちを表す「なあ」は終助詞です。接続助詞は前後をつなぐ働きをし、副助詞はさまざまな語に付いて意味を添えます。",
+      "choices": [
+        {
+          "value": "接続助詞",
+          "display": "接続助詞"
+        },
+        {
+          "value": "終助詞",
+          "display": "終助詞"
+        },
+        {
+          "value": "副助詞",
+          "display": "副助詞"
+        }
+      ],
+      "answer": "終助詞",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2国語教科書・助詞の種類",
+        "sourceFile": "kokugo_bunpo.json"
+      }
+    },
+    {
+      "id": "kokugo_bunpo-077",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "助詞と助動詞",
+      "prompt": "『昨日、図書館で本を借りた』の『た』の品詞は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "動詞「借りる」の連用形に付いて過去を表す「た」は、活用のある付属語なので助動詞です。助詞は活用のない付属語であり、動詞は単独で文節を作れる自立語です。",
+      "choices": [
+        {
+          "value": "助詞",
+          "display": "助詞"
+        },
+        {
+          "value": "動詞",
+          "display": "動詞"
+        },
+        {
+          "value": "助動詞",
+          "display": "助動詞"
+        }
+      ],
+      "answer": "助動詞",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2国語教科書・助動詞の働き",
+        "sourceFile": "kokugo_bunpo.json"
+      }
+    },
+    {
+      "id": "kokugo_bunpo-078",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "助詞と助動詞",
+      "prompt": "『明日は雨だろう』の『だろう』の主な意味は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「だろう」は「〜かもしれない」と推し量る推量の助動詞です。過去は「た・だ」、打消しは「ない・ぬ」で表します。",
+      "choices": [
+        {
+          "value": "推量",
+          "display": "推量"
+        },
+        {
+          "value": "過去",
+          "display": "過去"
+        },
+        {
+          "value": "打消し",
+          "display": "打消し"
+        }
+      ],
+      "answer": "推量",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2国語教科書・助動詞の働き",
+        "sourceFile": "kokugo_bunpo.json"
+      }
+    },
+    {
+      "id": "kokugo_bunpo-079",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "助詞と助動詞",
+      "prompt": "『彼は中学生です』の『です』はどんな働きをする助動詞？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「です」は名詞などに付いて聞き手に丁寧な気持ちを表す断定の助動詞です。打消しは「ない」、使役は「せる・させる」で表します。",
+      "choices": [
+        {
+          "value": "打消し",
+          "display": "打消し"
+        },
+        {
+          "value": "丁寧な断定",
+          "display": "丁寧な断定"
+        },
+        {
+          "value": "使役",
+          "display": "使役"
+        }
+      ],
+      "answer": "丁寧な断定",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2国語教科書・助動詞の働き",
+        "sourceFile": "kokugo_bunpo.json"
+      }
+    },
+    {
+      "id": "kokugo_bunpo-080",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "助詞と助動詞",
+      "prompt": "『今日はテレビを見ない』の『ない』の意味は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "動詞「見る」の未然形に付く「ない」は、その動作をしないことを表す打消しの助動詞です。過去は「た・だ」、希望は「たい・たがる」で表します。",
+      "choices": [
+        {
+          "value": "過去",
+          "display": "過去"
+        },
+        {
+          "value": "希望",
+          "display": "希望"
+        },
+        {
+          "value": "打消し",
+          "display": "打消し"
+        }
+      ],
+      "answer": "打消し",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2国語教科書・助動詞の働き",
+        "sourceFile": "kokugo_bunpo.json"
+      }
+    },
+    {
+      "id": "kokugo_bunpo-081",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "助詞と助動詞",
+      "prompt": "『電車で通学する』の『で』は助詞のどの種類？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "名詞「電車」に付いて手段を表す「で」は格助詞です。接続助詞は活用語に付いて前後をつなぎ、副助詞は「は・も・だけ」のように意味を添えます。",
+      "choices": [
+        {
+          "value": "格助詞",
+          "display": "格助詞"
+        },
+        {
+          "value": "接続助詞",
+          "display": "接続助詞"
+        },
+        {
+          "value": "副助詞",
+          "display": "副助詞"
+        }
+      ],
+      "answer": "格助詞",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3国語教科書・助詞の識別",
+        "sourceFile": "kokugo_bunpo.json"
+      }
+    },
+    {
+      "id": "kokugo_bunpo-082",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "助詞と助動詞",
+      "prompt": "『努力したのに目標に届かなかった』の『のに』は助詞のどの種類？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "活用語「した」に付いて逆接で後ろにつなぐ「のに」は接続助詞です。格助詞は主に名詞に付いて関係を示し、終助詞は文末で気持ちを表します。",
+      "choices": [
+        {
+          "value": "格助詞",
+          "display": "格助詞"
+        },
+        {
+          "value": "接続助詞",
+          "display": "接続助詞"
+        },
+        {
+          "value": "終助詞",
+          "display": "終助詞"
+        }
+      ],
+      "answer": "接続助詞",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3国語教科書・助詞の識別",
+        "sourceFile": "kokugo_bunpo.json"
+      }
+    },
+    {
+      "id": "kokugo_bunpo-083",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "助詞と助動詞",
+      "prompt": "『一人だけ教室に残った』の『だけ』は助詞のどの種類？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「それのみに限られる」という限定の意味を添える「だけ」は副助詞です。格助詞は「が・を」のように語の関係を示し、接続助詞は活用語どうしをつなぎます。",
+      "choices": [
+        {
+          "value": "格助詞",
+          "display": "格助詞"
+        },
+        {
+          "value": "接続助詞",
+          "display": "接続助詞"
+        },
+        {
+          "value": "副助詞",
+          "display": "副助詞"
+        }
+      ],
+      "answer": "副助詞",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3国語教科書・助詞の識別",
+        "sourceFile": "kokugo_bunpo.json"
+      }
+    },
+    {
+      "id": "kokugo_bunpo-084",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "助詞と助動詞",
+      "prompt": "『わたしは犬に手をかまれた』の『れ』の意味は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「犬に〜される」という相手からの動作を受けているため、この「れる（れ）」は受身を表します。尊敬は動作主への敬意、自発は自然と心がそうなることを表します。",
+      "choices": [
+        {
+          "value": "受身",
+          "display": "受身"
+        },
+        {
+          "value": "尊敬",
+          "display": "尊敬"
+        },
+        {
+          "value": "自発",
+          "display": "自発"
+        }
+      ],
+      "answer": "受身",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3国語教科書・助動詞「れる・られる」",
+        "sourceFile": "kokugo_bunpo.json"
+      }
+    },
+    {
+      "id": "kokugo_bunpo-085",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "助詞と助動詞",
+      "prompt": "『故郷の景色が思い出される』の『れる』の意味は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "意識しなくても自然にその心情がわき起こることを表しているため、この「れる」は自発の意味です。受身は他から動作を受けること、使役は他人に動作をさせることを表します。",
+      "choices": [
+        {
+          "value": "受身",
+          "display": "受身"
+        },
+        {
+          "value": "自発",
+          "display": "自発"
+        },
+        {
+          "value": "使役",
+          "display": "使役"
+        }
+      ],
+      "answer": "自発",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3国語教科書・助動詞「れる・られる」",
+        "sourceFile": "kokugo_bunpo.json"
+      }
+    },
+    {
+      "id": "kokugo_bunpo-086",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "助詞と助動詞",
+      "prompt": "『弟に部屋の掃除をさせた』の『させ』の意味は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「弟に掃除を命じて行わせた」という意味を表すため、この「させる（させ）」は使役の助動詞です。受身は「れる・られる」、可能は「できる」という意味を表します。",
+      "choices": [
+        {
+          "value": "受身",
+          "display": "受身"
+        },
+        {
+          "value": "可能",
+          "display": "可能"
+        },
+        {
+          "value": "使役",
+          "display": "使役"
+        }
+      ],
+      "answer": "使役",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3国語教科書・助動詞「せる・させる」",
+        "sourceFile": "kokugo_bunpo.json"
+      }
+    },
+    {
+      "id": "kokugo_bunpo-087",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "助詞と助動詞",
+      "prompt": "『天気予報によると、明日は雪だそうだ』の『そうだ』の意味は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「明日は雪だ」という終止形に付き、「〜という話だ」と人から聞いた内容を伝えるため、伝聞の助動詞「そうだ」です。様態は「降りそうだ」のように連用形に付き、比況は「ようだ」で表します。",
+      "choices": [
+        {
+          "value": "伝聞",
+          "display": "伝聞"
+        },
+        {
+          "value": "様態",
+          "display": "様態"
+        },
+        {
+          "value": "比況",
+          "display": "比況"
+        }
+      ],
+      "answer": "伝聞",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3国語教科書・助動詞「そうだ」",
+        "sourceFile": "kokugo_bunpo.json"
+      }
+    },
+    {
+      "id": "kokugo_bunpo-088",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "助詞と助動詞",
+      "prompt": "『今にも雨が降りそうだ』の『そうだ』の意味は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "動詞「降る」の連用形「降り」に付き、見た目から「〜しそうな様子だ」と判断するため、様態の助動詞「そうだ」です。伝聞は終止形に付いて聞いたことを伝え、希望は「たい」で表します。",
+      "choices": [
+        {
+          "value": "伝聞",
+          "display": "伝聞"
+        },
+        {
+          "value": "様態",
+          "display": "様態"
+        },
+        {
+          "value": "希望",
+          "display": "希望"
+        }
+      ],
+      "answer": "様態",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3国語教科書・助動詞「そうだ」",
+        "sourceFile": "kokugo_bunpo.json"
+      }
+    },
+    {
+      "id": "kokugo_bunpo-089",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "助詞と助動詞",
+      "prompt": "『今、手元に時間がまったくない』の『ない』の品詞は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "直前に動詞の未然形がなく、単独で「存在しない」という意味を表す「ない」は形容詞です。「書かない」のように動詞の未然形に付く「ない」が助動詞であり、形容動詞は「〜だ」で終わります。",
+      "choices": [
+        {
+          "value": "助動詞",
+          "display": "助動詞"
+        },
+        {
+          "value": "形容動詞",
+          "display": "形容動詞"
+        },
+        {
+          "value": "形容詞",
+          "display": "形容詞"
+        }
+      ],
+      "answer": "形容詞",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校現代文・言語文化（「ない」の識別）",
+        "sourceFile": "kokugo_bunpo.json"
+      }
+    },
+    {
+      "id": "kokugo_bunpo-090",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "助詞と助動詞",
+      "prompt": "『夜道はとても危ない』の『危ない』に含まれる『ない』の文法上の扱いは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「危ない」は全体で1語の形容詞なので、末尾の「ない」だけを切り離すことはできません。打消しの助動詞は「書かない」のように動詞の未然形に付き、独立した形容詞は「時間がない」のように使われます。",
+      "choices": [
+        {
+          "value": "一語の形容詞の一部",
+          "display": "一語の形容詞の一部"
+        },
+        {
+          "value": "打消しの助動詞",
+          "display": "打消しの助動詞"
+        },
+        {
+          "value": "独立した形容詞",
+          "display": "独立した形容詞"
+        }
+      ],
+      "answer": "一語の形容詞の一部",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校現代文・言語文化（「ない」の識別）",
+        "sourceFile": "kokugo_bunpo.json"
+      }
+    },
+    {
+      "id": "kokugo_bunpo-091",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "助詞と助動詞",
+      "prompt": "『兄は大学生で、妹は高校生だ』の『で』は何という語の活用形？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「大学生だ」と言い換えられるため、この「で」は断定の助動詞「だ」の連用形です。格助詞の「で」は「駅で会う」のように場所や手段を示し、形容動詞の活用語尾は「静かで」のように性質を表す語の一部です。",
+      "choices": [
+        {
+          "value": "場所や手段の格助詞「で」",
+          "display": "場所や手段の格助詞「で」"
+        },
+        {
+          "value": "断定の助動詞「だ」",
+          "display": "断定の助動詞「だ」"
+        },
+        {
+          "value": "形容動詞の活用語尾",
+          "display": "形容動詞の活用語尾"
+        }
+      ],
+      "answer": "断定の助動詞「だ」",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校現代文・言語文化（「だ・で」の識別）",
+        "sourceFile": "kokugo_bunpo.json"
+      }
+    },
+    {
+      "id": "kokugo_bunpo-092",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "助詞と助動詞",
+      "prompt": "『彼はまるで鳥のように走る』の『ように』の品詞は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「ようだ」は「ようだろう・ように・ようだ・ような・ようなら」と形容動詞型に活用する比況・例示の助動詞で、「ように」はその連用形です。助詞は活用せず、形容動詞は自立語です。",
+      "choices": [
+        {
+          "value": "助詞",
+          "display": "助詞"
+        },
+        {
+          "value": "形容動詞",
+          "display": "形容動詞"
+        },
+        {
+          "value": "助動詞",
+          "display": "助動詞"
+        }
+      ],
+      "answer": "助動詞",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校現代文・言語文化（助動詞の活用と識別）",
+        "sourceFile": "kokugo_bunpo.json"
+      }
+    },
+    {
+      "id": "kokugo_bunpo-093",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "助詞と助動詞",
+      "prompt": "『新しい本を買いたい』の『たい』は何型の活用をする助動詞？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "希望の助動詞「たい」は「たかろ・たく/たかっ・たい・たい・たけれ」と変化するため、形容詞型の活用です。形容動詞型は「だ・ようだ」など、動詞型は「れる・させる」などです。",
+      "choices": [
+        {
+          "value": "形容詞型",
+          "display": "形容詞型"
+        },
+        {
+          "value": "形容動詞型",
+          "display": "形容動詞型"
+        },
+        {
+          "value": "動詞型",
+          "display": "動詞型"
+        }
+      ],
+      "answer": "形容詞型",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校現代文・言語文化（助動詞の活用型）",
+        "sourceFile": "kokugo_bunpo.json"
+      }
+    },
+    {
+      "id": "kokugo_bunpo-094",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "助詞と助動詞",
+      "prompt": "受身・尊敬の助動詞『れる』は、五段活用のほかにどの活用の動詞に付く？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「れる」は五段活用とサ行変格活用（「さ＋れる」）の未然形に付きます。上一段活用と下一段活用（およびカ行変格活用）には「られる」が付きます。",
+      "choices": [
+        {
+          "value": "上一段活用",
+          "display": "上一段活用"
+        },
+        {
+          "value": "サ行変格活用",
+          "display": "サ行変格活用"
+        },
+        {
+          "value": "下一段活用",
+          "display": "下一段活用"
+        }
+      ],
+      "answer": "サ行変格活用",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校現代文・言語文化（助動詞の接続）",
+        "sourceFile": "kokugo_bunpo.json"
+      }
+    },
+    {
+      "id": "kokugo_bunpo-095",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "助詞と助動詞",
+      "prompt": "『明日の朝は早く起きよう』の『よう』の主な意味は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "自分の行動について「〜しよう」と決意を表すため、この「よう」は意志の助動詞です。過去は「た・だ」、打消しは「ない・ぬ」で表します。",
+      "choices": [
+        {
+          "value": "過去",
+          "display": "過去"
+        },
+        {
+          "value": "打消し",
+          "display": "打消し"
+        },
+        {
+          "value": "意志",
+          "display": "意志"
+        }
+      ],
+      "answer": "意志",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校現代文・言語文化（助動詞「う・よう」）",
+        "sourceFile": "kokugo_bunpo.json"
+      }
+    },
+    {
+      "id": "kokugo_bunpo-096",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "助詞と助動詞",
+      "prompt": "伝聞の助動詞『そうだ』は、活用語のどの活用形に付く？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「雨が降るそうだ」のように人から聞いたことを表す伝聞の「そうだ」は、活用語の終止形に付きます。未然形には「ない・れる」などが付き、連用形には様態の「そうだ」（「降りそうだ」）や「た・ます」が付きます。",
+      "choices": [
+        {
+          "value": "終止形",
+          "display": "終止形"
+        },
+        {
+          "value": "未然形",
+          "display": "未然形"
+        },
+        {
+          "value": "連用形",
+          "display": "連用形"
+        }
+      ],
+      "answer": "終止形",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校現代文・言語文化（助動詞の接続）",
+        "sourceFile": "kokugo_bunpo.json"
+      }
+    }
+  ]
+}

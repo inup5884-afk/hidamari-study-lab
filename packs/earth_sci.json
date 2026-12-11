@@ -1,0 +1,3000 @@
+{
+  "schemaVersion": 1,
+  "pack": {
+    "id": "study.content.earth_sci",
+    "version": 1,
+    "title": "地学",
+    "mode": "single",
+    "gradeBand": [
+      "中2",
+      "中3",
+      "高1"
+    ],
+    "settings": {
+      "choiceCount": 3,
+      "shuffleEachPresentation": true
+    },
+    "source": {
+      "path": "content/earth_sci.json",
+      "adoptionStatus": "DONE"
+    }
+  },
+  "items": [
+    {
+      "id": "earth_sci-001",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "天気",
+      "prompt": "乾湿計で、乾球と湿球の温度の差が大きいほど湿度はどうなる？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "空気が乾燥しているほど湿球のガーゼから水が蒸発して気化熱をうばうため、湿球の温度が下がり乾球との差が大きくなります。湿度が高いときは蒸発が少なく、温度差が小さくなります。",
+      "choices": [
+        {
+          "value": "低い",
+          "display": "低い"
+        },
+        {
+          "value": "高い",
+          "display": "高い"
+        },
+        {
+          "value": "変わらない",
+          "display": "変わらない"
+        }
+      ],
+      "answer": "低い",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科教科書・気象の観測と湿度",
+        "sourceFile": "earth_sci.json"
+      }
+    },
+    {
+      "id": "earth_sci-002",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "天気",
+      "prompt": "気温が一定のまま空気中の水蒸気量が増えると、湿度はどうなる？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "気温が一定なら飽和水蒸気量も一定であるため、空気中に含まれる実際の水蒸気量が増えるほど飽和水蒸気量に対する割合である湿度は高くなります。",
+      "choices": [
+        {
+          "value": "高くなる",
+          "display": "高くなる"
+        },
+        {
+          "value": "低くなる",
+          "display": "低くなる"
+        },
+        {
+          "value": "変わらない",
+          "display": "変わらない"
+        }
+      ],
+      "answer": "高くなる",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科教科書・湿度と水蒸気",
+        "sourceFile": "earth_sci.json"
+      }
+    },
+    {
+      "id": "earth_sci-003",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "天気",
+      "prompt": "天気図上で等圧線の間隔が狭い場所は、広い場所に比べて風はどうなりやすい？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "等圧線の間隔が狭い場所は、短い距離で気圧が大きく変化しているため、気圧の低いほうへ空気が強く押し出されて風が強く吹きやすくなります。間隔が広い場所では風が弱めになります。",
+      "choices": [
+        {
+          "value": "強い",
+          "display": "強い"
+        },
+        {
+          "value": "弱い",
+          "display": "弱い"
+        },
+        {
+          "value": "無風",
+          "display": "無風"
+        }
+      ],
+      "answer": "強い",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科教科書・気圧と風",
+        "sourceFile": "earth_sci.json"
+      }
+    },
+    {
+      "id": "earth_sci-004",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "天気",
+      "prompt": "北半球の地上付近で、低気圧の中心に向かって吹き込む風はどの向きにうずを巻く？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "北半球の地上付近では、低気圧の中心に向かって反時計回りに風が吹き込みます。反対に高気圧の中心からは、時計回りに風が吹き出します。",
+      "choices": [
+        {
+          "value": "反時計回り",
+          "display": "反時計回り"
+        },
+        {
+          "value": "時計回り",
+          "display": "時計回り"
+        },
+        {
+          "value": "真南向き",
+          "display": "真南向き"
+        }
+      ],
+      "answer": "反時計回り",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科教科書・気象庁用語解説",
+        "sourceFile": "earth_sci.json"
+      }
+    },
+    {
+      "id": "earth_sci-005",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "天気",
+      "prompt": "日本の天気図で使われる天気記号で、白丸「○」が表す天気は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "日本の気象庁の天気記号では、白丸（○）は雲量1以下の快晴を表します。丸の中に縦線1本が入ると晴れ、二重丸（◎）はくもりを表します。",
+      "choices": [
+        {
+          "value": "快晴",
+          "display": "快晴"
+        },
+        {
+          "value": "晴れ",
+          "display": "晴れ"
+        },
+        {
+          "value": "くもり",
+          "display": "くもり"
+        }
+      ],
+      "answer": "快晴",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科教科書・気象庁天気記号",
+        "sourceFile": "earth_sci.json"
+      }
+    },
+    {
+      "id": "earth_sci-006",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "天気",
+      "prompt": "天気予報などでいう「北西の風」とは、どちらの方角から吹いてくる風？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "風向は「風が吹いてくる方角」で表します。そのため北西の風は、北西の方角から南東の方角へ向かって吹く風を指します。",
+      "choices": [
+        {
+          "value": "北西から南東へ",
+          "display": "北西から南東へ"
+        },
+        {
+          "value": "南東から北西へ",
+          "display": "南東から北西へ"
+        },
+        {
+          "value": "北から西へ",
+          "display": "北から西へ"
+        }
+      ],
+      "answer": "北西から南東へ",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科教科書・気象庁観測の手引き",
+        "sourceFile": "earth_sci.json"
+      }
+    },
+    {
+      "id": "earth_sci-007",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "天気",
+      "prompt": "空気のかたまりが上昇してまわりの気圧が下がると、空気はどう変化して雲ができやすくなる？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "上昇気流で空気が上空へ運ばれるとまわりの気圧が低くなって膨張し、周囲を押すことで温度が下がります。さらに冷えて露点に達すると水蒸気が水滴になり雲ができます。",
+      "choices": [
+        {
+          "value": "膨張して温度が下がる",
+          "display": "膨張して温度が下がる"
+        },
+        {
+          "value": "膨張して温度が上がる",
+          "display": "膨張して温度が上がる"
+        },
+        {
+          "value": "圧縮されて温度が下がる",
+          "display": "圧縮されて温度が下がる"
+        }
+      ],
+      "answer": "膨張して温度が下がる",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科教科書・雲のでき方",
+        "sourceFile": "earth_sci.json"
+      }
+    },
+    {
+      "id": "earth_sci-008",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "天気",
+      "prompt": "寒冷前線が通過すると、通過前に比べて気温はどう変化しやすい？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "寒冷前線は冷たい空気（寒気）が暖かい空気（暖気）を押し上げながら進むため、通過後は寒気におおわれて気温が下がりやすくなります。温暖前線の通過後は暖気が入るため気温が上がりやすくなります。",
+      "choices": [
+        {
+          "value": "下がる",
+          "display": "下がる"
+        },
+        {
+          "value": "上がる",
+          "display": "上がる"
+        },
+        {
+          "value": "変わらない",
+          "display": "変わらない"
+        }
+      ],
+      "answer": "下がる",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科教科書・前線と天気の変化",
+        "sourceFile": "earth_sci.json"
+      }
+    },
+    {
+      "id": "earth_sci-009",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "天気",
+      "prompt": "寒冷前線付近で強い上昇気流によって上下に発達し、短時間に強い雨を降らせることが多い雲は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "寒冷前線付近では寒気が暖気を急激に押し上げるため積乱雲などが発達し、狭い範囲で短時間に強い雨が降りやすくなります。乱層雲は温暖前線付近に広がり、巻雲は高い空にできるすじ状の雲です。",
+      "choices": [
+        {
+          "value": "積乱雲",
+          "display": "積乱雲"
+        },
+        {
+          "value": "乱層雲",
+          "display": "乱層雲"
+        },
+        {
+          "value": "巻雲",
+          "display": "巻雲"
+        }
+      ],
+      "answer": "積乱雲",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2・中3理科教科書・雲の種類と前線",
+        "sourceFile": "earth_sci.json"
+      }
+    },
+    {
+      "id": "earth_sci-010",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "天気",
+      "prompt": "温暖前線付近に広がり、広い範囲でしとしとと比較的長く雨を降らせることが多い雲は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "温暖前線では暖気が寒気の上にゆるやかにはい上がるため、層状の雲が広がり乱層雲などから広い範囲に穏やかな雨が長く降りやすくなります。",
+      "choices": [
+        {
+          "value": "乱層雲",
+          "display": "乱層雲"
+        },
+        {
+          "value": "積乱雲",
+          "display": "積乱雲"
+        },
+        {
+          "value": "ひつじ雲",
+          "display": "ひつじ雲"
+        }
+      ],
+      "answer": "乱層雲",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2・中3理科教科書・前線と雲",
+        "sourceFile": "earth_sci.json"
+      }
+    },
+    {
+      "id": "earth_sci-011",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "天気",
+      "prompt": "海岸付近で、昼間に陸が海より温まりやすいことで海から陸へ吹く風は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "昼間は陸のほうが海より早く温まって上昇気流が生じるため、海から陸へ向かって海風が吹きます。夜は逆に陸が冷えやすく、陸から海へ向かって陸風が吹きます。",
+      "choices": [
+        {
+          "value": "海風",
+          "display": "海風"
+        },
+        {
+          "value": "陸風",
+          "display": "陸風"
+        },
+        {
+          "value": "偏西風",
+          "display": "偏西風"
+        }
+      ],
+      "answer": "海風",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2・中3理科教科書・大気の動き",
+        "sourceFile": "earth_sci.json"
+      }
+    },
+    {
+      "id": "earth_sci-012",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "天気",
+      "prompt": "冬の日本付近で、西の大陸側に高気圧、東の海上に低気圧が位置する特徴的な気圧配置を何という？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "冬は冷えた大陸（シベリア方面）に高気圧、日本の東の海上に低気圧が発達する西高東低の気圧配置になりやすいです。夏に日本の南東の海上に高気圧が張り出す配置は南高北低と呼ばれます。",
+      "choices": [
+        {
+          "value": "西高東低",
+          "display": "西高東低"
+        },
+        {
+          "value": "南高北低",
+          "display": "南高北低"
+        },
+        {
+          "value": "東高西低",
+          "display": "東高西低"
+        }
+      ],
+      "answer": "西高東低",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2・中3理科教科書・日本の四季の天気",
+        "sourceFile": "earth_sci.json"
+      }
+    },
+    {
+      "id": "earth_sci-013",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "天気",
+      "prompt": "日本の夏に発達して高温で湿った空気をもたらす「小笠原気団」は、どこで発生する？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "小笠原気団は日本の南の太平洋上で発達するため、高温で多湿な空気を運びます。一方、冬のシベリア気団は北の大陸上で発達するため、寒冷で乾燥した空気をもたらします。",
+      "choices": [
+        {
+          "value": "南の海上",
+          "display": "南の海上"
+        },
+        {
+          "value": "北の大陸",
+          "display": "北の大陸"
+        },
+        {
+          "value": "北の海上",
+          "display": "北の海上"
+        }
+      ],
+      "answer": "南の海上",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科教科書・日本の気団",
+        "sourceFile": "earth_sci.json"
+      }
+    },
+    {
+      "id": "earth_sci-014",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "天気",
+      "prompt": "温帯低気圧が発達し、寒冷前線が温暖前線に追いついて重なったときにできる前線は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "進みの速い寒冷前線が温暖前線に追いつくと、暖気が地上から押し上げられて閉塞前線ができます。停滞前線は寒気と暖気の勢力がほぼ同じでほとんど動かない前線です。",
+      "choices": [
+        {
+          "value": "閉塞前線",
+          "display": "閉塞前線"
+        },
+        {
+          "value": "停滞前線",
+          "display": "停滞前線"
+        },
+        {
+          "value": "寒冷前線",
+          "display": "寒冷前線"
+        }
+      ],
+      "answer": "閉塞前線",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2・中3理科・気象庁予報用語",
+        "sourceFile": "earth_sci.json"
+      }
+    },
+    {
+      "id": "earth_sci-015",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "天気",
+      "prompt": "空気の温度が下がると、その空気が含むことのできる飽和水蒸気量はどうなる？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "飽和水蒸気量は気温が高いほど大きく、気温が低いほど小さくなります。そのため空気が冷やされると、含みきれなくなった水蒸気が水滴に変わりやすくなります。",
+      "choices": [
+        {
+          "value": "小さくなる",
+          "display": "小さくなる"
+        },
+        {
+          "value": "大きくなる",
+          "display": "大きくなる"
+        },
+        {
+          "value": "変わらない",
+          "display": "変わらない"
+        }
+      ],
+      "answer": "小さくなる",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科教科書・飽和水蒸気量曲線",
+        "sourceFile": "earth_sci.json"
+      }
+    },
+    {
+      "id": "earth_sci-016",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "天気",
+      "prompt": "乾燥した大気（空気）の中で、体積の割合が最も大きい気体は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "乾燥空気の体積割合は、窒素が約78％、酸素が約21％、アルゴンが約0.9％、二酸化炭素が約0.04％となっています。",
+      "choices": [
+        {
+          "value": "窒素",
+          "display": "窒素"
+        },
+        {
+          "value": "酸素",
+          "display": "酸素"
+        },
+        {
+          "value": "二酸化炭素",
+          "display": "二酸化炭素"
+        }
+      ],
+      "answer": "窒素",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学理科・高校地学基礎教科書・大気の組成",
+        "sourceFile": "earth_sci.json"
+      }
+    },
+    {
+      "id": "earth_sci-017",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "天気",
+      "prompt": "地球の大気のうち最も地表に近く、雲や雨などの気象現象の多くが起こる層は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "地表から高度約10〜16 km付近までの層を対流圏といい、高度が上がるにつれて気温が下がり対流や天気現象が起こります。その上の成層圏では高度が上がるにつれて気温が上がります。",
+      "choices": [
+        {
+          "value": "対流圏",
+          "display": "対流圏"
+        },
+        {
+          "value": "成層圏",
+          "display": "成層圏"
+        },
+        {
+          "value": "中間圏",
+          "display": "中間圏"
+        }
+      ],
+      "answer": "対流圏",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校地学基礎教科書・大気の層構造",
+        "sourceFile": "earth_sci.json"
+      }
+    },
+    {
+      "id": "earth_sci-018",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "天気",
+      "prompt": "成層圏の中で太陽からの紫外線を吸収し、高度とともに気温が上がる原因となっている層は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "成層圏の高度約20〜50 km付近にはオゾンが多く集まるオゾン層があり、太陽の紫外線を吸収するため上空ほど気温が高くなります。",
+      "choices": [
+        {
+          "value": "オゾン層",
+          "display": "オゾン層"
+        },
+        {
+          "value": "電離層",
+          "display": "電離層"
+        },
+        {
+          "value": "対流圏界面",
+          "display": "対流圏界面"
+        }
+      ],
+      "answer": "オゾン層",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校地学基礎教科書・成層圏とオゾン",
+        "sourceFile": "earth_sci.json"
+      }
+    },
+    {
+      "id": "earth_sci-019",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "天気",
+      "prompt": "地球の自転により、北半球では運動する空気の向きが進行方向に対して右向きに曲がって見える見かけの力は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "地球の自転による見かけの力を転向力（コリオリの力）といい、北半球では進行方向に対して右向き、南半球では左向きにはたらきます。",
+      "choices": [
+        {
+          "value": "転向力（コリオリの力）",
+          "display": "転向力（コリオリの力）"
+        },
+        {
+          "value": "遠心力",
+          "display": "遠心力"
+        },
+        {
+          "value": "万有引力",
+          "display": "万有引力"
+        }
+      ],
+      "answer": "転向力（コリオリの力）",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校地学基礎教科書・大気の運動",
+        "sourceFile": "earth_sci.json"
+      }
+    },
+    {
+      "id": "earth_sci-020",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "天気",
+      "prompt": "摩擦の影響が少ない上空で、気圧傾度力と転向力がつり合って等圧線に平行に吹く風は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "上空では地面との摩擦が小さいため、気圧傾度力と転向力がつり合って等圧線と平行に地衡風が吹きます。貿易風は低緯度帯の地表付近で東寄りに吹く風です。",
+      "choices": [
+        {
+          "value": "地衡風",
+          "display": "地衡風"
+        },
+        {
+          "value": "貿易風",
+          "display": "貿易風"
+        },
+        {
+          "value": "季節風",
+          "display": "季節風"
+        }
+      ],
+      "answer": "地衡風",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校地学基礎教科書・上空の風",
+        "sourceFile": "earth_sci.json"
+      }
+    },
+    {
+      "id": "earth_sci-021",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "天気",
+      "prompt": "緯度30°付近から赤道付近に向かって、北半球では北東から、南半球では南東から吹く風は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "亜熱帯高圧帯から赤道低圧帯へ吹き込む風は転向力の影響で東寄りの貿易風となります。偏西風は中緯度帯で西から東へ吹き、極東風は高緯度帯で東寄りに吹きます。",
+      "choices": [
+        {
+          "value": "貿易風",
+          "display": "貿易風"
+        },
+        {
+          "value": "偏西風",
+          "display": "偏西風"
+        },
+        {
+          "value": "極東風",
+          "display": "極東風"
+        }
+      ],
+      "answer": "貿易風",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校地学基礎教科書・大気の大循環",
+        "sourceFile": "earth_sci.json"
+      }
+    },
+    {
+      "id": "earth_sci-022",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "天気",
+      "prompt": "水蒸気が冷えて水滴（雲など）に凝結するとき、周囲の空気へ放出される熱を何という？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "物質の状態変化にともなって出入りする熱を潜熱といいます。台風のエネルギー源の多くは、海面から蒸発した水蒸気が雲になるときに放出する潜熱です。",
+      "choices": [
+        {
+          "value": "潜熱",
+          "display": "潜熱"
+        },
+        {
+          "value": "地熱",
+          "display": "地熱"
+        },
+        {
+          "value": "摩擦熱",
+          "display": "摩擦熱"
+        }
+      ],
+      "answer": "潜熱",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校地学基礎教科書・熱輸送と台風",
+        "sourceFile": "earth_sci.json"
+      }
+    },
+    {
+      "id": "earth_sci-023",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "天気",
+      "prompt": "北西太平洋の熱帯低気圧が「台風」と呼ばれる最大風速の基準は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "気象庁では、北西太平洋・南シナ海に存在する熱帯低気圧のうち、中心付近の最大風速が約17.2 m/s（34ノット）以上のものを台風と定義しています。",
+      "choices": [
+        {
+          "value": "約 17.2 m/s 以上",
+          "display": "約 17.2 m/s 以上"
+        },
+        {
+          "value": "約 5 m/s",
+          "display": "約 5 m/s"
+        },
+        {
+          "value": "約 40 m/s",
+          "display": "約 40 m/s"
+        }
+      ],
+      "answer": "約 17.2 m/s 以上",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "気象庁・台風の定義と階級",
+        "sourceFile": "earth_sci.json"
+      }
+    },
+    {
+      "id": "earth_sci-024",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "天気",
+      "prompt": "湿った空気が山を越えて風下側に吹き降りるとき、風上側より高温で乾いた風になる現象は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "湿った空気が山に沿って上昇し、雨などを降らせて水蒸気を減らしたあと風下へ降りて圧縮され気温が上がる現象をフェーン現象といいます。ヒートアイランド現象は都市部が周囲より高温になる現象です。",
+      "choices": [
+        {
+          "value": "フェーン現象",
+          "display": "フェーン現象"
+        },
+        {
+          "value": "ヒートアイランド現象",
+          "display": "ヒートアイランド現象"
+        },
+        {
+          "value": "エルニーニョ現象",
+          "display": "エルニーニョ現象"
+        }
+      ],
+      "answer": "フェーン現象",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校地学基礎教科書・局地風",
+        "sourceFile": "earth_sci.json"
+      }
+    },
+    {
+      "id": "earth_sci-025",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "地震",
+      "prompt": "地震のとき、ある場所でのゆれの大きさを表す尺度は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "各地の地面のゆれの強さを表すのが震度、地震そのものが放出するエネルギーの規模を表すのがマグニチュードです。震源は地下で破壊が始まった場所を指します。",
+      "choices": [
+        {
+          "value": "震度",
+          "display": "震度"
+        },
+        {
+          "value": "マグニチュード",
+          "display": "マグニチュード"
+        },
+        {
+          "value": "震源",
+          "display": "震源"
+        }
+      ],
+      "answer": "震度",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学理科教科書・地震の伝わり方",
+        "sourceFile": "earth_sci.json"
+      }
+    },
+    {
+      "id": "earth_sci-026",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "地震",
+      "prompt": "地震が発生した地下の震源の真上にある、地表の地点を何という？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "地下で岩石の破壊が始まった場所を震源といい、震源の真上にあたる地表の地点を震央といいます。地図上に×印などで示されるのは主に震央です。",
+      "choices": [
+        {
+          "value": "震央",
+          "display": "震央"
+        },
+        {
+          "value": "震源",
+          "display": "震源"
+        },
+        {
+          "value": "断層",
+          "display": "断層"
+        }
+      ],
+      "answer": "震央",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学理科教科書・地震の用語",
+        "sourceFile": "earth_sci.json"
+      }
+    },
+    {
+      "id": "earth_sci-027",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "地震",
+      "prompt": "地震の波のうち、P波より遅れて到着し、主要動と呼ばれる大きなゆれを引き起こす波は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "地震の波のうち速く伝わるP波は初期微動という小さなゆれを起こし、遅れて届くS波は主要動という大きなゆれを起こします。",
+      "choices": [
+        {
+          "value": "S波",
+          "display": "S波"
+        },
+        {
+          "value": "P波",
+          "display": "P波"
+        },
+        {
+          "value": "音波",
+          "display": "音波"
+        }
+      ],
+      "answer": "S波",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学理科教科書・P波とS波",
+        "sourceFile": "earth_sci.json"
+      }
+    },
+    {
+      "id": "earth_sci-028",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "地震",
+      "prompt": "地震計の記録で、P波が到着してからS波が到着するまでの時間の長さを何という？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "速さの異なるP波とS波がほぼ同時に震源から出発するため、到着時刻の差である初期微動継続時間は震源から遠い場所ほど長くなります。",
+      "choices": [
+        {
+          "value": "初期微動継続時間",
+          "display": "初期微動継続時間"
+        },
+        {
+          "value": "主要動継続時間",
+          "display": "主要動継続時間"
+        },
+        {
+          "value": "震源距離",
+          "display": "震源距離"
+        }
+      ],
+      "answer": "初期微動継続時間",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学理科教科書・初期微動継続時間",
+        "sourceFile": "earth_sci.json"
+      }
+    },
+    {
+      "id": "earth_sci-029",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "地震",
+      "prompt": "P波とS波の伝わる速さが一定とみなせるとき、震源からの距離が2倍になると初期微動継続時間はどうなる？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "震源からの距離と初期微動継続時間はほぼ比例の関係にあります。そのため震源距離が2倍になると、初期微動継続時間も約2倍になります。",
+      "choices": [
+        {
+          "value": "2倍になる",
+          "display": "2倍になる"
+        },
+        {
+          "value": "半分になる",
+          "display": "半分になる"
+        },
+        {
+          "value": "変わらない",
+          "display": "変わらない"
+        }
+      ],
+      "answer": "2倍になる",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学理科教科書・地震波の計算",
+        "sourceFile": "earth_sci.json"
+      }
+    },
+    {
+      "id": "earth_sci-030",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "地震",
+      "prompt": "同じ地震でも、一般に震源からの距離が近い地点ほどゆれの大きさ（震度）はどうなりやすい？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "地震の波は広がるにつれて弱まるため、同じ地震では震源に近いほど震度が大きくなる傾向があります。ただし地盤の硬さなどによってもゆれ方は変わります。",
+      "choices": [
+        {
+          "value": "大きくなりやすい",
+          "display": "大きくなりやすい"
+        },
+        {
+          "value": "小さくなりやすい",
+          "display": "小さくなりやすい"
+        },
+        {
+          "value": "どこでも同じになる",
+          "display": "どこでも同じになる"
+        }
+      ],
+      "answer": "大きくなりやすい",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学理科教科書・震度とマグニチュード",
+        "sourceFile": "earth_sci.json"
+      }
+    },
+    {
+      "id": "earth_sci-031",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "地震",
+      "prompt": "気象庁の震度階級では、震度0から震度7まで全部で何段階に分けられている？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "気象庁の震度階級は、0、1、2、3、4、5弱、5強、6弱、6強、7の計10段階で表されます。震度5と震度6にはそれぞれ「弱」と「強」があります。",
+      "choices": [
+        {
+          "value": "10段階",
+          "display": "10段階"
+        },
+        {
+          "value": "8段階",
+          "display": "8段階"
+        },
+        {
+          "value": "7段階",
+          "display": "7段階"
+        }
+      ],
+      "answer": "10段階",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "気象庁・震度について",
+        "sourceFile": "earth_sci.json"
+      }
+    },
+    {
+      "id": "earth_sci-032",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "地震",
+      "prompt": "地下の岩盤や地層に大きな力が加わり、面を境に断ち切れてずれた構造を何という？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "地層が断ち切れてずれた構造を断層といいます。地層が波のように曲がった構造はしゅう曲、侵食された古い地層の上に新しい地層が重なった境界面は不整合です。",
+      "choices": [
+        {
+          "value": "断層",
+          "display": "断層"
+        },
+        {
+          "value": "しゅう曲",
+          "display": "しゅう曲"
+        },
+        {
+          "value": "不整合",
+          "display": "不整合"
+        }
+      ],
+      "answer": "断層",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学理科教科書・地層の変化",
+        "sourceFile": "earth_sci.json"
+      }
+    },
+    {
+      "id": "earth_sci-033",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "地震",
+      "prompt": "震源近くでP波を検知し、大きなゆれ（S波）が伝わる前に強いゆれへの注意を知らせる気象庁の情報は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "緊急地震速報は、伝わる速さが速いP波を震源付近の地震計でとらえ、遅れて届くS波による強いゆれが来る前に震源や規模を推定して知らせる仕組みです。",
+      "choices": [
+        {
+          "value": "緊急地震速報",
+          "display": "緊急地震速報"
+        },
+        {
+          "value": "津波注意報",
+          "display": "津波注意報"
+        },
+        {
+          "value": "高潮警報",
+          "display": "高潮警報"
+        }
+      ],
+      "answer": "緊急地震速報",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学理科教科書・気象庁緊急地震速報解説",
+        "sourceFile": "earth_sci.json"
+      }
+    },
+    {
+      "id": "earth_sci-034",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "地震",
+      "prompt": "日本列島の太平洋側などに見られる、海洋プレートが大陸プレートの下に沈み込む場所にある深い溝状の海底地形は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "海洋プレートが沈み込む境界には日本海溝などの深い海溝ができます。海嶺はプレートが生まれて左右に広がる海底の山脈、大陸棚は大陸周辺の浅く平らな海底です。",
+      "choices": [
+        {
+          "value": "海溝",
+          "display": "海溝"
+        },
+        {
+          "value": "海嶺",
+          "display": "海嶺"
+        },
+        {
+          "value": "大陸棚",
+          "display": "大陸棚"
+        }
+      ],
+      "answer": "海溝",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学理科・高校地学基礎教科書・プレートの境界",
+        "sourceFile": "earth_sci.json"
+      }
+    },
+    {
+      "id": "earth_sci-035",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "地震",
+      "prompt": "海洋プレートの沈み込みで、陸側のプレートが跳ね上がって起きる地震は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "プレート同士が接する境界でひずみが解放されて起きる地震を海溝型地震（プレート境界地震）といいます。内陸の岩盤が壊れて起きるのは活断層型の地震です。",
+      "choices": [
+        {
+          "value": "海溝型地震",
+          "display": "海溝型地震"
+        },
+        {
+          "value": "活断層型の地震",
+          "display": "活断層型の地震"
+        },
+        {
+          "value": "火山性地震",
+          "display": "火山性地震"
+        }
+      ],
+      "answer": "海溝型地震",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学理科教科書・日本で地震が多い理由",
+        "sourceFile": "earth_sci.json"
+      }
+    },
+    {
+      "id": "earth_sci-036",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "地震",
+      "prompt": "海底の急激な上下変動によって海の水全体が動かされ、周囲へ大きな波となって伝わる現象は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "津波は海底の断層運動などで海水全体が動かされて発生する波です。高潮は低気圧による海面の吸い上げと、強風による海岸への海水の吹き寄せによって海面が高まる現象です。",
+      "choices": [
+        {
+          "value": "津波",
+          "display": "津波"
+        },
+        {
+          "value": "高潮",
+          "display": "高潮"
+        },
+        {
+          "value": "土石流",
+          "display": "土石流"
+        }
+      ],
+      "answer": "津波",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学理科教科書・気象庁津波解説",
+        "sourceFile": "earth_sci.json"
+      }
+    },
+    {
+      "id": "earth_sci-037",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "地震",
+      "prompt": "地層を両側から押し縮める力がはたらいたときにできやすい、断層面の上側の岩盤がずり上がる断層は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "押し合う力によって断層面の上側の岩盤がのし上がるのが逆断層です。反対に引っぱり合う力で上側がずり落ちるのが正断層、水平方向にずれるのが横ずれ断層です。",
+      "choices": [
+        {
+          "value": "逆断層",
+          "display": "逆断層"
+        },
+        {
+          "value": "正断層",
+          "display": "正断層"
+        },
+        {
+          "value": "横ずれ断層",
+          "display": "横ずれ断層"
+        }
+      ],
+      "answer": "逆断層",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学理科・高校地学基礎教科書・断層の種類",
+        "sourceFile": "earth_sci.json"
+      }
+    },
+    {
+      "id": "earth_sci-038",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "地震",
+      "prompt": "地層を左右に引っ張る力がはたらいたときにできやすい、断層面の上側の岩盤がずり落ちる断層は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "引っ張り合う力によって断層面の上側の岩盤がずり落ちるのが正断層です。押し合う力で上側がずり上がるのが逆断層、地層が波打って曲がるのがしゅう曲です。",
+      "choices": [
+        {
+          "value": "正断層",
+          "display": "正断層"
+        },
+        {
+          "value": "逆断層",
+          "display": "逆断層"
+        },
+        {
+          "value": "しゅう曲",
+          "display": "しゅう曲"
+        }
+      ],
+      "answer": "正断層",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学理科・高校地学基礎教科書・断層の種類",
+        "sourceFile": "earth_sci.json"
+      }
+    },
+    {
+      "id": "earth_sci-039",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "地震",
+      "prompt": "地質学的な最近（第四紀）に繰り返し活動し、将来も活動して地震を起こすと考えられている断層は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "最近数十万年前から現在にかけて繰り返し動いており、今後も活動して地震を起こす可能性がある断層を活断層といいます。",
+      "choices": [
+        {
+          "value": "活断層",
+          "display": "活断層"
+        },
+        {
+          "value": "不整合面",
+          "display": "不整合面"
+        },
+        {
+          "value": "海嶺",
+          "display": "海嶺"
+        }
+      ],
+      "answer": "活断層",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学理科・気象庁地震用語",
+        "sourceFile": "earth_sci.json"
+      }
+    },
+    {
+      "id": "earth_sci-040",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "地震",
+      "prompt": "P波の伝わる速さが毎秒 7 km のとき、震源から 70 km 離れた地点に P波が到達する時間は何秒？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "時間＝距離÷速さで求められるため、70 km ÷ 7 km/s ＝ 10 秒となります。P波とS波の速さの差から震源までの距離を見積もることができます。",
+      "choices": [
+        {
+          "value": "10 秒",
+          "display": "10 秒"
+        },
+        {
+          "value": "7 秒",
+          "display": "7 秒"
+        },
+        {
+          "value": "490 秒",
+          "display": "490 秒"
+        }
+      ],
+      "answer": "10 秒",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学理科教科書・地震波の速さ",
+        "sourceFile": "earth_sci.json"
+      }
+    },
+    {
+      "id": "earth_sci-041",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "地震",
+      "prompt": "マグニチュード（M）が 1 増えると、地震が放出するエネルギーはおよそ何倍になる？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "マグニチュードが 1 増えると放出される地震エネルギーは約31.6倍（約32倍）、マグニチュードが 2 増えると約1000倍になります。",
+      "choices": [
+        {
+          "value": "約 32 倍",
+          "display": "約 32 倍"
+        },
+        {
+          "value": "約 2 倍",
+          "display": "約 2 倍"
+        },
+        {
+          "value": "約 10 倍",
+          "display": "約 10 倍"
+        }
+      ],
+      "answer": "約 32 倍",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校地学基礎教科書・地震の規模",
+        "sourceFile": "earth_sci.json"
+      }
+    },
+    {
+      "id": "earth_sci-042",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "地震",
+      "prompt": "地球内部でプレート（リソスフェア）のすぐ下にあり、長い時間スケールでは流動しやすいマントル上部の層は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "プレートにあたる硬いリソスフェアの下には、温度が高く一部が溶けやすいため長い時間で見ると流動できるアセノスフェアがあります。メソスフェアはさらに深い下部マントル付近の硬い層を指します。",
+      "choices": [
+        {
+          "value": "アセノスフェア",
+          "display": "アセノスフェア"
+        },
+        {
+          "value": "メソスフェア",
+          "display": "メソスフェア"
+        },
+        {
+          "value": "外核",
+          "display": "外核"
+        }
+      ],
+      "answer": "アセノスフェア",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校地学基礎教科書・地球の内部構造",
+        "sourceFile": "earth_sci.json"
+      }
+    },
+    {
+      "id": "earth_sci-043",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "地震",
+      "prompt": "地震波のうち横波である S波が伝わる性質があるのは、次のうちどれ？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "横波であるS波はずれを元に戻す力がある固体中しか伝われず、液体の外核を通過できません。この性質から地球の内部に液体の層があることが分かりました。",
+      "choices": [
+        {
+          "value": "固体だけ",
+          "display": "固体だけ"
+        },
+        {
+          "value": "固体と液体だけ",
+          "display": "固体と液体だけ"
+        },
+        {
+          "value": "気体だけ",
+          "display": "気体だけ"
+        }
+      ],
+      "answer": "固体だけ",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校地学基礎教科書・地球の内部構造",
+        "sourceFile": "earth_sci.json"
+      }
+    },
+    {
+      "id": "earth_sci-044",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "地震",
+      "prompt": "地球の内部で地震波の伝わる速さが急に増す境界面であり、地殻とマントルの境界にあたる面は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "地殻とマントルの境界がモホロビチッチ不連続面（モホ面）です。マントルと外核の境界はグーテンベルク不連続面、外核と内核の境界はレーマン不連続面と呼ばれます。",
+      "choices": [
+        {
+          "value": "モホロビチッチ不連続面",
+          "display": "モホロビチッチ不連続面"
+        },
+        {
+          "value": "グーテンベルク不連続面",
+          "display": "グーテンベルク不連続面"
+        },
+        {
+          "value": "レーマン不連続面",
+          "display": "レーマン不連続面"
+        }
+      ],
+      "answer": "モホロビチッチ不連続面",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校地学基礎教科書・地球内部の層構造",
+        "sourceFile": "earth_sci.json"
+      }
+    },
+    {
+      "id": "earth_sci-045",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "地震",
+      "prompt": "深さ約 2900 km にあり、固体のマントルと液体の外核の境界となっている面は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "深さ約2900 kmでS波が伝わらなくなりP波の速度が急に落ちる境界面がグーテンベルク不連続面で、マントルと外核を分けています。モホロビチッチ不連続面は地殻とマントルの境界です。",
+      "choices": [
+        {
+          "value": "グーテンベルク不連続面",
+          "display": "グーテンベルク不連続面"
+        },
+        {
+          "value": "モホロビチッチ不連続面",
+          "display": "モホロビチッチ不連続面"
+        },
+        {
+          "value": "不整合面",
+          "display": "不整合面"
+        }
+      ],
+      "answer": "グーテンベルク不連続面",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校地学基礎教科書・地球内部の層構造",
+        "sourceFile": "earth_sci.json"
+      }
+    },
+    {
+      "id": "earth_sci-046",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "地震",
+      "prompt": "震央から角距離およそ 103°〜143° の範囲で、P波が直接届かなくなる地域を何という？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "マントルと外核の境界でP波が大きく屈折するため、震央から角距離約103°〜143°の範囲には直接のP波が届かないシャドーゾーンができます。",
+      "choices": [
+        {
+          "value": "シャドーゾーン（影の帯）",
+          "display": "シャドーゾーン（影の帯）"
+        },
+        {
+          "value": "ホットスポット",
+          "display": "ホットスポット"
+        },
+        {
+          "value": "アイソスタシー",
+          "display": "アイソスタシー"
+        }
+      ],
+      "answer": "シャドーゾーン（影の帯）",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校地学基礎教科書・地震波と地球内部",
+        "sourceFile": "earth_sci.json"
+      }
+    },
+    {
+      "id": "earth_sci-047",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "地震",
+      "prompt": "地震波が各観測点に到達するまでの時間（走時）と、震源・震央からの距離の関係を表したグラフは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "横軸に震央距離（または震源距離）、縦軸に地震波の到着時刻（走時）をとって描いたグラフを走時曲線といいます。この折れ曲がりなどから地下の速度構造がわかります。",
+      "choices": [
+        {
+          "value": "走時曲線",
+          "display": "走時曲線"
+        },
+        {
+          "value": "地震波形",
+          "display": "地震波形"
+        },
+        {
+          "value": "震度分布図",
+          "display": "震度分布図"
+        }
+      ],
+      "answer": "走時曲線",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校地学基礎教科書・走時曲線",
+        "sourceFile": "earth_sci.json"
+      }
+    },
+    {
+      "id": "earth_sci-048",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "地震",
+      "prompt": "軽くて厚い大陸地殻などがマントルの上に浮かぶようにして、重力のつり合いを保っている状態を何という？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "氷山が水に浮いてつり合うように、密度の小さい地殻がマントルの上で浮力を受けて重力のつり合いを保っている状態をアイソスタシー（地殻均衡）といいます。",
+      "choices": [
+        {
+          "value": "アイソスタシー",
+          "display": "アイソスタシー"
+        },
+        {
+          "value": "プレートテクトニクス",
+          "display": "プレートテクトニクス"
+        },
+        {
+          "value": "等粒状組織",
+          "display": "等粒状組織"
+        }
+      ],
+      "answer": "アイソスタシー",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校地学基礎教科書・地殻とマントル",
+        "sourceFile": "earth_sci.json"
+      }
+    },
+    {
+      "id": "earth_sci-049",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "火山と岩石",
+      "prompt": "マグマが地表や地表付近で急に冷えて固まってできた火成岩を何という？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "マグマが冷えてできた岩石を火成岩といい、地表付近で急に冷えてできたものを火山岩、地下深くでゆっくり冷えてできたものを深成岩と呼びます。堆積岩は砂や泥などが固まった岩石です。",
+      "choices": [
+        {
+          "value": "火山岩",
+          "display": "火山岩"
+        },
+        {
+          "value": "深成岩",
+          "display": "深成岩"
+        },
+        {
+          "value": "堆積岩",
+          "display": "堆積岩"
+        }
+      ],
+      "answer": "火山岩",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学理科教科書・火成岩の分類",
+        "sourceFile": "earth_sci.json"
+      }
+    },
+    {
+      "id": "earth_sci-050",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "火山と岩石",
+      "prompt": "マグマが地下の深いところでゆっくり冷えて固まってできた火成岩を何という？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "深成岩はマグマが地下深くでゆっくり冷えたため、鉱物の結晶が大きく成長した岩石です。火山岩は地表付近で急に冷えてできた岩石、変成岩は熱や圧力で性質が変わった岩石です。",
+      "choices": [
+        {
+          "value": "深成岩",
+          "display": "深成岩"
+        },
+        {
+          "value": "火山岩",
+          "display": "火山岩"
+        },
+        {
+          "value": "変成岩",
+          "display": "変成岩"
+        }
+      ],
+      "answer": "深成岩",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学理科教科書・火成岩の分類",
+        "sourceFile": "earth_sci.json"
+      }
+    },
+    {
+      "id": "earth_sci-051",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "火山と岩石",
+      "prompt": "火山岩に見られる、大きな結晶（斑晶）のまわりを小さな粒やガラス質の部分（石基）がうめているつくりは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "火山岩は地下で育った大きな結晶（斑晶）と、地表付近で急に冷えてできた石基からなる斑状組織を示します。深成岩はほぼ同じ大きさの結晶がぎっしり並ぶ等粒状組織を示します。",
+      "choices": [
+        {
+          "value": "斑状組織",
+          "display": "斑状組織"
+        },
+        {
+          "value": "等粒状組織",
+          "display": "等粒状組織"
+        },
+        {
+          "value": "層理",
+          "display": "層理"
+        }
+      ],
+      "answer": "斑状組織",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学理科教科書・火山岩のつくり",
+        "sourceFile": "earth_sci.json"
+      }
+    },
+    {
+      "id": "earth_sci-052",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "火山と岩石",
+      "prompt": "深成岩に見られる、ほぼ同じくらいの大きさの鉱物の結晶がすき間なく集まったつくりは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "深成岩は地下でゆっくり冷えて結晶が大きく育つため、同じくらいの大きさの粒がそろった等粒状組織になります。斑状組織は火山岩に見られるつくりです。",
+      "choices": [
+        {
+          "value": "等粒状組織",
+          "display": "等粒状組織"
+        },
+        {
+          "value": "斑状組織",
+          "display": "斑状組織"
+        },
+        {
+          "value": "柱状節理",
+          "display": "柱状節理"
+        }
+      ],
+      "answer": "等粒状組織",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学理科教科書・深成岩のつくり",
+        "sourceFile": "earth_sci.json"
+      }
+    },
+    {
+      "id": "earth_sci-053",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "火山と岩石",
+      "prompt": "火山の噴火によって火口から地表に流れ出た高温の液状の岩石、およびそれが冷え固まったものを何という？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "地下にある高温で溶けた岩石がマグマであり、噴火によってガスなどが抜けて地表へ流れ出たものが溶岩です。火山灰や軽石は固体や穴の多い粒として噴出する火山砕屑物です。",
+      "choices": [
+        {
+          "value": "溶岩",
+          "display": "溶岩"
+        },
+        {
+          "value": "火山灰",
+          "display": "火山灰"
+        },
+        {
+          "value": "軽石",
+          "display": "軽石"
+        }
+      ],
+      "answer": "溶岩",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学理科教科書・火山と噴出物",
+        "sourceFile": "earth_sci.json"
+      }
+    },
+    {
+      "id": "earth_sci-054",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "火山と岩石",
+      "prompt": "マグマの粘り気が強い場合、噴火によってどのような形の火山ができやすい？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "粘り気の強いマグマは流れにくいため、火口付近に高く盛り上がって溶岩ドームのような形をつくりやすくなります。粘り気が弱いと傾斜のゆるやかな形になりやすいです。",
+      "choices": [
+        {
+          "value": "ドーム状の盛り上がった形（溶岩ドームなど）",
+          "display": "ドーム状の盛り上がった形（溶岩ドームなど）"
+        },
+        {
+          "value": "なだらかに広がった楯状の形",
+          "display": "なだらかに広がった楯状の形"
+        },
+        {
+          "value": "平らな海底台地",
+          "display": "平らな海底台地"
+        }
+      ],
+      "answer": "ドーム状の盛り上がった形（溶岩ドームなど）",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学理科教科書・火山の形とマグマ",
+        "sourceFile": "earth_sci.json"
+      }
+    },
+    {
+      "id": "earth_sci-055",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "火山と岩石",
+      "prompt": "マグマの粘り気が弱く流れやすいとき、できやすい火山の形はどれ？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "粘り気の弱いマグマは遠くまで広く流れ広がるため、ハワイのキラウエア火山のような傾斜のゆるやかな形（楯状火山）になりやすいです。",
+      "choices": [
+        {
+          "value": "傾斜のゆるやかな形",
+          "display": "傾斜のゆるやかな形"
+        },
+        {
+          "value": "急で盛り上がったドーム状",
+          "display": "急で盛り上がったドーム状"
+        },
+        {
+          "value": "垂直の柱状",
+          "display": "垂直の柱状"
+        }
+      ],
+      "answer": "傾斜のゆるやかな形",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学理科教科書・火山の形とマグマ",
+        "sourceFile": "earth_sci.json"
+      }
+    },
+    {
+      "id": "earth_sci-056",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "火山と岩石",
+      "prompt": "火成岩をつくる鉱物のうち、セキエイやチョウセキのように白っぽく無色に近い鉱物のグループは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "セキエイやチョウセキなどは無色鉱物と呼ばれ、これらを多く含む岩石ほど白っぽくなります。クロウンモやカクセンセキなどは有色鉱物と呼ばれます。",
+      "choices": [
+        {
+          "value": "無色鉱物",
+          "display": "無色鉱物"
+        },
+        {
+          "value": "有色鉱物",
+          "display": "有色鉱物"
+        },
+        {
+          "value": "火山弾",
+          "display": "火山弾"
+        }
+      ],
+      "answer": "無色鉱物",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学理科教科書・造岩鉱物",
+        "sourceFile": "earth_sci.json"
+      }
+    },
+    {
+      "id": "earth_sci-057",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "火山と岩石",
+      "prompt": "マグマの粘り気が強いときなどにできやすい、白っぽい色をした代表的な火山岩は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "白っぽい火成岩のうち、火山岩は流紋岩、深成岩は花こう岩です。玄武岩は黒っぽい色をした火山岩です。",
+      "choices": [
+        {
+          "value": "流紋岩",
+          "display": "流紋岩"
+        },
+        {
+          "value": "花こう岩",
+          "display": "花こう岩"
+        },
+        {
+          "value": "玄武岩",
+          "display": "玄武岩"
+        }
+      ],
+      "answer": "流紋岩",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学理科教科書・火成岩の種類",
+        "sourceFile": "earth_sci.json"
+      }
+    },
+    {
+      "id": "earth_sci-058",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "火山と岩石",
+      "prompt": "セキエイやチョウセキを多く含み、全体に白っぽい色をした代表的な深成岩は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "花こう岩は白っぽい深成岩で、無色鉱物のセキエイ・チョウセキと少量のクロウンモなどを含みます。流紋岩は火山岩、はんれい岩は黒っぽい深成岩です。",
+      "choices": [
+        {
+          "value": "花こう岩",
+          "display": "花こう岩"
+        },
+        {
+          "value": "流紋岩",
+          "display": "流紋岩"
+        },
+        {
+          "value": "はんれい岩",
+          "display": "はんれい岩"
+        }
+      ],
+      "answer": "花こう岩",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学理科教科書・火成岩の種類",
+        "sourceFile": "earth_sci.json"
+      }
+    },
+    {
+      "id": "earth_sci-059",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "火山と岩石",
+      "prompt": "有色鉱物を多く含み、全体に黒っぽい色をした代表的な火山岩は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "黒っぽい火成岩のうち、火山岩が玄武岩、深成岩がはんれい岩です。玄武岩は粘り気の弱いマグマが急に冷えてできやすい岩石です。",
+      "choices": [
+        {
+          "value": "玄武岩",
+          "display": "玄武岩"
+        },
+        {
+          "value": "はんれい岩",
+          "display": "はんれい岩"
+        },
+        {
+          "value": "花こう岩",
+          "display": "花こう岩"
+        }
+      ],
+      "answer": "玄武岩",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学理科教科書・火成岩の種類",
+        "sourceFile": "earth_sci.json"
+      }
+    },
+    {
+      "id": "earth_sci-060",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "火山と岩石",
+      "prompt": "日本の火山に多く見られる、白っぽい流紋岩と黒っぽい玄武岩の中間的な性質をもつ火山岩は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "中間の性質をもつ火成岩のうち、火山岩が安山岩、深成岩がせん緑岩です。日本の円錐形の火山（成層火山）の多くに安山岩が見られます。",
+      "choices": [
+        {
+          "value": "安山岩",
+          "display": "安山岩"
+        },
+        {
+          "value": "せん緑岩",
+          "display": "せん緑岩"
+        },
+        {
+          "value": "花こう岩",
+          "display": "花こう岩"
+        }
+      ],
+      "answer": "安山岩",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学理科教科書・火成岩の種類",
+        "sourceFile": "earth_sci.json"
+      }
+    },
+    {
+      "id": "earth_sci-061",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "火山と岩石",
+      "prompt": "火山噴出物のうち、直径が 2 mm 未満の細かい粒状のものは何と呼ばれる？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "火山から噴出する固体の粒のうち、直径 2 mm 未満のものは火山灰、2 mm 以上 64 mm 未満のものは火山れきと呼ばれます。火山弾は溶岩のかたまりが空中で冷えながら形づくられたものです。",
+      "choices": [
+        {
+          "value": "火山灰",
+          "display": "火山灰"
+        },
+        {
+          "value": "火山れき",
+          "display": "火山れき"
+        },
+        {
+          "value": "火山弾",
+          "display": "火山弾"
+        }
+      ],
+      "answer": "火山灰",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学理科・高校地学基礎教科書・火山砕屑物",
+        "sourceFile": "earth_sci.json"
+      }
+    },
+    {
+      "id": "earth_sci-062",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "火山と岩石",
+      "prompt": "高温の火山ガスと火山灰・岩石などが混ざり、山の斜面を一気に高速で流れ下る現象は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "火砕流は火山灰や軽石、高温の火山ガスが一体となって山の斜面を高速で流れ下る現象です。溶岩流は溶けた溶岩が流れる現象、土石流は水と土砂が混ざって流れる現象です。",
+      "choices": [
+        {
+          "value": "火砕流",
+          "display": "火砕流"
+        },
+        {
+          "value": "溶岩流",
+          "display": "溶岩流"
+        },
+        {
+          "value": "土石流",
+          "display": "土石流"
+        }
+      ],
+      "answer": "火砕流",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学理科・気象庁火山用語",
+        "sourceFile": "earth_sci.json"
+      }
+    },
+    {
+      "id": "earth_sci-063",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "火山と岩石",
+      "prompt": "川や海などに運ばれた粒のうち、直径 2 mm より大きい「れき」が固まってできた堆積岩は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "砕屑物からなる堆積岩は粒の大きさによって分類され、直径 2 mm より大きい粒が固まるとれき岩、1/16 mm 以上 2 mm 以下の粒が固まると砂岩、1/16 mm より小さい粒が固まると泥岩と呼ばれます。",
+      "choices": [
+        {
+          "value": "れき岩",
+          "display": "れき岩"
+        },
+        {
+          "value": "砂岩",
+          "display": "砂岩"
+        },
+        {
+          "value": "泥岩",
+          "display": "泥岩"
+        }
+      ],
+      "answer": "れき岩",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学理科教科書・堆積岩の種類",
+        "sourceFile": "earth_sci.json"
+      }
+    },
+    {
+      "id": "earth_sci-064",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "火山と岩石",
+      "prompt": "サンゴや貝などの殻が海底に積もって固まり、うすい塩酸をかけると二酸化炭素を発生して溶ける堆積岩は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "石灰岩は炭酸カルシウム（CaCO₃）を多く含み、うすい塩酸と反応して二酸化炭素の泡を出します。チャートは二酸化ケイ素（SiO₂）が主で硬く塩酸に溶けず、凝灰岩は火山灰が固まった堆積岩です。",
+      "choices": [
+        {
+          "value": "石灰岩",
+          "display": "石灰岩"
+        },
+        {
+          "value": "チャート",
+          "display": "チャート"
+        },
+        {
+          "value": "凝灰岩",
+          "display": "凝灰岩"
+        }
+      ],
+      "answer": "石灰岩",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学理科教科書・堆積岩の区別",
+        "sourceFile": "earth_sci.json"
+      }
+    },
+    {
+      "id": "earth_sci-065",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "火山と岩石",
+      "prompt": "SiO₂ が約 66％以上で、粘り気が最も強いマグマは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "二酸化ケイ素（SiO₂）の割合が高いほどマグマの粘り気は強くなります。流紋岩質マグマはSiO₂が約66％以上と多く、玄武岩質マグマは約52％以下と少なめです。",
+      "choices": [
+        {
+          "value": "流紋岩質マグマ",
+          "display": "流紋岩質マグマ"
+        },
+        {
+          "value": "玄武岩質マグマ",
+          "display": "玄武岩質マグマ"
+        },
+        {
+          "value": "安山岩質マグマ",
+          "display": "安山岩質マグマ"
+        }
+      ],
+      "answer": "流紋岩質マグマ",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校地学基礎教科書・マグマの性質と分類",
+        "sourceFile": "earth_sci.json"
+      }
+    },
+    {
+      "id": "earth_sci-066",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "火山と岩石",
+      "prompt": "地球の上部マントルを主に構成している、かんらん石や輝石を多く含む超苦鉄質（超塩基性）の岩石は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "地球の上部マントルは主にかんらん岩からできていると考えられています。一方、大陸地殻の上部には花こう岩質に近い岩石、海洋地殻には玄武岩やはんれい岩が多く分布します。",
+      "choices": [
+        {
+          "value": "かんらん岩",
+          "display": "かんらん岩"
+        },
+        {
+          "value": "花こう岩",
+          "display": "花こう岩"
+        },
+        {
+          "value": "安山岩",
+          "display": "安山岩"
+        }
+      ],
+      "answer": "かんらん岩",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校地学基礎教科書・地殻とマントルの岩石",
+        "sourceFile": "earth_sci.json"
+      }
+    },
+    {
+      "id": "earth_sci-067",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "火山と岩石",
+      "prompt": "火山から噴き出す「火山ガス」の中で、体積の割合が最も大きい成分はどれ？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "一般に、火山ガスの主成分は水蒸気（H₂O）で、体積の 90％以上を占めます。火山ガスには二酸化炭素や二酸化硫黄、硫化水素なども含まれます。",
+      "choices": [
+        {
+          "value": "水蒸気（H₂O）",
+          "display": "水蒸気（H₂O）"
+        },
+        {
+          "value": "二酸化炭素（CO₂）",
+          "display": "二酸化炭素（CO₂）"
+        },
+        {
+          "value": "二酸化硫黄（SO₂）",
+          "display": "二酸化硫黄（SO₂）"
+        }
+      ],
+      "answer": "水蒸気（H₂O）",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校地学基礎教科書・火山ガス",
+        "sourceFile": "earth_sci.json"
+      }
+    },
+    {
+      "id": "earth_sci-068",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "火山と岩石",
+      "prompt": "巨大な噴火などでマグマが大量に噴出したあと、山頂部などが陥没してできた大きな鍋状のくぼ地は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "大きな噴火によって地下のマグマが急に失われて陥没することなどでできる大きな凹地をカルデラといいます。溶岩ドームは粘り気の強い溶岩が盛り上がってできた山体です。",
+      "choices": [
+        {
+          "value": "カルデラ",
+          "display": "カルデラ"
+        },
+        {
+          "value": "溶岩ドーム",
+          "display": "溶岩ドーム"
+        },
+        {
+          "value": "海溝",
+          "display": "海溝"
+        }
+      ],
+      "answer": "カルデラ",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校地学基礎教科書・カルデラの形成",
+        "sourceFile": "earth_sci.json"
+      }
+    },
+    {
+      "id": "earth_sci-069",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "火山と岩石",
+      "prompt": "プレートの境界ではない場所（ハワイ諸島の下など）で、マントル深部からの上昇流により火山活動が続く場所は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "プレートが移動してもマントル内のホットスポットの位置はあまり変わらないため、ハワイ諸島のように年代の異なる火山島が列をなして並びます。中央海嶺や海溝はプレートの境界にあたる地形です。",
+      "choices": [
+        {
+          "value": "ホットスポット",
+          "display": "ホットスポット"
+        },
+        {
+          "value": "中央海嶺",
+          "display": "中央海嶺"
+        },
+        {
+          "value": "海溝",
+          "display": "海溝"
+        }
+      ],
+      "answer": "ホットスポット",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校地学基礎教科書・プレートの運動と火山",
+        "sourceFile": "earth_sci.json"
+      }
+    },
+    {
+      "id": "earth_sci-070",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "火山と岩石",
+      "prompt": "地下でマグマの熱の影響を受け、周辺の岩石が再結晶して別の岩石に変化するはたらきは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "マグマに接した部分が熱で変化するのが接触変成作用で、造山運動などの強い圧力と熱が広い範囲にはたらくのが広域変成作用です。風化は地表で岩石がもろく崩れるはたらきです。",
+      "choices": [
+        {
+          "value": "接触変成作用",
+          "display": "接触変成作用"
+        },
+        {
+          "value": "広域変成作用",
+          "display": "広域変成作用"
+        },
+        {
+          "value": "風化",
+          "display": "風化"
+        }
+      ],
+      "answer": "接触変成作用",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校地学基礎教科書・変成作用と変成岩",
+        "sourceFile": "earth_sci.json"
+      }
+    },
+    {
+      "id": "earth_sci-071",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "火山と岩石",
+      "prompt": "石灰岩がマグマの熱などによる接触変成作用を受けて再結晶した変成岩は？（別名：大理石）",
+      "meaning": null,
+      "hint": null,
+      "explanation": "石灰岩が接触変成作用を受けると結晶質石灰岩（大理石）になり、泥岩や砂岩が接触変成作用を受けるとホルンフェルスになります。結晶片岩は広域変成作用でつくられる岩石です。",
+      "choices": [
+        {
+          "value": "結晶質石灰岩",
+          "display": "結晶質石灰岩"
+        },
+        {
+          "value": "結晶片岩",
+          "display": "結晶片岩"
+        },
+        {
+          "value": "チャート",
+          "display": "チャート"
+        }
+      ],
+      "answer": "結晶質石灰岩",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校地学基礎教科書・変成岩の種類",
+        "sourceFile": "earth_sci.json"
+      }
+    },
+    {
+      "id": "earth_sci-072",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "火山と岩石",
+      "prompt": "溶岩が冷えて固まるときに体積が縮むことでできる、五角形や六角形の柱状の割れ目を何という？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "溶岩が冷えて固まるときに収縮が起き、冷却面に垂直な方向に割れ目が入って柱状節理ができます。玄武岩や安山岩の溶岩流などでよく見られます。",
+      "choices": [
+        {
+          "value": "柱状節理",
+          "display": "柱状節理"
+        },
+        {
+          "value": "しゅう曲",
+          "display": "しゅう曲"
+        },
+        {
+          "value": "逆断層",
+          "display": "逆断層"
+        }
+      ],
+      "answer": "柱状節理",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校地学基礎教科書・火成岩の産状",
+        "sourceFile": "earth_sci.json"
+      }
+    },
+    {
+      "id": "earth_sci-073",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "天体",
+      "prompt": "北極の上空から見て、地球はどちらの向きに自転している？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "地球は北極側から見て反時計回り（西から東の向き）に自転しています。そのため地球上から見ると、太陽や星は反対に東から西へ動いて見えます。",
+      "choices": [
+        {
+          "value": "反時計回り（西から東）",
+          "display": "反時計回り（西から東）"
+        },
+        {
+          "value": "時計回り（東から西）",
+          "display": "時計回り（東から西）"
+        },
+        {
+          "value": "北から南",
+          "display": "北から南"
+        }
+      ],
+      "answer": "反時計回り（西から東）",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学理科教科書・地球の自転と天体の動き",
+        "sourceFile": "earth_sci.json"
+      }
+    },
+    {
+      "id": "earth_sci-074",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "天体",
+      "prompt": "地球の自転による日周運動で、太陽や星が天の極を中心として 1 時間あたりに回転する見かけの角度はおよそ何°？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "地球は 24 時間で約 360° 自転するため、日周運動では天の極を中心として 360° ÷ 24 時間 ＝ 1 時間あたり約 15° 回転して見えます。",
+      "choices": [
+        {
+          "value": "約 15°",
+          "display": "約 15°"
+        },
+        {
+          "value": "約 1°",
+          "display": "約 1°"
+        },
+        {
+          "value": "約 30°",
+          "display": "約 30°"
+        }
+      ],
+      "answer": "約 15°",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学理科教科書・日周運動の計算",
+        "sourceFile": "earth_sci.json"
+      }
+    },
+    {
+      "id": "earth_sci-075",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "天体",
+      "prompt": "北の空で、ほかの星々がそのまわりを回転しているように見える、位置がほとんど変わらない星は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "北極星は地球の自転軸（地軸）の北側の延長線上近くに位置するため、地球が自転しても位置がほとんど動かないように見えます。シリウスやベガは時間の経過につれて位置が変わります。",
+      "choices": [
+        {
+          "value": "北極星",
+          "display": "北極星"
+        },
+        {
+          "value": "シリウス",
+          "display": "シリウス"
+        },
+        {
+          "value": "ベガ",
+          "display": "ベガ"
+        }
+      ],
+      "answer": "北極星",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学理科教科書・北の空の星の動き",
+        "sourceFile": "earth_sci.json"
+      }
+    },
+    {
+      "id": "earth_sci-076",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "天体",
+      "prompt": "月が新月から満月を経て次の新月に戻るまで（満ち欠けの1周期）は、およそ何日？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "月の満ち欠けの周期（朔望月）は約29.5日です。月が地球のまわりを公転する間に地球も太陽のまわりを公転しているため、月の公転周期（約27.3日）より少し長くなります。",
+      "choices": [
+        {
+          "value": "約 29.5 日",
+          "display": "約 29.5 日"
+        },
+        {
+          "value": "約 7 日",
+          "display": "約 7 日"
+        },
+        {
+          "value": "約 365 日",
+          "display": "約 365 日"
+        }
+      ],
+      "answer": "約 29.5 日",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学理科教科書・月の満ち欠け",
+        "sourceFile": "earth_sci.json"
+      }
+    },
+    {
+      "id": "earth_sci-077",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "天体",
+      "prompt": "夕方ごろに南の空に見え、右半分（西側）が明るく光っている半月を何という？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "新月から満月に向かう途中で見られ、夕方ごろ南中して右半分が光って見える半月を上弦の月といいます。満月から新月に向かう途中で左半分が光る半月は下弦の月です。",
+      "choices": [
+        {
+          "value": "上弦の月",
+          "display": "上弦の月"
+        },
+        {
+          "value": "下弦の月",
+          "display": "下弦の月"
+        },
+        {
+          "value": "新月",
+          "display": "新月"
+        }
+      ],
+      "answer": "上弦の月",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学理科教科書・月の形と見え方",
+        "sourceFile": "earth_sci.json"
+      }
+    },
+    {
+      "id": "earth_sci-078",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "天体",
+      "prompt": "地球の公転により、同じ時刻に見える星の位置は 1 か月あたりおよそ何°動いて見える？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "地球は 1 年（12 か月）で太陽のまわりを約 360° 公転するため、同じ時刻に見える星座の位置は 360° ÷ 12 か月 ＝ 1 か月あたり約 30° ずつ西へ動いて見えます。",
+      "choices": [
+        {
+          "value": "約 30°",
+          "display": "約 30°"
+        },
+        {
+          "value": "約 15°",
+          "display": "約 15°"
+        },
+        {
+          "value": "約 90°",
+          "display": "約 90°"
+        }
+      ],
+      "answer": "約 30°",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学理科教科書・年周運動と季節の星座",
+        "sourceFile": "earth_sci.json"
+      }
+    },
+    {
+      "id": "earth_sci-079",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "天体",
+      "prompt": "太陽や星が 1 日の中で真南の空にきて最も高い位置に達することを何という？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "天体が観測地点の真南（子午線上）を通過することを南中といい、そのときの地平線からの角度を南中高度といいます。",
+      "choices": [
+        {
+          "value": "南中",
+          "display": "南中"
+        },
+        {
+          "value": "公転",
+          "display": "公転"
+        },
+        {
+          "value": "日食",
+          "display": "日食"
+        }
+      ],
+      "answer": "南中",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学理科教科書・太陽の動き",
+        "sourceFile": "earth_sci.json"
+      }
+    },
+    {
+      "id": "earth_sci-080",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "天体",
+      "prompt": "月が日ごとに満ち欠けして見える理由は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "月は自ら光を出さず太陽の光を反射して輝いており、地球のまわりを公転することで太陽・月・地球の位置関係が変わるため、地球から見える光る部分の形が変わります。",
+      "choices": [
+        {
+          "value": "太陽の光を反射し公転しているから",
+          "display": "太陽の光を反射し公転しているから"
+        },
+        {
+          "value": "地球の影に毎晩入るから",
+          "display": "地球の影に毎晩入るから"
+        },
+        {
+          "value": "月自身が光る面積を変えるから",
+          "display": "月自身が光る面積を変えるから"
+        }
+      ],
+      "answer": "太陽の光を反射し公転しているから",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "小学・中学理科教科書・月の満ち欠けの仕組み",
+        "sourceFile": "earth_sci.json"
+      }
+    },
+    {
+      "id": "earth_sci-081",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "天体",
+      "prompt": "北半球（日本）で、1年のうち太陽の南中高度が最も高くなり昼の長さが最も長くなるのはいつ？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "地球の地軸が公転面の垂線に対して約23.4°傾いて公転しているため、北半球が太陽側に最も傾く夏至のころに南中高度が最大になり昼が最も長くなります。冬至では反対に昼が最も短くなります。",
+      "choices": [
+        {
+          "value": "夏至",
+          "display": "夏至"
+        },
+        {
+          "value": "冬至",
+          "display": "冬至"
+        },
+        {
+          "value": "春分",
+          "display": "春分"
+        }
+      ],
+      "answer": "夏至",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学理科教科書・季節の変化と太陽",
+        "sourceFile": "earth_sci.json"
+      }
+    },
+    {
+      "id": "earth_sci-082",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "天体",
+      "prompt": "太陽・地球・月が一直線に並び、地球の影に月が入ることで月が欠けて見える現象は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "地球の影に月が入る現象を月食といい、太陽・地球・月の順に並ぶ満月のときに起こります。日食は太陽と地球の間に月が入って太陽が隠される現象です。",
+      "choices": [
+        {
+          "value": "月食",
+          "display": "月食"
+        },
+        {
+          "value": "日食",
+          "display": "日食"
+        },
+        {
+          "value": "新月",
+          "display": "新月"
+        }
+      ],
+      "answer": "月食",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学理科教科書・日食と月食",
+        "sourceFile": "earth_sci.json"
+      }
+    },
+    {
+      "id": "earth_sci-083",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "天体",
+      "prompt": "地球から見て、金星が「真夜中」の空に見えない理由は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "金星は地球より太陽に近い軌道を公転する内惑星です。太陽から大きく離れた方向には見えないため夕方や明け方に見つけやすく、真夜中には見えません。",
+      "choices": [
+        {
+          "value": "金星が地球より内側の軌道を公転しているため",
+          "display": "金星が地球より内側の軌道を公転しているため"
+        },
+        {
+          "value": "金星が自転していないため",
+          "display": "金星が自転していないため"
+        },
+        {
+          "value": "金星が木星より遠くにあるため",
+          "display": "金星が木星より遠くにあるため"
+        }
+      ],
+      "answer": "金星が地球より内側の軌道を公転しているため",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学理科教科書・金星の見え方",
+        "sourceFile": "earth_sci.json"
+      }
+    },
+    {
+      "id": "earth_sci-084",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "天体",
+      "prompt": "金星が地球に近づいているとき、地球から見た金星の見かけの大きさと形はどうなる？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "地球に近づく内合の前後では、地球との距離が短いため見かけの大きさは大きくなりますが、太陽に照らされた面の多くが地球と反対側を向くため三日月形に細く欠けて見えます。",
+      "choices": [
+        {
+          "value": "大きく・細く欠けて見える",
+          "display": "大きく・細く欠けて見える"
+        },
+        {
+          "value": "大きく・丸く見える",
+          "display": "大きく・丸く見える"
+        },
+        {
+          "value": "小さく・細く欠けて見える",
+          "display": "小さく・細く欠けて見える"
+        }
+      ],
+      "answer": "大きく・細く欠けて見える",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学理科教科書・金星の満ち欠け",
+        "sourceFile": "earth_sci.json"
+      }
+    },
+    {
+      "id": "earth_sci-085",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "天体",
+      "prompt": "太陽系の惑星のうち、水星・金星・地球・火星のように主に岩石や金属でできていて密度が大きいグループは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "太陽に近い4つの惑星（水星・金星・地球・火星）は岩石や金属からなり小形で密度が大きい地球型惑星です。木星や土星は主にガスからなり大きく密度が小さい木星型惑星に分類されます。",
+      "choices": [
+        {
+          "value": "地球型惑星",
+          "display": "地球型惑星"
+        },
+        {
+          "value": "木星型惑星",
+          "display": "木星型惑星"
+        },
+        {
+          "value": "小惑星",
+          "display": "小惑星"
+        }
+      ],
+      "answer": "地球型惑星",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学理科・高校地学基礎教科書・太陽系の惑星",
+        "sourceFile": "earth_sci.json"
+      }
+    },
+    {
+      "id": "earth_sci-086",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "天体",
+      "prompt": "皆既日食のときに太陽のまわりを取り囲むように見える、非常に高温で希薄な大気の層は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "太陽の最も外側に広がる超高温の希薄な大気層をコロナといいます。普段目にしている太陽の表面は光球、表面から立ちのぼる炎のようなガスの現象はプロミネンス（紅炎）です。",
+      "choices": [
+        {
+          "value": "コロナ",
+          "display": "コロナ"
+        },
+        {
+          "value": "プロミネンス",
+          "display": "プロミネンス"
+        },
+        {
+          "value": "光球",
+          "display": "光球"
+        }
+      ],
+      "answer": "コロナ",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学理科教科書・太陽のすがた",
+        "sourceFile": "earth_sci.json"
+      }
+    },
+    {
+      "id": "earth_sci-087",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "天体",
+      "prompt": "太陽の表面の黒点が日ごとに少しずつ移動して見えることからわかる、太陽の性質は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "黒点の位置が日ごとに東から西（地球から見て左から右）へ動いて見えることは、太陽自身が自転していることを示す証拠の一つです。",
+      "choices": [
+        {
+          "value": "太陽が自転していること",
+          "display": "太陽が自転していること"
+        },
+        {
+          "value": "太陽が公転していること",
+          "display": "太陽が公転していること"
+        },
+        {
+          "value": "黒点が雲のように風で飛んでいること",
+          "display": "黒点が雲のように風で飛んでいること"
+        }
+      ],
+      "answer": "太陽が自転していること",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学理科教科書・太陽の観察",
+        "sourceFile": "earth_sci.json"
+      }
+    },
+    {
+      "id": "earth_sci-088",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "天体",
+      "prompt": "夜空に淡い光の帯として見える「天の川」は、私たちが内部から見ている何の星々の集まり？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "太陽系を含む無数の恒星が集まった円盤状の集団が銀河系（天の川銀河）です。地球はその内部にあるため、円盤の方向に星が重なって帯状の天の川に見えます。",
+      "choices": [
+        {
+          "value": "銀河系（天の川銀河）",
+          "display": "銀河系（天の川銀河）"
+        },
+        {
+          "value": "アンドロメダ銀河",
+          "display": "アンドロメダ銀河"
+        },
+        {
+          "value": "太陽系",
+          "display": "太陽系"
+        }
+      ],
+      "answer": "銀河系（天の川銀河）",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学理科・高校地学基礎教科書・宇宙の広がり",
+        "sourceFile": "earth_sci.json"
+      }
+    },
+    {
+      "id": "earth_sci-089",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "天体",
+      "prompt": "太陽の中心部で、水素からヘリウムがつくられる際に莫大なエネルギーを生み出している反応は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "太陽の中心部では約1500万 K の超高温・超高圧のもとで、4個の水素原子核が1個のヘリウム原子核になる核融合反応が起きてエネルギーを生み出しています。",
+      "choices": [
+        {
+          "value": "核融合反応",
+          "display": "核融合反応"
+        },
+        {
+          "value": "核分裂反応",
+          "display": "核分裂反応"
+        },
+        {
+          "value": "化学燃焼",
+          "display": "化学燃焼"
+        }
+      ],
+      "answer": "核融合反応",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校地学基礎教科書・太陽のエネルギー源",
+        "sourceFile": "earth_sci.json"
+      }
+    },
+    {
+      "id": "earth_sci-090",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "天体",
+      "prompt": "太陽と地球の平均距離（約 1 億 5000 万 km）を基準の「1」として表す距離の単位は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "地球と太陽の平均距離を 1 天文単位（au）といい、主に太陽系内の距離を表すのに使います。光年は光が1年間に進む距離で、より遠い星や銀河の距離に使われます。",
+      "choices": [
+        {
+          "value": "天文単位（au）",
+          "display": "天文単位（au）"
+        },
+        {
+          "value": "光年",
+          "display": "光年"
+        },
+        {
+          "value": "パーセク",
+          "display": "パーセク"
+        }
+      ],
+      "answer": "天文単位（au）",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校地学基礎教科書・宇宙の距離の単位",
+        "sourceFile": "earth_sci.json"
+      }
+    },
+    {
+      "id": "earth_sci-091",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "天体",
+      "prompt": "恒星の表面温度が太陽よりずっと高い（約 10000 K 以上など）とき、その星は何色っぽく輝く？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "恒星の色は表面温度によって決まり、高温の星ほど青白く、太陽（約6000 K）くらいでは黄色から白、低温の星（約3000 Kなど）は赤っぽく見えます。",
+      "choices": [
+        {
+          "value": "青白い色",
+          "display": "青白い色"
+        },
+        {
+          "value": "赤い色",
+          "display": "赤い色"
+        },
+        {
+          "value": "黄色",
+          "display": "黄色"
+        }
+      ],
+      "answer": "青白い色",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校地学基礎教科書・恒星の色と表面温度",
+        "sourceFile": "earth_sci.json"
+      }
+    },
+    {
+      "id": "earth_sci-092",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "天体",
+      "prompt": "横軸に星の表面温度、縦軸に絶対等級をとった図は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "横軸に表面温度（左が高温・右が低温）、縦軸に絶対等級をとった図をHR図といいます。多くの星が帯状に並ぶ主系列星や、赤色巨星・白色矮星などの特徴を読み取れます。",
+      "choices": [
+        {
+          "value": "HR図",
+          "display": "HR図"
+        },
+        {
+          "value": "星図",
+          "display": "星図"
+        },
+        {
+          "value": "日周運動の軌跡",
+          "display": "日周運動の軌跡"
+        }
+      ],
+      "answer": "HR図",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校地学基礎教科書・恒星の分類と進化",
+        "sourceFile": "earth_sci.json"
+      }
+    },
+    {
+      "id": "earth_sci-093",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "天体",
+      "prompt": "地球が太陽のまわりを公転することで、比較的近い恒星の見かけの位置が季節によってわずかに変わって見える現象は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "地球の公転によって、恒星を観測する位置が半年で反対側へ移るため、近い恒星は遠方の恒星に対して位置がずれて見えます。この見かけの位置のずれを年周視差といい、視差が小さい恒星ほど遠くにあります。",
+      "choices": [
+        {
+          "value": "年周視差",
+          "display": "年周視差"
+        },
+        {
+          "value": "日周運動",
+          "display": "日周運動"
+        },
+        {
+          "value": "ドップラー効果",
+          "display": "ドップラー効果"
+        }
+      ],
+      "answer": "年周視差",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校地学基礎教科書・恒星までの距離",
+        "sourceFile": "earth_sci.json"
+      }
+    },
+    {
+      "id": "earth_sci-094",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "天体",
+      "prompt": "ケプラーの法則（第1法則）によると、太陽のまわりを公転する惑星の軌道は太陽を一つの焦点とするどんな形？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "ケプラーの第1法則（楕円軌道の法則）は、惑星が太陽を焦点の一つとする楕円軌道上を公転していることを示しています（地球の軌道は真円に近い楕円です）。",
+      "choices": [
+        {
+          "value": "楕円",
+          "display": "楕円"
+        },
+        {
+          "value": "放物線",
+          "display": "放物線"
+        },
+        {
+          "value": "完全な真円",
+          "display": "完全な真円"
+        }
+      ],
+      "answer": "楕円",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校地学教科書・惑星の運動",
+        "sourceFile": "earth_sci.json"
+      }
+    },
+    {
+      "id": "earth_sci-095",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "天体",
+      "prompt": "遠方の銀河ほど地球から速く遠ざかっているという関係を示し、宇宙膨張の根拠となった法則は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "銀河の後退速度が距離にほぼ比例して大きくなる関係はハッブル＝ルメートルの法則（ハッブルの法則）と呼ばれ、宇宙が膨張している証拠とされています。",
+      "choices": [
+        {
+          "value": "ハッブル＝ルメートルの法則",
+          "display": "ハッブル＝ルメートルの法則"
+        },
+        {
+          "value": "ケプラーの法則",
+          "display": "ケプラーの法則"
+        },
+        {
+          "value": "ボイルの法則",
+          "display": "ボイルの法則"
+        }
+      ],
+      "answer": "ハッブル＝ルメートルの法則",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校地学基礎教科書・膨張する宇宙",
+        "sourceFile": "earth_sci.json"
+      }
+    },
+    {
+      "id": "earth_sci-096",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "天体",
+      "prompt": "惑星表面に液体の水が存在できる恒星まわりの領域は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "恒星に近すぎると水が蒸発し、遠すぎると水が凍ってしまうため、惑星表面に液体の水が存在しうる範囲をハビタブルゾーン（生命居住可能領域）と呼びます。",
+      "choices": [
+        {
+          "value": "ハビタブルゾーン",
+          "display": "ハビタブルゾーン"
+        },
+        {
+          "value": "カイパーベルト",
+          "display": "カイパーベルト"
+        },
+        {
+          "value": "オールトの雲",
+          "display": "オールトの雲"
+        }
+      ],
+      "answer": "ハビタブルゾーン",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校地学基礎教科書・太陽系外惑星",
+        "sourceFile": "earth_sci.json"
+      }
+    }
+  ]
+}

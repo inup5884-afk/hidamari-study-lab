@@ -1,0 +1,3000 @@
+{
+  "schemaVersion": 1,
+  "pack": {
+    "id": "study.content.music_terms",
+    "version": 1,
+    "title": "音楽用語",
+    "mode": "single",
+    "gradeBand": [
+      "中2",
+      "中3",
+      "高1"
+    ],
+    "settings": {
+      "choiceCount": 3,
+      "shuffleEachPresentation": true
+    },
+    "source": {
+      "path": "content/music_terms.json",
+      "adoptionStatus": "DONE"
+    }
+  },
+  "items": [
+    {
+      "id": "music_terms-001",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "強弱",
+      "prompt": "【f】（フォルテ）の意味は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "f（フォルテ）はイタリア語で「強い・大きい」を意味し、音を強く演奏する記号です。p（ピアノ）は弱く演奏する記号として対比されます。",
+      "choices": [
+        {
+          "value": "強く",
+          "display": "強く"
+        },
+        {
+          "value": "弱く",
+          "display": "弱く"
+        },
+        {
+          "value": "やや強く",
+          "display": "やや強く"
+        }
+      ],
+      "answer": "強く",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学音楽教科書（教育芸術社・教育出版）・音楽用語辞典",
+        "sourceFile": "music_terms.json"
+      }
+    },
+    {
+      "id": "music_terms-002",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "強弱",
+      "prompt": "【p】（ピアノ）の意味は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "p（ピアノ）はイタリア語で「弱い・静かな」を意味し、音を弱く演奏する記号です。楽器の「ピアノ」も強弱をつけられる鍵盤楽器（ピアノフォルテ）に由来します。",
+      "choices": [
+        {
+          "value": "強く",
+          "display": "強く"
+        },
+        {
+          "value": "弱く",
+          "display": "弱く"
+        },
+        {
+          "value": "だんだん強く",
+          "display": "だんだん強く"
+        }
+      ],
+      "answer": "弱く",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学音楽教科書（教育芸術社・教育出版）・音楽用語辞典",
+        "sourceFile": "music_terms.json"
+      }
+    },
+    {
+      "id": "music_terms-003",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "強弱",
+      "prompt": "【ff】（フォルティッシモ）の意味は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "ff（フォルティッシモ）は「f（強く）」を強めた表現で、「非常に強く（きわめて強く）」演奏します。対になる pp（ピアニッシモ）は非常に弱く演奏する記号です。",
+      "choices": [
+        {
+          "value": "やや強く",
+          "display": "やや強く"
+        },
+        {
+          "value": "非常に弱く",
+          "display": "非常に弱く"
+        },
+        {
+          "value": "非常に強く",
+          "display": "非常に強く"
+        }
+      ],
+      "answer": "非常に強く",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学音楽教科書（教育芸術社・教育出版）・音楽用語辞典",
+        "sourceFile": "music_terms.json"
+      }
+    },
+    {
+      "id": "music_terms-004",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "強弱",
+      "prompt": "【pp】（ピアニッシモ）の意味は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "pp（ピアニッシモ）は「p（弱く）」をさらに強めた表現で、「非常に弱く（きわめて弱く）」演奏する記号です。mp（メゾピアノ）の「やや弱く」より弱い音量を指します。",
+      "choices": [
+        {
+          "value": "非常に弱く",
+          "display": "非常に弱く"
+        },
+        {
+          "value": "やや弱く",
+          "display": "やや弱く"
+        },
+        {
+          "value": "非常に強く",
+          "display": "非常に強く"
+        }
+      ],
+      "answer": "非常に弱く",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学音楽教科書（教育芸術社・教育出版）・音楽用語辞典",
+        "sourceFile": "music_terms.json"
+      }
+    },
+    {
+      "id": "music_terms-005",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "強弱",
+      "prompt": "「やや強く」を表す強弱記号は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "mf（メゾフォルテ）は「やや強く」を表す強弱記号です。mp（メゾピアノ）は「やや弱く」、ff（フォルティッシモ）は「非常に強く」を表します。",
+      "choices": [
+        {
+          "value": "mp",
+          "display": "mp"
+        },
+        {
+          "value": "mf",
+          "display": "mf"
+        },
+        {
+          "value": "ff",
+          "display": "ff"
+        }
+      ],
+      "answer": "mf",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学音楽教科書（教育芸術社・教育出版）・音楽用語辞典",
+        "sourceFile": "music_terms.json"
+      }
+    },
+    {
+      "id": "music_terms-006",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "強弱",
+      "prompt": "「やや弱く」を表す強弱記号は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "mp（メゾピアノ）は「やや弱く」を表す強弱記号です。mf（メゾフォルテ）は「やや強く」、pp（ピアニッシモ）は「非常に弱く」を意味します。",
+      "choices": [
+        {
+          "value": "mf",
+          "display": "mf"
+        },
+        {
+          "value": "pp",
+          "display": "pp"
+        },
+        {
+          "value": "mp",
+          "display": "mp"
+        }
+      ],
+      "answer": "mp",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学音楽教科書（教育芸術社・教育出版）・音楽用語辞典",
+        "sourceFile": "music_terms.json"
+      }
+    },
+    {
+      "id": "music_terms-007",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "強弱",
+      "prompt": "【cresc.】（クレッシェンド）の意味は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "crescendo（クレッシェンド）は「だんだん強く」演奏することを示す用語です。左から右へ開く松葉形の記号で表されることもあります。",
+      "choices": [
+        {
+          "value": "だんだん強く",
+          "display": "だんだん強く"
+        },
+        {
+          "value": "だんだん弱く",
+          "display": "だんだん弱く"
+        },
+        {
+          "value": "だんだん速く",
+          "display": "だんだん速く"
+        }
+      ],
+      "answer": "だんだん強く",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学音楽教科書（教育芸術社・教育出版）・音楽用語辞典",
+        "sourceFile": "music_terms.json"
+      }
+    },
+    {
+      "id": "music_terms-008",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "強弱",
+      "prompt": "【decresc.】（デクレッシェンド）の意味は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "decrescendo（デクレッシェンド）は「だんだん弱く」演奏することを示す用語です。crescendo（だんだん強く）と逆の変化を表します。",
+      "choices": [
+        {
+          "value": "だんだん強く",
+          "display": "だんだん強く"
+        },
+        {
+          "value": "だんだん弱く",
+          "display": "だんだん弱く"
+        },
+        {
+          "value": "だんだん遅く",
+          "display": "だんだん遅く"
+        }
+      ],
+      "answer": "だんだん弱く",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学音楽教科書（教育芸術社・教育出版）・音楽用語辞典",
+        "sourceFile": "music_terms.json"
+      }
+    },
+    {
+      "id": "music_terms-009",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "強弱",
+      "prompt": "【dim.】（ディミヌエンド）の意味は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "diminuendo（ディミヌエンド）は「しだいに減らして」という意味から「だんだん弱く」演奏することを表します。decresc.（デクレッシェンド）と同じく音量を少しずつ下げていきます。",
+      "choices": [
+        {
+          "value": "だんだん強く",
+          "display": "だんだん強く"
+        },
+        {
+          "value": "急に強く",
+          "display": "急に強く"
+        },
+        {
+          "value": "だんだん弱く",
+          "display": "だんだん弱く"
+        }
+      ],
+      "answer": "だんだん弱く",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学音楽教科書（教育芸術社・教育出版）・音楽用語辞典",
+        "sourceFile": "music_terms.json"
+      }
+    },
+    {
+      "id": "music_terms-010",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "強弱",
+      "prompt": "【sf / sfz】（スフォルツァンド）の意味は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "sf（または sfz、スフォルツァンド）は、その記号がついた音だけを特に強く強調して演奏する記号です。曲全体の強さを変えるのではなく、特定の音に力を込めます。",
+      "choices": [
+        {
+          "value": "その音を特に強く",
+          "display": "その音を特に強く"
+        },
+        {
+          "value": "その音を特に弱く",
+          "display": "その音を特に弱く"
+        },
+        {
+          "value": "だんだん弱く",
+          "display": "だんだん弱く"
+        }
+      ],
+      "answer": "その音を特に強く",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学音楽教科書（教育芸術社・教育出版）・音楽用語辞典",
+        "sourceFile": "music_terms.json"
+      }
+    },
+    {
+      "id": "music_terms-011",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "強弱",
+      "prompt": "「強く弾いた直後にすぐ弱くする」という意味を持つ強弱記号は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "fp（フォルテピアノ）は、強く演奏した直後にすぐ弱くすることを表す強弱記号です。sfz（スフォルツァンド）はその音を特に強くする記号で、mp（メゾピアノ）はやや弱く演奏する記号です。",
+      "choices": [
+        {
+          "value": "sfz",
+          "display": "sfz"
+        },
+        {
+          "value": "fp",
+          "display": "fp"
+        },
+        {
+          "value": "mp",
+          "display": "mp"
+        }
+      ],
+      "answer": "fp",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学音楽教科書（教育芸術社・教育出版）・音楽用語辞典",
+        "sourceFile": "music_terms.json"
+      }
+    },
+    {
+      "id": "music_terms-012",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "強弱",
+      "prompt": "強弱記号「mf」「mp」の「m（mezzo：メゾ）」の基本の意味は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "イタリア語の mezzo（メゾ）は「半分・中くらい・やや」という意味です。そのため mf は「やや強く」、mp は「やや弱く」を表します。",
+      "choices": [
+        {
+          "value": "非常に",
+          "display": "非常に"
+        },
+        {
+          "value": "だんだん",
+          "display": "だんだん"
+        },
+        {
+          "value": "やや（半分の）",
+          "display": "やや（半分の）"
+        }
+      ],
+      "answer": "やや（半分の）",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学音楽教科書（教育芸術社・教育出版）・音楽用語辞典",
+        "sourceFile": "music_terms.json"
+      }
+    },
+    {
+      "id": "music_terms-013",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "強弱",
+      "prompt": "左端が閉じて右に向かって開く松葉形の記号（＜）が譜面の下に長く書かれたときの意味は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "右へ開いていく松葉形の記号は、クレッシェンドと同じく「だんだん強く」演奏することを示します。反対に右へ閉じる形は「だんだん弱く」を意味します。",
+      "choices": [
+        {
+          "value": "だんだん強く",
+          "display": "だんだん強く"
+        },
+        {
+          "value": "だんだん弱く",
+          "display": "だんだん弱く"
+        },
+        {
+          "value": "急に弱く",
+          "display": "急に弱く"
+        }
+      ],
+      "answer": "だんだん強く",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学音楽教科書（教育芸術社・教育出版）・音楽用語辞典",
+        "sourceFile": "music_terms.json"
+      }
+    },
+    {
+      "id": "music_terms-014",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "強弱",
+      "prompt": "【poco a poco cresc.】の意味は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "poco a poco（ポコ・ア・ポコ）は「少しずつ」という意味のイタリア語です。cresc.（だんだん強く）と組み合わせて、時間をかけて少しずつ音量を上げていくときに使われます。",
+      "choices": [
+        {
+          "value": "急にとても強く",
+          "display": "急にとても強く"
+        },
+        {
+          "value": "少しずつだんだん強く",
+          "display": "少しずつだんだん強く"
+        },
+        {
+          "value": "少しずつだんだん弱く",
+          "display": "少しずつだんだん弱く"
+        }
+      ],
+      "answer": "少しずつだんだん強く",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学音楽教科書（教育芸術社・教育出版）・音楽用語辞典",
+        "sourceFile": "music_terms.json"
+      }
+    },
+    {
+      "id": "music_terms-015",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "強弱",
+      "prompt": "強弱記号「fff」は「ff」と比べてどのように演奏する？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "ff（フォルティッシモ）は「非常に強く」、fff（フォルティッシシモ）は「きわめて強く」を表します。",
+      "choices": [
+        {
+          "value": "やや強く",
+          "display": "やや強く"
+        },
+        {
+          "value": "だんだん弱く",
+          "display": "だんだん弱く"
+        },
+        {
+          "value": "さらに強く",
+          "display": "さらに強く"
+        }
+      ],
+      "answer": "さらに強く",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "音楽用語辞典・中学〜高校音楽参考書",
+        "sourceFile": "music_terms.json"
+      }
+    },
+    {
+      "id": "music_terms-016",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "強弱",
+      "prompt": "強弱記号【ppp】は「pp」と比べてどのように演奏する？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "pp（ピアニッシモ）は「非常に弱く」を表し、p を 3 つ重ねた ppp（ピアニッシシモ）はそれより「さらに弱く（できる限り弱く）」演奏するときに使われます。",
+      "choices": [
+        {
+          "value": "さらに弱く",
+          "display": "さらに弱く"
+        },
+        {
+          "value": "やや強く",
+          "display": "やや強く"
+        },
+        {
+          "value": "だんだん強く",
+          "display": "だんだん強く"
+        }
+      ],
+      "answer": "さらに弱く",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "音楽用語辞典・中学〜高校音楽参考書",
+        "sourceFile": "music_terms.json"
+      }
+    },
+    {
+      "id": "music_terms-017",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "強弱",
+      "prompt": "【subito p】（スビト・ピアノ）の意味は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "subito（スビト）は「急に・ただちに」を意味します。強く盛り上がっていた直後などに、段階を踏まず一気に p（弱く）へ切り替えるときによく書かれます。",
+      "choices": [
+        {
+          "value": "だんだん弱く",
+          "display": "だんだん弱く"
+        },
+        {
+          "value": "急に弱く",
+          "display": "急に弱く"
+        },
+        {
+          "value": "急に強く",
+          "display": "急に強く"
+        }
+      ],
+      "answer": "急に弱く",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校音楽I教科書・音楽用語辞典",
+        "sourceFile": "music_terms.json"
+      }
+    },
+    {
+      "id": "music_terms-018",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "強弱",
+      "prompt": "【subito f】（スビト・フォルテ）の意味は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "subito（スビト）は「急に」を意味し、f（強く）と合わせて「急に強く」演奏することを示します。cresc.（だんだん強く）とは異なり、直ちに強い音量へ移ります。",
+      "choices": [
+        {
+          "value": "だんだん強く",
+          "display": "だんだん強く"
+        },
+        {
+          "value": "急に弱く",
+          "display": "急に弱く"
+        },
+        {
+          "value": "急に強く",
+          "display": "急に強く"
+        }
+      ],
+      "answer": "急に強く",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校音楽I教科書・音楽用語辞典",
+        "sourceFile": "music_terms.json"
+      }
+    },
+    {
+      "id": "music_terms-019",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "強弱",
+      "prompt": "「さらに・もっと」を意味し、強弱記号の前に置かれる語は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "più（ピウ）は「もっと・さらに」という意味で、più f は「さらに強く」を表します。meno（メノ）は「より少なく」、subito（スビト）は「急に」を意味します。",
+      "choices": [
+        {
+          "value": "più",
+          "display": "più"
+        },
+        {
+          "value": "meno",
+          "display": "meno"
+        },
+        {
+          "value": "subito",
+          "display": "subito"
+        }
+      ],
+      "answer": "più",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校音楽I教科書・音楽用語辞典",
+        "sourceFile": "music_terms.json"
+      }
+    },
+    {
+      "id": "music_terms-020",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "強弱",
+      "prompt": "【meno f】（メノ・フォルテ）の意味は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "meno（メノ）は「より少なく・ひかえて」を意味する語です。meno f と書かれた場合は、それまでの強さよりもひかえめに（弱く）演奏します。",
+      "choices": [
+        {
+          "value": "さらに強く",
+          "display": "さらに強く"
+        },
+        {
+          "value": "今までより弱く",
+          "display": "今までより弱く"
+        },
+        {
+          "value": "急に強く",
+          "display": "急に強く"
+        }
+      ],
+      "answer": "今までより弱く",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校音楽I教科書・音楽用語辞典",
+        "sourceFile": "music_terms.json"
+      }
+    },
+    {
+      "id": "music_terms-021",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "強弱",
+      "prompt": "【sempre p】（センプレ・ピアノ）の意味は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "sempre（センプレ）は「いつも・ずっと」という意味です。sempre p は、その区間を通して弱さを保ちながら演奏することを指示します。",
+      "choices": [
+        {
+          "value": "急に弱く",
+          "display": "急に弱く"
+        },
+        {
+          "value": "だんだん強く",
+          "display": "だんだん強く"
+        },
+        {
+          "value": "ずっと弱く",
+          "display": "ずっと弱く"
+        }
+      ],
+      "answer": "ずっと弱く",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校音楽I教科書・音楽用語辞典",
+        "sourceFile": "music_terms.json"
+      }
+    },
+    {
+      "id": "music_terms-022",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "強弱",
+      "prompt": "【morendo】（モレンド）が表す演奏の仕方は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "morendo（モレンド）は「消え入るように」という意味の用語で、音の強さをだんだん弱くして消えていくように演奏します（速さがゆるやかになることも含みます）。",
+      "choices": [
+        {
+          "value": "消えるように",
+          "display": "消えるように"
+        },
+        {
+          "value": "力強く堂々と",
+          "display": "力強く堂々と"
+        },
+        {
+          "value": "明るく華やかに",
+          "display": "明るく華やかに"
+        }
+      ],
+      "answer": "消えるように",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校音楽I教科書・音楽用語辞典",
+        "sourceFile": "music_terms.json"
+      }
+    },
+    {
+      "id": "music_terms-023",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "強弱",
+      "prompt": "【sotto voce】（ソット・ヴォーチェ）の意味は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "sotto voce（ソット・ヴォーチェ）はイタリア語で「声を抑えて・ささやくように」という意味です。声楽だけでなく器楽曲でも音量を抑えた表現に使われます。",
+      "choices": [
+        {
+          "value": "声を張り上げて",
+          "display": "声を張り上げて"
+        },
+        {
+          "value": "声をひそめて（小声で）",
+          "display": "声をひそめて（小声で）"
+        },
+        {
+          "value": "軽快にはずませて",
+          "display": "軽快にはずませて"
+        }
+      ],
+      "answer": "声をひそめて（小声で）",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校音楽I教科書・音楽用語辞典",
+        "sourceFile": "music_terms.json"
+      }
+    },
+    {
+      "id": "music_terms-024",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "強弱",
+      "prompt": "【marcato】（マルカート）の意味は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "marcato（マルカート）は「際立たせて・はっきりと」という意味で、一つひとつの音を明確に強調して演奏する指示です。なめらかにつなげるスラーやレガートとは対照的な表現です。",
+      "choices": [
+        {
+          "value": "小声でささやくように",
+          "display": "小声でささやくように"
+        },
+        {
+          "value": "なめらかにつなげて",
+          "display": "なめらかにつなげて"
+        },
+        {
+          "value": "一音一音をはっきり強調して",
+          "display": "一音一音をはっきり強調して"
+        }
+      ],
+      "answer": "一音一音をはっきり強調して",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校音楽I教科書・音楽用語辞典",
+        "sourceFile": "music_terms.json"
+      }
+    },
+    {
+      "id": "music_terms-025",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "速度",
+      "prompt": "【Allegro】（アレグロ）の意味は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "Allegro（アレグロ）はイタリア語で本来「陽気な・快活な」という意味を持ち、速度標語としては「速く（快活に）」演奏することを表します。",
+      "choices": [
+        {
+          "value": "速く",
+          "display": "速く"
+        },
+        {
+          "value": "ゆっくり",
+          "display": "ゆっくり"
+        },
+        {
+          "value": "歩くような速さで",
+          "display": "歩くような速さで"
+        }
+      ],
+      "answer": "速く",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学音楽教科書（教育芸術社・教育出版）・音楽用語辞典",
+        "sourceFile": "music_terms.json"
+      }
+    },
+    {
+      "id": "music_terms-026",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "速度",
+      "prompt": "【Andante】（アンダンテ）の意味は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "Andante（アンダンテ）は「歩くように」という意味のイタリア語に由来し、「歩くような速さで」演奏することを表す基本的な速度標語です。",
+      "choices": [
+        {
+          "value": "きわめて速く",
+          "display": "きわめて速く"
+        },
+        {
+          "value": "歩くような速さで",
+          "display": "歩くような速さで"
+        },
+        {
+          "value": "きわめて遅く",
+          "display": "きわめて遅く"
+        }
+      ],
+      "answer": "歩くような速さで",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学音楽教科書（教育芸術社・教育出版）・音楽用語辞典",
+        "sourceFile": "music_terms.json"
+      }
+    },
+    {
+      "id": "music_terms-027",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "速度",
+      "prompt": "【Moderato】（モデラート）の意味は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "Moderato（モデラート）は「節度のある・ほどよい」という意味から、「中くらいの速さで（ほどよい速さで）」演奏することを表します。",
+      "choices": [
+        {
+          "value": "非常に速く",
+          "display": "非常に速く"
+        },
+        {
+          "value": "非常に遅く",
+          "display": "非常に遅く"
+        },
+        {
+          "value": "中くらいの速さで",
+          "display": "中くらいの速さで"
+        }
+      ],
+      "answer": "中くらいの速さで",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学音楽教科書（教育芸術社・教育出版）・音楽用語辞典",
+        "sourceFile": "music_terms.json"
+      }
+    },
+    {
+      "id": "music_terms-028",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "速度",
+      "prompt": "【Adagio】（アダージョ）の意味は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "Adagio（アダージョ）は「くつろいで・静かに」といった意味を持ち、速度標語としては「ゆるやかに（遅く）」演奏することを表します。",
+      "choices": [
+        {
+          "value": "ゆるやかに（遅く）",
+          "display": "ゆるやかに（遅く）"
+        },
+        {
+          "value": "きわめて速く",
+          "display": "きわめて速く"
+        },
+        {
+          "value": "行進曲のように",
+          "display": "行進曲のように"
+        }
+      ],
+      "answer": "ゆるやかに（遅く）",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学音楽教科書（教育芸術社・教育出版）・音楽用語辞典",
+        "sourceFile": "music_terms.json"
+      }
+    },
+    {
+      "id": "music_terms-029",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "速度",
+      "prompt": "【rit.】（リタルダンド）の意味は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "ritardando（リタルダンド、略して rit.）は「だんだん遅く」演奏する指示です。曲の終わりやフレーズの区切りなどでよく使われます。",
+      "choices": [
+        {
+          "value": "だんだん速く",
+          "display": "だんだん速く"
+        },
+        {
+          "value": "だんだん遅く",
+          "display": "だんだん遅く"
+        },
+        {
+          "value": "もとの速さで",
+          "display": "もとの速さで"
+        }
+      ],
+      "answer": "だんだん遅く",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学音楽教科書（教育芸術社・教育出版）・音楽用語辞典",
+        "sourceFile": "music_terms.json"
+      }
+    },
+    {
+      "id": "music_terms-030",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "速度",
+      "prompt": "【accel.】（アッチェレランド）の意味は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "accelerando（アッチェレランド、略して accel.）は「加速して・だんだん速く」という意味です。反対にだんだん遅くするときは rit. などが使われます。",
+      "choices": [
+        {
+          "value": "だんだん遅く",
+          "display": "だんだん遅く"
+        },
+        {
+          "value": "もとの速さで",
+          "display": "もとの速さで"
+        },
+        {
+          "value": "だんだん速く",
+          "display": "だんだん速く"
+        }
+      ],
+      "answer": "だんだん速く",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学音楽教科書（教育芸術社・教育出版）・音楽用語辞典",
+        "sourceFile": "music_terms.json"
+      }
+    },
+    {
+      "id": "music_terms-031",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "速度",
+      "prompt": "【a tempo】（ア・テンポ）の意味は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "a tempo（ア・テンポ）は、rit. や accel. などで一時的に速さを変えたあと、「もとの速さに戻して」演奏することを指示する用語です。",
+      "choices": [
+        {
+          "value": "もとの速さで",
+          "display": "もとの速さで"
+        },
+        {
+          "value": "だんだん速く",
+          "display": "だんだん速く"
+        },
+        {
+          "value": "さらに遅く",
+          "display": "さらに遅く"
+        }
+      ],
+      "answer": "もとの速さで",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学音楽教科書（教育芸術社・教育出版）・音楽用語辞典",
+        "sourceFile": "music_terms.json"
+      }
+    },
+    {
+      "id": "music_terms-032",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "速度",
+      "prompt": "「やや速く」を意味し、「Allegro」より少し落ち着いた速さを表す速度標語は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "Allegretto（アレグレット）は Allegro を少しやわらげた表現で、「やや速く」を意味します。Presto はきわめて速く、Adagio はゆるやかに遅く演奏する語です。",
+      "choices": [
+        {
+          "value": "Presto",
+          "display": "Presto"
+        },
+        {
+          "value": "Allegretto",
+          "display": "Allegretto"
+        },
+        {
+          "value": "Adagio",
+          "display": "Adagio"
+        }
+      ],
+      "answer": "Allegretto",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学音楽教科書（教育芸術社・教育出版）・音楽用語辞典",
+        "sourceFile": "music_terms.json"
+      }
+    },
+    {
+      "id": "music_terms-033",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "速度",
+      "prompt": "【Largo】（ラルゴ）が表す速度のめやすは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "Largo（ラルゴ）はイタリア語で「広い・豊かな」という意味を持ち、ゆったりと幅広く「ゆるやかに（きわめて遅く）」演奏する速度標語です。",
+      "choices": [
+        {
+          "value": "きわめて速く",
+          "display": "きわめて速く"
+        },
+        {
+          "value": "中くらいの速さで",
+          "display": "中くらいの速さで"
+        },
+        {
+          "value": "ゆるやかに（幅広く遅く）",
+          "display": "ゆるやかに（幅広く遅く）"
+        }
+      ],
+      "answer": "ゆるやかに（幅広く遅く）",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学音楽教科書（教育芸術社・教育出版）・音楽用語辞典",
+        "sourceFile": "music_terms.json"
+      }
+    },
+    {
+      "id": "music_terms-034",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "速度",
+      "prompt": "【Lento】（レント）が表す速度のめやすは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "Lento（レント）はイタリア語で「遅い・ゆるやかな」を意味し、「ゆるやかに（遅く）」演奏する速度標語です。",
+      "choices": [
+        {
+          "value": "ゆるやかに（遅く）",
+          "display": "ゆるやかに（遅く）"
+        },
+        {
+          "value": "生き生きと速く",
+          "display": "生き生きと速く"
+        },
+        {
+          "value": "歩くような速さで",
+          "display": "歩くような速さで"
+        }
+      ],
+      "answer": "ゆるやかに（遅く）",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学音楽教科書（教育芸術社・教育出版）・音楽用語辞典",
+        "sourceFile": "music_terms.json"
+      }
+    },
+    {
+      "id": "music_terms-035",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "速度",
+      "prompt": "【Vivace】（ヴィヴァーチェ）の意味は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "Vivace（ヴィヴァーチェ）は「生き生きと・活発に」という意味を持ち、明るく快活で速いテンポを表すときによく使われます。",
+      "choices": [
+        {
+          "value": "重々しく遅く",
+          "display": "重々しく遅く"
+        },
+        {
+          "value": "生き生きと速く",
+          "display": "生き生きと速く"
+        },
+        {
+          "value": "歩くような速さで",
+          "display": "歩くような速さで"
+        }
+      ],
+      "answer": "生き生きと速く",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学音楽教科書（教育芸術社・教育出版）・音楽用語辞典",
+        "sourceFile": "music_terms.json"
+      }
+    },
+    {
+      "id": "music_terms-036",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "速度",
+      "prompt": "【Presto】（プレスト）の意味は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "Presto（プレスト）は「きわめて速く（非常に速く）」を意味する速度標語です。Moderato の「中くらいの速さ」や Adagio の「ゆるやかさ」よりずっと速いテンポを表します。",
+      "choices": [
+        {
+          "value": "ゆるやかに",
+          "display": "ゆるやかに"
+        },
+        {
+          "value": "中くらいの速さで",
+          "display": "中くらいの速さで"
+        },
+        {
+          "value": "きわめて速く",
+          "display": "きわめて速く"
+        }
+      ],
+      "answer": "きわめて速く",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学音楽教科書（教育芸術社・教育出版）・音楽用語辞典",
+        "sourceFile": "music_terms.json"
+      }
+    },
+    {
+      "id": "music_terms-037",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "速度",
+      "prompt": "【rall.】（ラレンタンド）の意味は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "rallentando（ラレンタンド、略して rall.）は「だんだん遅く（ゆるやかに）」演奏する用語です。rit.（リタルダンド）と同じようにテンポを少しずつ落としていきます。",
+      "choices": [
+        {
+          "value": "だんだん遅く",
+          "display": "だんだん遅く"
+        },
+        {
+          "value": "だんだん速く",
+          "display": "だんだん速く"
+        },
+        {
+          "value": "急に速く",
+          "display": "急に速く"
+        }
+      ],
+      "answer": "だんだん遅く",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学音楽教科書（教育芸術社・教育出版）・音楽用語辞典",
+        "sourceFile": "music_terms.json"
+      }
+    },
+    {
+      "id": "music_terms-038",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "速度",
+      "prompt": "速度標語「Andante」は、日常のどの動作を目安にした速さ？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "Andante はイタリア語で「行く」を意味する動詞 andare に由来します。歩みを思わせる速さとして使われます。",
+      "choices": [
+        {
+          "value": "走る",
+          "display": "走る"
+        },
+        {
+          "value": "歩く",
+          "display": "歩く"
+        },
+        {
+          "value": "眠る",
+          "display": "眠る"
+        }
+      ],
+      "answer": "歩く",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学音楽教科書（教育芸術社・教育出版）・音楽用語辞典",
+        "sourceFile": "music_terms.json"
+      }
+    },
+    {
+      "id": "music_terms-039",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "速度",
+      "prompt": "音楽の演奏における「速さ」を表すイタリア語由来の用語は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "テンポ（tempo）はイタリア語で「時間」を意味し、音楽では演奏の速さを指します。リズムは音の長短や拍の刻みのまとまり、ハーモニーは和音の響きを表す用語です。",
+      "choices": [
+        {
+          "value": "リズム",
+          "display": "リズム"
+        },
+        {
+          "value": "ハーモニー",
+          "display": "ハーモニー"
+        },
+        {
+          "value": "テンポ",
+          "display": "テンポ"
+        }
+      ],
+      "answer": "テンポ",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学音楽教科書（教育芸術社・教育出版）・音楽用語辞典",
+        "sourceFile": "music_terms.json"
+      }
+    },
+    {
+      "id": "music_terms-040",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "速度",
+      "prompt": "「Presto」よりもさらに速く、できる限り速く演奏することを示す速度標語は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "Prestissimo（プレスティッシモ）は Presto の最上級にあたり、「できる限り速く（きわめて速く）」を意味します。Moderato は中くらい、Largo はゆるやかな速さです。",
+      "choices": [
+        {
+          "value": "Prestissimo",
+          "display": "Prestissimo"
+        },
+        {
+          "value": "Moderato",
+          "display": "Moderato"
+        },
+        {
+          "value": "Largo",
+          "display": "Largo"
+        }
+      ],
+      "answer": "Prestissimo",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "音楽用語辞典・中学〜高校音楽参考書",
+        "sourceFile": "music_terms.json"
+      }
+    },
+    {
+      "id": "music_terms-041",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "速度",
+      "prompt": "【Grave】（グラーヴェ）の意味は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "Grave（グラーヴェ）は「重い・厳粛な」という意味から、「重々しく、きわめて遅く」演奏する速度標語として曲の荘重な序奏などによく用いられます。",
+      "choices": [
+        {
+          "value": "軽く快活に",
+          "display": "軽く快活に"
+        },
+        {
+          "value": "重々しく（きわめて遅く）",
+          "display": "重々しく（きわめて遅く）"
+        },
+        {
+          "value": "きわめて速く",
+          "display": "きわめて速く"
+        }
+      ],
+      "answer": "重々しく（きわめて遅く）",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校音楽I教科書・音楽用語辞典",
+        "sourceFile": "music_terms.json"
+      }
+    },
+    {
+      "id": "music_terms-042",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "速度",
+      "prompt": "【Allegro ma non troppo】の「non troppo」の意味は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "ma non troppo（マ・ノン・トロッポ）は「しかしあまり〜しすぎないように」という意味です。Allegro ma non troppo は「速く、ただし速すぎないように」という指示になります。",
+      "choices": [
+        {
+          "value": "できる限り極端に",
+          "display": "できる限り極端に"
+        },
+        {
+          "value": "だんだん遅く",
+          "display": "だんだん遅く"
+        },
+        {
+          "value": "あまり〜しすぎないように",
+          "display": "あまり〜しすぎないように"
+        }
+      ],
+      "answer": "あまり〜しすぎないように",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校音楽I教科書・音楽用語辞典",
+        "sourceFile": "music_terms.json"
+      }
+    },
+    {
+      "id": "music_terms-043",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "速度",
+      "prompt": "【più mosso】（ピウ・モッソ）の意味は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "mosso（モッソ）は「動かされた」という意味で、più（さらに）がついた più mosso は「今までより動きを増して（速く）」演奏する指示です。",
+      "choices": [
+        {
+          "value": "今までより速く",
+          "display": "今までより速く"
+        },
+        {
+          "value": "今までより遅く",
+          "display": "今までより遅く"
+        },
+        {
+          "value": "もとの速さで",
+          "display": "もとの速さで"
+        }
+      ],
+      "answer": "今までより速く",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校音楽I教科書・音楽用語辞典",
+        "sourceFile": "music_terms.json"
+      }
+    },
+    {
+      "id": "music_terms-044",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "速度",
+      "prompt": "【meno mosso】（メノ・モッソ）の意味は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "meno（より少なく）に mosso（動き）がついた meno mosso は、「今までより動きをひかえて（遅く）」演奏する指示です。più mosso（より速く）と対比して覚えられます。",
+      "choices": [
+        {
+          "value": "今までより速く",
+          "display": "今までより速く"
+        },
+        {
+          "value": "今までより遅く",
+          "display": "今までより遅く"
+        },
+        {
+          "value": "きわめて速く",
+          "display": "きわめて速く"
+        }
+      ],
+      "answer": "今までより遅く",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校音楽I教科書・音楽用語辞典",
+        "sourceFile": "music_terms.json"
+      }
+    },
+    {
+      "id": "music_terms-045",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "速度",
+      "prompt": "【tempo rubato】（テンポ・ルバート）の意味は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "rubato（ルバート）は「盗まれた」という意味に由来し、表現に合わせて拍や速さを少し速めたり遅めたりと自由に伸縮させる奏法（テンポ・ルバート）を指します。",
+      "choices": [
+        {
+          "value": "メトロノームどおり厳密に",
+          "display": "メトロノームどおり厳密に"
+        },
+        {
+          "value": "ずっと同じ速さで",
+          "display": "ずっと同じ速さで"
+        },
+        {
+          "value": "テンポを自由に伸縮させて",
+          "display": "テンポを自由に伸縮させて"
+        }
+      ],
+      "answer": "テンポを自由に伸縮させて",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校音楽I教科書・音楽用語辞典",
+        "sourceFile": "music_terms.json"
+      }
+    },
+    {
+      "id": "music_terms-046",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "速度",
+      "prompt": "【stringendo】（ストリンジェンド）の意味は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "stringendo（ストリンジェンド）は「引き締めて・せき込んで」という意味で、感情が高ぶるようにだんだん速く演奏する際によく使われます。",
+      "choices": [
+        {
+          "value": "せき込んでだんだん速く",
+          "display": "せき込んでだんだん速く"
+        },
+        {
+          "value": "だんだん弱く遅く",
+          "display": "だんだん弱く遅く"
+        },
+        {
+          "value": "もとの速さに戻して",
+          "display": "もとの速さに戻して"
+        }
+      ],
+      "answer": "せき込んでだんだん速く",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校音楽I教科書・音楽用語辞典",
+        "sourceFile": "music_terms.json"
+      }
+    },
+    {
+      "id": "music_terms-047",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "速度",
+      "prompt": "【Larghetto】（ラルゲット）は「Largo」と比べてどのような速さ？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "Larghetto（ラルゲット）は Largo に「少し・やや」というニュアンスを添えた語で、Largo よりやや速く（ただし依然としてゆるやかな範囲で）演奏します。",
+      "choices": [
+        {
+          "value": "Largo よりさらに遅く",
+          "display": "Largo よりさらに遅く"
+        },
+        {
+          "value": "Largo よりやや速く",
+          "display": "Largo よりやや速く"
+        },
+        {
+          "value": "Presto よりさらに速く",
+          "display": "Presto よりさらに速く"
+        }
+      ],
+      "answer": "Largo よりやや速く",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校音楽I教科書・音楽用語辞典",
+        "sourceFile": "music_terms.json"
+      }
+    },
+    {
+      "id": "music_terms-048",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "速度",
+      "prompt": "【con moto】（コン・モト）の意味は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "con moto（コン・モト）は「動きをともなって」という意味です。Andante con moto のように他の速度標語に添えて、停滞せず少し動きをもって演奏したいときにも使われます。",
+      "choices": [
+        {
+          "value": "動きを止めて遅く",
+          "display": "動きを止めて遅く"
+        },
+        {
+          "value": "消えるように弱く",
+          "display": "消えるように弱く"
+        },
+        {
+          "value": "動きをもって（やや速めに）",
+          "display": "動きをもって（やや速めに）"
+        }
+      ],
+      "answer": "動きをもって（やや速めに）",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校音楽I教科書・音楽用語辞典",
+        "sourceFile": "music_terms.json"
+      }
+    },
+    {
+      "id": "music_terms-049",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "記号",
+      "prompt": "音を短く切って演奏する記号（奏法）は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "スタッカートは音符の玉の上または下に点（・）をつけ、音を短く切って演奏する記号です。テヌートは音の長さを十分に保つ記号、フェルマータは音をほどよく延ばす記号です。",
+      "choices": [
+        {
+          "value": "スタッカート",
+          "display": "スタッカート"
+        },
+        {
+          "value": "テヌート",
+          "display": "テヌート"
+        },
+        {
+          "value": "フェルマータ",
+          "display": "フェルマータ"
+        }
+      ],
+      "answer": "スタッカート",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学音楽教科書（教育芸術社・教育出版）・音楽用語辞典",
+        "sourceFile": "music_terms.json"
+      }
+    },
+    {
+      "id": "music_terms-050",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "記号",
+      "prompt": "音の長さを十分に保って演奏する記号（奏法）は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "テヌート（tenuto、または音符の上下の短い横線）は、その音の長さを十分に保って演奏することを示す記号です。音を短く切るスタッカートとは反対の奏法になります。",
+      "choices": [
+        {
+          "value": "スタッカート",
+          "display": "スタッカート"
+        },
+        {
+          "value": "テヌート",
+          "display": "テヌート"
+        },
+        {
+          "value": "アクセント",
+          "display": "アクセント"
+        }
+      ],
+      "answer": "テヌート",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学音楽教科書（教育芸術社・教育出版）・音楽用語辞典",
+        "sourceFile": "music_terms.json"
+      }
+    },
+    {
+      "id": "music_terms-051",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "記号",
+      "prompt": "音符や休符の上下に置かれ、その音を「ほどよく延ばす」ことを示す記号は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "フェルマータ（半円の中に点がある記号）は、ついた音符や休符を演奏者の判断でほどよく延ばす記号です。小節線の上に置かれて、そこで一区切り置く意味で使われることもあります。",
+      "choices": [
+        {
+          "value": "スタッカート",
+          "display": "スタッカート"
+        },
+        {
+          "value": "タイ",
+          "display": "タイ"
+        },
+        {
+          "value": "フェルマータ",
+          "display": "フェルマータ"
+        }
+      ],
+      "answer": "フェルマータ",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学音楽教科書（教育芸術社・教育出版）・音楽用語辞典",
+        "sourceFile": "music_terms.json"
+      }
+    },
+    {
+      "id": "music_terms-052",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "記号",
+      "prompt": "同じ高さの 2 つの音符を弧線で結び、1 つの音としてつなげて伸ばす記号は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "タイは同じ高さの音符をつなぎ、後の音を打ち直さずに一つの長い音として伸ばす記号です。スラーは複数の音をなめらかにつなぐ指示で、音の高さが異なる場合にも同じ場合にも使われます。",
+      "choices": [
+        {
+          "value": "タイ",
+          "display": "タイ"
+        },
+        {
+          "value": "スラー",
+          "display": "スラー"
+        },
+        {
+          "value": "リピート",
+          "display": "リピート"
+        }
+      ],
+      "answer": "タイ",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学音楽教科書（教育芸術社・教育出版）・音楽用語辞典",
+        "sourceFile": "music_terms.json"
+      }
+    },
+    {
+      "id": "music_terms-053",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "記号",
+      "prompt": "複数の音符を弧線で結び、なめらかにつなげて演奏する記号は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "スラーは弧線で結ばれた複数の音をなめらかにつなげて演奏する指示です。同じ高さの音を打ち直さず一つにつなぐタイとは役割が異なります。",
+      "choices": [
+        {
+          "value": "タイ",
+          "display": "タイ"
+        },
+        {
+          "value": "スラー",
+          "display": "スラー"
+        },
+        {
+          "value": "スタッカート",
+          "display": "スタッカート"
+        }
+      ],
+      "answer": "スラー",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学音楽教科書（教育芸術社・教育出版）・音楽用語辞典",
+        "sourceFile": "music_terms.json"
+      }
+    },
+    {
+      "id": "music_terms-054",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "記号",
+      "prompt": "もとの音より半音高くする変化記号「♯」の名前は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "♯（シャープ、嬰記号）は、もとの音より半音だけ高くする変化記号です。♭（フラット）は半音低くし、♮（ナチュラル）は変化を取り消してもとの高さに戻します。",
+      "choices": [
+        {
+          "value": "フラット",
+          "display": "フラット"
+        },
+        {
+          "value": "ナチュラル",
+          "display": "ナチュラル"
+        },
+        {
+          "value": "シャープ",
+          "display": "シャープ"
+        }
+      ],
+      "answer": "シャープ",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学音楽教科書（教育芸術社・教育出版）・音楽用語辞典",
+        "sourceFile": "music_terms.json"
+      }
+    },
+    {
+      "id": "music_terms-055",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "記号",
+      "prompt": "もとの音より半音低くする変化記号「♭」の名前は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "♭（フラット、変記号）は、もとの音より半音だけ低くする変化記号です。♯（シャープ）は半音高くする記号、♮（ナチュラル）はもとの音に戻す記号です。",
+      "choices": [
+        {
+          "value": "フラット",
+          "display": "フラット"
+        },
+        {
+          "value": "シャープ",
+          "display": "シャープ"
+        },
+        {
+          "value": "ナチュラル",
+          "display": "ナチュラル"
+        }
+      ],
+      "answer": "フラット",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学音楽教科書（教育芸術社・教育出版）・音楽用語辞典",
+        "sourceFile": "music_terms.json"
+      }
+    },
+    {
+      "id": "music_terms-056",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "記号",
+      "prompt": "♯ や ♭ のついた音を、もとの高さに戻す変化記号「♮」の名前は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "♮（ナチュラル、本位記号）は、調号や臨時記号でついた ♯ や ♭ の働きを打ち消し、もとの音の高さに戻す記号です。",
+      "choices": [
+        {
+          "value": "シャープ",
+          "display": "シャープ"
+        },
+        {
+          "value": "ナチュラル",
+          "display": "ナチュラル"
+        },
+        {
+          "value": "フラット",
+          "display": "フラット"
+        }
+      ],
+      "answer": "ナチュラル",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学音楽教科書（教育芸術社・教育出版）・音楽用語辞典",
+        "sourceFile": "music_terms.json"
+      }
+    },
+    {
+      "id": "music_terms-057",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "記号",
+      "prompt": "高い音域を表すときに主に使われ、五線の第2線を「ト（ソ）」の音と定める記号は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "ト音記号（高音部記号）は、巻き始めの中心にある第2線を「ト（ソ）」の音に定める記号です。ピアノの右手やソプラノなど高い音域の記譜によく使われます。",
+      "choices": [
+        {
+          "value": "ヘ音記号",
+          "display": "ヘ音記号"
+        },
+        {
+          "value": "ハ音記号",
+          "display": "ハ音記号"
+        },
+        {
+          "value": "ト音記号",
+          "display": "ト音記号"
+        }
+      ],
+      "answer": "ト音記号",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学音楽教科書（教育芸術社・教育出版）・音楽用語辞典",
+        "sourceFile": "music_terms.json"
+      }
+    },
+    {
+      "id": "music_terms-058",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "記号",
+      "prompt": "低い音域を表すときに主に使われ、五線の第4線を「ヘ（ファ）」の音と定める記号は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "ヘ音記号（低音部記号）は、2 つの点ではさまれた第4線を「ヘ（ファ）」の音に定める記号です。ピアノの左手やチェロ、バスなどの低い音域に使われます。",
+      "choices": [
+        {
+          "value": "ヘ音記号",
+          "display": "ヘ音記号"
+        },
+        {
+          "value": "ト音記号",
+          "display": "ト音記号"
+        },
+        {
+          "value": "ハ音記号",
+          "display": "ハ音記号"
+        }
+      ],
+      "answer": "ヘ音記号",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学音楽教科書（教育芸術社・教育出版）・音楽用語辞典",
+        "sourceFile": "music_terms.json"
+      }
+    },
+    {
+      "id": "music_terms-059",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "記号",
+      "prompt": "曲の最初に戻ってくり返し、「Fine」や終止線まで演奏することを指示する反復記号の用語は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "D.C.（ダ・カーポ）はイタリア語で「頭（最初）から」を意味し、曲の先頭に戻って演奏します。D.S.（ダル・セーニョ）は途中のセーニョ記号に戻る点が異なります。",
+      "choices": [
+        {
+          "value": "ダル・セーニョ（D.S.）",
+          "display": "ダル・セーニョ（D.S.）"
+        },
+        {
+          "value": "ダ・カーポ（D.C.）",
+          "display": "ダ・カーポ（D.C.）"
+        },
+        {
+          "value": "コーダ（Coda）",
+          "display": "コーダ（Coda）"
+        }
+      ],
+      "answer": "ダ・カーポ（D.C.）",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学音楽教科書（教育芸術社・教育出版）・音楽用語辞典",
+        "sourceFile": "music_terms.json"
+      }
+    },
+    {
+      "id": "music_terms-060",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "記号",
+      "prompt": "楽譜の途中に置かれた「セーニョ」の目印に戻ってくり返すことを指示する反復記号の用語は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "D.S.（ダル・セーニョ）は「しるし（セーニョ）から」という意味で、曲の途中に記されたセーニョ記号の位置へ戻って演奏をくり返します。",
+      "choices": [
+        {
+          "value": "ダ・カーポ（D.C.）",
+          "display": "ダ・カーポ（D.C.）"
+        },
+        {
+          "value": "フィーネ（Fine）",
+          "display": "フィーネ（Fine）"
+        },
+        {
+          "value": "ダル・セーニョ（D.S.）",
+          "display": "ダル・セーニョ（D.S.）"
+        }
+      ],
+      "answer": "ダル・セーニョ（D.S.）",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学音楽教科書（教育芸術社・教育出版）・音楽用語辞典",
+        "sourceFile": "music_terms.json"
+      }
+    },
+    {
+      "id": "music_terms-061",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "記号",
+      "prompt": "D.C. や D.S. で戻ったあと、曲の終わりを示すイタリア語の用語は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "Fine（フィーネ）はイタリア語で「終わり」を意味し、反復で戻ったあとにここで曲を終える目印になります。Coda（コーダ）は曲の末尾に置かれる結尾の部分を指します。",
+      "choices": [
+        {
+          "value": "Fine（フィーネ）",
+          "display": "Fine（フィーネ）"
+        },
+        {
+          "value": "D.C.（ダ・カーポ）",
+          "display": "D.C.（ダ・カーポ）"
+        },
+        {
+          "value": "Coda（コーダ）",
+          "display": "Coda（コーダ）"
+        }
+      ],
+      "answer": "Fine（フィーネ）",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学音楽教科書（教育芸術社・教育出版）・音楽用語辞典",
+        "sourceFile": "music_terms.json"
+      }
+    },
+    {
+      "id": "music_terms-062",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "記号",
+      "prompt": "音符の玉の右側に「・」をつけた付点音符は、もとの音符の何倍の長さになる？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "付点はその音符の半分の長さを付け足す記号なので、もとの音符の 1.5 倍の長さになります。たとえば付点四分音符は、四分音符と八分音符を合わせた長さです。",
+      "choices": [
+        {
+          "value": "2倍",
+          "display": "2倍"
+        },
+        {
+          "value": "1.5倍",
+          "display": "1.5倍"
+        },
+        {
+          "value": "0.5倍",
+          "display": "0.5倍"
+        }
+      ],
+      "answer": "1.5倍",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学音楽教科書（教育芸術社・教育出版）・音楽用語辞典",
+        "sourceFile": "music_terms.json"
+      }
+    },
+    {
+      "id": "music_terms-063",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "記号",
+      "prompt": "4分の4拍子で4拍休み、他の拍子でも1小節全体の休みを表す休符は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "全休符は五線の第4線から下にぶら下がる形で書かれ、4分の4拍子では 4 拍分の長さを持ちます。また、3拍子など他の拍子でも 1 小節全体を休む記号（全小節休止）として使われます。",
+      "choices": [
+        {
+          "value": "二分休符",
+          "display": "二分休符"
+        },
+        {
+          "value": "四分休符",
+          "display": "四分休符"
+        },
+        {
+          "value": "全休符",
+          "display": "全休符"
+        }
+      ],
+      "answer": "全休符",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学音楽教科書（教育芸術社・教育出版）・音楽用語辞典",
+        "sourceFile": "music_terms.json"
+      }
+    },
+    {
+      "id": "music_terms-064",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "記号",
+      "prompt": "拍子記号の場所に書かれる「C」（コモンタイム）と同じ意味の拍子は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「C」に似た記号（コモンタイム）は 4分の4拍子を表します。この記号に縦線が 1 本入った記号は 2分の2拍子（アラ・ブレーヴェ）を表します。",
+      "choices": [
+        {
+          "value": "4分の4拍子",
+          "display": "4分の4拍子"
+        },
+        {
+          "value": "4分の3拍子",
+          "display": "4分の3拍子"
+        },
+        {
+          "value": "2分の2拍子",
+          "display": "2分の2拍子"
+        }
+      ],
+      "answer": "4分の4拍子",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学音楽教科書（教育芸術社・教育出版）・音楽用語辞典",
+        "sourceFile": "music_terms.json"
+      }
+    },
+    {
+      "id": "music_terms-065",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "記号",
+      "prompt": "拍子記号「C」に縦線が 1 本入った記号（アラ・ブレーヴェ）が表す拍子は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「C」に縦線が 1 本入った記号はアラ・ブレーヴェ（alla breve）と呼ばれ、二分音符を 1 拍と数える 2分の2拍子を表します。",
+      "choices": [
+        {
+          "value": "4分の4拍子",
+          "display": "4分の4拍子"
+        },
+        {
+          "value": "2分の2拍子",
+          "display": "2分の2拍子"
+        },
+        {
+          "value": "8分の6拍子",
+          "display": "8分の6拍子"
+        }
+      ],
+      "answer": "2分の2拍子",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校音楽I教科書・音楽用語辞典",
+        "sourceFile": "music_terms.json"
+      }
+    },
+    {
+      "id": "music_terms-066",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "記号",
+      "prompt": "もとの音より半音2つ分（全音）高くする変化記号（x に似た形）の名前は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "ダブルシャープ（重嬰記号）は、もとの音を半音 2 つ分（全音）高くする記号です。ダブルフラットは反対に半音 2 つ分低くする記号です。",
+      "choices": [
+        {
+          "value": "ダブルフラット",
+          "display": "ダブルフラット"
+        },
+        {
+          "value": "ナチュラル",
+          "display": "ナチュラル"
+        },
+        {
+          "value": "ダブルシャープ",
+          "display": "ダブルシャープ"
+        }
+      ],
+      "answer": "ダブルシャープ",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校音楽I教科書・音楽用語辞典",
+        "sourceFile": "music_terms.json"
+      }
+    },
+    {
+      "id": "music_terms-067",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "記号",
+      "prompt": "もとの音より半音2つ分（全音）低くする変化記号「♭♭」の名前は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "♭♭（ダブルフラット、重変記号）は、もとの音を半音 2 つ分（全音）低くする記号です。半音 1 つ分だけ低くする ♭（フラット）と重ねた形で表されます。",
+      "choices": [
+        {
+          "value": "ダブルフラット",
+          "display": "ダブルフラット"
+        },
+        {
+          "value": "ダブルシャープ",
+          "display": "ダブルシャープ"
+        },
+        {
+          "value": "フラット",
+          "display": "フラット"
+        }
+      ],
+      "answer": "ダブルフラット",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校音楽I教科書・音楽用語辞典",
+        "sourceFile": "music_terms.json"
+      }
+    },
+    {
+      "id": "music_terms-068",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "記号",
+      "prompt": "和音を構成する音を、下から上へ（または指示の向きに）わずかにずらして連続的に弾く記号（縦の波線）は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "縦の波線で表されるアルペジオ（分散和音奏法）は、和音の音を同時に鳴らさず下から（指示があれば上から）すばやく順に弾く奏法です。トリルは 2 つの音を交互に速くくり返す装飾音です。",
+      "choices": [
+        {
+          "value": "トリル",
+          "display": "トリル"
+        },
+        {
+          "value": "アルペジオ",
+          "display": "アルペジオ"
+        },
+        {
+          "value": "フェルマータ",
+          "display": "フェルマータ"
+        }
+      ],
+      "answer": "アルペジオ",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校音楽I教科書・音楽用語辞典",
+        "sourceFile": "music_terms.json"
+      }
+    },
+    {
+      "id": "music_terms-069",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "記号",
+      "prompt": "ある音とその上の音（2度上の音）をきわめて速く交互にくり返す装飾記号「tr」は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "tr（トリル）は主となる音とすぐ上の音（長2度または短2度上の音）を小刻みに素早く往復させる装飾記号です。",
+      "choices": [
+        {
+          "value": "アルペジオ",
+          "display": "アルペジオ"
+        },
+        {
+          "value": "スタッカート",
+          "display": "スタッカート"
+        },
+        {
+          "value": "トリル",
+          "display": "トリル"
+        }
+      ],
+      "answer": "トリル",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校音楽I教科書・音楽用語辞典",
+        "sourceFile": "music_terms.json"
+      }
+    },
+    {
+      "id": "music_terms-070",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "記号",
+      "prompt": "五線の上に書かれて「1オクターブ高く」演奏することを示す記号は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "8va（オッターヴァ）はイタリア語で「8度（オクターブ）」を意味し、五線の上に書かれたときは記譜より 1 オクターブ高く演奏します。五線の下に書かれた場合は 1 オクターブ低く演奏します。",
+      "choices": [
+        {
+          "value": "8va（オッターヴァ）",
+          "display": "8va（オッターヴァ）"
+        },
+        {
+          "value": "D.C.（ダ・カーポ）",
+          "display": "D.C.（ダ・カーポ）"
+        },
+        {
+          "value": "Fine（フィーネ）",
+          "display": "Fine（フィーネ）"
+        }
+      ],
+      "answer": "8va（オッターヴァ）",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校音楽I教科書・音楽用語辞典",
+        "sourceFile": "music_terms.json"
+      }
+    },
+    {
+      "id": "music_terms-071",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "記号",
+      "prompt": "通常2つ分の長さを均等に3つに分けて演奏する連符を何という？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "三連符は、通常2つ分の長さを均等に3つに分けて演奏する音符のまとまりです。たとえば四分音符1拍を3等分する場合は、八分音符3つをその1拍の中に入れます。",
+      "choices": [
+        {
+          "value": "付点音符",
+          "display": "付点音符"
+        },
+        {
+          "value": "三連符",
+          "display": "三連符"
+        },
+        {
+          "value": "タイ",
+          "display": "タイ"
+        }
+      ],
+      "answer": "三連符",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校音楽I教科書・音楽用語辞典",
+        "sourceFile": "music_terms.json"
+      }
+    },
+    {
+      "id": "music_terms-072",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "記号",
+      "prompt": "ヴィオラなどの音域でよく使われ、五線の特定の線を「ハ（ド）」の音と定める音部記号は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "ハ音記号は五線の第3線（アルト記号）などを「一点ハ（中央のド）」と定める音部記号です。ト音記号は「ト（ソ）」、ヘ音記号は「ヘ（ファ）」を基準にします。",
+      "choices": [
+        {
+          "value": "ト音記号",
+          "display": "ト音記号"
+        },
+        {
+          "value": "ヘ音記号",
+          "display": "ヘ音記号"
+        },
+        {
+          "value": "ハ音記号",
+          "display": "ハ音記号"
+        }
+      ],
+      "answer": "ハ音記号",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校音楽I教科書・音楽用語辞典",
+        "sourceFile": "music_terms.json"
+      }
+    },
+    {
+      "id": "music_terms-073",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "楽器と形式",
+      "prompt": "木管楽器・金管楽器・弦楽器・打楽器の 4 つのグループで構成される大規模な合奏団を何という？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "オーケストラ（管弦楽団）は、弦楽器・木管楽器・金管楽器・打楽器を合わせて数十人以上で演奏する合奏団です。吹奏楽団は主に管楽器と打楽器で構成されます。",
+      "choices": [
+        {
+          "value": "オーケストラ（管弦楽団）",
+          "display": "オーケストラ（管弦楽団）"
+        },
+        {
+          "value": "吹奏楽団",
+          "display": "吹奏楽団"
+        },
+        {
+          "value": "弦楽四重奏団",
+          "display": "弦楽四重奏団"
+        }
+      ],
+      "answer": "オーケストラ（管弦楽団）",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学音楽教科書（教育芸術社・教育出版）・音楽用語辞典",
+        "sourceFile": "music_terms.json"
+      }
+    },
+    {
+      "id": "music_terms-074",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "楽器と形式",
+      "prompt": "唇の振動で音を出す「トランペット」や「トロンボーン」の分類は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "マウスピースに当てた唇の振動を金属の管で共鳴させて音を出す楽器を金管楽器といいます。トランペットやトロンボーンのほか、ホルンやチューバも金管楽器です。",
+      "choices": [
+        {
+          "value": "木管楽器",
+          "display": "木管楽器"
+        },
+        {
+          "value": "金管楽器",
+          "display": "金管楽器"
+        },
+        {
+          "value": "打楽器",
+          "display": "打楽器"
+        }
+      ],
+      "answer": "金管楽器",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学音楽教科書（教育芸術社・教育出版）・音楽用語辞典",
+        "sourceFile": "music_terms.json"
+      }
+    },
+    {
+      "id": "music_terms-075",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "楽器と形式",
+      "prompt": "楽器の分類で、「フルート」や「クラリネット」が属するグループは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "フルートは現在多くが金属製ですが、歴史的に木製だったことや発音の仕組みから木管楽器に分類されます。クラリネットもリードの振動で音を出す木管楽器です。",
+      "choices": [
+        {
+          "value": "金管楽器",
+          "display": "金管楽器"
+        },
+        {
+          "value": "弦楽器",
+          "display": "弦楽器"
+        },
+        {
+          "value": "木管楽器",
+          "display": "木管楽器"
+        }
+      ],
+      "answer": "木管楽器",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学音楽教科書（教育芸術社・教育出版）・音楽用語辞典",
+        "sourceFile": "music_terms.json"
+      }
+    },
+    {
+      "id": "music_terms-076",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "楽器と形式",
+      "prompt": "第1ヴァイオリン、第2ヴァイオリン、ヴィオラ、チェロの 4 本の弦楽器による編成を何という？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "ヴァイオリン 2 本・ヴィオラ 1 本・チェロ 1 本の計 4 人で演奏する室内楽の代表的な編成が弦楽四重奏（カルテット）です。",
+      "choices": [
+        {
+          "value": "弦楽四重奏",
+          "display": "弦楽四重奏"
+        },
+        {
+          "value": "ピアノ三重奏",
+          "display": "ピアノ三重奏"
+        },
+        {
+          "value": "交響曲",
+          "display": "交響曲"
+        }
+      ],
+      "answer": "弦楽四重奏",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学音楽教科書（教育芸術社・教育出版）・音楽用語辞典",
+        "sourceFile": "music_terms.json"
+      }
+    },
+    {
+      "id": "music_terms-077",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "楽器と形式",
+      "prompt": "楽器の伴奏をつけず、人の声だけで行う合唱や重唱の形式を何という？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "ア・カペラ（a cappella）はイタリア語で「教会風に」という意味に由来し、伴奏をつけずに声だけで歌う無伴奏の合唱・重唱を指します。",
+      "choices": [
+        {
+          "value": "ソロ",
+          "display": "ソロ"
+        },
+        {
+          "value": "ア・カペラ",
+          "display": "ア・カペラ"
+        },
+        {
+          "value": "コンチェルト",
+          "display": "コンチェルト"
+        }
+      ],
+      "answer": "ア・カペラ",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学音楽教科書（教育芸術社・教育出版）・音楽用語辞典",
+        "sourceFile": "music_terms.json"
+      }
+    },
+    {
+      "id": "music_terms-078",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "楽器と形式",
+      "prompt": "「A − B − A」の構成で、BのあとにAが戻る楽曲形式は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "A − B − A の構成をとる楽曲形式を三部形式といいます。二部形式は A − B の 2 部分、ロンド形式は A − B − A − C − A のように主題がさらに何度も戻る形式です。",
+      "choices": [
+        {
+          "value": "二部形式",
+          "display": "二部形式"
+        },
+        {
+          "value": "ロンド形式",
+          "display": "ロンド形式"
+        },
+        {
+          "value": "三部形式",
+          "display": "三部形式"
+        }
+      ],
+      "answer": "三部形式",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学音楽教科書（教育芸術社・教育出版）・音楽用語辞典",
+        "sourceFile": "music_terms.json"
+      }
+    },
+    {
+      "id": "music_terms-079",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "楽器と形式",
+      "prompt": "主に木管楽器、金管楽器、打楽器のグループで編成され、通常はヴァイオリンなどを含まない合奏形態は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "吹奏楽（ウインド・オーケストラ）は木管楽器・金管楽器・打楽器を中心とする合奏形態です（弦楽器のコントラバスが加わることはあります）。管弦楽にはヴァイオリンなどの弦楽器群が含まれます。",
+      "choices": [
+        {
+          "value": "吹奏楽",
+          "display": "吹奏楽"
+        },
+        {
+          "value": "管弦楽",
+          "display": "管弦楽"
+        },
+        {
+          "value": "弦楽合奏",
+          "display": "弦楽合奏"
+        }
+      ],
+      "answer": "吹奏楽",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学音楽教科書（教育芸術社・教育出版）・音楽用語辞典",
+        "sourceFile": "music_terms.json"
+      }
+    },
+    {
+      "id": "music_terms-080",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "楽器と形式",
+      "prompt": "同じ旋律を、少し遅れて別のパートが追いかけるように重ねていく楽曲の形式・技法は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "カノン（輪唱・追復曲）は、1つのパートが歌い始めた旋律を、少し遅れて別のパートが同じ形で追いかけて重ねる形式です。ユニゾンは全員が同じ旋律を同時に歌うことです。",
+      "choices": [
+        {
+          "value": "ユニゾン（斉唱）",
+          "display": "ユニゾン（斉唱）"
+        },
+        {
+          "value": "カノン（輪唱）",
+          "display": "カノン（輪唱）"
+        },
+        {
+          "value": "ソロ（独唱）",
+          "display": "ソロ（独唱）"
+        }
+      ],
+      "answer": "カノン（輪唱）",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学音楽教科書（教育芸術社・教育出版）・音楽用語辞典",
+        "sourceFile": "music_terms.json"
+      }
+    },
+    {
+      "id": "music_terms-081",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "楽器と形式",
+      "prompt": "オーケストラの弦楽器の中で、最も低い音域を受け持つ大型の楽器は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "コントラバスはオーケストラの弦楽器の中で最も大きく、最も低い音域を担当します。チェロは座って脚の間にはさんで弾くのに対し、コントラバスは立って（または高い椅子に座って）演奏します。",
+      "choices": [
+        {
+          "value": "チェロ",
+          "display": "チェロ"
+        },
+        {
+          "value": "ヴィオラ",
+          "display": "ヴィオラ"
+        },
+        {
+          "value": "コントラバス",
+          "display": "コントラバス"
+        }
+      ],
+      "answer": "コントラバス",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学音楽教科書（教育芸術社・教育出版）・音楽用語辞典",
+        "sourceFile": "music_terms.json"
+      }
+    },
+    {
+      "id": "music_terms-082",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "楽器と形式",
+      "prompt": "ベートーヴェンの『運命』のように、管弦楽を中心に複数の楽章からなる曲は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "交響曲は、通常いくつかの楽章から成る大規模な管弦楽曲です。協奏曲では、ふつう独奏楽器が管弦楽と共演します。",
+      "choices": [
+        {
+          "value": "交響曲（シンフォニー）",
+          "display": "交響曲（シンフォニー）"
+        },
+        {
+          "value": "協奏曲（コンチェルト）",
+          "display": "協奏曲（コンチェルト）"
+        },
+        {
+          "value": "弦楽四重奏曲",
+          "display": "弦楽四重奏曲"
+        }
+      ],
+      "answer": "交響曲（シンフォニー）",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学音楽教科書（教育芸術社・教育出版）・音楽用語辞典",
+        "sourceFile": "music_terms.json"
+      }
+    },
+    {
+      "id": "music_terms-083",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "楽器と形式",
+      "prompt": "独奏楽器とオーケストラがかけ合いながら演奏する形式の楽曲を何という？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "協奏曲（コンチェルト）は、ピアノやヴァイオリンなどの独奏楽器とオーケストラが対話したり競い合ったりしながら進む形式の楽曲です。",
+      "choices": [
+        {
+          "value": "交響曲（シンフォニー）",
+          "display": "交響曲（シンフォニー）"
+        },
+        {
+          "value": "協奏曲（コンチェルト）",
+          "display": "協奏曲（コンチェルト）"
+        },
+        {
+          "value": "弦楽四重奏曲",
+          "display": "弦楽四重奏曲"
+        }
+      ],
+      "answer": "協奏曲（コンチェルト）",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学音楽教科書（教育芸術社・教育出版）・音楽用語辞典",
+        "sourceFile": "music_terms.json"
+      }
+    },
+    {
+      "id": "music_terms-084",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "楽器と形式",
+      "prompt": "5つの指孔がある真竹の縦笛で、約54.5 cmを標準の長さとする和楽器は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "尺八（しゃくはち）は真竹から作られる縦笛で、標準の長さが一尺八寸（約 54.5 cm）であることからその名がつきました。表に 4 つ、裏に 1 つの指孔があります。",
+      "choices": [
+        {
+          "value": "篠笛",
+          "display": "篠笛"
+        },
+        {
+          "value": "笙",
+          "display": "笙"
+        },
+        {
+          "value": "尺八",
+          "display": "尺八"
+        }
+      ],
+      "answer": "尺八",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学音楽教科書（教育芸術社・教育出版）・音楽用語辞典",
+        "sourceFile": "music_terms.json"
+      }
+    },
+    {
+      "id": "music_terms-085",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "楽器と形式",
+      "prompt": "日本の伝統的な弦楽器で、13本の弦を柱（じ）で支え、爪を使って弾く楽器は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "箏（こと）は細長い胴に 13 本の弦を張り、可動式の柱（じ）で音の高さを調律して、右手の親指・人差し指・中指につけた爪で弾く和楽器です。",
+      "choices": [
+        {
+          "value": "箏（こと）",
+          "display": "箏（こと）"
+        },
+        {
+          "value": "三味線",
+          "display": "三味線"
+        },
+        {
+          "value": "琵琶",
+          "display": "琵琶"
+        }
+      ],
+      "answer": "箏（こと）",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学音楽教科書（教育芸術社・教育出版）・音楽用語辞典",
+        "sourceFile": "music_terms.json"
+      }
+    },
+    {
+      "id": "music_terms-086",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "楽器と形式",
+      "prompt": "金属製だが、マウスピースにシングルリードをつけて振動させるため「木管楽器」に分類される楽器は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "サクソフォーン（サックス）は本体が金属で作られていますが、クラリネットと同じくリードの振動で音を出す発音原理から木管楽器に分類されます。",
+      "choices": [
+        {
+          "value": "トランペット",
+          "display": "トランペット"
+        },
+        {
+          "value": "サクソフォーン",
+          "display": "サクソフォーン"
+        },
+        {
+          "value": "トロンボーン",
+          "display": "トロンボーン"
+        }
+      ],
+      "answer": "サクソフォーン",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学音楽教科書（教育芸術社・教育出版）・音楽用語辞典",
+        "sourceFile": "music_terms.json"
+      }
+    },
+    {
+      "id": "music_terms-087",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "楽器と形式",
+      "prompt": "同じ旋律を、複数の人や楽器がまったく同じ高さ（またはオクターブ違い）で同時に演奏することを何という？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "ユニゾン（unison）は、複数の声や楽器が同じ旋律を同じ音（またはオクターブ違い）でそろえて演奏することです。声楽では斉唱、器楽では斉奏とも呼ばれます。",
+      "choices": [
+        {
+          "value": "カノン",
+          "display": "カノン"
+        },
+        {
+          "value": "ポリフォニー",
+          "display": "ポリフォニー"
+        },
+        {
+          "value": "ユニゾン",
+          "display": "ユニゾン"
+        }
+      ],
+      "answer": "ユニゾン",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学音楽教科書（教育芸術社・教育出版）・音楽用語辞典",
+        "sourceFile": "music_terms.json"
+      }
+    },
+    {
+      "id": "music_terms-088",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "楽器と形式",
+      "prompt": "1つの主題（テーマ）をもとに、リズムや和音、調などを少しずつ変えながらくり返す楽曲の形式は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "変奏曲形式（テーマとバリエーション）は、最初に示された主題を、リズム・音型・和音・調性などを変化させながら次々と展開していく形式です。",
+      "choices": [
+        {
+          "value": "変奏曲形式",
+          "display": "変奏曲形式"
+        },
+        {
+          "value": "ロンド形式",
+          "display": "ロンド形式"
+        },
+        {
+          "value": "二部形式",
+          "display": "二部形式"
+        }
+      ],
+      "answer": "変奏曲形式",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学音楽教科書（教育芸術社・教育出版）・音楽用語辞典",
+        "sourceFile": "music_terms.json"
+      }
+    },
+    {
+      "id": "music_terms-089",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "楽器と形式",
+      "prompt": "ソナタ形式の楽曲において、大きく分けて順に並ぶ 3 つの部分は「提示部・（　）・再現部」のどれ？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "ソナタ形式は、主題を示す「提示部」、主題を変化させて発展させる「展開部」、主題が再び戻ってくる「再現部」の 3 つの主要部分から構成されます。",
+      "choices": [
+        {
+          "value": "終結部",
+          "display": "終結部"
+        },
+        {
+          "value": "展開部",
+          "display": "展開部"
+        },
+        {
+          "value": "序奏",
+          "display": "序奏"
+        }
+      ],
+      "answer": "展開部",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校音楽I教科書・音楽用語辞典",
+        "sourceFile": "music_terms.json"
+      }
+    },
+    {
+      "id": "music_terms-090",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "楽器と形式",
+      "prompt": "「A − B − A − C − A」のように主題Aが何度も戻る形式は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "ロンド形式は「輪舞曲」とも呼ばれ、中心となる主題 A が別の部分（エピソード）をはさみながら何度も巡ってくる形式です。協奏曲やソナタの最終楽章などによく使われます。",
+      "choices": [
+        {
+          "value": "ソナタ形式",
+          "display": "ソナタ形式"
+        },
+        {
+          "value": "変奏曲形式",
+          "display": "変奏曲形式"
+        },
+        {
+          "value": "ロンド形式",
+          "display": "ロンド形式"
+        }
+      ],
+      "answer": "ロンド形式",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校音楽I教科書・音楽用語辞典",
+        "sourceFile": "music_terms.json"
+      }
+    },
+    {
+      "id": "music_terms-091",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "楽器と形式",
+      "prompt": "フーガやカノンのように、複数の独立した旋律が対等にからみ合って進む音楽の書法（多声音楽）を何という？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "ポリフォニー（多声音楽）は、それぞれの声部が独立した旋律として対等に響き合う書法です。モノフォニーは単旋律のみ、ホモフォニーは主旋律を和音が支える書法を指します。",
+      "choices": [
+        {
+          "value": "ポリフォニー",
+          "display": "ポリフォニー"
+        },
+        {
+          "value": "モノフォニー",
+          "display": "モノフォニー"
+        },
+        {
+          "value": "ホモフォニー",
+          "display": "ホモフォニー"
+        }
+      ],
+      "answer": "ポリフォニー",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校音楽I教科書・音楽用語辞典",
+        "sourceFile": "music_terms.json"
+      }
+    },
+    {
+      "id": "music_terms-092",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "楽器と形式",
+      "prompt": "1つの主旋律を和音や伴奏が支える形で進む音楽の書法を何という？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "ホモフォニー（和声音楽）は、中心となる 1 つの旋律を和音や伴奏が支える書法です。複数の独立した旋律が対等に絡み合うポリフォニーと対比して説明されます。",
+      "choices": [
+        {
+          "value": "ポリフォニー",
+          "display": "ポリフォニー"
+        },
+        {
+          "value": "ホモフォニー",
+          "display": "ホモフォニー"
+        },
+        {
+          "value": "モノフォニー",
+          "display": "モノフォニー"
+        }
+      ],
+      "answer": "ホモフォニー",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校音楽I教科書・音楽用語辞典",
+        "sourceFile": "music_terms.json"
+      }
+    },
+    {
+      "id": "music_terms-093",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "楽器と形式",
+      "prompt": "雅楽の三管のうち、17本の竹管を束ね、和音を奏でる楽器は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "笙は複数の竹管を束ねた楽器で、複数の音を同時に奏でます。篳篥は主旋律を担う管楽器、龍笛は横笛です。",
+      "choices": [
+        {
+          "value": "笙（しょう）",
+          "display": "笙（しょう）"
+        },
+        {
+          "value": "篳篥（ひちりき）",
+          "display": "篳篥（ひちりき）"
+        },
+        {
+          "value": "龍笛（りゅうてき）",
+          "display": "龍笛（りゅうてき）"
+        }
+      ],
+      "answer": "笙（しょう）",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校音楽I教科書・音楽用語辞典",
+        "sourceFile": "music_terms.json"
+      }
+    },
+    {
+      "id": "music_terms-094",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "楽器と形式",
+      "prompt": "ヴァイオリンより少し大きく、主にハ音記号で記譜される弦楽器は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "ヴィオラはヴァイオリンと同じように肩に乗せて構えますが、ひと回り大きく、温かみのある中低音域を受け持ちます。楽譜では主にハ音記号（アルト記号）が使われます。",
+      "choices": [
+        {
+          "value": "ヴィオラ",
+          "display": "ヴィオラ"
+        },
+        {
+          "value": "チェロ",
+          "display": "チェロ"
+        },
+        {
+          "value": "コントラバス",
+          "display": "コントラバス"
+        }
+      ],
+      "answer": "ヴィオラ",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校音楽I教科書・音楽用語辞典",
+        "sourceFile": "music_terms.json"
+      }
+    },
+    {
+      "id": "music_terms-095",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "楽器と形式",
+      "prompt": "オーケストラの打楽器のうち、音の高さ（音程）を調律して演奏する楽器は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "ティンパニは釜状の胴に皮や膜を張った打楽器で、ペダルやねじで膜の張りを調整して特定の音の高さを出せます。シンバルやトライアングルは一定の音程を持たない打楽器です。",
+      "choices": [
+        {
+          "value": "シンバル",
+          "display": "シンバル"
+        },
+        {
+          "value": "ティンパニ",
+          "display": "ティンパニ"
+        },
+        {
+          "value": "トライアングル",
+          "display": "トライアングル"
+        }
+      ],
+      "answer": "ティンパニ",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校音楽I教科書・音楽用語辞典",
+        "sourceFile": "music_terms.json"
+      }
+    },
+    {
+      "id": "music_terms-096",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "楽器と形式",
+      "prompt": "オペラなどの冒頭で演奏される導入的な楽曲を何という？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "序曲（オーバーチュア）は、オペラなどの冒頭で演奏される導入的な楽曲です。アリアは独唱曲、フィナーレは終曲を指します。",
+      "choices": [
+        {
+          "value": "アリア（詠唱）",
+          "display": "アリア（詠唱）"
+        },
+        {
+          "value": "フィナーレ（終曲）",
+          "display": "フィナーレ（終曲）"
+        },
+        {
+          "value": "序曲（オーバーチュア）",
+          "display": "序曲（オーバーチュア）"
+        }
+      ],
+      "answer": "序曲（オーバーチュア）",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校音楽I教科書・音楽用語辞典",
+        "sourceFile": "music_terms.json"
+      }
+    }
+  ]
+}

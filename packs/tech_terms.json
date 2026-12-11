@@ -1,0 +1,3000 @@
+{
+  "schemaVersion": 1,
+  "pack": {
+    "id": "study.content.tech_terms",
+    "version": 1,
+    "title": "技術用語",
+    "mode": "single",
+    "gradeBand": [
+      "中2",
+      "中3",
+      "高1"
+    ],
+    "settings": {
+      "choiceCount": 3,
+      "shuffleEachPresentation": true
+    },
+    "source": {
+      "path": "content/tech_terms.json",
+      "adoptionStatus": "DONE"
+    }
+  },
+  "items": [
+    {
+      "id": "tech_terms-001",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "材料と加工",
+      "prompt": "木材の繊維に沿った方向に切ることを何という？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "木材の繊維と平行な方向に切ることを縦びきといいます。繊維を断ち切る向きに切るのが横びきで、繊維に対して斜めに切るのが斜めびきです。",
+      "choices": [
+        {
+          "value": "縦びき",
+          "display": "縦びき"
+        },
+        {
+          "value": "横びき",
+          "display": "横びき"
+        },
+        {
+          "value": "斜めびき",
+          "display": "斜めびき"
+        }
+      ],
+      "answer": "縦びき",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校技術・家庭（技術分野）・材料と加工の技術",
+        "sourceFile": "tech_terms.json"
+      }
+    },
+    {
+      "id": "tech_terms-002",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "材料と加工",
+      "prompt": "木材の繊維を断ち切る方向に切ることを何という？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "木材の繊維に対して直角に近い向きで繊維を断ち切って切ることを横びきといいます。繊維に沿った向きに切るのが縦びきで、板の内側を丸く切り抜くのがくり抜きです。",
+      "choices": [
+        {
+          "value": "縦びき",
+          "display": "縦びき"
+        },
+        {
+          "value": "横びき",
+          "display": "横びき"
+        },
+        {
+          "value": "くり抜き",
+          "display": "くり抜き"
+        }
+      ],
+      "answer": "横びき",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校技術・家庭（技術分野）・材料と加工の技術",
+        "sourceFile": "tech_terms.json"
+      }
+    },
+    {
+      "id": "tech_terms-003",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "材料と加工",
+      "prompt": "丸太を年輪の接線方向に切り出した板に現れる、山形の木目は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "丸太の中心から外れた部分を切り出したときに現れる山形の木目を板目といいます。中心付近を通ってまっすぐな線状に現れる木目が柾目で、枝の跡として残る部分が節です。",
+      "choices": [
+        {
+          "value": "柾目",
+          "display": "柾目"
+        },
+        {
+          "value": "節",
+          "display": "節"
+        },
+        {
+          "value": "板目",
+          "display": "板目"
+        }
+      ],
+      "answer": "板目",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校技術・家庭（技術分野）・木材の特徴",
+        "sourceFile": "tech_terms.json"
+      }
+    },
+    {
+      "id": "tech_terms-004",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "材料と加工",
+      "prompt": "丸太の中心付近を年輪とほぼ垂直に切り出した板に現れる、まっすぐな木目は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "年輪を横切るように切り出してできる平行でまっすぐな木目を柾目といい、板目に比べてそりにくい性質があります。木口は繊維の断面が見えている切り口の面を指します。",
+      "choices": [
+        {
+          "value": "柾目（まさめ）",
+          "display": "柾目（まさめ）"
+        },
+        {
+          "value": "板目（いため）",
+          "display": "板目（いため）"
+        },
+        {
+          "value": "木口（こぐち）",
+          "display": "木口（こぐち）"
+        }
+      ],
+      "answer": "柾目（まさめ）",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校技術・家庭（技術分野）・木材の特徴",
+        "sourceFile": "tech_terms.json"
+      }
+    },
+    {
+      "id": "tech_terms-005",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "材料と加工",
+      "prompt": "薄い板を繊維の方向が1枚ごとに直交するように奇数枚貼り合わせた木質材料は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "合板は薄い板（単板）の繊維の向きを交互に直交させて貼り合わせた材料で、そりや割れを抑えやすい特徴があります。集成材は角材や板の繊維方向をそろえて接着した材料、MDFは木材の繊維を接着剤で固めたボードです。",
+      "choices": [
+        {
+          "value": "集成材",
+          "display": "集成材"
+        },
+        {
+          "value": "合板",
+          "display": "合板"
+        },
+        {
+          "value": "MDF",
+          "display": "MDF"
+        }
+      ],
+      "answer": "合板",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校技術・家庭（技術分野）・木質材料",
+        "sourceFile": "tech_terms.json"
+      }
+    },
+    {
+      "id": "tech_terms-006",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "材料と加工",
+      "prompt": "木材の切り口のうち、繊維の断面が正面に見えている面を何という？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "木材を繊維と垂直に切ったときにできる断面を木口（こぐち）といい、水分を吸いやすい面です。細長い側面で繊維が縦に見える面を木端（こば）、山形の木目の面を板目といいます。",
+      "choices": [
+        {
+          "value": "板目",
+          "display": "板目"
+        },
+        {
+          "value": "木口",
+          "display": "木口"
+        },
+        {
+          "value": "木端",
+          "display": "木端"
+        }
+      ],
+      "answer": "木口",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校技術・家庭（技術分野）・木材の構造",
+        "sourceFile": "tech_terms.json"
+      }
+    },
+    {
+      "id": "tech_terms-007",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "材料と加工",
+      "prompt": "第三角法による正投影図で、品物を真正面から見て描いた図を何という？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "正面図は品物の特徴がよくわかる正面方向から見た図で、投影図の基準になります。真上から見た図は平面図、右側から見た図は右側面図といいます。",
+      "choices": [
+        {
+          "value": "平面図",
+          "display": "平面図"
+        },
+        {
+          "value": "右側面図",
+          "display": "右側面図"
+        },
+        {
+          "value": "正面図",
+          "display": "正面図"
+        }
+      ],
+      "answer": "正面図",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校技術・家庭（技術分野）・設計と製図",
+        "sourceFile": "tech_terms.json"
+      }
+    },
+    {
+      "id": "tech_terms-008",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "材料と加工",
+      "prompt": "製図において、品物の見える輪郭（外形）を表すのに用いる線は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "図面で品物の見える部分の外形は太い実線（外形線）で描きます。隠れて見えない部分の線には破線（かくれ線）、中心位置を示す線には一点鎖線（中心線）を使います。",
+      "choices": [
+        {
+          "value": "太い実線",
+          "display": "太い実線"
+        },
+        {
+          "value": "破線",
+          "display": "破線"
+        },
+        {
+          "value": "一点鎖線",
+          "display": "一点鎖線"
+        }
+      ],
+      "answer": "太い実線",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校技術・家庭（技術分野）・設計と製図",
+        "sourceFile": "tech_terms.json"
+      }
+    },
+    {
+      "id": "tech_terms-009",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "材料と加工",
+      "prompt": "金属板をたたいて広げる加工に利用する性質は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "金属を薄く押し広げられる性質を展性といいます。細長い線のように引き伸ばせる性質が延性、力を除くと元の形に戻る性質が弾性です。",
+      "choices": [
+        {
+          "value": "弾性",
+          "display": "弾性"
+        },
+        {
+          "value": "展性",
+          "display": "展性"
+        },
+        {
+          "value": "延性",
+          "display": "延性"
+        }
+      ],
+      "answer": "展性",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校技術・家庭（技術分野）・金属材料の性質",
+        "sourceFile": "tech_terms.json"
+      }
+    },
+    {
+      "id": "tech_terms-010",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "材料と加工",
+      "prompt": "金属を細長い針金や線のように引き伸ばすことができる性質は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "金属をちぎれずに細長く引き伸ばせる性質を延性といいます。薄く広げられる性質は展性、力を加えても変形しにくい性質は剛性です。",
+      "choices": [
+        {
+          "value": "展性",
+          "display": "展性"
+        },
+        {
+          "value": "剛性",
+          "display": "剛性"
+        },
+        {
+          "value": "延性",
+          "display": "延性"
+        }
+      ],
+      "answer": "延性",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校技術・家庭（技術分野）・金属材料の性質",
+        "sourceFile": "tech_terms.json"
+      }
+    },
+    {
+      "id": "tech_terms-011",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "材料と加工",
+      "prompt": "材料を切り出す前に、寸法を測って切断位置や穴あけ位置の印をつける作業は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "図面をもとに材料の表面へ切り取り線や穴の中心などの目印をつける工程をけがきといいます。加工後に表面を整える工程が仕上げ、塗料を塗る工程が塗装です。",
+      "choices": [
+        {
+          "value": "けがき",
+          "display": "けがき"
+        },
+        {
+          "value": "仕上げ",
+          "display": "仕上げ"
+        },
+        {
+          "value": "塗装",
+          "display": "塗装"
+        }
+      ],
+      "answer": "けがき",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校技術・家庭（技術分野）・材料の加工工程",
+        "sourceFile": "tech_terms.json"
+      }
+    },
+    {
+      "id": "tech_terms-012",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "材料と加工",
+      "prompt": "部品を切ったあとに、表面の凹凸や角をやすりなどでなめらかに整える工程は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "組み立てやすさや手触り・見た目を整えるために表面を削ったり磨いたりする作業を仕上げといいます。印をつける作業がけがき、部品どうしをつなぐ作業が接合です。",
+      "choices": [
+        {
+          "value": "けがき",
+          "display": "けがき"
+        },
+        {
+          "value": "仕上げ",
+          "display": "仕上げ"
+        },
+        {
+          "value": "接合",
+          "display": "接合"
+        }
+      ],
+      "answer": "仕上げ",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校技術・家庭（技術分野）・材料の加工工程",
+        "sourceFile": "tech_terms.json"
+      }
+    },
+    {
+      "id": "tech_terms-013",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "材料と加工",
+      "prompt": "加工した複数の部品を、くぎ・ねじ・接着剤などを使って組み立ててつなぐ工程は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "部品どうしを固定して1つの製品に組み立てる工程を接合といいます。材料を切る作業が切断、材料のゆがみや曲がりを直す作業が矯正です。",
+      "choices": [
+        {
+          "value": "切断",
+          "display": "切断"
+        },
+        {
+          "value": "矯正",
+          "display": "矯正"
+        },
+        {
+          "value": "接合",
+          "display": "接合"
+        }
+      ],
+      "answer": "接合",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校技術・家庭（技術分野）・材料の加工工程",
+        "sourceFile": "tech_terms.json"
+      }
+    },
+    {
+      "id": "tech_terms-014",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "材料と加工",
+      "prompt": "製品の表面に塗料やニスを塗り、水気や汚れから保護して見た目も美しくする工程は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "材料の表面を塗料の膜でおおい、腐食や吸湿を防ぎながら美しさを高める作業を塗装といいます。けがきは印をつける作業、穴あけは材料に穴を通す加工です。",
+      "choices": [
+        {
+          "value": "塗装",
+          "display": "塗装"
+        },
+        {
+          "value": "けがき",
+          "display": "けがき"
+        },
+        {
+          "value": "穴あけ",
+          "display": "穴あけ"
+        }
+      ],
+      "answer": "塗装",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校技術・家庭（技術分野）・材料の加工工程",
+        "sourceFile": "tech_terms.json"
+      }
+    },
+    {
+      "id": "tech_terms-015",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "材料と加工",
+      "prompt": "小さな角材や板を、繊維の方向をそろえて並べて接着剤で貼り合わせた木質材料は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "集成材はひき板や小角材の節などを取り除き、繊維方向をそろえて接着した材料で、強度が安定しやすい特徴があります。合板は単板を直交させて貼った材料、パーティクルボードは木片を接着剤で固めた板です。",
+      "choices": [
+        {
+          "value": "合板",
+          "display": "合板"
+        },
+        {
+          "value": "集成材",
+          "display": "集成材"
+        },
+        {
+          "value": "パーティクルボード",
+          "display": "パーティクルボード"
+        }
+      ],
+      "answer": "集成材",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校技術・家庭（技術分野）・木質材料",
+        "sourceFile": "tech_terms.json"
+      }
+    },
+    {
+      "id": "tech_terms-016",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "材料と加工",
+      "prompt": "鉄を主成分とし、少量の炭素を含ませて強さや加工しやすさを高めた合金は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "鉄にわずかな炭素を加えた合金を鋼といい、建築材や機械部品に広く使われます。黄銅は銅と亜鉛の合金、青銅は銅とすずの合金です。",
+      "choices": [
+        {
+          "value": "黄銅",
+          "display": "黄銅"
+        },
+        {
+          "value": "青銅",
+          "display": "青銅"
+        },
+        {
+          "value": "鋼",
+          "display": "鋼"
+        }
+      ],
+      "answer": "鋼",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校技術・家庭（技術分野）・金属材料",
+        "sourceFile": "tech_terms.json"
+      }
+    },
+    {
+      "id": "tech_terms-017",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "材料と加工",
+      "prompt": "加熱すると軟らかくなり、冷やすと固まる性質をくり返し示すプラスチックの分類は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "熱可塑性樹脂は、加熱で軟らかくなり、冷却で固まるため再成形できます。熱硬化性樹脂は再加熱しても溶けません。",
+      "choices": [
+        {
+          "value": "熱可塑性樹脂",
+          "display": "熱可塑性樹脂"
+        },
+        {
+          "value": "熱硬化性樹脂",
+          "display": "熱硬化性樹脂"
+        },
+        {
+          "value": "複合材料",
+          "display": "複合材料"
+        }
+      ],
+      "answer": "熱可塑性樹脂",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校技術・家庭（技術分野）・プラスチック材料",
+        "sourceFile": "tech_terms.json"
+      }
+    },
+    {
+      "id": "tech_terms-018",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "材料と加工",
+      "prompt": "加熱して一度固まると、再び温めても軟らかくならない性質をもつプラスチックは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "フェノール樹脂やメラミン樹脂などの熱硬化性樹脂は熱に強く、配線器具や食器などに使われます。熱可塑性樹脂は加熱で軟らかくなる樹脂、生分解性プラスチックは微生物の働きで分解される樹脂です。",
+      "choices": [
+        {
+          "value": "熱可塑性樹脂",
+          "display": "熱可塑性樹脂"
+        },
+        {
+          "value": "熱硬化性樹脂",
+          "display": "熱硬化性樹脂"
+        },
+        {
+          "value": "生分解性プラスチック",
+          "display": "生分解性プラスチック"
+        }
+      ],
+      "answer": "熱硬化性樹脂",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校技術・家庭（技術分野）・プラスチック材料",
+        "sourceFile": "tech_terms.json"
+      }
+    },
+    {
+      "id": "tech_terms-019",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "材料と加工",
+      "prompt": "銅と亜鉛の合金で、金管楽器や五円硬貨などの材料に使われるものは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "銅に亜鉛を加えた合金を黄銅（真鍮）といい、加工しやすく光沢があります。青銅は銅とすずの合金、ジュラルミンはアルミニウムに銅などを加えた軽量な合金です。",
+      "choices": [
+        {
+          "value": "青銅",
+          "display": "青銅"
+        },
+        {
+          "value": "ジュラルミン",
+          "display": "ジュラルミン"
+        },
+        {
+          "value": "黄銅",
+          "display": "黄銅"
+        }
+      ],
+      "answer": "黄銅",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校技術・家庭・金属材料と合金",
+        "sourceFile": "tech_terms.json"
+      }
+    },
+    {
+      "id": "tech_terms-020",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "材料と加工",
+      "prompt": "鉄にクロムやニッケルなどを加えて、さびにくくした合金は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "ステンレス鋼は表面に薄い保護膜ができるためさびにくく、台所用品や建築材料などに利用されます。鋳鉄は炭素を多く含み型に流して作りやすい鉄合金、青銅は銅とすずの合金です。",
+      "choices": [
+        {
+          "value": "ステンレス鋼",
+          "display": "ステンレス鋼"
+        },
+        {
+          "value": "鋳鉄",
+          "display": "鋳鉄"
+        },
+        {
+          "value": "青銅",
+          "display": "青銅"
+        }
+      ],
+      "answer": "ステンレス鋼",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校技術・家庭・金属材料と合金",
+        "sourceFile": "tech_terms.json"
+      }
+    },
+    {
+      "id": "tech_terms-021",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "材料と加工",
+      "prompt": "性質の異なる2種類以上の材料を組み合わせ、それぞれの長所を生かした材料は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "プラスチックにガラス繊維などを混ぜたFRPのような材料を複合材料といい、軽さと強さを両立させる用途に使われます。単一材料は1種類の素材のみのもの、天然材料は自然界からそのまま得られる素材です。",
+      "choices": [
+        {
+          "value": "単一材料",
+          "display": "単一材料"
+        },
+        {
+          "value": "複合材料",
+          "display": "複合材料"
+        },
+        {
+          "value": "天然材料",
+          "display": "天然材料"
+        }
+      ],
+      "answer": "複合材料",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校技術・家庭・新素材と複合材料",
+        "sourceFile": "tech_terms.json"
+      }
+    },
+    {
+      "id": "tech_terms-022",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "材料と加工",
+      "prompt": "材料に力を加えて変形させたあと、力を取り除いても元の形に戻らず変形が残る性質は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "塑性（そせい）は力を抜いても形が元に戻らない性質で、金属の曲げ加工やプレス加工に利用されます。弾性は力を抜くと元に戻る性質、剛性は力に対して曲がりにくい性質です。",
+      "choices": [
+        {
+          "value": "弾性",
+          "display": "弾性"
+        },
+        {
+          "value": "剛性",
+          "display": "剛性"
+        },
+        {
+          "value": "塑性",
+          "display": "塑性"
+        }
+      ],
+      "answer": "塑性",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校工業基礎・材料の性質",
+        "sourceFile": "tech_terms.json"
+      }
+    },
+    {
+      "id": "tech_terms-023",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "材料と加工",
+      "prompt": "鋼などの金属を一定の温度まで加熱したあと急冷・徐冷して、硬さや粘り強さを調整する加工は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "焼き入れや焼き戻しなどの熱処理を行うと、金属の内部組織が変わって目的に合った硬さや強さを得られます。鋳造は溶かした金属を型に流す方法、表面処理はめっきなど表面の性質を変える処理です。",
+      "choices": [
+        {
+          "value": "熱処理",
+          "display": "熱処理"
+        },
+        {
+          "value": "鋳造",
+          "display": "鋳造"
+        },
+        {
+          "value": "表面処理",
+          "display": "表面処理"
+        }
+      ],
+      "answer": "熱処理",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校工業基礎・金属の熱処理",
+        "sourceFile": "tech_terms.json"
+      }
+    },
+    {
+      "id": "tech_terms-024",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "材料と加工",
+      "prompt": "高温で溶かした金属を砂型などの鋳型に流し込み、冷やし固めて形を作る加工法は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "溶かした金属を型に流して複雑な形の部品を作る方法を鋳造といいます。金属をたたいて鍛えながら成形する方法が鍛造、ローラーの間を通して板や棒にする方法が圧延です。",
+      "choices": [
+        {
+          "value": "鍛造",
+          "display": "鍛造"
+        },
+        {
+          "value": "鋳造",
+          "display": "鋳造"
+        },
+        {
+          "value": "圧延",
+          "display": "圧延"
+        }
+      ],
+      "answer": "鋳造",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校工業基礎・素形材加工",
+        "sourceFile": "tech_terms.json"
+      }
+    },
+    {
+      "id": "tech_terms-025",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "エネルギー変換",
+      "prompt": "電気エネルギーを運動エネルギー（回転など）に変える装置は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "モーター（電動機）は電流と磁界の働きを利用して回転運動を生み出す装置です。発電機は運動エネルギーから電気を作る装置、変圧器は交流の電圧を変える装置です。",
+      "choices": [
+        {
+          "value": "発電機",
+          "display": "発電機"
+        },
+        {
+          "value": "変圧器",
+          "display": "変圧器"
+        },
+        {
+          "value": "モーター",
+          "display": "モーター"
+        }
+      ],
+      "answer": "モーター",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校技術・家庭（技術分野）・エネルギー変換の技術",
+        "sourceFile": "tech_terms.json"
+      }
+    },
+    {
+      "id": "tech_terms-026",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "エネルギー変換",
+      "prompt": "回転などの運動エネルギーを電気エネルギーに変える装置は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "発電機はコイルや磁石を動かして電磁誘導により電気を作り出す装置です。モーターは電気で動きを作る装置、コンデンサは電気を一時的に蓄える電子部品です。",
+      "choices": [
+        {
+          "value": "発電機",
+          "display": "発電機"
+        },
+        {
+          "value": "モーター",
+          "display": "モーター"
+        },
+        {
+          "value": "コンデンサ",
+          "display": "コンデンサ"
+        }
+      ],
+      "answer": "発電機",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校技術・家庭（技術分野）・発電の仕組み",
+        "sourceFile": "tech_terms.json"
+      }
+    },
+    {
+      "id": "tech_terms-027",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "エネルギー変換",
+      "prompt": "電磁誘導を利用して、交流の電圧の大きさを高くしたり低くしたりする装置は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "変圧器（トランス）は送電に適した高い電圧や家庭で使える低い電圧へ交流の電圧を変えます。蓄電池は電気を化学エネルギーとして蓄える装置、整流器は交流を直流に変える装置です。",
+      "choices": [
+        {
+          "value": "蓄電池",
+          "display": "蓄電池"
+        },
+        {
+          "value": "変圧器",
+          "display": "変圧器"
+        },
+        {
+          "value": "整流器",
+          "display": "整流器"
+        }
+      ],
+      "answer": "変圧器",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校技術・家庭（技術分野）・送電と変電",
+        "sourceFile": "tech_terms.json"
+      }
+    },
+    {
+      "id": "tech_terms-028",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "エネルギー変換",
+      "prompt": "乾電池から流れる電流のように、流れる向きが時間によって変わらない電流は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "プラス極からマイナス極へ一定の向きに流れる電流を直流といいます。向きと大きさが周期的に変わる電流が交流で、磁界の変化で生じる電流が誘導電流です。",
+      "choices": [
+        {
+          "value": "交流",
+          "display": "交流"
+        },
+        {
+          "value": "誘導電流",
+          "display": "誘導電流"
+        },
+        {
+          "value": "直流",
+          "display": "直流"
+        }
+      ],
+      "answer": "直流",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校技術・家庭（技術分野）・電気エネルギーの利用",
+        "sourceFile": "tech_terms.json"
+      }
+    },
+    {
+      "id": "tech_terms-029",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "エネルギー変換",
+      "prompt": "家庭用電源の交流を、モーターで使う適切な電圧に変える装置は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "変圧器は交流の電圧を上げ下げする装置です。整流器は交流を直流に変え、発電機は機械エネルギーを電気エネルギーに変えます。",
+      "choices": [
+        {
+          "value": "変圧器",
+          "display": "変圧器"
+        },
+        {
+          "value": "整流器",
+          "display": "整流器"
+        },
+        {
+          "value": "発電機",
+          "display": "発電機"
+        }
+      ],
+      "answer": "変圧器",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校技術・家庭（技術分野）・電気エネルギーの利用",
+        "sourceFile": "tech_terms.json"
+      }
+    },
+    {
+      "id": "tech_terms-030",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "エネルギー変換",
+      "prompt": "電流の流れにくさを表す量（単位はオーム Ω）を何という？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "電気抵抗は電流の流れを妨げる度合いを表す量で、単位にはオーム（Ω）を使います。電圧は電流を流そうとする働き（単位 V）、電力は1秒あたりの電気エネルギー（単位 W）です。",
+      "choices": [
+        {
+          "value": "電圧",
+          "display": "電圧"
+        },
+        {
+          "value": "電気抵抗",
+          "display": "電気抵抗"
+        },
+        {
+          "value": "電力",
+          "display": "電力"
+        }
+      ],
+      "answer": "電気抵抗",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校技術・家庭（技術分野）・電気回路の基本",
+        "sourceFile": "tech_terms.json"
+      }
+    },
+    {
+      "id": "tech_terms-031",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "エネルギー変換",
+      "prompt": "1秒あたりに消費または供給される電気エネルギーの大きさを表す量（単位はワット W）は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "直流回路では、電力は電圧と電流の積で求められ、単位はワット（W）です。電力量は電力と時間から求めるエネルギー量、電流は電気の流れの大きさを表します。",
+      "choices": [
+        {
+          "value": "電力量",
+          "display": "電力量"
+        },
+        {
+          "value": "電流",
+          "display": "電流"
+        },
+        {
+          "value": "電力",
+          "display": "電力"
+        }
+      ],
+      "answer": "電力",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校技術・家庭（技術分野）・電力と電力量",
+        "sourceFile": "tech_terms.json"
+      }
+    },
+    {
+      "id": "tech_terms-032",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "エネルギー変換",
+      "prompt": "周囲に同じ間隔で歯を刻み、かみ合わせて回転の速さや向き、力を伝える機械部品は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "歯車は歯数の組み合わせを変えることで回転速度や力を調整しながら確実に回転を伝えられます。プーリはベルトをかけて動力を伝える円盤、ベアリングは軸の摩擦を減らして支える部品です。",
+      "choices": [
+        {
+          "value": "歯車",
+          "display": "歯車"
+        },
+        {
+          "value": "プーリ",
+          "display": "プーリ"
+        },
+        {
+          "value": "ベアリング",
+          "display": "ベアリング"
+        }
+      ],
+      "answer": "歯車",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校技術・家庭（技術分野）・運動の伝達機構",
+        "sourceFile": "tech_terms.json"
+      }
+    },
+    {
+      "id": "tech_terms-033",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "エネルギー変換",
+      "prompt": "自動車エンジンのピストンのように、回転運動と往復運動を相互に変換する仕組みは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "クランク機構は曲がった軸や偏心した腕を利用して、回転運動を往復運動に変えたり、往復運動を回転に変えたりします。歯車機構とベルト伝動は回転運動を別の軸へ伝える仕組みです。",
+      "choices": [
+        {
+          "value": "歯車機構",
+          "display": "歯車機構"
+        },
+        {
+          "value": "クランク機構",
+          "display": "クランク機構"
+        },
+        {
+          "value": "ベルト伝動",
+          "display": "ベルト伝動"
+        }
+      ],
+      "answer": "クランク機構",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校技術・家庭（技術分野）・リンクとクランク機構",
+        "sourceFile": "tech_terms.json"
+      }
+    },
+    {
+      "id": "tech_terms-034",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "エネルギー変換",
+      "prompt": "回転軸に取り付けた非円形の板の輪郭に沿って、棒などを決まった動きで往復させる部品は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "カムは板の輪郭の形を工夫することで、回転に合わせて相手部品を押したり戻したりする動きを作れます。クランクは軸と腕で回転と往復を伝える部品、スプロケットはチェーンとかみ合う歯車です。",
+      "choices": [
+        {
+          "value": "クランク",
+          "display": "クランク"
+        },
+        {
+          "value": "スプロケット",
+          "display": "スプロケット"
+        },
+        {
+          "value": "カム",
+          "display": "カム"
+        }
+      ],
+      "answer": "カム",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校技術・家庭（技術分野）・カム機構",
+        "sourceFile": "tech_terms.json"
+      }
+    },
+    {
+      "id": "tech_terms-035",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "エネルギー変換",
+      "prompt": "石炭・石油・天然ガスなどを燃やして発生させた蒸気でタービンを回し、発電する方法は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "火力発電は燃料を燃やした熱エネルギーでお湯を沸かし、高圧の蒸気でタービンと発電機を回します。水力発電は水の落差を利用し、地熱発電は地下の熱から得られる蒸気を利用します。",
+      "choices": [
+        {
+          "value": "火力発電",
+          "display": "火力発電"
+        },
+        {
+          "value": "水力発電",
+          "display": "水力発電"
+        },
+        {
+          "value": "地熱発電",
+          "display": "地熱発電"
+        }
+      ],
+      "answer": "火力発電",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校技術・家庭（技術分野）・発電の方法",
+        "sourceFile": "tech_terms.json"
+      }
+    },
+    {
+      "id": "tech_terms-036",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "エネルギー変換",
+      "prompt": "高い所にある水の落下するエネルギーで水車を回して電気を作る方法は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "水力発電はダムなどでためた水の位置エネルギーを運動エネルギーに変えて水車を回し発電します。風力発電は風の力で羽根を回し、太陽光発電は太陽電池で光のエネルギーを直接電気に変えます。",
+      "choices": [
+        {
+          "value": "風力発電",
+          "display": "風力発電"
+        },
+        {
+          "value": "水力発電",
+          "display": "水力発電"
+        },
+        {
+          "value": "太陽光発電",
+          "display": "太陽光発電"
+        }
+      ],
+      "answer": "水力発電",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校技術・家庭（技術分野）・発電の方法",
+        "sourceFile": "tech_terms.json"
+      }
+    },
+    {
+      "id": "tech_terms-037",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "エネルギー変換",
+      "prompt": "電流を決められた一方向にだけ流し、逆向きにはほとんど流さない性質をもつ電子部品は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "ダイオードは整流作用をもち、交流を直流に整える回路や保護回路などに使われます。抵抗器は電流の大きさを調整する部品、コンデンサは電気を一時的に蓄える部品です。",
+      "choices": [
+        {
+          "value": "抵抗器",
+          "display": "抵抗器"
+        },
+        {
+          "value": "コンデンサ",
+          "display": "コンデンサ"
+        },
+        {
+          "value": "ダイオード",
+          "display": "ダイオード"
+        }
+      ],
+      "answer": "ダイオード",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校技術・家庭（技術分野）・電気回路の部品",
+        "sourceFile": "tech_terms.json"
+      }
+    },
+    {
+      "id": "tech_terms-038",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "エネルギー変換",
+      "prompt": "2枚の電極を向かい合わせた構造で、電気を一時的に蓄えたり放出したりする電子部品は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "コンデンサは電圧を安定させたり電気の波をなめらかにしたりするために回路に組み込まれます。ダイオードは一方向に電流を流す部品、トランジスタは小さな信号で大きな電流を制御・増幅する部品です。",
+      "choices": [
+        {
+          "value": "コンデンサ",
+          "display": "コンデンサ"
+        },
+        {
+          "value": "ダイオード",
+          "display": "ダイオード"
+        },
+        {
+          "value": "トランジスタ",
+          "display": "トランジスタ"
+        }
+      ],
+      "answer": "コンデンサ",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校技術・家庭（技術分野）・電気回路の部品",
+        "sourceFile": "tech_terms.json"
+      }
+    },
+    {
+      "id": "tech_terms-039",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "エネルギー変換",
+      "prompt": "小さな電流や電圧の変化を使って、大きな電流のオン・オフや増幅を行う半導体部品は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "トランジスタはスイッチングや信号の増幅に使われ、現代の電子機器に欠かせない部品です。抵抗器は電流を抑える部品、ヒューズは過電流が流れたときに切れて回路を守る部品です。",
+      "choices": [
+        {
+          "value": "抵抗器",
+          "display": "抵抗器"
+        },
+        {
+          "value": "トランジスタ",
+          "display": "トランジスタ"
+        },
+        {
+          "value": "ヒューズ",
+          "display": "ヒューズ"
+        }
+      ],
+      "answer": "トランジスタ",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校技術・家庭（技術分野）・電気回路の部品",
+        "sourceFile": "tech_terms.json"
+      }
+    },
+    {
+      "id": "tech_terms-040",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "エネルギー変換",
+      "prompt": "定格を超える大きな電流が流れたときに熱で自ら溶けて切れ、機器や配線を守る部品は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "ヒューズは回路に過電流が流れた際、電線が過熱して火災になる前に自ら切れて電流を遮断します。スイッチは人の操作などで回路を開閉する部品、コイルは導線を巻いて磁界を作る部品です。",
+      "choices": [
+        {
+          "value": "スイッチ",
+          "display": "スイッチ"
+        },
+        {
+          "value": "コイル",
+          "display": "コイル"
+        },
+        {
+          "value": "ヒューズ",
+          "display": "ヒューズ"
+        }
+      ],
+      "answer": "ヒューズ",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校技術・家庭（技術分野）・電気回路の保護",
+        "sourceFile": "tech_terms.json"
+      }
+    },
+    {
+      "id": "tech_terms-041",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "エネルギー変換",
+      "prompt": "太陽光・風力・水力・地熱など、自然の営みの中でくり返し補われ枯渇しにくいエネルギーの総称は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "再生可能エネルギーは発電時などに二酸化炭素の排出を抑えやすく、持続可能な社会に向けて活用が進められています。化石燃料エネルギーは石油や石炭などの有限な資源、一次エネルギーは自然界から採取したままの変換前エネルギーを指します。",
+      "choices": [
+        {
+          "value": "再生可能エネルギー",
+          "display": "再生可能エネルギー"
+        },
+        {
+          "value": "化石燃料エネルギー",
+          "display": "化石燃料エネルギー"
+        },
+        {
+          "value": "一次エネルギー",
+          "display": "一次エネルギー"
+        }
+      ],
+      "answer": "再生可能エネルギー",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校技術・家庭・エネルギー資源と環境",
+        "sourceFile": "tech_terms.json"
+      }
+    },
+    {
+      "id": "tech_terms-042",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "エネルギー変換",
+      "prompt": "植物や家畜のふん尿など、生物由来の有機性資源を燃料や発電に利用するエネルギーは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "木くずや生ごみ、農作物の残りなどをガスや燃料に変えて利用するものをバイオマスエネルギーといいます。地熱エネルギーは地下のマグマなどの熱、潮力エネルギーは潮の満ち引きを利用したエネルギーです。",
+      "choices": [
+        {
+          "value": "地熱エネルギー",
+          "display": "地熱エネルギー"
+        },
+        {
+          "value": "バイオマスエネルギー",
+          "display": "バイオマスエネルギー"
+        },
+        {
+          "value": "潮力エネルギー",
+          "display": "潮力エネルギー"
+        }
+      ],
+      "answer": "バイオマスエネルギー",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校技術・家庭・再生可能エネルギー",
+        "sourceFile": "tech_terms.json"
+      }
+    },
+    {
+      "id": "tech_terms-043",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "エネルギー変換",
+      "prompt": "エアコンなどのモーター回転数を制御し、省エネに役立つ装置は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "インバータは太陽光発電の直流電力を交流に変えたり、エアコンなどのモーターを効率よく制御したりするのに使われます。整流器は交流を直流に変える装置、変流器は大きな交流電流を測定しやすい大きさに変える装置です。",
+      "choices": [
+        {
+          "value": "コンデンサ",
+          "display": "コンデンサ"
+        },
+        {
+          "value": "変圧器",
+          "display": "変圧器"
+        },
+        {
+          "value": "インバータ",
+          "display": "インバータ"
+        }
+      ],
+      "answer": "インバータ",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校工業基礎・電力変換と省エネルギー",
+        "sourceFile": "tech_terms.json"
+      }
+    },
+    {
+      "id": "tech_terms-044",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "エネルギー変換",
+      "prompt": "発電と同時に発生する熱も捨てずに回収し、給湯や冷暖房に利用してエネルギー効率を高める仕組みは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "コージェネレーション（熱電併給）は電気と熱を無駄なく取り出して使うため、総合的なエネルギー利用効率を高められます。スマートグリッドは情報技術で電力網を調整する仕組み、ポンプ揚水は余剰電力で水をくみ上げて蓄える仕組みです。",
+      "choices": [
+        {
+          "value": "コージェネレーション",
+          "display": "コージェネレーション"
+        },
+        {
+          "value": "スマートグリッド",
+          "display": "スマートグリッド"
+        },
+        {
+          "value": "ポンプ揚水",
+          "display": "ポンプ揚水"
+        }
+      ],
+      "answer": "コージェネレーション",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校工業基礎・エネルギーの有効利用",
+        "sourceFile": "tech_terms.json"
+      }
+    },
+    {
+      "id": "tech_terms-045",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "エネルギー変換",
+      "prompt": "電力を作る側と使う側を情報通信技術で結び、電力の供給と消費を効率よく調整する次世代送電網は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "スマートグリッドは発電量や使用量を細かく把握して電力を安定供給する送電網です。コージェネレーションは熱と電気を同時に利用する仕組み、インバータは直流を交流などに変換する装置です。",
+      "choices": [
+        {
+          "value": "コージェネレーション",
+          "display": "コージェネレーション"
+        },
+        {
+          "value": "スマートグリッド",
+          "display": "スマートグリッド"
+        },
+        {
+          "value": "インバータ",
+          "display": "インバータ"
+        }
+      ],
+      "answer": "スマートグリッド",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校技術・家庭・新しいエネルギー社会",
+        "sourceFile": "tech_terms.json"
+      }
+    },
+    {
+      "id": "tech_terms-046",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "エネルギー変換",
+      "prompt": "リチウムイオン電池のように、放電したあとに充電してくり返し使うことができる電池の総称は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "充電によって化学反応を元に戻し、くり返し使える電池を二次電池（蓄電池）といいます。使い切りで充電を前提としないのが一次電池、光のエネルギーを直接電気に変えるのが太陽電池です。",
+      "choices": [
+        {
+          "value": "一次電池",
+          "display": "一次電池"
+        },
+        {
+          "value": "太陽電池",
+          "display": "太陽電池"
+        },
+        {
+          "value": "二次電池",
+          "display": "二次電池"
+        }
+      ],
+      "answer": "二次電池",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校工業基礎・電池の分類",
+        "sourceFile": "tech_terms.json"
+      }
+    },
+    {
+      "id": "tech_terms-047",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "エネルギー変換",
+      "prompt": "マンガン乾電池やアルカリ乾電池のように、使い切りで原則として充電できない電池の分類は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "一度放電しきると充電して元の状態に戻せない電池を一次電池といいます。充電して何度も使える電池が二次電池、水素と酸素の反応などで発電し続ける電池が燃料電池です。",
+      "choices": [
+        {
+          "value": "一次電池",
+          "display": "一次電池"
+        },
+        {
+          "value": "二次電池",
+          "display": "二次電池"
+        },
+        {
+          "value": "燃料電池",
+          "display": "燃料電池"
+        }
+      ],
+      "answer": "一次電池",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校工業基礎・電池の分類",
+        "sourceFile": "tech_terms.json"
+      }
+    },
+    {
+      "id": "tech_terms-048",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "エネルギー変換",
+      "prompt": "水素と酸素を化学反応させて電気エネルギーを取り出し、主に水が発生する発電装置は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "燃料電池は外部から水素などの燃料と酸素を供給して電気を取り出す仕組みで、発電効率が高く二酸化炭素を排出しにくい特徴があります。乾電池は化学物質をあらかじめ内蔵した使い切り電池、太陽電池は光を受けて発電する素子です。",
+      "choices": [
+        {
+          "value": "乾電池",
+          "display": "乾電池"
+        },
+        {
+          "value": "燃料電池",
+          "display": "燃料電池"
+        },
+        {
+          "value": "太陽電池",
+          "display": "太陽電池"
+        }
+      ],
+      "answer": "燃料電池",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校技術・家庭・新しい発電技術",
+        "sourceFile": "tech_terms.json"
+      }
+    },
+    {
+      "id": "tech_terms-049",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "生物育成",
+      "prompt": "作物の根元に土を寄せ集め、株が倒れるのを防いだり根の成長を助けたりする作業は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "株のまわりに土をかぶせて支える作業を土寄せといいます。混み合った芽を減らす作業が間引き、茎の先端の芽を摘む作業が摘心です。",
+      "choices": [
+        {
+          "value": "間引き",
+          "display": "間引き"
+        },
+        {
+          "value": "摘心",
+          "display": "摘心"
+        },
+        {
+          "value": "土寄せ",
+          "display": "土寄せ"
+        }
+      ],
+      "answer": "土寄せ",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校技術・家庭（技術分野）・生物育成の技術",
+        "sourceFile": "tech_terms.json"
+      }
+    },
+    {
+      "id": "tech_terms-050",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "生物育成",
+      "prompt": "密生して生えた芽や株のうち、生育の弱いものなどを抜き取って適度な間隔をあける作業は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "日当たりや風通し、栄養の行き渡りをよくするために不要な株を抜く作業を間引きといいます。苗を畑やプランターへ植え替えるのが定植、生育途中で肥料を補うのが追肥です。",
+      "choices": [
+        {
+          "value": "間引き",
+          "display": "間引き"
+        },
+        {
+          "value": "定植",
+          "display": "定植"
+        },
+        {
+          "value": "追肥",
+          "display": "追肥"
+        }
+      ],
+      "answer": "間引き",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校技術・家庭（技術分野）・作物の栽培管理",
+        "sourceFile": "tech_terms.json"
+      }
+    },
+    {
+      "id": "tech_terms-051",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "生物育成",
+      "prompt": "ポットや苗床で育てた苗を、最終的に収穫まで育てる畑やプランターに植え替える作業は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "本畑やプランターに苗を植え付けて定着させる作業を定植といいます。種をまく作業は播種（種まき）、育った作物を採り入れる作業は収穫です。",
+      "choices": [
+        {
+          "value": "播種",
+          "display": "播種"
+        },
+        {
+          "value": "定植",
+          "display": "定植"
+        },
+        {
+          "value": "収穫",
+          "display": "収穫"
+        }
+      ],
+      "answer": "定植",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校技術・家庭（技術分野）・作物の栽培管理",
+        "sourceFile": "tech_terms.json"
+      }
+    },
+    {
+      "id": "tech_terms-052",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "生物育成",
+      "prompt": "種まきや植え付けの前に施す「元肥」に対し、作物の生育途中に肥料を補う施肥の方法を何という？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "生育途中に必要に応じて肥料を追加する方法を追肥（ついひ）といいます。植え付け前に施す肥料が元肥、混み合った芽や株を抜く作業が間引きです。",
+      "choices": [
+        {
+          "value": "元肥",
+          "display": "元肥"
+        },
+        {
+          "value": "追肥",
+          "display": "追肥"
+        },
+        {
+          "value": "間引き",
+          "display": "間引き"
+        }
+      ],
+      "answer": "追肥",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校技術・家庭（技術分野）・肥料の与え方",
+        "sourceFile": "tech_terms.json"
+      }
+    },
+    {
+      "id": "tech_terms-053",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "生物育成",
+      "prompt": "主茎や枝の先端にある生長点（頂芽）を摘み取り、わき芽の伸びを促す作業は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "茎の先端を摘み取ることで上への伸びを止め、わき芽や果実への栄養の流れを整える作業を摘心といいます。芽かきは不要なわき芽を取り除く作業、接ぎ木は別の株に枝をつなぐ方法です。",
+      "choices": [
+        {
+          "value": "摘心",
+          "display": "摘心"
+        },
+        {
+          "value": "芽かき",
+          "display": "芽かき"
+        },
+        {
+          "value": "接ぎ木",
+          "display": "接ぎ木"
+        }
+      ],
+      "answer": "摘心",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校技術・家庭（技術分野）・作物の手入れ",
+        "sourceFile": "tech_terms.json"
+      }
+    },
+    {
+      "id": "tech_terms-054",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "生物育成",
+      "prompt": "葉の付け根から出てくる不要なわき芽を摘み取り、主茎や果実に養分を集中させる作業は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "不要なわき芽を早めに取り除くことで風通しを保ち養分の分散を防ぐ作業を芽かきといいます。先端の芽を摘むのが摘心、根元に土を集めるのが土寄せです。",
+      "choices": [
+        {
+          "value": "摘心",
+          "display": "摘心"
+        },
+        {
+          "value": "芽かき",
+          "display": "芽かき"
+        },
+        {
+          "value": "土寄せ",
+          "display": "土寄せ"
+        }
+      ],
+      "answer": "芽かき",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校技術・家庭（技術分野）・作物の手入れ",
+        "sourceFile": "tech_terms.json"
+      }
+    },
+    {
+      "id": "tech_terms-055",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "生物育成",
+      "prompt": "植物の生育に特に多く必要とされる「肥料の三要素」は、窒素・リン酸と何？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "肥料の三要素は葉や茎を育てる窒素、花や実の成長を助けるリン酸、根の発育や体の働きを助けるカリウムです。カルシウムは中量要素として扱われることがあり、ナトリウムは三要素には含まれません。",
+      "choices": [
+        {
+          "value": "カルシウム",
+          "display": "カルシウム"
+        },
+        {
+          "value": "ナトリウム",
+          "display": "ナトリウム"
+        },
+        {
+          "value": "カリウム",
+          "display": "カリウム"
+        }
+      ],
+      "answer": "カリウム",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校技術・家庭（技術分野）・作物の栄養と肥料",
+        "sourceFile": "tech_terms.json"
+      }
+    },
+    {
+      "id": "tech_terms-056",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "生物育成",
+      "prompt": "施設内で光合成を促すため、温室に二酸化炭素を加える管理は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "温室内に二酸化炭素を供給し、光合成を促して作物の生長を助けます。濃度や換気を管理して施用します。",
+      "choices": [
+        {
+          "value": "二酸化炭素施用",
+          "display": "二酸化炭素施用"
+        },
+        {
+          "value": "摘果",
+          "display": "摘果"
+        },
+        {
+          "value": "輪作",
+          "display": "輪作"
+        }
+      ],
+      "answer": "二酸化炭素施用",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校技術・家庭（技術分野）・植物の生育",
+        "sourceFile": "tech_terms.json"
+      }
+    },
+    {
+      "id": "tech_terms-057",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "生物育成",
+      "prompt": "葉から水分が失われてしおれないよう、作物の根元に水を与える作業は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "かん水は作物に水を与える作業です。土の乾き具合や生育段階に応じて適量を与えます。",
+      "choices": [
+        {
+          "value": "かん水",
+          "display": "かん水"
+        },
+        {
+          "value": "摘心",
+          "display": "摘心"
+        },
+        {
+          "value": "受粉",
+          "display": "受粉"
+        }
+      ],
+      "answer": "かん水",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校技術・家庭（技術分野）・植物の生育",
+        "sourceFile": "tech_terms.json"
+      }
+    },
+    {
+      "id": "tech_terms-058",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "生物育成",
+      "prompt": "落ち葉やわら、家畜のふんなどの有機物を微生物の働きで発酵・分解させて作る肥料は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "堆肥は植物に養分を補うだけでなく、土をふかふかにして水はけや保水性を高める働きがあります。化学肥料は工業的に作られた肥料、液肥は水に溶かして即効性をもたせた液体肥料です。",
+      "choices": [
+        {
+          "value": "化学肥料",
+          "display": "化学肥料"
+        },
+        {
+          "value": "液肥",
+          "display": "液肥"
+        },
+        {
+          "value": "堆肥",
+          "display": "堆肥"
+        }
+      ],
+      "answer": "堆肥",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校技術・家庭（技術分野）・土づくりと肥料",
+        "sourceFile": "tech_terms.json"
+      }
+    },
+    {
+      "id": "tech_terms-059",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "生物育成",
+      "prompt": "同じ畑で同じ作物を毎年作り続けて生育が悪くなる現象は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "同じ作物を連作すると特定の養分が偏ったり土壌中の病原菌が増えたりして連作障害が起きやすくなります。輪作は順番に異なる作物を育てる方法、間作は作物の間に別の作物を植える方法です。",
+      "choices": [
+        {
+          "value": "連作障害",
+          "display": "連作障害"
+        },
+        {
+          "value": "塩害",
+          "display": "塩害"
+        },
+        {
+          "value": "凍害",
+          "display": "凍害"
+        }
+      ],
+      "answer": "連作障害",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校技術・家庭（技術分野）・栽培計画",
+        "sourceFile": "tech_terms.json"
+      }
+    },
+    {
+      "id": "tech_terms-060",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "生物育成",
+      "prompt": "同じ科の作物を続けて植えず、病害の増加を抑える作付け方法は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "科の異なる作物を組み合わせた輪作を行うと、特定の病害虫の増加や養分の偏りを抑えやすくなります。同じ作物を続けて植えるのが連作、保温などで収穫時期を早めるのが促成栽培です。",
+      "choices": [
+        {
+          "value": "連作",
+          "display": "連作"
+        },
+        {
+          "value": "輪作",
+          "display": "輪作"
+        },
+        {
+          "value": "促成栽培",
+          "display": "促成栽培"
+        }
+      ],
+      "answer": "輪作",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校技術・家庭（技術分野）・栽培計画",
+        "sourceFile": "tech_terms.json"
+      }
+    },
+    {
+      "id": "tech_terms-061",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "生物育成",
+      "prompt": "育てたい植物の茎（穂木）を切り取り、丈夫な別の植物（台木）につなぎ合わせて育てる方法は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "接ぎ木は病害に強い台木と品質のよい穂木を組み合わせられるため、野菜や果樹の栽培に活用されています。さし木は切った茎を土にさして発根させる方法、取り木は親株から枝を切り離さずに発根させる方法です。",
+      "choices": [
+        {
+          "value": "接ぎ木",
+          "display": "接ぎ木"
+        },
+        {
+          "value": "さし木",
+          "display": "さし木"
+        },
+        {
+          "value": "取り木",
+          "display": "取り木"
+        }
+      ],
+      "answer": "接ぎ木",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校技術・家庭（技術分野）・繁殖と育成技術",
+        "sourceFile": "tech_terms.json"
+      }
+    },
+    {
+      "id": "tech_terms-062",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "生物育成",
+      "prompt": "親株から切り取った茎や葉を土などにさし、根を出させて同じ性質の株を増やす方法は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "さし木は親と同じ遺伝子をもつ株を増やせるため、花木やハーブなどの増殖によく使われます。接ぎ木は別の台木につなぐ方法、交配は花粉をめしべにつけて受粉させることです。",
+      "choices": [
+        {
+          "value": "接ぎ木",
+          "display": "接ぎ木"
+        },
+        {
+          "value": "さし木",
+          "display": "さし木"
+        },
+        {
+          "value": "交配",
+          "display": "交配"
+        }
+      ],
+      "answer": "さし木",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校技術・家庭（技術分野）・繁殖と育成技術",
+        "sourceFile": "tech_terms.json"
+      }
+    },
+    {
+      "id": "tech_terms-063",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "生物育成",
+      "prompt": "施設内の温度を管理して収穫を早める栽培方法は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "保温や加温で生育を早めて旬より早く出荷する方法を促成栽培といいます。逆に涼しい環境や遮光を利用して収穫時期を遅らせるのが抑制栽培、作物を順に変えて植えるのが輪作です。",
+      "choices": [
+        {
+          "value": "抑制栽培",
+          "display": "抑制栽培"
+        },
+        {
+          "value": "輪作",
+          "display": "輪作"
+        },
+        {
+          "value": "促成栽培",
+          "display": "促成栽培"
+        }
+      ],
+      "answer": "促成栽培",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校技術・家庭（技術分野）・栽培環境の調節",
+        "sourceFile": "tech_terms.json"
+      }
+    },
+    {
+      "id": "tech_terms-064",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "生物育成",
+      "prompt": "冷涼な環境や作付時期の調整で収穫を遅らせる栽培方法は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "種まきの時期を遅らせたり冷涼な環境を選んだりして出荷時期をずらす方法を抑制栽培といいます。収穫を早めるのが促成栽培、土を使わず培養液で育てるのが養液栽培です。",
+      "choices": [
+        {
+          "value": "抑制栽培",
+          "display": "抑制栽培"
+        },
+        {
+          "value": "促成栽培",
+          "display": "促成栽培"
+        },
+        {
+          "value": "養液栽培",
+          "display": "養液栽培"
+        }
+      ],
+      "answer": "抑制栽培",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校技術・家庭（技術分野）・栽培環境の調節",
+        "sourceFile": "tech_terms.json"
+      }
+    },
+    {
+      "id": "tech_terms-065",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "生物育成",
+      "prompt": "土を使わずに、植物の成長に必要な養分を溶かした培養液を使って育てる栽培方法の総称は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "養液栽培は水耕栽培などを含み、養分や水分の管理を精密に行えるため連作障害を避けやすい特徴があります。露地栽培は屋外の畑で育てる方法、有機栽培は堆肥など自然由来の資材を中心にする栽培です。",
+      "choices": [
+        {
+          "value": "露地栽培",
+          "display": "露地栽培"
+        },
+        {
+          "value": "養液栽培",
+          "display": "養液栽培"
+        },
+        {
+          "value": "有機栽培",
+          "display": "有機栽培"
+        }
+      ],
+      "answer": "養液栽培",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校技術・家庭・新しい栽培技術",
+        "sourceFile": "tech_terms.json"
+      }
+    },
+    {
+      "id": "tech_terms-066",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "生物育成",
+      "prompt": "交配や選抜を重ねて、よりよい性質をもつ作物などを生み出す技術は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "品種改良によって環境に適応しやすい作物やおいしい果実などが生み出されてきました。連作は同じ畑に同じ作物を続けて植えること、摘果は果実の数を減らして残りの実を大きく育てる作業です。",
+      "choices": [
+        {
+          "value": "遺伝子組換え",
+          "display": "遺伝子組換え"
+        },
+        {
+          "value": "接ぎ木",
+          "display": "接ぎ木"
+        },
+        {
+          "value": "品種改良",
+          "display": "品種改良"
+        }
+      ],
+      "answer": "品種改良",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校技術・家庭・生物育成と育種",
+        "sourceFile": "tech_terms.json"
+      }
+    },
+    {
+      "id": "tech_terms-067",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "生物育成",
+      "prompt": "ある生物がもつ特定の遺伝子を取り出して別の生物に組み込み、新しい性質をもたせる技術は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "遺伝子組換え技術は害虫に強い作物などの開発に利用される一方、安全性や生態系への影響に配慮した管理が求められます。接ぎ木は別の株に枝をつなぐ栽培法、人工受粉は人の手で花粉をめしべにつける作業です。",
+      "choices": [
+        {
+          "value": "接ぎ木",
+          "display": "接ぎ木"
+        },
+        {
+          "value": "人工受粉",
+          "display": "人工受粉"
+        },
+        {
+          "value": "遺伝子組換え",
+          "display": "遺伝子組換え"
+        }
+      ],
+      "answer": "遺伝子組換え",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校技術・家庭・バイオテクノロジー",
+        "sourceFile": "tech_terms.json"
+      }
+    },
+    {
+      "id": "tech_terms-068",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "生物育成",
+      "prompt": "作物の根元の土表面をフィルムやわらなどでおおい、地温の調節や雑草・乾燥の抑制を行う方法は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "マルチングは土壌の水分を保ったり泥はねによる病気を減らしたりする効果があります。トンネル栽培は支柱とシートで畝全体をアーチ状におおう方法、客土は別の場所から新しい土を運び入れて混ぜる改良法です。",
+      "choices": [
+        {
+          "value": "マルチング",
+          "display": "マルチング"
+        },
+        {
+          "value": "トンネル栽培",
+          "display": "トンネル栽培"
+        },
+        {
+          "value": "客土",
+          "display": "客土"
+        }
+      ],
+      "answer": "マルチング",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校農業基礎・栽培環境の管理",
+        "sourceFile": "tech_terms.json"
+      }
+    },
+    {
+      "id": "tech_terms-069",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "生物育成",
+      "prompt": "化学合成された肥料や農薬に原則として頼らず、堆肥などを用いて育てる方法は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "有機栽培は、化学合成肥料や農薬に原則頼らず、堆肥などで育てます。促成栽培は収穫を早め、水耕栽培は水溶液で育てます。",
+      "choices": [
+        {
+          "value": "促成栽培",
+          "display": "促成栽培"
+        },
+        {
+          "value": "有機栽培",
+          "display": "有機栽培"
+        },
+        {
+          "value": "水耕栽培",
+          "display": "水耕栽培"
+        }
+      ],
+      "answer": "有機栽培",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校農業基礎・環境保全型農業",
+        "sourceFile": "tech_terms.json"
+      }
+    },
+    {
+      "id": "tech_terms-070",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "生物育成",
+      "prompt": "魚を親から育てて卵をとり、ふ化から成魚まで育成する方式は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "人工ふ化させた魚を親魚まで育て、その親から得た卵もふ化させるなど、成長の全段階を人の管理下で行う方式です。",
+      "choices": [
+        {
+          "value": "完全養殖",
+          "display": "完全養殖"
+        },
+        {
+          "value": "栽培漁業",
+          "display": "栽培漁業"
+        },
+        {
+          "value": "定置網漁業",
+          "display": "定置網漁業"
+        }
+      ],
+      "answer": "完全養殖",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校技術・家庭・水産生物の育成",
+        "sourceFile": "tech_terms.json"
+      }
+    },
+    {
+      "id": "tech_terms-071",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "生物育成",
+      "prompt": "情報通信技術やロボット、自動制御などを農作業に取り入れ、省力化や生産性の向上を目指す取り組みは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "スマート農業では環境データの測定や自動走行トラクターなどを活用し、作業負担の軽減や安定した生産を図ります。焼畑農業は草木を焼いた灰を肥料にする伝統的農法、輪作は作物を順番に変えて植える方法です。",
+      "choices": [
+        {
+          "value": "スマート農業",
+          "display": "スマート農業"
+        },
+        {
+          "value": "焼畑農業",
+          "display": "焼畑農業"
+        },
+        {
+          "value": "輪作",
+          "display": "輪作"
+        }
+      ],
+      "answer": "スマート農業",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校技術・家庭・生物育成の技術と社会",
+        "sourceFile": "tech_terms.json"
+      }
+    },
+    {
+      "id": "tech_terms-072",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "生物育成",
+      "prompt": "森林が木材を供給するだけでなく、水を蓄えたり土砂災害を防いだりする働きなどをまとめて何という？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "森林には水源かん養や生物多様性の保全、二酸化炭素の吸収など多くの役割があり、これらを多面的機能と呼びます。連作障害は同じ作物の連作による生育不良、食物連鎖は食べる・食べられるのつながりです。",
+      "choices": [
+        {
+          "value": "連作障害",
+          "display": "連作障害"
+        },
+        {
+          "value": "多面的機能",
+          "display": "多面的機能"
+        },
+        {
+          "value": "食物連鎖",
+          "display": "食物連鎖"
+        }
+      ],
+      "answer": "多面的機能",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校技術・家庭・森林の育成と環境",
+        "sourceFile": "tech_terms.json"
+      }
+    },
+    {
+      "id": "tech_terms-073",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "安全",
+      "prompt": "切りくずや破片が飛ぶ恐れのある作業で、目を傷つけないために着用する保護具は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "木くずや金属片、薬品などから目を守るため、切削やはんだ付けなどの作業時には保護めがねを着用します。軍手は手を覆う布製の手袋、エプロンは衣服の汚れや引っかかりを抑える作業衣です。",
+      "choices": [
+        {
+          "value": "軍手",
+          "display": "軍手"
+        },
+        {
+          "value": "エプロン",
+          "display": "エプロン"
+        },
+        {
+          "value": "保護めがね",
+          "display": "保護めがね"
+        }
+      ],
+      "answer": "保護めがね",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校技術・家庭（技術分野）・安全な作業",
+        "sourceFile": "tech_terms.json"
+      }
+    },
+    {
+      "id": "tech_terms-074",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "安全",
+      "prompt": "ボール盤のように回転する部分がある機械を使うとき、巻き込まれる危険があるため着用を避けるものは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "軍手の繊維が回転部に引っかかると手ごと巻き込まれる恐れがあるため、回転機械を扱う際は素手で作業するか指示に従います。保護めがねは目を守るため、作業帽は髪や頭を守るために着用が求められます。",
+      "choices": [
+        {
+          "value": "保護めがね",
+          "display": "保護めがね"
+        },
+        {
+          "value": "作業帽",
+          "display": "作業帽"
+        },
+        {
+          "value": "軍手",
+          "display": "軍手"
+        }
+      ],
+      "answer": "軍手",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校技術・家庭（技術分野）・機械操作の安全",
+        "sourceFile": "tech_terms.json"
+      }
+    },
+    {
+      "id": "tech_terms-075",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "安全",
+      "prompt": "作業中に長い髪の毛が工具や機械に巻き込まれるのを防ぐための基本的な対策は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "長い髪が回転部に近づくと巻き込まれて大きなけがにつながるため、しっかり束ねて帽子の中に収めるなどして作業します。垂らしたままにしたり手で押さえながら作業したりするのは危険です。",
+      "choices": [
+        {
+          "value": "そのまま垂らす",
+          "display": "そのまま垂らす"
+        },
+        {
+          "value": "束ねて帽子に入れる",
+          "display": "束ねて帽子に入れる"
+        },
+        {
+          "value": "軍手で押さえる",
+          "display": "軍手で押さえる"
+        }
+      ],
+      "answer": "束ねて帽子に入れる",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校技術・家庭（技術分野）・安全な服装",
+        "sourceFile": "tech_terms.json"
+      }
+    },
+    {
+      "id": "tech_terms-076",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "安全",
+      "prompt": "工具を元の場所に戻し、作業台を安全な状態に保つ基本は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "使うものだけを置き、使い終えた工具を元の位置へ戻す整理整頓が作業中のけが防止につながります。工具を積み上げたり作業場で走ったりすると転倒や落下の原因になります。",
+      "choices": [
+        {
+          "value": "整理整頓",
+          "display": "整理整頓"
+        },
+        {
+          "value": "危険予知",
+          "display": "危険予知"
+        },
+        {
+          "value": "応急手当",
+          "display": "応急手当"
+        }
+      ],
+      "answer": "整理整頓",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校技術・家庭（技術分野）・作業環境の安全",
+        "sourceFile": "tech_terms.json"
+      }
+    },
+    {
+      "id": "tech_terms-077",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "安全",
+      "prompt": "加熱中のはんだごてを一時的に置くとき、やけどや周囲の焦げ・火災を防ぐために使う専用の台は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "高温になるはんだごては、金属製の支えがついた専用のこて台に置いて安全に保ちます。プラスチック容器や木の作業台に直接置くと溶けたり焦げたりする危険があります。",
+      "choices": [
+        {
+          "value": "こて台",
+          "display": "こて台"
+        },
+        {
+          "value": "プラスチックの箱",
+          "display": "プラスチックの箱"
+        },
+        {
+          "value": "作業台の上",
+          "display": "作業台の上"
+        }
+      ],
+      "answer": "こて台",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校技術・家庭（技術分野）・はんだ付けの安全",
+        "sourceFile": "tech_terms.json"
+      }
+    },
+    {
+      "id": "tech_terms-078",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "安全",
+      "prompt": "カッターなどの刃物を人に手渡すときの正しい渡し方は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "刃物を渡すときは刃先を自分側または下向きにし、相手が安全な持ち手（柄）を握れるように渡します。刃先を相手に向けたり投げ渡したりするとけがの原因になります。",
+      "choices": [
+        {
+          "value": "持ち手側を相手に向ける",
+          "display": "持ち手側を相手に向ける"
+        },
+        {
+          "value": "刃先を上にして差し出す",
+          "display": "刃先を上にして差し出す"
+        },
+        {
+          "value": "机の上に刃を出したまま置く",
+          "display": "机の上に刃を出したまま置く"
+        }
+      ],
+      "answer": "持ち手側を相手に向ける",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校技術・家庭（技術分野）・工具の安全な扱い",
+        "sourceFile": "tech_terms.json"
+      }
+    },
+    {
+      "id": "tech_terms-079",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "安全",
+      "prompt": "機械の異常な音や動きに気づいたとき、点検や確認を始める前に最初に行うべき操作は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "異変を感じたらすぐにスイッチや電源を切り、機械がしっかり止まったことを確かめてから指導者の指示を受けます。動いたまま手で押さえたり運転を続けたりすると重大な事故につながります。",
+      "choices": [
+        {
+          "value": "回転を速める",
+          "display": "回転を速める"
+        },
+        {
+          "value": "素手で押さえて止める",
+          "display": "素手で押さえて止める"
+        },
+        {
+          "value": "電源を切る",
+          "display": "電源を切る"
+        }
+      ],
+      "answer": "電源を切る",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校技術・家庭（技術分野）・機械操作の安全",
+        "sourceFile": "tech_terms.json"
+      }
+    },
+    {
+      "id": "tech_terms-080",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "安全",
+      "prompt": "材料を作業台にしっかり固定して加工することが、安全な作業につながる主な理由は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "材料を固定すると加工中に材料がずれたり跳ねたりしにくくなり、刃物を両手で安定して扱えます。加工音の大きさや材料の重さは固定による安全面の理由ではありません。",
+      "choices": [
+        {
+          "value": "材料が動かず両手を安全に使えるから",
+          "display": "材料が動かず両手を安全に使えるから"
+        },
+        {
+          "value": "加工の音が大きくなるから",
+          "display": "加工の音が大きくなるから"
+        },
+        {
+          "value": "材料が軽くなるから",
+          "display": "材料が軽くなるから"
+        }
+      ],
+      "answer": "材料が動かず両手を安全に使えるから",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校技術・家庭（技術分野）・安全な加工姿勢",
+        "sourceFile": "tech_terms.json"
+      }
+    },
+    {
+      "id": "tech_terms-081",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "安全",
+      "prompt": "洗濯機や電子レンジなどで漏電が起きたとき、感電を防ぐため電流を地面へ逃がす線を何という？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "アース線（接地線）をつないでおくと、機器に電気が漏れても地面側へ電流が逃げるため感電の危険を減らせます。電源コードは電力を送る線、光ファイバーは光で情報を送る通信線です。",
+      "choices": [
+        {
+          "value": "電源コード",
+          "display": "電源コード"
+        },
+        {
+          "value": "アース線",
+          "display": "アース線"
+        },
+        {
+          "value": "光ファイバー",
+          "display": "光ファイバー"
+        }
+      ],
+      "answer": "アース線",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校技術・家庭（技術分野）・電気の安全な利用",
+        "sourceFile": "tech_terms.json"
+      }
+    },
+    {
+      "id": "tech_terms-082",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "安全",
+      "prompt": "電気の使いすぎや漏電などの異常が起きたときに自動で電流を遮断し、火災や感電を防ぐ装置は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "分電盤の配線用遮断器は過電流を検知し、漏電遮断器は漏電を検知すると回路を遮断します。コンセントはプラグを差し込む口、変圧器は交流の電圧を変える装置です。",
+      "choices": [
+        {
+          "value": "ブレーカー",
+          "display": "ブレーカー"
+        },
+        {
+          "value": "コンセント",
+          "display": "コンセント"
+        },
+        {
+          "value": "変圧器",
+          "display": "変圧器"
+        }
+      ],
+      "answer": "ブレーカー",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校技術・家庭（技術分野）・電気の安全な利用",
+        "sourceFile": "tech_terms.json"
+      }
+    },
+    {
+      "id": "tech_terms-083",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "安全",
+      "prompt": "電気機器のコードをコンセントから抜くとき、断線や発火を防ぐために持って引くべき部分は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "コードを引っ張ると中の導線が傷んで断線や発熱の原因になるため、抜くときはプラグ本体をしっかりと握って引き抜きます。金属の刃に触れると感電の危険があります。",
+      "choices": [
+        {
+          "value": "コードの途中",
+          "display": "コードの途中"
+        },
+        {
+          "value": "プラグ本体",
+          "display": "プラグ本体"
+        },
+        {
+          "value": "金属の刃",
+          "display": "金属の刃"
+        }
+      ],
+      "answer": "プラグ本体",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校技術・家庭（技術分野）・電気の安全な利用",
+        "sourceFile": "tech_terms.json"
+      }
+    },
+    {
+      "id": "tech_terms-084",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "安全",
+      "prompt": "差し込んだ電源プラグとコンセントの隙間にほこりと湿気がたまり、火花や発火が起こる現象は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "ほこりが湿気を吸うと電気を通しやすい道（トラック）ができ、放電をくり返して発火する現象をトラッキング現象といいます。短絡は電線どうしが直接つながり大電流が流れること、静電気は物体に電気がたまる現象です。",
+      "choices": [
+        {
+          "value": "静電気",
+          "display": "静電気"
+        },
+        {
+          "value": "短絡",
+          "display": "短絡"
+        },
+        {
+          "value": "トラッキング現象",
+          "display": "トラッキング現象"
+        }
+      ],
+      "answer": "トラッキング現象",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校技術・家庭（技術分野）・電気火災の防止",
+        "sourceFile": "tech_terms.json"
+      }
+    },
+    {
+      "id": "tech_terms-085",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "安全",
+      "prompt": "塗料や有機溶剤を含む接着剤を使う際、有害な蒸気を吸い込まないように行うべき環境対策は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "塗料や接着剤からは揮発性の成分が出ることがあるため、窓を開けたり換気扇を回したりして空気を入れ替えます。部屋を密閉したり高温にしたりすると蒸気がこもり危険が増します。",
+      "choices": [
+        {
+          "value": "十分な換気",
+          "display": "十分な換気"
+        },
+        {
+          "value": "窓の密閉",
+          "display": "窓の密閉"
+        },
+        {
+          "value": "暖房の強化",
+          "display": "暖房の強化"
+        }
+      ],
+      "answer": "十分な換気",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校技術・家庭（技術分野）・塗装・接着の安全",
+        "sourceFile": "tech_terms.json"
+      }
+    },
+    {
+      "id": "tech_terms-086",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "安全",
+      "prompt": "事故には至らなかったものの、作業中に「ヒヤッとした」「ハッとした」危険な出来事を指す言葉は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "けがの一歩手前だった体験をヒヤリハットとして記録・共有することで、大きな事故を未然に防ぐ手がかりになります。メンテナンスは機器の点検・整備、バリアフリーは生活上の障壁を取り除くことです。",
+      "choices": [
+        {
+          "value": "ヒヤリハット",
+          "display": "ヒヤリハット"
+        },
+        {
+          "value": "メンテナンス",
+          "display": "メンテナンス"
+        },
+        {
+          "value": "バリアフリー",
+          "display": "バリアフリー"
+        }
+      ],
+      "answer": "ヒヤリハット",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校技術・家庭（技術分野）・安全管理",
+        "sourceFile": "tech_terms.json"
+      }
+    },
+    {
+      "id": "tech_terms-087",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "安全",
+      "prompt": "1件の重大事故の陰に多くのヒヤリハットがあるという法則は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "ハインリッヒの法則は、重大事故の背後に多くの軽微な事故やヒヤリハットがあるという考え方です。小さな危険への対策が事故防止につながります。",
+      "choices": [
+        {
+          "value": "ハインリッヒの法則",
+          "display": "ハインリッヒの法則"
+        },
+        {
+          "value": "リスクアセスメント",
+          "display": "リスクアセスメント"
+        },
+        {
+          "value": "フェイルセーフ",
+          "display": "フェイルセーフ"
+        }
+      ],
+      "answer": "ハインリッヒの法則",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校工業基礎・安全管理の基本",
+        "sourceFile": "tech_terms.json"
+      }
+    },
+    {
+      "id": "tech_terms-088",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "安全",
+      "prompt": "電動工具の点検や刃物の交換などを行う前に、誤作動を防ぐためコンセントから抜いておくものは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "スイッチに触れて急に動き出す事故を防ぐため、点検や調整の前には電源プラグを抜いて電気が通らない状態にします。保護めがねは目を守るため着用を続け、アース線は感電防止のために接続を保ちます。",
+      "choices": [
+        {
+          "value": "保護めがね",
+          "display": "保護めがね"
+        },
+        {
+          "value": "アース線",
+          "display": "アース線"
+        },
+        {
+          "value": "電源プラグ",
+          "display": "電源プラグ"
+        }
+      ],
+      "answer": "電源プラグ",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校技術・家庭（技術分野）・電動工具の安全",
+        "sourceFile": "tech_terms.json"
+      }
+    },
+    {
+      "id": "tech_terms-089",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "安全",
+      "prompt": "作業に潜む危険源を見つけ出し、事故の起きやすさと重大さを見積もって事前に対策を立てる手法は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "リスクアセスメントは危険の大きさを評価し、優先度の高いものから順に対策を講じて安全性を高める手法です。ライフサイクルは製品の一生を通じた流れ、ブレインストーミングは自由にアイデアを出し合う会議法です。",
+      "choices": [
+        {
+          "value": "ライフサイクル",
+          "display": "ライフサイクル"
+        },
+        {
+          "value": "ブレインストーミング",
+          "display": "ブレインストーミング"
+        },
+        {
+          "value": "リスクアセスメント",
+          "display": "リスクアセスメント"
+        }
+      ],
+      "answer": "リスクアセスメント",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校工業基礎・安全管理とリスク",
+        "sourceFile": "tech_terms.json"
+      }
+    },
+    {
+      "id": "tech_terms-090",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "安全",
+      "prompt": "作業前に場面のトラブルを予測して対策を話し合う「KY活動」は何の略？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "KY活動は危険予知（Kiken Yochi）の頭文字をとった安全活動で、作業前に事故の芽に気づく力を養います。品質検査は製品の出来を確かめる作業、環境美化は清掃や緑化などを指します。",
+      "choices": [
+        {
+          "value": "品質検査活動",
+          "display": "品質検査活動"
+        },
+        {
+          "value": "危険予知活動",
+          "display": "危険予知活動"
+        },
+        {
+          "value": "環境美化活動",
+          "display": "環境美化活動"
+        }
+      ],
+      "answer": "危険予知活動",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校工業基礎・安全衛生",
+        "sourceFile": "tech_terms.json"
+      }
+    },
+    {
+      "id": "tech_terms-091",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "安全",
+      "prompt": "使う人が誤った操作をしようとしても、構造上そもそも誤操作ができないように工夫する設計は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "扉が閉まっていないと動かない電子レンジなどのように、誤操作による危険を設計で防ぐ考え方をフールプルーフといいます。フェイルセーフは故障時に安全な側へ止める考え方、ユニバーサルデザインは多くの人が使いやすい設計です。",
+      "choices": [
+        {
+          "value": "フェイルセーフ",
+          "display": "フェイルセーフ"
+        },
+        {
+          "value": "ユニバーサルデザイン",
+          "display": "ユニバーサルデザイン"
+        },
+        {
+          "value": "フールプルーフ",
+          "display": "フールプルーフ"
+        }
+      ],
+      "answer": "フールプルーフ",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校技術・家庭・安全設計の考え方",
+        "sourceFile": "tech_terms.json"
+      }
+    },
+    {
+      "id": "tech_terms-092",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "安全",
+      "prompt": "機械やシステムの一部に故障や異常が起きても、安全が保たれる側に働くようにする設計の考え方は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "異常時に信号機を赤点滅にしたり機械を停止させたりして被害を抑える設計をフェイルセーフといいます。フールプルーフは人の誤操作を防ぐ工夫、メンテナンスは点検や修理などの保守作業です。",
+      "choices": [
+        {
+          "value": "フェイルセーフ",
+          "display": "フェイルセーフ"
+        },
+        {
+          "value": "フールプルーフ",
+          "display": "フールプルーフ"
+        },
+        {
+          "value": "メンテナンス",
+          "display": "メンテナンス"
+        }
+      ],
+      "answer": "フェイルセーフ",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校技術・家庭・安全設計の考え方",
+        "sourceFile": "tech_terms.json"
+      }
+    },
+    {
+      "id": "tech_terms-093",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "安全",
+      "prompt": "工場や作業場で、危険・禁止・指示・安全などを色と図記号を使ってわかりやすく伝える表示は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "安全標識は文字がすぐに読めないときでも色や形で危険や注意事項を直感的に伝える役割があります。成分表示は製品に含まれる物質の案内、取扱説明書は使い方や注意点をまとめた冊子です。",
+      "choices": [
+        {
+          "value": "成分表示",
+          "display": "成分表示"
+        },
+        {
+          "value": "安全標識",
+          "display": "安全標識"
+        },
+        {
+          "value": "取扱説明書",
+          "display": "取扱説明書"
+        }
+      ],
+      "answer": "安全標識",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校工業基礎・安全標識と表示",
+        "sourceFile": "tech_terms.json"
+      }
+    },
+    {
+      "id": "tech_terms-094",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "安全",
+      "prompt": "1つのコンセントに許容電力を超えるほど多くの機器をつなぎ、発熱や火災を招く危険な使い方は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "テーブルタップなどを重ねて多数の機器をつなぐたこ足配線は、定格容量を超えて発火する原因になります。並列配線は回路のつなぎ方の一種、アース接続は感電防止のため地面に逃がす線をつなぐことです。",
+      "choices": [
+        {
+          "value": "並列配線",
+          "display": "並列配線"
+        },
+        {
+          "value": "アース接続",
+          "display": "アース接続"
+        },
+        {
+          "value": "たこ足配線",
+          "display": "たこ足配線"
+        }
+      ],
+      "answer": "たこ足配線",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校技術・家庭・家庭の電気安全",
+        "sourceFile": "tech_terms.json"
+      }
+    },
+    {
+      "id": "tech_terms-095",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "安全",
+      "prompt": "作業中に危険が迫ったとき、押すことで機械の運転をただちに止められるように設けられた装置は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "非常停止ボタンは見つけやすい位置に赤色などで設けられ、緊急時にすぐ機械を止められるように設計されています。タイマースイッチは時間で操作する部品、調光スイッチは明るさを調整する部品です。",
+      "choices": [
+        {
+          "value": "非常停止ボタン",
+          "display": "非常停止ボタン"
+        },
+        {
+          "value": "タイマースイッチ",
+          "display": "タイマースイッチ"
+        },
+        {
+          "value": "調光スイッチ",
+          "display": "調光スイッチ"
+        }
+      ],
+      "answer": "非常停止ボタン",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校工業基礎・機械の安全装置",
+        "sourceFile": "tech_terms.json"
+      }
+    },
+    {
+      "id": "tech_terms-096",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "安全",
+      "prompt": "木材の削りくずや金属粉などの細かいちりが舞う作業で、吸い込みを防ぐために着用する保護具は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "防じんマスクは作業に合ったものを選び、正しく装着すると、空気中の粉じんを吸い込む量を減らす保護具です。保護めがねは目を守り、耳栓は騒音から聴力を守ります。",
+      "choices": [
+        {
+          "value": "保護めがね",
+          "display": "保護めがね"
+        },
+        {
+          "value": "防じんマスク",
+          "display": "防じんマスク"
+        },
+        {
+          "value": "耳栓",
+          "display": "耳栓"
+        }
+      ],
+      "answer": "防じんマスク",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校工業基礎・労働安全と保護具",
+        "sourceFile": "tech_terms.json"
+      }
+    }
+  ]
+}

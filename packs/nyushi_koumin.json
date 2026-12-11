@@ -1,0 +1,4672 @@
+{
+  "schemaVersion": 1,
+  "pack": {
+    "id": "study.content.nyushi_koumin",
+    "version": 1,
+    "title": "高校入試 公民",
+    "mode": "single",
+    "gradeBand": [
+      "中3"
+    ],
+    "settings": {
+      "choiceCount": 3,
+      "shuffleEachPresentation": true
+    },
+    "source": {
+      "path": "content/nyushi_koumin.json",
+      "adoptionStatus": "DONE"
+    }
+  },
+  "items": [
+    {
+      "id": "nyushi_koumin-001",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "憲法と人権",
+      "prompt": "憲法98条によると、憲法に反する法律の条文の効力は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "憲法は最高法規であり、これに反する法律などは効力を有しない。",
+      "choices": [
+        {
+          "value": "効力をもたない",
+          "display": "効力をもたない"
+        },
+        {
+          "value": "制定が新しければ優先する",
+          "display": "制定が新しければ優先する"
+        },
+        {
+          "value": "内閣の承認があれば優先する",
+          "display": "内閣の承認があれば優先する"
+        }
+      ],
+      "answer": "効力をもたない",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・日本国憲法と基本的人権",
+        "sourceFile": "nyushi_koumin.json"
+      }
+    },
+    {
+      "id": "nyushi_koumin-002",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "憲法と人権",
+      "prompt": "憲法99条で、憲法を尊重し擁護する義務を明記されているのは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "天皇または摂政や国務大臣、国会議員、裁判官などの公務員に課された義務である。",
+      "choices": [
+        {
+          "value": "すべての有権者",
+          "display": "すべての有権者"
+        },
+        {
+          "value": "国務大臣",
+          "display": "国務大臣"
+        },
+        {
+          "value": "すべての保護者",
+          "display": "すべての保護者"
+        }
+      ],
+      "answer": "国務大臣",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・日本国憲法と基本的人権",
+        "sourceFile": "nyushi_koumin.json"
+      }
+    },
+    {
+      "id": "nyushi_koumin-003",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "憲法と人権",
+      "prompt": "日本国憲法第14条が定める原則は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "憲法第14条は、すべて国民が法の下に平等であることを定めています。",
+      "choices": [
+        {
+          "value": "法の下の平等",
+          "display": "法の下の平等"
+        },
+        {
+          "value": "団体自治",
+          "display": "団体自治"
+        },
+        {
+          "value": "租税法律主義",
+          "display": "租税法律主義"
+        }
+      ],
+      "answer": "法の下の平等",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・日本国憲法と基本的人権",
+        "sourceFile": "nyushi_koumin.json"
+      }
+    },
+    {
+      "id": "nyushi_koumin-004",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "憲法と人権",
+      "prompt": "憲法改正の国民投票で承認に必要な賛成票は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "有効投票の過半数が賛成すれば、憲法改正案は承認される。",
+      "choices": [
+        {
+          "value": "有効投票の過半数",
+          "display": "有効投票の過半数"
+        },
+        {
+          "value": "有権者全員の過半数",
+          "display": "有権者全員の過半数"
+        },
+        {
+          "value": "有効投票の3分の2以上",
+          "display": "有効投票の3分の2以上"
+        }
+      ],
+      "answer": "有効投票の過半数",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・日本国憲法と基本的人権",
+        "sourceFile": "nyushi_koumin.json"
+      }
+    },
+    {
+      "id": "nyushi_koumin-005",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "憲法と人権",
+      "prompt": "憲法9条2項で、戦力の不保持と並んで認めないとした国の権利は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "第2項の後半に「国の交戦権は、これを認めない」とある。",
+      "choices": [
+        {
+          "value": "立法権",
+          "display": "立法権"
+        },
+        {
+          "value": "交戦権",
+          "display": "交戦権"
+        },
+        {
+          "value": "課税権",
+          "display": "課税権"
+        }
+      ],
+      "answer": "交戦権",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・日本国憲法と基本的人権",
+        "sourceFile": "nyushi_koumin.json"
+      }
+    },
+    {
+      "id": "nyushi_koumin-006",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "憲法と人権",
+      "prompt": "憲法4条に照らし、天皇が行うことができるのは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "天皇は国政に関する権能をもたず、法律の公布など定められた国事行為を行う。",
+      "choices": [
+        {
+          "value": "条約の内容を決める",
+          "display": "条約の内容を決める"
+        },
+        {
+          "value": "予算案を編成する",
+          "display": "予算案を編成する"
+        },
+        {
+          "value": "法律を公布する",
+          "display": "法律を公布する"
+        }
+      ],
+      "answer": "法律を公布する",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・日本国憲法と基本的人権",
+        "sourceFile": "nyushi_koumin.json"
+      }
+    },
+    {
+      "id": "nyushi_koumin-007",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "憲法と人権",
+      "prompt": "自由や権利を保持するため、憲法12条が国民に求めるのは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "国民は憲法が保障する自由や権利を不断の努力によって保持しなければならない。",
+      "choices": [
+        {
+          "value": "不断の努力",
+          "display": "不断の努力"
+        },
+        {
+          "value": "政府への忠誠",
+          "display": "政府への忠誠"
+        },
+        {
+          "value": "権利行使の事前申請",
+          "display": "権利行使の事前申請"
+        }
+      ],
+      "answer": "不断の努力",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・日本国憲法と基本的人権",
+        "sourceFile": "nyushi_koumin.json"
+      }
+    },
+    {
+      "id": "nyushi_koumin-008",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "憲法と人権",
+      "prompt": "憲法13条の「すべて国民は、○○として尊重される」の○○は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "国民を一人ひとりの個人として尊重することが人権保障の基礎となる。",
+      "choices": [
+        {
+          "value": "世帯主",
+          "display": "世帯主"
+        },
+        {
+          "value": "個人",
+          "display": "個人"
+        },
+        {
+          "value": "納税者",
+          "display": "納税者"
+        }
+      ],
+      "answer": "個人",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・日本国憲法と基本的人権",
+        "sourceFile": "nyushi_koumin.json"
+      }
+    },
+    {
+      "id": "nyushi_koumin-009",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "憲法と人権",
+      "prompt": "憲法24条は、家族に関する法律で個人の尊厳と何を重んじる？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "婚姻や家族に関する法律は、個人の尊厳と両性の本質的平等に立脚する。",
+      "choices": [
+        {
+          "value": "家長の優先権",
+          "display": "家長の優先権"
+        },
+        {
+          "value": "長男の単独相続",
+          "display": "長男の単独相続"
+        },
+        {
+          "value": "両性の本質的平等",
+          "display": "両性の本質的平等"
+        }
+      ],
+      "answer": "両性の本質的平等",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・日本国憲法と基本的人権",
+        "sourceFile": "nyushi_koumin.json"
+      }
+    },
+    {
+      "id": "nyushi_koumin-010",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "憲法と人権",
+      "prompt": "特定の考えを信じるよう国から強制されないことを保障する自由は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "憲法19条は人の内心に関する思想及び良心の自由を保障する。",
+      "choices": [
+        {
+          "value": "思想及び良心の自由",
+          "display": "思想及び良心の自由"
+        },
+        {
+          "value": "職業選択の自由",
+          "display": "職業選択の自由"
+        },
+        {
+          "value": "集会の自由",
+          "display": "集会の自由"
+        }
+      ],
+      "answer": "思想及び良心の自由",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・日本国憲法と基本的人権",
+        "sourceFile": "nyushi_koumin.json"
+      }
+    },
+    {
+      "id": "nyushi_koumin-011",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "憲法と人権",
+      "prompt": "憲法20条によれば、宗教上の儀式への参加を国に求められた人は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "何人も宗教上の行為や儀式などへの参加を強制されない。",
+      "choices": [
+        {
+          "value": "多数派の宗教なら参加する",
+          "display": "多数派の宗教なら参加する"
+        },
+        {
+          "value": "参加を強制されない",
+          "display": "参加を強制されない"
+        },
+        {
+          "value": "国会の議決があれば参加する",
+          "display": "国会の議決があれば参加する"
+        }
+      ],
+      "answer": "参加を強制されない",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・日本国憲法と基本的人権",
+        "sourceFile": "nyushi_koumin.json"
+      }
+    },
+    {
+      "id": "nyushi_koumin-012",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "憲法と人権",
+      "prompt": "出版前に行政が内容を審査し、不適当な発表を一律に差し止めるのは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "憲法21条は表現の自由を保障し、検閲を禁じている。",
+      "choices": [
+        {
+          "value": "請願",
+          "display": "請願"
+        },
+        {
+          "value": "著作権の行使",
+          "display": "著作権の行使"
+        },
+        {
+          "value": "検閲",
+          "display": "検閲"
+        }
+      ],
+      "answer": "検閲",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・日本国憲法と基本的人権",
+        "sourceFile": "nyushi_koumin.json"
+      }
+    },
+    {
+      "id": "nyushi_koumin-013",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "憲法と人権",
+      "prompt": "転居先や就く仕事を自分で選ぶ自由は、自由権のどの分野？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "憲法22条は公共の福祉に反しない限り、居住・移転・職業選択の自由を保障する。",
+      "choices": [
+        {
+          "value": "経済活動の自由",
+          "display": "経済活動の自由"
+        },
+        {
+          "value": "精神の自由",
+          "display": "精神の自由"
+        },
+        {
+          "value": "身体の自由",
+          "display": "身体の自由"
+        }
+      ],
+      "answer": "経済活動の自由",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・日本国憲法と基本的人権",
+        "sourceFile": "nyushi_koumin.json"
+      }
+    },
+    {
+      "id": "nyushi_koumin-014",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "憲法と人権",
+      "prompt": "憲法31条が保障する、法律に定める手続によらなければ刑罰を受けない原則は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "憲法第31条は、法律の定める手続によらなければ刑罰を科されないと定めています。",
+      "choices": [
+        {
+          "value": "適正手続の保障",
+          "display": "適正手続の保障"
+        },
+        {
+          "value": "請願権",
+          "display": "請願権"
+        },
+        {
+          "value": "団体行動権",
+          "display": "団体行動権"
+        }
+      ],
+      "answer": "適正手続の保障",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・日本国憲法と基本的人権",
+        "sourceFile": "nyushi_koumin.json"
+      }
+    },
+    {
+      "id": "nyushi_koumin-015",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "憲法と人権",
+      "prompt": "憲法29条が、私有地を公共のために用いる際に保障するのは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "私有財産を公共のために用いることは、正当な補償の下で認められる。",
+      "choices": [
+        {
+          "value": "同じ広さの土地との交換",
+          "display": "同じ広さの土地との交換"
+        },
+        {
+          "value": "工事後の土地の返還",
+          "display": "工事後の土地の返還"
+        },
+        {
+          "value": "正当な補償",
+          "display": "正当な補償"
+        }
+      ],
+      "answer": "正当な補償",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・日本国憲法と基本的人権",
+        "sourceFile": "nyushi_koumin.json"
+      }
+    },
+    {
+      "id": "nyushi_koumin-016",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "憲法と人権",
+      "prompt": "現行犯などを除き、警察が人を逮捕する令状を発するのは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "憲法33条は、原則として裁判官が発する令状なしに逮捕されないことを保障する。",
+      "choices": [
+        {
+          "value": "裁判官",
+          "display": "裁判官"
+        },
+        {
+          "value": "検察官",
+          "display": "検察官"
+        },
+        {
+          "value": "警察署長",
+          "display": "警察署長"
+        }
+      ],
+      "answer": "裁判官",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・日本国憲法と基本的人権",
+        "sourceFile": "nyushi_koumin.json"
+      }
+    },
+    {
+      "id": "nyushi_koumin-017",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "憲法と人権",
+      "prompt": "憲法26条で、子に普通教育を受けさせる義務を負うのは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "普通教育を受けるのは子どもの権利で、受けさせる義務は保護者が負う。",
+      "choices": [
+        {
+          "value": "その子と同じ学区の住民",
+          "display": "その子と同じ学区の住民"
+        },
+        {
+          "value": "その子を保護する人",
+          "display": "その子を保護する人"
+        },
+        {
+          "value": "その子の担任の教師",
+          "display": "その子の担任の教師"
+        }
+      ],
+      "answer": "その子を保護する人",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・日本国憲法と基本的人権",
+        "sourceFile": "nyushi_koumin.json"
+      }
+    },
+    {
+      "id": "nyushi_koumin-018",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "憲法と人権",
+      "prompt": "労働者が要求の実現をめざしてストライキを行う権利は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "団体行動権は憲法28条の労働三権の一つで、争議権ともいう。",
+      "choices": [
+        {
+          "value": "団体交渉権",
+          "display": "団体交渉権"
+        },
+        {
+          "value": "団結権",
+          "display": "団結権"
+        },
+        {
+          "value": "団体行動権",
+          "display": "団体行動権"
+        }
+      ],
+      "answer": "団体行動権",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・日本国憲法と基本的人権",
+        "sourceFile": "nyushi_koumin.json"
+      }
+    },
+    {
+      "id": "nyushi_koumin-019",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "憲法と人権",
+      "prompt": "憲法18条が、いかなるものも受けないとして禁止する拘束は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "憲法第18条は、いかなる奴隷的拘束も受けないと定めています。",
+      "choices": [
+        {
+          "value": "検閲",
+          "display": "検閲"
+        },
+        {
+          "value": "奴隷的拘束",
+          "display": "奴隷的拘束"
+        },
+        {
+          "value": "公害",
+          "display": "公害"
+        }
+      ],
+      "answer": "奴隷的拘束",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・日本国憲法と基本的人権",
+        "sourceFile": "nyushi_koumin.json"
+      }
+    },
+    {
+      "id": "nyushi_koumin-020",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "憲法と人権",
+      "prompt": "身体を拘束された後、無罪判決を受けた人が憲法40条に基づき求めるのは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "刑事補償は、抑留・拘禁された後に無罪の裁判を受けた人への補償である。",
+      "choices": [
+        {
+          "value": "国家賠償",
+          "display": "国家賠償"
+        },
+        {
+          "value": "刑事補償",
+          "display": "刑事補償"
+        },
+        {
+          "value": "労災補償",
+          "display": "労災補償"
+        }
+      ],
+      "answer": "刑事補償",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・日本国憲法と基本的人権",
+        "sourceFile": "nyushi_koumin.json"
+      }
+    },
+    {
+      "id": "nyushi_koumin-021",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "憲法と人権",
+      "prompt": "医師から説明を受け、治療を受けるかを患者本人が決める権利は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "自分の生き方や身体に関わることを自ら選ぶのが自己決定権である。",
+      "choices": [
+        {
+          "value": "環境権",
+          "display": "環境権"
+        },
+        {
+          "value": "知る権利",
+          "display": "知る権利"
+        },
+        {
+          "value": "自己決定権",
+          "display": "自己決定権"
+        }
+      ],
+      "answer": "自己決定権",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・日本国憲法と基本的人権",
+        "sourceFile": "nyushi_koumin.json"
+      }
+    },
+    {
+      "id": "nyushi_koumin-022",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "憲法と人権",
+      "prompt": "良好な環境の中で生活したいという要求に対応する新しい人権は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "公害などの問題を背景に、人間らしく暮らせる環境を求める考え方が広がった。",
+      "choices": [
+        {
+          "value": "環境権",
+          "display": "環境権"
+        },
+        {
+          "value": "プライバシーの権利",
+          "display": "プライバシーの権利"
+        },
+        {
+          "value": "自己決定権",
+          "display": "自己決定権"
+        }
+      ],
+      "answer": "環境権",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・日本国憲法と基本的人権",
+        "sourceFile": "nyushi_koumin.json"
+      }
+    },
+    {
+      "id": "nyushi_koumin-023",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "憲法と人権",
+      "prompt": "工場労働者の生活問題などを背景に、社会権を盛り込んだ1919年の憲法は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "第一次世界大戦後のドイツのワイマール憲法は、社会権を取り入れた代表例である。",
+      "choices": [
+        {
+          "value": "大日本帝国憲法",
+          "display": "大日本帝国憲法"
+        },
+        {
+          "value": "ワイマール憲法",
+          "display": "ワイマール憲法"
+        },
+        {
+          "value": "アメリカ合衆国憲法",
+          "display": "アメリカ合衆国憲法"
+        }
+      ],
+      "answer": "ワイマール憲法",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・日本国憲法と基本的人権",
+        "sourceFile": "nyushi_koumin.json"
+      }
+    },
+    {
+      "id": "nyushi_koumin-024",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "憲法と人権",
+      "prompt": "憲法25条2項が、社会福祉や公衆衛生の向上に努めるよう求める相手は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "第1項で生存権を保障し、第2項で国に生活を支える制度の向上を求める。",
+      "choices": [
+        {
+          "value": "各世帯の世帯主",
+          "display": "各世帯の世帯主"
+        },
+        {
+          "value": "企業の株主",
+          "display": "企業の株主"
+        },
+        {
+          "value": "国",
+          "display": "国"
+        }
+      ],
+      "answer": "国",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・日本国憲法と基本的人権",
+        "sourceFile": "nyushi_koumin.json"
+      }
+    },
+    {
+      "id": "nyushi_koumin-025",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "国会・内閣",
+      "prompt": "憲法43条によると、選ばれた国会議員は誰を代表する？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "両議院は全国民を代表する選挙された議員で組織される。",
+      "choices": [
+        {
+          "value": "全国民",
+          "display": "全国民"
+        },
+        {
+          "value": "選挙区の有権者だけ",
+          "display": "選挙区の有権者だけ"
+        },
+        {
+          "value": "所属政党の党員だけ",
+          "display": "所属政党の党員だけ"
+        }
+      ],
+      "answer": "全国民",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・国会の審議と議院内閣制",
+        "sourceFile": "nyushi_koumin.json"
+      }
+    },
+    {
+      "id": "nyushi_koumin-026",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "国会・内閣",
+      "prompt": "各議院で議事を開くための定足数は、その院の総議員の何人？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "憲法56条は各議院の議事と議決に必要な最低の出席人数を定める。",
+      "choices": [
+        {
+          "value": "過半数",
+          "display": "過半数"
+        },
+        {
+          "value": "3分の1以上",
+          "display": "3分の1以上"
+        },
+        {
+          "value": "3分の2以上",
+          "display": "3分の2以上"
+        }
+      ],
+      "answer": "3分の1以上",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・国会の審議と議院内閣制",
+        "sourceFile": "nyushi_koumin.json"
+      }
+    },
+    {
+      "id": "nyushi_koumin-027",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "国会・内閣",
+      "prompt": "毎年一回召集され、次の年度の予算案などを審議する国会は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "常会は通常国会とも呼ばれ、会期は原則150日である。",
+      "choices": [
+        {
+          "value": "臨時会",
+          "display": "臨時会"
+        },
+        {
+          "value": "特別会",
+          "display": "特別会"
+        },
+        {
+          "value": "常会",
+          "display": "常会"
+        }
+      ],
+      "answer": "常会",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・国会の審議と議院内閣制",
+        "sourceFile": "nyushi_koumin.json"
+      }
+    },
+    {
+      "id": "nyushi_koumin-028",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "国会・内閣",
+      "prompt": "衆議院解散後の総選挙を受け、首相の指名などを行う国会は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "解散による総選挙の日から30日以内に特別会が召集される。",
+      "choices": [
+        {
+          "value": "特別会",
+          "display": "特別会"
+        },
+        {
+          "value": "常会",
+          "display": "常会"
+        },
+        {
+          "value": "臨時会",
+          "display": "臨時会"
+        }
+      ],
+      "answer": "特別会",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・国会の審議と議院内閣制",
+        "sourceFile": "nyushi_koumin.json"
+      }
+    },
+    {
+      "id": "nyushi_koumin-029",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "国会・内閣",
+      "prompt": "どちらかの議院の総議員の4分の1以上が要求したとき、内閣が決めるのは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "憲法53条は、この要求があったとき内閣が臨時会の召集を決定するよう定める。",
+      "choices": [
+        {
+          "value": "衆議院の解散",
+          "display": "衆議院の解散"
+        },
+        {
+          "value": "臨時会の召集",
+          "display": "臨時会の召集"
+        },
+        {
+          "value": "国民投票の実施",
+          "display": "国民投票の実施"
+        }
+      ],
+      "answer": "臨時会の召集",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・国会の審議と議院内閣制",
+        "sourceFile": "nyushi_koumin.json"
+      }
+    },
+    {
+      "id": "nyushi_koumin-030",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "国会・内閣",
+      "prompt": "衆議院解散中、国に緊急の必要があるとき内閣は何を求めることができる？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "緊急集会でとった措置は暫定的で、後に衆議院の同意が必要となる。",
+      "choices": [
+        {
+          "value": "衆議院の特別会",
+          "display": "衆議院の特別会"
+        },
+        {
+          "value": "両院協議会",
+          "display": "両院協議会"
+        },
+        {
+          "value": "参議院の緊急集会",
+          "display": "参議院の緊急集会"
+        }
+      ],
+      "answer": "参議院の緊急集会",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・国会の審議と議院内閣制",
+        "sourceFile": "nyushi_koumin.json"
+      }
+    },
+    {
+      "id": "nyushi_koumin-031",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "国会・内閣",
+      "prompt": "予算案を、参議院より先に衆議院に提出する決まりは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "憲法60条により、予算は先に衆議院に提出しなければならない。",
+      "choices": [
+        {
+          "value": "予算の先議権",
+          "display": "予算の先議権"
+        },
+        {
+          "value": "法律案の再議決権",
+          "display": "法律案の再議決権"
+        },
+        {
+          "value": "国政調査権",
+          "display": "国政調査権"
+        }
+      ],
+      "answer": "予算の先議権",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・国会の審議と議院内閣制",
+        "sourceFile": "nyushi_koumin.json"
+      }
+    },
+    {
+      "id": "nyushi_koumin-032",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "国会・内閣",
+      "prompt": "予算審議で専門家や利害関係者から意見を聞く委員会の会合は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "重要な案件について外部の人の意見を聞く場で、総予算などの審査では開く必要がある。",
+      "choices": [
+        {
+          "value": "閣議",
+          "display": "閣議"
+        },
+        {
+          "value": "公聴会",
+          "display": "公聴会"
+        },
+        {
+          "value": "両院協議会",
+          "display": "両院協議会"
+        }
+      ],
+      "answer": "公聴会",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・国会の審議と議院内閣制",
+        "sourceFile": "nyushi_koumin.json"
+      }
+    },
+    {
+      "id": "nyushi_koumin-033",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "国会・内閣",
+      "prompt": "国会議員が会期中、現行犯などを除いて逮捕されない特権は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "憲法第50条は、現行犯などを除き、会期中に国会議員が逮捕されない特権を定めています。",
+      "choices": [
+        {
+          "value": "免責特権",
+          "display": "免責特権"
+        },
+        {
+          "value": "不逮捕特権",
+          "display": "不逮捕特権"
+        },
+        {
+          "value": "証言拒絶権",
+          "display": "証言拒絶権"
+        }
+      ],
+      "answer": "不逮捕特権",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・国会の審議と議院内閣制",
+        "sourceFile": "nyushi_koumin.json"
+      }
+    },
+    {
+      "id": "nyushi_koumin-034",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "国会・内閣",
+      "prompt": "憲法67条で首相に選ばれる資格があるのは、どの職にある人？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "首相は衆参どちらかの国会議員の中から国会が指名する。",
+      "choices": [
+        {
+          "value": "国会議員",
+          "display": "国会議員"
+        },
+        {
+          "value": "都道府県知事",
+          "display": "都道府県知事"
+        },
+        {
+          "value": "最高裁判所の裁判官",
+          "display": "最高裁判所の裁判官"
+        }
+      ],
+      "answer": "国会議員",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・国会の審議と議院内閣制",
+        "sourceFile": "nyushi_koumin.json"
+      }
+    },
+    {
+      "id": "nyushi_koumin-035",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "国会・内閣",
+      "prompt": "内閣を組織するとき、国務大臣を任命・罷免できるのは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "首相は国務大臣を任命し、任意に罷免できる。",
+      "choices": [
+        {
+          "value": "衆議院議長",
+          "display": "衆議院議長"
+        },
+        {
+          "value": "内閣総理大臣",
+          "display": "内閣総理大臣"
+        },
+        {
+          "value": "最高裁判所長官",
+          "display": "最高裁判所長官"
+        }
+      ],
+      "answer": "内閣総理大臣",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・国会の審議と議院内閣制",
+        "sourceFile": "nyushi_koumin.json"
+      }
+    },
+    {
+      "id": "nyushi_koumin-036",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "国会・内閣",
+      "prompt": "内閣の方針を決めるため、首相と国務大臣が集まって開く会議は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "閣議で内閣としての意思を決め、首相が行政各部を指揮監督する。",
+      "choices": [
+        {
+          "value": "本会議",
+          "display": "本会議"
+        },
+        {
+          "value": "常任委員会",
+          "display": "常任委員会"
+        },
+        {
+          "value": "閣議",
+          "display": "閣議"
+        }
+      ],
+      "answer": "閣議",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・国会の審議と議院内閣制",
+        "sourceFile": "nyushi_koumin.json"
+      }
+    },
+    {
+      "id": "nyushi_koumin-037",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "国会・内閣",
+      "prompt": "憲法や法律を実施するため、内閣が定める命令は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "内閣は政令を、各省の大臣はその省の事務について省令を定める。",
+      "choices": [
+        {
+          "value": "政令",
+          "display": "政令"
+        },
+        {
+          "value": "条例",
+          "display": "条例"
+        },
+        {
+          "value": "省令",
+          "display": "省令"
+        }
+      ],
+      "answer": "政令",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・国会の審議と議院内閣制",
+        "sourceFile": "nyushi_koumin.json"
+      }
+    },
+    {
+      "id": "nyushi_koumin-038",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "国会・内閣",
+      "prompt": "国の収入・支出の決算を検査し、内閣から独立している機関は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "国の決算は毎年会計検査院が検査し、内閣が検査報告とともに国会へ提出する。",
+      "choices": [
+        {
+          "value": "財務省",
+          "display": "財務省"
+        },
+        {
+          "value": "会計検査院",
+          "display": "会計検査院"
+        },
+        {
+          "value": "人事院",
+          "display": "人事院"
+        }
+      ],
+      "answer": "会計検査院",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・国会の審議と議院内閣制",
+        "sourceFile": "nyushi_koumin.json"
+      }
+    },
+    {
+      "id": "nyushi_koumin-039",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "国会・内閣",
+      "prompt": "各省の案をまとめ、国の予算案を作成する責任をもつ機関は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "予算を作成し国会に提出するのは内閣、予算を審議し議決するのは国会である。",
+      "choices": [
+        {
+          "value": "参議院",
+          "display": "参議院"
+        },
+        {
+          "value": "会計検査院",
+          "display": "会計検査院"
+        },
+        {
+          "value": "内閣",
+          "display": "内閣"
+        }
+      ],
+      "answer": "内閣",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・国会の審議と議院内閣制",
+        "sourceFile": "nyushi_koumin.json"
+      }
+    },
+    {
+      "id": "nyushi_koumin-040",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "国会・内閣",
+      "prompt": "内閣が行政権の行使について連帯して責任を負う相手は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "憲法66条は内閣が国会に対して連帯責任を負うと定めている。",
+      "choices": [
+        {
+          "value": "国会",
+          "display": "国会"
+        },
+        {
+          "value": "最高裁判所",
+          "display": "最高裁判所"
+        },
+        {
+          "value": "天皇",
+          "display": "天皇"
+        }
+      ],
+      "answer": "国会",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・国会の審議と議院内閣制",
+        "sourceFile": "nyushi_koumin.json"
+      }
+    },
+    {
+      "id": "nyushi_koumin-041",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "国会・内閣",
+      "prompt": "憲法69条の内閣不信任決議を行えるのは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "内閣の存続に直接かかわる不信任決議は衆議院が行う。",
+      "choices": [
+        {
+          "value": "参議院だけ",
+          "display": "参議院だけ"
+        },
+        {
+          "value": "衆議院だけ",
+          "display": "衆議院だけ"
+        },
+        {
+          "value": "両院の合同会議だけ",
+          "display": "両院の合同会議だけ"
+        }
+      ],
+      "answer": "衆議院だけ",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・国会の審議と議院内閣制",
+        "sourceFile": "nyushi_koumin.json"
+      }
+    },
+    {
+      "id": "nyushi_koumin-042",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "国会・内閣",
+      "prompt": "憲法66条で、首相と国務大臣はすべて何でなければならない？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "首相・国務大臣を軍人ではない文民とすることは、文民統制のしくみの一つである。",
+      "choices": [
+        {
+          "value": "国会議員",
+          "display": "国会議員"
+        },
+        {
+          "value": "衆議院議員",
+          "display": "衆議院議員"
+        },
+        {
+          "value": "文民",
+          "display": "文民"
+        }
+      ],
+      "answer": "文民",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・国会の審議と議院内閣制",
+        "sourceFile": "nyushi_koumin.json"
+      }
+    },
+    {
+      "id": "nyushi_koumin-043",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "裁判所",
+      "prompt": "個人間の貸金の返還を求めて、貸し主が起こすのは何裁判？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "個人間の権利や義務をめぐる争いは民事裁判で扱う。",
+      "choices": [
+        {
+          "value": "民事裁判",
+          "display": "民事裁判"
+        },
+        {
+          "value": "刑事裁判",
+          "display": "刑事裁判"
+        },
+        {
+          "value": "弾劾裁判",
+          "display": "弾劾裁判"
+        }
+      ],
+      "answer": "民事裁判",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・裁判のしくみと司法への参加",
+        "sourceFile": "nyushi_koumin.json"
+      }
+    },
+    {
+      "id": "nyushi_koumin-044",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "裁判所",
+      "prompt": "刑事裁判で、罪を犯した疑いのある人を起訴するのは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "検察官が起訴すると、起訴された人は被疑者ではなく被告人と呼ばれる。",
+      "choices": [
+        {
+          "value": "弁護人",
+          "display": "弁護人"
+        },
+        {
+          "value": "検察官",
+          "display": "検察官"
+        },
+        {
+          "value": "裁判官",
+          "display": "裁判官"
+        }
+      ],
+      "answer": "検察官",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・裁判のしくみと司法への参加",
+        "sourceFile": "nyushi_koumin.json"
+      }
+    },
+    {
+      "id": "nyushi_koumin-045",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "裁判所",
+      "prompt": "民事裁判で、訴えを起こした側の呼び方は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "民事裁判では訴えた側を原告、訴えられた側を被告という。",
+      "choices": [
+        {
+          "value": "被告",
+          "display": "被告"
+        },
+        {
+          "value": "被告人",
+          "display": "被告人"
+        },
+        {
+          "value": "原告",
+          "display": "原告"
+        }
+      ],
+      "answer": "原告",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・裁判のしくみと司法への参加",
+        "sourceFile": "nyushi_koumin.json"
+      }
+    },
+    {
+      "id": "nyushi_koumin-046",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "裁判所",
+      "prompt": "刑事裁判で、有罪が確定するまで被告人をどう扱うのが原則？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "無罪推定の原則のもと、検察官が有罪を立証しなければならない。",
+      "choices": [
+        {
+          "value": "無罪と推定する",
+          "display": "無罪と推定する"
+        },
+        {
+          "value": "有罪と推定する",
+          "display": "有罪と推定する"
+        },
+        {
+          "value": "被告人に無罪の証明を義務づける",
+          "display": "被告人に無罪の証明を義務づける"
+        }
+      ],
+      "answer": "無罪と推定する",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・裁判のしくみと司法への参加",
+        "sourceFile": "nyushi_koumin.json"
+      }
+    },
+    {
+      "id": "nyushi_koumin-047",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "裁判所",
+      "prompt": "地方裁判所の第一審判決に不服があり、高等裁判所に訴える手続きは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "第一審判決に対する不服の申立てを控訴、第二審判決に対するものを上告という。",
+      "choices": [
+        {
+          "value": "上告",
+          "display": "上告"
+        },
+        {
+          "value": "控訴",
+          "display": "控訴"
+        },
+        {
+          "value": "再審",
+          "display": "再審"
+        }
+      ],
+      "answer": "控訴",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・裁判のしくみと司法への参加",
+        "sourceFile": "nyushi_koumin.json"
+      }
+    },
+    {
+      "id": "nyushi_koumin-048",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "裁判所",
+      "prompt": "刑事裁判で、被告人の利益を守るために主張や証拠を示す人は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "弁護人は、被告人の立場から弁護を行います。",
+      "choices": [
+        {
+          "value": "検察官",
+          "display": "検察官"
+        },
+        {
+          "value": "裁判員",
+          "display": "裁判員"
+        },
+        {
+          "value": "弁護人",
+          "display": "弁護人"
+        }
+      ],
+      "answer": "弁護人",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・裁判のしくみと司法への参加",
+        "sourceFile": "nyushi_koumin.json"
+      }
+    },
+    {
+      "id": "nyushi_koumin-049",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "裁判所",
+      "prompt": "裁判員が裁判官と一緒に審理する第一審の法廷があるのは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "裁判員制度は、地方裁判所で行われる一定の重大な刑事事件の第一審が対象である。",
+      "choices": [
+        {
+          "value": "地方裁判所",
+          "display": "地方裁判所"
+        },
+        {
+          "value": "高等裁判所",
+          "display": "高等裁判所"
+        },
+        {
+          "value": "最高裁判所",
+          "display": "最高裁判所"
+        }
+      ],
+      "answer": "地方裁判所",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・裁判のしくみと司法への参加",
+        "sourceFile": "nyushi_koumin.json"
+      }
+    },
+    {
+      "id": "nyushi_koumin-050",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "裁判所",
+      "prompt": "最高裁判所長官について、天皇に任命される人を指名する機関は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "最高裁判所長官は内閣が指名し、天皇が任命する。",
+      "choices": [
+        {
+          "value": "国会",
+          "display": "国会"
+        },
+        {
+          "value": "内閣",
+          "display": "内閣"
+        },
+        {
+          "value": "最高裁判所",
+          "display": "最高裁判所"
+        }
+      ],
+      "answer": "内閣",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・裁判のしくみと司法への参加",
+        "sourceFile": "nyushi_koumin.json"
+      }
+    },
+    {
+      "id": "nyushi_koumin-051",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "裁判所",
+      "prompt": "裁判官が良心に従い、憲法と法律にのみ拘束されて裁判を行う原則は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "憲法は、裁判官が独立して職権を行うことを保障しています。",
+      "choices": [
+        {
+          "value": "議院内閣制",
+          "display": "議院内閣制"
+        },
+        {
+          "value": "裁判官の独立",
+          "display": "裁判官の独立"
+        },
+        {
+          "value": "地方自治",
+          "display": "地方自治"
+        }
+      ],
+      "answer": "裁判官の独立",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・裁判のしくみと司法への参加",
+        "sourceFile": "nyushi_koumin.json"
+      }
+    },
+    {
+      "id": "nyushi_koumin-052",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "裁判所",
+      "prompt": "憲法81条で、違憲かどうかの最終判断を担う終審裁判所は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "下級裁判所も具体的な事件で違憲審査を行うが、最終判断は最高裁判所が担う。",
+      "choices": [
+        {
+          "value": "最高裁判所",
+          "display": "最高裁判所"
+        },
+        {
+          "value": "高等裁判所",
+          "display": "高等裁判所"
+        },
+        {
+          "value": "地方裁判所",
+          "display": "地方裁判所"
+        }
+      ],
+      "answer": "最高裁判所",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・裁判のしくみと司法への参加",
+        "sourceFile": "nyushi_koumin.json"
+      }
+    },
+    {
+      "id": "nyushi_koumin-053",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "裁判所",
+      "prompt": "不起訴の判断が妥当かを、選挙権のある市民が審査する機関は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "検察審査会は検察官の不起訴処分を市民の立場から見直す。",
+      "choices": [
+        {
+          "value": "弾劾裁判所",
+          "display": "弾劾裁判所"
+        },
+        {
+          "value": "検察審査会",
+          "display": "検察審査会"
+        },
+        {
+          "value": "地方検察庁",
+          "display": "地方検察庁"
+        }
+      ],
+      "answer": "検察審査会",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・裁判のしくみと司法への参加",
+        "sourceFile": "nyushi_koumin.json"
+      }
+    },
+    {
+      "id": "nyushi_koumin-054",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "裁判所",
+      "prompt": "民事裁判で、当事者が裁判中に譲り合って合意し争いを終えるのは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "判決を待たずに裁判上の和解で解決することもできる。",
+      "choices": [
+        {
+          "value": "上告",
+          "display": "上告"
+        },
+        {
+          "value": "起訴",
+          "display": "起訴"
+        },
+        {
+          "value": "和解",
+          "display": "和解"
+        }
+      ],
+      "answer": "和解",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・裁判のしくみと司法への参加",
+        "sourceFile": "nyushi_koumin.json"
+      }
+    },
+    {
+      "id": "nyushi_koumin-055",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "地方自治",
+      "prompt": "自治体が、国の法律に反しない範囲で地域のルールとして定めるものは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "地方公共団体が地域の事務について定めるルールを条例といいます。",
+      "choices": [
+        {
+          "value": "政令",
+          "display": "政令"
+        },
+        {
+          "value": "条例",
+          "display": "条例"
+        },
+        {
+          "value": "条約",
+          "display": "条約"
+        }
+      ],
+      "answer": "条例",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・住民参加と地方の財政",
+        "sourceFile": "nyushi_koumin.json"
+      }
+    },
+    {
+      "id": "nyushi_koumin-056",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "地方自治",
+      "prompt": "地域の住民が日々の参加を通じて政治を学ぶことを示す表現は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "身近な課題の解決に参加して民主政治を学べるため、地方自治は民主主義の学校と呼ばれる。",
+      "choices": [
+        {
+          "value": "世界の工場",
+          "display": "世界の工場"
+        },
+        {
+          "value": "民主主義の学校",
+          "display": "民主主義の学校"
+        },
+        {
+          "value": "憲法の番人",
+          "display": "憲法の番人"
+        }
+      ],
+      "answer": "民主主義の学校",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・住民参加と地方の財政",
+        "sourceFile": "nyushi_koumin.json"
+      }
+    },
+    {
+      "id": "nyushi_koumin-057",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "地方自治",
+      "prompt": "市の予算案を作成して議会に提出するのは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "市長が予算案を提出し、市議会が審議して議決する。",
+      "choices": [
+        {
+          "value": "市議会議長",
+          "display": "市議会議長"
+        },
+        {
+          "value": "都道府県知事",
+          "display": "都道府県知事"
+        },
+        {
+          "value": "市長",
+          "display": "市長"
+        }
+      ],
+      "answer": "市長",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・住民参加と地方の財政",
+        "sourceFile": "nyushi_koumin.json"
+      }
+    },
+    {
+      "id": "nyushi_koumin-058",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "地方自治",
+      "prompt": "市の条例を審議し、可決する機関は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "条例を制定するのは議会で、可決された条例は市長が公布する。",
+      "choices": [
+        {
+          "value": "市議会",
+          "display": "市議会"
+        },
+        {
+          "value": "市長",
+          "display": "市長"
+        },
+        {
+          "value": "教育委員会",
+          "display": "教育委員会"
+        }
+      ],
+      "answer": "市議会",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・住民参加と地方の財政",
+        "sourceFile": "nyushi_koumin.json"
+      }
+    },
+    {
+      "id": "nyushi_koumin-059",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "地方自治",
+      "prompt": "市長が、法令に反しない範囲で自分の権限の事務について定めるのは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "地方公共団体の長は、自らの権限に属する事務について規則を制定できる。",
+      "choices": [
+        {
+          "value": "条例",
+          "display": "条例"
+        },
+        {
+          "value": "規則",
+          "display": "規則"
+        },
+        {
+          "value": "政令",
+          "display": "政令"
+        }
+      ],
+      "answer": "規則",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・住民参加と地方の財政",
+        "sourceFile": "nyushi_koumin.json"
+      }
+    },
+    {
+      "id": "nyushi_koumin-060",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "地方自治",
+      "prompt": "市立の小中学校の管理などを担う、自治体の行政委員会は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "教育委員会は、首長から独立した立場で教育の事務を担う。",
+      "choices": [
+        {
+          "value": "選挙管理委員会",
+          "display": "選挙管理委員会"
+        },
+        {
+          "value": "公安委員会",
+          "display": "公安委員会"
+        },
+        {
+          "value": "教育委員会",
+          "display": "教育委員会"
+        }
+      ],
+      "answer": "教育委員会",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・住民参加と地方の財政",
+        "sourceFile": "nyushi_koumin.json"
+      }
+    },
+    {
+      "id": "nyushi_koumin-061",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "地方自治",
+      "prompt": "自治体ごとの財政力の差を調整するため、国が自治体に配分するものは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "地方交付税交付金は、自治体間の財政力の差を調整するため国から交付されます。",
+      "choices": [
+        {
+          "value": "地方交付税交付金",
+          "display": "地方交付税交付金"
+        },
+        {
+          "value": "国庫支出金",
+          "display": "国庫支出金"
+        },
+        {
+          "value": "地方債",
+          "display": "地方債"
+        }
+      ],
+      "answer": "地方交付税交付金",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・住民参加と地方の財政",
+        "sourceFile": "nyushi_koumin.json"
+      }
+    },
+    {
+      "id": "nyushi_koumin-062",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "地方自治",
+      "prompt": "市の条例の制定を住民が直接請求するとき、請求書を出す相手は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "有権者の50分の1以上の署名を集めて市長に請求し、市長が意見を付けて議会に提案する。",
+      "choices": [
+        {
+          "value": "市議会議長",
+          "display": "市議会議長"
+        },
+        {
+          "value": "市長",
+          "display": "市長"
+        },
+        {
+          "value": "監査委員",
+          "display": "監査委員"
+        }
+      ],
+      "answer": "市長",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・住民参加と地方の財政",
+        "sourceFile": "nyushi_koumin.json"
+      }
+    },
+    {
+      "id": "nyushi_koumin-063",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "地方自治",
+      "prompt": "市議会の解散を直接請求するとき、請求を受けるのは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "必要な署名を集めて選挙管理委員会に請求し、住民の投票にかける。",
+      "choices": [
+        {
+          "value": "市長",
+          "display": "市長"
+        },
+        {
+          "value": "市議会議長",
+          "display": "市議会議長"
+        },
+        {
+          "value": "選挙管理委員会",
+          "display": "選挙管理委員会"
+        }
+      ],
+      "answer": "選挙管理委員会",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・住民参加と地方の財政",
+        "sourceFile": "nyushi_koumin.json"
+      }
+    },
+    {
+      "id": "nyushi_koumin-064",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "地方自治",
+      "prompt": "市の公金支出に違法の疑いがあるとき、住民監査請求を受けるのは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "住民は市の財務上の行為について、監査や必要な措置を求めることができる。",
+      "choices": [
+        {
+          "value": "監査委員",
+          "display": "監査委員"
+        },
+        {
+          "value": "市議会議長",
+          "display": "市議会議長"
+        },
+        {
+          "value": "選挙管理委員会",
+          "display": "選挙管理委員会"
+        }
+      ],
+      "answer": "監査委員",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・住民参加と地方の財政",
+        "sourceFile": "nyushi_koumin.json"
+      }
+    },
+    {
+      "id": "nyushi_koumin-065",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "地方自治",
+      "prompt": "市議会で議員が市長をチェックする具体例は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "議会は決算の認定や質問などによって首長の行政運営を点検する。",
+      "choices": [
+        {
+          "value": "副市長を単独で任命する",
+          "display": "副市長を単独で任命する"
+        },
+        {
+          "value": "決算を審査する",
+          "display": "決算を審査する"
+        },
+        {
+          "value": "市の予算を執行する",
+          "display": "市の予算を執行する"
+        }
+      ],
+      "answer": "決算を審査する",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・住民参加と地方の財政",
+        "sourceFile": "nyushi_koumin.json"
+      }
+    },
+    {
+      "id": "nyushi_koumin-066",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "地方自治",
+      "prompt": "学校建設など特定の事業に使い道を指定して国から自治体に出すのは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "国庫支出金は使い道が決まっている点で、一般財源である地方交付税と異なる。",
+      "choices": [
+        {
+          "value": "地方交付税交付金",
+          "display": "地方交付税交付金"
+        },
+        {
+          "value": "地方税",
+          "display": "地方税"
+        },
+        {
+          "value": "国庫支出金",
+          "display": "国庫支出金"
+        }
+      ],
+      "answer": "国庫支出金",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・住民参加と地方の財政",
+        "sourceFile": "nyushi_koumin.json"
+      }
+    },
+    {
+      "id": "nyushi_koumin-067",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "地方自治",
+      "prompt": "自治体が施設建設などに充てる資金を借りるときに発行するのは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "地方債は自治体の借金であり、将来の収入から返済する。",
+      "choices": [
+        {
+          "value": "地方債",
+          "display": "地方債"
+        },
+        {
+          "value": "国債",
+          "display": "国債"
+        },
+        {
+          "value": "社債",
+          "display": "社債"
+        }
+      ],
+      "answer": "地方債",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・住民参加と地方の財政",
+        "sourceFile": "nyushi_koumin.json"
+      }
+    },
+    {
+      "id": "nyushi_koumin-068",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "地方自治",
+      "prompt": "市町村の自主財源に分類される収入は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "固定資産税などの地方税は、自治体が自ら徴収する自主財源である。",
+      "choices": [
+        {
+          "value": "地方交付税交付金",
+          "display": "地方交付税交付金"
+        },
+        {
+          "value": "固定資産税",
+          "display": "固定資産税"
+        },
+        {
+          "value": "国庫支出金",
+          "display": "国庫支出金"
+        }
+      ],
+      "answer": "固定資産税",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・住民参加と地方の財政",
+        "sourceFile": "nyushi_koumin.json"
+      }
+    },
+    {
+      "id": "nyushi_koumin-069",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "地方自治",
+      "prompt": "地方分権を進める改革の例は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "地方分権は国に集中した権限や財源を自治体に移し、地域で決められることを増やす。",
+      "choices": [
+        {
+          "value": "県の権限を各省に移す",
+          "display": "県の権限を各省に移す"
+        },
+        {
+          "value": "市の許可に国の承認を加える",
+          "display": "市の許可に国の承認を加える"
+        },
+        {
+          "value": "国の権限の一部を自治体に移す",
+          "display": "国の権限の一部を自治体に移す"
+        }
+      ],
+      "answer": "国の権限の一部を自治体に移す",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・住民参加と地方の財政",
+        "sourceFile": "nyushi_koumin.json"
+      }
+    },
+    {
+      "id": "nyushi_koumin-070",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "選挙と政治参加",
+      "prompt": "有権者が代理の選挙人を介さず議員本人を選ぶという原則は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "直接選挙は、代表者を選ぶ人をさらに選ぶ間接選挙と区別される。",
+      "choices": [
+        {
+          "value": "直接選挙",
+          "display": "直接選挙"
+        },
+        {
+          "value": "平等選挙",
+          "display": "平等選挙"
+        },
+        {
+          "value": "普通選挙",
+          "display": "普通選挙"
+        }
+      ],
+      "answer": "直接選挙",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・選挙制度と政党",
+        "sourceFile": "nyushi_koumin.json"
+      }
+    },
+    {
+      "id": "nyushi_koumin-071",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "選挙と政治参加",
+      "prompt": "日本で衆議院議員の選挙権が認められる年齢は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "日本国民には満18歳から国政選挙の選挙権が認められる。",
+      "choices": [
+        {
+          "value": "満20歳以上",
+          "display": "満20歳以上"
+        },
+        {
+          "value": "満18歳以上",
+          "display": "満18歳以上"
+        },
+        {
+          "value": "満25歳以上",
+          "display": "満25歳以上"
+        }
+      ],
+      "answer": "満18歳以上",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・選挙制度と政党",
+        "sourceFile": "nyushi_koumin.json"
+      }
+    },
+    {
+      "id": "nyushi_koumin-072",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "選挙と政治参加",
+      "prompt": "満25歳で立候補できるのは次のうちどれ？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "衆議院議員の被選挙権は満25歳から、参議院議員と知事は満30歳からである。",
+      "choices": [
+        {
+          "value": "参議院議員",
+          "display": "参議院議員"
+        },
+        {
+          "value": "都道府県知事",
+          "display": "都道府県知事"
+        },
+        {
+          "value": "衆議院議員",
+          "display": "衆議院議員"
+        }
+      ],
+      "answer": "衆議院議員",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・選挙制度と政党",
+        "sourceFile": "nyushi_koumin.json"
+      }
+    },
+    {
+      "id": "nyushi_koumin-073",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "選挙と政治参加",
+      "prompt": "参議院議員の任期と、改選のしかたの組み合わせは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "参議院は解散せず、議員の半数を3年ごとに改選する。",
+      "choices": [
+        {
+          "value": "6年・3年ごとに半数",
+          "display": "6年・3年ごとに半数"
+        },
+        {
+          "value": "4年・4年ごとに全員",
+          "display": "4年・4年ごとに全員"
+        },
+        {
+          "value": "6年・2年ごとに3分の1",
+          "display": "6年・2年ごとに3分の1"
+        }
+      ],
+      "answer": "6年・3年ごとに半数",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・選挙制度と政党",
+        "sourceFile": "nyushi_koumin.json"
+      }
+    },
+    {
+      "id": "nyushi_koumin-074",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "選挙と政治参加",
+      "prompt": "衆議院の総選挙は、解散のほか何を理由に行われる？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "衆議院議員の任期は4年で、解散されないまま任期が満了すると総選挙となる。",
+      "choices": [
+        {
+          "value": "首相の辞任",
+          "display": "首相の辞任"
+        },
+        {
+          "value": "議員の任期満了",
+          "display": "議員の任期満了"
+        },
+        {
+          "value": "参議院の改選",
+          "display": "参議院の改選"
+        }
+      ],
+      "answer": "議員の任期満了",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・選挙制度と政党",
+        "sourceFile": "nyushi_koumin.json"
+      }
+    },
+    {
+      "id": "nyushi_koumin-075",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "選挙と政治参加",
+      "prompt": "衆議院の総選挙で、小選挙区の投票用紙に書くのは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "小選挙区では候補者名、比例代表では政党名などを書いて投票する。",
+      "choices": [
+        {
+          "value": "政党名",
+          "display": "政党名"
+        },
+        {
+          "value": "比例ブロック名",
+          "display": "比例ブロック名"
+        },
+        {
+          "value": "候補者名",
+          "display": "候補者名"
+        }
+      ],
+      "answer": "候補者名",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・選挙制度と政党",
+        "sourceFile": "nyushi_koumin.json"
+      }
+    },
+    {
+      "id": "nyushi_koumin-076",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "選挙と政治参加",
+      "prompt": "衆議院の比例代表で議席を配分する地域の単位は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "衆議院比例代表は全国を複数のブロックに分け、各ブロックで議席を配分する。",
+      "choices": [
+        {
+          "value": "全国を分けたブロック",
+          "display": "全国を分けたブロック"
+        },
+        {
+          "value": "全国を一つにした選挙区",
+          "display": "全国を一つにした選挙区"
+        },
+        {
+          "value": "各市町村",
+          "display": "各市町村"
+        }
+      ],
+      "answer": "全国を分けたブロック",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・選挙制度と政党",
+        "sourceFile": "nyushi_koumin.json"
+      }
+    },
+    {
+      "id": "nyushi_koumin-077",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "選挙と政治参加",
+      "prompt": "投票日に仕事などがある有権者が、前もって投票所で投票する制度は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "所定の期間中に期日前投票所へ行き、投票を済ませられる。",
+      "choices": [
+        {
+          "value": "再投票",
+          "display": "再投票"
+        },
+        {
+          "value": "期日前投票",
+          "display": "期日前投票"
+        },
+        {
+          "value": "決選投票",
+          "display": "決選投票"
+        }
+      ],
+      "answer": "期日前投票",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・選挙制度と政党",
+        "sourceFile": "nyushi_koumin.json"
+      }
+    },
+    {
+      "id": "nyushi_koumin-078",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "選挙と政治参加",
+      "prompt": "投票できる人1000人のうち、600人が投票した選挙の投票率は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "投票者数を有権者数で割って百分率にするので、600÷1000×100で60％となる。",
+      "choices": [
+        {
+          "value": "40％",
+          "display": "40％"
+        },
+        {
+          "value": "6％",
+          "display": "6％"
+        },
+        {
+          "value": "60％",
+          "display": "60％"
+        }
+      ],
+      "answer": "60％",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・選挙制度と政党",
+        "sourceFile": "nyushi_koumin.json"
+      }
+    },
+    {
+      "id": "nyushi_koumin-079",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "選挙と政治参加",
+      "prompt": "政党が候補者を党の正式な候補として立てることは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "公認は政党が自党の候補であることを認めることで、有権者が選ぶ当選とは異なる。",
+      "choices": [
+        {
+          "value": "公認",
+          "display": "公認"
+        },
+        {
+          "value": "当選",
+          "display": "当選"
+        },
+        {
+          "value": "任命",
+          "display": "任命"
+        }
+      ],
+      "answer": "公認",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・選挙制度と政党",
+        "sourceFile": "nyushi_koumin.json"
+      }
+    },
+    {
+      "id": "nyushi_koumin-080",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "選挙と政治参加",
+      "prompt": "複数の政党が協力して内閣を組織するときの呼び名は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "一つの党だけではなく、複数の党が政権運営に加わる。",
+      "choices": [
+        {
+          "value": "単独政権",
+          "display": "単独政権"
+        },
+        {
+          "value": "連立政権",
+          "display": "連立政権"
+        },
+        {
+          "value": "非政党内閣",
+          "display": "非政党内閣"
+        }
+      ],
+      "answer": "連立政権",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・選挙制度と政党",
+        "sourceFile": "nyushi_koumin.json"
+      }
+    },
+    {
+      "id": "nyushi_koumin-081",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "選挙と政治参加",
+      "prompt": "国の政治で、内閣を組織して政権を担当する側の政党は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "政権を担当するのが与党、それ以外の政党が野党である。",
+      "choices": [
+        {
+          "value": "野党",
+          "display": "野党"
+        },
+        {
+          "value": "院外の政党",
+          "display": "院外の政党"
+        },
+        {
+          "value": "与党",
+          "display": "与党"
+        }
+      ],
+      "answer": "与党",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・選挙制度と政党",
+        "sourceFile": "nyushi_koumin.json"
+      }
+    },
+    {
+      "id": "nyushi_koumin-082",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "選挙と政治参加",
+      "prompt": "世論調査で、全国の有権者の意見の偏りを減らす調査対象の選び方は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "対象に偏りがあると、結果を有権者全体の意見とみなしにくい。",
+      "choices": [
+        {
+          "value": "有権者から無作為に選ぶ",
+          "display": "有権者から無作為に選ぶ"
+        },
+        {
+          "value": "一つの政党の党員から選ぶ",
+          "display": "一つの政党の党員から選ぶ"
+        },
+        {
+          "value": "一つの職業の人から選ぶ",
+          "display": "一つの職業の人から選ぶ"
+        }
+      ],
+      "answer": "有権者から無作為に選ぶ",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・選挙制度と政党",
+        "sourceFile": "nyushi_koumin.json"
+      }
+    },
+    {
+      "id": "nyushi_koumin-083",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "市場・企業・消費",
+      "prompt": "家計が企業に提供し、その対価として賃金を受け取るものは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "経済の循環では、家計から企業へ労働力が、企業から家計へ賃金が流れる。",
+      "choices": [
+        {
+          "value": "購入代金",
+          "display": "購入代金"
+        },
+        {
+          "value": "労働力",
+          "display": "労働力"
+        },
+        {
+          "value": "利子",
+          "display": "利子"
+        }
+      ],
+      "answer": "労働力",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・市場経済と消費生活",
+        "sourceFile": "nyushi_koumin.json"
+      }
+    },
+    {
+      "id": "nyushi_koumin-084",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "市場・企業・消費",
+      "prompt": "一冊だけ買えるとき、漫画を選んであきらめた参考書の価値は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "ある選択のためにあきらめた、次に望ましい選択肢の価値を機会費用という。",
+      "choices": [
+        {
+          "value": "生産費用",
+          "display": "生産費用"
+        },
+        {
+          "value": "流通費用",
+          "display": "流通費用"
+        },
+        {
+          "value": "機会費用",
+          "display": "機会費用"
+        }
+      ],
+      "answer": "機会費用",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・市場経済と消費生活",
+        "sourceFile": "nyushi_koumin.json"
+      }
+    },
+    {
+      "id": "nyushi_koumin-085",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "市場・企業・消費",
+      "prompt": "衣服を作る工場で、生産に使う資本にあたるのは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "生産に繰り返し使う機械や設備は資本であり、人の作業は労働である。",
+      "choices": [
+        {
+          "value": "縫製用ミシン",
+          "display": "縫製用ミシン"
+        },
+        {
+          "value": "完成したシャツ",
+          "display": "完成したシャツ"
+        },
+        {
+          "value": "従業員の作業時間",
+          "display": "従業員の作業時間"
+        }
+      ],
+      "answer": "縫製用ミシン",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・市場経済と消費生活",
+        "sourceFile": "nyushi_koumin.json"
+      }
+    },
+    {
+      "id": "nyushi_koumin-086",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "市場・企業・消費",
+      "prompt": "需要の条件が変わらず、豊作で野菜の供給が増えると市場価格は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "同じ価格で売りたい量が増えると、売れ残りを避けるため価格は下がりやすい。",
+      "choices": [
+        {
+          "value": "上がりやすい",
+          "display": "上がりやすい"
+        },
+        {
+          "value": "下がりやすい",
+          "display": "下がりやすい"
+        },
+        {
+          "value": "元の価格に固定される",
+          "display": "元の価格に固定される"
+        }
+      ],
+      "answer": "下がりやすい",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・市場経済と消費生活",
+        "sourceFile": "nyushi_koumin.json"
+      }
+    },
+    {
+      "id": "nyushi_koumin-087",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "市場・企業・消費",
+      "prompt": "ある価格で買いたい量が80個、売りたい量が50個なら何が生じる？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "需要量が供給量を30個上回り、その価格では買えない人が出る。",
+      "choices": [
+        {
+          "value": "30個の売れ残り",
+          "display": "30個の売れ残り"
+        },
+        {
+          "value": "50個の売れ残り",
+          "display": "50個の売れ残り"
+        },
+        {
+          "value": "30個の品不足",
+          "display": "30個の品不足"
+        }
+      ],
+      "answer": "30個の品不足",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・市場経済と消費生活",
+        "sourceFile": "nyushi_koumin.json"
+      }
+    },
+    {
+      "id": "nyushi_koumin-088",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "市場・企業・消費",
+      "prompt": "他の条件が同じで商品が値下がりすると、通常その商品の需要量は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "価格が下がると、以前は買わなかった人も買いやすくなる。",
+      "choices": [
+        {
+          "value": "増える",
+          "display": "増える"
+        },
+        {
+          "value": "減る",
+          "display": "減る"
+        },
+        {
+          "value": "変わらない",
+          "display": "変わらない"
+        }
+      ],
+      "answer": "増える",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・市場経済と消費生活",
+        "sourceFile": "nyushi_koumin.json"
+      }
+    },
+    {
+      "id": "nyushi_koumin-089",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "市場・企業・消費",
+      "prompt": "仕入れた小麦粉200円分だけを使いパンを500円で売ると、付加価値は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "売上額から他の企業が作った原材料などの額を引いた300円が、新たに生み出した価値である。",
+      "choices": [
+        {
+          "value": "500円",
+          "display": "500円"
+        },
+        {
+          "value": "300円",
+          "display": "300円"
+        },
+        {
+          "value": "700円",
+          "display": "700円"
+        }
+      ],
+      "answer": "300円",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・市場経済と消費生活",
+        "sourceFile": "nyushi_koumin.json"
+      }
+    },
+    {
+      "id": "nyushi_koumin-090",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "市場・企業・消費",
+      "prompt": "株式会社で、取締役の選任などを株主が議決する場は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "株主は株主総会を通じ、会社の経営に関する重要事項の決定に参加する。",
+      "choices": [
+        {
+          "value": "取締役会",
+          "display": "取締役会"
+        },
+        {
+          "value": "労使協議会",
+          "display": "労使協議会"
+        },
+        {
+          "value": "株主総会",
+          "display": "株主総会"
+        }
+      ],
+      "answer": "株主総会",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・市場経済と消費生活",
+        "sourceFile": "nyushi_koumin.json"
+      }
+    },
+    {
+      "id": "nyushi_koumin-091",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "市場・企業・消費",
+      "prompt": "株を現金で10万円分買った人が、その出資で負う損失の上限は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "株主の責任は出資額に限られ、株を持つだけで会社の借金を返す義務はない。",
+      "choices": [
+        {
+          "value": "出資した10万円",
+          "display": "出資した10万円"
+        },
+        {
+          "value": "会社の負債全額",
+          "display": "会社の負債全額"
+        },
+        {
+          "value": "会社の売上高",
+          "display": "会社の売上高"
+        }
+      ],
+      "answer": "出資した10万円",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・市場経済と消費生活",
+        "sourceFile": "nyushi_koumin.json"
+      }
+    },
+    {
+      "id": "nyushi_koumin-092",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "市場・企業・消費",
+      "prompt": "少数の大企業が市場の大部分を占める状態は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "一社だけの独占と異なり、寡占では少数の企業の行動が市場を左右する。",
+      "choices": [
+        {
+          "value": "完全競争",
+          "display": "完全競争"
+        },
+        {
+          "value": "寡占",
+          "display": "寡占"
+        },
+        {
+          "value": "独占",
+          "display": "独占"
+        }
+      ],
+      "answer": "寡占",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・市場経済と消費生活",
+        "sourceFile": "nyushi_koumin.json"
+      }
+    },
+    {
+      "id": "nyushi_koumin-093",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "市場・企業・消費",
+      "prompt": "同じ業界の企業が販売価格について結ぶ競争制限の取り決めは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "企業間で価格や数量を申し合わせて競争を制限するカルテルは、原則として禁止される。",
+      "choices": [
+        {
+          "value": "合併",
+          "display": "合併"
+        },
+        {
+          "value": "下請契約",
+          "display": "下請契約"
+        },
+        {
+          "value": "カルテル",
+          "display": "カルテル"
+        }
+      ],
+      "answer": "カルテル",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・市場経済と消費生活",
+        "sourceFile": "nyushi_koumin.json"
+      }
+    },
+    {
+      "id": "nyushi_koumin-094",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "市場・企業・消費",
+      "prompt": "独占禁止法に基づき、不当な取引制限を取り締まる機関は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "公正取引委員会はカルテルなどを調べ、市場の公正で自由な競争を守る。",
+      "choices": [
+        {
+          "value": "公正取引委員会",
+          "display": "公正取引委員会"
+        },
+        {
+          "value": "消費者委員会",
+          "display": "消費者委員会"
+        },
+        {
+          "value": "中央労働委員会",
+          "display": "中央労働委員会"
+        }
+      ],
+      "answer": "公正取引委員会",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・市場経済と消費生活",
+        "sourceFile": "nyushi_koumin.json"
+      }
+    },
+    {
+      "id": "nyushi_koumin-095",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "市場・企業・消費",
+      "prompt": "消費者の選択が、企業がどんな商品を作るかを方向づける考え方は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "消費者が購入の意思を示すことで、商品の種類や量に影響を与える。",
+      "choices": [
+        {
+          "value": "企業統合",
+          "display": "企業統合"
+        },
+        {
+          "value": "消費者主権",
+          "display": "消費者主権"
+        },
+        {
+          "value": "計画経済",
+          "display": "計画経済"
+        }
+      ],
+      "answer": "消費者主権",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・市場経済と消費生活",
+        "sourceFile": "nyushi_koumin.json"
+      }
+    },
+    {
+      "id": "nyushi_koumin-096",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "市場・企業・消費",
+      "prompt": "消費者が商品の安全な使い方や成分の表示を求めるのは、どの権利？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "消費者が購入や使用を判断するために必要な情報を得る権利である。",
+      "choices": [
+        {
+          "value": "選ぶ権利",
+          "display": "選ぶ権利"
+        },
+        {
+          "value": "意見を反映させる権利",
+          "display": "意見を反映させる権利"
+        },
+        {
+          "value": "知らされる権利",
+          "display": "知らされる権利"
+        }
+      ],
+      "answer": "知らされる権利",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・市場経済と消費生活",
+        "sourceFile": "nyushi_koumin.json"
+      }
+    },
+    {
+      "id": "nyushi_koumin-097",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "市場・企業・消費",
+      "prompt": "家計の消費支出のうち、サービスの購入にあたるのは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "サービスでは品物そのものではなく、人の働きによる便益を購入する。",
+      "choices": [
+        {
+          "value": "理髪店での散髪代",
+          "display": "理髪店での散髪代"
+        },
+        {
+          "value": "はさみの購入代",
+          "display": "はさみの購入代"
+        },
+        {
+          "value": "シャンプーの購入代",
+          "display": "シャンプーの購入代"
+        }
+      ],
+      "answer": "理髪店での散髪代",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・市場経済と消費生活",
+        "sourceFile": "nyushi_koumin.json"
+      }
+    },
+    {
+      "id": "nyushi_koumin-098",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "市場・企業・消費",
+      "prompt": "家計の収入から税金や社会保険料を引いた、消費や貯蓄に回せる所得は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "家計が自由に使える部分を可処分所得といい、消費と貯蓄に分けられる。",
+      "choices": [
+        {
+          "value": "給与の総支給額",
+          "display": "給与の総支給額"
+        },
+        {
+          "value": "可処分所得",
+          "display": "可処分所得"
+        },
+        {
+          "value": "事業の売上高",
+          "display": "事業の売上高"
+        }
+      ],
+      "answer": "可処分所得",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・市場経済と消費生活",
+        "sourceFile": "nyushi_koumin.json"
+      }
+    },
+    {
+      "id": "nyushi_koumin-099",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "市場・企業・消費",
+      "prompt": "自治体で商品・サービスの契約トラブルの相談やあっせんを行う窓口は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "消費生活センターは消費者から相談を受け、助言や事業者とのあっせんを行う。",
+      "choices": [
+        {
+          "value": "ハローワーク",
+          "display": "ハローワーク"
+        },
+        {
+          "value": "労働基準監督署",
+          "display": "労働基準監督署"
+        },
+        {
+          "value": "消費生活センター",
+          "display": "消費生活センター"
+        }
+      ],
+      "answer": "消費生活センター",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・市場経済と消費生活",
+        "sourceFile": "nyushi_koumin.json"
+      }
+    },
+    {
+      "id": "nyushi_koumin-100",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "市場・企業・消費",
+      "prompt": "先に商品を受け取り、後日カード会社を通じて代金を払う決済は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "クレジットは後払い、デビットは原則即時払い、プリペイドは前払いである。",
+      "choices": [
+        {
+          "value": "クレジットカード",
+          "display": "クレジットカード"
+        },
+        {
+          "value": "デビットカード",
+          "display": "デビットカード"
+        },
+        {
+          "value": "プリペイドカード",
+          "display": "プリペイドカード"
+        }
+      ],
+      "answer": "クレジットカード",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・市場経済と消費生活",
+        "sourceFile": "nyushi_koumin.json"
+      }
+    },
+    {
+      "id": "nyushi_koumin-101",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "市場・企業・消費",
+      "prompt": "法律で労働時間や休憩などの最低基準を定めているのは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "労働基準法は賃金の支払いや労働時間・休憩などの最低基準を定める。",
+      "choices": [
+        {
+          "value": "労働組合法",
+          "display": "労働組合法"
+        },
+        {
+          "value": "労働基準法",
+          "display": "労働基準法"
+        },
+        {
+          "value": "労働関係調整法",
+          "display": "労働関係調整法"
+        }
+      ],
+      "answer": "労働基準法",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・市場経済と消費生活",
+        "sourceFile": "nyushi_koumin.json"
+      }
+    },
+    {
+      "id": "nyushi_koumin-102",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "市場・企業・消費",
+      "prompt": "労働者と使用者の争いをあっせん・調停する行政委員会は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "労働委員会は労働争議を調整し、不当労働行為の救済も行う。",
+      "choices": [
+        {
+          "value": "公正取引委員会",
+          "display": "公正取引委員会"
+        },
+        {
+          "value": "選挙管理委員会",
+          "display": "選挙管理委員会"
+        },
+        {
+          "value": "労働委員会",
+          "display": "労働委員会"
+        }
+      ],
+      "answer": "労働委員会",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・市場経済と消費生活",
+        "sourceFile": "nyushi_koumin.json"
+      }
+    },
+    {
+      "id": "nyushi_koumin-103",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "金融・景気",
+      "prompt": "会社が社債を発行して投資家から資金を集める方式は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "株式や社債の発行により、投資家から直接資金を集める方式が直接金融である。",
+      "choices": [
+        {
+          "value": "直接金融",
+          "display": "直接金融"
+        },
+        {
+          "value": "間接金融",
+          "display": "間接金融"
+        },
+        {
+          "value": "財政支出",
+          "display": "財政支出"
+        }
+      ],
+      "answer": "直接金融",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・金融のしくみと景気",
+        "sourceFile": "nyushi_koumin.json"
+      }
+    },
+    {
+      "id": "nyushi_koumin-104",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "金融・景気",
+      "prompt": "家計が銀行に預けた資金を企業が銀行から借りるのは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "預金者と借り手の間に銀行などの金融機関が入る。",
+      "choices": [
+        {
+          "value": "直接金融",
+          "display": "直接金融"
+        },
+        {
+          "value": "間接金融",
+          "display": "間接金融"
+        },
+        {
+          "value": "直接投資",
+          "display": "直接投資"
+        }
+      ],
+      "answer": "間接金融",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・金融のしくみと景気",
+        "sourceFile": "nyushi_koumin.json"
+      }
+    },
+    {
+      "id": "nyushi_koumin-105",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "金融・景気",
+      "prompt": "株式と違い、社債を持つ人が発行会社に対してもつ立場は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "社債は企業の借金で、保有者は約束に基づいて利払いや償還を受ける立場にある。",
+      "choices": [
+        {
+          "value": "会社の共同所有者",
+          "display": "会社の共同所有者"
+        },
+        {
+          "value": "会社に雇われた人",
+          "display": "会社に雇われた人"
+        },
+        {
+          "value": "お金を貸した人",
+          "display": "お金を貸した人"
+        }
+      ],
+      "answer": "お金を貸した人",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・金融のしくみと景気",
+        "sourceFile": "nyushi_koumin.json"
+      }
+    },
+    {
+      "id": "nyushi_koumin-106",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "金融・景気",
+      "prompt": "単利で年2％の預金に1万円を1年預けたとき、税引き前の利子は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "1万円に0.02を掛けると、1年分の利子は200円になる。",
+      "choices": [
+        {
+          "value": "200円",
+          "display": "200円"
+        },
+        {
+          "value": "20円",
+          "display": "20円"
+        },
+        {
+          "value": "2000円",
+          "display": "2000円"
+        }
+      ],
+      "answer": "200円",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・金融のしくみと景気",
+        "sourceFile": "nyushi_koumin.json"
+      }
+    },
+    {
+      "id": "nyushi_koumin-107",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "金融・景気",
+      "prompt": "日本銀行が国税などを受け入れ、国のお金の出し入れを扱う役割は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "日本銀行は政府の預金を扱い、国庫金の受け払いや国債の事務も行う。",
+      "choices": [
+        {
+          "value": "銀行の銀行",
+          "display": "銀行の銀行"
+        },
+        {
+          "value": "政府の銀行",
+          "display": "政府の銀行"
+        },
+        {
+          "value": "発券銀行",
+          "display": "発券銀行"
+        }
+      ],
+      "answer": "政府の銀行",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・金融のしくみと景気",
+        "sourceFile": "nyushi_koumin.json"
+      }
+    },
+    {
+      "id": "nyushi_koumin-108",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "金融・景気",
+      "prompt": "日本銀行が金融機関から国債を買うと、その金融機関の手元資金は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "日本銀行が代金を支払うため、資金が金融市場に供給される。",
+      "choices": [
+        {
+          "value": "減る",
+          "display": "減る"
+        },
+        {
+          "value": "変わらない",
+          "display": "変わらない"
+        },
+        {
+          "value": "増える",
+          "display": "増える"
+        }
+      ],
+      "answer": "増える",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・金融のしくみと景気",
+        "sourceFile": "nyushi_koumin.json"
+      }
+    },
+    {
+      "id": "nyushi_koumin-109",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "金融・景気",
+      "prompt": "一般に、景気の過熱を抑える目的に合う中央銀行の政策は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "金融の引き締めによって借り入れが抑えられ、需要の過度な拡大を抑えやすくなる。",
+      "choices": [
+        {
+          "value": "政策金利の引き上げ",
+          "display": "政策金利の引き上げ"
+        },
+        {
+          "value": "政策金利の引き下げ",
+          "display": "政策金利の引き下げ"
+        },
+        {
+          "value": "市場への資金供給の拡大",
+          "display": "市場への資金供給の拡大"
+        }
+      ],
+      "answer": "政策金利の引き上げ",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・金融のしくみと景気",
+        "sourceFile": "nyushi_koumin.json"
+      }
+    },
+    {
+      "id": "nyushi_koumin-110",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "金融・景気",
+      "prompt": "景気の後退で売れ残りが続くと、企業の生産は通常どうなる？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "企業は在庫を減らすため生産を抑え、雇用も減らすことがある。",
+      "choices": [
+        {
+          "value": "拡大しやすい",
+          "display": "拡大しやすい"
+        },
+        {
+          "value": "縮小しやすい",
+          "display": "縮小しやすい"
+        },
+        {
+          "value": "一定に固定される",
+          "display": "一定に固定される"
+        }
+      ],
+      "answer": "縮小しやすい",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・金融のしくみと景気",
+        "sourceFile": "nyushi_koumin.json"
+      }
+    },
+    {
+      "id": "nyushi_koumin-111",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "金融・景気",
+      "prompt": "国内総生産の伸びから物価変動の影響を取り除いた指標は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "実質経済成長率では、値上がりだけで生産が増えたように見える影響を取り除く。",
+      "choices": [
+        {
+          "value": "名目経済成長率",
+          "display": "名目経済成長率"
+        },
+        {
+          "value": "消費者物価上昇率",
+          "display": "消費者物価上昇率"
+        },
+        {
+          "value": "実質経済成長率",
+          "display": "実質経済成長率"
+        }
+      ],
+      "answer": "実質経済成長率",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・金融のしくみと景気",
+        "sourceFile": "nyushi_koumin.json"
+      }
+    },
+    {
+      "id": "nyushi_koumin-112",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "金融・景気",
+      "prompt": "前年と同じ品物の組を買う費用が上がると、対応する消費者物価指数は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "消費者物価指数は、家計が購入する品物やサービスの価格の動きを測る。",
+      "choices": [
+        {
+          "value": "上昇する",
+          "display": "上昇する"
+        },
+        {
+          "value": "下落する",
+          "display": "下落する"
+        },
+        {
+          "value": "変わらない",
+          "display": "変わらない"
+        }
+      ],
+      "answer": "上昇する",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・金融のしくみと景気",
+        "sourceFile": "nyushi_koumin.json"
+      }
+    },
+    {
+      "id": "nyushi_koumin-113",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "金融・景気",
+      "prompt": "収入に見合う資産の運用で、複数の投資先に資金を分けるねらいは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "値動きが異なる資産を組み合わせることで、一つに集中する危険を小さくできる。",
+      "choices": [
+        {
+          "value": "元本保証を受ける",
+          "display": "元本保証を受ける"
+        },
+        {
+          "value": "損失の危険を分散する",
+          "display": "損失の危険を分散する"
+        },
+        {
+          "value": "収益率を一定に固定する",
+          "display": "収益率を一定に固定する"
+        }
+      ],
+      "answer": "損失の危険を分散する",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・金融のしくみと景気",
+        "sourceFile": "nyushi_koumin.json"
+      }
+    },
+    {
+      "id": "nyushi_koumin-114",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "金融・景気",
+      "prompt": "日本の会社がドル建ての輸出代金を受け取るとき、円安になると円換算額は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "円安では1ドルで交換できる円が多くなるので、同じドル額の円換算額は増える。",
+      "choices": [
+        {
+          "value": "同じドル額なら減る",
+          "display": "同じドル額なら減る"
+        },
+        {
+          "value": "同じドル額なら変わらない",
+          "display": "同じドル額なら変わらない"
+        },
+        {
+          "value": "同じドル額なら増える",
+          "display": "同じドル額なら増える"
+        }
+      ],
+      "answer": "同じドル額なら増える",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・金融のしくみと景気",
+        "sourceFile": "nyushi_koumin.json"
+      }
+    },
+    {
+      "id": "nyushi_koumin-115",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "金融・景気",
+      "prompt": "働く意思と能力があり、仕事を探しても職に就けない人の呼び方は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "完全失業者と就業者を合わせたものが労働力人口である。",
+      "choices": [
+        {
+          "value": "完全失業者",
+          "display": "完全失業者"
+        },
+        {
+          "value": "就業者",
+          "display": "就業者"
+        },
+        {
+          "value": "非労働力人口",
+          "display": "非労働力人口"
+        }
+      ],
+      "answer": "完全失業者",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・金融のしくみと景気",
+        "sourceFile": "nyushi_koumin.json"
+      }
+    },
+    {
+      "id": "nyushi_koumin-116",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "財政・税・社会保障",
+      "prompt": "国が一年間に得る収入と、その年に使う支出の予測・計画は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "予算は事前の計画、決算は収入と支出の実績である。",
+      "choices": [
+        {
+          "value": "決算",
+          "display": "決算"
+        },
+        {
+          "value": "予算",
+          "display": "予算"
+        },
+        {
+          "value": "貸借対照表",
+          "display": "貸借対照表"
+        }
+      ],
+      "answer": "予算",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・財政の役割と社会保障",
+        "sourceFile": "nyushi_koumin.json"
+      }
+    },
+    {
+      "id": "nyushi_koumin-117",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "財政・税・社会保障",
+      "prompt": "日本の国の会計年度は、何月に始まる？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "国の予算や決算は4月1日から翌年3月31日までを単位とする。",
+      "choices": [
+        {
+          "value": "1月",
+          "display": "1月"
+        },
+        {
+          "value": "10月",
+          "display": "10月"
+        },
+        {
+          "value": "4月",
+          "display": "4月"
+        }
+      ],
+      "answer": "4月",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・財政の役割と社会保障",
+        "sourceFile": "nyushi_koumin.json"
+      }
+    },
+    {
+      "id": "nyushi_koumin-118",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "財政・税・社会保障",
+      "prompt": "大規模災害などに対応して、成立済みの年度予算を変更する予算は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "年度の途中で必要が生じたとき、補正予算を国会で審議して成立済みの予算を改める。",
+      "choices": [
+        {
+          "value": "補正予算",
+          "display": "補正予算"
+        },
+        {
+          "value": "暫定予算",
+          "display": "暫定予算"
+        },
+        {
+          "value": "当初予算",
+          "display": "当初予算"
+        }
+      ],
+      "answer": "補正予算",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・財政の役割と社会保障",
+        "sourceFile": "nyushi_koumin.json"
+      }
+    },
+    {
+      "id": "nyushi_koumin-119",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "財政・税・社会保障",
+      "prompt": "政府が堤防などを整備して市場で不足しやすいサービスを補う働きは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "広く利用され、利用者から個別に料金を取りにくいサービスは、公共部門が供給を担う。",
+      "choices": [
+        {
+          "value": "所得の再分配",
+          "display": "所得の再分配"
+        },
+        {
+          "value": "資源配分の調整",
+          "display": "資源配分の調整"
+        },
+        {
+          "value": "景気変動の調整",
+          "display": "景気変動の調整"
+        }
+      ],
+      "answer": "資源配分の調整",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・財政の役割と社会保障",
+        "sourceFile": "nyushi_koumin.json"
+      }
+    },
+    {
+      "id": "nyushi_koumin-120",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "財政・税・社会保障",
+      "prompt": "公害対策で、排出量を減らす誘因を企業に与える手段は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "汚染に伴う負担を企業にも負わせると、排出を減らす動機になる。",
+      "choices": [
+        {
+          "value": "汚染の排出量に応じて補助する",
+          "display": "汚染の排出量に応じて補助する"
+        },
+        {
+          "value": "排出量と無関係に価格を統一する",
+          "display": "排出量と無関係に価格を統一する"
+        },
+        {
+          "value": "汚染の排出量に応じて課税する",
+          "display": "汚染の排出量に応じて課税する"
+        }
+      ],
+      "answer": "汚染の排出量に応じて課税する",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・財政の役割と社会保障",
+        "sourceFile": "nyushi_koumin.json"
+      }
+    },
+    {
+      "id": "nyushi_koumin-121",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "財政・税・社会保障",
+      "prompt": "政府が国債の利払い・返済に充てる歳出の費目は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "国債費には過去に発行した国債の償還や利払いに必要な費用が含まれる。",
+      "choices": [
+        {
+          "value": "国債費",
+          "display": "国債費"
+        },
+        {
+          "value": "公共事業関係費",
+          "display": "公共事業関係費"
+        },
+        {
+          "value": "社会保障関係費",
+          "display": "社会保障関係費"
+        }
+      ],
+      "answer": "国債費",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・財政の役割と社会保障",
+        "sourceFile": "nyushi_koumin.json"
+      }
+    },
+    {
+      "id": "nyushi_koumin-122",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "財政・税・社会保障",
+      "prompt": "税の新設や変更に法律が必要だとする憲法84条の原則は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "行政の判断だけで新たに課税することはできない。",
+      "choices": [
+        {
+          "value": "財政均衡主義",
+          "display": "財政均衡主義"
+        },
+        {
+          "value": "租税法律主義",
+          "display": "租税法律主義"
+        },
+        {
+          "value": "受益者負担の原則",
+          "display": "受益者負担の原則"
+        }
+      ],
+      "answer": "租税法律主義",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・財政の役割と社会保障",
+        "sourceFile": "nyushi_koumin.json"
+      }
+    },
+    {
+      "id": "nyushi_koumin-123",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "財政・税・社会保障",
+      "prompt": "企業の所得に対して国が課す税は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "法人の所得にかかる国税が法人税で、個人の所得にかかる国税が所得税である。",
+      "choices": [
+        {
+          "value": "所得税",
+          "display": "所得税"
+        },
+        {
+          "value": "固定資産税",
+          "display": "固定資産税"
+        },
+        {
+          "value": "法人税",
+          "display": "法人税"
+        }
+      ],
+      "answer": "法人税",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・財政の役割と社会保障",
+        "sourceFile": "nyushi_koumin.json"
+      }
+    },
+    {
+      "id": "nyushi_koumin-124",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "財政・税・社会保障",
+      "prompt": "次のうち、国税ではなく地方税に分類されるのは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "住民税は都道府県や市町村が課す地方税である。",
+      "choices": [
+        {
+          "value": "住民税",
+          "display": "住民税"
+        },
+        {
+          "value": "所得税",
+          "display": "所得税"
+        },
+        {
+          "value": "相続税",
+          "display": "相続税"
+        }
+      ],
+      "answer": "住民税",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・財政の役割と社会保障",
+        "sourceFile": "nyushi_koumin.json"
+      }
+    },
+    {
+      "id": "nyushi_koumin-125",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "財政・税・社会保障",
+      "prompt": "税負担で、同じ負担能力なら同程度に負担すべきだという考え方は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "水平的公平は等しい負担能力に着目し、垂直的公平は能力の差に応じた負担に着目する。",
+      "choices": [
+        {
+          "value": "垂直的公平",
+          "display": "垂直的公平"
+        },
+        {
+          "value": "水平的公平",
+          "display": "水平的公平"
+        },
+        {
+          "value": "応益負担",
+          "display": "応益負担"
+        }
+      ],
+      "answer": "水平的公平",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・財政の役割と社会保障",
+        "sourceFile": "nyushi_koumin.json"
+      }
+    },
+    {
+      "id": "nyushi_koumin-126",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "財政・税・社会保障",
+      "prompt": "同額の消費税を払った二人で、所得に占める税の割合が大きいのは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "同じ税額をより小さい所得額で割ると割合は大きくなる。",
+      "choices": [
+        {
+          "value": "所得が多い人",
+          "display": "所得が多い人"
+        },
+        {
+          "value": "二人とも同じ",
+          "display": "二人とも同じ"
+        },
+        {
+          "value": "所得が少ない人",
+          "display": "所得が少ない人"
+        }
+      ],
+      "answer": "所得が少ない人",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・財政の役割と社会保障",
+        "sourceFile": "nyushi_koumin.json"
+      }
+    },
+    {
+      "id": "nyushi_koumin-127",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "財政・税・社会保障",
+      "prompt": "予防接種や水道の衛生管理は、社会保障の四つの柱のどれ？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "公衆衛生は社会全体で病気の予防や健康の保持・増進を図る取り組みである。",
+      "choices": [
+        {
+          "value": "公衆衛生",
+          "display": "公衆衛生"
+        },
+        {
+          "value": "社会保険",
+          "display": "社会保険"
+        },
+        {
+          "value": "公的扶助",
+          "display": "公的扶助"
+        }
+      ],
+      "answer": "公衆衛生",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・財政の役割と社会保障",
+        "sourceFile": "nyushi_koumin.json"
+      }
+    },
+    {
+      "id": "nyushi_koumin-128",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "財政・税・社会保障",
+      "prompt": "保育や障害のある人への生活支援は、社会保障のどの柱にあたる？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "児童・障害者・高齢者などの福祉を図るサービスが社会福祉にあたる。",
+      "choices": [
+        {
+          "value": "社会保険",
+          "display": "社会保険"
+        },
+        {
+          "value": "社会福祉",
+          "display": "社会福祉"
+        },
+        {
+          "value": "公的扶助",
+          "display": "公的扶助"
+        }
+      ],
+      "answer": "社会福祉",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・財政の役割と社会保障",
+        "sourceFile": "nyushi_koumin.json"
+      }
+    },
+    {
+      "id": "nyushi_koumin-129",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "財政・税・社会保障",
+      "prompt": "公的年金で、原則として日本国内に住む20歳以上60歳未満の人が加入するのは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "国民年金は基礎年金を支える全国民共通の制度である。",
+      "choices": [
+        {
+          "value": "厚生年金",
+          "display": "厚生年金"
+        },
+        {
+          "value": "企業年金",
+          "display": "企業年金"
+        },
+        {
+          "value": "国民年金",
+          "display": "国民年金"
+        }
+      ],
+      "answer": "国民年金",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・財政の役割と社会保障",
+        "sourceFile": "nyushi_koumin.json"
+      }
+    },
+    {
+      "id": "nyushi_koumin-130",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "財政・税・社会保障",
+      "prompt": "要介護と認定された高齢者への訪問介護などを支える保険は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "介護保険は、市町村などが保険者となって介護サービスの費用を支える。",
+      "choices": [
+        {
+          "value": "介護保険",
+          "display": "介護保険"
+        },
+        {
+          "value": "雇用保険",
+          "display": "雇用保険"
+        },
+        {
+          "value": "労災保険",
+          "display": "労災保険"
+        }
+      ],
+      "answer": "介護保険",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・財政の役割と社会保障",
+        "sourceFile": "nyushi_koumin.json"
+      }
+    },
+    {
+      "id": "nyushi_koumin-131",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "国際社会",
+      "prompt": "国際連合が、機関の権限や加盟国の義務を定めた基本文書は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "国際連合憲章は国連の目的や原則、主要機関の役割などを定める条約である。",
+      "choices": [
+        {
+          "value": "世界人権宣言",
+          "display": "世界人権宣言"
+        },
+        {
+          "value": "国際連合憲章",
+          "display": "国際連合憲章"
+        },
+        {
+          "value": "国際人権規約",
+          "display": "国際人権規約"
+        }
+      ],
+      "answer": "国際連合憲章",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・国際連合と地域統合",
+        "sourceFile": "nyushi_koumin.json"
+      }
+    },
+    {
+      "id": "nyushi_koumin-132",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "国際社会",
+      "prompt": "国連の新たな加盟国は、安保理の勧告に基づきどの機関が決める？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "加盟の承認には、安全保障理事会の勧告と総会の決定が必要である。",
+      "choices": [
+        {
+          "value": "事務局",
+          "display": "事務局"
+        },
+        {
+          "value": "国際司法裁判所",
+          "display": "国際司法裁判所"
+        },
+        {
+          "value": "総会",
+          "display": "総会"
+        }
+      ],
+      "answer": "総会",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・国際連合と地域統合",
+        "sourceFile": "nyushi_koumin.json"
+      }
+    },
+    {
+      "id": "nyushi_koumin-133",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "国際社会",
+      "prompt": "国連総会が安保理の勧告を受けて任命する、事務局の長は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "事務総長は事務局を率い、国際紛争の仲介などにも取り組む。",
+      "choices": [
+        {
+          "value": "事務総長",
+          "display": "事務総長"
+        },
+        {
+          "value": "総会議長",
+          "display": "総会議長"
+        },
+        {
+          "value": "安保理議長",
+          "display": "安保理議長"
+        }
+      ],
+      "answer": "事務総長",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・国際連合と地域統合",
+        "sourceFile": "nyushi_koumin.json"
+      }
+    },
+    {
+      "id": "nyushi_koumin-134",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "国際社会",
+      "prompt": "国連の安全保障理事会で、選挙で選ばれ一定期間務めるのは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "非常任理事国は総会が選挙で選び、任期は2年である。",
+      "choices": [
+        {
+          "value": "常任理事国",
+          "display": "常任理事国"
+        },
+        {
+          "value": "非常任理事国",
+          "display": "非常任理事国"
+        },
+        {
+          "value": "すべての理事国",
+          "display": "すべての理事国"
+        }
+      ],
+      "answer": "非常任理事国",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・国際連合と地域統合",
+        "sourceFile": "nyushi_koumin.json"
+      }
+    },
+    {
+      "id": "nyushi_koumin-135",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "国際社会",
+      "prompt": "安全保障理事会の常任理事国に含まれる国は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "常任理事国はアメリカ・イギリス・フランス・ロシア・中国である。",
+      "choices": [
+        {
+          "value": "ドイツ",
+          "display": "ドイツ"
+        },
+        {
+          "value": "インド",
+          "display": "インド"
+        },
+        {
+          "value": "フランス",
+          "display": "フランス"
+        }
+      ],
+      "answer": "フランス",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・国際連合と地域統合",
+        "sourceFile": "nyushi_koumin.json"
+      }
+    },
+    {
+      "id": "nyushi_koumin-136",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "国際社会",
+      "prompt": "国連総会の重要問題で、可決に必要な賛成の最低割合は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "国連憲章18条では、予算などの重要問題は出席し投票する加盟国の3分の2以上の賛成で決まる。",
+      "choices": [
+        {
+          "value": "出席・投票国の3分の2以上",
+          "display": "出席・投票国の3分の2以上"
+        },
+        {
+          "value": "出席・投票国の過半数",
+          "display": "出席・投票国の過半数"
+        },
+        {
+          "value": "出席・投票国の全会一致",
+          "display": "出席・投票国の全会一致"
+        }
+      ],
+      "answer": "出席・投票国の3分の2以上",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・国際連合と地域統合",
+        "sourceFile": "nyushi_koumin.json"
+      }
+    },
+    {
+      "id": "nyushi_koumin-137",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "国際社会",
+      "prompt": "国際司法裁判所に、領土をめぐる争いの当事者として訴えられるのは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "国際司法裁判所で争訟の当事者となれるのは国家である。",
+      "choices": [
+        {
+          "value": "個人",
+          "display": "個人"
+        },
+        {
+          "value": "国家",
+          "display": "国家"
+        },
+        {
+          "value": "民間企業",
+          "display": "民間企業"
+        }
+      ],
+      "answer": "国家",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・国際連合と地域統合",
+        "sourceFile": "nyushi_koumin.json"
+      }
+    },
+    {
+      "id": "nyushi_koumin-138",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "国際社会",
+      "prompt": "世界遺産条約のもとで、日本の姫路城が登録された分類は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "姫路城は木造建築と城郭の構成などが評価され、文化遺産に登録された。",
+      "choices": [
+        {
+          "value": "自然遺産",
+          "display": "自然遺産"
+        },
+        {
+          "value": "複合遺産",
+          "display": "複合遺産"
+        },
+        {
+          "value": "文化遺産",
+          "display": "文化遺産"
+        }
+      ],
+      "answer": "文化遺産",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・国際連合と地域統合",
+        "sourceFile": "nyushi_koumin.json"
+      }
+    },
+    {
+      "id": "nyushi_koumin-139",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "国際社会",
+      "prompt": "国連難民高等弁務官事務所を表す略称は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "UNHCRは難民の保護や避難生活の支援などにあたる。",
+      "choices": [
+        {
+          "value": "UNHCR",
+          "display": "UNHCR"
+        },
+        {
+          "value": "UNICEF",
+          "display": "UNICEF"
+        },
+        {
+          "value": "UNESCO",
+          "display": "UNESCO"
+        }
+      ],
+      "answer": "UNHCR",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・国際連合と地域統合",
+        "sourceFile": "nyushi_koumin.json"
+      }
+    },
+    {
+      "id": "nyushi_koumin-140",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "国際社会",
+      "prompt": "労働条件の改善のため、政府・労働者・使用者の代表が集まる国際機関は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "国際労働機関は三者構成を特徴とし、労働の国際的な基準を定める。",
+      "choices": [
+        {
+          "value": "WHO",
+          "display": "WHO"
+        },
+        {
+          "value": "ILO",
+          "display": "ILO"
+        },
+        {
+          "value": "WTO",
+          "display": "WTO"
+        }
+      ],
+      "answer": "ILO",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・国際連合と地域統合",
+        "sourceFile": "nyushi_koumin.json"
+      }
+    },
+    {
+      "id": "nyushi_koumin-141",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "国際社会",
+      "prompt": "飢餓に直面する地域への緊急食料支援を担う国連の機関は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "国連世界食糧計画は紛争や災害の被災地などで食料を届ける。",
+      "choices": [
+        {
+          "value": "UNESCO",
+          "display": "UNESCO"
+        },
+        {
+          "value": "IMF",
+          "display": "IMF"
+        },
+        {
+          "value": "WFP",
+          "display": "WFP"
+        }
+      ],
+      "answer": "WFP",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・国際連合と地域統合",
+        "sourceFile": "nyushi_koumin.json"
+      }
+    },
+    {
+      "id": "nyushi_koumin-142",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "国際社会",
+      "prompt": "世界人権宣言の理念を、締約国を拘束する条約にしたものは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "国際人権規約は、社会権や自由権などを条約上の権利として定めた。",
+      "choices": [
+        {
+          "value": "国際人権規約",
+          "display": "国際人権規約"
+        },
+        {
+          "value": "国連憲章",
+          "display": "国連憲章"
+        },
+        {
+          "value": "パリ協定",
+          "display": "パリ協定"
+        }
+      ],
+      "answer": "国際人権規約",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・国際連合と地域統合",
+        "sourceFile": "nyushi_koumin.json"
+      }
+    },
+    {
+      "id": "nyushi_koumin-143",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "国際社会",
+      "prompt": "子どもの権利条約で、自分に関わることについて保障されるのは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "子どもは自分に関係する事柄について意見を表し、年齢や成熟度に応じて考慮される。",
+      "choices": [
+        {
+          "value": "国政選挙で投票する権利",
+          "display": "国政選挙で投票する権利"
+        },
+        {
+          "value": "意見を表す権利",
+          "display": "意見を表す権利"
+        },
+        {
+          "value": "公職に立候補する権利",
+          "display": "公職に立候補する権利"
+        }
+      ],
+      "answer": "意見を表す権利",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・国際連合と地域統合",
+        "sourceFile": "nyushi_koumin.json"
+      }
+    },
+    {
+      "id": "nyushi_koumin-144",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "国際社会",
+      "prompt": "国連のSDGsが目標の達成期限として掲げる年は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "2015年に採択された持続可能な開発目標は、2030年までの達成をめざす。",
+      "choices": [
+        {
+          "value": "2020年",
+          "display": "2020年"
+        },
+        {
+          "value": "2050年",
+          "display": "2050年"
+        },
+        {
+          "value": "2030年",
+          "display": "2030年"
+        }
+      ],
+      "answer": "2030年",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・国際連合と地域統合",
+        "sourceFile": "nyushi_koumin.json"
+      }
+    },
+    {
+      "id": "nyushi_koumin-145",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "国際社会",
+      "prompt": "EUで、加盟国の市民が直接選挙で議員を選ぶ機関は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "欧州議会は市民を代表し、EUの法律や予算の決定に関わる。",
+      "choices": [
+        {
+          "value": "欧州議会",
+          "display": "欧州議会"
+        },
+        {
+          "value": "欧州委員会",
+          "display": "欧州委員会"
+        },
+        {
+          "value": "欧州中央銀行",
+          "display": "欧州中央銀行"
+        }
+      ],
+      "answer": "欧州議会",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・国際連合と地域統合",
+        "sourceFile": "nyushi_koumin.json"
+      }
+    },
+    {
+      "id": "nyushi_koumin-146",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "国際社会",
+      "prompt": "ユーロを採用する国々の金融政策の中心を担う機関は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "欧州中央銀行はユーロ圏の物価安定を主な目的として金融政策を担う。",
+      "choices": [
+        {
+          "value": "世界銀行",
+          "display": "世界銀行"
+        },
+        {
+          "value": "欧州中央銀行",
+          "display": "欧州中央銀行"
+        },
+        {
+          "value": "国際通貨基金",
+          "display": "国際通貨基金"
+        }
+      ],
+      "answer": "欧州中央銀行",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・国際連合と地域統合",
+        "sourceFile": "nyushi_koumin.json"
+      }
+    },
+    {
+      "id": "nyushi_koumin-147",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "国際社会",
+      "prompt": "EUの域内で原則自由な移動が認められるものの組み合わせは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "EUの単一市場では四つの自由を柱として国境を越える活動を認めている。",
+      "choices": [
+        {
+          "value": "人・物だけ",
+          "display": "人・物だけ"
+        },
+        {
+          "value": "物・資本だけ",
+          "display": "物・資本だけ"
+        },
+        {
+          "value": "人・物・サービス・資本",
+          "display": "人・物・サービス・資本"
+        }
+      ],
+      "answer": "人・物・サービス・資本",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・国際連合と地域統合",
+        "sourceFile": "nyushi_koumin.json"
+      }
+    },
+    {
+      "id": "nyushi_koumin-148",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "国際社会",
+      "prompt": "ASEANに日中韓が加わって協力する枠組みの呼び名は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "ASEANプラス3は東南アジアと日本・中国・韓国が経済などで協力する枠組みである。",
+      "choices": [
+        {
+          "value": "ASEANプラス3",
+          "display": "ASEANプラス3"
+        },
+        {
+          "value": "APEC",
+          "display": "APEC"
+        },
+        {
+          "value": "EU",
+          "display": "EU"
+        }
+      ],
+      "answer": "ASEANプラス3",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・国際連合と地域統合",
+        "sourceFile": "nyushi_koumin.json"
+      }
+    },
+    {
+      "id": "nyushi_koumin-149",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "国際社会",
+      "prompt": "日本や米国など環太平洋の国・地域が経済協力を話し合う枠組みは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "アジア太平洋経済協力は、太平洋を取り巻く国や地域が参加する枠組みである。",
+      "choices": [
+        {
+          "value": "ASEAN",
+          "display": "ASEAN"
+        },
+        {
+          "value": "APEC",
+          "display": "APEC"
+        },
+        {
+          "value": "EU",
+          "display": "EU"
+        }
+      ],
+      "answer": "APEC",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・国際連合と地域統合",
+        "sourceFile": "nyushi_koumin.json"
+      }
+    },
+    {
+      "id": "nyushi_koumin-150",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "国際社会",
+      "prompt": "関税だけでなく、人の往来や知的財産の保護にも協力を広げた経済連携協定は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "経済連携協定は、貿易の自由化を軸に幅広い経済関係の強化を図る。",
+      "choices": [
+        {
+          "value": "FTA",
+          "display": "FTA"
+        },
+        {
+          "value": "関税同盟",
+          "display": "関税同盟"
+        },
+        {
+          "value": "EPA",
+          "display": "EPA"
+        }
+      ],
+      "answer": "EPA",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・国際連合と地域統合",
+        "sourceFile": "nyushi_koumin.json"
+      }
+    }
+  ]
+}

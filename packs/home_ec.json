@@ -1,0 +1,3000 @@
+{
+  "schemaVersion": 1,
+  "pack": {
+    "id": "study.content.home_ec",
+    "version": 1,
+    "title": "家庭科用語",
+    "mode": "single",
+    "gradeBand": [
+      "中2",
+      "中3",
+      "高1"
+    ],
+    "settings": {
+      "choiceCount": 3,
+      "shuffleEachPresentation": true
+    },
+    "source": {
+      "path": "content/home_ec.json",
+      "adoptionStatus": "DONE"
+    }
+  },
+  "items": [
+    {
+      "id": "home_ec-001",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "食生活",
+      "prompt": "食品の「消費期限」の意味は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "消費期限は、定められた方法で保存した場合に安全に食べられる期限です。傷みやすい弁当や生菓子などに表示されます。",
+      "choices": [
+        {
+          "value": "安全に食べられる期限",
+          "display": "安全に食べられる期限"
+        },
+        {
+          "value": "おいしく食べられる期限",
+          "display": "おいしく食べられる期限"
+        },
+        {
+          "value": "製造された日付",
+          "display": "製造された日付"
+        }
+      ],
+      "answer": "安全に食べられる期限",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校技術・家庭（家庭分野）教科書・消費者庁「食品表示」",
+        "sourceFile": "home_ec.json"
+      }
+    },
+    {
+      "id": "home_ec-002",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "食生活",
+      "prompt": "食品の「賞味期限」の意味は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "賞味期限は、定められた方法で保存したときにおいしく食べられる期限です。期限を過ぎてもすぐに食べられなくなるとは限りません。",
+      "choices": [
+        {
+          "value": "安全に食べられる期限",
+          "display": "安全に食べられる期限"
+        },
+        {
+          "value": "おいしく食べられる期限",
+          "display": "おいしく食べられる期限"
+        },
+        {
+          "value": "お店で販売できる期限",
+          "display": "お店で販売できる期限"
+        }
+      ],
+      "answer": "おいしく食べられる期限",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校技術・家庭（家庭分野）教科書・消費者庁「食品表示」",
+        "sourceFile": "home_ec.json"
+      }
+    },
+    {
+      "id": "home_ec-003",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "食生活",
+      "prompt": "計量スプーン「大さじ1」の容量は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "大さじ1は15 mLです。小さじ1の5 mLと比べて3倍の量になります。",
+      "choices": [
+        {
+          "value": "5 mL",
+          "display": "5 mL"
+        },
+        {
+          "value": "10 mL",
+          "display": "10 mL"
+        },
+        {
+          "value": "15 mL",
+          "display": "15 mL"
+        }
+      ],
+      "answer": "15 mL",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校技術・家庭（家庭分野）教科書・調理の基本",
+        "sourceFile": "home_ec.json"
+      }
+    },
+    {
+      "id": "home_ec-004",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "食生活",
+      "prompt": "計量スプーン「小さじ1」の容量は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "小さじ1は5 mLです。大さじ1は15 mLであり、小さじ3杯分にあたります。",
+      "choices": [
+        {
+          "value": "5 mL",
+          "display": "5 mL"
+        },
+        {
+          "value": "10 mL",
+          "display": "10 mL"
+        },
+        {
+          "value": "15 mL",
+          "display": "15 mL"
+        }
+      ],
+      "answer": "5 mL",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校技術・家庭（家庭分野）教科書・調理の基本",
+        "sourceFile": "home_ec.json"
+      }
+    },
+    {
+      "id": "home_ec-005",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "食生活",
+      "prompt": "一般的な調理用の計量カップ1杯分の容量は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "日本の調理用計量カップ1杯は200 mLです。お米を量る1合用カップは180 mLなので区別して使います。",
+      "choices": [
+        {
+          "value": "180 mL",
+          "display": "180 mL"
+        },
+        {
+          "value": "200 mL",
+          "display": "200 mL"
+        },
+        {
+          "value": "250 mL",
+          "display": "250 mL"
+        }
+      ],
+      "answer": "200 mL",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校技術・家庭（家庭分野）教科書・調理の基本",
+        "sourceFile": "home_ec.json"
+      }
+    },
+    {
+      "id": "home_ec-006",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "食生活",
+      "prompt": "大根やにんじんを縦に4等分してから薄く切り、扇形にする切り方は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "いちょう切りはイチョウの葉のような扇形に切る方法です。半月切りは縦半分にしてから薄切りにした半円形を指します。",
+      "choices": [
+        {
+          "value": "半月切り",
+          "display": "半月切り"
+        },
+        {
+          "value": "みじん切り",
+          "display": "みじん切り"
+        },
+        {
+          "value": "いちょう切り",
+          "display": "いちょう切り"
+        }
+      ],
+      "answer": "いちょう切り",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校技術・家庭（家庭分野）教科書・野菜の切り方",
+        "sourceFile": "home_ec.json"
+      }
+    },
+    {
+      "id": "home_ec-007",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "食生活",
+      "prompt": "煮物をするとき、材料の上に直接のせて少ない煮汁でも味がしみやすくし、煮崩れを防ぐ道具は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "落し蓋をすると煮汁が対流して材料全体に行きわたり、煮崩れもしにくくなります。ざるは水切り、おろし金はすりおろしに使う道具です。",
+      "choices": [
+        {
+          "value": "落し蓋",
+          "display": "落し蓋"
+        },
+        {
+          "value": "ざる",
+          "display": "ざる"
+        },
+        {
+          "value": "おろし金",
+          "display": "おろし金"
+        }
+      ],
+      "answer": "落し蓋",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校技術・家庭（家庭分野）教科書・煮物の調理",
+        "sourceFile": "home_ec.json"
+      }
+    },
+    {
+      "id": "home_ec-008",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "食生活",
+      "prompt": "昆布でだしをとるとき、水から入れて沸騰直前に取り出す主な理由は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "昆布を沸騰させ続けると、ぬめりやえぐみが出て風味が損なわれやすくなります。沸騰直前に引き上げると澄んだうま味のあるだしがとれます。",
+      "choices": [
+        {
+          "value": "昆布の塩分を完全に抜くため",
+          "display": "昆布の塩分を完全に抜くため"
+        },
+        {
+          "value": "ぬめりやえぐみが出るのを防ぐため",
+          "display": "ぬめりやえぐみが出るのを防ぐため"
+        },
+        {
+          "value": "だし汁を白くにごらせるため",
+          "display": "だし汁を白くにごらせるため"
+        }
+      ],
+      "answer": "ぬめりやえぐみが出るのを防ぐため",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校技術・家庭（家庭分野）教科書・だしのとり方",
+        "sourceFile": "home_ec.json"
+      }
+    },
+    {
+      "id": "home_ec-009",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "食生活",
+      "prompt": "加工食品の食品表示で、原材料名が書かれる順番の原則は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "食品表示基準では、原材料は使用した重量の割合が高い順に記載するのが原則です。添加物は原材料と分けてスラッシュの後ろなどに記載されます。",
+      "choices": [
+        {
+          "value": "価格が高い順",
+          "display": "価格が高い順"
+        },
+        {
+          "value": "五十音順",
+          "display": "五十音順"
+        },
+        {
+          "value": "使用した重量の割合が高い順",
+          "display": "使用した重量の割合が高い順"
+        }
+      ],
+      "answer": "使用した重量の割合が高い順",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校技術・家庭（家庭分野）教科書・消費者庁「食品表示基準」",
+        "sourceFile": "home_ec.json"
+      }
+    },
+    {
+      "id": "home_ec-010",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "食生活",
+      "prompt": "「食品ロス」の意味として正しいものは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "食品ロスとは、本来食べられるにもかかわらず廃棄される食品のことです。買いすぎや作りすぎ、食べ残しなどを減らす工夫が大切です。",
+      "choices": [
+        {
+          "value": "まだ食べられるのに捨てられる食品",
+          "display": "まだ食べられるのに捨てられる食品"
+        },
+        {
+          "value": "調理で出る皮や骨などの生ごみだけ",
+          "display": "調理で出る皮や骨などの生ごみだけ"
+        },
+        {
+          "value": "賞味期限が過ぎたあとに食べた食品",
+          "display": "賞味期限が過ぎたあとに食べた食品"
+        }
+      ],
+      "answer": "まだ食べられるのに捨てられる食品",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校技術・家庭（家庭分野）教科書・環境と食生活",
+        "sourceFile": "home_ec.json"
+      }
+    },
+    {
+      "id": "home_ec-011",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "食生活",
+      "prompt": "「地産地消」の意味は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "地産地消は、地元で生産されたものを地元で消費する取り組みです。輸送にかかるエネルギーの削減や地域の生産者への応援につながります。",
+      "choices": [
+        {
+          "value": "海外から安い食材をまとめて輸入すること",
+          "display": "海外から安い食材をまとめて輸入すること"
+        },
+        {
+          "value": "地域でとれた農林水産物をその地域で消費すること",
+          "display": "地域でとれた農林水産物をその地域で消費すること"
+        },
+        {
+          "value": "家庭で使う食材を自家栽培だけにすること",
+          "display": "家庭で使う食材を自家栽培だけにすること"
+        }
+      ],
+      "answer": "地域でとれた農林水産物をその地域で消費すること",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校技術・家庭（家庭分野）教科書・地域の食文化",
+        "sourceFile": "home_ec.json"
+      }
+    },
+    {
+      "id": "home_ec-012",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "食生活",
+      "prompt": "ご飯・汁物に、主菜1品と副菜2品のおかずを合わせた和食の基本的な献立構成は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "一汁三菜はご飯と汁物に主菜1品・副菜2品を合わせた献立です。一汁一菜はご飯と汁物におかず1品を組み合わせた献立を指します。",
+      "choices": [
+        {
+          "value": "一汁一菜",
+          "display": "一汁一菜"
+        },
+        {
+          "value": "コース料理",
+          "display": "コース料理"
+        },
+        {
+          "value": "一汁三菜",
+          "display": "一汁三菜"
+        }
+      ],
+      "answer": "一汁三菜",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校技術・家庭（家庭分野）教科書・日本の食文化",
+        "sourceFile": "home_ec.json"
+      }
+    },
+    {
+      "id": "home_ec-013",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "食生活",
+      "prompt": "大根やにんじんの角を薄く削り取り、煮物にしたときの煮崩れを防ぐ下ごしらえは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "角を丸く削る面取りをすると、煮ている間に角が崩れて煮汁がにごるのを防げます。塩もみは野菜の水分を出す下ごしらえです。",
+      "choices": [
+        {
+          "value": "面取り",
+          "display": "面取り"
+        },
+        {
+          "value": "塩もみ",
+          "display": "塩もみ"
+        },
+        {
+          "value": "水切り",
+          "display": "水切り"
+        }
+      ],
+      "answer": "面取り",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校技術・家庭（家庭分野）教科書・調理の下ごしらえ",
+        "sourceFile": "home_ec.json"
+      }
+    },
+    {
+      "id": "home_ec-014",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "食生活",
+      "prompt": "ごぼうなどを回しながら、鉛筆を削るように薄くそいでいく切り方は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "ささがきは笹の葉のような薄片にする切り方で、火が通りやすく味もしみやすくなります。小口切りは筒状の野菜を端から丸く薄く切る方法です。",
+      "choices": [
+        {
+          "value": "小口切り",
+          "display": "小口切り"
+        },
+        {
+          "value": "ささがき",
+          "display": "ささがき"
+        },
+        {
+          "value": "さいの目切り",
+          "display": "さいの目切り"
+        }
+      ],
+      "answer": "ささがき",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校技術・家庭（家庭分野）教科書・野菜の切り方",
+        "sourceFile": "home_ec.json"
+      }
+    },
+    {
+      "id": "home_ec-015",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "食生活",
+      "prompt": "生の肉や魚を切ったあと、そのままの包丁やまな板で生食用の野菜を切らない理由は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "生の肉や魚に付着した菌が、加熱しない野菜に移る二次汚染を防ぐ必要があります。使用後は洗浄・消毒するか、まな板や包丁を使い分けます。",
+      "choices": [
+        {
+          "value": "野菜の色が黒く変色するのを防ぐため",
+          "display": "野菜の色が黒く変色するのを防ぐため"
+        },
+        {
+          "value": "包丁の刃がすぐにさびるのを防ぐため",
+          "display": "包丁の刃がすぐにさびるのを防ぐため"
+        },
+        {
+          "value": "食中毒菌などが野菜に移るのを防ぐため",
+          "display": "食中毒菌などが野菜に移るのを防ぐため"
+        }
+      ],
+      "answer": "食中毒菌などが野菜に移るのを防ぐため",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校技術・家庭（家庭分野）教科書・調理の衛生管理",
+        "sourceFile": "home_ec.json"
+      }
+    },
+    {
+      "id": "home_ec-016",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "食生活",
+      "prompt": "加工食品の栄養成分表示で、原則として表示が義務づけられている5項目のうち、熱量・たんぱく質・脂質・炭水化物ともう1つは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "食品表示基準で義務づけられている基本の栄養成分表示は、熱量・たんぱく質・脂質・炭水化物・食塩相当量の5項目です。食塩のとりすぎに気づく目安になります。",
+      "choices": [
+        {
+          "value": "食塩相当量",
+          "display": "食塩相当量"
+        },
+        {
+          "value": "ビタミンC",
+          "display": "ビタミンC"
+        },
+        {
+          "value": "食物繊維",
+          "display": "食物繊維"
+        }
+      ],
+      "answer": "食塩相当量",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校技術・家庭（家庭分野）教科書・消費者庁「栄養成分表示」",
+        "sourceFile": "home_ec.json"
+      }
+    },
+    {
+      "id": "home_ec-017",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "食生活",
+      "prompt": "食料消費全体に対する国内生産の割合を、供給熱量（kcal）をもとに計算した指標は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "カロリーベース総合食料自給率は、人が1日にとる熱量のうち国産がどれだけあるかを示します。エンゲル係数は家計の消費支出に占める食料費の割合です。",
+      "choices": [
+        {
+          "value": "エンゲル係数",
+          "display": "エンゲル係数"
+        },
+        {
+          "value": "カロリーベース総合食料自給率",
+          "display": "カロリーベース総合食料自給率"
+        },
+        {
+          "value": "フードマイレージ",
+          "display": "フードマイレージ"
+        }
+      ],
+      "answer": "カロリーベース総合食料自給率",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校家庭基礎教科書・日本の食料事情",
+        "sourceFile": "home_ec.json"
+      }
+    },
+    {
+      "id": "home_ec-018",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "食生活",
+      "prompt": "食料の輸送重量に輸送距離を掛け合わせて算出する、輸入に伴う環境負荷の目安は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "フードマイレージは「食料の重量×輸送距離」で表され、値が大きいほど輸送による環境負荷が大きいと考えられます。地元の食材を選ぶと値を小さく抑えられます。",
+      "choices": [
+        {
+          "value": "生産額ベース食料自給率",
+          "display": "生産額ベース食料自給率"
+        },
+        {
+          "value": "消費期限",
+          "display": "消費期限"
+        },
+        {
+          "value": "フードマイレージ",
+          "display": "フードマイレージ"
+        }
+      ],
+      "answer": "フードマイレージ",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校家庭基礎教科書・食生活と環境",
+        "sourceFile": "home_ec.json"
+      }
+    },
+    {
+      "id": "home_ec-019",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "食生活",
+      "prompt": "家計の消費支出全体に占める食料費の割合を表す指標は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "エンゲル係数は「食料費÷消費支出×100」で求めます。生活水準や世帯人数、食料品価格の変動などを読み取る手がかりになります。",
+      "choices": [
+        {
+          "value": "エンゲル係数",
+          "display": "エンゲル係数"
+        },
+        {
+          "value": "フードマイレージ",
+          "display": "フードマイレージ"
+        },
+        {
+          "value": "基礎代謝量",
+          "display": "基礎代謝量"
+        }
+      ],
+      "answer": "エンゲル係数",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校家庭基礎教科書・食生活と家計",
+        "sourceFile": "home_ec.json"
+      }
+    },
+    {
+      "id": "home_ec-020",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "食生活",
+      "prompt": "食品の安全性を確保するため、原材料の受け入れから出荷までの工程で危害要因を分析し、重要管理点を監視する衛生管理手法は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "HACCPは工程ごとの重要管理点を連続的または相当な頻度で監視し、その実施を記録して食中毒などを防ぐ衛生管理手法です。トレーサビリティは生産から流通までの履歴を追跡できる仕組みを指します。",
+      "choices": [
+        {
+          "value": "JAS規格",
+          "display": "JAS規格"
+        },
+        {
+          "value": "HACCP（ハサップ）",
+          "display": "HACCP（ハサップ）"
+        },
+        {
+          "value": "トレーサビリティ",
+          "display": "トレーサビリティ"
+        }
+      ],
+      "answer": "HACCP（ハサップ）",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校家庭基礎教科書・食品安全と衛生管理",
+        "sourceFile": "home_ec.json"
+      }
+    },
+    {
+      "id": "home_ec-021",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "食生活",
+      "prompt": "食品や農林水産物などの品質や生産方法について国が定めた規格・表示制度の略称は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "JASは日本農林規格の略称で、有機農産物や熟成ハムなどの品質・生産方法に関する基準を示します。JISは工業製品などの日本産業規格です。",
+      "choices": [
+        {
+          "value": "JIS",
+          "display": "JIS"
+        },
+        {
+          "value": "ISO",
+          "display": "ISO"
+        },
+        {
+          "value": "JAS",
+          "display": "JAS"
+        }
+      ],
+      "answer": "JAS",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校家庭基礎教科書・食品の規格と表示",
+        "sourceFile": "home_ec.json"
+      }
+    },
+    {
+      "id": "home_ec-022",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "食生活",
+      "prompt": "野菜などに含まれる渋みや苦み、えぐみなどの不要な成分を、ゆでたり水にさらしたりして取り除く操作は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "アク抜きは渋みやえぐみの原因成分を除き、食べやすく仕上げる下ごしらえです。霜降りは肉や魚に熱湯をかけて表面を白くし、くさみなどを除く方法です。",
+      "choices": [
+        {
+          "value": "アク抜き",
+          "display": "アク抜き"
+        },
+        {
+          "value": "つや出し",
+          "display": "つや出し"
+        },
+        {
+          "value": "霜降り",
+          "display": "霜降り"
+        }
+      ],
+      "answer": "アク抜き",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校家庭基礎教科書・調理科学の基礎",
+        "sourceFile": "home_ec.json"
+      }
+    },
+    {
+      "id": "home_ec-023",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "食生活",
+      "prompt": "チョコレートやソースなどを直接火に当てず、湯を入れた鍋の中に容器を浮かべて間接的に温める方法は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "湯せんはお湯を介して穏やかに加熱するため、焦げつきや分離を防ぎやすい方法です。蒸し煮はふたをして材料の水分などを利用しながら加熱する調理法です。",
+      "choices": [
+        {
+          "value": "直火焼き",
+          "display": "直火焼き"
+        },
+        {
+          "value": "湯せん",
+          "display": "湯せん"
+        },
+        {
+          "value": "蒸し煮",
+          "display": "蒸し煮"
+        }
+      ],
+      "answer": "湯せん",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校家庭基礎教科書・加熱調理の特性",
+        "sourceFile": "home_ec.json"
+      }
+    },
+    {
+      "id": "home_ec-024",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "食生活",
+      "prompt": "冷凍した肉や魚を、うま味を含むドリップの流出や細菌の繁殖を抑えながら解凍する基本的な方法は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "冷蔵庫内の低温で時間をかけて解凍すると、急激な温度上昇による菌の繁殖やドリップの流出を抑えやすくなります。室温放置は衛生面でのリスクが高まります。",
+      "choices": [
+        {
+          "value": "室温の高い台所に長時間置く",
+          "display": "室温の高い台所に長時間置く"
+        },
+        {
+          "value": "熱いお湯に直接つけて溶かす",
+          "display": "熱いお湯に直接つけて溶かす"
+        },
+        {
+          "value": "冷蔵庫内でゆっくり解凍する",
+          "display": "冷蔵庫内でゆっくり解凍する"
+        }
+      ],
+      "answer": "冷蔵庫内でゆっくり解凍する",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校家庭基礎教科書・食品の保存と解凍",
+        "sourceFile": "home_ec.json"
+      }
+    },
+    {
+      "id": "home_ec-025",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "衣生活",
+      "prompt": "新しい洗濯表示で、「洗濯おけ」の形をした基本記号が表す処理は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "洗濯おけの記号は家庭での洗濯機洗いや手洗いなどの処理方法を表します。数字は上限の液温を示し、下の線が多いほど弱い洗い方を意味します。",
+      "choices": [
+        {
+          "value": "家庭洗濯",
+          "display": "家庭洗濯"
+        },
+        {
+          "value": "漂白処理",
+          "display": "漂白処理"
+        },
+        {
+          "value": "商業クリーニング",
+          "display": "商業クリーニング"
+        }
+      ],
+      "answer": "家庭洗濯",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校技術・家庭（家庭分野）教科書・消費者庁「新しい洗濯表示（JIS L 0001）」",
+        "sourceFile": "home_ec.json"
+      }
+    },
+    {
+      "id": "home_ec-026",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "衣生活",
+      "prompt": "新しい洗濯表示で、「三角形（△）」の形をした基本記号が表す処理は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "三角形の記号は家庭で漂白剤を使えるかどうかや、使える漂白剤の種類を表します。斜線が入った三角は酸素系漂白剤のみ使用できることを示します。",
+      "choices": [
+        {
+          "value": "自然乾燥",
+          "display": "自然乾燥"
+        },
+        {
+          "value": "漂白処理",
+          "display": "漂白処理"
+        },
+        {
+          "value": "アイロン仕上げ",
+          "display": "アイロン仕上げ"
+        }
+      ],
+      "answer": "漂白処理",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校技術・家庭（家庭分野）教科書・消費者庁「新しい洗濯表示（JIS L 0001）」",
+        "sourceFile": "home_ec.json"
+      }
+    },
+    {
+      "id": "home_ec-027",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "衣生活",
+      "prompt": "新しい洗濯表示で、「四角の中に丸（○）」がある記号が表す乾燥方法は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "四角の中に丸を描いた記号は、回転式乾燥機を使うタンブル乾燥の可否や排気温度の上限を表します。四角の中に縦線や横線があるものは自然乾燥の記号です。",
+      "choices": [
+        {
+          "value": "日陰のつり干し",
+          "display": "日陰のつり干し"
+        },
+        {
+          "value": "平干し",
+          "display": "平干し"
+        },
+        {
+          "value": "タンブル乾燥",
+          "display": "タンブル乾燥"
+        }
+      ],
+      "answer": "タンブル乾燥",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校技術・家庭（家庭分野）教科書・消費者庁「新しい洗濯表示（JIS L 0001）」",
+        "sourceFile": "home_ec.json"
+      }
+    },
+    {
+      "id": "home_ec-028",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "衣生活",
+      "prompt": "新しい洗濯表示で、「円（○）」の形をした基本記号が表す処理は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "円の記号はクリーニング店で行うドライクリーニングやウェットクリーニングなどの商業クリーニングを表します。中のアルファベットは使える溶剤や処理の種類を示します。",
+      "choices": [
+        {
+          "value": "商業クリーニング",
+          "display": "商業クリーニング"
+        },
+        {
+          "value": "家庭洗濯",
+          "display": "家庭洗濯"
+        },
+        {
+          "value": "タンブル乾燥",
+          "display": "タンブル乾燥"
+        }
+      ],
+      "answer": "商業クリーニング",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校技術・家庭（家庭分野）教科書・消費者庁「新しい洗濯表示（JIS L 0001）」",
+        "sourceFile": "home_ec.json"
+      }
+    },
+    {
+      "id": "home_ec-029",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "衣生活",
+      "prompt": "洗濯表示の記号全体に大きな「×（バツ）」印が重ねられているときの意味は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "基本記号に「×」印が重ねられている場合、その処理を行うと衣類を傷めるおそれがあるため禁止（できない）という意味になります。",
+      "choices": [
+        {
+          "value": "その処理を推奨する",
+          "display": "その処理を推奨する"
+        },
+        {
+          "value": "その処理は禁止（できない）",
+          "display": "その処理は禁止（できない）"
+        },
+        {
+          "value": "特別な洗剤を使う",
+          "display": "特別な洗剤を使う"
+        }
+      ],
+      "answer": "その処理は禁止（できない）",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校技術・家庭（家庭分野）教科書・消費者庁「新しい洗濯表示（JIS L 0001）」",
+        "sourceFile": "home_ec.json"
+      }
+    },
+    {
+      "id": "home_ec-030",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "衣生活",
+      "prompt": "手縫いで、一針戻って前に進むことを繰り返し、なみ縫いより丈夫に布を縫い合わせる方法は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "本返し縫いは針目を戻しながら進むため、強度が高くほつれにくい縫い方です。しつけ縫いは本縫いの前に仮止めをするための縫い方です。",
+      "choices": [
+        {
+          "value": "しつけ縫い",
+          "display": "しつけ縫い"
+        },
+        {
+          "value": "なみ縫い",
+          "display": "なみ縫い"
+        },
+        {
+          "value": "本返し縫い",
+          "display": "本返し縫い"
+        }
+      ],
+      "answer": "本返し縫い",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校技術・家庭（家庭分野）教科書・手縫いの基本",
+        "sourceFile": "home_ec.json"
+      }
+    },
+    {
+      "id": "home_ec-031",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "衣生活",
+      "prompt": "本縫いをする前に、布がずれないように仮止めしておく手縫いの縫い方は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "しつけ縫いはあとで糸を抜きやすいように大きめの針目で仮止めする縫い方です。ポケットや折り目などを安定させてきれいに仕上げるのに役立ちます。",
+      "choices": [
+        {
+          "value": "しつけ縫い",
+          "display": "しつけ縫い"
+        },
+        {
+          "value": "本返し縫い",
+          "display": "本返し縫い"
+        },
+        {
+          "value": "ボタン付け",
+          "display": "ボタン付け"
+        }
+      ],
+      "answer": "しつけ縫い",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校技術・家庭（家庭分野）教科書・手縫いの基本",
+        "sourceFile": "home_ec.json"
+      }
+    },
+    {
+      "id": "home_ec-032",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "衣生活",
+      "prompt": "綿（コットン）などの植物からとれる天然繊維に多く見られる主な特徴は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "綿や麻などの植物繊維は汗を吸いやすく肌ざわりがよいのが特長です。一方、ポリエステルなどの合成繊維はシワになりにくく乾きやすい性質があります。",
+      "choices": [
+        {
+          "value": "静電気が非常に起きやすい",
+          "display": "静電気が非常に起きやすい"
+        },
+        {
+          "value": "吸水性や通気性に優れている",
+          "display": "吸水性や通気性に優れている"
+        },
+        {
+          "value": "熱に極めて弱くすぐ溶ける",
+          "display": "熱に極めて弱くすぐ溶ける"
+        }
+      ],
+      "answer": "吸水性や通気性に優れている",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校技術・家庭（家庭分野）教科書・繊維の性質",
+        "sourceFile": "home_ec.json"
+      }
+    },
+    {
+      "id": "home_ec-033",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "衣生活",
+      "prompt": "洗濯表示の「アイロン」記号について、マークの中の点（・）の数が多いほど示す意味は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "アイロン記号の黒丸（点）は1〜3個で示され、数が多いほど高い温度を限度としてアイロン仕上げができることを表します。",
+      "choices": [
+        {
+          "value": "アイロンをかける時間が長い",
+          "display": "アイロンをかける時間が長い"
+        },
+        {
+          "value": "スチームの量が少ない",
+          "display": "スチームの量が少ない"
+        },
+        {
+          "value": "アイロン底面の上限温度が高い",
+          "display": "アイロン底面の上限温度が高い"
+        }
+      ],
+      "answer": "アイロン底面の上限温度が高い",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校技術・家庭（家庭分野）教科書・消費者庁「新しい洗濯表示（JIS L 0001）」",
+        "sourceFile": "home_ec.json"
+      }
+    },
+    {
+      "id": "home_ec-034",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "衣生活",
+      "prompt": "洗濯表示の「洗濯おけ」記号の下に引かれた1本または2本の横線（バー）が示す意味は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "洗濯おけの下の横線は水流や遠心脱水の強さの上限を表し、1本線は「弱い」、2本線は「非常に弱い」処理を意味します。",
+      "choices": [
+        {
+          "value": "線が多いほど弱い洗濯処理にする",
+          "display": "線が多いほど弱い洗濯処理にする"
+        },
+        {
+          "value": "線が多いほど強い水流で洗う",
+          "display": "線が多いほど強い水流で洗う"
+        },
+        {
+          "value": "線が多いほど漂白剤を多く使う",
+          "display": "線が多いほど漂白剤を多く使う"
+        }
+      ],
+      "answer": "線が多いほど弱い洗濯処理にする",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校技術・家庭（家庭分野）教科書・消費者庁「新しい洗濯表示（JIS L 0001）」",
+        "sourceFile": "home_ec.json"
+      }
+    },
+    {
+      "id": "home_ec-035",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "衣生活",
+      "prompt": "洗濯表示の「自然乾燥（四角）」記号で、中に縦線が1本ある記号が示す干し方は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "四角の中に縦線が1本ある記号は、つり干しを表します。縦線が2本なら、脱水せずにつるして干す「ぬれつり干し」です。",
+      "choices": [
+        {
+          "value": "平干し",
+          "display": "平干し"
+        },
+        {
+          "value": "つり干し",
+          "display": "つり干し"
+        },
+        {
+          "value": "タンブル乾燥",
+          "display": "タンブル乾燥"
+        }
+      ],
+      "answer": "つり干し",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校技術・家庭（家庭分野）教科書・消費者庁「新しい洗濯表示（JIS L 0001）」",
+        "sourceFile": "home_ec.json"
+      }
+    },
+    {
+      "id": "home_ec-036",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "衣生活",
+      "prompt": "洗濯表示の「自然乾燥（四角）」記号で、左上に斜線が入っているときの意味は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "自然乾燥の記号の左上に斜線がある場合は、紫外線による変色や傷みを防ぐため日陰で干すことを示します。斜線がない場合は日向での干しが可能です。",
+      "choices": [
+        {
+          "value": "直射日光に当てて干す",
+          "display": "直射日光に当てて干す"
+        },
+        {
+          "value": "乾燥機で乾かす",
+          "display": "乾燥機で乾かす"
+        },
+        {
+          "value": "日陰で干す",
+          "display": "日陰で干す"
+        }
+      ],
+      "answer": "日陰で干す",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校技術・家庭（家庭分野）教科書・消費者庁「新しい洗濯表示（JIS L 0001）」",
+        "sourceFile": "home_ec.json"
+      }
+    },
+    {
+      "id": "home_ec-037",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "衣生活",
+      "prompt": "布端から一定の幅を折り返し、表側に針目がほとんど見えないようにすくって留める縫い方は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "まつり縫いはスカートの裾やズボンの丈上げなど、表に縫い目を目立たせたくないときに使われます。なみ縫いは布をまっすぐ縫い合わせる基本の縫い方です。",
+      "choices": [
+        {
+          "value": "まつり縫い",
+          "display": "まつり縫い"
+        },
+        {
+          "value": "なみ縫い",
+          "display": "なみ縫い"
+        },
+        {
+          "value": "玉結び",
+          "display": "玉結び"
+        }
+      ],
+      "answer": "まつり縫い",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校技術・家庭（家庭分野）教科書・被服の製作と補修",
+        "sourceFile": "home_ec.json"
+      }
+    },
+    {
+      "id": "home_ec-038",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "衣生活",
+      "prompt": "手縫いで縫い始めに糸が抜けないよう糸端につくる小さな結び目を何という？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "玉結びは縫い始めに糸端につくる結び目です。玉どめは縫い終わりに布のきわで糸を留めるためにつくる結び目を指します。",
+      "choices": [
+        {
+          "value": "玉どめ",
+          "display": "玉どめ"
+        },
+        {
+          "value": "玉結び",
+          "display": "玉結び"
+        },
+        {
+          "value": "糸通し",
+          "display": "糸通し"
+        }
+      ],
+      "answer": "玉結び",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校技術・家庭（家庭分野）教科書・手縫いの基本",
+        "sourceFile": "home_ec.json"
+      }
+    },
+    {
+      "id": "home_ec-039",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "衣生活",
+      "prompt": "石油などを原料として化学的に合成され、丈夫で乾きやすくシワになりにくい繊維の区分は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "ポリエステルやナイロンなどは合成繊維と呼ばれ、強度が高くシワになりにくい特長があります。綿・麻は植物繊維、絹・羊毛は動物繊維に分類されます。",
+      "choices": [
+        {
+          "value": "動物繊維",
+          "display": "動物繊維"
+        },
+        {
+          "value": "植物繊維",
+          "display": "植物繊維"
+        },
+        {
+          "value": "合成繊維",
+          "display": "合成繊維"
+        }
+      ],
+      "answer": "合成繊維",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校技術・家庭（家庭分野）教科書・繊維の分類",
+        "sourceFile": "home_ec.json"
+      }
+    },
+    {
+      "id": "home_ec-040",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "衣生活",
+      "prompt": "被服の布地で、たて糸とよこ糸を交互に上下させてつくる基本的な構造は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "織物はたて糸とよこ糸を直角に交差させた布地で、形くずれしにくい特長があります。編物は1本または複数の糸でループ（輪）を作ってつなげた伸縮性のある布地です。",
+      "choices": [
+        {
+          "value": "織物",
+          "display": "織物"
+        },
+        {
+          "value": "編物（ニット）",
+          "display": "編物（ニット）"
+        },
+        {
+          "value": "フェルト",
+          "display": "フェルト"
+        }
+      ],
+      "answer": "織物",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校技術・家庭（家庭分野）教科書・布地の構造",
+        "sourceFile": "home_ec.json"
+      }
+    },
+    {
+      "id": "home_ec-041",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "衣生活",
+      "prompt": "1本の糸または複数の糸で輪（ループ）を作りながらつなげていく、伸縮性に優れた布地の構造は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "編物はループ同士がかみ合う構造のため伸縮性や通気性に富み、体にフィットしやすい衣類によく使われます。不織布は繊維を織らずに絡み合わせたり接着したりしたシートです。",
+      "choices": [
+        {
+          "value": "織物",
+          "display": "織物"
+        },
+        {
+          "value": "編物（ニット）",
+          "display": "編物（ニット）"
+        },
+        {
+          "value": "不織布",
+          "display": "不織布"
+        }
+      ],
+      "answer": "編物（ニット）",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校家庭基礎教科書・被服材料の構造",
+        "sourceFile": "home_ec.json"
+      }
+    },
+    {
+      "id": "home_ec-042",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "衣生活",
+      "prompt": "衣類の品質表示で、綿やポリエステルなど素材の割合を示す項目は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "家庭用品品質表示法では、繊維製品について「繊維の組成」「取扱い表示（洗濯表示）」「表示者名等」などの表示が定められています。組成を見れば洗濯やアイロン方法の判断に役立ちます。",
+      "choices": [
+        {
+          "value": "取扱い表示",
+          "display": "取扱い表示"
+        },
+        {
+          "value": "サイズ表示",
+          "display": "サイズ表示"
+        },
+        {
+          "value": "繊維の組成表示",
+          "display": "繊維の組成表示"
+        }
+      ],
+      "answer": "繊維の組成表示",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校家庭基礎教科書・消費者庁「家庭用品品質表示法」",
+        "sourceFile": "home_ec.json"
+      }
+    },
+    {
+      "id": "home_ec-043",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "衣生活",
+      "prompt": "洗濯のときに使われる「中性洗剤」の特徴として適切なものは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "中性洗剤は液性が中性に近く、毛（ウール）や絹などデリケートな繊維の風合いを損ねにくい洗剤です。弱アルカリ性洗剤は皮脂などの汚れを落とす力が高い特徴があります。",
+      "choices": [
+        {
+          "value": "繊維への負担が比較的少なく、おしゃれ着洗いに向く",
+          "display": "繊維への負担が比較的少なく、おしゃれ着洗いに向く"
+        },
+        {
+          "value": "塩素系漂白剤と同じ成分で色柄物も白く抜く",
+          "display": "塩素系漂白剤と同じ成分で色柄物も白く抜く"
+        },
+        {
+          "value": "水温60℃以上のお湯でなければ溶けない",
+          "display": "水温60℃以上のお湯でなければ溶けない"
+        }
+      ],
+      "answer": "繊維への負担が比較的少なく、おしゃれ着洗いに向く",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校家庭基礎教科書・洗剤と洗濯の科学",
+        "sourceFile": "home_ec.json"
+      }
+    },
+    {
+      "id": "home_ec-044",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "衣生活",
+      "prompt": "衣服と皮膚の間にできる空間の温度や湿度を調整する環境を何という？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "衣服気候は最も内側の衣服と皮膚の間の温度・湿度・気流の状態を指します。重ね着や素材の選び方によって快適な衣服気候を保ちやすくなります。",
+      "choices": [
+        {
+          "value": "ヒートアイランド",
+          "display": "ヒートアイランド"
+        },
+        {
+          "value": "衣服気候",
+          "display": "衣服気候"
+        },
+        {
+          "value": "体感温度",
+          "display": "体感温度"
+        }
+      ],
+      "answer": "衣服気候",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校家庭基礎教科書・被服と衛生・快適性",
+        "sourceFile": "home_ec.json"
+      }
+    },
+    {
+      "id": "home_ec-045",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "衣生活",
+      "prompt": "布を織ったり編んだりせず、繊維を熱や接着剤、絡み合わせなどでシート状にした素材は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "不織布は繊維を織ったり編んだりせずに結合させた素材で、マスクや芯地などに広く使われます。平織や綾織はたて糸とよこ糸を使う織物の織り方です。",
+      "choices": [
+        {
+          "value": "平織物",
+          "display": "平織物"
+        },
+        {
+          "value": "綾織物",
+          "display": "綾織物"
+        },
+        {
+          "value": "不織布",
+          "display": "不織布"
+        }
+      ],
+      "answer": "不織布",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校家庭基礎教科書・被服材料の種類",
+        "sourceFile": "home_ec.json"
+      }
+    },
+    {
+      "id": "home_ec-046",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "衣生活",
+      "prompt": "羊毛（ウール）の衣類を熱いお湯でもみ洗いすると起きやすい、繊維が絡み合って縮み硬くなる現象は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "羊毛の表面にはスケール（うろこ状の突起）があり、水や湯の中で強い力を加えると絡み合って縮むフェルト化が起きます。中性洗剤を使い、冷たい水〜ぬるま湯でやさしく押し洗いします。",
+      "choices": [
+        {
+          "value": "フェルト化（収縮）",
+          "display": "フェルト化（収縮）"
+        },
+        {
+          "value": "静電気帯電",
+          "display": "静電気帯電"
+        },
+        {
+          "value": "色移り",
+          "display": "色移り"
+        }
+      ],
+      "answer": "フェルト化（収縮）",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校家庭基礎教科書・動物繊維の性質と手入れ",
+        "sourceFile": "home_ec.json"
+      }
+    },
+    {
+      "id": "home_ec-047",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "衣生活",
+      "prompt": "着なくなった衣類を回収し、繊維を取り出して新しい衣類や資材に作り変えるなどして資源を循環させる考え方は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "衣料品のリサイクルは不要になった服を再び資源として活用し、廃棄物を減らす取り組みです。そのまま誰かに譲ったり古着として使ったりする取り組みはリユースと呼ばれます。",
+      "choices": [
+        {
+          "value": "ファストファッション",
+          "display": "ファストファッション"
+        },
+        {
+          "value": "衣料品のリサイクル",
+          "display": "衣料品のリサイクル"
+        },
+        {
+          "value": "サイズダウン",
+          "display": "サイズダウン"
+        }
+      ],
+      "answer": "衣料品のリサイクル",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校家庭基礎教科書・持続可能な衣生活",
+        "sourceFile": "home_ec.json"
+      }
+    },
+    {
+      "id": "home_ec-048",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "衣生活",
+      "prompt": "セーターなどの編物（ニット）を洗ったあと、型くずれを防ぐために適した干し方は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "水を含んで重くなったニットをハンガーにつるすと伸びや型くずれが起きやすいため、平らなネットなどに広げる平干しが適しています。",
+      "choices": [
+        {
+          "value": "ハンガーでのつり干し",
+          "display": "ハンガーでのつり干し"
+        },
+        {
+          "value": "高温でのタンブル乾燥",
+          "display": "高温でのタンブル乾燥"
+        },
+        {
+          "value": "平干し",
+          "display": "平干し"
+        }
+      ],
+      "answer": "平干し",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校家庭基礎教科書・衣類の管理と保管",
+        "sourceFile": "home_ec.json"
+      }
+    },
+    {
+      "id": "home_ec-049",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "住生活",
+      "prompt": "室内の空気を入れ換える「換気」の主な目的は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "換気を行うことで室内にたまった二酸化炭素や水蒸気、生活臭などを外に出し、新鮮な空気を取り入れることができます。",
+      "choices": [
+        {
+          "value": "二酸化炭素や湿気・においを出す",
+          "display": "二酸化炭素や湿気・においを出す"
+        },
+        {
+          "value": "室内の熱を逃がさず保温する",
+          "display": "室内の熱を逃がさず保温する"
+        },
+        {
+          "value": "外からの日差しをさえぎる",
+          "display": "外からの日差しをさえぎる"
+        }
+      ],
+      "answer": "二酸化炭素や湿気・においを出す",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校技術・家庭（家庭分野）教科書・室内の空気環境",
+        "sourceFile": "home_ec.json"
+      }
+    },
+    {
+      "id": "home_ec-050",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "住生活",
+      "prompt": "自然の風で効率よく換気をするために、窓を開けるときの基本的な工夫は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "空気の入り口と出口の2か所以上、できれば対角線上の窓や戸を開けると風の通り道ができて換気効率が上がります。",
+      "choices": [
+        {
+          "value": "1か所だけ数ミリだけ開けておく",
+          "display": "1か所だけ数ミリだけ開けておく"
+        },
+        {
+          "value": "対角線上など2か所以上の開口部を確保する",
+          "display": "対角線上など2か所以上の開口部を確保する"
+        },
+        {
+          "value": "ほかの部屋の窓とドアを閉め切る",
+          "display": "ほかの部屋の窓とドアを閉め切る"
+        }
+      ],
+      "answer": "対角線上など2か所以上の開口部を確保する",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校技術・家庭（家庭分野）教科書・換気の工夫",
+        "sourceFile": "home_ec.json"
+      }
+    },
+    {
+      "id": "home_ec-051",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "住生活",
+      "prompt": "冬に暖かい室内の空気が冷たい窓ガラスなどで冷やされ、水滴がつく現象は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "結露は空気中の水蒸気が冷えて水滴になる現象で、カビやダニの発生原因になりやすいため注意が必要です。換気や断熱の工夫で抑えられます。",
+      "choices": [
+        {
+          "value": "換気",
+          "display": "換気"
+        },
+        {
+          "value": "断熱",
+          "display": "断熱"
+        },
+        {
+          "value": "結露",
+          "display": "結露"
+        }
+      ],
+      "answer": "結露",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校技術・家庭（家庭分野）教科書・住まいの湿度管理",
+        "sourceFile": "home_ec.json"
+      }
+    },
+    {
+      "id": "home_ec-052",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "住生活",
+      "prompt": "住まいの中で、地震のときに家具が倒れて避難経路をふさがないように行う安全対策は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "家具を壁に固定したり重い物を下の段に収納したりすることで、地震時の転倒や落下によるけがを防ぎやすくなります。",
+      "choices": [
+        {
+          "value": "L字型金具や突っ張り棒などで家具を固定する",
+          "display": "L字型金具や突っ張り棒などで家具を固定する"
+        },
+        {
+          "value": "重い物を棚の一番上にまとめて置く",
+          "display": "重い物を棚の一番上にまとめて置く"
+        },
+        {
+          "value": "出入り口のドアの前に背の高い本棚を置く",
+          "display": "出入り口のドアの前に背の高い本棚を置く"
+        }
+      ],
+      "answer": "L字型金具や突っ張り棒などで家具を固定する",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校技術・家庭（家庭分野）教科書・安全な住まい",
+        "sourceFile": "home_ec.json"
+      }
+    },
+    {
+      "id": "home_ec-053",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "住生活",
+      "prompt": "住宅の間取り図で、食事の準備や団らん、くつろぎなどを中心に使う空間を表す略号「LDK」の「L」は何の略？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "LDKのLはリビング（居間）、Dはダイニング（食堂）、Kはキッチン（台所）を表します。家族が集まって過ごす空間のつながりを示す表記です。",
+      "choices": [
+        {
+          "value": "ダイニング（食堂）",
+          "display": "ダイニング（食堂）"
+        },
+        {
+          "value": "リビング（居間）",
+          "display": "リビング（居間）"
+        },
+        {
+          "value": "キッチン（台所）",
+          "display": "キッチン（台所）"
+        }
+      ],
+      "answer": "リビング（居間）",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校技術・家庭（家庭分野）教科書・住空間と間取り",
+        "sourceFile": "home_ec.json"
+      }
+    },
+    {
+      "id": "home_ec-054",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "住生活",
+      "prompt": "家庭内の整理・収納の基本として、使用頻度が高い物を置くのに適した高さは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "よく使う物は目線から腰の高さに収めると取り出しやすく戻しやすくなります。重い物や使用頻度が低い物は下段や上段などに分けて収納します。",
+      "choices": [
+        {
+          "value": "天井近くの踏み台が必要な高さ",
+          "display": "天井近くの踏み台が必要な高さ"
+        },
+        {
+          "value": "床すれすれの最も低い奥の位置",
+          "display": "床すれすれの最も低い奥の位置"
+        },
+        {
+          "value": "目線から腰くらいまでの出し入れしやすい高さ",
+          "display": "目線から腰くらいまでの出し入れしやすい高さ"
+        }
+      ],
+      "answer": "目線から腰くらいまでの出し入れしやすい高さ",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校技術・家庭（家庭分野）教科書・整理と収納",
+        "sourceFile": "home_ec.json"
+      }
+    },
+    {
+      "id": "home_ec-055",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "住生活",
+      "prompt": "住宅の暑さや寒さを和らげるため、壁や天井・床の内部に熱を伝えにくい材料を入れる工夫は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "断熱を行うと外気の影響を受けにくくなり、冷暖房の効率が高まります。採光は光を室内に取り入れること、通風は風を通すことを指します。",
+      "choices": [
+        {
+          "value": "断熱",
+          "display": "断熱"
+        },
+        {
+          "value": "採光",
+          "display": "採光"
+        },
+        {
+          "value": "通風",
+          "display": "通風"
+        }
+      ],
+      "answer": "断熱",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校技術・家庭（家庭分野）教科書・快適な室内環境",
+        "sourceFile": "home_ec.json"
+      }
+    },
+    {
+      "id": "home_ec-056",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "住生活",
+      "prompt": "室内の照明の選び方で、勉強や細かい作業をするときに目の疲れを減らすための基本的な工夫は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "部屋全体を明るくする全般照明と机上を照らす局所照明を組み合わせると、手元と周囲の明暗差が小さくなり目が疲れにくくなります。",
+      "choices": [
+        {
+          "value": "部屋を真っ暗にして手元だけを強く照らす",
+          "display": "部屋を真っ暗にして手元だけを強く照らす"
+        },
+        {
+          "value": "部屋全体の照明に加えて手元を照らす局所照明を使う",
+          "display": "部屋全体の照明に加えて手元を照らす局所照明を使う"
+        },
+        {
+          "value": "画面や机に強い光が直接反射するように置く",
+          "display": "画面や机に強い光が直接反射するように置く"
+        }
+      ],
+      "answer": "部屋全体の照明に加えて手元を照らす局所照明を使う",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校技術・家庭（家庭分野）教科書・照明と視環境",
+        "sourceFile": "home_ec.json"
+      }
+    },
+    {
+      "id": "home_ec-057",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "住生活",
+      "prompt": "年齢や体格、障害の有無にかかわらず、できるだけ多くの人が利用しやすいように製品や建物をあらかじめ設計する考え方は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "ユニバーサルデザインは多様な人が最初から使いやすい形を目指す設計の考え方です。ゾーニングは間取りで生活空間を役割ごとに分けて配置する考え方です。",
+      "choices": [
+        {
+          "value": "ゾーニング",
+          "display": "ゾーニング"
+        },
+        {
+          "value": "シックハウス対策",
+          "display": "シックハウス対策"
+        },
+        {
+          "value": "ユニバーサルデザイン",
+          "display": "ユニバーサルデザイン"
+        }
+      ],
+      "answer": "ユニバーサルデザイン",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校技術・家庭（家庭分野）教科書・誰にでも暮らしやすい住まい",
+        "sourceFile": "home_ec.json"
+      }
+    },
+    {
+      "id": "home_ec-058",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "住生活",
+      "prompt": "段差の解消や手すりの設置など、日常生活上の障壁（バリア）を取り除く住まいの工夫は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "バリアフリーは高齢者や体の不自由な人などの生活の障壁を取り除く考え方や改修を指します。ユニバーサルデザインは最初から多くの人に使いやすい設計を目指す点が特徴です。",
+      "choices": [
+        {
+          "value": "バリアフリー",
+          "display": "バリアフリー"
+        },
+        {
+          "value": "コージェネレーション",
+          "display": "コージェネレーション"
+        },
+        {
+          "value": "ヒートショック",
+          "display": "ヒートショック"
+        }
+      ],
+      "answer": "バリアフリー",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校技術・家庭（家庭分野）教科書・高齢者と住環境",
+        "sourceFile": "home_ec.json"
+      }
+    },
+    {
+      "id": "home_ec-059",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "住生活",
+      "prompt": "住宅の間取りを考えるとき、公的な空間・私的な空間・家事空間などの機能ごとに部屋をまとめて配置する考え方は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "ゾーニングを行うと、家族のプライバシーを保ちながら家事や移動がしやすい動線をつくりやすくなります。",
+      "choices": [
+        {
+          "value": "ライフサイクル",
+          "display": "ライフサイクル"
+        },
+        {
+          "value": "ゾーニング",
+          "display": "ゾーニング"
+        },
+        {
+          "value": "コーポラティブ",
+          "display": "コーポラティブ"
+        }
+      ],
+      "answer": "ゾーニング",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校技術・家庭（家庭分野）教科書・住空間の計画",
+        "sourceFile": "home_ec.json"
+      }
+    },
+    {
+      "id": "home_ec-060",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "住生活",
+      "prompt": "住宅内で人が移動する道筋のことを何という？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "動線は家事や生活で人が動く経路を指し、短く重なりすぎないようにすると暮らしやすくなります。洗濯や調理などの動きをつなげたものは家事動線と呼ばれます。",
+      "choices": [
+        {
+          "value": "換気扇",
+          "display": "換気扇"
+        },
+        {
+          "value": "採光面",
+          "display": "採光面"
+        },
+        {
+          "value": "動線",
+          "display": "動線"
+        }
+      ],
+      "answer": "動線",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校技術・家庭（家庭分野）教科書・住空間の計画",
+        "sourceFile": "home_ec.json"
+      }
+    },
+    {
+      "id": "home_ec-061",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "住生活",
+      "prompt": "建材や接着剤などから放出される化学物質が原因で、めまいや吐き気などの体調不良が起こる現象は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "シックハウス症候群はホルムアルデヒドなどの室内空気汚染によって引き起こされる体調不良です。建築基準法による換気設備の設置や低放出建材の使用で対策が進められています。",
+      "choices": [
+        {
+          "value": "シックハウス症候群",
+          "display": "シックハウス症候群"
+        },
+        {
+          "value": "ヒートショック",
+          "display": "ヒートショック"
+        },
+        {
+          "value": "光化学スモッグ",
+          "display": "光化学スモッグ"
+        }
+      ],
+      "answer": "シックハウス症候群",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校技術・家庭（家庭分野）教科書・室内の空気汚染と健康",
+        "sourceFile": "home_ec.json"
+      }
+    },
+    {
+      "id": "home_ec-062",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "住生活",
+      "prompt": "冬場などに暖かい部屋から寒い脱衣所や浴室へ移動したとき、急激な温度差で血圧が大きく変動し体に負担がかかる現象は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "ヒートショックは急激な温度変化による血圧変動で失神や心筋梗塞などを招く危険な現象です。脱衣所を暖めたり浴室との温度差を小さくしたりすることが予防に役立ちます。",
+      "choices": [
+        {
+          "value": "シックハウス症候群",
+          "display": "シックハウス症候群"
+        },
+        {
+          "value": "ヒートショック",
+          "display": "ヒートショック"
+        },
+        {
+          "value": "結露",
+          "display": "結露"
+        }
+      ],
+      "answer": "ヒートショック",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校技術・家庭（家庭分野）教科書・住まいの安全と健康",
+        "sourceFile": "home_ec.json"
+      }
+    },
+    {
+      "id": "home_ec-063",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "住生活",
+      "prompt": "夏の日差しを窓の外側でさえぎり、室内の温度上昇を抑える日本古来の住まいの工夫の例は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "すだれやよしず、緑のカーテンなどを窓の外側に設けると、太陽の熱が室内に入る前にさえぎることができます。",
+      "choices": [
+        {
+          "value": "二重サッシを閉め切る",
+          "display": "二重サッシを閉め切る"
+        },
+        {
+          "value": "厚手のじゅうたんを敷き詰める",
+          "display": "厚手のじゅうたんを敷き詰める"
+        },
+        {
+          "value": "すだれやよしず",
+          "display": "すだれやよしず"
+        }
+      ],
+      "answer": "すだれやよしず",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校技術・家庭（家庭分野）教科書・日本の伝統的な住まい",
+        "sourceFile": "home_ec.json"
+      }
+    },
+    {
+      "id": "home_ec-064",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "住生活",
+      "prompt": "非常持ち出し袋の備えとして適切な行動は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "非常持ち出し袋には飲料水・非常食・携帯トイレ・懐中電灯・予備電池・救急用品などをまとめ、期限や電池残量を定期的に点検しておくことが大切です。",
+      "choices": [
+        {
+          "value": "半年に1度ほど期限や電池を点検する",
+          "display": "半年に1度ほど期限や電池を点検する"
+        },
+        {
+          "value": "重い物ほど上の段に入れておく",
+          "display": "重い物ほど上の段に入れておく"
+        },
+        {
+          "value": "中身は10年間開けずに保管する",
+          "display": "中身は10年間開けずに保管する"
+        }
+      ],
+      "answer": "半年に1度ほど期限や電池を点検する",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校技術・家庭（家庭分野）教科書・防災と住まい",
+        "sourceFile": "home_ec.json"
+      }
+    },
+    {
+      "id": "home_ec-065",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "住生活",
+      "prompt": "室内の断熱性を高めるため、窓ガラスを2枚以上にして間に空気層などを設けた窓ガラスの仕組みは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "複層ガラスはガラスの間の空気層や特殊ガスによって熱の伝わりを抑え、結露の防止や冷暖房効率の向上に役立ちます。",
+      "choices": [
+        {
+          "value": "単板ガラス",
+          "display": "単板ガラス"
+        },
+        {
+          "value": "複層ガラス",
+          "display": "複層ガラス"
+        },
+        {
+          "value": "すりガラス",
+          "display": "すりガラス"
+        }
+      ],
+      "answer": "複層ガラス",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校家庭基礎教科書・住居の性能と省エネルギー",
+        "sourceFile": "home_ec.json"
+      }
+    },
+    {
+      "id": "home_ec-066",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "住生活",
+      "prompt": "家族構成や暮らし方の変化に合わせて間取りを変えたり、長く住み続けたりしやすいように工夫された住宅の考え方は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "スケルトン・インフィルは建物の構造体（スケルトン）を頑丈に長持ちさせ、内装や間仕切り（インフィル）を暮らしに合わせて変えられるようにする設計手法です。",
+      "choices": [
+        {
+          "value": "ワンルームマンション",
+          "display": "ワンルームマンション"
+        },
+        {
+          "value": "仮設住宅",
+          "display": "仮設住宅"
+        },
+        {
+          "value": "スケルトン・インフィル（SI）",
+          "display": "スケルトン・インフィル（SI）"
+        }
+      ],
+      "answer": "スケルトン・インフィル（SI）",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校家庭基礎教科書・ライフステージと住居",
+        "sourceFile": "home_ec.json"
+      }
+    },
+    {
+      "id": "home_ec-067",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "住生活",
+      "prompt": "自然の風や太陽光の熱・光などを機械だけに頼らず建物自体の設計で取り入れ、快適に暮らす住まいの工夫は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "パッシブデザインは庇（ひさし）の長さや窓の位置などを工夫し、冬は日射を取り込み夏は日差しをさえぎって自然の力を活かす設計です。",
+      "choices": [
+        {
+          "value": "パッシブデザイン",
+          "display": "パッシブデザイン"
+        },
+        {
+          "value": "ヒートアイランド現象",
+          "display": "ヒートアイランド現象"
+        },
+        {
+          "value": "オール電化",
+          "display": "オール電化"
+        }
+      ],
+      "answer": "パッシブデザイン",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校家庭基礎教科書・環境と共生する住まい",
+        "sourceFile": "home_ec.json"
+      }
+    },
+    {
+      "id": "home_ec-068",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "住生活",
+      "prompt": "賃貸住宅を借りるとき、退去時の原状回復費用や家賃未払いなどに備えて、契約時に貸主へ預けておくお金は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "敷金は退去時の修繕費などの担保として預けるお金で、問題がなければ差し引き後の残額が戻ります。礼金は貸主への謝礼として支払うお金で、原則として返還されません。",
+      "choices": [
+        {
+          "value": "礼金",
+          "display": "礼金"
+        },
+        {
+          "value": "敷金",
+          "display": "敷金"
+        },
+        {
+          "value": "仲介手数料",
+          "display": "仲介手数料"
+        }
+      ],
+      "answer": "敷金",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校家庭基礎教科書・賃貸住宅の契約",
+        "sourceFile": "home_ec.json"
+      }
+    },
+    {
+      "id": "home_ec-069",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "住生活",
+      "prompt": "賃貸住宅を借りるとき、契約時に貸主に対して謝礼の意味で支払い、退去しても原則として戻らないお金は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "礼金は借主から貸主へ謝礼として渡す慣習のお金で返還されません。管理費（共益費）は共用部分の維持・管理のために毎月支払う費用です。",
+      "choices": [
+        {
+          "value": "敷金",
+          "display": "敷金"
+        },
+        {
+          "value": "管理費（共益費）",
+          "display": "管理費（共益費）"
+        },
+        {
+          "value": "礼金",
+          "display": "礼金"
+        }
+      ],
+      "answer": "礼金",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校家庭基礎教科書・賃貸住宅の契約",
+        "sourceFile": "home_ec.json"
+      }
+    },
+    {
+      "id": "home_ec-070",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "住生活",
+      "prompt": "省エネと創エネで年間のエネルギー収支ゼロを目指す住宅は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "ZEHは高断熱・省エネ設備と太陽光発電などの創エネを組み合わせ、エネルギー収支のプラスマイナスゼロを目指す住宅です。",
+      "choices": [
+        {
+          "value": "ZEH",
+          "display": "ZEH"
+        },
+        {
+          "value": "LCCM住宅",
+          "display": "LCCM住宅"
+        },
+        {
+          "value": "スマートハウス",
+          "display": "スマートハウス"
+        }
+      ],
+      "answer": "ZEH",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校家庭基礎教科書・省エネルギー住宅",
+        "sourceFile": "home_ec.json"
+      }
+    },
+    {
+      "id": "home_ec-071",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "住生活",
+      "prompt": "災害時の防災の考え方で、地域の人や近隣同士が協力して助け合うことを表す言葉は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "共助は地域や職場などで互いに助け合うことです。自助は自分や家族の身を自ら守ること、公助は行政や消防・警察などによる支援を指します。",
+      "choices": [
+        {
+          "value": "自助",
+          "display": "自助"
+        },
+        {
+          "value": "共助",
+          "display": "共助"
+        },
+        {
+          "value": "公助",
+          "display": "公助"
+        }
+      ],
+      "answer": "共助",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校家庭基礎教科書・住居の安全と防災",
+        "sourceFile": "home_ec.json"
+      }
+    },
+    {
+      "id": "home_ec-072",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "住生活",
+      "prompt": "集合住宅などで、共用部分の清掃・エレベーターの維持・照明の電気代などのために毎月支払う費用は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "共益費（管理費）は廊下や階段、設備などの共用部分を維持管理するために居住者が毎月負担する費用です。更新料は賃貸契約を延長する際に支払うことがある費用です。",
+      "choices": [
+        {
+          "value": "敷金",
+          "display": "敷金"
+        },
+        {
+          "value": "更新料",
+          "display": "更新料"
+        },
+        {
+          "value": "共益費（管理費）",
+          "display": "共益費（管理費）"
+        }
+      ],
+      "answer": "共益費（管理費）",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校家庭基礎教科書・住まいの経済と契約",
+        "sourceFile": "home_ec.json"
+      }
+    },
+    {
+      "id": "home_ec-073",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "消費生活",
+      "prompt": "訪問販売など、法律で定められた取引で、契約後に一定期間内なら無条件で契約を解除できる制度は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "クーリング・オフは、訪問販売など法律で定められた取引で、法律上の期間内に無条件で申込みの撤回や契約の解除ができる制度です。取引の種類や条件によって対象外の場合があります。",
+      "choices": [
+        {
+          "value": "クーリング・オフ",
+          "display": "クーリング・オフ"
+        },
+        {
+          "value": "返品特約",
+          "display": "返品特約"
+        },
+        {
+          "value": "製造物責任",
+          "display": "製造物責任"
+        }
+      ],
+      "answer": "クーリング・オフ",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校技術・家庭（家庭分野）教科書・消費者庁「特定商取引法」",
+        "sourceFile": "home_ec.json"
+      }
+    },
+    {
+      "id": "home_ec-074",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "消費生活",
+      "prompt": "商品やサービスの購入などで困ったときに相談できる「消費者ホットライン」の全国共通の電話番号（局番なし）は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "消費者ホットラインの「188（いやや！）」に電話すると、近くの消費生活センターなどの相談窓口につながります。110番は警察、119番は消防・救急の番号です。",
+      "choices": [
+        {
+          "value": "110",
+          "display": "110"
+        },
+        {
+          "value": "188",
+          "display": "188"
+        },
+        {
+          "value": "119",
+          "display": "119"
+        }
+      ],
+      "answer": "188",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校技術・家庭（家庭分野）教科書・消費者庁「消費者ホットライン」",
+        "sourceFile": "home_ec.json"
+      }
+    },
+    {
+      "id": "home_ec-075",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "消費生活",
+      "prompt": "商品を購入したときに受け取るレシートや契約書を保管しておく主な理由は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "レシートや保証書・契約書は、いつ・どこで・何をいくらで買ったかを示す大切な証拠になります。不良品の交換や家計の管理にも役立ちます。",
+      "choices": [
+        {
+          "value": "保管しないとお店から新しい商品が届かないため",
+          "display": "保管しないとお店から新しい商品が届かないため"
+        },
+        {
+          "value": "お店の人が次の会計で自動的に割引してくれるため",
+          "display": "お店の人が次の会計で自動的に割引してくれるため"
+        },
+        {
+          "value": "返品や交換・トラブル相談のときに購入の証拠になるため",
+          "display": "返品や交換・トラブル相談のときに購入の証拠になるため"
+        }
+      ],
+      "answer": "返品や交換・トラブル相談のときに購入の証拠になるため",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校技術・家庭（家庭分野）教科書・消費者の責任と記録",
+        "sourceFile": "home_ec.json"
+      }
+    },
+    {
+      "id": "home_ec-076",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "消費生活",
+      "prompt": "商品やサービスを選ぶとき、価格や見た目だけでなく、環境に配慮した製品を優先して選ぶ消費行動は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "グリーン購入は再生材料を使った製品や省エネ製品など、環境への負荷ができるだけ少ないものを選んで買う取り組みです。",
+      "choices": [
+        {
+          "value": "グリーン購入",
+          "display": "グリーン購入"
+        },
+        {
+          "value": "衝動買い",
+          "display": "衝動買い"
+        },
+        {
+          "value": "クレジット購入",
+          "display": "クレジット購入"
+        }
+      ],
+      "answer": "グリーン購入",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校技術・家庭（家庭分野）教科書・持続可能な消費生活",
+        "sourceFile": "home_ec.json"
+      }
+    },
+    {
+      "id": "home_ec-077",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "消費生活",
+      "prompt": "ごみを減らし資源を有効に使う「3R」のうち、「ごみの発生そのものを減らす（マイバッグの持参など）」ことは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "リデュースは不要な包装を断るなどしてごみ自体を減らす取り組みです。リユースは繰り返し使うこと、リサイクルは資源として再加工することを指します。",
+      "choices": [
+        {
+          "value": "リユース（Reuse）",
+          "display": "リユース（Reuse）"
+        },
+        {
+          "value": "リデュース（Reduce）",
+          "display": "リデュース（Reduce）"
+        },
+        {
+          "value": "リサイクル（Recycle）",
+          "display": "リサイクル（Recycle）"
+        }
+      ],
+      "answer": "リデュース（Reduce）",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校技術・家庭（家庭分野）教科書・循環型社会と3R",
+        "sourceFile": "home_ec.json"
+      }
+    },
+    {
+      "id": "home_ec-078",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "消費生活",
+      "prompt": "「3R」のうち、空き瓶を洗って何度も使ったり、フリーマーケットで譲ったりして「繰り返し使う」ことは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "リユースは製品を形を変えずにそのまま再使用することです。リデュースはごみを減らすこと、リサイクルは再び原料に戻して作り変えることを指します。",
+      "choices": [
+        {
+          "value": "リデュース（Reduce）",
+          "display": "リデュース（Reduce）"
+        },
+        {
+          "value": "リサイクル（Recycle）",
+          "display": "リサイクル（Recycle）"
+        },
+        {
+          "value": "リユース（Reuse）",
+          "display": "リユース（Reuse）"
+        }
+      ],
+      "answer": "リユース（Reuse）",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校技術・家庭（家庭分野）教科書・循環型社会と3R",
+        "sourceFile": "home_ec.json"
+      }
+    },
+    {
+      "id": "home_ec-079",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "消費生活",
+      "prompt": "あらかじめ一定の金額をカードやアプリなどにチャージ（前払い）しておき、その範囲内で支払う決済方法は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "プリペイド式は事前に入金した金額の範囲内で使う決済方法です。クレジット式は後払い、デビット式は支払いと同時に口座から引き落とされる仕組みです。",
+      "choices": [
+        {
+          "value": "プリペイド式（前払い）",
+          "display": "プリペイド式（前払い）"
+        },
+        {
+          "value": "クレジット式（後払い）",
+          "display": "クレジット式（後払い）"
+        },
+        {
+          "value": "デビット式（即時払い）",
+          "display": "デビット式（即時払い）"
+        }
+      ],
+      "answer": "プリペイド式（前払い）",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校技術・家庭（家庭分野）教科書・多様な支払い方法",
+        "sourceFile": "home_ec.json"
+      }
+    },
+    {
+      "id": "home_ec-080",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "消費生活",
+      "prompt": "買い物をすると同時に、自分の銀行口座から代金が即時に引き落とされるカード決済の仕組みは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "デビットカードは利用と同時に銀行口座から引き落とされる即時払いのカードです。クレジットカードは後払い、プリペイドカードは前払いの仕組みです。",
+      "choices": [
+        {
+          "value": "クレジットカード",
+          "display": "クレジットカード"
+        },
+        {
+          "value": "デビットカード",
+          "display": "デビットカード"
+        },
+        {
+          "value": "プリペイドカード",
+          "display": "プリペイドカード"
+        }
+      ],
+      "answer": "デビットカード",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校技術・家庭（家庭分野）教科書・多様な支払い方法",
+        "sourceFile": "home_ec.json"
+      }
+    },
+    {
+      "id": "home_ec-081",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "消費生活",
+      "prompt": "自分から注文する「通信販売（インターネット通販など）」に、原則としてクーリング・オフ制度は適用される？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "通信販売にはクーリング・オフが原則適用されません。返品条件の表示を確認し、表示がない場合は受取後8日以内に返品できます。",
+      "choices": [
+        {
+          "value": "どの通販商品にも無条件で適用される",
+          "display": "どの通販商品にも無条件で適用される"
+        },
+        {
+          "value": "1万円以上の商品だけ必ず適用される",
+          "display": "1万円以上の商品だけ必ず適用される"
+        },
+        {
+          "value": "原則として適用されない",
+          "display": "原則として適用されない"
+        }
+      ],
+      "answer": "原則として適用されない",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校技術・家庭（家庭分野）教科書・消費者庁「特定商取引法」",
+        "sourceFile": "home_ec.json"
+      }
+    },
+    {
+      "id": "home_ec-082",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "消費生活",
+      "prompt": "法律上の「契約」が成立する条件は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "契約は買いたい側と売りたい側などの「申込み」と「承諾」が一致すると、口約束であっても原則として成立します。トラブルを防ぐため重要な契約は書面で確認します。",
+      "choices": [
+        {
+          "value": "申込みと承諾の合意があるとき",
+          "display": "申込みと承諾の合意があるとき"
+        },
+        {
+          "value": "契約書に押印したときだけ",
+          "display": "契約書に押印したときだけ"
+        },
+        {
+          "value": "代金を全額支払ったときだけ",
+          "display": "代金を全額支払ったときだけ"
+        }
+      ],
+      "answer": "申込みと承諾の合意があるとき",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校技術・家庭（家庭分野）教科書・契約のしくみ",
+        "sourceFile": "home_ec.json"
+      }
+    },
+    {
+      "id": "home_ec-083",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "消費生活",
+      "prompt": "未成年者が保護者の同意を得ずに行った契約を後から取り消すことができる、民法上の権利は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "未成年者取消権は、未成年者が法定代理人の同意を得ずにした契約を原則として取り消せる権利です。処分を許された小遣いの範囲の契約など、取り消せない場合もあります。",
+      "choices": [
+        {
+          "value": "クーリング・オフ",
+          "display": "クーリング・オフ"
+        },
+        {
+          "value": "未成年者取消権",
+          "display": "未成年者取消権"
+        },
+        {
+          "value": "製造物責任（PL法）",
+          "display": "製造物責任（PL法）"
+        }
+      ],
+      "answer": "未成年者取消権",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校技術・家庭（家庭分野）教科書・民法と消費者保護",
+        "sourceFile": "home_ec.json"
+      }
+    },
+    {
+      "id": "home_ec-084",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "消費生活",
+      "prompt": "製品の欠陥でけがや損害を受けたとき、メーカーに賠償責任を問える法律は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "PL法は製品の欠陥により被害が生じた場合、メーカーの過失を消費者が証明しなくても責任を追及しやすくした法律です。消費者契約法は不当な勧誘による契約の取消しなどを定めています。",
+      "choices": [
+        {
+          "value": "消費者契約法",
+          "display": "消費者契約法"
+        },
+        {
+          "value": "家庭用品品質表示法",
+          "display": "家庭用品品質表示法"
+        },
+        {
+          "value": "製造物責任法（PL法）",
+          "display": "製造物責任法（PL法）"
+        }
+      ],
+      "answer": "製造物責任法（PL法）",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校技術・家庭（家庭分野）教科書・消費者を守る法律",
+        "sourceFile": "home_ec.json"
+      }
+    },
+    {
+      "id": "home_ec-085",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "消費生活",
+      "prompt": "オンラインゲームなどで利用される「課金」や定期購入について、契約前に特に確認しておくべき大切な点は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "ネット通販やアプリの契約では、定期購入の回数条件や解約期限が小さく書かれている場合があります。最終確認画面の金額や条件をスクリーンショットなどで残しておくと安心です。",
+      "choices": [
+        {
+          "value": "利用規約や解約条件・支払総額などを画面でよく確認する",
+          "display": "利用規約や解約条件・支払総額などを画面でよく確認する"
+        },
+        {
+          "value": "画面の文字は読まずに一番大きいボタンだけ押す",
+          "display": "画面の文字は読まずに一番大きいボタンだけ押す"
+        },
+        {
+          "value": "支払い方法は注文したあとに考えればよい",
+          "display": "支払い方法は注文したあとに考えればよい"
+        }
+      ],
+      "answer": "利用規約や解約条件・支払総額などを画面でよく確認する",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校技術・家庭（家庭分野）教科書・デジタル社会と消費生活",
+        "sourceFile": "home_ec.json"
+      }
+    },
+    {
+      "id": "home_ec-086",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "消費生活",
+      "prompt": "電気用品安全法の安全基準を満たした電気製品に表示されるマークは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "PSEマークは電気製品の安全性を示す表示です。エコマークは環境配慮製品、JASマークは日本農林規格に適合した食品などに付けられます。",
+      "choices": [
+        {
+          "value": "エコマーク",
+          "display": "エコマーク"
+        },
+        {
+          "value": "PSEマーク",
+          "display": "PSEマーク"
+        },
+        {
+          "value": "JASマーク",
+          "display": "JASマーク"
+        }
+      ],
+      "answer": "PSEマーク",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校技術・家庭（家庭分野）教科書・製品の安全表示",
+        "sourceFile": "home_ec.json"
+      }
+    },
+    {
+      "id": "home_ec-087",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "消費生活",
+      "prompt": "クーリング・オフ通知をあとから証明できるようにするには？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "期限と通知方法を確認し、記録が残る方法で通知して控えを保管します。",
+      "choices": [
+        {
+          "value": "期限内に記録が残る方法で送り控えを残す",
+          "display": "期限内に記録が残る方法で送り控えを残す"
+        },
+        {
+          "value": "期限後に電話だけで連絡する",
+          "display": "期限後に電話だけで連絡する"
+        },
+        {
+          "value": "商品を返送するだけで連絡はしない",
+          "display": "商品を返送するだけで連絡はしない"
+        }
+      ],
+      "answer": "期限内に記録が残る方法で送り控えを残す",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校技術・家庭（家庭分野）教科書・消費者庁「クーリング・オフ」",
+        "sourceFile": "home_ec.json"
+      }
+    },
+    {
+      "id": "home_ec-088",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "消費生活",
+      "prompt": "自分の選択が地球環境や社会、地域の人々に与える影響を考えながら商品やサービスを選ぶ消費行動は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "エシカル消費は環境保全やフェアトレード、被災地応援など、人や社会・環境に配慮した消費行動です。日々の買い物を通じて持続可能な社会づくりに参加できます。",
+      "choices": [
+        {
+          "value": "エシカル消費（倫理的消費）",
+          "display": "エシカル消費（倫理的消費）"
+        },
+        {
+          "value": "衝動買い",
+          "display": "衝動買い"
+        },
+        {
+          "value": "リボ払い",
+          "display": "リボ払い"
+        }
+      ],
+      "answer": "エシカル消費（倫理的消費）",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校技術・家庭（家庭分野）教科書・消費者庁「エシカル消費」",
+        "sourceFile": "home_ec.json"
+      }
+    },
+    {
+      "id": "home_ec-089",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "消費生活",
+      "prompt": "2022年4月以降の日本の民法において、成人となり「未成年者取消権」が使えなくなる年齢は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "成年年齢の引き下げにより、18歳になると親の同意なしに一人で契約できる反面、未成年者取消権が使えなくなります。契約内容を自分で慎重に判断する力がいっそう求められます。",
+      "choices": [
+        {
+          "value": "20歳",
+          "display": "20歳"
+        },
+        {
+          "value": "18歳",
+          "display": "18歳"
+        },
+        {
+          "value": "22歳",
+          "display": "22歳"
+        }
+      ],
+      "answer": "18歳",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校家庭基礎教科書・法務省「民法（成年年齢関係）改正」",
+        "sourceFile": "home_ec.json"
+      }
+    },
+    {
+      "id": "home_ec-090",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "消費生活",
+      "prompt": "毎月の支払額を一定にしやすい一方、手数料がかさみやすい支払い方法は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "リボ払いは利用金額が増えても毎月の支払額が一定になりやすいため、残高と手数料が膨らんでいることに気づきにくい点に注意が必要です。",
+      "choices": [
+        {
+          "value": "一括払い（1回払い）",
+          "display": "一括払い（1回払い）"
+        },
+        {
+          "value": "デビットカード払い",
+          "display": "デビットカード払い"
+        },
+        {
+          "value": "リボルビング払い（リボ払い）",
+          "display": "リボルビング払い（リボ払い）"
+        }
+      ],
+      "answer": "リボルビング払い（リボ払い）",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校家庭基礎教科書・信用取引と家計管理",
+        "sourceFile": "home_ec.json"
+      }
+    },
+    {
+      "id": "home_ec-091",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "消費生活",
+      "prompt": "消費者の権利を守るため、事業者の不当な勧誘や消費者に一方的に不利な契約条項を取り消し・無効にできる法律は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "消費者契約法は事業者と消費者の情報力・交渉力の差を補うため、不当な勧誘による契約の取消しや不当条項の無効を定めています。PL法は製品の欠陥による損害賠償に関する法律です。",
+      "choices": [
+        {
+          "value": "消費者契約法",
+          "display": "消費者契約法"
+        },
+        {
+          "value": "製造物責任法（PL法）",
+          "display": "製造物責任法（PL法）"
+        },
+        {
+          "value": "食品表示法",
+          "display": "食品表示法"
+        }
+      ],
+      "answer": "消費者契約法",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校家庭基礎教科書・消費者庁「消費者契約法」",
+        "sourceFile": "home_ec.json"
+      }
+    },
+    {
+      "id": "home_ec-092",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "消費生活",
+      "prompt": "友人や先輩などから「紹介すればもうかる」などと勧誘され、人を紹介する組織に加入して商品やサービスを契約する商法は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "マルチ商法は販売組織に加入させ次の加入者を紹介させる仕組みで、人間関係の悪化や借金などのトラブルにつながりやすい商法です。",
+      "choices": [
+        {
+          "value": "定期購入",
+          "display": "定期購入"
+        },
+        {
+          "value": "マルチ商法（連鎖販売取引）",
+          "display": "マルチ商法（連鎖販売取引）"
+        },
+        {
+          "value": "通信販売",
+          "display": "通信販売"
+        }
+      ],
+      "answer": "マルチ商法（連鎖販売取引）",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校家庭基礎教科書・悪質商法への対策",
+        "sourceFile": "home_ec.json"
+      }
+    },
+    {
+      "id": "home_ec-093",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "消費生活",
+      "prompt": "「必ずもうかる」「今だけ特別」など根拠のないうまい話で勧誘されたとき、消費者がとるべき最も適切な行動は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "うまい話には警戒し、その場ですぐ決めずに持ち帰って周囲や「188（消費者ホットライン）」に相談することがトラブル防止につながります。",
+      "choices": [
+        {
+          "value": "損をしないよう急いでその場でサインする",
+          "display": "損をしないよう急いでその場でサインする"
+        },
+        {
+          "value": "友人を誘って一緒に契約する",
+          "display": "友人を誘って一緒に契約する"
+        },
+        {
+          "value": "その場で契約せず、家族や消費生活センターなどに相談する",
+          "display": "その場で契約せず、家族や消費生活センターなどに相談する"
+        }
+      ],
+      "answer": "その場で契約せず、家族や消費生活センターなどに相談する",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校家庭基礎教科書・消費者トラブルへの対応",
+        "sourceFile": "home_ec.json"
+      }
+    },
+    {
+      "id": "home_ec-094",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "消費生活",
+      "prompt": "家計の収入と支出のバランスを見直し、将来のライフイベント（進学・就職・老後など）に備えてお金を計画的に管理する考え方は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "ライフプラン（生涯生活設計）を立てることで、教育資金や住宅資金など大きな支出の時期を見通し、貯蓄や保険・資産形成を計画的に考えやすくなります。",
+      "choices": [
+        {
+          "value": "ライフプランと資金計画",
+          "display": "ライフプランと資金計画"
+        },
+        {
+          "value": "衝動買いの習慣",
+          "display": "衝動買いの習慣"
+        },
+        {
+          "value": "多重債務",
+          "display": "多重債務"
+        }
+      ],
+      "answer": "ライフプランと資金計画",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校家庭基礎教科書・生活設計と家計管理",
+        "sourceFile": "home_ec.json"
+      }
+    },
+    {
+      "id": "home_ec-095",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "消費生活",
+      "prompt": "認証ラベルなどを確かめ、人や社会、環境に配慮した商品を選ぶ消費行動は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "エシカル消費は、人や社会、環境に配慮した商品やサービスを選ぶ消費行動です。",
+      "choices": [
+        {
+          "value": "エシカル消費",
+          "display": "エシカル消費"
+        },
+        {
+          "value": "衝動買い",
+          "display": "衝動買い"
+        },
+        {
+          "value": "大量消費",
+          "display": "大量消費"
+        }
+      ],
+      "answer": "エシカル消費",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校家庭基礎教科書・国際社会と消費生活",
+        "sourceFile": "home_ec.json"
+      }
+    },
+    {
+      "id": "home_ec-096",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "消費生活",
+      "prompt": "返済能力を超えて複数の金融機関や貸金業者から借入れを重ね、返済が困難になった状態は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "多重債務は借金の返済のために別の借金を繰り返すことで抜け出しにくくなる状態です。カードやローンの利用前に返済計画を確認し、困ったら早めに相談窓口を利用します。",
+      "choices": [
+        {
+          "value": "一括返済",
+          "display": "一括返済"
+        },
+        {
+          "value": "貯蓄",
+          "display": "貯蓄"
+        },
+        {
+          "value": "多重債務",
+          "display": "多重債務"
+        }
+      ],
+      "answer": "多重債務",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校家庭基礎教科書・金融トラブルと家計",
+        "sourceFile": "home_ec.json"
+      }
+    }
+  ]
+}

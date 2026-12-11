@@ -1,0 +1,4672 @@
+{
+  "schemaVersion": 1,
+  "pack": {
+    "id": "study.content.nyushi_keizai",
+    "version": 1,
+    "title": "高校入試 経済と財政",
+    "mode": "single",
+    "gradeBand": [
+      "中3"
+    ],
+    "settings": {
+      "choiceCount": 3,
+      "shuffleEachPresentation": true
+    },
+    "source": {
+      "path": "content/nyushi_keizai.json",
+      "adoptionStatus": "DONE"
+    }
+  },
+  "items": [
+    {
+      "id": "nyushi_keizai-001",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "消費生活",
+      "prompt": "家計簿で収入から支出を引いた残りは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "家計の収入から支出を差し引いて残った分は、将来の支出に備えて残せるため、貯蓄になります。",
+      "choices": [
+        {
+          "value": "貯蓄",
+          "display": "貯蓄"
+        },
+        {
+          "value": "税金",
+          "display": "税金"
+        },
+        {
+          "value": "物価",
+          "display": "物価"
+        }
+      ],
+      "answer": "貯蓄",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・消費生活",
+        "sourceFile": "nyushi_keizai.json"
+      }
+    },
+    {
+      "id": "nyushi_keizai-002",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "消費生活",
+      "prompt": "軽減税率が適用される飲食料品は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "酒類と外食を除く飲食料品には軽減税率が適用される。",
+      "choices": [
+        {
+          "value": "酒類を除く食品（外食を除く）",
+          "display": "酒類を除く食品（外食を除く）"
+        },
+        {
+          "value": "酒類",
+          "display": "酒類"
+        },
+        {
+          "value": "店内での外食",
+          "display": "店内での外食"
+        }
+      ],
+      "answer": "酒類を除く食品（外食を除く）",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・消費生活",
+        "sourceFile": "nyushi_keizai.json"
+      }
+    },
+    {
+      "id": "nyushi_keizai-003",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "消費生活",
+      "prompt": "電気・水道代などの家計支出の分類は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "電気・ガス・水道の料金は光熱・水道費に分類される。",
+      "choices": [
+        {
+          "value": "光熱・水道費",
+          "display": "光熱・水道費"
+        },
+        {
+          "value": "租税公課",
+          "display": "租税公課"
+        },
+        {
+          "value": "教育費",
+          "display": "教育費"
+        }
+      ],
+      "answer": "光熱・水道費",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・消費生活",
+        "sourceFile": "nyushi_keizai.json"
+      }
+    },
+    {
+      "id": "nyushi_keizai-004",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "消費生活",
+      "prompt": "クレジットのショッピング枠を使うのは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "クレジットカードは買い物の代金を後で支払う仕組みです。分割払いやリボ払いでは手数料がかかる場合があります。",
+      "choices": [
+        {
+          "value": "後払いの買物",
+          "display": "後払いの買物"
+        },
+        {
+          "value": "現金のみ",
+          "display": "現金のみ"
+        },
+        {
+          "value": "税金納付",
+          "display": "税金納付"
+        }
+      ],
+      "answer": "後払いの買物",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・消費生活",
+        "sourceFile": "nyushi_keizai.json"
+      }
+    },
+    {
+      "id": "nyushi_keizai-005",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "消費生活",
+      "prompt": "契約後、クーリングオフができる例は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "訪問販売では、契約書面を受け取ってから一定期間内なら、理由を問わず契約を解除できる場合があります。",
+      "choices": [
+        {
+          "value": "毎日の食料",
+          "display": "毎日の食料"
+        },
+        {
+          "value": "訪問販売",
+          "display": "訪問販売"
+        },
+        {
+          "value": "電車賃",
+          "display": "電車賃"
+        }
+      ],
+      "answer": "訪問販売",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・消費生活",
+        "sourceFile": "nyushi_keizai.json"
+      }
+    },
+    {
+      "id": "nyushi_keizai-006",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "消費生活",
+      "prompt": "表示義務のある加工食品で分かる情報は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "加工食品の原材料表示を見ると、何を使って作られた食品かが分かります。アレルギーの原因物質の確認にも役立ちます。",
+      "choices": [
+        {
+          "value": "製作者の年齢",
+          "display": "製作者の年齢"
+        },
+        {
+          "value": "社長の趣味",
+          "display": "社長の趣味"
+        },
+        {
+          "value": "原材料名",
+          "display": "原材料名"
+        }
+      ],
+      "answer": "原材料名",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・消費生活",
+        "sourceFile": "nyushi_keizai.json"
+      }
+    },
+    {
+      "id": "nyushi_keizai-007",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "消費生活",
+      "prompt": "エンゲル係数が高い家計の特徴は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "エンゲル係数は、消費支出に占める食料費の割合を示す。",
+      "choices": [
+        {
+          "value": "食費の割合が大きい",
+          "display": "食費の割合が大きい"
+        },
+        {
+          "value": "住居費がゼロ",
+          "display": "住居費がゼロ"
+        },
+        {
+          "value": "貯蓄のみ多い",
+          "display": "貯蓄のみ多い"
+        }
+      ],
+      "answer": "食費の割合が大きい",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・消費生活",
+        "sourceFile": "nyushi_keizai.json"
+      }
+    },
+    {
+      "id": "nyushi_keizai-008",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "消費生活",
+      "prompt": "定期預金の利子は基本的に？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "定期預金では、預けた元本に応じて利子がつきます。利率と預ける期間によって受け取る利子が決まります。",
+      "choices": [
+        {
+          "value": "物価と連動必須",
+          "display": "物価と連動必須"
+        },
+        {
+          "value": "元本に一定割合",
+          "display": "元本に一定割合"
+        },
+        {
+          "value": "国債利子と同じ",
+          "display": "国債利子と同じ"
+        }
+      ],
+      "answer": "元本に一定割合",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・消費生活",
+        "sourceFile": "nyushi_keizai.json"
+      }
+    },
+    {
+      "id": "nyushi_keizai-009",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "消費生活",
+      "prompt": "ポイント還元は企業のどんな目的？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "ポイントを付けると、客が同じ店を繰り返し利用しやすくなります。企業は顧客をつなぎとめるために還元を行います。",
+      "choices": [
+        {
+          "value": "税収増加",
+          "display": "税収増加"
+        },
+        {
+          "value": "法律制定",
+          "display": "法律制定"
+        },
+        {
+          "value": "顧客の囲い込み",
+          "display": "顧客の囲い込み"
+        }
+      ],
+      "answer": "顧客の囲い込み",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・消費生活",
+        "sourceFile": "nyushi_keizai.json"
+      }
+    },
+    {
+      "id": "nyushi_keizai-010",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "消費生活",
+      "prompt": "ネット通販の後払い決済では、代金を払うのはいつ？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "後払い決済では、商品を受け取った後などに代金を支払う。",
+      "choices": [
+        {
+          "value": "注文する前",
+          "display": "注文する前"
+        },
+        {
+          "value": "商品を受け取った後など",
+          "display": "商品を受け取った後など"
+        },
+        {
+          "value": "注文と同時",
+          "display": "注文と同時"
+        }
+      ],
+      "answer": "商品を受け取った後など",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・消費生活",
+        "sourceFile": "nyushi_keizai.json"
+      }
+    },
+    {
+      "id": "nyushi_keizai-011",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "消費生活",
+      "prompt": "金融庁が注意を促すのは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "高い利息を求める貸し付けや詐欺は、消費者に大きな損害を与えるおそれがあります。金融庁は注意情報を知らせています。",
+      "choices": [
+        {
+          "value": "学校給食",
+          "display": "学校給食"
+        },
+        {
+          "value": "高利貸しや詐欺",
+          "display": "高利貸しや詐欺"
+        },
+        {
+          "value": "駅の改札",
+          "display": "駅の改札"
+        }
+      ],
+      "answer": "高利貸しや詐欺",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・消費生活",
+        "sourceFile": "nyushi_keizai.json"
+      }
+    },
+    {
+      "id": "nyushi_keizai-012",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "消費生活",
+      "prompt": "家計の固定費に含まれやすいのは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "家賃や通信費は毎月ほぼ決まった額を支払うため、家計の固定費に含まれます。",
+      "choices": [
+        {
+          "value": "外食のみ",
+          "display": "外食のみ"
+        },
+        {
+          "value": "宝くじ",
+          "display": "宝くじ"
+        },
+        {
+          "value": "家賃や通信費",
+          "display": "家賃や通信費"
+        }
+      ],
+      "answer": "家賃や通信費",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・消費生活",
+        "sourceFile": "nyushi_keizai.json"
+      }
+    },
+    {
+      "id": "nyushi_keizai-013",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "消費生活",
+      "prompt": "廃棄物を減らす消費行動は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "詰め替え用を買えば容器を繰り返し使えるので、ごみを減らせます。資源を大切にする消費行動の一つです。",
+      "choices": [
+        {
+          "value": "詰め替え購入",
+          "display": "詰め替え購入"
+        },
+        {
+          "value": "一度使い切り推奨",
+          "display": "一度使い切り推奨"
+        },
+        {
+          "value": "過剰包装推奨",
+          "display": "過剰包装推奨"
+        }
+      ],
+      "answer": "詰め替え購入",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・消費生活",
+        "sourceFile": "nyushi_keizai.json"
+      }
+    },
+    {
+      "id": "nyushi_keizai-014",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "消費生活",
+      "prompt": "サブスクリプションの支払いは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "サブスクリプションは、サービスを使う間、月ごとなど決まった間隔で料金を払う契約です。",
+      "choices": [
+        {
+          "value": "相続税",
+          "display": "相続税"
+        },
+        {
+          "value": "定期的な利用料",
+          "display": "定期的な利用料"
+        },
+        {
+          "value": "固定資産税",
+          "display": "固定資産税"
+        }
+      ],
+      "answer": "定期的な利用料",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・消費生活",
+        "sourceFile": "nyushi_keizai.json"
+      }
+    },
+    {
+      "id": "nyushi_keizai-015",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "消費生活",
+      "prompt": "消費者庁の役割は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "消費者庁は、商品表示や契約などの消費者問題を扱い、被害の防止や相談対応を進めています。",
+      "choices": [
+        {
+          "value": "日銀の金融政策",
+          "display": "日銀の金融政策"
+        },
+        {
+          "value": "外交交渉",
+          "display": "外交交渉"
+        },
+        {
+          "value": "消費者トラブル対応",
+          "display": "消費者トラブル対応"
+        }
+      ],
+      "answer": "消費者トラブル対応",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・消費生活",
+        "sourceFile": "nyushi_keizai.json"
+      }
+    },
+    {
+      "id": "nyushi_keizai-016",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "消費生活",
+      "prompt": "キャッシュレス決済が広がる効果は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "現金を持ち歩いたり数えたりせずに支払えるので、キャッシュレス決済は会計を便利にします。",
+      "choices": [
+        {
+          "value": "利便性の向上",
+          "display": "利便性の向上"
+        },
+        {
+          "value": "物価の公式決定",
+          "display": "物価の公式決定"
+        },
+        {
+          "value": "関税廃止",
+          "display": "関税廃止"
+        }
+      ],
+      "answer": "利便性の向上",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・消費生活",
+        "sourceFile": "nyushi_keizai.json"
+      }
+    },
+    {
+      "id": "nyushi_keizai-017",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "消費生活",
+      "prompt": "貯蓄の目的で正しいのは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "貯蓄をしておくと、進学や病気など将来の支出や急な出費に備えられます。",
+      "choices": [
+        {
+          "value": "物価固定",
+          "display": "物価固定"
+        },
+        {
+          "value": "将来の支出に備える",
+          "display": "将来の支出に備える"
+        },
+        {
+          "value": "税金不要",
+          "display": "税金不要"
+        }
+      ],
+      "answer": "将来の支出に備える",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・消費生活",
+        "sourceFile": "nyushi_keizai.json"
+      }
+    },
+    {
+      "id": "nyushi_keizai-018",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "消費生活",
+      "prompt": "消費者契約法で取り消せる場合があるのは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "消費者契約法では、うそや強引な勧誘など所定の条件に当たる契約を取り消せる場合があります。",
+      "choices": [
+        {
+          "value": "不当な勧誘による契約",
+          "display": "不当な勧誘による契約"
+        },
+        {
+          "value": "適正な価格での買物",
+          "display": "適正な価格での買物"
+        },
+        {
+          "value": "自分で選んだ商品の購入",
+          "display": "自分で選んだ商品の購入"
+        }
+      ],
+      "answer": "不当な勧誘による契約",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・消費生活",
+        "sourceFile": "nyushi_keizai.json"
+      }
+    },
+    {
+      "id": "nyushi_keizai-019",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "消費生活",
+      "prompt": "エネルギー節約行動の効果は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "電気や燃料の使用を減らすと、家計の光熱費を抑えられ、発電などで出る二酸化炭素も減らせます。",
+      "choices": [
+        {
+          "value": "光熱費とCO2削減",
+          "display": "光熱費とCO2削減"
+        },
+        {
+          "value": "所得増加保証",
+          "display": "所得増加保証"
+        },
+        {
+          "value": "為替固定",
+          "display": "為替固定"
+        }
+      ],
+      "answer": "光熱費とCO2削減",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・消費生活",
+        "sourceFile": "nyushi_keizai.json"
+      }
+    },
+    {
+      "id": "nyushi_keizai-020",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "市場と価格",
+      "prompt": "価格が上がると売り手は通常？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "価格が上がると、商品を売ったときの利益が増える可能性があります。そのため生産者は供給量を増やそうとします。",
+      "choices": [
+        {
+          "value": "供給をゼロにする",
+          "display": "供給をゼロにする"
+        },
+        {
+          "value": "供給量を増やしたい",
+          "display": "供給量を増やしたい"
+        },
+        {
+          "value": "需要のみ増える",
+          "display": "需要のみ増える"
+        }
+      ],
+      "answer": "供給量を増やしたい",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・市場と価格",
+        "sourceFile": "nyushi_keizai.json"
+      }
+    },
+    {
+      "id": "nyushi_keizai-021",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "市場と価格",
+      "prompt": "供給量が変わらず需要が増えると、価格は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "供給量が同じなら、需要の増加は価格を上げる方向に働く。",
+      "choices": [
+        {
+          "value": "上がりやすい",
+          "display": "上がりやすい"
+        },
+        {
+          "value": "下がりやすい",
+          "display": "下がりやすい"
+        },
+        {
+          "value": "必ず変わらない",
+          "display": "必ず変わらない"
+        }
+      ],
+      "answer": "上がりやすい",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・市場と価格",
+        "sourceFile": "nyushi_keizai.json"
+      }
+    },
+    {
+      "id": "nyushi_keizai-022",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "市場と価格",
+      "prompt": "需要が変わらず供給が減ると、価格は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "需要が同じまま供給が減ると商品が不足し、買い手が競うため、市場価格は上がりやすくなります。",
+      "choices": [
+        {
+          "value": "上がりやすい",
+          "display": "上がりやすい"
+        },
+        {
+          "value": "下がりやすい",
+          "display": "下がりやすい"
+        },
+        {
+          "value": "必ず変わらない",
+          "display": "必ず変わらない"
+        }
+      ],
+      "answer": "上がりやすい",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・市場と価格",
+        "sourceFile": "nyushi_keizai.json"
+      }
+    },
+    {
+      "id": "nyushi_keizai-023",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "市場と価格",
+      "prompt": "競争が働く市場で企業は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "企業は商品を選んでもらうため、価格を下げたり品質を高めたりして競います。競争が選択肢を広げます。",
+      "choices": [
+        {
+          "value": "料金を統制必須",
+          "display": "料金を統制必須"
+        },
+        {
+          "value": "品質や価格で争う",
+          "display": "品質や価格で争う"
+        },
+        {
+          "value": "取引禁止",
+          "display": "取引禁止"
+        }
+      ],
+      "answer": "品質や価格で争う",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・市場と価格",
+        "sourceFile": "nyushi_keizai.json"
+      }
+    },
+    {
+      "id": "nyushi_keizai-024",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "市場と価格",
+      "prompt": "独占に近い状態の問題は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "独占に近づくと、企業同士の競争が弱まり、価格を下げたり品質を高めたりする力が働きにくくなります。",
+      "choices": [
+        {
+          "value": "必ず安くなる",
+          "display": "必ず安くなる"
+        },
+        {
+          "value": "品質向上のみ",
+          "display": "品質向上のみ"
+        },
+        {
+          "value": "価格が高くなりやすい",
+          "display": "価格が高くなりやすい"
+        }
+      ],
+      "answer": "価格が高くなりやすい",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・市場と価格",
+        "sourceFile": "nyushi_keizai.json"
+      }
+    },
+    {
+      "id": "nyushi_keizai-025",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "市場と価格",
+      "prompt": "値上げで消費者の買い控えが増えるのは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "価格が上がると、買うのを控える人が増え、商品を買いたい量が減ります。これを需要の減少といいます。",
+      "choices": [
+        {
+          "value": "需要の減少",
+          "display": "需要の減少"
+        },
+        {
+          "value": "供給の増加",
+          "display": "供給の増加"
+        },
+        {
+          "value": "関税の廃止",
+          "display": "関税の廃止"
+        }
+      ],
+      "answer": "需要の減少",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・市場と価格",
+        "sourceFile": "nyushi_keizai.json"
+      }
+    },
+    {
+      "id": "nyushi_keizai-026",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "市場と価格",
+      "prompt": "補助金を出すと供給は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "補助金を受けると生産者の費用負担が軽くなります。その分、生産や販売を増やしやすくなります。",
+      "choices": [
+        {
+          "value": "必ず減る",
+          "display": "必ず減る"
+        },
+        {
+          "value": "増えやすい",
+          "display": "増えやすい"
+        },
+        {
+          "value": "無変化固定",
+          "display": "無変化固定"
+        }
+      ],
+      "answer": "増えやすい",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・市場と価格",
+        "sourceFile": "nyushi_keizai.json"
+      }
+    },
+    {
+      "id": "nyushi_keizai-027",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "市場と価格",
+      "prompt": "政府が商品の販売価格の上限を定める政策は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "最高価格制は販売価格の上限を決める価格規制で、商品を高すぎる価格で売れないようにします。",
+      "choices": [
+        {
+          "value": "最高価格制",
+          "display": "最高価格制"
+        },
+        {
+          "value": "最低価格制",
+          "display": "最低価格制"
+        },
+        {
+          "value": "自由価格制",
+          "display": "自由価格制"
+        }
+      ],
+      "answer": "最高価格制",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・市場と価格",
+        "sourceFile": "nyushi_keizai.json"
+      }
+    },
+    {
+      "id": "nyushi_keizai-028",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "市場と価格",
+      "prompt": "他の商品で代用しやすい品は、値上げすると需要が？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "代わりの商品があると、値上げした品から買い手が移りやすく、その品の需要は減りやすくなります。",
+      "choices": [
+        {
+          "value": "減りやすい",
+          "display": "減りやすい"
+        },
+        {
+          "value": "増えやすい",
+          "display": "増えやすい"
+        },
+        {
+          "value": "変わらない",
+          "display": "変わらない"
+        }
+      ],
+      "answer": "減りやすい",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・市場と価格",
+        "sourceFile": "nyushi_keizai.json"
+      }
+    },
+    {
+      "id": "nyushi_keizai-029",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "市場と価格",
+      "prompt": "バターが値上がりすると、マーガリンの需要は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "バターが値上がりすると、代用品のマーガリンを選ぶ人が増えるため、マーガリンの需要が高まりやすくなります。",
+      "choices": [
+        {
+          "value": "増えやすい",
+          "display": "増えやすい"
+        },
+        {
+          "value": "減りやすい",
+          "display": "減りやすい"
+        },
+        {
+          "value": "変わらない",
+          "display": "変わらない"
+        }
+      ],
+      "answer": "増えやすい",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・市場と価格",
+        "sourceFile": "nyushi_keizai.json"
+      }
+    },
+    {
+      "id": "nyushi_keizai-030",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "市場と価格",
+      "prompt": "不況で所得が減ると需要は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "不況で所得が減ると、家計は買い物を控えます。その結果、商品やサービスへの需要が減りやすくなります。",
+      "choices": [
+        {
+          "value": "必ず倍増",
+          "display": "必ず倍増"
+        },
+        {
+          "value": "供給のみ増",
+          "display": "供給のみ増"
+        },
+        {
+          "value": "減りやすい",
+          "display": "減りやすい"
+        }
+      ],
+      "answer": "減りやすい",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・市場と価格",
+        "sourceFile": "nyushi_keizai.json"
+      }
+    },
+    {
+      "id": "nyushi_keizai-031",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "市場と価格",
+      "prompt": "フリーマーケットで価格は主に？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "売り手が出す品物の量と買い手が欲しい量の関係で、取引が成立する価格が決まります。",
+      "choices": [
+        {
+          "value": "需要と供給で決まる",
+          "display": "需要と供給で決まる"
+        },
+        {
+          "value": "全て政府決定",
+          "display": "全て政府決定"
+        },
+        {
+          "value": "宗教で決定",
+          "display": "宗教で決定"
+        }
+      ],
+      "answer": "需要と供給で決まる",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・市場と価格",
+        "sourceFile": "nyushi_keizai.json"
+      }
+    },
+    {
+      "id": "nyushi_keizai-032",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "市場と価格",
+      "prompt": "市場の失敗の例は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "公害では、企業の生産活動による被害や費用が周囲の人にも及び、市場価格に反映されないことがあります。",
+      "choices": [
+        {
+          "value": "完全競争のみ",
+          "display": "完全競争のみ"
+        },
+        {
+          "value": "公害の外部負担",
+          "display": "公害の外部負担"
+        },
+        {
+          "value": "情報共有",
+          "display": "情報共有"
+        }
+      ],
+      "answer": "公害の外部負担",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・市場と価格",
+        "sourceFile": "nyushi_keizai.json"
+      }
+    },
+    {
+      "id": "nyushi_keizai-033",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "市場と価格",
+      "prompt": "漁獲制限が必要になる理由は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "魚をとりすぎると、魚が成長して再び増える前に数が減ってしまいます。漁獲制限は水産資源を守るために行います。",
+      "choices": [
+        {
+          "value": "価格固定",
+          "display": "価格固定"
+        },
+        {
+          "value": "輸入禁止",
+          "display": "輸入禁止"
+        },
+        {
+          "value": "資源の枯渇防止",
+          "display": "資源の枯渇防止"
+        }
+      ],
+      "answer": "資源の枯渇防止",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・市場と価格",
+        "sourceFile": "nyushi_keizai.json"
+      }
+    },
+    {
+      "id": "nyushi_keizai-034",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "市場と価格",
+      "prompt": "需要曲線は通常？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "価格が上がると買い手は購入を控えるため、通常は需要量が減ります。この関係を需要曲線で表します。",
+      "choices": [
+        {
+          "value": "価格が高いほど需要は減る",
+          "display": "価格が高いほど需要は減る"
+        },
+        {
+          "value": "価格が高いほど増える",
+          "display": "価格が高いほど増える"
+        },
+        {
+          "value": "水平のみ",
+          "display": "水平のみ"
+        }
+      ],
+      "answer": "価格が高いほど需要は減る",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・市場と価格",
+        "sourceFile": "nyushi_keizai.json"
+      }
+    },
+    {
+      "id": "nyushi_keizai-035",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "市場と価格",
+      "prompt": "原材料費が上がると、商品の供給量は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "原材料費が上がると生産にかかる費用が増え、利益を確保しにくくなるため、企業は供給を減らしやすくなります。",
+      "choices": [
+        {
+          "value": "減りやすい",
+          "display": "減りやすい"
+        },
+        {
+          "value": "増えやすい",
+          "display": "増えやすい"
+        },
+        {
+          "value": "変わらない",
+          "display": "変わらない"
+        }
+      ],
+      "answer": "減りやすい",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・市場と価格",
+        "sourceFile": "nyushi_keizai.json"
+      }
+    },
+    {
+      "id": "nyushi_keizai-036",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "市場と価格",
+      "prompt": "輸入品が増えると国内品の競争は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "輸入品が増えると、国内企業は海外の商品とも競うことになります。そのため価格や品質をめぐる競争が強まります。",
+      "choices": [
+        {
+          "value": "なくなる",
+          "display": "なくなる"
+        },
+        {
+          "value": "価格固定",
+          "display": "価格固定"
+        },
+        {
+          "value": "激化しやすい",
+          "display": "激化しやすい"
+        }
+      ],
+      "answer": "激化しやすい",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・市場と価格",
+        "sourceFile": "nyushi_keizai.json"
+      }
+    },
+    {
+      "id": "nyushi_keizai-037",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "市場と価格",
+      "prompt": "店がセールをする主な目的は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "セールで価格を下げると、売れ残った商品を売りやすくなり、在庫を減らして次の商品を置けます。",
+      "choices": [
+        {
+          "value": "在庫を減らし回転させる",
+          "display": "在庫を減らし回転させる"
+        },
+        {
+          "value": "物価指数の公式操作",
+          "display": "物価指数の公式操作"
+        },
+        {
+          "value": "租税回避",
+          "display": "租税回避"
+        }
+      ],
+      "answer": "在庫を減らし回転させる",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・市場と価格",
+        "sourceFile": "nyushi_keizai.json"
+      }
+    },
+    {
+      "id": "nyushi_keizai-038",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "市場と価格",
+      "prompt": "市場価格が情報を伝える働きは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "市場価格が上がるか下がるかを見ると、商品が不足しているか余っているかという需給の様子を知ることができます。",
+      "choices": [
+        {
+          "value": "天気のみ",
+          "display": "天気のみ"
+        },
+        {
+          "value": "需給の状態を示す",
+          "display": "需給の状態を示す"
+        },
+        {
+          "value": "選挙結果のみ",
+          "display": "選挙結果のみ"
+        }
+      ],
+      "answer": "需給の状態を示す",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・市場と価格",
+        "sourceFile": "nyushi_keizai.json"
+      }
+    },
+    {
+      "id": "nyushi_keizai-039",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "企業",
+      "prompt": "会社が期限付きで資金を借りる証券は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "社債を買った人は会社に資金を貸し、会社は決められた期間の後に返済します。株式と異なり借金を証明する証券です。",
+      "choices": [
+        {
+          "value": "国債",
+          "display": "国債"
+        },
+        {
+          "value": "優先株",
+          "display": "優先株"
+        },
+        {
+          "value": "社債",
+          "display": "社債"
+        }
+      ],
+      "answer": "社債",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・企業",
+        "sourceFile": "nyushi_keizai.json"
+      }
+    },
+    {
+      "id": "nyushi_keizai-040",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "企業",
+      "prompt": "会社の業務や会計を調べる役員は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "監査役は、取締役が適切に業務を行っているか、会社の会計に誤りがないかを調べます。",
+      "choices": [
+        {
+          "value": "監査役",
+          "display": "監査役"
+        },
+        {
+          "value": "代表取締役",
+          "display": "代表取締役"
+        },
+        {
+          "value": "株主総会",
+          "display": "株主総会"
+        }
+      ],
+      "answer": "監査役",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・企業",
+        "sourceFile": "nyushi_keizai.json"
+      }
+    },
+    {
+      "id": "nyushi_keizai-041",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "企業",
+      "prompt": "株式会社の株主が負う責任は原則どこまで？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "株式会社では株主は出資者で、会社の借金を個人で返す責任は原則として出資額までに限られます。",
+      "choices": [
+        {
+          "value": "出資額まで",
+          "display": "出資額まで"
+        },
+        {
+          "value": "会社の全債務",
+          "display": "会社の全債務"
+        },
+        {
+          "value": "取締役の全財産",
+          "display": "取締役の全財産"
+        }
+      ],
+      "answer": "出資額まで",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・企業",
+        "sourceFile": "nyushi_keizai.json"
+      }
+    },
+    {
+      "id": "nyushi_keizai-042",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "企業",
+      "prompt": "配当せず社内に残す利益は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "会社が得た利益の一部を配当せずに社内に残すと、設備の購入や事業拡大の資金に使えます。",
+      "choices": [
+        {
+          "value": "配当",
+          "display": "配当"
+        },
+        {
+          "value": "役員賞与",
+          "display": "役員賞与"
+        },
+        {
+          "value": "内部留保",
+          "display": "内部留保"
+        }
+      ],
+      "answer": "内部留保",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・企業",
+        "sourceFile": "nyushi_keizai.json"
+      }
+    },
+    {
+      "id": "nyushi_keizai-043",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "企業",
+      "prompt": "株主が会社の重要事項を決める会議は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "株主総会では、株主が役員の選任など会社運営に関わる重要事項を決議します。",
+      "choices": [
+        {
+          "value": "株主総会",
+          "display": "株主総会"
+        },
+        {
+          "value": "取締役会",
+          "display": "取締役会"
+        },
+        {
+          "value": "監査役会",
+          "display": "監査役会"
+        }
+      ],
+      "answer": "株主総会",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・企業",
+        "sourceFile": "nyushi_keizai.json"
+      }
+    },
+    {
+      "id": "nyushi_keizai-044",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "企業",
+      "prompt": "企業の社会責任で期待されるのは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "企業は利益だけでなく、環境への影響や従業員の働く条件にも配慮する責任があります。これをCSRと呼びます。",
+      "choices": [
+        {
+          "value": "税金回避のみ",
+          "display": "税金回避のみ"
+        },
+        {
+          "value": "環境や労働への配慮",
+          "display": "環境や労働への配慮"
+        },
+        {
+          "value": "情報隠蔽",
+          "display": "情報隠蔽"
+        }
+      ],
+      "answer": "環境や労働への配慮",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・企業",
+        "sourceFile": "nyushi_keizai.json"
+      }
+    },
+    {
+      "id": "nyushi_keizai-045",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "企業",
+      "prompt": "倒産した会社の財産は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "会社が倒産すると、残った財産は法律に沿った手続きで整理され、債権者への返済などに充てられます。",
+      "choices": [
+        {
+          "value": "株主が必ず全額回収",
+          "display": "株主が必ず全額回収"
+        },
+        {
+          "value": "消滅して関係なし",
+          "display": "消滅して関係なし"
+        },
+        {
+          "value": "債権者への配分など",
+          "display": "債権者への配分など"
+        }
+      ],
+      "answer": "債権者への配分など",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・企業",
+        "sourceFile": "nyushi_keizai.json"
+      }
+    },
+    {
+      "id": "nyushi_keizai-046",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "企業",
+      "prompt": "企業どうしが価格や生産量を取り決めるカルテルを禁じる法律は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "独占禁止法は、企業どうしのカルテルなどを禁じ、公正な競争を守る法律です。",
+      "choices": [
+        {
+          "value": "独占禁止法",
+          "display": "独占禁止法"
+        },
+        {
+          "value": "景品表示法",
+          "display": "景品表示法"
+        },
+        {
+          "value": "消費者契約法",
+          "display": "消費者契約法"
+        }
+      ],
+      "answer": "独占禁止法",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・企業",
+        "sourceFile": "nyushi_keizai.json"
+      }
+    },
+    {
+      "id": "nyushi_keizai-047",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "企業",
+      "prompt": "会社名義で結んだ契約の義務を負うのは原則？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "会社は法人として会社名義で契約を結ぶため、その契約の権利や義務は原則として会社に帰属します。",
+      "choices": [
+        {
+          "value": "会社",
+          "display": "会社"
+        },
+        {
+          "value": "株主全員",
+          "display": "株主全員"
+        },
+        {
+          "value": "監査役",
+          "display": "監査役"
+        }
+      ],
+      "answer": "会社",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・企業",
+        "sourceFile": "nyushi_keizai.json"
+      }
+    },
+    {
+      "id": "nyushi_keizai-048",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "企業",
+      "prompt": "新規事業を始める人を？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "起業家は新しい事業を始め、商品やサービスを生み出します。新しい技術や工夫が経済の変化につながります。",
+      "choices": [
+        {
+          "value": "議員",
+          "display": "議員"
+        },
+        {
+          "value": "裁判官",
+          "display": "裁判官"
+        },
+        {
+          "value": "起業家",
+          "display": "起業家"
+        }
+      ],
+      "answer": "起業家",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・企業",
+        "sourceFile": "nyushi_keizai.json"
+      }
+    },
+    {
+      "id": "nyushi_keizai-049",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "企業",
+      "prompt": "企業の会計で収入から経費を引いたのは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "企業の収入から仕入れや人件費などの経費を差し引いた残りが利益で、事業の成果を示します。",
+      "choices": [
+        {
+          "value": "利益",
+          "display": "利益"
+        },
+        {
+          "value": "資本",
+          "display": "資本"
+        },
+        {
+          "value": "関税",
+          "display": "関税"
+        }
+      ],
+      "answer": "利益",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・企業",
+        "sourceFile": "nyushi_keizai.json"
+      }
+    },
+    {
+      "id": "nyushi_keizai-050",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "企業",
+      "prompt": "企業が銀行から資金を借りる理由は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "企業は機械や建物を買う資金、日々の仕入れや賃金を払う運転資金を得るため銀行から借り入れます。",
+      "choices": [
+        {
+          "value": "投票権取得",
+          "display": "投票権取得"
+        },
+        {
+          "value": "設備や運転資金",
+          "display": "設備や運転資金"
+        },
+        {
+          "value": "外交",
+          "display": "外交"
+        }
+      ],
+      "answer": "設備や運転資金",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・企業",
+        "sourceFile": "nyushi_keizai.json"
+      }
+    },
+    {
+      "id": "nyushi_keizai-051",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "企業",
+      "prompt": "会社の登記で公示される情報は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "会社の登記には本店所在地などが記録され、取引相手など第三者が会社の基本情報を確かめられます。",
+      "choices": [
+        {
+          "value": "社員の性格",
+          "display": "社員の性格"
+        },
+        {
+          "value": "家庭の収入",
+          "display": "家庭の収入"
+        },
+        {
+          "value": "本店所在地など",
+          "display": "本店所在地など"
+        }
+      ],
+      "answer": "本店所在地など",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・企業",
+        "sourceFile": "nyushi_keizai.json"
+      }
+    },
+    {
+      "id": "nyushi_keizai-052",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "企業",
+      "prompt": "労働の対価として受け取るものは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "賃金は労働者が働いたことへの対価として雇い主から支払われ、生活を支える収入になります。",
+      "choices": [
+        {
+          "value": "賃金",
+          "display": "賃金"
+        },
+        {
+          "value": "配当",
+          "display": "配当"
+        },
+        {
+          "value": "関税",
+          "display": "関税"
+        }
+      ],
+      "answer": "賃金",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・企業",
+        "sourceFile": "nyushi_keizai.json"
+      }
+    },
+    {
+      "id": "nyushi_keizai-053",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "企業",
+      "prompt": "企業の研究開発の目的は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "研究開発によって新しい製品や技術を生み出すと、商品を改良し、他社との競争で有利になりやすくなります。",
+      "choices": [
+        {
+          "value": "税金増税",
+          "display": "税金増税"
+        },
+        {
+          "value": "新製品や技術",
+          "display": "新製品や技術"
+        },
+        {
+          "value": "議会運営",
+          "display": "議会運営"
+        }
+      ],
+      "answer": "新製品や技術",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・企業",
+        "sourceFile": "nyushi_keizai.json"
+      }
+    },
+    {
+      "id": "nyushi_keizai-054",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "企業",
+      "prompt": "合併の効果として期待されるのは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "合併で事業をまとめると、生産や販売を大規模に行い、費用を抑えられる場合があります。これを規模の経済といいます。",
+      "choices": [
+        {
+          "value": "競争激化のみ",
+          "display": "競争激化のみ"
+        },
+        {
+          "value": "倒産必須",
+          "display": "倒産必須"
+        },
+        {
+          "value": "規模の経済",
+          "display": "規模の経済"
+        }
+      ],
+      "answer": "規模の経済",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・企業",
+        "sourceFile": "nyushi_keizai.json"
+      }
+    },
+    {
+      "id": "nyushi_keizai-055",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "企業",
+      "prompt": "消費者を騙す表示をした企業は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "商品を実際より著しくよく見せる表示は、消費者の正しい選択を妨げます。景品表示法で規制されています。",
+      "choices": [
+        {
+          "value": "景品表示法違反",
+          "display": "景品表示法違反"
+        },
+        {
+          "value": "正当な広告",
+          "display": "正当な広告"
+        },
+        {
+          "value": "無罪",
+          "display": "無罪"
+        }
+      ],
+      "answer": "景品表示法違反",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・企業",
+        "sourceFile": "nyushi_keizai.json"
+      }
+    },
+    {
+      "id": "nyushi_keizai-056",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "企業",
+      "prompt": "株式会社を代表する権限をもつ取締役は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "代表取締役は株式会社を対外的に代表し、会社の業務を執行する取締役です。",
+      "choices": [
+        {
+          "value": "代表取締役",
+          "display": "代表取締役"
+        },
+        {
+          "value": "監査役",
+          "display": "監査役"
+        },
+        {
+          "value": "株主総会議長",
+          "display": "株主総会議長"
+        }
+      ],
+      "answer": "代表取締役",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・企業",
+        "sourceFile": "nyushi_keizai.json"
+      }
+    },
+    {
+      "id": "nyushi_keizai-057",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "企業",
+      "prompt": "中堅・中小企業の役割は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "中堅・中小企業は地域の人を雇い、独自の技術を生かして製品を作るなど、日本経済を支えています。",
+      "choices": [
+        {
+          "value": "外交のみ",
+          "display": "外交のみ"
+        },
+        {
+          "value": "司法のみ",
+          "display": "司法のみ"
+        },
+        {
+          "value": "地域雇用や技術",
+          "display": "地域雇用や技術"
+        }
+      ],
+      "answer": "地域雇用や技術",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・企業",
+        "sourceFile": "nyushi_keizai.json"
+      }
+    },
+    {
+      "id": "nyushi_keizai-058",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "金融と日本銀行",
+      "prompt": "預金の利子は預金者にとって？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "銀行に預けたお金には利子がつくため、預金者にとって利子は預金から得られる収入です。",
+      "choices": [
+        {
+          "value": "収入",
+          "display": "収入"
+        },
+        {
+          "value": "税金",
+          "display": "税金"
+        },
+        {
+          "value": "罰金",
+          "display": "罰金"
+        }
+      ],
+      "answer": "収入",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・金融と日本銀行",
+        "sourceFile": "nyushi_keizai.json"
+      }
+    },
+    {
+      "id": "nyushi_keizai-059",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "金融と日本銀行",
+      "prompt": "日本銀行券を発行するのは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "日本銀行は日本銀行券を発行する「発券銀行」であり、紙幣の流通を支えています。",
+      "choices": [
+        {
+          "value": "個人商店",
+          "display": "個人商店"
+        },
+        {
+          "value": "日本銀行",
+          "display": "日本銀行"
+        },
+        {
+          "value": "市町村",
+          "display": "市町村"
+        }
+      ],
+      "answer": "日本銀行",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・金融と日本銀行",
+        "sourceFile": "nyushi_keizai.json"
+      }
+    },
+    {
+      "id": "nyushi_keizai-060",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "金融と日本銀行",
+      "prompt": "商業銀行の主な業務は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "商業銀行は預金を受け入れ、その資金を企業や個人に貸し出すことで、資金を必要なところへ回します。",
+      "choices": [
+        {
+          "value": "法律制定",
+          "display": "法律制定"
+        },
+        {
+          "value": "外交",
+          "display": "外交"
+        },
+        {
+          "value": "預金と貸出",
+          "display": "預金と貸出"
+        }
+      ],
+      "answer": "預金と貸出",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・金融と日本銀行",
+        "sourceFile": "nyushi_keizai.json"
+      }
+    },
+    {
+      "id": "nyushi_keizai-061",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "金融と日本銀行",
+      "prompt": "日本銀行が重視する安定は物価と何の安定？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "金融機関の決済や資金の流れを支えることで、日銀は物価と金融システムの安定を目指します。",
+      "choices": [
+        {
+          "value": "金融システム",
+          "display": "金融システム"
+        },
+        {
+          "value": "選挙制度",
+          "display": "選挙制度"
+        },
+        {
+          "value": "輸出額",
+          "display": "輸出額"
+        }
+      ],
+      "answer": "金融システム",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・金融と日本銀行",
+        "sourceFile": "nyushi_keizai.json"
+      }
+    },
+    {
+      "id": "nyushi_keizai-062",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "金融と日本銀行",
+      "prompt": "日銀が政策金利を下げると？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "政策金利が下がると、銀行などが資金を調達する費用が下がり、企業や家計も借り入れをしやすくなります。",
+      "choices": [
+        {
+          "value": "必ず物価下落",
+          "display": "必ず物価下落"
+        },
+        {
+          "value": "借入コストが下がる",
+          "display": "借入コストが下がる"
+        },
+        {
+          "value": "税金増加",
+          "display": "税金増加"
+        }
+      ],
+      "answer": "借入コストが下がる",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・金融と日本銀行",
+        "sourceFile": "nyushi_keizai.json"
+      }
+    },
+    {
+      "id": "nyushi_keizai-063",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "金融と日本銀行",
+      "prompt": "預金保険制度の目的は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "銀行が破綻した場合に預金者の預金を一定範囲で保護する制度で、金融への不安を抑える役割があります。",
+      "choices": [
+        {
+          "value": "株価固定",
+          "display": "株価固定"
+        },
+        {
+          "value": "関税収入",
+          "display": "関税収入"
+        },
+        {
+          "value": "預金者の保護",
+          "display": "預金者の保護"
+        }
+      ],
+      "answer": "預金者の保護",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・金融と日本銀行",
+        "sourceFile": "nyushi_keizai.json"
+      }
+    },
+    {
+      "id": "nyushi_keizai-064",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "金融と日本銀行",
+      "prompt": "キャッシュカードの暗証番号管理は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "暗証番号を他人に知られるとカードを不正利用されるおそれがあるため、本人が秘密にして管理します。",
+      "choices": [
+        {
+          "value": "本人が秘密保持",
+          "display": "本人が秘密保持"
+        },
+        {
+          "value": "店員に共有",
+          "display": "店員に共有"
+        },
+        {
+          "value": "SNS公開",
+          "display": "SNS公開"
+        }
+      ],
+      "answer": "本人が秘密保持",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・金融と日本銀行",
+        "sourceFile": "nyushi_keizai.json"
+      }
+    },
+    {
+      "id": "nyushi_keizai-065",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "金融と日本銀行",
+      "prompt": "為替レートが円高になると輸入品は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "円高では同じ外貨を買うのに必要な円が少なくて済みます。そのため輸入品の円での価格は下がりやすくなります。",
+      "choices": [
+        {
+          "value": "高くなる",
+          "display": "高くなる"
+        },
+        {
+          "value": "安くなりやすい",
+          "display": "安くなりやすい"
+        },
+        {
+          "value": "無関係",
+          "display": "無関係"
+        }
+      ],
+      "answer": "安くなりやすい",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・金融と日本銀行",
+        "sourceFile": "nyushi_keizai.json"
+      }
+    },
+    {
+      "id": "nyushi_keizai-066",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "金融と日本銀行",
+      "prompt": "株式投資のリスクは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "株式は値上がり益などが期待できる一方、価格が下がれば損をする可能性もあります。期待する利益とリスクは関係します。",
+      "choices": [
+        {
+          "value": "元本保証",
+          "display": "元本保証"
+        },
+        {
+          "value": "無リスク",
+          "display": "無リスク"
+        },
+        {
+          "value": "価格変動で損失",
+          "display": "価格変動で損失"
+        }
+      ],
+      "answer": "価格変動で損失",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・金融と日本銀行",
+        "sourceFile": "nyushi_keizai.json"
+      }
+    },
+    {
+      "id": "nyushi_keizai-067",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "金融と日本銀行",
+      "prompt": "生命保険の目的は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "生命保険に入ると、死亡などで家族の収入が失われる場合に保険金を受け取れ、家計への影響を小さくできます。",
+      "choices": [
+        {
+          "value": "死亡などのリスク準備",
+          "display": "死亡などのリスク準備"
+        },
+        {
+          "value": "選挙権",
+          "display": "選挙権"
+        },
+        {
+          "value": "関税",
+          "display": "関税"
+        }
+      ],
+      "answer": "死亡などのリスク準備",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・金融と日本銀行",
+        "sourceFile": "nyushi_keizai.json"
+      }
+    },
+    {
+      "id": "nyushi_keizai-068",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "金融と日本銀行",
+      "prompt": "日銀が一時的に資金不足の銀行へ資金を供給する機能は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "金融システムを守るため、日銀は最後の貸し手として資金を供給する。",
+      "choices": [
+        {
+          "value": "最後の貸し手",
+          "display": "最後の貸し手"
+        },
+        {
+          "value": "預金保険制度",
+          "display": "預金保険制度"
+        },
+        {
+          "value": "公開市場操作",
+          "display": "公開市場操作"
+        }
+      ],
+      "answer": "最後の貸し手",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・金融と日本銀行",
+        "sourceFile": "nyushi_keizai.json"
+      }
+    },
+    {
+      "id": "nyushi_keizai-069",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "金融と日本銀行",
+      "prompt": "貸出金利が上がると借入は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "貸出金利が上がると借りたお金を返す負担が大きくなるため、借り入れを控える企業や家計が増えやすくなります。",
+      "choices": [
+        {
+          "value": "必ず増える",
+          "display": "必ず増える"
+        },
+        {
+          "value": "無関係",
+          "display": "無関係"
+        },
+        {
+          "value": "減りやすい",
+          "display": "減りやすい"
+        }
+      ],
+      "answer": "減りやすい",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・金融と日本銀行",
+        "sourceFile": "nyushi_keizai.json"
+      }
+    },
+    {
+      "id": "nyushi_keizai-070",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "金融と日本銀行",
+      "prompt": "インフレが続くと貨幣の価値は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "物価が上がり続けるインフレでは、同じ金額で買える品物が少なくなり、お金の購買力が下がります。",
+      "choices": [
+        {
+          "value": "下がる",
+          "display": "下がる"
+        },
+        {
+          "value": "上がる",
+          "display": "上がる"
+        },
+        {
+          "value": "不変",
+          "display": "不変"
+        }
+      ],
+      "answer": "下がる",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・金融と日本銀行",
+        "sourceFile": "nyushi_keizai.json"
+      }
+    },
+    {
+      "id": "nyushi_keizai-071",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "金融と日本銀行",
+      "prompt": "デフレが続くと企業の行動は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "デフレで価格が下がり続けると、企業は売上や利益が伸びにくいと考え、新しい設備への投資を控えがちです。",
+      "choices": [
+        {
+          "value": "必ず設備投資増",
+          "display": "必ず設備投資増"
+        },
+        {
+          "value": "投資を控えやすい",
+          "display": "投資を控えやすい"
+        },
+        {
+          "value": "関税廃止",
+          "display": "関税廃止"
+        }
+      ],
+      "answer": "投資を控えやすい",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・金融と日本銀行",
+        "sourceFile": "nyushi_keizai.json"
+      }
+    },
+    {
+      "id": "nyushi_keizai-072",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "金融と日本銀行",
+      "prompt": "複利で預金すると？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "複利では、元本だけでなく前についた利子にも利子がつきます。そのため預ける期間が長いほど増え方が大きくなります。",
+      "choices": [
+        {
+          "value": "単利のみ",
+          "display": "単利のみ"
+        },
+        {
+          "value": "税金なし",
+          "display": "税金なし"
+        },
+        {
+          "value": "利子にも利子が付く",
+          "display": "利子にも利子が付く"
+        }
+      ],
+      "answer": "利子にも利子が付く",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・金融と日本銀行",
+        "sourceFile": "nyushi_keizai.json"
+      }
+    },
+    {
+      "id": "nyushi_keizai-073",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "金融と日本銀行",
+      "prompt": "クレジットカードの支払い遅延は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "支払いが遅れると、約束した期日を過ぎたことへの遅延損害金が発生します。返済状況は信用情報にも記録されます。",
+      "choices": [
+        {
+          "value": "補助金",
+          "display": "補助金"
+        },
+        {
+          "value": "祝金",
+          "display": "祝金"
+        },
+        {
+          "value": "遅延損害金",
+          "display": "遅延損害金"
+        }
+      ],
+      "answer": "遅延損害金",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・金融と日本銀行",
+        "sourceFile": "nyushi_keizai.json"
+      }
+    },
+    {
+      "id": "nyushi_keizai-074",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "金融と日本銀行",
+      "prompt": "住宅ローンの金利タイプの一つは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "固定金利は返済中の金利が変わらないタイプです。金利が上がっても返済額が変わりにくい特徴があります。",
+      "choices": [
+        {
+          "value": "関税",
+          "display": "関税"
+        },
+        {
+          "value": "固定金利",
+          "display": "固定金利"
+        },
+        {
+          "value": "消費税",
+          "display": "消費税"
+        }
+      ],
+      "answer": "固定金利",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・金融と日本銀行",
+        "sourceFile": "nyushi_keizai.json"
+      }
+    },
+    {
+      "id": "nyushi_keizai-075",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "金融と日本銀行",
+      "prompt": "金融リテラシー向上の目的は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "金融の知識があれば、貯蓄や借り入れ、保険などの仕組みを理解し、状況に合った選択をしやすくなります。",
+      "choices": [
+        {
+          "value": "投票義務",
+          "display": "投票義務"
+        },
+        {
+          "value": "裁判",
+          "display": "裁判"
+        },
+        {
+          "value": "適切な判断",
+          "display": "適切な判断"
+        }
+      ],
+      "answer": "適切な判断",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・金融と日本銀行",
+        "sourceFile": "nyushi_keizai.json"
+      }
+    },
+    {
+      "id": "nyushi_keizai-076",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "金融と日本銀行",
+      "prompt": "日銀が市場に国債を売ると資金は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "日銀が国債を売ると、買い手の銀行などから代金が日銀に移り、市場に出回る資金が減りやすくなります。",
+      "choices": [
+        {
+          "value": "無関係",
+          "display": "無関係"
+        },
+        {
+          "value": "必ず増える",
+          "display": "必ず増える"
+        },
+        {
+          "value": "吸収されやすい",
+          "display": "吸収されやすい"
+        }
+      ],
+      "answer": "吸収されやすい",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・金融と日本銀行",
+        "sourceFile": "nyushi_keizai.json"
+      }
+    },
+    {
+      "id": "nyushi_keizai-077",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "財政と税",
+      "prompt": "国の歳入の主な財源は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "国は税金を主な財源として、社会保障や教育、公共事業などの支出をまかないます。",
+      "choices": [
+        {
+          "value": "宝くじのみ",
+          "display": "宝くじのみ"
+        },
+        {
+          "value": "税金",
+          "display": "税金"
+        },
+        {
+          "value": "海外贈呈のみ",
+          "display": "海外贈呈のみ"
+        }
+      ],
+      "answer": "税金",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・財政と税",
+        "sourceFile": "nyushi_keizai.json"
+      }
+    },
+    {
+      "id": "nyushi_keizai-078",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "財政と税",
+      "prompt": "源泉徴収される給与から差し引かれる税は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "会社が給与を支払うとき、所得に応じた所得税をあらかじめ差し引いて国に納める仕組みを源泉徴収といいます。",
+      "choices": [
+        {
+          "value": "消費税",
+          "display": "消費税"
+        },
+        {
+          "value": "酒税",
+          "display": "酒税"
+        },
+        {
+          "value": "所得税",
+          "display": "所得税"
+        }
+      ],
+      "answer": "所得税",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・財政と税",
+        "sourceFile": "nyushi_keizai.json"
+      }
+    },
+    {
+      "id": "nyushi_keizai-079",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "財政と税",
+      "prompt": "間接税の例は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "消費税は商品やサービスの価格に含まれ、購入者が負担する形で納められるため、間接税に分類されます。",
+      "choices": [
+        {
+          "value": "住民税所得割",
+          "display": "住民税所得割"
+        },
+        {
+          "value": "所得税",
+          "display": "所得税"
+        },
+        {
+          "value": "消費税",
+          "display": "消費税"
+        }
+      ],
+      "answer": "消費税",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・財政と税",
+        "sourceFile": "nyushi_keizai.json"
+      }
+    },
+    {
+      "id": "nyushi_keizai-080",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "財政と税",
+      "prompt": "消費税の税率の特徴は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "消費税は所得の額にかかわらず、買い物の価格に同じ税率がかかります。そのため所得に対する負担割合は一様ではありません。",
+      "choices": [
+        {
+          "value": "所得が多いほど高い",
+          "display": "所得が多いほど高い"
+        },
+        {
+          "value": "所得に関わらず一定",
+          "display": "所得に関わらず一定"
+        },
+        {
+          "value": "逆に所得少ないほど高い",
+          "display": "逆に所得少ないほど高い"
+        }
+      ],
+      "answer": "所得に関わらず一定",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・財政と税",
+        "sourceFile": "nyushi_keizai.json"
+      }
+    },
+    {
+      "id": "nyushi_keizai-081",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "財政と税",
+      "prompt": "課税対象となる文書に貼って納める税は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "契約書など法律で定められた文書を作成するとき、文書の種類や金額に応じて印紙税を納めます。",
+      "choices": [
+        {
+          "value": "印紙税",
+          "display": "印紙税"
+        },
+        {
+          "value": "関税",
+          "display": "関税"
+        },
+        {
+          "value": "酒税",
+          "display": "酒税"
+        }
+      ],
+      "answer": "印紙税",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・財政と税",
+        "sourceFile": "nyushi_keizai.json"
+      }
+    },
+    {
+      "id": "nyushi_keizai-082",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "財政と税",
+      "prompt": "公共財を供給する理由は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "国防や道路などは、多くの人が同時に利用でき、料金を払わない人だけを排除しにくいため、市場に任せると十分に供給されにくい財です。",
+      "choices": [
+        {
+          "value": "輸出のみ",
+          "display": "輸出のみ"
+        },
+        {
+          "value": "利益最大化",
+          "display": "利益最大化"
+        },
+        {
+          "value": "市場だけでは不足",
+          "display": "市場だけでは不足"
+        }
+      ],
+      "answer": "市場だけでは不足",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・財政と税",
+        "sourceFile": "nyushi_keizai.json"
+      }
+    },
+    {
+      "id": "nyushi_keizai-083",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "財政と税",
+      "prompt": "再分配政策の例は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "累進課税では所得が高い人ほど高い税率が適用され、税負担を通して所得の差を小さくする働きがあります。",
+      "choices": [
+        {
+          "value": "関税廃止のみ",
+          "display": "関税廃止のみ"
+        },
+        {
+          "value": "高所得者への累進税",
+          "display": "高所得者への累進税"
+        },
+        {
+          "value": "市場放棄",
+          "display": "市場放棄"
+        }
+      ],
+      "answer": "高所得者への累進税",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・財政と税",
+        "sourceFile": "nyushi_keizai.json"
+      }
+    },
+    {
+      "id": "nyushi_keizai-084",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "財政と税",
+      "prompt": "国債を発行するのは主に？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "税収だけで歳出をまかなえないとき、国は国債を発行して不足分の資金を調達します。返済は将来の財政負担にもなります。",
+      "choices": [
+        {
+          "value": "個人貯蓄禁止",
+          "display": "個人貯蓄禁止"
+        },
+        {
+          "value": "選挙",
+          "display": "選挙"
+        },
+        {
+          "value": "歳出超過の穴埋め",
+          "display": "歳出超過の穴埋め"
+        }
+      ],
+      "answer": "歳出超過の穴埋め",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・財政と税",
+        "sourceFile": "nyushi_keizai.json"
+      }
+    },
+    {
+      "id": "nyushi_keizai-085",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "財政と税",
+      "prompt": "固定資産税は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "固定資産税は土地や家屋などを持つ人に市町村が課す税で、地方自治体の税収になります。",
+      "choices": [
+        {
+          "value": "関税",
+          "display": "関税"
+        },
+        {
+          "value": "国税",
+          "display": "国税"
+        },
+        {
+          "value": "地方税",
+          "display": "地方税"
+        }
+      ],
+      "answer": "地方税",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・財政と税",
+        "sourceFile": "nyushi_keizai.json"
+      }
+    },
+    {
+      "id": "nyushi_keizai-086",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "財政と税",
+      "prompt": "自動車税は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "自動車税は自動車の所有者に課される税で、都道府県など地方自治体の財源です。",
+      "choices": [
+        {
+          "value": "国税",
+          "display": "国税"
+        },
+        {
+          "value": "地方税",
+          "display": "地方税"
+        },
+        {
+          "value": "相続税",
+          "display": "相続税"
+        }
+      ],
+      "answer": "地方税",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・財政と税",
+        "sourceFile": "nyushi_keizai.json"
+      }
+    },
+    {
+      "id": "nyushi_keizai-087",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "財政と税",
+      "prompt": "酒税は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "酒税は、製造場からの移出や保税地域からの引取りに課される。",
+      "choices": [
+        {
+          "value": "住民税",
+          "display": "住民税"
+        },
+        {
+          "value": "事業税のみ",
+          "display": "事業税のみ"
+        },
+        {
+          "value": "間接税の国税",
+          "display": "間接税の国税"
+        }
+      ],
+      "answer": "間接税の国税",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・財政と税",
+        "sourceFile": "nyushi_keizai.json"
+      }
+    },
+    {
+      "id": "nyushi_keizai-088",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "財政と税",
+      "prompt": "関税は主に？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "関税は主に輸入品にかかる税です。輸入品の価格を上げ、国内産業を守る目的で使われることがあります。",
+      "choices": [
+        {
+          "value": "給料",
+          "display": "給料"
+        },
+        {
+          "value": "国内小売のみ",
+          "display": "国内小売のみ"
+        },
+        {
+          "value": "輸入品に課す",
+          "display": "輸入品に課す"
+        }
+      ],
+      "answer": "輸入品に課す",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・財政と税",
+        "sourceFile": "nyushi_keizai.json"
+      }
+    },
+    {
+      "id": "nyushi_keizai-089",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "財政と税",
+      "prompt": "市町村が住民に課す所得割は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "市町村民税などの住民税は、地域に住む人の所得に応じて課される地方税です。",
+      "choices": [
+        {
+          "value": "関税",
+          "display": "関税"
+        },
+        {
+          "value": "住民税",
+          "display": "住民税"
+        },
+        {
+          "value": "相続税",
+          "display": "相続税"
+        }
+      ],
+      "answer": "住民税",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・財政と税",
+        "sourceFile": "nyushi_keizai.json"
+      }
+    },
+    {
+      "id": "nyushi_keizai-090",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "財政と税",
+      "prompt": "財政で景気の変動をやわらげる働きは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "景気が悪いときは公共支出を増やすなど、税や財政支出を調整して景気の変動を和らげます。",
+      "choices": [
+        {
+          "value": "景気安定化機能",
+          "display": "景気安定化機能"
+        },
+        {
+          "value": "資源配分機能",
+          "display": "資源配分機能"
+        },
+        {
+          "value": "所得再分配機能",
+          "display": "所得再分配機能"
+        }
+      ],
+      "answer": "景気安定化機能",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・財政と税",
+        "sourceFile": "nyushi_keizai.json"
+      }
+    },
+    {
+      "id": "nyushi_keizai-091",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "財政と税",
+      "prompt": "公共事業を行う理由は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "道路や橋などのインフラを公共事業で整備すると、人や物が移動しやすくなり、企業や住民の活動を支えます。",
+      "choices": [
+        {
+          "value": "選挙区画",
+          "display": "選挙区画"
+        },
+        {
+          "value": "株価操作",
+          "display": "株価操作"
+        },
+        {
+          "value": "インフラ整備",
+          "display": "インフラ整備"
+        }
+      ],
+      "answer": "インフラ整備",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・財政と税",
+        "sourceFile": "nyushi_keizai.json"
+      }
+    },
+    {
+      "id": "nyushi_keizai-092",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "財政と税",
+      "prompt": "補助金の財源は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "補助金は政策の目的に沿って国や自治体が支出するお金で、主に税金などの公的な財源でまかなわれます。",
+      "choices": [
+        {
+          "value": "企業配当のみ",
+          "display": "企業配当のみ"
+        },
+        {
+          "value": "税金など",
+          "display": "税金など"
+        },
+        {
+          "value": "個人借金",
+          "display": "個人借金"
+        }
+      ],
+      "answer": "税金など",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・財政と税",
+        "sourceFile": "nyushi_keizai.json"
+      }
+    },
+    {
+      "id": "nyushi_keizai-093",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "財政と税",
+      "prompt": "税の用途として正しいのは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "税金は道路や学校、福祉など、社会全体で使う公共サービスを提供するために使われます。",
+      "choices": [
+        {
+          "value": "企業株主配当",
+          "display": "企業株主配当"
+        },
+        {
+          "value": "個人旅行",
+          "display": "個人旅行"
+        },
+        {
+          "value": "公共サービス費",
+          "display": "公共サービス費"
+        }
+      ],
+      "answer": "公共サービス費",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・財政と税",
+        "sourceFile": "nyushi_keizai.json"
+      }
+    },
+    {
+      "id": "nyushi_keizai-094",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "財政と税",
+      "prompt": "退職所得に課される国税は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "退職金などの退職所得にも所得税がかかりますが、控除や計算方法が通常の給与所得とは異なります。",
+      "choices": [
+        {
+          "value": "所得税",
+          "display": "所得税"
+        },
+        {
+          "value": "固定資産税",
+          "display": "固定資産税"
+        },
+        {
+          "value": "関税",
+          "display": "関税"
+        }
+      ],
+      "answer": "所得税",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・財政と税",
+        "sourceFile": "nyushi_keizai.json"
+      }
+    },
+    {
+      "id": "nyushi_keizai-095",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "財政と税",
+      "prompt": "医療や年金など、国の支出で大きな割合を占めるのは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "年金・医療・介護などの給付に充てる社会保障関係費は、国の歳出で大きな割合を占めています。",
+      "choices": [
+        {
+          "value": "社会保障関係費",
+          "display": "社会保障関係費"
+        },
+        {
+          "value": "公共事業関係費",
+          "display": "公共事業関係費"
+        },
+        {
+          "value": "防衛関係費",
+          "display": "防衛関係費"
+        }
+      ],
+      "answer": "社会保障関係費",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・財政と税",
+        "sourceFile": "nyushi_keizai.json"
+      }
+    },
+    {
+      "id": "nyushi_keizai-096",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "社会保障",
+      "prompt": "健康保険の目的は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "健康保険に加入すると、病気やけがの医療費の一部を保険でまかなえ、患者の窓口負担が軽くなります。",
+      "choices": [
+        {
+          "value": "関税収入",
+          "display": "関税収入"
+        },
+        {
+          "value": "株価支援",
+          "display": "株価支援"
+        },
+        {
+          "value": "医療費負担の軽減",
+          "display": "医療費負担の軽減"
+        }
+      ],
+      "answer": "医療費負担の軽減",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・社会保障",
+        "sourceFile": "nyushi_keizai.json"
+      }
+    },
+    {
+      "id": "nyushi_keizai-097",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "社会保障",
+      "prompt": "厚生年金に加入するのは主に？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "厚生年金は主に会社などで働く人が加入し、給与から保険料を納めて老後などの年金に備える制度です。",
+      "choices": [
+        {
+          "value": "小学生",
+          "display": "小学生"
+        },
+        {
+          "value": "無職のみ",
+          "display": "無職のみ"
+        },
+        {
+          "value": "会社員",
+          "display": "会社員"
+        }
+      ],
+      "answer": "会社員",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・社会保障",
+        "sourceFile": "nyushi_keizai.json"
+      }
+    },
+    {
+      "id": "nyushi_keizai-098",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "社会保障",
+      "prompt": "児童扶養手当が支給される世帯は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "児童扶養手当は、ひとり親家庭などで子どもを育てる人の生活を支え、子どもの福祉を高めるために支給されます。",
+      "choices": [
+        {
+          "value": "企業株主",
+          "display": "企業株主"
+        },
+        {
+          "value": "父子・母子世帯など",
+          "display": "父子・母子世帯など"
+        },
+        {
+          "value": "外国政府",
+          "display": "外国政府"
+        }
+      ],
+      "answer": "父子・母子世帯など",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・社会保障",
+        "sourceFile": "nyushi_keizai.json"
+      }
+    },
+    {
+      "id": "nyushi_keizai-099",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "社会保障",
+      "prompt": "失業保険の正式名称に近いのは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "失業時の給付を行う制度の正式名称は雇用保険です。失業した人の生活と再就職を支援します。",
+      "choices": [
+        {
+          "value": "介護保険",
+          "display": "介護保険"
+        },
+        {
+          "value": "労災保険",
+          "display": "労災保険"
+        },
+        {
+          "value": "雇用保険",
+          "display": "雇用保険"
+        }
+      ],
+      "answer": "雇用保険",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・社会保障",
+        "sourceFile": "nyushi_keizai.json"
+      }
+    },
+    {
+      "id": "nyushi_keizai-100",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "社会保障",
+      "prompt": "労災保険の対象は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "労災保険は、仕事中や通勤中のけが・病気など、労働者の業務に関わる災害を補償します。",
+      "choices": [
+        {
+          "value": "投資失敗",
+          "display": "投資失敗"
+        },
+        {
+          "value": "風邪のみ",
+          "display": "風邪のみ"
+        },
+        {
+          "value": "業務上の災害",
+          "display": "業務上の災害"
+        }
+      ],
+      "answer": "業務上の災害",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・社会保障",
+        "sourceFile": "nyushi_keizai.json"
+      }
+    },
+    {
+      "id": "nyushi_keizai-101",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "社会保障",
+      "prompt": "子育て世帯の生活を支える現在の手当は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "児童手当は子どもの養育を経済面から支え、子育て世帯の負担を軽くするための給付です。",
+      "choices": [
+        {
+          "value": "児童手当",
+          "display": "児童手当"
+        },
+        {
+          "value": "失業給付",
+          "display": "失業給付"
+        },
+        {
+          "value": "介護休業給付",
+          "display": "介護休業給付"
+        }
+      ],
+      "answer": "児童手当",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・社会保障",
+        "sourceFile": "nyushi_keizai.json"
+      }
+    },
+    {
+      "id": "nyushi_keizai-102",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "社会保障",
+      "prompt": "医療保険の自己負担は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "医療費は全額ではなく一部を患者が負担し、年齢や所得などに応じて自己負担の割合が異なります。",
+      "choices": [
+        {
+          "value": "全額自己",
+          "display": "全額自己"
+        },
+        {
+          "value": "全額無料",
+          "display": "全額無料"
+        },
+        {
+          "value": "一部自己負担",
+          "display": "一部自己負担"
+        }
+      ],
+      "answer": "一部自己負担",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・社会保障",
+        "sourceFile": "nyushi_keizai.json"
+      }
+    },
+    {
+      "id": "nyushi_keizai-103",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "社会保障",
+      "prompt": "75歳以上の人などが加入する医療制度は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "原則75歳以上の人を対象とする医療保険制度である。",
+      "choices": [
+        {
+          "value": "後期高齢者医療制度",
+          "display": "後期高齢者医療制度"
+        },
+        {
+          "value": "雇用保険",
+          "display": "雇用保険"
+        },
+        {
+          "value": "介護保険",
+          "display": "介護保険"
+        }
+      ],
+      "answer": "後期高齢者医療制度",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・社会保障",
+        "sourceFile": "nyushi_keizai.json"
+      }
+    },
+    {
+      "id": "nyushi_keizai-104",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "社会保障",
+      "prompt": "介護保険の保険者は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "介護保険では市町村が保険者となり、要介護認定や保険料の管理などを行って地域の介護サービスを支えます。",
+      "choices": [
+        {
+          "value": "個人のみ",
+          "display": "個人のみ"
+        },
+        {
+          "value": "市町村",
+          "display": "市町村"
+        },
+        {
+          "value": "外国政府",
+          "display": "外国政府"
+        }
+      ],
+      "answer": "市町村",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・社会保障",
+        "sourceFile": "nyushi_keizai.json"
+      }
+    },
+    {
+      "id": "nyushi_keizai-105",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "社会保障",
+      "prompt": "老齢基礎年金の支給開始年齢は原則何歳？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "老齢基礎年金は、原則として65歳から受け取る仕組みです。受給開始を遅らせる選択もできます。",
+      "choices": [
+        {
+          "value": "60歳",
+          "display": "60歳"
+        },
+        {
+          "value": "65歳",
+          "display": "65歳"
+        },
+        {
+          "value": "70歳",
+          "display": "70歳"
+        }
+      ],
+      "answer": "65歳",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・社会保障",
+        "sourceFile": "nyushi_keizai.json"
+      }
+    },
+    {
+      "id": "nyushi_keizai-106",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "社会保障",
+      "prompt": "母子・父子自立支援は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "母子・父子自立支援は、ひとり親家庭の生活や就業を支える取り組みで、社会福祉の一つです。",
+      "choices": [
+        {
+          "value": "外交",
+          "display": "外交"
+        },
+        {
+          "value": "関税",
+          "display": "関税"
+        },
+        {
+          "value": "社会福祉",
+          "display": "社会福祉"
+        }
+      ],
+      "answer": "社会福祉",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・社会保障",
+        "sourceFile": "nyushi_keizai.json"
+      }
+    },
+    {
+      "id": "nyushi_keizai-107",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "社会保障",
+      "prompt": "雇用保険から失業中に支給される給付は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "求職者給付の基本手当は、失業中の生活と再就職を支える。",
+      "choices": [
+        {
+          "value": "基本手当",
+          "display": "基本手当"
+        },
+        {
+          "value": "老齢基礎年金",
+          "display": "老齢基礎年金"
+        },
+        {
+          "value": "傷病手当金",
+          "display": "傷病手当金"
+        }
+      ],
+      "answer": "基本手当",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・社会保障",
+        "sourceFile": "nyushi_keizai.json"
+      }
+    },
+    {
+      "id": "nyushi_keizai-108",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "社会保障",
+      "prompt": "社会保障費が増える理由の一つは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "高齢者が増えると、医療や介護、年金を必要とする人が増え、社会保障にかかる費用も大きくなります。",
+      "choices": [
+        {
+          "value": "人口ゼロ",
+          "display": "人口ゼロ"
+        },
+        {
+          "value": "物価ゼロ",
+          "display": "物価ゼロ"
+        },
+        {
+          "value": "高齢化",
+          "display": "高齢化"
+        }
+      ],
+      "answer": "高齢化",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・社会保障",
+        "sourceFile": "nyushi_keizai.json"
+      }
+    },
+    {
+      "id": "nyushi_keizai-109",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "社会保障",
+      "prompt": "国民健康保険に入る人の例は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "自営業者など、会社の健康保険に加入していない人は、原則として市町村の国民健康保険に加入します。",
+      "choices": [
+        {
+          "value": "会社員のみ",
+          "display": "会社員のみ"
+        },
+        {
+          "value": "自営業者",
+          "display": "自営業者"
+        },
+        {
+          "value": "外国人禁止",
+          "display": "外国人禁止"
+        }
+      ],
+      "answer": "自営業者",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・社会保障",
+        "sourceFile": "nyushi_keizai.json"
+      }
+    },
+    {
+      "id": "nyushi_keizai-110",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "社会保障",
+      "prompt": "公的年金の加入者が亡くなった後、遺族に支給される年金は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "遺族年金は、加入者などが亡くなったとき一定の遺族に支給される。",
+      "choices": [
+        {
+          "value": "遺族年金",
+          "display": "遺族年金"
+        },
+        {
+          "value": "障害年金",
+          "display": "障害年金"
+        },
+        {
+          "value": "老齢年金",
+          "display": "老齢年金"
+        }
+      ],
+      "answer": "遺族年金",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・社会保障",
+        "sourceFile": "nyushi_keizai.json"
+      }
+    },
+    {
+      "id": "nyushi_keizai-111",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "社会保障",
+      "prompt": "障害年金の支給を判断する基準の一つは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "障害年金は、病気やけがによる障害の程度など、法律で定められた要件を満たすかを確認して支給されます。",
+      "choices": [
+        {
+          "value": "障害の程度",
+          "display": "障害の程度"
+        },
+        {
+          "value": "年齢だけ",
+          "display": "年齢だけ"
+        },
+        {
+          "value": "職業だけ",
+          "display": "職業だけ"
+        }
+      ],
+      "answer": "障害の程度",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・社会保障",
+        "sourceFile": "nyushi_keizai.json"
+      }
+    },
+    {
+      "id": "nyushi_keizai-112",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "社会保障",
+      "prompt": "国民年金の保険料未納が続くと？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "国民年金の保険料を納めない期間があると、将来受け取る老齢基礎年金の額が少なくなる場合があります。",
+      "choices": [
+        {
+          "value": "即時全額支給",
+          "display": "即時全額支給"
+        },
+        {
+          "value": "将来の年金額が減る",
+          "display": "将来の年金額が減る"
+        },
+        {
+          "value": "関税免除",
+          "display": "関税免除"
+        }
+      ],
+      "answer": "将来の年金額が減る",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・社会保障",
+        "sourceFile": "nyushi_keizai.json"
+      }
+    },
+    {
+      "id": "nyushi_keizai-113",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "社会保障",
+      "prompt": "公助の考え方に基づく支援は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "生活保護は、資産や能力などを活用しても生活が難しい人に必要な保護を行う、社会保障の最後の支えです。",
+      "choices": [
+        {
+          "value": "株主配当",
+          "display": "株主配当"
+        },
+        {
+          "value": "生活保護",
+          "display": "生活保護"
+        },
+        {
+          "value": "関税",
+          "display": "関税"
+        }
+      ],
+      "answer": "生活保護",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・社会保障",
+        "sourceFile": "nyushi_keizai.json"
+      }
+    },
+    {
+      "id": "nyushi_keizai-114",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "労働",
+      "prompt": "労働三権に含まれるのは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "労働三権は団結権・団体交渉権・団体行動権です。労働者が組合をつくり、使用者と交渉する権利を指します。",
+      "choices": [
+        {
+          "value": "選挙権のみ",
+          "display": "選挙権のみ"
+        },
+        {
+          "value": "裁判権",
+          "display": "裁判権"
+        },
+        {
+          "value": "団結権・団体交渉権・争議権",
+          "display": "団結権・団体交渉権・争議権"
+        }
+      ],
+      "answer": "団結権・団体交渉権・争議権",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・労働",
+        "sourceFile": "nyushi_keizai.json"
+      }
+    },
+    {
+      "id": "nyushi_keizai-115",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "労働",
+      "prompt": "労働基準法の法定労働時間は原則1日何時間？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "労働基準法では、休憩時間を除き、労働時間は原則として1日8時間、週40時間までと定めています。",
+      "choices": [
+        {
+          "value": "6時間",
+          "display": "6時間"
+        },
+        {
+          "value": "8時間",
+          "display": "8時間"
+        },
+        {
+          "value": "10時間",
+          "display": "10時間"
+        }
+      ],
+      "answer": "8時間",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・労働",
+        "sourceFile": "nyushi_keizai.json"
+      }
+    },
+    {
+      "id": "nyushi_keizai-116",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "労働",
+      "prompt": "最低賃金制度の目的は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "最低賃金は、使用者が労働者に支払う賃金の最低額を定め、働く人の生活を守る制度です。",
+      "choices": [
+        {
+          "value": "企業利潤固定",
+          "display": "企業利潤固定"
+        },
+        {
+          "value": "生活を保障する賃金の下限",
+          "display": "生活を保障する賃金の下限"
+        },
+        {
+          "value": "関税",
+          "display": "関税"
+        }
+      ],
+      "answer": "生活を保障する賃金の下限",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・労働",
+        "sourceFile": "nyushi_keizai.json"
+      }
+    },
+    {
+      "id": "nyushi_keizai-117",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "労働",
+      "prompt": "パートタイム労働者にも適用されるのは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "パートタイム労働者にも労働基準法などが適用され、労働時間や賃金などの基本的な権利が守られます。",
+      "choices": [
+        {
+          "value": "適用なし",
+          "display": "適用なし"
+        },
+        {
+          "value": "税法のみ",
+          "display": "税法のみ"
+        },
+        {
+          "value": "労働基準法など",
+          "display": "労働基準法など"
+        }
+      ],
+      "answer": "労働基準法など",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・労働",
+        "sourceFile": "nyushi_keizai.json"
+      }
+    },
+    {
+      "id": "nyushi_keizai-118",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "労働",
+      "prompt": "解雇が有効と認められるには、理由と何が必要？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "解雇には客観的に合理的な理由と社会通念上の相当性が必要である。",
+      "choices": [
+        {
+          "value": "社会通念上の相当性",
+          "display": "社会通念上の相当性"
+        },
+        {
+          "value": "労働者全員の賛成",
+          "display": "労働者全員の賛成"
+        },
+        {
+          "value": "株主総会の承認",
+          "display": "株主総会の承認"
+        }
+      ],
+      "answer": "社会通念上の相当性",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・労働",
+        "sourceFile": "nyushi_keizai.json"
+      }
+    },
+    {
+      "id": "nyushi_keizai-119",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "労働",
+      "prompt": "一定条件を満たす労働者が賃金を得て休める制度は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "継続勤務などの条件を満たすと年次有給休暇が付与される。",
+      "choices": [
+        {
+          "value": "年次有給休暇",
+          "display": "年次有給休暇"
+        },
+        {
+          "value": "育児休業",
+          "display": "育児休業"
+        },
+        {
+          "value": "介護休業",
+          "display": "介護休業"
+        }
+      ],
+      "answer": "年次有給休暇",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・労働",
+        "sourceFile": "nyushi_keizai.json"
+      }
+    },
+    {
+      "id": "nyushi_keizai-120",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "労働",
+      "prompt": "労働契約書の役割は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "労働契約書などで賃金や労働時間を明らかにすると、雇う側と働く側が条件を確かめ、行き違いを防げます。",
+      "choices": [
+        {
+          "value": "就業規則の制定",
+          "display": "就業規則の制定"
+        },
+        {
+          "value": "株主総会の決議",
+          "display": "株主総会の決議"
+        },
+        {
+          "value": "労働条件の明示",
+          "display": "労働条件の明示"
+        }
+      ],
+      "answer": "労働条件の明示",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・労働",
+        "sourceFile": "nyushi_keizai.json"
+      }
+    },
+    {
+      "id": "nyushi_keizai-121",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "労働",
+      "prompt": "少年労働は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "労働基準法は年少者の就労を制限し、原則として義務教育終了前の児童を労働者として使うことを禁じています。",
+      "choices": [
+        {
+          "value": "制限なし",
+          "display": "制限なし"
+        },
+        {
+          "value": "年齢制限がある",
+          "display": "年齢制限がある"
+        },
+        {
+          "value": "義務教育と無関係",
+          "display": "義務教育と無関係"
+        }
+      ],
+      "answer": "年齢制限がある",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・労働",
+        "sourceFile": "nyushi_keizai.json"
+      }
+    },
+    {
+      "id": "nyushi_keizai-122",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "労働",
+      "prompt": "労災保険の保険料は主に？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "労災保険料は原則として事業主が全額負担します。労働者が仕事でけがをしたときの補償に使われます。",
+      "choices": [
+        {
+          "value": "労働者全額",
+          "display": "労働者全額"
+        },
+        {
+          "value": "事業主が負担",
+          "display": "事業主が負担"
+        },
+        {
+          "value": "市町村",
+          "display": "市町村"
+        }
+      ],
+      "answer": "事業主が負担",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・労働",
+        "sourceFile": "nyushi_keizai.json"
+      }
+    },
+    {
+      "id": "nyushi_keizai-123",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "労働",
+      "prompt": "雇用保険の保険料を負担するのは主に誰？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "雇用保険は、働く人と事業主が保険料を負担し、失業時の給付や再就職支援などに役立てます。",
+      "choices": [
+        {
+          "value": "労働者と事業主",
+          "display": "労働者と事業主"
+        },
+        {
+          "value": "市町村だけ",
+          "display": "市町村だけ"
+        },
+        {
+          "value": "利用者だけ",
+          "display": "利用者だけ"
+        }
+      ],
+      "answer": "労働者と事業主",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・労働",
+        "sourceFile": "nyushi_keizai.json"
+      }
+    },
+    {
+      "id": "nyushi_keizai-124",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "労働",
+      "prompt": "同一労働同一賃金とは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "同じ仕事の内容や責任なら、雇用形態が違っても不合理な待遇差を設けないという考え方が同一労働同一賃金です。",
+      "choices": [
+        {
+          "value": "能力差別推奨",
+          "display": "能力差別推奨"
+        },
+        {
+          "value": "同等の労働には同等の賃金",
+          "display": "同等の労働には同等の賃金"
+        },
+        {
+          "value": "無規定",
+          "display": "無規定"
+        }
+      ],
+      "answer": "同等の労働には同等の賃金",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・労働",
+        "sourceFile": "nyushi_keizai.json"
+      }
+    },
+    {
+      "id": "nyushi_keizai-125",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "労働",
+      "prompt": "パワハラ防止法で企業に求められるのは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "企業にはパワーハラスメントを防ぐ方針を示し、相談窓口を整えるなど、働く人が相談できる体制を作る義務があります。",
+      "choices": [
+        {
+          "value": "解雇推奨",
+          "display": "解雇推奨"
+        },
+        {
+          "value": "相談体制の整備",
+          "display": "相談体制の整備"
+        },
+        {
+          "value": "無対応",
+          "display": "無対応"
+        }
+      ],
+      "answer": "相談体制の整備",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・労働",
+        "sourceFile": "nyushi_keizai.json"
+      }
+    },
+    {
+      "id": "nyushi_keizai-126",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "労働",
+      "prompt": "ワークライフバランスのねらいは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "仕事と生活の両方を大切にできるようにすると、働き続けやすくなり、家庭や地域での活動にも時間を使えます。",
+      "choices": [
+        {
+          "value": "長時間労働推奨",
+          "display": "長時間労働推奨"
+        },
+        {
+          "value": "休暇禁止",
+          "display": "休暇禁止"
+        },
+        {
+          "value": "仕事と生活の調和",
+          "display": "仕事と生活の調和"
+        }
+      ],
+      "answer": "仕事と生活の調和",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・労働",
+        "sourceFile": "nyushi_keizai.json"
+      }
+    },
+    {
+      "id": "nyushi_keizai-127",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "労働",
+      "prompt": "職業能力開発で行うのは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "職業能力開発では、仕事に必要な知識や技能を学ぶ機会を設け、働く人が職業上の力を高められるようにします。",
+      "choices": [
+        {
+          "value": "選挙",
+          "display": "選挙"
+        },
+        {
+          "value": "技能の習得支援",
+          "display": "技能の習得支援"
+        },
+        {
+          "value": "外交",
+          "display": "外交"
+        }
+      ],
+      "answer": "技能の習得支援",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・労働",
+        "sourceFile": "nyushi_keizai.json"
+      }
+    },
+    {
+      "id": "nyushi_keizai-128",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "労働",
+      "prompt": "派遣労働の特徴は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "派遣労働者は派遣会社と雇用契約を結び、派遣先の会社で指示を受けて働く形です。",
+      "choices": [
+        {
+          "value": "直接雇用のみ",
+          "display": "直接雇用のみ"
+        },
+        {
+          "value": "派遣会社と労働契約",
+          "display": "派遣会社と労働契約"
+        },
+        {
+          "value": "無契約",
+          "display": "無契約"
+        }
+      ],
+      "answer": "派遣会社と労働契約",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・労働",
+        "sourceFile": "nyushi_keizai.json"
+      }
+    },
+    {
+      "id": "nyushi_keizai-129",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "労働",
+      "prompt": "法定労働時間を超える残業に必要な協定は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "使用者は労働者の過半数代表などと36協定を結び、届け出る必要がある。",
+      "choices": [
+        {
+          "value": "36協定",
+          "display": "36協定"
+        },
+        {
+          "value": "労働協約",
+          "display": "労働協約"
+        },
+        {
+          "value": "雇用契約",
+          "display": "雇用契約"
+        }
+      ],
+      "answer": "36協定",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・労働",
+        "sourceFile": "nyushi_keizai.json"
+      }
+    },
+    {
+      "id": "nyushi_keizai-130",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "労働",
+      "prompt": "春闘で交渉されるのは主に？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "春闘では労働組合が企業側と、賃金の引き上げや労働時間などの条件について交渉します。",
+      "choices": [
+        {
+          "value": "外交条約",
+          "display": "外交条約"
+        },
+        {
+          "value": "賃金・労働条件",
+          "display": "賃金・労働条件"
+        },
+        {
+          "value": "関税率",
+          "display": "関税率"
+        }
+      ],
+      "answer": "賃金・労働条件",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・労働",
+        "sourceFile": "nyushi_keizai.json"
+      }
+    },
+    {
+      "id": "nyushi_keizai-131",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "労働",
+      "prompt": "雇用の流動化とは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "雇用の流動化が進むと、働く人が転職したり職種を変えたりする機会が増え、労働力が産業間を移りやすくなります。",
+      "choices": [
+        {
+          "value": "終身雇用のみ",
+          "display": "終身雇用のみ"
+        },
+        {
+          "value": "転職や職種変更の増加",
+          "display": "転職や職種変更の増加"
+        },
+        {
+          "value": "失業禁止",
+          "display": "失業禁止"
+        }
+      ],
+      "answer": "転職や職種変更の増加",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・労働",
+        "sourceFile": "nyushi_keizai.json"
+      }
+    },
+    {
+      "id": "nyushi_keizai-132",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "労働",
+      "prompt": "労働者の安全配慮義務は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "事業主には労働者が安全に働けるよう必要な配慮をする責任があり、設備や作業方法を整えることが求められます。",
+      "choices": [
+        {
+          "value": "国のみ",
+          "display": "国のみ"
+        },
+        {
+          "value": "消費者のみ",
+          "display": "消費者のみ"
+        },
+        {
+          "value": "事業主にあり",
+          "display": "事業主にあり"
+        }
+      ],
+      "answer": "事業主にあり",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・労働",
+        "sourceFile": "nyushi_keizai.json"
+      }
+    },
+    {
+      "id": "nyushi_keizai-133",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "為替と貿易",
+      "prompt": "輸出とは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "輸出は国内で作られた商品を外国に売ることです。代金の受け取りは貿易収支に記録されます。",
+      "choices": [
+        {
+          "value": "国外から買う",
+          "display": "国外から買う"
+        },
+        {
+          "value": "国外へ商品を売る",
+          "display": "国外へ商品を売る"
+        },
+        {
+          "value": "国内のみ",
+          "display": "国内のみ"
+        }
+      ],
+      "answer": "国外へ商品を売る",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・為替と貿易",
+        "sourceFile": "nyushi_keizai.json"
+      }
+    },
+    {
+      "id": "nyushi_keizai-134",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "為替と貿易",
+      "prompt": "輸入とは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "輸入は外国で作られた商品を国内で買うことです。国内で不足する資源や製品を利用できます。",
+      "choices": [
+        {
+          "value": "国外へ売る",
+          "display": "国外へ売る"
+        },
+        {
+          "value": "国外から商品を買う",
+          "display": "国外から商品を買う"
+        },
+        {
+          "value": "投資のみ",
+          "display": "投資のみ"
+        }
+      ],
+      "answer": "国外から商品を買う",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・為替と貿易",
+        "sourceFile": "nyushi_keizai.json"
+      }
+    },
+    {
+      "id": "nyushi_keizai-135",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "為替と貿易",
+      "prompt": "貿易黒字は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "商品の輸出額が輸入額を上回ると、輸出から輸入を差し引いた貿易収支は黒字になります。",
+      "choices": [
+        {
+          "value": "輸入超過",
+          "display": "輸入超過"
+        },
+        {
+          "value": "同額固定",
+          "display": "同額固定"
+        },
+        {
+          "value": "輸出が輸入を上回る",
+          "display": "輸出が輸入を上回る"
+        }
+      ],
+      "answer": "輸出が輸入を上回る",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・為替と貿易",
+        "sourceFile": "nyushi_keizai.json"
+      }
+    },
+    {
+      "id": "nyushi_keizai-136",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "為替と貿易",
+      "prompt": "円安のとき輸出品は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "円安では外国通貨に対する円の価値が下がるため、外国から見た日本の輸出品の価格が安くなり、売りやすくなる場合があります。",
+      "choices": [
+        {
+          "value": "必ず売れなくなる",
+          "display": "必ず売れなくなる"
+        },
+        {
+          "value": "価格競争力が上がりやすい",
+          "display": "価格競争力が上がりやすい"
+        },
+        {
+          "value": "関係なし",
+          "display": "関係なし"
+        }
+      ],
+      "answer": "価格競争力が上がりやすい",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・為替と貿易",
+        "sourceFile": "nyushi_keizai.json"
+      }
+    },
+    {
+      "id": "nyushi_keizai-137",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "為替と貿易",
+      "prompt": "通貨を交換するときの通貨同士の比率は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "為替レートは、円とドルなど異なる通貨を交換するときの比率で、輸出入品の円価格にも影響します。",
+      "choices": [
+        {
+          "value": "為替レート",
+          "display": "為替レート"
+        },
+        {
+          "value": "消費者物価指数",
+          "display": "消費者物価指数"
+        },
+        {
+          "value": "関税率",
+          "display": "関税率"
+        }
+      ],
+      "answer": "為替レート",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・為替と貿易",
+        "sourceFile": "nyushi_keizai.json"
+      }
+    },
+    {
+      "id": "nyushi_keizai-138",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "為替と貿易",
+      "prompt": "関税を上げると輸入は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "関税が上がると輸入品の国内価格が高くなり、買い手が輸入品を選びにくくなるため、輸入量は減りやすくなります。",
+      "choices": [
+        {
+          "value": "必ず増える",
+          "display": "必ず増える"
+        },
+        {
+          "value": "無関係",
+          "display": "無関係"
+        },
+        {
+          "value": "減りやすい",
+          "display": "減りやすい"
+        }
+      ],
+      "answer": "減りやすい",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・為替と貿易",
+        "sourceFile": "nyushi_keizai.json"
+      }
+    },
+    {
+      "id": "nyushi_keizai-139",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "為替と貿易",
+      "prompt": "自由貿易のメリットは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "自由貿易で各国の商品が行き来すると、国内では作られていない商品も購入でき、消費者の選択肢が広がります。",
+      "choices": [
+        {
+          "value": "価格高騰のみ",
+          "display": "価格高騰のみ"
+        },
+        {
+          "value": "品物の選択が広がる",
+          "display": "品物の選択が広がる"
+        },
+        {
+          "value": "輸出禁止",
+          "display": "輸出禁止"
+        }
+      ],
+      "answer": "品物の選択が広がる",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・為替と貿易",
+        "sourceFile": "nyushi_keizai.json"
+      }
+    },
+    {
+      "id": "nyushi_keizai-140",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "為替と貿易",
+      "prompt": "経常収支に含まれるのは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "経常収支には、商品の貿易に加え、輸送や旅行などサービスの取引による収支も含まれます。",
+      "choices": [
+        {
+          "value": "選挙結果",
+          "display": "選挙結果"
+        },
+        {
+          "value": "貿易やサービス収支",
+          "display": "貿易やサービス収支"
+        },
+        {
+          "value": "国会",
+          "display": "国会"
+        }
+      ],
+      "answer": "貿易やサービス収支",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・為替と貿易",
+        "sourceFile": "nyushi_keizai.json"
+      }
+    },
+    {
+      "id": "nyushi_keizai-141",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "為替と貿易",
+      "prompt": "多国籍企業の貿易は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "多国籍企業は複数の国に生産拠点や販売先を持つため、国境を越えて商品や部品を取引します。",
+      "choices": [
+        {
+          "value": "国内のみ",
+          "display": "国内のみ"
+        },
+        {
+          "value": "無税",
+          "display": "無税"
+        },
+        {
+          "value": "国境を越える取引",
+          "display": "国境を越える取引"
+        }
+      ],
+      "answer": "国境を越える取引",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・為替と貿易",
+        "sourceFile": "nyushi_keizai.json"
+      }
+    },
+    {
+      "id": "nyushi_keizai-142",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "為替と貿易",
+      "prompt": "原油の多くを日本が輸入する理由は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "日本は国内で産出する原油が少なく、必要な量を国内だけでまかなえないため、多くを海外から輸入しています。",
+      "choices": [
+        {
+          "value": "産油国",
+          "display": "産油国"
+        },
+        {
+          "value": "国内産が少ない",
+          "display": "国内産が少ない"
+        },
+        {
+          "value": "輸出のみ",
+          "display": "輸出のみ"
+        }
+      ],
+      "answer": "国内産が少ない",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・為替と貿易",
+        "sourceFile": "nyushi_keizai.json"
+      }
+    },
+    {
+      "id": "nyushi_keizai-143",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "為替と貿易",
+      "prompt": "円をドルに換える場所は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "円をドルに替える取引は外国為替市場で行われ、円とドルを交換する比率である為替レートが取引に用いられます。",
+      "choices": [
+        {
+          "value": "証券取引所",
+          "display": "証券取引所"
+        },
+        {
+          "value": "外国為替市場",
+          "display": "外国為替市場"
+        },
+        {
+          "value": "商品市場",
+          "display": "商品市場"
+        }
+      ],
+      "answer": "外国為替市場",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・為替と貿易",
+        "sourceFile": "nyushi_keizai.json"
+      }
+    },
+    {
+      "id": "nyushi_keizai-144",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "為替と貿易",
+      "prompt": "FTAの目的は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "FTAは参加国間の関税など貿易の障壁を減らし、国境を越えた商品やサービスの取引を自由にする協定です。",
+      "choices": [
+        {
+          "value": "軍事同盟",
+          "display": "軍事同盟"
+        },
+        {
+          "value": "鎖国",
+          "display": "鎖国"
+        },
+        {
+          "value": "貿易の自由化・協力",
+          "display": "貿易の自由化・協力"
+        }
+      ],
+      "answer": "貿易の自由化・協力",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・為替と貿易",
+        "sourceFile": "nyushi_keizai.json"
+      }
+    },
+    {
+      "id": "nyushi_keizai-145",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "為替と貿易",
+      "prompt": "輸出振興の理由は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "輸出先を広げると、国内企業はより多くの市場で商品を売る機会を得て、生産や事業を拡大しやすくなります。",
+      "choices": [
+        {
+          "value": "輸入禁止",
+          "display": "輸入禁止"
+        },
+        {
+          "value": "国内産業の市場拡大",
+          "display": "国内産業の市場拡大"
+        },
+        {
+          "value": "物価操作",
+          "display": "物価操作"
+        }
+      ],
+      "answer": "国内産業の市場拡大",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・為替と貿易",
+        "sourceFile": "nyushi_keizai.json"
+      }
+    },
+    {
+      "id": "nyushi_keizai-146",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "為替と貿易",
+      "prompt": "貿易相手国が多様化する効果は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "貿易相手国が複数あれば、特定の国との取引が止まったときの影響を抑えられ、供給や販売のリスクを分散できます。",
+      "choices": [
+        {
+          "value": "依存増加",
+          "display": "依存増加"
+        },
+        {
+          "value": "リスク分散",
+          "display": "リスク分散"
+        },
+        {
+          "value": "関税廃止",
+          "display": "関税廃止"
+        }
+      ],
+      "answer": "リスク分散",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・為替と貿易",
+        "sourceFile": "nyushi_keizai.json"
+      }
+    },
+    {
+      "id": "nyushi_keizai-147",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "為替と貿易",
+      "prompt": "訪日外国人の宿泊や買い物による収入は、国際収支のどの項目に入る？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "訪日外国人の旅行に関する支出は、サービス収支の旅行受取に計上される。",
+      "choices": [
+        {
+          "value": "第一次所得収支",
+          "display": "第一次所得収支"
+        },
+        {
+          "value": "サービス収支",
+          "display": "サービス収支"
+        },
+        {
+          "value": "貿易収支",
+          "display": "貿易収支"
+        }
+      ],
+      "answer": "サービス収支",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・為替と貿易",
+        "sourceFile": "nyushi_keizai.json"
+      }
+    },
+    {
+      "id": "nyushi_keizai-148",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "為替と貿易",
+      "prompt": "日本の為替介入を決定する政府機関は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "為替介入は財務大臣の権限で決定し、日本銀行が実務を担う。",
+      "choices": [
+        {
+          "value": "財務省",
+          "display": "財務省"
+        },
+        {
+          "value": "日本銀行",
+          "display": "日本銀行"
+        },
+        {
+          "value": "金融庁",
+          "display": "金融庁"
+        }
+      ],
+      "answer": "財務省",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・為替と貿易",
+        "sourceFile": "nyushi_keizai.json"
+      }
+    },
+    {
+      "id": "nyushi_keizai-149",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "為替と貿易",
+      "prompt": "外貨建て表示の輸入契約で円高になると？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "円高になると同じ外貨額を支払うのに必要な円が少なくなるため、外貨建て輸入品の支払額は減りやすくなります。",
+      "choices": [
+        {
+          "value": "増える",
+          "display": "増える"
+        },
+        {
+          "value": "支払円額は減りやすい",
+          "display": "支払円額は減りやすい"
+        },
+        {
+          "value": "無関係",
+          "display": "無関係"
+        }
+      ],
+      "answer": "支払円額は減りやすい",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・為替と貿易",
+        "sourceFile": "nyushi_keizai.json"
+      }
+    },
+    {
+      "id": "nyushi_keizai-150",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "為替と貿易",
+      "prompt": "輸入者の銀行が条件付きで代金を支払うと約束する書類は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "銀行は信用状に示された条件が満たされれば、輸出者への支払いを約束する。",
+      "choices": [
+        {
+          "value": "船荷証券",
+          "display": "船荷証券"
+        },
+        {
+          "value": "原産地証明書",
+          "display": "原産地証明書"
+        },
+        {
+          "value": "信用状",
+          "display": "信用状"
+        }
+      ],
+      "answer": "信用状",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・為替と貿易",
+        "sourceFile": "nyushi_keizai.json"
+      }
+    }
+  ]
+}

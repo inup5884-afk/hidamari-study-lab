@@ -1,0 +1,4672 @@
+{
+  "schemaVersion": 1,
+  "pack": {
+    "id": "study.content.nyushi_eigo_dokkai",
+    "version": 1,
+    "title": "高校入試 短い英文の読み取り",
+    "mode": "single",
+    "gradeBand": [
+      "中3"
+    ],
+    "settings": {
+      "choiceCount": 3,
+      "shuffleEachPresentation": true
+    },
+    "source": {
+      "path": "content/nyushi_eigo_dokkai.json",
+      "adoptionStatus": "DONE"
+    }
+  },
+  "items": [
+    {
+      "id": "nyushi_eigo_dokkai-001",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "掲示",
+      "prompt": "LIBRARY CLOSED TODAY. Staff training day.\n内容は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "CLOSEDは休館。",
+      "choices": [
+        {
+          "value": "今日は図書館が休館だ。",
+          "display": "今日は図書館が休館だ。"
+        },
+        {
+          "value": "今日は図書館が開館だ。",
+          "display": "今日は図書館が開館だ。"
+        },
+        {
+          "value": "研修は来週行う。",
+          "display": "研修は来週行う。"
+        }
+      ],
+      "answer": "今日は図書館が休館だ。",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・掲示",
+        "sourceFile": "nyushi_eigo_dokkai.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo_dokkai-002",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "掲示",
+      "prompt": "NO SMOKING in this building. Please do not smoke inside.\n内容は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "NO SMOKINGは禁煙。",
+      "choices": [
+        {
+          "value": "建物内で喫煙できる。",
+          "display": "建物内で喫煙できる。"
+        },
+        {
+          "value": "建物内は禁煙だ。",
+          "display": "建物内は禁煙だ。"
+        },
+        {
+          "value": "屋外だけ禁煙だ。",
+          "display": "屋外だけ禁煙だ。"
+        }
+      ],
+      "answer": "建物内は禁煙だ。",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・掲示",
+        "sourceFile": "nyushi_eigo_dokkai.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo_dokkai-003",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "掲示",
+      "prompt": "KEEP QUIET. Exam in progress.\n内容は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "Examは試験。",
+      "choices": [
+        {
+          "value": "試験は終わった。",
+          "display": "試験は終わった。"
+        },
+        {
+          "value": "大声で話してよい。",
+          "display": "大声で話してよい。"
+        },
+        {
+          "value": "試験中なので静かに。",
+          "display": "試験中なので静かに。"
+        }
+      ],
+      "answer": "試験中なので静かに。",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・掲示",
+        "sourceFile": "nyushi_eigo_dokkai.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo_dokkai-004",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "掲示",
+      "prompt": "OPEN 9:00 a.m.–5:00 p.m. Closed at lunch.\n内容は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "Closedは閉まる。",
+      "choices": [
+        {
+          "value": "午前9時から午後5時まで。昼休み閉館。",
+          "display": "午前9時から午後5時まで。昼休み閉館。"
+        },
+        {
+          "value": "午前9時から夜中まで開く。",
+          "display": "午前9時から夜中まで開く。"
+        },
+        {
+          "value": "昼休みも開いている。",
+          "display": "昼休みも開いている。"
+        }
+      ],
+      "answer": "午前9時から午後5時まで。昼休み閉館。",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・掲示",
+        "sourceFile": "nyushi_eigo_dokkai.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo_dokkai-005",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "掲示",
+      "prompt": "Please take off your shoes. Put them on the shelf.\n内容は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "take offは脱ぐ。",
+      "choices": [
+        {
+          "value": "靴を履いたままでよい。",
+          "display": "靴を履いたままでよい。"
+        },
+        {
+          "value": "靴を脱いでください。",
+          "display": "靴を脱いでください。"
+        },
+        {
+          "value": "棚に置かなくてよい。",
+          "display": "棚に置かなくてよい。"
+        }
+      ],
+      "answer": "靴を脱いでください。",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・掲示",
+        "sourceFile": "nyushi_eigo_dokkai.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo_dokkai-006",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "掲示",
+      "prompt": "WET FLOOR. Walk carefully.\n内容は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "WETは濡れた。",
+      "choices": [
+        {
+          "value": "床は乾いている。",
+          "display": "床は乾いている。"
+        },
+        {
+          "value": "走ってよい。",
+          "display": "走ってよい。"
+        },
+        {
+          "value": "床が濡れている。気をつけて。",
+          "display": "床が濡れている。気をつけて。"
+        }
+      ],
+      "answer": "床が濡れている。気をつけて。",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・掲示",
+        "sourceFile": "nyushi_eigo_dokkai.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo_dokkai-007",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "掲示",
+      "prompt": "OUT OF ORDER. The elevator is broken. Use the stairs.\n内容は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "OUT OF ORDERは故障。",
+      "choices": [
+        {
+          "value": "故障中。階段を使う。",
+          "display": "故障中。階段を使う。"
+        },
+        {
+          "value": "エレベーターは使える。",
+          "display": "エレベーターは使える。"
+        },
+        {
+          "value": "出口は右だ。",
+          "display": "出口は右だ。"
+        }
+      ],
+      "answer": "故障中。階段を使う。",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・掲示",
+        "sourceFile": "nyushi_eigo_dokkai.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo_dokkai-008",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "掲示",
+      "prompt": "50% OFF today only. Sale ends tonight.\n内容は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "today onlyは今日限り。",
+      "choices": [
+        {
+          "value": "いつも半額だ。",
+          "display": "いつも半額だ。"
+        },
+        {
+          "value": "今日だけ半額セール。",
+          "display": "今日だけ半額セール。"
+        },
+        {
+          "value": "明日からセールだ。",
+          "display": "明日からセールだ。"
+        }
+      ],
+      "answer": "今日だけ半額セール。",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・掲示",
+        "sourceFile": "nyushi_eigo_dokkai.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo_dokkai-009",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "掲示",
+      "prompt": "Lost and found: go to the office. Ask the staff there.\n内容は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "lost and foundは忘れ物。",
+      "choices": [
+        {
+          "value": "忘れ物は公園へ。",
+          "display": "忘れ物は公園へ。"
+        },
+        {
+          "value": "事務室は閉まっている。",
+          "display": "事務室は閉まっている。"
+        },
+        {
+          "value": "忘れ物は事務室へ。",
+          "display": "忘れ物は事務室へ。"
+        }
+      ],
+      "answer": "忘れ物は事務室へ。",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・掲示",
+        "sourceFile": "nyushi_eigo_dokkai.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo_dokkai-010",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "掲示",
+      "prompt": "Students only. No visitors.\n内容は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "visitorsは見学客。",
+      "choices": [
+        {
+          "value": "生徒のみ。見学者不可。",
+          "display": "生徒のみ。見学者不可。"
+        },
+        {
+          "value": "誰でも入れる。",
+          "display": "誰でも入れる。"
+        },
+        {
+          "value": "先生だけ入れる。",
+          "display": "先生だけ入れる。"
+        }
+      ],
+      "answer": "生徒のみ。見学者不可。",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・掲示",
+        "sourceFile": "nyushi_eigo_dokkai.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo_dokkai-011",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "掲示",
+      "prompt": "NO PHOTOS allowed here. Camera use is not OK.\n内容は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "NO PHOTOSは撮影禁止。",
+      "choices": [
+        {
+          "value": "写真を撮ってよい。",
+          "display": "写真を撮ってよい。"
+        },
+        {
+          "value": "写真撮影禁止。",
+          "display": "写真撮影禁止。"
+        },
+        {
+          "value": "音声録音だけ禁止だ。",
+          "display": "音声録音だけ禁止だ。"
+        }
+      ],
+      "answer": "写真撮影禁止。",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・掲示",
+        "sourceFile": "nyushi_eigo_dokkai.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo_dokkai-012",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "掲示",
+      "prompt": "Return books by Friday. Late books may get a fine.\n内容は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "Returnは返す。",
+      "choices": [
+        {
+          "value": "金曜に借りる。",
+          "display": "金曜に借りる。"
+        },
+        {
+          "value": "延滞料はかからない。",
+          "display": "延滞料はかからない。"
+        },
+        {
+          "value": "金曜までに本を返す。",
+          "display": "金曜までに本を返す。"
+        }
+      ],
+      "answer": "金曜までに本を返す。",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・掲示",
+        "sourceFile": "nyushi_eigo_dokkai.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo_dokkai-013",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "掲示",
+      "prompt": "Meeting Room A, 2nd floor. Please be quiet inside.\n内容は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "2nd floorは2階。",
+      "choices": [
+        {
+          "value": "会議室Aは2階。",
+          "display": "会議室Aは2階。"
+        },
+        {
+          "value": "会議室Aは1階だ。",
+          "display": "会議室Aは1階だ。"
+        },
+        {
+          "value": "大声で話してよい。",
+          "display": "大声で話してよい。"
+        }
+      ],
+      "answer": "会議室Aは2階。",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・掲示",
+        "sourceFile": "nyushi_eigo_dokkai.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo_dokkai-014",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "掲示",
+      "prompt": "FIRE EXIT. Keep this clear. Do not put bags here.\n内容は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "Keep clearは塞がない。",
+      "choices": [
+        {
+          "value": "荷物を置いてよい。",
+          "display": "荷物を置いてよい。"
+        },
+        {
+          "value": "非常口の前を塞がない。",
+          "display": "非常口の前を塞がない。"
+        },
+        {
+          "value": "非常口で待ってよい。",
+          "display": "非常口で待ってよい。"
+        }
+      ],
+      "answer": "非常口の前を塞がない。",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・掲示",
+        "sourceFile": "nyushi_eigo_dokkai.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo_dokkai-015",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "掲示",
+      "prompt": "Wash your hands before eating. Soap is near the sink.\n内容は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "before eatingは食前。",
+      "choices": [
+        {
+          "value": "食後に手を洗う。",
+          "display": "食後に手を洗う。"
+        },
+        {
+          "value": "手を洗わなくてよい。",
+          "display": "手を洗わなくてよい。"
+        },
+        {
+          "value": "食事前に手を洗う。",
+          "display": "食事前に手を洗う。"
+        }
+      ],
+      "answer": "食事前に手を洗う。",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・掲示",
+        "sourceFile": "nyushi_eigo_dokkai.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo_dokkai-016",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "掲示",
+      "prompt": "STAFF ONLY beyond this point. Students, please stop here.\n内容は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "STAFF ONLYは職員専用。",
+      "choices": [
+        {
+          "value": "ここから先は職員のみ。",
+          "display": "ここから先は職員のみ。"
+        },
+        {
+          "value": "誰でも入れる。",
+          "display": "誰でも入れる。"
+        },
+        {
+          "value": "生徒も入れる。",
+          "display": "生徒も入れる。"
+        }
+      ],
+      "answer": "ここから先は職員のみ。",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・掲示",
+        "sourceFile": "nyushi_eigo_dokkai.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo_dokkai-017",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "掲示",
+      "prompt": "Bag check required at entrance. Please open your bag.\n内容は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "requiredは必要。",
+      "choices": [
+        {
+          "value": "かばん検査はない。",
+          "display": "かばん検査はない。"
+        },
+        {
+          "value": "入口でかばん検査。",
+          "display": "入口でかばん検査。"
+        },
+        {
+          "value": "出口で検査する。",
+          "display": "出口で検査する。"
+        }
+      ],
+      "answer": "入口でかばん検査。",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・掲示",
+        "sourceFile": "nyushi_eigo_dokkai.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo_dokkai-018",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "掲示",
+      "prompt": "Last train leaves at 11 p.m. Plan your trip home early.\n内容は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "Last trainは最終。",
+      "choices": [
+        {
+          "value": "最終は午前11時だ。",
+          "display": "最終は午前11時だ。"
+        },
+        {
+          "value": "電車は運休だ。",
+          "display": "電車は運休だ。"
+        },
+        {
+          "value": "最終電車は午後11時発。",
+          "display": "最終電車は午後11時発。"
+        }
+      ],
+      "answer": "最終電車は午後11時発。",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・掲示",
+        "sourceFile": "nyushi_eigo_dokkai.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo_dokkai-019",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "掲示",
+      "prompt": "POOL CLOSED due to rain. Lessons move to the gym today.\n内容は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "due toは〜のため。",
+      "choices": [
+        {
+          "value": "雨のためプール閉鎖。",
+          "display": "雨のためプール閉鎖。"
+        },
+        {
+          "value": "プールは開いている。",
+          "display": "プールは開いている。"
+        },
+        {
+          "value": "晴れのため閉鎖だ。",
+          "display": "晴れのため閉鎖だ。"
+        }
+      ],
+      "answer": "雨のためプール閉鎖。",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・掲示",
+        "sourceFile": "nyushi_eigo_dokkai.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo_dokkai-020",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "掲示",
+      "prompt": "Homework due Monday morning. Turn it in at homeroom.\n内容は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "dueは締切。",
+      "choices": [
+        {
+          "value": "宿題は金曜まで。",
+          "display": "宿題は金曜まで。"
+        },
+        {
+          "value": "宿題は月曜の朝まで。",
+          "display": "宿題は月曜の朝まで。"
+        },
+        {
+          "value": "提出は不要だ。",
+          "display": "提出は不要だ。"
+        }
+      ],
+      "answer": "宿題は月曜の朝まで。",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・掲示",
+        "sourceFile": "nyushi_eigo_dokkai.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo_dokkai-021",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "掲示",
+      "prompt": "Assembly in the gym at 9 a.m. Bring your student handbook.\n内容は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "Assemblyは集会。",
+      "choices": [
+        {
+          "value": "午後9時に集会だ。",
+          "display": "午後9時に集会だ。"
+        },
+        {
+          "value": "教室で集会する。",
+          "display": "教室で集会する。"
+        },
+        {
+          "value": "午前9時体育館で集会。",
+          "display": "午前9時体育館で集会。"
+        }
+      ],
+      "answer": "午前9時体育館で集会。",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・掲示",
+        "sourceFile": "nyushi_eigo_dokkai.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo_dokkai-022",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "掲示",
+      "prompt": "ID card required for entry. Show it at the desk.\n内容は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "ID cardは身分証。",
+      "choices": [
+        {
+          "value": "入場に身分証が必要。",
+          "display": "入場に身分証が必要。"
+        },
+        {
+          "value": "身分証は不要だ。",
+          "display": "身分証は不要だ。"
+        },
+        {
+          "value": "料金が必要だ。",
+          "display": "料金が必要だ。"
+        }
+      ],
+      "answer": "入場に身分証が必要。",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・掲示",
+        "sourceFile": "nyushi_eigo_dokkai.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo_dokkai-023",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "掲示",
+      "prompt": "No food. Drinks OK.\n内容は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "No foodは食べ物不可。",
+      "choices": [
+        {
+          "value": "飲み物も禁止だ。",
+          "display": "飲み物も禁止だ。"
+        },
+        {
+          "value": "食べ物禁止。飲み物可。",
+          "display": "食べ物禁止。飲み物可。"
+        },
+        {
+          "value": "どちらも可。",
+          "display": "どちらも可。"
+        }
+      ],
+      "answer": "食べ物禁止。飲み物可。",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・掲示",
+        "sourceFile": "nyushi_eigo_dokkai.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo_dokkai-024",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "掲示",
+      "prompt": "Elevator under repair today. Please use the stairs on the right.\n内容は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "under repairは修理中。",
+      "choices": [
+        {
+          "value": "エレベーターは使える。",
+          "display": "エレベーターは使える。"
+        },
+        {
+          "value": "明日から修理だ。",
+          "display": "明日から修理だ。"
+        },
+        {
+          "value": "今日エレベーター修理中。",
+          "display": "今日エレベーター修理中。"
+        }
+      ],
+      "answer": "今日エレベーター修理中。",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・掲示",
+        "sourceFile": "nyushi_eigo_dokkai.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo_dokkai-025",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "掲示",
+      "prompt": "Use the book return box. Do not leave books on the desk.\n内容は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "return boxは返却箱。",
+      "choices": [
+        {
+          "value": "返却ボックスに入れる。",
+          "display": "返却ボックスに入れる。"
+        },
+        {
+          "value": "机の上に置いてよい。",
+          "display": "机の上に置いてよい。"
+        },
+        {
+          "value": "事務室に返す。",
+          "display": "事務室に返す。"
+        }
+      ],
+      "answer": "返却ボックスに入れる。",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・掲示",
+        "sourceFile": "nyushi_eigo_dokkai.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo_dokkai-026",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "掲示",
+      "prompt": "Volunteers wanted after school. Sign up in Room 201.\n内容は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "Volunteersは募集。",
+      "choices": [
+        {
+          "value": "放課後は募集しない。",
+          "display": "放課後は募集しない。"
+        },
+        {
+          "value": "放課後ボランティア募集。",
+          "display": "放課後ボランティア募集。"
+        },
+        {
+          "value": "明日の朝募集だ。",
+          "display": "明日の朝募集だ。"
+        }
+      ],
+      "answer": "放課後ボランティア募集。",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・掲示",
+        "sourceFile": "nyushi_eigo_dokkai.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo_dokkai-027",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "掲示",
+      "prompt": "Photo contest ends this Friday. Send photos by email.\n内容は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "endsは終了。",
+      "choices": [
+        {
+          "value": "来週金曜までだ。",
+          "display": "来週金曜までだ。"
+        },
+        {
+          "value": "もう終わった。",
+          "display": "もう終わった。"
+        },
+        {
+          "value": "写真コンテストは今週金曜まで。",
+          "display": "写真コンテストは今週金曜まで。"
+        }
+      ],
+      "answer": "写真コンテストは今週金曜まで。",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・掲示",
+        "sourceFile": "nyushi_eigo_dokkai.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo_dokkai-028",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "掲示",
+      "prompt": "Buses are delayed. Sorry for the trouble today.\n内容は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "delayedは遅延。",
+      "choices": [
+        {
+          "value": "バスは遅れている。",
+          "display": "バスは遅れている。"
+        },
+        {
+          "value": "バスは定刻だ。",
+          "display": "バスは定刻だ。"
+        },
+        {
+          "value": "バスは運休だ。",
+          "display": "バスは運休だ。"
+        }
+      ],
+      "answer": "バスは遅れている。",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・掲示",
+        "sourceFile": "nyushi_eigo_dokkai.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo_dokkai-029",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "掲示",
+      "prompt": "Separate trash for recycling. Plastic goes in the blue box.\n内容は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "recyclingは再利用。",
+      "choices": [
+        {
+          "value": "ごみは混ぜてよい。",
+          "display": "ごみは混ぜてよい。"
+        },
+        {
+          "value": "リサイクル用にごみを分ける。",
+          "display": "リサイクル用にごみを分ける。"
+        },
+        {
+          "value": "青い箱は燃えるごみだ。",
+          "display": "青い箱は燃えるごみだ。"
+        }
+      ],
+      "answer": "リサイクル用にごみを分ける。",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・掲示",
+        "sourceFile": "nyushi_eigo_dokkai.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo_dokkai-030",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "掲示",
+      "prompt": "SILENCE in the reading room. Phones must be off.\n内容は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "SILENCEは静かに。",
+      "choices": [
+        {
+          "value": "大声で話してよい。",
+          "display": "大声で話してよい。"
+        },
+        {
+          "value": "音楽を流してよい。",
+          "display": "音楽を流してよい。"
+        },
+        {
+          "value": "閲覧室では沈黙。",
+          "display": "閲覧室では沈黙。"
+        }
+      ],
+      "answer": "閲覧室では沈黙。",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・掲示",
+        "sourceFile": "nyushi_eigo_dokkai.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo_dokkai-031",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "メール",
+      "prompt": "Subject: Practice canceled. Hi Ken. Today's soccer practice is off. Meet online at 7.\n内容は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "practice is offは中止。",
+      "choices": [
+        {
+          "value": "今日のサッカー練習は中止だ。",
+          "display": "今日のサッカー練習は中止だ。"
+        },
+        {
+          "value": "練習は午後3時からだ。",
+          "display": "練習は午後3時からだ。"
+        },
+        {
+          "value": "オンラインは使わない。",
+          "display": "オンラインは使わない。"
+        }
+      ],
+      "answer": "今日のサッカー練習は中止だ。",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・メール",
+        "sourceFile": "nyushi_eigo_dokkai.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo_dokkai-032",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "メール",
+      "prompt": "Dear Ms. Brown. I will be absent tomorrow. I have a fever. Yuki\n内容は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "absentは欠席。",
+      "choices": [
+        {
+          "value": "明日は遅刻する。",
+          "display": "明日は遅刻する。"
+        },
+        {
+          "value": "明日は休むと連絡している。",
+          "display": "明日は休むと連絡している。"
+        },
+        {
+          "value": "熱はないと書いている。",
+          "display": "熱はないと書いている。"
+        }
+      ],
+      "answer": "明日は休むと連絡している。",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・メール",
+        "sourceFile": "nyushi_eigo_dokkai.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo_dokkai-033",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "メール",
+      "prompt": "To all members. Bring your own lunch Saturday. The shop will be closed.\n内容は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "bring your ownは持参。",
+      "choices": [
+        {
+          "value": "土曜は給食がある。",
+          "display": "土曜は給食がある。"
+        },
+        {
+          "value": "店は開いている。",
+          "display": "店は開いている。"
+        },
+        {
+          "value": "土曜は弁当を持参する。",
+          "display": "土曜は弁当を持参する。"
+        }
+      ],
+      "answer": "土曜は弁当を持参する。",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・メール",
+        "sourceFile": "nyushi_eigo_dokkai.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo_dokkai-034",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "メール",
+      "prompt": "Hi Dad. Can you pick me up at 5 p.m.? My bag is heavy. Thanks.\n内容は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "pick me upは迎え。",
+      "choices": [
+        {
+          "value": "午後5時に迎えを頼んでいる。",
+          "display": "午後5時に迎えを頼んでいる。"
+        },
+        {
+          "value": "午前5時に迎えを頼む。",
+          "display": "午前5時に迎えを頼む。"
+        },
+        {
+          "value": "かばんは軽いと言う。",
+          "display": "かばんは軽いと言う。"
+        }
+      ],
+      "answer": "午後5時に迎えを頼んでいる。",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・メール",
+        "sourceFile": "nyushi_eigo_dokkai.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo_dokkai-035",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "メール",
+      "prompt": "Reminder: Science report due this Wednesday. Upload the file by 8 p.m.\n内容は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "uploadはアップロード。",
+      "choices": [
+        {
+          "value": "金曜が締切だ。",
+          "display": "金曜が締切だ。"
+        },
+        {
+          "value": "水曜までに理科レポート提出。",
+          "display": "水曜までに理科レポート提出。"
+        },
+        {
+          "value": "紙で提出する。",
+          "display": "紙で提出する。"
+        }
+      ],
+      "answer": "水曜までに理科レポート提出。",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・メール",
+        "sourceFile": "nyushi_eigo_dokkai.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo_dokkai-036",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "メール",
+      "prompt": "Sorry I'm late. The train stopped for twenty minutes. I'll join at break.\n内容は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "stoppedは停止。",
+      "choices": [
+        {
+          "value": "電車は定刻だった。",
+          "display": "電車は定刻だった。"
+        },
+        {
+          "value": "休み時間に来ない。",
+          "display": "休み時間に来ない。"
+        },
+        {
+          "value": "電車が止まり遅れたと連絡。",
+          "display": "電車が止まり遅れたと連絡。"
+        }
+      ],
+      "answer": "電車が止まり遅れたと連絡。",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・メール",
+        "sourceFile": "nyushi_eigo_dokkai.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo_dokkai-037",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "メール",
+      "prompt": "Club trip payment is 2,000 yen. Pay at the office by Thursday.\n内容は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "paymentは支払い。",
+      "choices": [
+        {
+          "value": "部活行事で2000円を木曜まで集金。",
+          "display": "部活行事で2000円を木曜まで集金。"
+        },
+        {
+          "value": "金曜までと書いている。",
+          "display": "金曜までと書いている。"
+        },
+        {
+          "value": "500円だ。",
+          "display": "500円だ。"
+        }
+      ],
+      "answer": "部活行事で2000円を木曜まで集金。",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・メール",
+        "sourceFile": "nyushi_eigo_dokkai.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo_dokkai-038",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "メール",
+      "prompt": "Your order has shipped. It will arrive on Tuesday morning.\n内容は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "shippedは発送。",
+      "choices": [
+        {
+          "value": "まだ発送されていない。",
+          "display": "まだ発送されていない。"
+        },
+        {
+          "value": "注文品が発送され火曜朝届く。",
+          "display": "注文品が発送され火曜朝届く。"
+        },
+        {
+          "value": "水曜届けだ。",
+          "display": "水曜届けだ。"
+        }
+      ],
+      "answer": "注文品が発送され火曜朝届く。",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・メール",
+        "sourceFile": "nyushi_eigo_dokkai.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo_dokkai-039",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "メール",
+      "prompt": "Meeting moved to Room 302. Same time, 4:30 p.m. See you there.\n内容は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "movedは移動。",
+      "choices": [
+        {
+          "value": "時間が変わった。",
+          "display": "時間が変わった。"
+        },
+        {
+          "value": "会議は中止だ。",
+          "display": "会議は中止だ。"
+        },
+        {
+          "value": "会議室が302に変わった。",
+          "display": "会議室が302に変わった。"
+        }
+      ],
+      "answer": "会議室が302に変わった。",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・メール",
+        "sourceFile": "nyushi_eigo_dokkai.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo_dokkai-040",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "メール",
+      "prompt": "Thanks for the photos. I shared them with our class page.\n内容は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "sharedは共有。",
+      "choices": [
+        {
+          "value": "写真を共有したと返信している。",
+          "display": "写真を共有したと返信している。"
+        },
+        {
+          "value": "写真を削除した。",
+          "display": "写真を削除した。"
+        },
+        {
+          "value": "クラスに見せていない。",
+          "display": "クラスに見せていない。"
+        }
+      ],
+      "answer": "写真を共有したと返信している。",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・メール",
+        "sourceFile": "nyushi_eigo_dokkai.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo_dokkai-041",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "メール",
+      "prompt": "Please reply by Friday if you can come. We need a head count.\n内容は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "if you can come は「参加できる場合は」、head count は「人数」。",
+      "choices": [
+        {
+          "value": "返信は不要だ。",
+          "display": "返信は不要だ。"
+        },
+        {
+          "value": "参加できる場合は金曜までに返信してほしい。人数を確認するためだ。",
+          "display": "参加できる場合は金曜までに返信してほしい。人数を確認するためだ。"
+        },
+        {
+          "value": "人数は関係ない。",
+          "display": "人数は関係ない。"
+        }
+      ],
+      "answer": "参加できる場合は金曜までに返信してほしい。人数を確認するためだ。",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・メール",
+        "sourceFile": "nyushi_eigo_dokkai.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo_dokkai-042",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "メール",
+      "prompt": "Lost: blue water bottle in the gym. Contact me if you find it.\n内容は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "lostは紛失。",
+      "choices": [
+        {
+          "value": "教室でなくした。",
+          "display": "教室でなくした。"
+        },
+        {
+          "value": "見つかったと連絡。",
+          "display": "見つかったと連絡。"
+        },
+        {
+          "value": "体育館で水筒をなくしたと連絡。",
+          "display": "体育館で水筒をなくしたと連絡。"
+        }
+      ],
+      "answer": "体育館で水筒をなくしたと連絡。",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・メール",
+        "sourceFile": "nyushi_eigo_dokkai.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo_dokkai-043",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "メール",
+      "prompt": "Weather looks bad. The picnic may be postponed. Wait for news.\n内容は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "postponedは延期。",
+      "choices": [
+        {
+          "value": "ピクニックが延期かもしれない。",
+          "display": "ピクニックが延期かもしれない。"
+        },
+        {
+          "value": "必ず行う。",
+          "display": "必ず行う。"
+        },
+        {
+          "value": "中止だと断言している。",
+          "display": "中止だと断言している。"
+        }
+      ],
+      "answer": "ピクニックが延期かもしれない。",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・メール",
+        "sourceFile": "nyushi_eigo_dokkai.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo_dokkai-044",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "メール",
+      "prompt": "Great job at the contest. Our team got second place.\n内容は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "second placeは2位。",
+      "choices": [
+        {
+          "value": "1位だった。",
+          "display": "1位だった。"
+        },
+        {
+          "value": "コンテストで2位だったと報告。",
+          "display": "コンテストで2位だったと報告。"
+        },
+        {
+          "value": "参加しなかった。",
+          "display": "参加しなかった。"
+        }
+      ],
+      "answer": "コンテストで2位だったと報告。",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・メール",
+        "sourceFile": "nyushi_eigo_dokkai.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo_dokkai-045",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "メール",
+      "prompt": "Library books: return them before the holiday. No fines this week.\n内容は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "finesは延滞料。",
+      "choices": [
+        {
+          "value": "休み後でよい。",
+          "display": "休み後でよい。"
+        },
+        {
+          "value": "今週も延滞料がかかる。",
+          "display": "今週も延滞料がかかる。"
+        },
+        {
+          "value": "休み前に本を返すよう連絡。",
+          "display": "休み前に本を返すよう連絡。"
+        }
+      ],
+      "answer": "休み前に本を返すよう連絡。",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・メール",
+        "sourceFile": "nyushi_eigo_dokkai.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo_dokkai-046",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "メール",
+      "prompt": "New password is in the attached file. Change it today.\n内容は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "attachedは添付。",
+      "choices": [
+        {
+          "value": "パスワード変更を指示している。",
+          "display": "パスワード変更を指示している。"
+        },
+        {
+          "value": "パスワードは同じだ。",
+          "display": "パスワードは同じだ。"
+        },
+        {
+          "value": "明日まででよい。",
+          "display": "明日まででよい。"
+        }
+      ],
+      "answer": "パスワード変更を指示している。",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・メール",
+        "sourceFile": "nyushi_eigo_dokkai.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo_dokkai-047",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "メール",
+      "prompt": "I finished the group slides. Check page 4 for my part.\n内容は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "finishedは完了。",
+      "choices": [
+        {
+          "value": "まだ終わっていない。",
+          "display": "まだ終わっていない。"
+        },
+        {
+          "value": "スライドの自分の部分は4ページだ。",
+          "display": "スライドの自分の部分は4ページだ。"
+        },
+        {
+          "value": "3ページだ。",
+          "display": "3ページだ。"
+        }
+      ],
+      "answer": "スライドの自分の部分は4ページだ。",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・メール",
+        "sourceFile": "nyushi_eigo_dokkai.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo_dokkai-048",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "メール",
+      "prompt": "Host family dinner is at 6:30. Wear something nice.\n内容は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "host familyはホスト。",
+      "choices": [
+        {
+          "value": "朝食の案内だ。",
+          "display": "朝食の案内だ。"
+        },
+        {
+          "value": "服装指定はない。",
+          "display": "服装指定はない。"
+        },
+        {
+          "value": "6時半にホスト家族と夕食。",
+          "display": "6時半にホスト家族と夕食。"
+        }
+      ],
+      "answer": "6時半にホスト家族と夕食。",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・メール",
+        "sourceFile": "nyushi_eigo_dokkai.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo_dokkai-049",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "メール",
+      "prompt": "The museum ticket is free for students. Show your school ID.\n内容は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "freeは無料。",
+      "choices": [
+        {
+          "value": "学生証で入館無料だ。",
+          "display": "学生証で入館無料だ。"
+        },
+        {
+          "value": "チケットは有料だ。",
+          "display": "チケットは有料だ。"
+        },
+        {
+          "value": "身分証は不要だ。",
+          "display": "身分証は不要だ。"
+        }
+      ],
+      "answer": "学生証で入館無料だ。",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・メール",
+        "sourceFile": "nyushi_eigo_dokkai.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo_dokkai-050",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "メール",
+      "prompt": "Can we swap lab partners? I have a schedule clash.\n内容は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "swapは入れ替え。",
+      "choices": [
+        {
+          "value": "休みを取る。",
+          "display": "休みを取る。"
+        },
+        {
+          "value": "実験のペア変更を頼んでいる。",
+          "display": "実験のペア変更を頼んでいる。"
+        },
+        {
+          "value": "衝突はないと言う。",
+          "display": "衝突はないと言う。"
+        }
+      ],
+      "answer": "実験のペア変更を頼んでいる。",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・メール",
+        "sourceFile": "nyushi_eigo_dokkai.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo_dokkai-051",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "メール",
+      "prompt": "Bus leaves school at 8:15 sharp. Don't be late.\n内容は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "sharpはちょうど。",
+      "choices": [
+        {
+          "value": "8時30分発だ。",
+          "display": "8時30分発だ。"
+        },
+        {
+          "value": "学校を出ない。",
+          "display": "学校を出ない。"
+        },
+        {
+          "value": "8時15分にバス出発。",
+          "display": "8時15分にバス出発。"
+        }
+      ],
+      "answer": "8時15分にバス出発。",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・メール",
+        "sourceFile": "nyushi_eigo_dokkai.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo_dokkai-052",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "メール",
+      "prompt": "Your essay feedback is ready. Read the comments tonight.\n内容は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "feedbackはフィードバック。",
+      "choices": [
+        {
+          "value": "作文の添削ができたと連絡。",
+          "display": "作文の添削ができたと連絡。"
+        },
+        {
+          "value": "まだできていない。",
+          "display": "まだできていない。"
+        },
+        {
+          "value": "明日読めばよい。",
+          "display": "明日読めばよい。"
+        }
+      ],
+      "answer": "作文の添削ができたと連絡。",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・メール",
+        "sourceFile": "nyushi_eigo_dokkai.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo_dokkai-053",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "メール",
+      "prompt": "Fundraising goal reached. Thank you for every donation.\n内容は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "donationは寄付。",
+      "choices": [
+        {
+          "value": "目標に届いていない。",
+          "display": "目標に届いていない。"
+        },
+        {
+          "value": "寄付目標を達成したと感謝。",
+          "display": "寄付目標を達成したと感謝。"
+        },
+        {
+          "value": "寄付は不要だ。",
+          "display": "寄付は不要だ。"
+        }
+      ],
+      "answer": "寄付目標を達成したと感謝。",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・メール",
+        "sourceFile": "nyushi_eigo_dokkai.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo_dokkai-054",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "メール",
+      "prompt": "Headphones required for the listening test Friday.\n内容は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "requiredは必須。",
+      "choices": [
+        {
+          "value": "ヘッドホン禁止だ。",
+          "display": "ヘッドホン禁止だ。"
+        },
+        {
+          "value": "月曜の試験だ。",
+          "display": "月曜の試験だ。"
+        },
+        {
+          "value": "金曜のリスニングはヘッドホン必須。",
+          "display": "金曜のリスニングはヘッドホン必須。"
+        }
+      ],
+      "answer": "金曜のリスニングはヘッドホン必須。",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・メール",
+        "sourceFile": "nyushi_eigo_dokkai.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo_dokkai-055",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "メール",
+      "prompt": "Cafeteria menu next week is on the website. Veggie options added.\n内容は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "Veggie options added は野菜料理が加わったということ。",
+      "choices": [
+        {
+          "value": "来週の食堂メニューはサイトに載り、野菜料理が加わった。",
+          "display": "来週の食堂メニューはサイトに載り、野菜料理が加わった。"
+        },
+        {
+          "value": "紙のみだ。",
+          "display": "紙のみだ。"
+        },
+        {
+          "value": "肉料理だけだ。",
+          "display": "肉料理だけだ。"
+        }
+      ],
+      "answer": "来週の食堂メニューはサイトに載り、野菜料理が加わった。",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・メール",
+        "sourceFile": "nyushi_eigo_dokkai.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo_dokkai-056",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "メール",
+      "prompt": "I left my textbook in your room. May I get it tonight?\n内容は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "leftは置いてきた。",
+      "choices": [
+        {
+          "value": "あなたの部屋で本を借りた。",
+          "display": "あなたの部屋で本を借りた。"
+        },
+        {
+          "value": "あなたの部屋に教科書を置いてきた。今夜取りに行ってよいか。",
+          "display": "あなたの部屋に教科書を置いてきた。今夜取りに行ってよいか。"
+        },
+        {
+          "value": "明日でなく今夜は無理だ。",
+          "display": "明日でなく今夜は無理だ。"
+        }
+      ],
+      "answer": "あなたの部屋に教科書を置いてきた。今夜取りに行ってよいか。",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・メール",
+        "sourceFile": "nyushi_eigo_dokkai.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo_dokkai-057",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "メール",
+      "prompt": "Rehearsal ends early today at 4 p.m. Parents pick up at the gate.\n内容は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "rehearsalはリハ。",
+      "choices": [
+        {
+          "value": "6時までだ。",
+          "display": "6時までだ。"
+        },
+        {
+          "value": "迎えは不要だ。",
+          "display": "迎えは不要だ。"
+        },
+        {
+          "value": "リハーサルは4時終わり。",
+          "display": "リハーサルは4時終わり。"
+        }
+      ],
+      "answer": "リハーサルは4時終わり。",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・メール",
+        "sourceFile": "nyushi_eigo_dokkai.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo_dokkai-058",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "メール",
+      "prompt": "Save water during the drill. Taps will be off for an hour.\n内容は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "drillは訓練。",
+      "choices": [
+        {
+          "value": "断水訓練で一時間水道が止まる。",
+          "display": "断水訓練で一時間水道が止まる。"
+        },
+        {
+          "value": "水道は使える。",
+          "display": "水道は使える。"
+        },
+        {
+          "value": "10分だけだ。",
+          "display": "10分だけだ。"
+        }
+      ],
+      "answer": "断水訓練で一時間水道が止まる。",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・メール",
+        "sourceFile": "nyushi_eigo_dokkai.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo_dokkai-059",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "メール",
+      "prompt": "Congratulations on passing the audition. Welcome to the choir.\n内容は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "auditionは試験。",
+      "choices": [
+        {
+          "value": "不合格だった。",
+          "display": "不合格だった。"
+        },
+        {
+          "value": "オーディション合格を祝っている。",
+          "display": "オーディション合格を祝っている。"
+        },
+        {
+          "value": "合唱団に入れない。",
+          "display": "合唱団に入れない。"
+        }
+      ],
+      "answer": "オーディション合格を祝っている。",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・メール",
+        "sourceFile": "nyushi_eigo_dokkai.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo_dokkai-060",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "メール",
+      "prompt": "Please print the consent form. Your parent must sign it.\n内容は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "consent formは同意書。",
+      "choices": [
+        {
+          "value": "署名は不要だ。",
+          "display": "署名は不要だ。"
+        },
+        {
+          "value": "先生が署名する。",
+          "display": "先生が署名する。"
+        },
+        {
+          "value": "同意書に保護者署名が必要だ。",
+          "display": "同意書に保護者署名が必要だ。"
+        }
+      ],
+      "answer": "同意書に保護者署名が必要だ。",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・メール",
+        "sourceFile": "nyushi_eigo_dokkai.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo_dokkai-061",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "日記",
+      "prompt": "March 3. It rained all day. I stayed home and read a long novel.\n内容は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "stayed homeは家にいた。",
+      "choices": [
+        {
+          "value": "一日中雨で家で小説を読んだ。",
+          "display": "一日中雨で家で小説を読んだ。"
+        },
+        {
+          "value": "晴れて公園に行った。",
+          "display": "晴れて公園に行った。"
+        },
+        {
+          "value": "短い漫画しか読まない。",
+          "display": "短い漫画しか読まない。"
+        }
+      ],
+      "answer": "一日中雨で家で小説を読んだ。",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・日記",
+        "sourceFile": "nyushi_eigo_dokkai.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo_dokkai-062",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "日記",
+      "prompt": "Today I met my cousin from Osaka. We talked about school clubs.\n内容は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "cousinはいとこ。",
+      "choices": [
+        {
+          "value": "いとこに会わなかった。",
+          "display": "いとこに会わなかった。"
+        },
+        {
+          "value": "大阪のいとこと会い部活の話をした。",
+          "display": "大阪のいとこと会い部活の話をした。"
+        },
+        {
+          "value": "東京のいとこだ。",
+          "display": "東京のいとこだ。"
+        }
+      ],
+      "answer": "大阪のいとこと会い部活の話をした。",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・日記",
+        "sourceFile": "nyushi_eigo_dokkai.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo_dokkai-063",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "日記",
+      "prompt": "I tried cooking curry for the first time. It was spicy but good.\n内容は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "for the first timeは初めて。",
+      "choices": [
+        {
+          "value": "カレーを食べに行った。",
+          "display": "カレーを食べに行った。"
+        },
+        {
+          "value": "甘くてまずかった。",
+          "display": "甘くてまずかった。"
+        },
+        {
+          "value": "初めてカレーを作った。",
+          "display": "初めてカレーを作った。"
+        }
+      ],
+      "answer": "初めてカレーを作った。",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・日記",
+        "sourceFile": "nyushi_eigo_dokkai.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo_dokkai-064",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "日記",
+      "prompt": "Our team lost the game, but I scored one goal.\n内容は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "scoredは得点。",
+      "choices": [
+        {
+          "value": "試合は負けたが自分は1点入れた。",
+          "display": "試合は負けたが自分は1点入れた。"
+        },
+        {
+          "value": "試合に勝った。",
+          "display": "試合に勝った。"
+        },
+        {
+          "value": "得点はゼロだ。",
+          "display": "得点はゼロだ。"
+        }
+      ],
+      "answer": "試合は負けたが自分は1点入れた。",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・日記",
+        "sourceFile": "nyushi_eigo_dokkai.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo_dokkai-065",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "日記",
+      "prompt": "I woke up early and watched the sunrise on the hill.\n内容は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "sunriseは日の出。",
+      "choices": [
+        {
+          "value": "昼寝をした。",
+          "display": "昼寝をした。"
+        },
+        {
+          "value": "早起きして丘で日の出を見た。",
+          "display": "早起きして丘で日の出を見た。"
+        },
+        {
+          "value": "日の入りを見た。",
+          "display": "日の入りを見た。"
+        }
+      ],
+      "answer": "早起きして丘で日の出を見た。",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・日記",
+        "sourceFile": "nyushi_eigo_dokkai.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo_dokkai-066",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "日記",
+      "prompt": "Grandma taught me how to fold paper cranes. I made ten.\n内容は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "paper cranesは折り鶴。",
+      "choices": [
+        {
+          "value": "ボートを作った。",
+          "display": "ボートを作った。"
+        },
+        {
+          "value": "1羽だけだ。",
+          "display": "1羽だけだ。"
+        },
+        {
+          "value": "折り鶴の作り方を教わり10羽作った。",
+          "display": "折り鶴の作り方を教わり10羽作った。"
+        }
+      ],
+      "answer": "折り鶴の作り方を教わり10羽作った。",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・日記",
+        "sourceFile": "nyushi_eigo_dokkai.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo_dokkai-067",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "日記",
+      "prompt": "The science fair was fun. Many people liked our volcano model.\n内容は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "science fair は科学展。模型が好評だったとある。",
+      "choices": [
+        {
+          "value": "科学展で火山模型が好評だった。",
+          "display": "科学展で火山模型が好評だった。"
+        },
+        {
+          "value": "科学博はつまらなかった。",
+          "display": "科学博はつまらなかった。"
+        },
+        {
+          "value": "模型は人気がなかった。",
+          "display": "模型は人気がなかった。"
+        }
+      ],
+      "answer": "科学展で火山模型が好評だった。",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・日記",
+        "sourceFile": "nyushi_eigo_dokkai.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo_dokkai-068",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "日記",
+      "prompt": "I felt nervous before the speech, but my friends cheered me on.\n内容は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "cheered me on は私を応援したということ。",
+      "choices": [
+        {
+          "value": "緊張しなかった。",
+          "display": "緊張しなかった。"
+        },
+        {
+          "value": "スピーチ前は緊張したが友だちが励ました。",
+          "display": "スピーチ前は緊張したが友だちが励ました。"
+        },
+        {
+          "value": "友だちは来なかった。",
+          "display": "友だちは来なかった。"
+        }
+      ],
+      "answer": "スピーチ前は緊張したが友だちが励ました。",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・日記",
+        "sourceFile": "nyushi_eigo_dokkai.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo_dokkai-069",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "日記",
+      "prompt": "We cleaned the river bank. We filled twelve bags of trash.\n内容は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "river bankは川岸。",
+      "choices": [
+        {
+          "value": "公園を掃除した。",
+          "display": "公園を掃除した。"
+        },
+        {
+          "value": "袋は2つだけだ。",
+          "display": "袋は2つだけだ。"
+        },
+        {
+          "value": "川岸の清掃で12袋のごみを集めた。",
+          "display": "川岸の清掃で12袋のごみを集めた。"
+        }
+      ],
+      "answer": "川岸の清掃で12袋のごみを集めた。",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・日記",
+        "sourceFile": "nyushi_eigo_dokkai.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo_dokkai-070",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "日記",
+      "prompt": "I practiced the piano for an hour. My fingers still hurt.\n内容は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "fingersは指。",
+      "choices": [
+        {
+          "value": "ピアノを1時間練習し指が痛い。",
+          "display": "ピアノを1時間練習し指が痛い。"
+        },
+        {
+          "value": "30分だけ練習した。",
+          "display": "30分だけ練習した。"
+        },
+        {
+          "value": "足が痛い。",
+          "display": "足が痛い。"
+        }
+      ],
+      "answer": "ピアノを1時間練習し指が痛い。",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・日記",
+        "sourceFile": "nyushi_eigo_dokkai.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo_dokkai-071",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "日記",
+      "prompt": "A stray cat followed me home. Mom said we cannot keep it.\n内容は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "stray catは野良猫。",
+      "choices": [
+        {
+          "value": "犬がついてきた。",
+          "display": "犬がついてきた。"
+        },
+        {
+          "value": "野良猫がついてきたが飼えないと言われた。",
+          "display": "野良猫がついてきたが飼えないと言われた。"
+        },
+        {
+          "value": "飼ってよいと言われた。",
+          "display": "飼ってよいと言われた。"
+        }
+      ],
+      "answer": "野良猫がついてきたが飼えないと言われた。",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・日記",
+        "sourceFile": "nyushi_eigo_dokkai.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo_dokkai-072",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "日記",
+      "prompt": "I exchanged emails with a student in Canada. She loves baseball.\n内容は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "exchangedは交換。",
+      "choices": [
+        {
+          "value": "オーストラリアの生徒だ。",
+          "display": "オーストラリアの生徒だ。"
+        },
+        {
+          "value": "サッカーが好きだと書いていた。",
+          "display": "サッカーが好きだと書いていた。"
+        },
+        {
+          "value": "カナダの生徒とメール交換した。",
+          "display": "カナダの生徒とメール交換した。"
+        }
+      ],
+      "answer": "カナダの生徒とメール交換した。",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・日記",
+        "sourceFile": "nyushi_eigo_dokkai.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo_dokkai-073",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "日記",
+      "prompt": "The homework was hard. I asked my brother for help.\n内容は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "asked my brother for help は兄弟に助けを求めたということ。",
+      "choices": [
+        {
+          "value": "宿題が難しく兄弟に助けを求めた。",
+          "display": "宿題が難しく兄弟に助けを求めた。"
+        },
+        {
+          "value": "簡単だった。",
+          "display": "簡単だった。"
+        },
+        {
+          "value": "先生に聞いた。",
+          "display": "先生に聞いた。"
+        }
+      ],
+      "answer": "宿題が難しく兄弟に助けを求めた。",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・日記",
+        "sourceFile": "nyushi_eigo_dokkai.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo_dokkai-074",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "日記",
+      "prompt": "I rode my bike to the library and borrowed three books.\n内容は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "borrowedは借りる。",
+      "choices": [
+        {
+          "value": "歩いて行った。",
+          "display": "歩いて行った。"
+        },
+        {
+          "value": "自転車で図書館へ行き本を3冊借りた。",
+          "display": "自転車で図書館へ行き本を3冊借りた。"
+        },
+        {
+          "value": "1冊だけ借りた。",
+          "display": "1冊だけ借りた。"
+        }
+      ],
+      "answer": "自転車で図書館へ行き本を3冊借りた。",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・日記",
+        "sourceFile": "nyushi_eigo_dokkai.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo_dokkai-075",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "日記",
+      "prompt": "We had a fire drill at school. Everyone left the building quickly.\n内容は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "fire drillは防火。",
+      "choices": [
+        {
+          "value": "地震訓練だった。",
+          "display": "地震訓練だった。"
+        },
+        {
+          "value": "ゆっくり出た。",
+          "display": "ゆっくり出た。"
+        },
+        {
+          "value": "学校で防火訓練し建物から避難した。",
+          "display": "学校で防火訓練し建物から避難した。"
+        }
+      ],
+      "answer": "学校で防火訓練し建物から避難した。",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・日記",
+        "sourceFile": "nyushi_eigo_dokkai.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo_dokkai-076",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "日記",
+      "prompt": "I planted sunflower seeds in the garden. I water them every day.\n内容は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "sunflowerはひまわり。",
+      "choices": [
+        {
+          "value": "ひまわりの種を植え毎日水やりする。",
+          "display": "ひまわりの種を植え毎日水やりする。"
+        },
+        {
+          "value": "種を植えていない。",
+          "display": "種を植えていない。"
+        },
+        {
+          "value": "週に一度だけ水やり。",
+          "display": "週に一度だけ水やり。"
+        }
+      ],
+      "answer": "ひまわりの種を植え毎日水やりする。",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・日記",
+        "sourceFile": "nyushi_eigo_dokkai.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo_dokkai-077",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "日記",
+      "prompt": "My favorite band released a new song. I listened to it many times.\n内容は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "releasedは発売。",
+      "choices": [
+        {
+          "value": "古い曲を聴いた。",
+          "display": "古い曲を聴いた。"
+        },
+        {
+          "value": "好きなバンドの新曲を何度も聴いた。",
+          "display": "好きなバンドの新曲を何度も聴いた。"
+        },
+        {
+          "value": "一度しか聴いていない。",
+          "display": "一度しか聴いていない。"
+        }
+      ],
+      "answer": "好きなバンドの新曲を何度も聴いた。",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・日記",
+        "sourceFile": "nyushi_eigo_dokkai.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo_dokkai-078",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "日記",
+      "prompt": "I forgot my umbrella and got wet on the way home.\n内容は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "got wetは濡れる。",
+      "choices": [
+        {
+          "value": "傘を持っていた。",
+          "display": "傘を持っていた。"
+        },
+        {
+          "value": "晴れだった。",
+          "display": "晴れだった。"
+        },
+        {
+          "value": "傘を忘れ帰り道で濡れた。",
+          "display": "傘を忘れ帰り道で濡れた。"
+        }
+      ],
+      "answer": "傘を忘れ帰り道で濡れた。",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・日記",
+        "sourceFile": "nyushi_eigo_dokkai.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo_dokkai-079",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "日記",
+      "prompt": "We made posters for the culture festival. Mine is about tea ceremony.\n内容は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "culture festivalは文化祭。",
+      "choices": [
+        {
+          "value": "文化祭のポスターを作り自分は茶道だ。",
+          "display": "文化祭のポスターを作り自分は茶道だ。"
+        },
+        {
+          "value": "体育祭のポスターだ。",
+          "display": "体育祭のポスターだ。"
+        },
+        {
+          "value": "茶道ではない。",
+          "display": "茶道ではない。"
+        }
+      ],
+      "answer": "文化祭のポスターを作り自分は茶道だ。",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・日記",
+        "sourceFile": "nyushi_eigo_dokkai.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo_dokkai-080",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "日記",
+      "prompt": "I stayed up late to finish the math test review.\n内容は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "stayed upは夜更かし。",
+      "choices": [
+        {
+          "value": "早く寝た。",
+          "display": "早く寝た。"
+        },
+        {
+          "value": "数学のテスト勉強で夜更かしした。",
+          "display": "数学のテスト勉強で夜更かしした。"
+        },
+        {
+          "value": "英語の復習だった。",
+          "display": "英語の復習だった。"
+        }
+      ],
+      "answer": "数学のテスト勉強で夜更かしした。",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・日記",
+        "sourceFile": "nyushi_eigo_dokkai.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo_dokkai-081",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "日記",
+      "prompt": "The aquarium trip was amazing. I drew a picture of a dolphin.\n内容は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "aquariumは水族館。",
+      "choices": [
+        {
+          "value": "動物園に行った。",
+          "display": "動物園に行った。"
+        },
+        {
+          "value": "絵は描かなかった。",
+          "display": "絵は描かなかった。"
+        },
+        {
+          "value": "水族館でイルカの絵を描いた。",
+          "display": "水族館でイルカの絵を描いた。"
+        }
+      ],
+      "answer": "水族館でイルカの絵を描いた。",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・日記",
+        "sourceFile": "nyushi_eigo_dokkai.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo_dokkai-082",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "日記",
+      "prompt": "I helped Dad fix the broken chair. We used new screws.\n内容は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "screwsはネジ。",
+      "choices": [
+        {
+          "value": "壊れた椅子を父と直し新しいネジを使った。",
+          "display": "壊れた椅子を父と直し新しいネジを使った。"
+        },
+        {
+          "value": "テーブルを直した。",
+          "display": "テーブルを直した。"
+        },
+        {
+          "value": "古いネジだった。",
+          "display": "古いネジだった。"
+        }
+      ],
+      "answer": "壊れた椅子を父と直し新しいネジを使った。",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・日記",
+        "sourceFile": "nyushi_eigo_dokkai.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo_dokkai-083",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "日記",
+      "prompt": "Our English teacher praised my diary entry today. I felt proud.\n内容は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "proudは誇り。",
+      "choices": [
+        {
+          "value": "叱られた。",
+          "display": "叱られた。"
+        },
+        {
+          "value": "英語の日記を褒められ誇らしかった。",
+          "display": "英語の日記を褒められ誇らしかった。"
+        },
+        {
+          "value": "算数のノートだ。",
+          "display": "算数のノートだ。"
+        }
+      ],
+      "answer": "英語の日記を褒められ誇らしかった。",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・日記",
+        "sourceFile": "nyushi_eigo_dokkai.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo_dokkai-084",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "日記",
+      "prompt": "I found an old photo of my parents' wedding. They looked young.\n内容は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "weddingは結婚。",
+      "choices": [
+        {
+          "value": "兄弟の写真だ。",
+          "display": "兄弟の写真だ。"
+        },
+        {
+          "value": "年老いて見えた。",
+          "display": "年老いて見えた。"
+        },
+        {
+          "value": "両親の結婚写真を見つけ若く見えた。",
+          "display": "両親の結婚写真を見つけ若く見えた。"
+        }
+      ],
+      "answer": "両親の結婚写真を見つけ若く見えた。",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・日記",
+        "sourceFile": "nyushi_eigo_dokkai.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo_dokkai-085",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "日記",
+      "prompt": "It snowed lightly. Schools stayed open, but buses were slow.\n内容は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "lightlyは弱く。",
+      "choices": [
+        {
+          "value": "小雪で学校は開校、バスは遅れた。",
+          "display": "小雪で学校は開校、バスは遅れた。"
+        },
+        {
+          "value": "学校は休校だった。",
+          "display": "学校は休校だった。"
+        },
+        {
+          "value": "バスは定刻だ。",
+          "display": "バスは定刻だ。"
+        }
+      ],
+      "answer": "小雪で学校は開校、バスは遅れた。",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・日記",
+        "sourceFile": "nyushi_eigo_dokkai.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo_dokkai-086",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "日記",
+      "prompt": "I joined the neighborhood cleanup. The park looks cleaner now.\n内容は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "cleanupは清掃。",
+      "choices": [
+        {
+          "value": "清掃しなかった。",
+          "display": "清掃しなかった。"
+        },
+        {
+          "value": "地区の清掃に参加し公園がきれいになった。",
+          "display": "地区の清掃に参加し公園がきれいになった。"
+        },
+        {
+          "value": "公園は汚いままだ。",
+          "display": "公園は汚いままだ。"
+        }
+      ],
+      "answer": "地区の清掃に参加し公園がきれいになった。",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・日記",
+        "sourceFile": "nyushi_eigo_dokkai.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo_dokkai-087",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "日記",
+      "prompt": "I tried calligraphy for art class. My kanji were shaky.\n内容は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "calligraphyは書道。",
+      "choices": [
+        {
+          "value": "絵を描いた。",
+          "display": "絵を描いた。"
+        },
+        {
+          "value": "上手に書けた。",
+          "display": "上手に書けた。"
+        },
+        {
+          "value": "書道を試し漢字が不安定だった。",
+          "display": "書道を試し漢字が不安定だった。"
+        }
+      ],
+      "answer": "書道を試し漢字が不安定だった。",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・日記",
+        "sourceFile": "nyushi_eigo_dokkai.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo_dokkai-088",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "日記",
+      "prompt": "We visited a nursing home and sang songs for the residents.\n内容は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "nursing homeは老人ホーム。",
+      "choices": [
+        {
+          "value": "老人ホームで歌を歌った。",
+          "display": "老人ホームで歌を歌った。"
+        },
+        {
+          "value": "病院に行った。",
+          "display": "病院に行った。"
+        },
+        {
+          "value": "歌はしなかった。",
+          "display": "歌はしなかった。"
+        }
+      ],
+      "answer": "老人ホームで歌を歌った。",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・日記",
+        "sourceFile": "nyushi_eigo_dokkai.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo_dokkai-089",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "日記",
+      "prompt": "I counted shooting stars with my sister last night. We saw three.\n内容は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "shooting starsは流れ星。",
+      "choices": [
+        {
+          "value": "1つだけ見た。",
+          "display": "1つだけ見た。"
+        },
+        {
+          "value": "昨晩流れ星を3つ見た。",
+          "display": "昨晩流れ星を3つ見た。"
+        },
+        {
+          "value": "昼に見た。",
+          "display": "昼に見た。"
+        }
+      ],
+      "answer": "昨晩流れ星を3つ見た。",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・日記",
+        "sourceFile": "nyushi_eigo_dokkai.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo_dokkai-090",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "日記",
+      "prompt": "Summer homework starts tomorrow. I bought a new notebook today.\n内容は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "notebookはノート。",
+      "choices": [
+        {
+          "value": "宿題はもう終わった。",
+          "display": "宿題はもう終わった。"
+        },
+        {
+          "value": "ノートは買わなかった。",
+          "display": "ノートは買わなかった。"
+        },
+        {
+          "value": "明日から夏休みの宿題。新しいノートを買った。",
+          "display": "明日から夏休みの宿題。新しいノートを買った。"
+        }
+      ],
+      "answer": "明日から夏休みの宿題。新しいノートを買った。",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・日記",
+        "sourceFile": "nyushi_eigo_dokkai.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo_dokkai-091",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "会話",
+      "prompt": "A: Do you have this shirt in a larger size? B: Let me check in the back.\n内容は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "larger sizeは大きい。",
+      "choices": [
+        {
+          "value": "シャツの大きいサイズがあるか聞いている。",
+          "display": "シャツの大きいサイズがあるか聞いている。"
+        },
+        {
+          "value": "値段を聞いている。",
+          "display": "値段を聞いている。"
+        },
+        {
+          "value": "色を変えたいと言う。",
+          "display": "色を変えたいと言う。"
+        }
+      ],
+      "answer": "シャツの大きいサイズがあるか聞いている。",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・会話",
+        "sourceFile": "nyushi_eigo_dokkai.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo_dokkai-092",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "会話",
+      "prompt": "A: How was the movie? B: It was boring. I almost fell asleep.\n内容は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "boringは退屈。",
+      "choices": [
+        {
+          "value": "とても面白かった。",
+          "display": "とても面白かった。"
+        },
+        {
+          "value": "映画は退屈だったと答えている。",
+          "display": "映画は退屈だったと答えている。"
+        },
+        {
+          "value": "眠くならなかった。",
+          "display": "眠くならなかった。"
+        }
+      ],
+      "answer": "映画は退屈だったと答えている。",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・会話",
+        "sourceFile": "nyushi_eigo_dokkai.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo_dokkai-093",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "会話",
+      "prompt": "A: Where is the nearest post office? B: Go straight two blocks.\n内容は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "post officeは郵便。",
+      "choices": [
+        {
+          "value": "銀行への行き方だ。",
+          "display": "銀行への行き方だ。"
+        },
+        {
+          "value": "右に曲がれと言う。",
+          "display": "右に曲がれと言う。"
+        },
+        {
+          "value": "最寄りの郵便局への道を聞いている。",
+          "display": "最寄りの郵便局への道を聞いている。"
+        }
+      ],
+      "answer": "最寄りの郵便局への道を聞いている。",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・会話",
+        "sourceFile": "nyushi_eigo_dokkai.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo_dokkai-094",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "会話",
+      "prompt": "A: Can I borrow your eraser? B: Sure, here you are.\n内容は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "borrowは借りる。",
+      "choices": [
+        {
+          "value": "消しゴムを貸してほしいと頼む。",
+          "display": "消しゴムを貸してほしいと頼む。"
+        },
+        {
+          "value": "定規を借りる。",
+          "display": "定規を借りる。"
+        },
+        {
+          "value": "貸さないと言う。",
+          "display": "貸さないと言う。"
+        }
+      ],
+      "answer": "消しゴムを貸してほしいと頼む。",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・会話",
+        "sourceFile": "nyushi_eigo_dokkai.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo_dokkai-095",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "会話",
+      "prompt": "A: How often does the bus come? B: About every ten minutes.",
+      "meaning": null,
+      "hint": null,
+      "explanation": "every tenは10分毎。",
+      "choices": [
+        {
+          "value": "終点を聞いている。",
+          "display": "終点を聞いている。"
+        },
+        {
+          "value": "何時に来るか聞き、約10分おきだと答えている。",
+          "display": "何時に来るか聞き、約10分おきだと答えている。"
+        },
+        {
+          "value": "1時間に1本だと言う。",
+          "display": "1時間に1本だと言う。"
+        }
+      ],
+      "answer": "何時に来るか聞き、約10分おきだと答えている。",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・会話",
+        "sourceFile": "nyushi_eigo_dokkai.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo_dokkai-096",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "会話",
+      "prompt": "A: I'm thirsty. B: There is a vending machine over there.\n内容は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "vending machineは自販。",
+      "choices": [
+        {
+          "value": "お腹が空いた。",
+          "display": "お腹が空いた。"
+        },
+        {
+          "value": "ここに自販機はない。",
+          "display": "ここに自販機はない。"
+        },
+        {
+          "value": "のどが渇いたと言い自販機を教えている。",
+          "display": "のどが渇いたと言い自販機を教えている。"
+        }
+      ],
+      "answer": "のどが渇いたと言い自販機を教えている。",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・会話",
+        "sourceFile": "nyushi_eigo_dokkai.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo_dokkai-097",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "会話",
+      "prompt": "A: Did you finish the worksheet? B: Not yet. I need help.\n内容は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "not yetはまだ。",
+      "choices": [
+        {
+          "value": "ワークシートはまだで助けが必要だ。",
+          "display": "ワークシートはまだで助けが必要だ。"
+        },
+        {
+          "value": "もう終えた。",
+          "display": "もう終えた。"
+        },
+        {
+          "value": "助けはいらない。",
+          "display": "助けはいらない。"
+        }
+      ],
+      "answer": "ワークシートはまだで助けが必要だ。",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・会話",
+        "sourceFile": "nyushi_eigo_dokkai.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo_dokkai-098",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "会話",
+      "prompt": "A: It's cold today. B: Wear your scarf.\n内容は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "scarfはマフラー。",
+      "choices": [
+        {
+          "value": "暑いと言う。",
+          "display": "暑いと言う。"
+        },
+        {
+          "value": "寒いのでマフラーを勧めている。",
+          "display": "寒いのでマフラーを勧めている。"
+        },
+        {
+          "value": "帽子を勧める。",
+          "display": "帽子を勧める。"
+        }
+      ],
+      "answer": "寒いのでマフラーを勧めている。",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・会話",
+        "sourceFile": "nyushi_eigo_dokkai.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo_dokkai-099",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "会話",
+      "prompt": "A: Who won the match? B: Our school team did.\n内容は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "Our schoolは自校。",
+      "choices": [
+        {
+          "value": "相手校が勝った。",
+          "display": "相手校が勝った。"
+        },
+        {
+          "value": "引き分けだ。",
+          "display": "引き分けだ。"
+        },
+        {
+          "value": "自校が勝ったと答えている。",
+          "display": "自校が勝ったと答えている。"
+        }
+      ],
+      "answer": "自校が勝ったと答えている。",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・会話",
+        "sourceFile": "nyushi_eigo_dokkai.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo_dokkai-100",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "会話",
+      "prompt": "A: This seat is taken. B: Sorry, I'll sit somewhere else.\n内容は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "takenは使用中。",
+      "choices": [
+        {
+          "value": "席が空いていないと断っている。",
+          "display": "席が空いていないと断っている。"
+        },
+        {
+          "value": "席を譲る。",
+          "display": "席を譲る。"
+        },
+        {
+          "value": "ここに座ってよい。",
+          "display": "ここに座ってよい。"
+        }
+      ],
+      "answer": "席が空いていないと断っている。",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・会話",
+        "sourceFile": "nyushi_eigo_dokkai.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo_dokkai-101",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "会話",
+      "prompt": "A: What does this word mean? B: It means a small village.\n内容は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "villageは村。",
+      "choices": [
+        {
+          "value": "発音を教える。",
+          "display": "発音を教える。"
+        },
+        {
+          "value": "単語の意味を説明している。",
+          "display": "単語の意味を説明している。"
+        },
+        {
+          "value": "大きな街だと言う。",
+          "display": "大きな街だと言う。"
+        }
+      ],
+      "answer": "単語の意味を説明している。",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・会話",
+        "sourceFile": "nyushi_eigo_dokkai.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo_dokkai-102",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "会話",
+      "prompt": "A: Shall we walk to the station? B: It's too far. Let's take a bus.\n内容は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "too farは遠すぎ。",
+      "choices": [
+        {
+          "value": "歩くことに決めた。",
+          "display": "歩くことに決めた。"
+        },
+        {
+          "value": "近いので歩く。",
+          "display": "近いので歩く。"
+        },
+        {
+          "value": "駅まで歩くか話しバスにする。",
+          "display": "駅まで歩くか話しバスにする。"
+        }
+      ],
+      "answer": "駅まで歩くか話しバスにする。",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・会話",
+        "sourceFile": "nyushi_eigo_dokkai.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo_dokkai-103",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "会話",
+      "prompt": "A: I lost my wallet. B: Let's tell the teacher right away.\n内容は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "walletは財布。",
+      "choices": [
+        {
+          "value": "財布をなくし先生に報告しようと言う。",
+          "display": "財布をなくし先生に報告しようと言う。"
+        },
+        {
+          "value": "警察に行く。",
+          "display": "警察に行く。"
+        },
+        {
+          "value": "何もしない。",
+          "display": "何もしない。"
+        }
+      ],
+      "answer": "財布をなくし先生に報告しようと言う。",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・会話",
+        "sourceFile": "nyushi_eigo_dokkai.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo_dokkai-104",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "会話",
+      "prompt": "A: Are you free this afternoon? B: Sorry, I have a dentist appointment.\n内容は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "dentistは歯医者。",
+      "choices": [
+        {
+          "value": "午前は忙しい。",
+          "display": "午前は忙しい。"
+        },
+        {
+          "value": "午後空いているか聞き歯医者だと答える。",
+          "display": "午後空いているか聞き歯医者だと答える。"
+        },
+        {
+          "value": "空いている。",
+          "display": "空いている。"
+        }
+      ],
+      "answer": "午後空いているか聞き歯医者だと答える。",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・会話",
+        "sourceFile": "nyushi_eigo_dokkai.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo_dokkai-105",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "会話",
+      "prompt": "A: How long have you studied English? B: For about five years.\n内容は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "forは期間。",
+      "choices": [
+        {
+          "value": "3年だと言う。",
+          "display": "3年だと言う。"
+        },
+        {
+          "value": "昨日始めたと言う。",
+          "display": "昨日始めたと言う。"
+        },
+        {
+          "value": "英語を何年勉強したか答えている。",
+          "display": "英語を何年勉強したか答えている。"
+        }
+      ],
+      "answer": "英語を何年勉強したか答えている。",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・会話",
+        "sourceFile": "nyushi_eigo_dokkai.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo_dokkai-106",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "会話",
+      "prompt": "A: The soup tastes salty. B: I'll add some water.\n内容は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "saltyはしょっぱい。",
+      "choices": [
+        {
+          "value": "スープがしょっぱいので水を足す。",
+          "display": "スープがしょっぱいので水を足す。"
+        },
+        {
+          "value": "砂糖を足す。",
+          "display": "砂糖を足す。"
+        },
+        {
+          "value": "しょっぱくない。",
+          "display": "しょっぱくない。"
+        }
+      ],
+      "answer": "スープがしょっぱいので水を足す。",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・会話",
+        "sourceFile": "nyushi_eigo_dokkai.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo_dokkai-107",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "会話",
+      "prompt": "A: Please speak more slowly. B: Of course. Is this better?\n内容は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "slowlyはゆっくり。",
+      "choices": [
+        {
+          "value": "大きな声でと頼む。",
+          "display": "大きな声でと頼む。"
+        },
+        {
+          "value": "もっとゆっくり話してほしいと頼む。",
+          "display": "もっとゆっくり話してほしいと頼む。"
+        },
+        {
+          "value": "速く話す。",
+          "display": "速く話す。"
+        }
+      ],
+      "answer": "もっとゆっくり話してほしいと頼む。",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・会話",
+        "sourceFile": "nyushi_eigo_dokkai.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo_dokkai-108",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "会話",
+      "prompt": "A: Where shall we meet? B: At the main gate at noon.\n内容は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "main gateは正門。",
+      "choices": [
+        {
+          "value": "駐車場だ。",
+          "display": "駐車場だ。"
+        },
+        {
+          "value": "夜だ。",
+          "display": "夜だ。"
+        },
+        {
+          "value": "待ち合わせ場所が正門の正午だ。",
+          "display": "待ち合わせ場所が正門の正午だ。"
+        }
+      ],
+      "answer": "待ち合わせ場所が正門の正午だ。",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・会話",
+        "sourceFile": "nyushi_eigo_dokkai.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo_dokkai-109",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "会話",
+      "prompt": "A: I can't find my glasses. B: Look on the kitchen table.\n内容は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "glassesはめがね。",
+      "choices": [
+        {
+          "value": "めがねの場所を言っている。",
+          "display": "めがねの場所を言っている。"
+        },
+        {
+          "value": "ベッドの上だ。",
+          "display": "ベッドの上だ。"
+        },
+        {
+          "value": "見つかったと言う。",
+          "display": "見つかったと言う。"
+        }
+      ],
+      "answer": "めがねの場所を言っている。",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・会話",
+        "sourceFile": "nyushi_eigo_dokkai.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo_dokkai-110",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "会話",
+      "prompt": "A: Is this your first time here? B: Yes, I just moved last month.\n内容は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "first timeは初めて。",
+      "choices": [
+        {
+          "value": "何度も来た。",
+          "display": "何度も来た。"
+        },
+        {
+          "value": "初めてで先月引っ越したと答える。",
+          "display": "初めてで先月引っ越したと答える。"
+        },
+        {
+          "value": "去年引っ越した。",
+          "display": "去年引っ越した。"
+        }
+      ],
+      "answer": "初めてで先月引っ越したと答える。",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・会話",
+        "sourceFile": "nyushi_eigo_dokkai.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo_dokkai-111",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "会話",
+      "prompt": "A: The test was easier than I thought. B: I thought the same.\n内容は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "B の I thought the same は同じ意見だということ。",
+      "choices": [
+        {
+          "value": "二人ともテストは思ったより易しかったと考えている。",
+          "display": "二人ともテストは思ったより易しかったと考えている。"
+        },
+        {
+          "value": "反対の意見だ。",
+          "display": "反対の意見だ。"
+        },
+        {
+          "value": "テストは思ったより難しかった。",
+          "display": "テストは思ったより難しかった。"
+        }
+      ],
+      "answer": "二人ともテストは思ったより易しかったと考えている。",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・会話",
+        "sourceFile": "nyushi_eigo_dokkai.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo_dokkai-112",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "会話",
+      "prompt": "A: Could you open the window? B: Sure, it's stuffy in here.\n内容は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "stuffyは息苦しい。",
+      "choices": [
+        {
+          "value": "窓を開けてほしいと頼む。",
+          "display": "窓を開けてほしいと頼む。"
+        },
+        {
+          "value": "閉めてほしい。",
+          "display": "閉めてほしい。"
+        },
+        {
+          "value": "寒いと言う。",
+          "display": "寒いと言う。"
+        }
+      ],
+      "answer": "窓を開けてほしいと頼む。",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・会話",
+        "sourceFile": "nyushi_eigo_dokkai.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo_dokkai-113",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "会話",
+      "prompt": "A: What do you want for your birthday? B: I'd like a new sketchbook.\n内容は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "sketchbookはスケッチ。",
+      "choices": [
+        {
+          "value": "ケーキだけでよい。",
+          "display": "ケーキだけでよい。"
+        },
+        {
+          "value": "誕生日にスケッチブックが欲しい。",
+          "display": "誕生日にスケッチブックが欲しい。"
+        },
+        {
+          "value": "何もいらない。",
+          "display": "何もいらない。"
+        }
+      ],
+      "answer": "誕生日にスケッチブックが欲しい。",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・会話",
+        "sourceFile": "nyushi_eigo_dokkai.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo_dokkai-114",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "会話",
+      "prompt": "A: The printer isn't working. B: Maybe it's out of paper.\n内容は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "out of paperは紙切れ。",
+      "choices": [
+        {
+          "value": "インクだと言う。",
+          "display": "インクだと言う。"
+        },
+        {
+          "value": "動いている。",
+          "display": "動いている。"
+        },
+        {
+          "value": "プリンターが動かず紙切れかもと言う。",
+          "display": "プリンターが動かず紙切れかもと言う。"
+        }
+      ],
+      "answer": "プリンターが動かず紙切れかもと言う。",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・会話",
+        "sourceFile": "nyushi_eigo_dokkai.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo_dokkai-115",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "会話",
+      "prompt": "A: Did you hear the news about the festival? B: Yes, it's next Saturday.\n内容は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "festivalは祭り。",
+      "choices": [
+        {
+          "value": "祭りは来週土曜だと答える。",
+          "display": "祭りは来週土曜だと答える。"
+        },
+        {
+          "value": "来週日曜だ。",
+          "display": "来週日曜だ。"
+        },
+        {
+          "value": "知らないと言う。",
+          "display": "知らないと言う。"
+        }
+      ],
+      "answer": "祭りは来週土曜だと答える。",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・会話",
+        "sourceFile": "nyushi_eigo_dokkai.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo_dokkai-116",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "会話",
+      "prompt": "A: I think we took the wrong train. B: Let's get off at the next stop.\n内容は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "wrong trainは乗違。",
+      "choices": [
+        {
+          "value": "正しい電車だ。",
+          "display": "正しい電車だ。"
+        },
+        {
+          "value": "乗り違えたので次で降りようと言う。",
+          "display": "乗り違えたので次で降りようと言う。"
+        },
+        {
+          "value": "終点まで行く。",
+          "display": "終点まで行く。"
+        }
+      ],
+      "answer": "乗り違えたので次で降りようと言う。",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・会話",
+        "sourceFile": "nyushi_eigo_dokkai.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo_dokkai-117",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "会話",
+      "prompt": "A: You look pale. B: I didn't sleep well last night.\n内容は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "paleは青白い。",
+      "choices": [
+        {
+          "value": "元気だと言う。",
+          "display": "元気だと言う。"
+        },
+        {
+          "value": "昼寝をした。",
+          "display": "昼寝をした。"
+        },
+        {
+          "value": "顔色が悪く昨夜よく眠れなかった。",
+          "display": "顔色が悪く昨夜よく眠れなかった。"
+        }
+      ],
+      "answer": "顔色が悪く昨夜よく眠れなかった。",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・会話",
+        "sourceFile": "nyushi_eigo_dokkai.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo_dokkai-118",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "会話",
+      "prompt": "A: Can we reuse this bottle? B: Yes, wash it first.\n内容は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "reuseは再利用。",
+      "choices": [
+        {
+          "value": "瓶は洗えば再利用できる。",
+          "display": "瓶は洗えば再利用できる。"
+        },
+        {
+          "value": "捨てるべきだ。",
+          "display": "捨てるべきだ。"
+        },
+        {
+          "value": "洗わなくてよい。",
+          "display": "洗わなくてよい。"
+        }
+      ],
+      "answer": "瓶は洗えば再利用できる。",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・会話",
+        "sourceFile": "nyushi_eigo_dokkai.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo_dokkai-119",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "会話",
+      "prompt": "A: How do I get to the city hall? B: Take line 3 north.\n内容は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "city hallは市役所。",
+      "choices": [
+        {
+          "value": "南へ行けと言う。",
+          "display": "南へ行けと言う。"
+        },
+        {
+          "value": "市役所へ3号線北へ行けと案内。",
+          "display": "市役所へ3号線北へ行けと案内。"
+        },
+        {
+          "value": "2号線だ。",
+          "display": "2号線だ。"
+        }
+      ],
+      "answer": "市役所へ3号線北へ行けと案内。",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・会話",
+        "sourceFile": "nyushi_eigo_dokkai.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo_dokkai-120",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "会話",
+      "prompt": "A: Thanks for helping me study. B: Anytime. Good luck tomorrow.\n内容は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "good luckは幸運。",
+      "choices": [
+        {
+          "value": "お礼を断る。",
+          "display": "お礼を断る。"
+        },
+        {
+          "value": "今日試験だ。",
+          "display": "今日試験だ。"
+        },
+        {
+          "value": "勉強の手伝いに感謝し明日頑張れと返す。",
+          "display": "勉強の手伝いに感謝し明日頑張れと返す。"
+        }
+      ],
+      "answer": "勉強の手伝いに感謝し明日頑張れと返す。",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・会話",
+        "sourceFile": "nyushi_eigo_dokkai.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo_dokkai-121",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "手紙",
+      "prompt": "Dear Tom. Thank you for the birthday card. I loved the picture of the cat.\n内容は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "birthday cardは誕生日。",
+      "choices": [
+        {
+          "value": "誕生日カードに感謝し猫の絵が好きだ。",
+          "display": "誕生日カードに感謝し猫の絵が好きだ。"
+        },
+        {
+          "value": "カードを送っていない。",
+          "display": "カードを送っていない。"
+        },
+        {
+          "value": "犬の絵だと書いている。",
+          "display": "犬の絵だと書いている。"
+        }
+      ],
+      "answer": "誕生日カードに感謝し猫の絵が好きだ。",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・手紙",
+        "sourceFile": "nyushi_eigo_dokkai.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo_dokkai-122",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "手紙",
+      "prompt": "Dear host mother. I will arrive at your house at 6 p.m. on Friday.\n内容は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "arriveは到着。",
+      "choices": [
+        {
+          "value": "土曜朝だ。",
+          "display": "土曜朝だ。"
+        },
+        {
+          "value": "金曜午後6時に到着する。",
+          "display": "金曜午後6時に到着する。"
+        },
+        {
+          "value": "午前6時だ。",
+          "display": "午前6時だ。"
+        }
+      ],
+      "answer": "金曜午後6時に到着する。",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・手紙",
+        "sourceFile": "nyushi_eigo_dokkai.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo_dokkai-123",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "手紙",
+      "prompt": "Dear pen pal. Spring is beautiful here. Cherry trees are in full bloom.\n内容は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "full bloomは満開。",
+      "choices": [
+        {
+          "value": "秋の描写だ。",
+          "display": "秋の描写だ。"
+        },
+        {
+          "value": "桜はまだだ。",
+          "display": "桜はまだだ。"
+        },
+        {
+          "value": "春はきれいで桜が満開だ。",
+          "display": "春はきれいで桜が満開だ。"
+        }
+      ],
+      "answer": "春はきれいで桜が満開だ。",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・手紙",
+        "sourceFile": "nyushi_eigo_dokkai.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo_dokkai-124",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "手紙",
+      "prompt": "Dear uncle. I am sorry I could not visit you last summer.\n内容は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "could not visitは訪問不可。",
+      "choices": [
+        {
+          "value": "昨夏訪ねられず謝っている。",
+          "display": "昨夏訪ねられず謝っている。"
+        },
+        {
+          "value": "夏に行った。",
+          "display": "夏に行った。"
+        },
+        {
+          "value": "冬に行けなかった。",
+          "display": "冬に行けなかった。"
+        }
+      ],
+      "answer": "昨夏訪ねられず謝っている。",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・手紙",
+        "sourceFile": "nyushi_eigo_dokkai.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo_dokkai-125",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "手紙",
+      "prompt": "Dear teacher. May I join the reading club next term?\n内容は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "reading clubは読書部。",
+      "choices": [
+        {
+          "value": "今学期入部したい。",
+          "display": "今学期入部したい。"
+        },
+        {
+          "value": "来学期読書部に入りたい。",
+          "display": "来学期読書部に入りたい。"
+        },
+        {
+          "value": "サッカー部だ。",
+          "display": "サッカー部だ。"
+        }
+      ],
+      "answer": "来学期読書部に入りたい。",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・手紙",
+        "sourceFile": "nyushi_eigo_dokkai.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo_dokkai-126",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "手紙",
+      "prompt": "Dear friend. Our school festival starts on October 10. Please come.\n内容は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "school festivalは学祭。",
+      "choices": [
+        {
+          "value": "9月10日だ。",
+          "display": "9月10日だ。"
+        },
+        {
+          "value": "来なくてよい。",
+          "display": "来なくてよい。"
+        },
+        {
+          "value": "10月10日から文化祭で来てほしい。",
+          "display": "10月10日から文化祭で来てほしい。"
+        }
+      ],
+      "answer": "10月10日から文化祭で来てほしい。",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・手紙",
+        "sourceFile": "nyushi_eigo_dokkai.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo_dokkai-127",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "手紙",
+      "prompt": "Dear Grandma. I learned to knit a scarf. I will send it soon.\n内容は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "knitは編む。",
+      "choices": [
+        {
+          "value": "マフラーを編んで近く送る。",
+          "display": "マフラーを編んで近く送る。"
+        },
+        {
+          "value": "編んでいない。",
+          "display": "編んでいない。"
+        },
+        {
+          "value": "帽子を送る。",
+          "display": "帽子を送る。"
+        }
+      ],
+      "answer": "マフラーを編んで近く送る。",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・手紙",
+        "sourceFile": "nyushi_eigo_dokkai.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo_dokkai-128",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "手紙",
+      "prompt": "Dear coach. My ankle still hurts. I may miss two practices.\n内容は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "ankleは足首。",
+      "choices": [
+        {
+          "value": "練習に出る。",
+          "display": "練習に出る。"
+        },
+        {
+          "value": "足首が痛く練習2回欠けるかも。",
+          "display": "足首が痛く練習2回欠けるかも。"
+        },
+        {
+          "value": "1年欠ける。",
+          "display": "1年欠ける。"
+        }
+      ],
+      "answer": "足首が痛く練習2回欠けるかも。",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・手紙",
+        "sourceFile": "nyushi_eigo_dokkai.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo_dokkai-129",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "手紙",
+      "prompt": "Dear neighbor. Sorry for the loud music last night. It won't happen again.\n内容は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "won't happenは再びしない。",
+      "choices": [
+        {
+          "value": "音楽は静かだった。",
+          "display": "音楽は静かだった。"
+        },
+        {
+          "value": "今後もうるさい。",
+          "display": "今後もうるさい。"
+        },
+        {
+          "value": "昨夜うるさかったと謝罪している。",
+          "display": "昨夜うるさかったと謝罪している。"
+        }
+      ],
+      "answer": "昨夜うるさかったと謝罪している。",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・手紙",
+        "sourceFile": "nyushi_eigo_dokkai.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo_dokkai-130",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "手紙",
+      "prompt": "Dear sister. I saved a seat for you at the concert. Meet me at door B.\n内容は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "saved a seatは席確保。",
+      "choices": [
+        {
+          "value": "コンサートの席を取りB扉で待つ。",
+          "display": "コンサートの席を取りB扉で待つ。"
+        },
+        {
+          "value": "A扉だ。",
+          "display": "A扉だ。"
+        },
+        {
+          "value": "席はない。",
+          "display": "席はない。"
+        }
+      ],
+      "answer": "コンサートの席を取りB扉で待つ。",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・手紙",
+        "sourceFile": "nyushi_eigo_dokkai.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo_dokkai-131",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "手紙",
+      "prompt": "Dear editor. I would like to submit my poem for the school magazine.\n内容は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "submitは投稿。",
+      "choices": [
+        {
+          "value": "小説を出す。",
+          "display": "小説を出す。"
+        },
+        {
+          "value": "校刊に詩を投稿したい。",
+          "display": "校刊に詩を投稿したい。"
+        },
+        {
+          "value": "投稿しない。",
+          "display": "投稿しない。"
+        }
+      ],
+      "answer": "校刊に詩を投稿したい。",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・手紙",
+        "sourceFile": "nyushi_eigo_dokkai.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo_dokkai-132",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "手紙",
+      "prompt": "Dear classmates. Let's collect old clothes for charity this week.\n内容は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "charityは慈善。",
+      "choices": [
+        {
+          "value": "来週だ。",
+          "display": "来週だ。"
+        },
+        {
+          "value": "新しい服だ。",
+          "display": "新しい服だ。"
+        },
+        {
+          "value": "今週古着を慈善に集めようと呼びかけ。",
+          "display": "今週古着を慈善に集めようと呼びかけ。"
+        }
+      ],
+      "answer": "今週古着を慈善に集めようと呼びかけ。",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・手紙",
+        "sourceFile": "nyushi_eigo_dokkai.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo_dokkai-133",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "手紙",
+      "prompt": "Dear parents. The hike is canceled because of strong wind.\n内容は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "hikeはハイキング。",
+      "choices": [
+        {
+          "value": "強風でハイキング中止だ。",
+          "display": "強風でハイキング中止だ。"
+        },
+        {
+          "value": "雨で中止だ。",
+          "display": "雨で中止だ。"
+        },
+        {
+          "value": "行うと書いている。",
+          "display": "行うと書いている。"
+        }
+      ],
+      "answer": "強風でハイキング中止だ。",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・手紙",
+        "sourceFile": "nyushi_eigo_dokkai.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo_dokkai-134",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "手紙",
+      "prompt": "Dear friend in Australia. Winter here is mild, but it snows in the mountains.\n内容は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "mildは穏やか。",
+      "choices": [
+        {
+          "value": "夏の話だ。",
+          "display": "夏の話だ。"
+        },
+        {
+          "value": "冬は穏やかだが山では雪が降る。",
+          "display": "冬は穏やかだが山では雪が降る。"
+        },
+        {
+          "value": "山では雪が降らない。",
+          "display": "山では雪が降らない。"
+        }
+      ],
+      "answer": "冬は穏やかだが山では雪が降る。",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・手紙",
+        "sourceFile": "nyushi_eigo_dokkai.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo_dokkai-135",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "手紙",
+      "prompt": "Dear librarian. Please reserve the book about space for me.\n内容は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "reserveは予約。",
+      "choices": [
+        {
+          "value": "海の本だ。",
+          "display": "海の本だ。"
+        },
+        {
+          "value": "取り置き不要だ。",
+          "display": "取り置き不要だ。"
+        },
+        {
+          "value": "宇宙の本を取り置きしてほしい。",
+          "display": "宇宙の本を取り置きしてほしい。"
+        }
+      ],
+      "answer": "宇宙の本を取り置きしてほしい。",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・手紙",
+        "sourceFile": "nyushi_eigo_dokkai.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo_dokkai-136",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "手紙",
+      "prompt": "Dear cousin. I finally passed the piano grade test.\n内容は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "grade testは級試。",
+      "choices": [
+        {
+          "value": "ピアノの級試験に合格した。",
+          "display": "ピアノの級試験に合格した。"
+        },
+        {
+          "value": "不合格だった。",
+          "display": "不合格だった。"
+        },
+        {
+          "value": "ドラムの試験だ。",
+          "display": "ドラムの試験だ。"
+        }
+      ],
+      "answer": "ピアノの級試験に合格した。",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・手紙",
+        "sourceFile": "nyushi_eigo_dokkai.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo_dokkai-137",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "手紙",
+      "prompt": "Dear friend. I am writing to invite you to my birthday party on the 20th.\n内容は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "inviteは招待。",
+      "choices": [
+        {
+          "value": "19日だ。",
+          "display": "19日だ。"
+        },
+        {
+          "value": "20日の誕生日会に招待している。",
+          "display": "20日の誕生日会に招待している。"
+        },
+        {
+          "value": "辞退している。",
+          "display": "辞退している。"
+        }
+      ],
+      "answer": "20日の誕生日会に招待している。",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・手紙",
+        "sourceFile": "nyushi_eigo_dokkai.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo_dokkai-138",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "手紙",
+      "prompt": "Dear host family. I enjoyed the trip to the castle yesterday.\n内容は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "castleは城。",
+      "choices": [
+        {
+          "value": "明日行く。",
+          "display": "明日行く。"
+        },
+        {
+          "value": "城は楽しくなかった。",
+          "display": "城は楽しくなかった。"
+        },
+        {
+          "value": "昨日の城の旅行を楽しんだ。",
+          "display": "昨日の城の旅行を楽しんだ。"
+        }
+      ],
+      "answer": "昨日の城の旅行を楽しんだ。",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・手紙",
+        "sourceFile": "nyushi_eigo_dokkai.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo_dokkai-139",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "手紙",
+      "prompt": "Dear teacher. Could you explain problem five again after class?\n内容は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "explainは説明。",
+      "choices": [
+        {
+          "value": "放課後に問題5を再説明してほしい。",
+          "display": "放課後に問題5を再説明してほしい。"
+        },
+        {
+          "value": "問題3だ。",
+          "display": "問題3だ。"
+        },
+        {
+          "value": "説明不要だ。",
+          "display": "説明不要だ。"
+        }
+      ],
+      "answer": "放課後に問題5を再説明してほしい。",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・手紙",
+        "sourceFile": "nyushi_eigo_dokkai.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo_dokkai-140",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "手紙",
+      "prompt": "Dear pen pal. My dog had puppies last week. They are very cute.\n内容は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "puppiesは子犬。",
+      "choices": [
+        {
+          "value": "猫だ。",
+          "display": "猫だ。"
+        },
+        {
+          "value": "先週子犬が生まれた。",
+          "display": "先週子犬が生まれた。"
+        },
+        {
+          "value": "来週だ。",
+          "display": "来週だ。"
+        }
+      ],
+      "answer": "先週子犬が生まれた。",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・手紙",
+        "sourceFile": "nyushi_eigo_dokkai.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo_dokkai-141",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "手紙",
+      "prompt": "Dear friend. I moved to a new apartment near the river.\n内容は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "apartmentはアパート。",
+      "choices": [
+        {
+          "value": "山の近くだ。",
+          "display": "山の近くだ。"
+        },
+        {
+          "value": "引っ越していない。",
+          "display": "引っ越していない。"
+        },
+        {
+          "value": "川近くの新しいアパートに引っ越した。",
+          "display": "川近くの新しいアパートに引っ越した。"
+        }
+      ],
+      "answer": "川近くの新しいアパートに引っ越した。",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・手紙",
+        "sourceFile": "nyushi_eigo_dokkai.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo_dokkai-142",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "手紙",
+      "prompt": "Dear club president. I must quit the team for health reasons.\n内容は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "health reasonsは健康。",
+      "choices": [
+        {
+          "value": "健康上の理由で部を辞める。",
+          "display": "健康上の理由で部を辞める。"
+        },
+        {
+          "value": "入部する。",
+          "display": "入部する。"
+        },
+        {
+          "value": "理由は成績だ。",
+          "display": "理由は成績だ。"
+        }
+      ],
+      "answer": "健康上の理由で部を辞める。",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・手紙",
+        "sourceFile": "nyushi_eigo_dokkai.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo_dokkai-143",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "手紙",
+      "prompt": "Dear grandpa. I fixed your old radio. It plays music again.\n内容は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "fixedは修理。",
+      "choices": [
+        {
+          "value": "壊したままだ。",
+          "display": "壊したままだ。"
+        },
+        {
+          "value": "古いラジオを直しまた音が出る。",
+          "display": "古いラジオを直しまた音が出る。"
+        },
+        {
+          "value": "テレビだ。",
+          "display": "テレビだ。"
+        }
+      ],
+      "answer": "古いラジオを直しまた音が出る。",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・手紙",
+        "sourceFile": "nyushi_eigo_dokkai.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo_dokkai-144",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "手紙",
+      "prompt": "Dear friend. Remember to bring a towel and sunscreen for the beach trip.\n内容は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "sunscreenは日焼け止め。",
+      "choices": [
+        {
+          "value": "山登りだ。",
+          "display": "山登りだ。"
+        },
+        {
+          "value": "何も不要だ。",
+          "display": "何も不要だ。"
+        },
+        {
+          "value": "海水浴にタオルと日焼け止めを持参して。",
+          "display": "海水浴にタオルと日焼け止めを持参して。"
+        }
+      ],
+      "answer": "海水浴にタオルと日焼け止めを持参して。",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・手紙",
+        "sourceFile": "nyushi_eigo_dokkai.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo_dokkai-145",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "手紙",
+      "prompt": "Dear Ms. Lee. Thank you for the letter from your class. We will reply soon.\n内容は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "replyは返信。",
+      "choices": [
+        {
+          "value": "クラスからの手紙に礼し近く返事する。",
+          "display": "クラスからの手紙に礼し近く返事する。"
+        },
+        {
+          "value": "返事しない。",
+          "display": "返事しない。"
+        },
+        {
+          "value": "手紙は来ていない。",
+          "display": "手紙は来ていない。"
+        }
+      ],
+      "answer": "クラスからの手紙に礼し近く返事する。",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・手紙",
+        "sourceFile": "nyushi_eigo_dokkai.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo_dokkai-146",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "手紙",
+      "prompt": "Dear friend. I am practicing hard for the speech contest next month.\n内容は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "speech contestは大会。",
+      "choices": [
+        {
+          "value": "来週の大会だ。",
+          "display": "来週の大会だ。"
+        },
+        {
+          "value": "来月のスピーチ大会に向け練習している。",
+          "display": "来月のスピーチ大会に向け練習している。"
+        },
+        {
+          "value": "練習していない。",
+          "display": "練習していない。"
+        }
+      ],
+      "answer": "来月のスピーチ大会に向け練習している。",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・手紙",
+        "sourceFile": "nyushi_eigo_dokkai.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo_dokkai-147",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "手紙",
+      "prompt": "Dear neighbor. May I use your ladder to clean our gutter?\n内容は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "gutterは雨どい。",
+      "choices": [
+        {
+          "value": "車を借りる。",
+          "display": "車を借りる。"
+        },
+        {
+          "value": "許可を求めていない。",
+          "display": "許可を求めていない。"
+        },
+        {
+          "value": "はしごを借りて雨どいを掃除したい。",
+          "display": "はしごを借りて雨どいを掃除したい。"
+        }
+      ],
+      "answer": "はしごを借りて雨どいを掃除したい。",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・手紙",
+        "sourceFile": "nyushi_eigo_dokkai.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo_dokkai-148",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "手紙",
+      "prompt": "Dear aunt. The cookies you sent were delicious. My family loved them.\n内容は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "deliciousは美味。",
+      "choices": [
+        {
+          "value": "送ったクッキーが美味で家族も喜んだ。",
+          "display": "送ったクッキーが美味で家族も喜んだ。"
+        },
+        {
+          "value": "まずかった。",
+          "display": "まずかった。"
+        },
+        {
+          "value": "ケーキだ。",
+          "display": "ケーキだ。"
+        }
+      ],
+      "answer": "送ったクッキーが美味で家族も喜んだ。",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・手紙",
+        "sourceFile": "nyushi_eigo_dokkai.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo_dokkai-149",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "手紙",
+      "prompt": "Dear friend. Our cherry picking trip is on May 5 at 8 a.m.\n内容は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "cherry pickingは摘み。",
+      "choices": [
+        {
+          "value": "5月6日だ。",
+          "display": "5月6日だ。"
+        },
+        {
+          "value": "5月5日午前8時にさくらんぼ狩りだ。",
+          "display": "5月5日午前8時にさくらんぼ狩りだ。"
+        },
+        {
+          "value": "午後8時だ。",
+          "display": "午後8時だ。"
+        }
+      ],
+      "answer": "5月5日午前8時にさくらんぼ狩りだ。",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・手紙",
+        "sourceFile": "nyushi_eigo_dokkai.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo_dokkai-150",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "手紙",
+      "prompt": "Dear teacher. I will present our project on global warming on Friday.\n内容は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "global warmingは温暖化。",
+      "choices": [
+        {
+          "value": "月曜だ。",
+          "display": "月曜だ。"
+        },
+        {
+          "value": "別のテーマだ。",
+          "display": "別のテーマだ。"
+        },
+        {
+          "value": "金曜に地球温暖化の発表をする。",
+          "display": "金曜に地球温暖化の発表をする。"
+        }
+      ],
+      "answer": "金曜に地球温暖化の発表をする。",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・手紙",
+        "sourceFile": "nyushi_eigo_dokkai.json"
+      }
+    }
+  ]
+}

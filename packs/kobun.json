@@ -1,0 +1,2814 @@
+{
+  "schemaVersion": 1,
+  "pack": {
+    "id": "study.content.kobun",
+    "version": 1,
+    "title": "古文の言葉",
+    "mode": "single",
+    "gradeBand": [
+      "中2",
+      "中3",
+      "高1"
+    ],
+    "settings": {
+      "choiceCount": 3,
+      "shuffleEachPresentation": true
+    },
+    "source": {
+      "path": "content/kobun.json",
+      "adoptionStatus": "DONE"
+    }
+  },
+  "items": [
+    {
+      "id": "kobun-001",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "形容詞",
+      "prompt": "をかし（春はあけぼの……いとをかし）",
+      "meaning": null,
+      "hint": null,
+      "explanation": "『枕草子』の「春はあけぼの」では、自然の美しさに心ひかれる「趣がある」という意味で使われています。現代語の「おかしい（変だ）」とは異なる代表的な古語です。",
+      "choices": [
+        {
+          "value": "趣がある",
+          "display": "趣がある"
+        },
+        {
+          "value": "おかしい（変だ）",
+          "display": "おかしい（変だ）"
+        },
+        {
+          "value": "腹立たしい",
+          "display": "腹立たしい"
+        }
+      ],
+      "answer": "趣がある",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2国語・枕草子「春はあけぼの」",
+        "sourceFile": "kobun.json"
+      }
+    },
+    {
+      "id": "kobun-002",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "形容詞",
+      "prompt": "うつくし（幼い子の顔）",
+      "meaning": null,
+      "hint": null,
+      "explanation": "古文の「うつくし」は、小さな子どもや小動物などを見て「かわいらしい」と感じる気持ちを表すのが基本です。『枕草子』の「うつくしきもの」や『竹取物語』にも登場します。",
+      "choices": [
+        {
+          "value": "恐ろしい",
+          "display": "恐ろしい"
+        },
+        {
+          "value": "かわいらしい",
+          "display": "かわいらしい"
+        },
+        {
+          "value": "堂々としている",
+          "display": "堂々としている"
+        }
+      ],
+      "answer": "かわいらしい",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2国語・枕草子・竹取物語",
+        "sourceFile": "kobun.json"
+      }
+    },
+    {
+      "id": "kobun-003",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "形容詞",
+      "prompt": "あやし（見慣れないものを見て）",
+      "meaning": null,
+      "hint": null,
+      "explanation": "『徒然草』序段の「あやしう」は形容詞「あやし」の連用形（ウ音便）で、「不思議だ・妙だ」という意味です。ほかに「身分が低い・見すぼらしい」という意味で使われることもあります。",
+      "choices": [
+        {
+          "value": "恐ろしい・怖い",
+          "display": "恐ろしい・怖い"
+        },
+        {
+          "value": "うれしい・愉快だ",
+          "display": "うれしい・愉快だ"
+        },
+        {
+          "value": "不思議だ・妙だ",
+          "display": "不思議だ・妙だ"
+        }
+      ],
+      "answer": "不思議だ・妙だ",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2国語・徒然草 序段",
+        "sourceFile": "kobun.json"
+      }
+    },
+    {
+      "id": "kobun-004",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "形容詞",
+      "prompt": "めでたし（いとめでたき御ありさま）",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「めでたし」は「愛（め）づ」から生まれた言葉で、お祝いの場面に限らず「すばらしい・りっぱだ」とほめる気持ちを広く表します。",
+      "choices": [
+        {
+          "value": "すばらしい",
+          "display": "すばらしい"
+        },
+        {
+          "value": "うっとうしい",
+          "display": "うっとうしい"
+        },
+        {
+          "value": "かわいそうだ",
+          "display": "かわいそうだ"
+        }
+      ],
+      "answer": "すばらしい",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学古文・枕草子「めでたきもの」",
+        "sourceFile": "kobun.json"
+      }
+    },
+    {
+      "id": "kobun-005",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "形容詞",
+      "prompt": "いみじ（世は定めなきこそいみじけれ）",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「いみじ」は良い意味にも悪い意味にも使われる語ですが、『徒然草』のこの文脈では「すばらしい・趣が深い」という意味になります。",
+      "choices": [
+        {
+          "value": "みじめだ・情けない",
+          "display": "みじめだ・情けない"
+        },
+        {
+          "value": "すばらしい・趣が深い",
+          "display": "すばらしい・趣が深い"
+        },
+        {
+          "value": "退屈だ・おもしろくない",
+          "display": "退屈だ・おもしろくない"
+        }
+      ],
+      "answer": "すばらしい・趣が深い",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学古文・徒然草",
+        "sourceFile": "kobun.json"
+      }
+    },
+    {
+      "id": "kobun-006",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "形容詞",
+      "prompt": "たけし（たけき者もつひにはほろびぬ）",
+      "meaning": null,
+      "hint": null,
+      "explanation": "『平家物語』冒頭の「たけき者」は、武勇にすぐれ「勇猛だ・勢いが強い」者を指します。背の高さではなく、気性や勢いの激しさを表す語です。",
+      "choices": [
+        {
+          "value": "背が高い・体が大きい",
+          "display": "背が高い・体が大きい"
+        },
+        {
+          "value": "臆病だ・気が小さい",
+          "display": "臆病だ・気が小さい"
+        },
+        {
+          "value": "勇猛だ・勢いが強い",
+          "display": "勇猛だ・勢いが強い"
+        }
+      ],
+      "answer": "勇猛だ・勢いが強い",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2国語・平家物語「祇園精舎」",
+        "sourceFile": "kobun.json"
+      }
+    },
+    {
+      "id": "kobun-007",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "形容詞",
+      "prompt": "くちをし（いと口惜しくおぼゆ）",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「くちをし（口惜し）」は、期待どおりにならず「残念だ・がっかりだ」と思う気持ちを表します。口先のことではなく、心の落胆を表す形容詞です。",
+      "choices": [
+        {
+          "value": "残念だ・がっかりだ",
+          "display": "残念だ・がっかりだ"
+        },
+        {
+          "value": "おしゃべりだ・多弁だ",
+          "display": "おしゃべりだ・多弁だ"
+        },
+        {
+          "value": "おいしい・味がよい",
+          "display": "おいしい・味がよい"
+        }
+      ],
+      "answer": "残念だ・がっかりだ",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学古文・竹取物語・徒然草",
+        "sourceFile": "kobun.json"
+      }
+    },
+    {
+      "id": "kobun-008",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "形容動詞",
+      "prompt": "あはれなり（秋は夕暮れ……飛び急ぐさへあはれなり）",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「あはれなり」は心が強く動かされる様子を表し、『枕草子』のこの場面では「しみじみと心ひかれる・趣深い」という意味で使われています。",
+      "choices": [
+        {
+          "value": "腹立たしくむかつく",
+          "display": "腹立たしくむかつく"
+        },
+        {
+          "value": "しみじみと心ひかれる",
+          "display": "しみじみと心ひかれる"
+        },
+        {
+          "value": "あわただしく騒がしい",
+          "display": "あわただしく騒がしい"
+        }
+      ],
+      "answer": "しみじみと心ひかれる",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2国語・枕草子「春はあけぼの」",
+        "sourceFile": "kobun.json"
+      }
+    },
+    {
+      "id": "kobun-009",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "形容動詞",
+      "prompt": "つれづれなり（つれづれなるままに）",
+      "meaning": null,
+      "hint": null,
+      "explanation": "『徒然草』冒頭の「つれづれなり」は、することがなく「手持ちぶさたで退屈だ・所在ない」という意味です。現代語の「つれない」とは別の語です。",
+      "choices": [
+        {
+          "value": "にぎやかでとても楽しい",
+          "display": "にぎやかでとても楽しい"
+        },
+        {
+          "value": "冷たくて非常に厳しい",
+          "display": "冷たくて非常に厳しい"
+        },
+        {
+          "value": "手持ちぶさたで退屈だ",
+          "display": "手持ちぶさたで退屈だ"
+        }
+      ],
+      "answer": "手持ちぶさたで退屈だ",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2国語・徒然草 序段",
+        "sourceFile": "kobun.json"
+      }
+    },
+    {
+      "id": "kobun-010",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "形容動詞",
+      "prompt": "さらなり（月のころはさらなり）",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「さらなり」は「言うまでもない・もちろんだ」という意味です。月の美しさを述べる文脈では、「月の出ているころは言うまでもなく趣深い」と解釈できます。",
+      "choices": [
+        {
+          "value": "言うまでもない",
+          "display": "言うまでもない"
+        },
+        {
+          "value": "めったに見ない",
+          "display": "めったに見ない"
+        },
+        {
+          "value": "まったく新しい",
+          "display": "まったく新しい"
+        }
+      ],
+      "answer": "言うまでもない",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2国語・枕草子「春はあけぼの」",
+        "sourceFile": "kobun.json"
+      }
+    },
+    {
+      "id": "kobun-011",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "形容動詞",
+      "prompt": "あてなり（あてなる人もいやしきも）",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「あてなり（貴なり）」は「身分が高い・上品だ」という意味の形容動詞です。『竹取物語』では「いやしき（身分が低い）」と対比して使われます。",
+      "choices": [
+        {
+          "value": "気まぐれだ・移り気だ",
+          "display": "気まぐれだ・移り気だ"
+        },
+        {
+          "value": "身分が高い・上品だ",
+          "display": "身分が高い・上品だ"
+        },
+        {
+          "value": "頼りない・あてにならぬ",
+          "display": "頼りない・あてにならぬ"
+        }
+      ],
+      "answer": "身分が高い・上品だ",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学古文・竹取物語",
+        "sourceFile": "kobun.json"
+      }
+    },
+    {
+      "id": "kobun-012",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "動詞",
+      "prompt": "おごる（おごれる人も久しからず）",
+      "meaning": null,
+      "hint": null,
+      "explanation": "『平家物語』の「おごれる人」は、権勢を誇って「思い上がる・栄華をきわめる」人を指します。現代語の「食事をおごる」や「怒る」とは区別します。",
+      "choices": [
+        {
+          "value": "ごちそうする・食事をおごる",
+          "display": "ごちそうする・食事をおごる"
+        },
+        {
+          "value": "大声で怒鳴る・激しく怒る",
+          "display": "大声で怒鳴る・激しく怒る"
+        },
+        {
+          "value": "思い上がる・栄華をきわめる",
+          "display": "思い上がる・栄華をきわめる"
+        }
+      ],
+      "answer": "思い上がる・栄華をきわめる",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2国語・平家物語「祇園精舎」",
+        "sourceFile": "kobun.json"
+      }
+    },
+    {
+      "id": "kobun-013",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "動詞",
+      "prompt": "ののしる（人々集まりてののしりあふ）",
+      "meaning": null,
+      "hint": null,
+      "explanation": "古文の「ののしる」は悪口を言うことに限らず、大勢で「大声で騒ぐ」という意味でよく使われます。「大評判になる」という意味もあります。",
+      "choices": [
+        {
+          "value": "大声で騒ぐ",
+          "display": "大声で騒ぐ"
+        },
+        {
+          "value": "小声でささやく",
+          "display": "小声でささやく"
+        },
+        {
+          "value": "静かに祈る",
+          "display": "静かに祈る"
+        }
+      ],
+      "answer": "大声で騒ぐ",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学古文・竹取物語・徒然草",
+        "sourceFile": "kobun.json"
+      }
+    },
+    {
+      "id": "kobun-014",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "動詞",
+      "prompt": "おどろく（風の音におどろく）",
+      "meaning": null,
+      "hint": null,
+      "explanation": "古文の「おどろく」は、音や気配に「はっと気づく・目を覚ます」という意味で使われることが多い言葉です。現代語の「びっくりする」より広い意味を持ちます。",
+      "choices": [
+        {
+          "value": "おびえて逃げる・震え上がる",
+          "display": "おびえて逃げる・震え上がる"
+        },
+        {
+          "value": "はっと気づく・目を覚ます",
+          "display": "はっと気づく・目を覚ます"
+        },
+        {
+          "value": "深く後悔する・反省する",
+          "display": "深く後悔する・反省する"
+        }
+      ],
+      "answer": "はっと気づく・目を覚ます",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学古文・和歌・徒然草",
+        "sourceFile": "kobun.json"
+      }
+    },
+    {
+      "id": "kobun-015",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "動詞",
+      "prompt": "おぼゆ（いと心うくおぼゆ）",
+      "meaning": null,
+      "hint": null,
+      "explanation": "古文の「おぼゆ」は、努力して「記憶する」ではなく、心に自然と「思われる・感じられる」という意味を表します。「似ている」という意味で使うこともあります。",
+      "choices": [
+        {
+          "value": "覚え込む・暗記する",
+          "display": "覚え込む・暗記する"
+        },
+        {
+          "value": "忘れ去る・取り落とす",
+          "display": "忘れ去る・取り落とす"
+        },
+        {
+          "value": "思われる・感じられる",
+          "display": "思われる・感じられる"
+        }
+      ],
+      "answer": "思われる・感じられる",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2国語・徒然草「仁和寺にある法師」",
+        "sourceFile": "kobun.json"
+      }
+    },
+    {
+      "id": "kobun-016",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "動詞",
+      "prompt": "かなふ（心にかなふ住まひ）",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「かなふ（適ふ・叶ふ）」は、願いや条件にぴったり合って「思いどおりになる・ふさわしい」という意味です。現代語の「願いがかなう」につながる表現です。",
+      "choices": [
+        {
+          "value": "思いどおりになる・ふさわしい",
+          "display": "思いどおりになる・ふさわしい"
+        },
+        {
+          "value": "思いあがって逆らう・立ち向かう",
+          "display": "思いあがって逆らう・立ち向かう"
+        },
+        {
+          "value": "すぐにあきらめる・投げ出す",
+          "display": "すぐにあきらめる・投げ出す"
+        }
+      ],
+      "answer": "思いどおりになる・ふさわしい",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学古文・徒然草",
+        "sourceFile": "kobun.json"
+      }
+    },
+    {
+      "id": "kobun-017",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "副詞",
+      "prompt": "いと（いとをかし）",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「いと」は程度が非常に大きいことを表す副詞で、「とても・たいそう」という意味です。打消の語を伴う場合は「それほど〜ない」になることもあります。",
+      "choices": [
+        {
+          "value": "少しだけ",
+          "display": "少しだけ"
+        },
+        {
+          "value": "とても",
+          "display": "とても"
+        },
+        {
+          "value": "細い糸",
+          "display": "細い糸"
+        }
+      ],
+      "answer": "とても",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2国語・枕草子「春はあけぼの」",
+        "sourceFile": "kobun.json"
+      }
+    },
+    {
+      "id": "kobun-018",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "副詞",
+      "prompt": "やうやう（やうやう白くなりゆく）",
+      "meaning": null,
+      "hint": null,
+      "explanation": "『枕草子』の「やうやう白くなりゆく」は、空が「だんだんと・次第に」白んでいく様子を表しています。現代語の「やっとのことで」というより、少しずつ進む変化を指します。",
+      "choices": [
+        {
+          "value": "いつも・絶え間なく",
+          "display": "いつも・絶え間なく"
+        },
+        {
+          "value": "いきなり・突然に",
+          "display": "いきなり・突然に"
+        },
+        {
+          "value": "だんだんと・次第に",
+          "display": "だんだんと・次第に"
+        }
+      ],
+      "answer": "だんだんと・次第に",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2国語・枕草子「春はあけぼの」",
+        "sourceFile": "kobun.json"
+      }
+    },
+    {
+      "id": "kobun-019",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "副詞",
+      "prompt": "やがて（やがて帰りぬ）",
+      "meaning": null,
+      "hint": null,
+      "explanation": "古文の「やがて」は「そのまますぐに」という意味で使われるのが基本です。現代語の「そのうち・しばらくして」とは時間の感覚が少し違います。",
+      "choices": [
+        {
+          "value": "すぐに・そのまま",
+          "display": "すぐに・そのまま"
+        },
+        {
+          "value": "長い年月をかけて",
+          "display": "長い年月をかけて"
+        },
+        {
+          "value": "めったに〜ない",
+          "display": "めったに〜ない"
+        }
+      ],
+      "answer": "すぐに・そのまま",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学古文・竹取物語・徒然草",
+        "sourceFile": "kobun.json"
+      }
+    },
+    {
+      "id": "kobun-020",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "副詞",
+      "prompt": "つひに（たけき者もつひにはほろびぬ）",
+      "meaning": null,
+      "hint": null,
+      "explanation": "『平家物語』の「つひにはほろびぬ」の「つひに」は、「とうとう・最後には」という意味です。現代語の「つい（うっかり）」とは別の言葉です。",
+      "choices": [
+        {
+          "value": "うっかり・つい",
+          "display": "うっかり・つい"
+        },
+        {
+          "value": "とうとう・結局",
+          "display": "とうとう・結局"
+        },
+        {
+          "value": "たちまち・急に",
+          "display": "たちまち・急に"
+        }
+      ],
+      "answer": "とうとう・結局",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2国語・平家物語「祇園精舎」",
+        "sourceFile": "kobun.json"
+      }
+    },
+    {
+      "id": "kobun-021",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "名詞",
+      "prompt": "つとめて（冬はつとめて）",
+      "meaning": null,
+      "hint": null,
+      "explanation": "『枕草子』の「冬はつとめて」の「つとめて」は、「早朝・朝早く」を表す名詞です。仕事に「勤める」とは別の言葉なので注意しましょう。",
+      "choices": [
+        {
+          "value": "真夜中・深夜",
+          "display": "真夜中・深夜"
+        },
+        {
+          "value": "努力・お勤め",
+          "display": "努力・お勤め"
+        },
+        {
+          "value": "早朝・朝早く",
+          "display": "早朝・朝早く"
+        }
+      ],
+      "answer": "早朝・朝早く",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2国語・枕草子「春はあけぼの」",
+        "sourceFile": "kobun.json"
+      }
+    },
+    {
+      "id": "kobun-022",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "名詞",
+      "prompt": "おきな（竹取の翁）",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「おきな（翁）」は年老いた男性、つまり「おじいさん・老人」を表す古語の名詞です。反対に年老いた女性は「おうな（媼）」と呼びます。",
+      "choices": [
+        {
+          "value": "おじいさん・老人",
+          "display": "おじいさん・老人"
+        },
+        {
+          "value": "背の高い人・大男",
+          "display": "背の高い人・大男"
+        },
+        {
+          "value": "元気な若者・青年",
+          "display": "元気な若者・青年"
+        }
+      ],
+      "answer": "おじいさん・老人",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学古文・竹取物語",
+        "sourceFile": "kobun.json"
+      }
+    },
+    {
+      "id": "kobun-023",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "名詞",
+      "prompt": "かたち（かたちいと美し）",
+      "meaning": null,
+      "hint": null,
+      "explanation": "古文で人について「かたち」と言うとき、多くは「容姿・顔立ち」を指します。性格や心ではなく、目に見える外見の美しさなどを表す語です。",
+      "choices": [
+        {
+          "value": "心の持ちよう",
+          "display": "心の持ちよう"
+        },
+        {
+          "value": "容姿・顔立ち",
+          "display": "容姿・顔立ち"
+        },
+        {
+          "value": "物の値段",
+          "display": "物の値段"
+        }
+      ],
+      "answer": "容姿・顔立ち",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学古文・竹取物語",
+        "sourceFile": "kobun.json"
+      }
+    },
+    {
+      "id": "kobun-024",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "名詞",
+      "prompt": "ことわり（盛者必衰の理）",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「ことわり（理）」は「道理・世の中の筋道・当然のこと」を表す名詞です。現代語の「断り（拒絶・前置き）」という意味ではありません。",
+      "choices": [
+        {
+          "value": "拒絶・相手へのお断り",
+          "display": "拒絶・相手へのお断り"
+        },
+        {
+          "value": "言い訳・細かい弁解",
+          "display": "言い訳・細かい弁解"
+        },
+        {
+          "value": "道理・もっともな筋道",
+          "display": "道理・もっともな筋道"
+        }
+      ],
+      "answer": "道理・もっともな筋道",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2国語・平家物語「祇園精舎」",
+        "sourceFile": "kobun.json"
+      }
+    },
+    {
+      "id": "kobun-025",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "名詞",
+      "prompt": "よろづ（よろづのこと）",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「よろづ（万）」は数が多いことから転じて、「すべて・あらゆること・いろいろ」という意味で使われます。「一万」という数そのものだけを指すわけではありません。",
+      "choices": [
+        {
+          "value": "すべて・いろいろのこと",
+          "display": "すべて・いろいろのこと"
+        },
+        {
+          "value": "ただ一つ・わずかなこと",
+          "display": "ただ一つ・わずかなこと"
+        },
+        {
+          "value": "ほんの少し・わずかな数",
+          "display": "ほんの少し・わずかな数"
+        }
+      ],
+      "answer": "すべて・いろいろのこと",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学古文・徒然草・竹取物語",
+        "sourceFile": "kobun.json"
+      }
+    },
+    {
+      "id": "kobun-026",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "形容詞",
+      "prompt": "ありがたし（世にありがたき人）",
+      "meaning": null,
+      "hint": null,
+      "explanation": "古文の「ありがたし（有り難し）」は、「存在することが難しい」という元の意味から「めったにない・珍しい」を表します。現代語の「感謝する」とは意味が異なります。",
+      "choices": [
+        {
+          "value": "感謝したい",
+          "display": "感謝したい"
+        },
+        {
+          "value": "めったにない",
+          "display": "めったにない"
+        },
+        {
+          "value": "ありふれている",
+          "display": "ありふれている"
+        }
+      ],
+      "answer": "めったにない",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学古文・枕草子・徒然草",
+        "sourceFile": "kobun.json"
+      }
+    },
+    {
+      "id": "kobun-027",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "形容詞",
+      "prompt": "あさまし（あさましき事かな）",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「あさまし」は良い悪いを問わず「驚くほどだ」から、多くは「あきれるほどひどい・情けない」という強い感情を表します。",
+      "choices": [
+        {
+          "value": "浅はかで考えが浅い・軽率だ",
+          "display": "浅はかで考えが浅い・軽率だ"
+        },
+        {
+          "value": "さわやかで気持ちよい・快適だ",
+          "display": "さわやかで気持ちよい・快適だ"
+        },
+        {
+          "value": "あきれるほど驚いた・情けない",
+          "display": "あきれるほど驚いた・情けない"
+        }
+      ],
+      "answer": "あきれるほど驚いた・情けない",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学古文・徒然草・平家物語",
+        "sourceFile": "kobun.json"
+      }
+    },
+    {
+      "id": "kobun-028",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "形容詞",
+      "prompt": "はかなし（はかなき世の中）",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「はかなし」は「しっかりしたあてがない・頼りない・むなしい」という意味の形容詞です。人の命や世の栄えが消えやすい様子を表すときによく使われます。",
+      "choices": [
+        {
+          "value": "むなしい・頼りない",
+          "display": "むなしい・頼りない"
+        },
+        {
+          "value": "力強い・しっかりしている",
+          "display": "力強い・しっかりしている"
+        },
+        {
+          "value": "にぎやかで明るい",
+          "display": "にぎやかで明るい"
+        }
+      ],
+      "answer": "むなしい・頼りない",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学古文・徒然草・平家物語",
+        "sourceFile": "kobun.json"
+      }
+    },
+    {
+      "id": "kobun-029",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "形容詞",
+      "prompt": "心うし（年寄るまで拝まざりければ、心うく覚えて）",
+      "meaning": null,
+      "hint": null,
+      "explanation": "『徒然草』の「仁和寺にある法師」で使われる「心うし（心憂し）」は、自分が情けなく思えて「つらい・がっかりだ」という気持ちを表します。",
+      "choices": [
+        {
+          "value": "心が晴れ晴れする",
+          "display": "心が晴れ晴れする"
+        },
+        {
+          "value": "つらい・情けない",
+          "display": "つらい・情けない"
+        },
+        {
+          "value": "うっかりしている",
+          "display": "うっかりしている"
+        }
+      ],
+      "answer": "つらい・情けない",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学古文・徒然草「仁和寺にある法師」",
+        "sourceFile": "kobun.json"
+      }
+    },
+    {
+      "id": "kobun-030",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "形容詞",
+      "prompt": "あらまほし（理想の姿）",
+      "meaning": null,
+      "hint": null,
+      "explanation": "『徒然草』第10段の「家居のつきづきしくあらまほしき」は、住まいの様子が「理想的だ・望ましい」という意味で使われた形容詞の用例です。「あり＋まほし（〜たい）」から生まれた語です。",
+      "choices": [
+        {
+          "value": "荒々しくて怖い",
+          "display": "荒々しくて怖い"
+        },
+        {
+          "value": "めったに見られない",
+          "display": "めったに見られない"
+        },
+        {
+          "value": "理想的だ・望ましい",
+          "display": "理想的だ・望ましい"
+        }
+      ],
+      "answer": "理想的だ・望ましい",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学古文・徒然草 第10段",
+        "sourceFile": "kobun.json"
+      }
+    },
+    {
+      "id": "kobun-031",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "形容詞",
+      "prompt": "心にくし（奥のほう、いと心にくし）",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「心にくし（心憎し）」は、憎らしいのではなく「心がひかれるほど奥ゆかしい・上品だ」というほめ言葉です。「にくし」との違いに気をつけましょう。",
+      "choices": [
+        {
+          "value": "奥ゆかしい・上品で好ましく思う",
+          "display": "奥ゆかしい・上品で好ましく思う"
+        },
+        {
+          "value": "腹立たしい・気が立って憎らしい",
+          "display": "腹立たしい・気が立って憎らしい"
+        },
+        {
+          "value": "退屈で眠い・何もしたくなくなる",
+          "display": "退屈で眠い・何もしたくなくなる"
+        }
+      ],
+      "answer": "奥ゆかしい・上品で好ましく思う",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学古文・枕草子・徒然草",
+        "sourceFile": "kobun.json"
+      }
+    },
+    {
+      "id": "kobun-032",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "形容詞",
+      "prompt": "すさまじ（すさまじきもの、昼ほゆる犬）",
+      "meaning": null,
+      "hint": null,
+      "explanation": "『枕草子』の「すさまじきもの」の「すさまじ」は、期待はずれで「興ざめだ・場違いで白ける」という意味です。現代語の「迫力がすごい」とは逆に近いニュアンスです。",
+      "choices": [
+        {
+          "value": "迫力があってすごい",
+          "display": "迫力があってすごい"
+        },
+        {
+          "value": "興ざめだ・殺風景だ",
+          "display": "興ざめだ・殺風景だ"
+        },
+        {
+          "value": "とてもにぎやかだ",
+          "display": "とてもにぎやかだ"
+        }
+      ],
+      "answer": "興ざめだ・殺風景だ",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学古文・枕草子「すさまじきもの」",
+        "sourceFile": "kobun.json"
+      }
+    },
+    {
+      "id": "kobun-033",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "形容動詞",
+      "prompt": "いたづらなり（いたづらに日を暮らす）",
+      "meaning": null,
+      "hint": null,
+      "explanation": "古文の「いたづらなり（徒なり）」は悪ふざけのことではなく、「むだだ・役に立たない・何もしないでいる」という意味です。",
+      "choices": [
+        {
+          "value": "いたずらだ・ふざける",
+          "display": "いたずらだ・ふざける"
+        },
+        {
+          "value": "きまじめだ・熱心だ",
+          "display": "きまじめだ・熱心だ"
+        },
+        {
+          "value": "むだだ・何もしない",
+          "display": "むだだ・何もしない"
+        }
+      ],
+      "answer": "むだだ・何もしない",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学古文・徒然草",
+        "sourceFile": "kobun.json"
+      }
+    },
+    {
+      "id": "kobun-034",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "形容動詞",
+      "prompt": "おろかなり（おろかに思ふことなかれ）",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「おろかなり（疎かなり）」は、知恵が足りないことに限らず「いいかげんだ・おろそかだ・十分でない」という意味で広く使われます。",
+      "choices": [
+        {
+          "value": "いいかげんだ・おろそかだ",
+          "display": "いいかげんだ・おろそかだ"
+        },
+        {
+          "value": "とても賢い・頭が切れる",
+          "display": "とても賢い・頭が切れる"
+        },
+        {
+          "value": "たいそう立派だ・真面目だ",
+          "display": "たいそう立派だ・真面目だ"
+        }
+      ],
+      "answer": "いいかげんだ・おろそかだ",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学古文・徒然草・平家物語",
+        "sourceFile": "kobun.json"
+      }
+    },
+    {
+      "id": "kobun-035",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "形容動詞",
+      "prompt": "あらはなり（外よりあらはに見ゆ）",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「あらはなり（露なり）」は、隠すものがなく「むき出しだ・外から丸見えだ」という意味の形容動詞です。「表に現れる」の「あらはる」と同じ仲間です。",
+      "choices": [
+        {
+          "value": "ぼんやりだ・かすんで見える",
+          "display": "ぼんやりだ・かすんで見える"
+        },
+        {
+          "value": "むき出しだ・はっきり見える",
+          "display": "むき出しだ・はっきり見える"
+        },
+        {
+          "value": "奥深い・隠れていて見えない",
+          "display": "奥深い・隠れていて見えない"
+        }
+      ],
+      "answer": "むき出しだ・はっきり見える",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学古文・枕草子・徒然草",
+        "sourceFile": "kobun.json"
+      }
+    },
+    {
+      "id": "kobun-036",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "形容動詞",
+      "prompt": "のどかなり（春の空、いとのどかなり）",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「のどかなり（長閑なり）」は、気候や時間、人の様子が「のんびりして穏やかだ・ゆったりしている」という意味の形容動詞です。",
+      "choices": [
+        {
+          "value": "せわしなく騒がしい",
+          "display": "せわしなく騒がしい"
+        },
+        {
+          "value": "冷たくて非常に厳しい",
+          "display": "冷たくて非常に厳しい"
+        },
+        {
+          "value": "のんびりして穏やかだ",
+          "display": "のんびりして穏やかだ"
+        }
+      ],
+      "answer": "のんびりして穏やかだ",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学古文・枕草子・徒然草",
+        "sourceFile": "kobun.json"
+      }
+    },
+    {
+      "id": "kobun-037",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "動詞",
+      "prompt": "のたまふ（翁のたまふやう）",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「のたまふ」は「言ふ」の尊敬語で、「おっしゃる」という意味です。身分の高い人や敬うべき相手が話す場面でよく使われます。",
+      "choices": [
+        {
+          "value": "おっしゃる（「言ふ」の尊敬語）",
+          "display": "おっしゃる（「言ふ」の尊敬語）"
+        },
+        {
+          "value": "差し上げる（「与ふ」の謙譲語）",
+          "display": "差し上げる（「与ふ」の謙譲語）"
+        },
+        {
+          "value": "うかがう（「聞く」の謙譲語）",
+          "display": "うかがう（「聞く」の謙譲語）"
+        }
+      ],
+      "answer": "おっしゃる（「言ふ」の尊敬語）",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学古文・竹取物語・徒然草",
+        "sourceFile": "kobun.json"
+      }
+    },
+    {
+      "id": "kobun-038",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "動詞",
+      "prompt": "給ふ（かぐや姫、泣き給ふ）",
+      "meaning": null,
+      "hint": null,
+      "explanation": "動詞の連用形に付く「給ふ」（四段活用）は、「〜なさる・お〜になる」と動作主を敬う尊敬の補助動詞です。",
+      "choices": [
+        {
+          "value": "〜いたす（自分をへりくだる謙譲語）",
+          "display": "〜いたす（自分をへりくだる謙譲語）"
+        },
+        {
+          "value": "〜なさる（動作主を高める尊敬語）",
+          "display": "〜なさる（動作主を高める尊敬語）"
+        },
+        {
+          "value": "〜でございます（聞き手への丁寧語）",
+          "display": "〜でございます（聞き手への丁寧語）"
+        }
+      ],
+      "answer": "〜なさる（動作主を高める尊敬語）",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学古文・竹取物語・平家物語",
+        "sourceFile": "kobun.json"
+      }
+    },
+    {
+      "id": "kobun-039",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "動詞",
+      "prompt": "はべり（かかる事なむはべる）",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「はべり（侍り）」は会話文などで話し相手に対する敬意を表す丁寧語として、「あります・ございます・〜ます」の意味でよく使われます。",
+      "choices": [
+        {
+          "value": "お怒りになる・お叱りになる（尊敬語）",
+          "display": "お怒りになる・お叱りになる（尊敬語）"
+        },
+        {
+          "value": "お忘れになる・お休みになる（尊敬語）",
+          "display": "お忘れになる・お休みになる（尊敬語）"
+        },
+        {
+          "value": "あります・ございます（丁寧語）",
+          "display": "あります・ございます（丁寧語）"
+        }
+      ],
+      "answer": "あります・ございます（丁寧語）",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学古文・竹取物語・徒然草",
+        "sourceFile": "kobun.json"
+      }
+    },
+    {
+      "id": "kobun-040",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "動詞",
+      "prompt": "しのぶ（人目をしのびて通ふ）",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「しのぶ」には「こらえる」「思い慕う」「人目を避ける」などの意味がありますが、「人目をしのぶ」という形では「人目を避ける・隠れて行う」という意味になります。",
+      "choices": [
+        {
+          "value": "人目を避ける・こっそり行う",
+          "display": "人目を避ける・こっそり行う"
+        },
+        {
+          "value": "大声で宣伝する・広めて回る",
+          "display": "大声で宣伝する・広めて回る"
+        },
+        {
+          "value": "勢いよく飛び出す・駆け寄る",
+          "display": "勢いよく飛び出す・駆け寄る"
+        }
+      ],
+      "answer": "人目を避ける・こっそり行う",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学古文・竹取物語・平家物語",
+        "sourceFile": "kobun.json"
+      }
+    },
+    {
+      "id": "kobun-041",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "動詞",
+      "prompt": "ながむ（月を見てながめゐたり）",
+      "meaning": null,
+      "hint": null,
+      "explanation": "古文の「ながむ（眺む）」は、ただ景色を見るだけでなく、ため息をつきながら「ぼんやり物思いにふける」という意味で使われるのが代表的です。",
+      "choices": [
+        {
+          "value": "大声で楽しそうに歌う",
+          "display": "大声で楽しそうに歌う"
+        },
+        {
+          "value": "ぼんやり物思いにふける",
+          "display": "ぼんやり物思いにふける"
+        },
+        {
+          "value": "あわてて急いで立ち去る",
+          "display": "あわてて急いで立ち去る"
+        }
+      ],
+      "answer": "ぼんやり物思いにふける",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学古文・竹取物語・和歌定番",
+        "sourceFile": "kobun.json"
+      }
+    },
+    {
+      "id": "kobun-042",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "副詞",
+      "prompt": "げに（げにさる事なり）",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「げに（実に）」は相手の言葉や目の前の出来事に納得したときに使う副詞で、「なるほど・本当に」という意味を表します。",
+      "choices": [
+        {
+          "value": "まさか・うそで",
+          "display": "まさか・うそで"
+        },
+        {
+          "value": "おそらく・たぶん",
+          "display": "おそらく・たぶん"
+        },
+        {
+          "value": "なるほど・本当に",
+          "display": "なるほど・本当に"
+        }
+      ],
+      "answer": "なるほど・本当に",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学古文・竹取物語・徒然草",
+        "sourceFile": "kobun.json"
+      }
+    },
+    {
+      "id": "kobun-043",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "副詞",
+      "prompt": "さらに（さらに知らず）",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「さらに」は下に打消の語（「ず」「じ」など）を伴うと、「まったく（〜ない）・少しも（〜ない）」という強い否定を表す副詞になります。",
+      "choices": [
+        {
+          "value": "まったく（〜ない）",
+          "display": "まったく（〜ない）"
+        },
+        {
+          "value": "そのうえ・おまけに",
+          "display": "そのうえ・おまけに"
+        },
+        {
+          "value": "もう一度・改めて",
+          "display": "もう一度・改めて"
+        }
+      ],
+      "answer": "まったく（〜ない）",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学古文・徒然草・竹取物語",
+        "sourceFile": "kobun.json"
+      }
+    },
+    {
+      "id": "kobun-044",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "副詞",
+      "prompt": "つゆ（つゆ知らず）",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「つゆ」は「露」のほんの一滴のようにわずかなことから、下に打消の語を伴って「少しも（〜ない）」という意味の副詞として使われます。",
+      "choices": [
+        {
+          "value": "いつも（〜だ）",
+          "display": "いつも（〜だ）"
+        },
+        {
+          "value": "少しも（〜ない）",
+          "display": "少しも（〜ない）"
+        },
+        {
+          "value": "たちまち（〜する）",
+          "display": "たちまち（〜する）"
+        }
+      ],
+      "answer": "少しも（〜ない）",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学古文・徒然草・平家物語",
+        "sourceFile": "kobun.json"
+      }
+    },
+    {
+      "id": "kobun-045",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "副詞",
+      "prompt": "なほ（なほあはれなり）",
+      "meaning": null,
+      "hint": null,
+      "explanation": "古文の「なほ（猶）」は「やはり・それでもやはり」、あるいは程度が強まる文脈で「いっそう」という意味を表します。",
+      "choices": [
+        {
+          "value": "まったく・少しも",
+          "display": "まったく・少しも"
+        },
+        {
+          "value": "いきなり・突然に",
+          "display": "いきなり・突然に"
+        },
+        {
+          "value": "やはり・いっそう",
+          "display": "やはり・いっそう"
+        }
+      ],
+      "answer": "やはり・いっそう",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学古文・枕草子・徒然草",
+        "sourceFile": "kobun.json"
+      }
+    },
+    {
+      "id": "kobun-046",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "名詞",
+      "prompt": "ほい（本意を遂ぐ）",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「ほい（本意）」は「ほんい」が変化した語で、「もともとの望み・かねてからの願い」という意味です。『徒然草』や『平家物語』にもよく登場します。",
+      "choices": [
+        {
+          "value": "もともとの望み・本来の願い",
+          "display": "もともとの望み・本来の願い"
+        },
+        {
+          "value": "思いがけない失敗・大きな過ち",
+          "display": "思いがけない失敗・大きな過ち"
+        },
+        {
+          "value": "その場しのぎの約束・仮の予定",
+          "display": "その場しのぎの約束・仮の予定"
+        }
+      ],
+      "answer": "もともとの望み・本来の願い",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学古文・徒然草・平家物語",
+        "sourceFile": "kobun.json"
+      }
+    },
+    {
+      "id": "kobun-047",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "名詞",
+      "prompt": "わらは（小さき童）",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「わらは（童）」は髪を垂らした幼い姿から「子ども」を表す名詞です。貴族に仕える少年少女を指すときにも使われます。",
+      "choices": [
+        {
+          "value": "お年寄り",
+          "display": "お年寄り"
+        },
+        {
+          "value": "子ども",
+          "display": "子ども"
+        },
+        {
+          "value": "旅の商人",
+          "display": "旅の商人"
+        }
+      ],
+      "answer": "子ども",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学古文・枕草子・平家物語",
+        "sourceFile": "kobun.json"
+      }
+    },
+    {
+      "id": "kobun-048",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "名詞",
+      "prompt": "なごり（都のなごりを惜しむ）",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「なごり」は、別れたあとに残る思いや、過ぎ去ったものの余韻を表す語です。「名残を惜しむ」は、離れがたい気持ちを表します。",
+      "choices": [
+        {
+          "value": "古い時代の名前・昔からの呼び名",
+          "display": "古い時代の名前・昔からの呼び名"
+        },
+        {
+          "value": "沖に立つ大きな波・海辺の潮の音",
+          "display": "沖に立つ大きな波・海辺の潮の音"
+        },
+        {
+          "value": "別れのつらさ・あとに残る思い",
+          "display": "別れのつらさ・あとに残る思い"
+        }
+      ],
+      "answer": "別れのつらさ・あとに残る思い",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学古文・平家物語・竹取物語",
+        "sourceFile": "kobun.json"
+      }
+    },
+    {
+      "id": "kobun-049",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "名詞",
+      "prompt": "あした（あしたに起きて見れば）",
+      "meaning": null,
+      "hint": null,
+      "explanation": "古文の「あした（朝）」は、現代語の「明日（あす）」ではなく「朝・翌朝」という意味です。「あしたに起きて」は「朝起きて」という意味になります。",
+      "choices": [
+        {
+          "value": "朝・翌朝",
+          "display": "朝・翌朝"
+        },
+        {
+          "value": "明日（あす）",
+          "display": "明日（あす）"
+        },
+        {
+          "value": "真夜中",
+          "display": "真夜中"
+        }
+      ],
+      "answer": "朝・翌朝",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学古文・枕草子・和歌定番",
+        "sourceFile": "kobun.json"
+      }
+    },
+    {
+      "id": "kobun-050",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "名詞",
+      "prompt": "みかど（みかどの仰せ）",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「みかど（帝・御門）」は宮殿の尊い門から転じて、「天皇」を指す名詞です。『竹取物語』や『枕草子』にたびたび登場します。",
+      "choices": [
+        {
+          "value": "大きな門番",
+          "display": "大きな門番"
+        },
+        {
+          "value": "天皇",
+          "display": "天皇"
+        },
+        {
+          "value": "お寺の僧",
+          "display": "お寺の僧"
+        }
+      ],
+      "answer": "天皇",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学古文・竹取物語・枕草子",
+        "sourceFile": "kobun.json"
+      }
+    },
+    {
+      "id": "kobun-051",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "形容詞",
+      "prompt": "ゆかし（人の心のうちぞゆかしき）",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「ゆかし」は心が対象へ向かっていく気持ちから、「見たい・聞きたい・知りたい」と興味をひかれる意味を表す重要語です。",
+      "choices": [
+        {
+          "value": "悲しい・つらい（涙がこぼれる）",
+          "display": "悲しい・つらい（涙がこぼれる）"
+        },
+        {
+          "value": "不快だ・いやだ（顔をそむける）",
+          "display": "不快だ・いやだ（顔をそむける）"
+        },
+        {
+          "value": "知りたい・見たい（心ひかれる）",
+          "display": "知りたい・見たい（心ひかれる）"
+        }
+      ],
+      "answer": "知りたい・見たい（心ひかれる）",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高1古文・重要古文単語（徒然草・源氏物語）",
+        "sourceFile": "kobun.json"
+      }
+    },
+    {
+      "id": "kobun-052",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "形容詞",
+      "prompt": "おぼつかなし（行く末いとおぼつかなし）",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「おぼつかなし」は様子がよくわからず「はっきりしない・不安だ・気がかりだ」という意味を表します。霧などで視界が悪い場面でも使われます。",
+      "choices": [
+        {
+          "value": "不安だ・はっきりしない",
+          "display": "不安だ・はっきりしない"
+        },
+        {
+          "value": "ばかばかしい・おろかだ",
+          "display": "ばかばかしい・おろかだ"
+        },
+        {
+          "value": "頼もしい・安心できる",
+          "display": "頼もしい・安心できる"
+        }
+      ],
+      "answer": "不安だ・はっきりしない",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高1古文・重要古文単語（土佐日記・更級日記）",
+        "sourceFile": "kobun.json"
+      }
+    },
+    {
+      "id": "kobun-053",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "形容詞",
+      "prompt": "かたじけなし（みかどの仰せ、いとかたじけなし）",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「かたじけなし（忝し）」は、身分の高い人からの厚意や言葉を前にして「もったいない・恐れ多い」と恐縮する気持ちを表します。",
+      "choices": [
+        {
+          "value": "けちでみみっちい・惜しい",
+          "display": "けちでみみっちい・惜しい"
+        },
+        {
+          "value": "もったいない・恐れ多い",
+          "display": "もったいない・恐れ多い"
+        },
+        {
+          "value": "気楽だ・親しみやすい",
+          "display": "気楽だ・親しみやすい"
+        }
+      ],
+      "answer": "もったいない・恐れ多い",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高1古文・重要古文単語（源氏物語・大鏡）",
+        "sourceFile": "kobun.json"
+      }
+    },
+    {
+      "id": "kobun-054",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "形容詞",
+      "prompt": "はづかし（御ありさま、いと恥づかし）",
+      "meaning": null,
+      "hint": null,
+      "explanation": "古文の「はづかし」には自分が恥ずかしい意味だけでなく、相手があまりに立派で「こちらが気後れするほどりっぱだ」とほめる意味があります。",
+      "choices": [
+        {
+          "value": "あきれるほどおろかでみっともない",
+          "display": "あきれるほどおろかでみっともない"
+        },
+        {
+          "value": "退屈で眠くなるほどつまらない",
+          "display": "退屈で眠くなるほどつまらない"
+        },
+        {
+          "value": "こちらが気後れするほどりっぱだ",
+          "display": "こちらが気後れするほどりっぱだ"
+        }
+      ],
+      "answer": "こちらが気後れするほどりっぱだ",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高1古文・重要古文単語（枕草子・源氏物語）",
+        "sourceFile": "kobun.json"
+      }
+    },
+    {
+      "id": "kobun-055",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "形容詞",
+      "prompt": "いとほし（幼き子の泣くをいとほしと思ふ）",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「いとほし」は弱い立場の人や困っている相手を見て「かわいそうだ・気の毒だ」と同情する気持ちを表します。現代の「愛おしい」につながる語です。",
+      "choices": [
+        {
+          "value": "かわいそうだ・気の毒だ",
+          "display": "かわいそうだ・気の毒だ"
+        },
+        {
+          "value": "憎らしい・ひどく腹が立つ",
+          "display": "憎らしい・ひどく腹が立つ"
+        },
+        {
+          "value": "うらやましい・ねたましい",
+          "display": "うらやましい・ねたましい"
+        }
+      ],
+      "answer": "かわいそうだ・気の毒だ",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高1古文・重要古文単語（源氏物語・宇治拾遺物語）",
+        "sourceFile": "kobun.json"
+      }
+    },
+    {
+      "id": "kobun-056",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "形容詞",
+      "prompt": "やむごとなし（いとやむごとなき際にはあらぬが）",
+      "meaning": null,
+      "hint": null,
+      "explanation": "『源氏物語』の冒頭でも知られる「やむごとなし」は、おろそかにできないことから「身分が高い・尊い・格別だ」という意味を表します。",
+      "choices": [
+        {
+          "value": "どうでもよい・つまらない",
+          "display": "どうでもよい・つまらない"
+        },
+        {
+          "value": "身分が高い・尊い",
+          "display": "身分が高い・尊い"
+        },
+        {
+          "value": "仕方がない・やむを得ない",
+          "display": "仕方がない・やむを得ない"
+        }
+      ],
+      "answer": "身分が高い・尊い",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高1古文・源氏物語「桐壺」",
+        "sourceFile": "kobun.json"
+      }
+    },
+    {
+      "id": "kobun-057",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "形容詞",
+      "prompt": "うたてし（見るもいとど心うたてし）",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「うたてし」は事態が望ましくない方向へ進み、「いやだ・情けない・不快だ」と感じる気持ちを表す形容詞です。",
+      "choices": [
+        {
+          "value": "上手だ・器用だ・見事だ",
+          "display": "上手だ・器用だ・見事だ"
+        },
+        {
+          "value": "上品だ・美しい・奥ゆかしい",
+          "display": "上品だ・美しい・奥ゆかしい"
+        },
+        {
+          "value": "いやだ・情けない・ひどい",
+          "display": "いやだ・情けない・ひどい"
+        }
+      ],
+      "answer": "いやだ・情けない・ひどい",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高1古文・重要古文単語",
+        "sourceFile": "kobun.json"
+      }
+    },
+    {
+      "id": "kobun-058",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "形容詞",
+      "prompt": "むつかし（道狭くむつかしき所）",
+      "meaning": null,
+      "hint": null,
+      "explanation": "古文の「むつかし」は現代の「難しい」ではなく、整理されていなかったり気分が晴れない「むさくるしい・うっとうしい・気味が悪い」などの意味で使われます。",
+      "choices": [
+        {
+          "value": "気味が悪い・うっとうしい・むさくるしい",
+          "display": "気味が悪い・うっとうしい・むさくるしい"
+        },
+        {
+          "value": "問題が複雑だ・難解で解けない・きびしい",
+          "display": "問題が複雑だ・難解で解けない・きびしい"
+        },
+        {
+          "value": "にぎやかだ・華やかで美しい・気持ちよい",
+          "display": "にぎやかだ・華やかで美しい・気持ちよい"
+        }
+      ],
+      "answer": "気味が悪い・うっとうしい・むさくるしい",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高1古文・重要古文単語（源氏物語・宇治拾遺物語）",
+        "sourceFile": "kobun.json"
+      }
+    },
+    {
+      "id": "kobun-059",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "形容詞",
+      "prompt": "めざまし（分際をこえてめざましき振る舞ひ）",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「めざまし（目覚まし）」は目が覚めるほど驚く様子から、良い意味ですばらしい場合にも使いますが、この文脈のように身分を超えた言動には「あきれるほどだ・心外だ」の意味になります。",
+      "choices": [
+        {
+          "value": "眠気もさめる・すがすがしい",
+          "display": "眠気もさめる・すがすがしい"
+        },
+        {
+          "value": "あきれるほどだ・気に入らない",
+          "display": "あきれるほどだ・気に入らない"
+        },
+        {
+          "value": "とても待ち遠しい・早く会いたい",
+          "display": "とても待ち遠しい・早く会いたい"
+        }
+      ],
+      "answer": "あきれるほどだ・気に入らない",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高1古文・源氏物語・重要古文単語",
+        "sourceFile": "kobun.json"
+      }
+    },
+    {
+      "id": "kobun-060",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "形容詞",
+      "prompt": "わびし（住まひのいとわびしきこと）",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「わびし（侘し）」は思いどおりにならず気落ちした様子で、「つらい・やりきれない・みすぼらしい」という意味を表す重要な心情語です。",
+      "choices": [
+        {
+          "value": "うれしい・誇らしい（自慢できる）",
+          "display": "うれしい・誇らしい（自慢できる）"
+        },
+        {
+          "value": "にぎやかだ・華やかだ（人目につく）",
+          "display": "にぎやかだ・華やかだ（人目につく）"
+        },
+        {
+          "value": "つらい・わびしい（やりきれない）",
+          "display": "つらい・わびしい（やりきれない）"
+        }
+      ],
+      "answer": "つらい・わびしい（やりきれない）",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高1古文・重要古文単語（伊勢物語・更級日記）",
+        "sourceFile": "kobun.json"
+      }
+    },
+    {
+      "id": "kobun-061",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "形容詞",
+      "prompt": "ねたし（人に先を越されてねたし）",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「ねたし（妬し）」は他人に負けたときや出し抜かれたときの「くやしい・しゃくだ」という気持ちを表す形容詞です。",
+      "choices": [
+        {
+          "value": "くやしい・しゃくだ",
+          "display": "くやしい・しゃくだ"
+        },
+        {
+          "value": "眠たくて仕方がない",
+          "display": "眠たくて仕方がない"
+        },
+        {
+          "value": "ほっと安心する",
+          "display": "ほっと安心する"
+        }
+      ],
+      "answer": "くやしい・しゃくだ",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高1古文・重要古文単語（枕草子・源氏物語）",
+        "sourceFile": "kobun.json"
+      }
+    },
+    {
+      "id": "kobun-062",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "形容動詞",
+      "prompt": "きよらなり（御ありさま、いときよらなり）",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「きよらなり（清らなり）」は単に清潔というだけでなく、気品があって「この上なく美しく上品だ」という意味の最高級のほめ言葉です。",
+      "choices": [
+        {
+          "value": "粗末で汚れている",
+          "display": "粗末で汚れている"
+        },
+        {
+          "value": "この上なく美しく上品だ",
+          "display": "この上なく美しく上品だ"
+        },
+        {
+          "value": "気まぐれで落ち着かない",
+          "display": "気まぐれで落ち着かない"
+        }
+      ],
+      "answer": "この上なく美しく上品だ",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高1古文・源氏物語・重要古文単語",
+        "sourceFile": "kobun.json"
+      }
+    },
+    {
+      "id": "kobun-063",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "形容動詞",
+      "prompt": "らうたげなり（小さくてらうたげなり）",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「らうたげなり」は、幼い子どもや可憐な人などを見て、守ってあげたいと思うような「かわいらしい様子だ」という意味です。",
+      "choices": [
+        {
+          "value": "老いて弱々しい様子だ",
+          "display": "老いて弱々しい様子だ"
+        },
+        {
+          "value": "ひどく恐ろしそうな様子だ",
+          "display": "ひどく恐ろしそうな様子だ"
+        },
+        {
+          "value": "かわいらしそうな様子だ",
+          "display": "かわいらしそうな様子だ"
+        }
+      ],
+      "answer": "かわいらしそうな様子だ",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高1古文・源氏物語・更級日記",
+        "sourceFile": "kobun.json"
+      }
+    },
+    {
+      "id": "kobun-064",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "形容動詞",
+      "prompt": "まめなり（いとまめなる人）",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「まめなり（忠実なり）」は性格が「まじめだ・誠実だ・実直だ」という意味です。「まめやか」も同じ仲間の重要語です。",
+      "choices": [
+        {
+          "value": "まじめだ・誠実だ",
+          "display": "まじめだ・誠実だ"
+        },
+        {
+          "value": "体が小さくて弱い",
+          "display": "体が小さくて弱い"
+        },
+        {
+          "value": "うわさ話が好きだ",
+          "display": "うわさ話が好きだ"
+        }
+      ],
+      "answer": "まじめだ・誠実だ",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高1古文・伊勢物語・源氏物語",
+        "sourceFile": "kobun.json"
+      }
+    },
+    {
+      "id": "kobun-065",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "形容動詞",
+      "prompt": "なほざりなり（なほざりに聞き過ごす）",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「なほざりなり（等閑なり）」は心をこめずに扱うことで、「いいかげんだ・おろそかだ」という意味を表します。",
+      "choices": [
+        {
+          "value": "丁寧で念入りだ・几帳面だ",
+          "display": "丁寧で念入りだ・几帳面だ"
+        },
+        {
+          "value": "いいかげんだ・おろそかだ",
+          "display": "いいかげんだ・おろそかだ"
+        },
+        {
+          "value": "特別で珍しい・めったにない",
+          "display": "特別で珍しい・めったにない"
+        }
+      ],
+      "answer": "いいかげんだ・おろそかだ",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高1古文・重要古文単語（徒然草・方丈記）",
+        "sourceFile": "kobun.json"
+      }
+    },
+    {
+      "id": "kobun-066",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "形容動詞",
+      "prompt": "すずろなり（すずろに涙こぼる）",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「すずろなり（漫ろなり）」は特別な理由や目的がないのにそうなる様子で、「なんとなく・わけもなく・思いがけず」という意味で使われます。",
+      "choices": [
+        {
+          "value": "計画どおりだ・抜かりなく確実だ",
+          "display": "計画どおりだ・抜かりなく確実だ"
+        },
+        {
+          "value": "冷たくて味気ない・そっけない",
+          "display": "冷たくて味気ない・そっけない"
+        },
+        {
+          "value": "なんとなくそうだ・わけもない",
+          "display": "なんとなくそうだ・わけもない"
+        }
+      ],
+      "answer": "なんとなくそうだ・わけもない",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高1古文・重要古文単語（更級日記・徒然草）",
+        "sourceFile": "kobun.json"
+      }
+    },
+    {
+      "id": "kobun-067",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "形容動詞",
+      "prompt": "むげなり（むげなる振る舞ひ）",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「むげなり（無下なり）」は「これより下がない」という漢字のとおり、「話にならないほどひどい・情けない」という意味を表す形容動詞です。",
+      "choices": [
+        {
+          "value": "ひどい・話にならないほど情けない",
+          "display": "ひどい・話にならないほど情けない"
+        },
+        {
+          "value": "親切だ・これ以上ないほど心が広い",
+          "display": "親切だ・これ以上ないほど心が広い"
+        },
+        {
+          "value": "立派だ・申し分ないほど行いがよい",
+          "display": "立派だ・申し分ないほど行いがよい"
+        }
+      ],
+      "answer": "ひどい・話にならないほど情けない",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高1古文・重要古文単語（枕草子・徒然草）",
+        "sourceFile": "kobun.json"
+      }
+    },
+    {
+      "id": "kobun-068",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "形容動詞",
+      "prompt": "ねんごろなり（いとねんごろに語らふ）",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「ねんごろなり（懇ろなり）」は相手に対して「心がこもっている・親身だ・親切だ」という意味です。男女が親しく語り合う場面などにも使われます。",
+      "choices": [
+        {
+          "value": "眠たくてぼんやりしている",
+          "display": "眠たくてぼんやりしている"
+        },
+        {
+          "value": "心がこもっている・親身だ",
+          "display": "心がこもっている・親身だ"
+        },
+        {
+          "value": "よそよそしくて冷たい",
+          "display": "よそよそしくて冷たい"
+        }
+      ],
+      "answer": "心がこもっている・親身だ",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高1古文・伊勢物語・源氏物語",
+        "sourceFile": "kobun.json"
+      }
+    },
+    {
+      "id": "kobun-069",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "動詞",
+      "prompt": "おぼす（みかど、あはれとおぼす）",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「おぼす（思す）」は「思ふ」の尊敬語で、「お思いになる」という意味です。さらに敬意が高い形として「おぼしめす」もよく出てきます。",
+      "choices": [
+        {
+          "value": "お忘れになる（「忘る」の尊敬語）",
+          "display": "お忘れになる（「忘る」の尊敬語）"
+        },
+        {
+          "value": "申し上げる（「言ふ」の謙譲語）",
+          "display": "申し上げる（「言ふ」の謙譲語）"
+        },
+        {
+          "value": "お思いになる（「思ふ」の尊敬語）",
+          "display": "お思いになる（「思ふ」の尊敬語）"
+        }
+      ],
+      "answer": "お思いになる（「思ふ」の尊敬語）",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高1古文・敬語基本（竹取物語・源氏物語）",
+        "sourceFile": "kobun.json"
+      }
+    },
+    {
+      "id": "kobun-070",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "動詞",
+      "prompt": "聞こゆ（御返り事聞こえ給ふ）",
+      "meaning": null,
+      "hint": null,
+      "explanation": "古文の「聞こゆ」は、話し相手の耳に入るようにするという意味から「言ふ」の謙譲語となり、「申し上げる」という意味で非常に多く使われます。",
+      "choices": [
+        {
+          "value": "申し上げる（「言ふ」の謙譲語）",
+          "display": "申し上げる（「言ふ」の謙譲語）"
+        },
+        {
+          "value": "耳に聞こえてくる（自然に入る）",
+          "display": "耳に聞こえてくる（自然に入る）"
+        },
+        {
+          "value": "お尋ねになる（「問ふ」の尊敬語）",
+          "display": "お尋ねになる（「問ふ」の尊敬語）"
+        }
+      ],
+      "answer": "申し上げる（「言ふ」の謙譲語）",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高1古文・敬語基本（源氏物語・大鏡）",
+        "sourceFile": "kobun.json"
+      }
+    },
+    {
+      "id": "kobun-071",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "動詞",
+      "prompt": "参る（内裏へ参り給ふ）",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「参る」は身分の高い人のもとや宮中などへ「参上する・お伺いする」という「行く・来る」の謙譲語です。ほかに「差し上げる」などの意味もあります。",
+      "choices": [
+        {
+          "value": "お帰りになる・お戻りになる（「帰る」の尊敬語）",
+          "display": "お帰りになる・お戻りになる（「帰る」の尊敬語）"
+        },
+        {
+          "value": "参上する・お伺いする（「行く・来る」の謙譲語）",
+          "display": "参上する・お伺いする（「行く・来る」の謙譲語）"
+        },
+        {
+          "value": "お与えになる・お授けになる（「与える」の尊敬語）",
+          "display": "お与えになる・お授けになる（「与える」の尊敬語）"
+        }
+      ],
+      "answer": "参上する・お伺いする（「行く・来る」の謙譲語）",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高1古文・敬語基本（竹取物語・枕草子）",
+        "sourceFile": "kobun.json"
+      }
+    },
+    {
+      "id": "kobun-072",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "動詞",
+      "prompt": "まかる（御前よりまかり出づ）",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「まかる（罷る）」は「参る」と反対に、貴人の前や宮中などから「退出する・お暇する」という謙譲語です。地方へ下るときなどにも使われます。",
+      "choices": [
+        {
+          "value": "無理に通る・押し通す",
+          "display": "無理に通る・押し通す"
+        },
+        {
+          "value": "新しく着く・参上する",
+          "display": "新しく着く・参上する"
+        },
+        {
+          "value": "退出する・お暇する",
+          "display": "退出する・お暇する"
+        }
+      ],
+      "answer": "退出する・お暇する",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高1古文・敬語基本（竹取物語・土佐日記）",
+        "sourceFile": "kobun.json"
+      }
+    },
+    {
+      "id": "kobun-073",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "動詞",
+      "prompt": "奏す（みかどに奏す）",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「奏す」には音楽を演奏する意味もありますが、この「みかどに奏す」の文脈では、天皇や上皇に「申し上げる」という意味の謙譲語として使われています。",
+      "choices": [
+        {
+          "value": "天皇・上皇に申し上げる",
+          "display": "天皇・上皇に申し上げる"
+        },
+        {
+          "value": "急いでその場から逃げる",
+          "display": "急いでその場から逃げる"
+        },
+        {
+          "value": "手紙を急いで送り届ける",
+          "display": "手紙を急いで送り届ける"
+        }
+      ],
+      "answer": "天皇・上皇に申し上げる",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高1古文・敬語（竹取物語・大鏡）",
+        "sourceFile": "kobun.json"
+      }
+    },
+    {
+      "id": "kobun-074",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "動詞",
+      "prompt": "念ず（歯をくひしばりて念ず）",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「念ず」は「祈願する」という意味のほかに、歯を食いしばって苦痛や涙を「我慢する・こらえる」という意味でもよく出題されます。",
+      "choices": [
+        {
+          "value": "大声で叫ぶ・わめく",
+          "display": "大声で叫ぶ・わめく"
+        },
+        {
+          "value": "我慢する・こらえる",
+          "display": "我慢する・こらえる"
+        },
+        {
+          "value": "忘れ去る・投げ出す",
+          "display": "忘れ去る・投げ出す"
+        }
+      ],
+      "answer": "我慢する・こらえる",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高1古文・重要古文単語（宇治拾遺物語・平家物語）",
+        "sourceFile": "kobun.json"
+      }
+    },
+    {
+      "id": "kobun-075",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "動詞",
+      "prompt": "まもる（顔をつとまもり給ふ）",
+      "meaning": null,
+      "hint": null,
+      "explanation": "古文の「まもる（目守る）」は「目をつけて守る」から「じっと見つめる」という意味になることがあります。文脈から「保護する」と区別して読みます。",
+      "choices": [
+        {
+          "value": "盾で防ぎ守る",
+          "display": "盾で防ぎ守る"
+        },
+        {
+          "value": "そっと目をそらす",
+          "display": "そっと目をそらす"
+        },
+        {
+          "value": "じっと見つめる",
+          "display": "じっと見つめる"
+        }
+      ],
+      "answer": "じっと見つめる",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高1古文・重要古文単語（竹取物語・源氏物語）",
+        "sourceFile": "kobun.json"
+      }
+    },
+    {
+      "id": "kobun-076",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "動詞",
+      "prompt": "わづらふ（行かむかと思ひわづらふ）",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「わづらふ（煩ふ）」は「病気になる」という意味のほか、「思ひわづらふ」のように「思い悩む・困り果てる」という意味でもよく使われます。",
+      "choices": [
+        {
+          "value": "思い悩む・困り果てる",
+          "display": "思い悩む・困り果てる"
+        },
+        {
+          "value": "病気が治る・元気になる",
+          "display": "病気が治る・元気になる"
+        },
+        {
+          "value": "急いで走る・駆け出す",
+          "display": "急いで走る・駆け出す"
+        }
+      ],
+      "answer": "思い悩む・困り果てる",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高1古文・重要古文単語（伊勢物語・源氏物語）",
+        "sourceFile": "kobun.json"
+      }
+    },
+    {
+      "id": "kobun-077",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "動詞",
+      "prompt": "かこつ（身の不運をかこつ）",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「かこつ」は自分の境遇などを「愚痴をこぼす・嘆く」という意味の動詞です。「人のせいにする・口実にする」という意味で使われることもあります。",
+      "choices": [
+        {
+          "value": "壁で囲う・取り囲む",
+          "display": "壁で囲う・取り囲む"
+        },
+        {
+          "value": "愚痴をこぼす・嘆く",
+          "display": "愚痴をこぼす・嘆く"
+        },
+        {
+          "value": "声をかける・招く",
+          "display": "声をかける・招く"
+        }
+      ],
+      "answer": "愚痴をこぼす・嘆く",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高1古文・重要古文単語（徒然草・和歌定番）",
+        "sourceFile": "kobun.json"
+      }
+    },
+    {
+      "id": "kobun-078",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "動詞",
+      "prompt": "ことわる（善悪をことわる）",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「ことわる（理る）」は名詞「ことわり（道理）」の動詞形で、物事の筋道を「判断する・道理を説き明かす」という意味です。現代語の「拒絶する」とは異なります。",
+      "choices": [
+        {
+          "value": "頼みを断る・きっぱり拒絶する",
+          "display": "頼みを断る・きっぱり拒絶する"
+        },
+        {
+          "value": "謝って許しを請う・頭を下げる",
+          "display": "謝って許しを請う・頭を下げる"
+        },
+        {
+          "value": "判断する・道理を説き明かす",
+          "display": "判断する・道理を説き明かす"
+        }
+      ],
+      "answer": "判断する・道理を説き明かす",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高1古文・重要古文単語",
+        "sourceFile": "kobun.json"
+      }
+    },
+    {
+      "id": "kobun-079",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "副詞",
+      "prompt": "ゆめ（ゆめ忘るることなかれ）",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「ゆめ」が下に禁止の表現（「な」「〜なかれ」「〜な……そ」など）を伴うと、「決して（〜するな）」という強い禁止を表す副詞になります。",
+      "choices": [
+        {
+          "value": "決して（〜するな）",
+          "display": "決して（〜するな）"
+        },
+        {
+          "value": "ぼんやり（夢の中で）",
+          "display": "ぼんやり（夢の中で）"
+        },
+        {
+          "value": "いつでも（必ずする）",
+          "display": "いつでも（必ずする）"
+        }
+      ],
+      "answer": "決して（〜するな）",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高1古文・陳述の副詞（徒然草・平家物語）",
+        "sourceFile": "kobun.json"
+      }
+    },
+    {
+      "id": "kobun-080",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "副詞",
+      "prompt": "をさをさ（をさをさ劣らず）",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「をさをさ」は下に打消の語を伴うのが基本で、「ほとんど（〜ない）・あまり（〜ない）」という意味を表します。",
+      "choices": [
+        {
+          "value": "何度も（繰り返す）",
+          "display": "何度も（繰り返す）"
+        },
+        {
+          "value": "ほとんど（〜ない）",
+          "display": "ほとんど（〜ない）"
+        },
+        {
+          "value": "堂々と（振る舞う）",
+          "display": "堂々と（振る舞う）"
+        }
+      ],
+      "answer": "ほとんど（〜ない）",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高1古文・陳述の副詞（源氏物語・土佐日記）",
+        "sourceFile": "kobun.json"
+      }
+    },
+    {
+      "id": "kobun-081",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "副詞",
+      "prompt": "え（え言はず）",
+      "meaning": null,
+      "hint": null,
+      "explanation": "副詞「え」が下に打消の語を伴うと、不可能を表して「どうしても（〜できない）」という意味になります。漢字では「得」の字をあてます。",
+      "choices": [
+        {
+          "value": "とても簡単に（〜できる）",
+          "display": "とても簡単に（〜できる）"
+        },
+        {
+          "value": "思いがけずに（〜する）",
+          "display": "思いがけずに（〜する）"
+        },
+        {
+          "value": "どうしても（〜できない）",
+          "display": "どうしても（〜できない）"
+        }
+      ],
+      "answer": "どうしても（〜できない）",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高1古文・陳述の副詞（竹取物語・伊勢物語）",
+        "sourceFile": "kobun.json"
+      }
+    },
+    {
+      "id": "kobun-082",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "副詞",
+      "prompt": "いかで（いかでか知らむ）",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「いかで」は疑問・反語の文で「どうして・どのようにして」という意味を表します。なお、願望の表現と結びつくと「なんとかして」という意味にもなります。",
+      "choices": [
+        {
+          "value": "どうして（〜か）",
+          "display": "どうして（〜か）"
+        },
+        {
+          "value": "どこへ（〜か）",
+          "display": "どこへ（〜か）"
+        },
+        {
+          "value": "いつごろ（〜か）",
+          "display": "いつごろ（〜か）"
+        }
+      ],
+      "answer": "どうして（〜か）",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高1古文・重要副詞（伊勢物語・源氏物語）",
+        "sourceFile": "kobun.json"
+      }
+    },
+    {
+      "id": "kobun-083",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "副詞",
+      "prompt": "よに（よに忘れじ）",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「よに」は下に打消や打消推量（「ず」「じ」など）を伴うと、「決して（〜ない）」という強い否定を表す副詞になります。",
+      "choices": [
+        {
+          "value": "夜のあいだずっと",
+          "display": "夜のあいだずっと"
+        },
+        {
+          "value": "決して（〜ない）",
+          "display": "決して（〜ない）"
+        },
+        {
+          "value": "世間一般に",
+          "display": "世間一般に"
+        }
+      ],
+      "answer": "決して（〜ない）",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高1古文・陳述の副詞（源氏物語・徒然草）",
+        "sourceFile": "kobun.json"
+      }
+    },
+    {
+      "id": "kobun-084",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "副詞",
+      "prompt": "いとど（いとど悲しさ増さる）",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「いとど」は程度がさらに増すことを表し、「いっそう・ますます」という意味です。前後の文から、何が増しているのかを読み取ります。",
+      "choices": [
+        {
+          "value": "ほんの少し・わずかに",
+          "display": "ほんの少し・わずかに"
+        },
+        {
+          "value": "まったく・全然〜ない",
+          "display": "まったく・全然〜ない"
+        },
+        {
+          "value": "いっそう・ますます",
+          "display": "いっそう・ますます"
+        }
+      ],
+      "answer": "いっそう・ますます",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高1古文・重要副詞（伊勢物語・更級日記）",
+        "sourceFile": "kobun.json"
+      }
+    },
+    {
+      "id": "kobun-085",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "副詞",
+      "prompt": "かねて（かねて思ひ設く）",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「かねて（予て）」は事柄が起きるより「あらかじめ・前もって」という意味の副詞です。現代でも「かねてより」という言い方に残っています。",
+      "choices": [
+        {
+          "value": "あらかじめ・前もって",
+          "display": "あらかじめ・前もって"
+        },
+        {
+          "value": "あとから・追いかけて",
+          "display": "あとから・追いかけて"
+        },
+        {
+          "value": "偶然に・思いがけず",
+          "display": "偶然に・思いがけず"
+        }
+      ],
+      "answer": "あらかじめ・前もって",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高1古文・重要副詞（徒然草・方丈記）",
+        "sourceFile": "kobun.json"
+      }
+    },
+    {
+      "id": "kobun-086",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "名詞",
+      "prompt": "せうそこ（文の消息を遣はす）",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「せうそこ（消息）」は、安否を尋ねたり用件を伝えたりする「手紙・便り・訪れ」を表す名詞です。平安時代の日記や物語によく登場します。",
+      "choices": [
+        {
+          "value": "小さなろうそく・火",
+          "display": "小さなろうそく・火"
+        },
+        {
+          "value": "手紙・便り・訪れ",
+          "display": "手紙・便り・訪れ"
+        },
+        {
+          "value": "ため息・ひそかな声",
+          "display": "ため息・ひそかな声"
+        }
+      ],
+      "answer": "手紙・便り・訪れ",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高1古文・重要名詞（枕草子・源氏物語）",
+        "sourceFile": "kobun.json"
+      }
+    },
+    {
+      "id": "kobun-087",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "名詞",
+      "prompt": "うつつ（夢かうつつか）",
+      "meaning": null,
+      "hint": null,
+      "explanation": "古文の「うつつ（現）」は、「夢」の反対にあたる「現実・目覚めている状態」を表します。「夢かうつつか」は、夢か現実か区別できないほどだという意味です。",
+      "choices": [
+        {
+          "value": "眠っている状態",
+          "display": "眠っている状態"
+        },
+        {
+          "value": "ぼんやりした幻",
+          "display": "ぼんやりした幻"
+        },
+        {
+          "value": "現実・正気",
+          "display": "現実・正気"
+        }
+      ],
+      "answer": "現実・正気",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高1古文・重要名詞（伊勢物語・古今和歌集）",
+        "sourceFile": "kobun.json"
+      }
+    },
+    {
+      "id": "kobun-088",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "名詞",
+      "prompt": "すくせ（逃れがたきすくせ）",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「すくせ（宿世）」は仏教の考え方に基づき、前の世から定まっている「前世からの因縁・運命」を指す名詞です。",
+      "choices": [
+        {
+          "value": "前世からの因縁・運命",
+          "display": "前世からの因縁・運命"
+        },
+        {
+          "value": "世間の流行・今の風潮",
+          "display": "世間の流行・今の風潮"
+        },
+        {
+          "value": "旅先の宿屋・仮の住まい",
+          "display": "旅先の宿屋・仮の住まい"
+        }
+      ],
+      "answer": "前世からの因縁・運命",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高1古文・重要名詞（源氏物語・更級日記）",
+        "sourceFile": "kobun.json"
+      }
+    },
+    {
+      "id": "kobun-089",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "名詞",
+      "prompt": "けしき（御けしきいと悪し）",
+      "meaning": null,
+      "hint": null,
+      "explanation": "古文の「けしき（気色）」は風景だけでなく、人の表情や態度からうかがえる「様子・機嫌・意向」を表すことが非常に多い語です。",
+      "choices": [
+        {
+          "value": "山の景色",
+          "display": "山の景色"
+        },
+        {
+          "value": "機嫌・ご様子",
+          "display": "機嫌・ご様子"
+        },
+        {
+          "value": "お祝いの儀式",
+          "display": "お祝いの儀式"
+        }
+      ],
+      "answer": "機嫌・ご様子",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高1古文・重要名詞（源氏物語・平家物語）",
+        "sourceFile": "kobun.json"
+      }
+    },
+    {
+      "id": "kobun-090",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "名詞",
+      "prompt": "しるし（祈りのしるしあり）",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「しるし（験）」は祈りや薬などが効いた結果として現れる「効き目・ご利益」を表す名詞です。目印や証拠の「印」とは漢字の使い分けでも見分けられます。",
+      "choices": [
+        {
+          "value": "名前の署名・印",
+          "display": "名前の署名・印"
+        },
+        {
+          "value": "道端の目印・看板",
+          "display": "道端の目印・看板"
+        },
+        {
+          "value": "効き目・ご利益",
+          "display": "効き目・ご利益"
+        }
+      ],
+      "answer": "効き目・ご利益",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高1古文・重要名詞（徒然草・更級日記）",
+        "sourceFile": "kobun.json"
+      }
+    }
+  ]
+}

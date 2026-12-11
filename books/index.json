@@ -1,0 +1,93 @@
+{
+  "schemaVersion": 1,
+  "packs": [
+    {
+      "id": "study.en.idioms",
+      "version": 1,
+      "title": "英熟語・連語",
+      "mode": "single",
+      "itemCount": 100,
+      "problems": "study_en_idioms/problems.json",
+      "bookEntries": 0,
+      "bookDirectory": null,
+      "problemBytes": 108989
+    },
+    {
+      "id": "study.ja.homophones",
+      "version": 1,
+      "title": "漢字の読み分け",
+      "mode": "single",
+      "itemCount": 81,
+      "problems": "study_ja_homophones/problems.json",
+      "bookEntries": 0,
+      "bookDirectory": null,
+      "problemBytes": 100367
+    },
+    {
+      "id": "study.ja.yojijukugo",
+      "version": 1,
+      "title": "四字熟語",
+      "mode": "single",
+      "itemCount": 100,
+      "problems": "study_ja_yojijukugo/problems.json",
+      "bookEntries": 0,
+      "bookDirectory": null,
+      "problemBytes": 118684
+    },
+    {
+      "id": "study.science.elements",
+      "version": 1,
+      "title": "元素記号・化学式",
+      "mode": "single",
+      "itemCount": 75,
+      "problems": "study_science_elements/problems.json",
+      "bookEntries": 21,
+      "bookDirectory": "study_science_elements/book/",
+      "problemBytes": 89169
+    },
+    {
+      "id": "proverb.ja.current",
+      "version": 1,
+      "title": "ことわざ",
+      "mode": "sequence",
+      "itemCount": 71,
+      "problems": "proverb_ja_current/problems.json",
+      "bookEntries": 71,
+      "bookDirectory": "proverb_ja_current/book/",
+      "problemBytes": 174436
+    },
+    {
+      "id": "proverb.ja.kv2",
+      "version": 1,
+      "title": "ことわざ",
+      "mode": "sequence",
+      "itemCount": 120,
+      "problems": "proverb_ja_kv2/problems.json",
+      "bookEntries": 120,
+      "bookDirectory": "proverb_ja_kv2/book/",
+      "problemBytes": 296553
+    },
+    {
+      "id": "study.en.spelling",
+      "version": 1,
+      "title": "英単語のつづり",
+      "mode": "sequence",
+      "itemCount": 480,
+      "problems": "study_en_spelling/problems.json",
+      "bookEntries": 480,
+      "bookDirectory": "study_en_spelling/book/",
+      "problemBytes": 888284
+    },
+    {
+      "id": "study.math100",
+      "version": 1,
+      "title": "2桁の計算",
+      "mode": "generated",
+      "itemCount": 2,
+      "problems": "study_math100/problems.json",
+      "bookEntries": 0,
+      "bookDirectory": null,
+      "problemBytes": 3667
+    }
+  ]
+}

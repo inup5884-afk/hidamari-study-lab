@@ -1,0 +1,4672 @@
+{
+  "schemaVersion": 1,
+  "pack": {
+    "id": "study.content.kiso_sugaku_heimen",
+    "version": 1,
+    "title": "中1 平面図形",
+    "mode": "single",
+    "gradeBand": [
+      "中1"
+    ],
+    "settings": {
+      "choiceCount": 3,
+      "shuffleEachPresentation": true
+    },
+    "source": {
+      "path": "content/kiso_sugaku_heimen.json",
+      "adoptionStatus": "DONE"
+    }
+  },
+  "items": [
+    {
+      "id": "kiso_sugaku_heimen-001",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "直線と角",
+      "prompt": "2点を結ぶ最短の部分を何という？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "端点を2つ持つ部分を線分といいます。",
+      "choices": [
+        {
+          "value": "直線",
+          "display": "直線"
+        },
+        {
+          "value": "半直線",
+          "display": "半直線"
+        },
+        {
+          "value": "線分",
+          "display": "線分"
+        }
+      ],
+      "answer": "線分",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1数学・平面図形（下書きNSU2）",
+        "sourceFile": "kiso_sugaku_heimen.json"
+      }
+    },
+    {
+      "id": "kiso_sugaku_heimen-002",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "直線と角",
+      "prompt": "1つの点から一方の方向にのみ延びる直線を何という？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "始点だけがあり終わりがないものを半直線といいます。",
+      "choices": [
+        {
+          "value": "直線",
+          "display": "直線"
+        },
+        {
+          "value": "線分",
+          "display": "線分"
+        },
+        {
+          "value": "半直線",
+          "display": "半直線"
+        }
+      ],
+      "answer": "半直線",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1数学・平面図形（下書きNSU2）",
+        "sourceFile": "kiso_sugaku_heimen.json"
+      }
+    },
+    {
+      "id": "kiso_sugaku_heimen-003",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "直線と角",
+      "prompt": "まっすぐに両方向へ延びる図形を何という？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "端点のない一続きの線を直線といいます。",
+      "choices": [
+        {
+          "value": "線分",
+          "display": "線分"
+        },
+        {
+          "value": "半直線",
+          "display": "半直線"
+        },
+        {
+          "value": "直線",
+          "display": "直線"
+        }
+      ],
+      "answer": "直線",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1数学・平面図形（下書きNSU2）",
+        "sourceFile": "kiso_sugaku_heimen.json"
+      }
+    },
+    {
+      "id": "kiso_sugaku_heimen-004",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "直線と角",
+      "prompt": "2直線が交わってできる、向かい合う2つの角を何という？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "向かい合う角を対頂角といい、大きさは等しくなります。",
+      "choices": [
+        {
+          "value": "錯角",
+          "display": "錯角"
+        },
+        {
+          "value": "同位角",
+          "display": "同位角"
+        },
+        {
+          "value": "対頂角",
+          "display": "対頂角"
+        }
+      ],
+      "answer": "対頂角",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1数学・平面図形（下書きNSU2）",
+        "sourceFile": "kiso_sugaku_heimen.json"
+      }
+    },
+    {
+      "id": "kiso_sugaku_heimen-005",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "直線と角",
+      "prompt": "平行な2直線を一直線が横切るとき、位置が同じ側の角は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "平行線では同位角が等しくなります。",
+      "choices": [
+        {
+          "value": "内錯角",
+          "display": "内錯角"
+        },
+        {
+          "value": "対頂角",
+          "display": "対頂角"
+        },
+        {
+          "value": "同位角",
+          "display": "同位角"
+        }
+      ],
+      "answer": "同位角",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1数学・平面図形（下書きNSU2）",
+        "sourceFile": "kiso_sugaku_heimen.json"
+      }
+    },
+    {
+      "id": "kiso_sugaku_heimen-006",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "直線と角",
+      "prompt": "平行な2直線の間で、Z字に見える位置の角は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "平行線では錯角が等しくなります。",
+      "choices": [
+        {
+          "value": "同位角",
+          "display": "同位角"
+        },
+        {
+          "value": "対頂角",
+          "display": "対頂角"
+        },
+        {
+          "value": "錯角",
+          "display": "錯角"
+        }
+      ],
+      "answer": "錯角",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1数学・平面図形（下書きNSU2）",
+        "sourceFile": "kiso_sugaku_heimen.json"
+      }
+    },
+    {
+      "id": "kiso_sugaku_heimen-007",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "直線と角",
+      "prompt": "2つの角の和が180°の関係を何という？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "一直線上の隣り合う角は補角です。",
+      "choices": [
+        {
+          "value": "余角",
+          "display": "余角"
+        },
+        {
+          "value": "対頂角",
+          "display": "対頂角"
+        },
+        {
+          "value": "補角",
+          "display": "補角"
+        }
+      ],
+      "answer": "補角",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1数学・平面図形（下書きNSU2）",
+        "sourceFile": "kiso_sugaku_heimen.json"
+      }
+    },
+    {
+      "id": "kiso_sugaku_heimen-008",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "直線と角",
+      "prompt": "2つの角の和が90°の関係を何という？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "直角を作る2角は互いに余角です。",
+      "choices": [
+        {
+          "value": "対頂角",
+          "display": "対頂角"
+        },
+        {
+          "value": "補角",
+          "display": "補角"
+        },
+        {
+          "value": "余角",
+          "display": "余角"
+        }
+      ],
+      "answer": "余角",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1数学・平面図形（下書きNSU2）",
+        "sourceFile": "kiso_sugaku_heimen.json"
+      }
+    },
+    {
+      "id": "kiso_sugaku_heimen-009",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "直線と角",
+      "prompt": "角の大きさを表す単位は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "角の大きさの単位は度で、記号は°です。",
+      "choices": [
+        {
+          "value": "時間（h）",
+          "display": "時間（h）"
+        },
+        {
+          "value": "度（°）",
+          "display": "度（°）"
+        },
+        {
+          "value": "割合（％）",
+          "display": "割合（％）"
+        }
+      ],
+      "answer": "度（°）",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1数学・平面図形（下書きNSU2）",
+        "sourceFile": "kiso_sugaku_heimen.json"
+      }
+    },
+    {
+      "id": "kiso_sugaku_heimen-010",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "直線と角",
+      "prompt": "1周を360°とするとき、直角は何度？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "直角は90°です。",
+      "choices": [
+        {
+          "value": "180°",
+          "display": "180°"
+        },
+        {
+          "value": "90°",
+          "display": "90°"
+        },
+        {
+          "value": "120°",
+          "display": "120°"
+        }
+      ],
+      "answer": "90°",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1数学・平面図形（下書きNSU2）",
+        "sourceFile": "kiso_sugaku_heimen.json"
+      }
+    },
+    {
+      "id": "kiso_sugaku_heimen-011",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "直線と角",
+      "prompt": "1周の半分の角の大きさは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "半円の中心角は180°です。",
+      "choices": [
+        {
+          "value": "90°",
+          "display": "90°"
+        },
+        {
+          "value": "180°",
+          "display": "180°"
+        },
+        {
+          "value": "60°",
+          "display": "60°"
+        }
+      ],
+      "answer": "180°",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1数学・平面図形（下書きNSU2）",
+        "sourceFile": "kiso_sugaku_heimen.json"
+      }
+    },
+    {
+      "id": "kiso_sugaku_heimen-012",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "直線と角",
+      "prompt": "2本の半直線が1点で出会う図形を何という？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "半直線2本の間を角といいます。",
+      "choices": [
+        {
+          "value": "線分",
+          "display": "線分"
+        },
+        {
+          "value": "角",
+          "display": "角"
+        },
+        {
+          "value": "三角形",
+          "display": "三角形"
+        }
+      ],
+      "answer": "角",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1数学・平面図形（下書きNSU2）",
+        "sourceFile": "kiso_sugaku_heimen.json"
+      }
+    },
+    {
+      "id": "kiso_sugaku_heimen-013",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "直線と角",
+      "prompt": "角の頂点は何を指す？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "角を作る2辺が交わる点です。",
+      "choices": [
+        {
+          "value": "2辺の交わる点",
+          "display": "2辺の交わる点"
+        },
+        {
+          "value": "辺の延長",
+          "display": "辺の延長"
+        },
+        {
+          "value": "辺の中点",
+          "display": "辺の中点"
+        }
+      ],
+      "answer": "2辺の交わる点",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1数学・平面図形（下書きNSU2）",
+        "sourceFile": "kiso_sugaku_heimen.json"
+      }
+    },
+    {
+      "id": "kiso_sugaku_heimen-014",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "直線と角",
+      "prompt": "角ABCの頂点はどの点？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "真ん中の文字Bが頂点です。",
+      "choices": [
+        {
+          "value": "C",
+          "display": "C"
+        },
+        {
+          "value": "A",
+          "display": "A"
+        },
+        {
+          "value": "B",
+          "display": "B"
+        }
+      ],
+      "answer": "B",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1数学・平面図形（下書きNSU2）",
+        "sourceFile": "kiso_sugaku_heimen.json"
+      }
+    },
+    {
+      "id": "kiso_sugaku_heimen-015",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "直線と角",
+      "prompt": "105°の角は何という角？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "90°より大きく180°未満は鈍角です。",
+      "choices": [
+        {
+          "value": "鈍角",
+          "display": "鈍角"
+        },
+        {
+          "value": "直角",
+          "display": "直角"
+        },
+        {
+          "value": "鋭角",
+          "display": "鋭角"
+        }
+      ],
+      "answer": "鈍角",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1数学・平面図形（下書きNSU2）",
+        "sourceFile": "kiso_sugaku_heimen.json"
+      }
+    },
+    {
+      "id": "kiso_sugaku_heimen-016",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "直線と角",
+      "prompt": "65°の角は何という角？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "90°未満の角は鋭角です。",
+      "choices": [
+        {
+          "value": "直角",
+          "display": "直角"
+        },
+        {
+          "value": "鈍角",
+          "display": "鈍角"
+        },
+        {
+          "value": "鋭角",
+          "display": "鋭角"
+        }
+      ],
+      "answer": "鋭角",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1数学・平面図形（下書きNSU2）",
+        "sourceFile": "kiso_sugaku_heimen.json"
+      }
+    },
+    {
+      "id": "kiso_sugaku_heimen-017",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "直線と角",
+      "prompt": "二等辺三角形の頂角が40°なら底角は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "底角2つは等しく和は140°です。",
+      "choices": [
+        {
+          "value": "70°",
+          "display": "70°"
+        },
+        {
+          "value": "40°",
+          "display": "40°"
+        },
+        {
+          "value": "80°",
+          "display": "80°"
+        }
+      ],
+      "answer": "70°",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1数学・平面図形（下書きNSU2）",
+        "sourceFile": "kiso_sugaku_heimen.json"
+      }
+    },
+    {
+      "id": "kiso_sugaku_heimen-018",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "直線と角",
+      "prompt": "平行な2直線と1本の横断線でできる角は全部で何個か",
+      "meaning": null,
+      "hint": null,
+      "explanation": "交点は2か所で、それぞれ4つの角ができるので8個です。",
+      "choices": [
+        {
+          "value": "8個",
+          "display": "8個"
+        },
+        {
+          "value": "6個",
+          "display": "6個"
+        },
+        {
+          "value": "4個",
+          "display": "4個"
+        }
+      ],
+      "answer": "8個",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1数学・平面図形（下書きNSU2）",
+        "sourceFile": "kiso_sugaku_heimen.json"
+      }
+    },
+    {
+      "id": "kiso_sugaku_heimen-019",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "直線と角",
+      "prompt": "1つの角を2つの等しい角に分ける半直線を何という？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "頂点から引く二等分の半直線です。",
+      "choices": [
+        {
+          "value": "角の二等分線",
+          "display": "角の二等分線"
+        },
+        {
+          "value": "中線",
+          "display": "中線"
+        },
+        {
+          "value": "垂直二等分線",
+          "display": "垂直二等分線"
+        }
+      ],
+      "answer": "角の二等分線",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1数学・平面図形（下書きNSU2）",
+        "sourceFile": "kiso_sugaku_heimen.json"
+      }
+    },
+    {
+      "id": "kiso_sugaku_heimen-020",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "直線と角",
+      "prompt": "直線に対して傾きが同じ直線の関係は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "平行な直線は交わりません。",
+      "choices": [
+        {
+          "value": "垂直",
+          "display": "垂直"
+        },
+        {
+          "value": "合同",
+          "display": "合同"
+        },
+        {
+          "value": "平行",
+          "display": "平行"
+        }
+      ],
+      "answer": "平行",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1数学・平面図形（下書きNSU2）",
+        "sourceFile": "kiso_sugaku_heimen.json"
+      }
+    },
+    {
+      "id": "kiso_sugaku_heimen-021",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "直線と角",
+      "prompt": "直線に対して90°で交わる関係は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "直角で交わることを垂直といいます。",
+      "choices": [
+        {
+          "value": "垂直",
+          "display": "垂直"
+        },
+        {
+          "value": "対称",
+          "display": "対称"
+        },
+        {
+          "value": "平行",
+          "display": "平行"
+        }
+      ],
+      "answer": "垂直",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1数学・平面図形（下書きNSU2）",
+        "sourceFile": "kiso_sugaku_heimen.json"
+      }
+    },
+    {
+      "id": "kiso_sugaku_heimen-022",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "直線と角",
+      "prompt": "三角形の3つの内角の和は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "三角形の内角の和は常に180°です。",
+      "choices": [
+        {
+          "value": "120°",
+          "display": "120°"
+        },
+        {
+          "value": "180°",
+          "display": "180°"
+        },
+        {
+          "value": "90°",
+          "display": "90°"
+        }
+      ],
+      "answer": "180°",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1数学・平面図形（下書きNSU2）",
+        "sourceFile": "kiso_sugaku_heimen.json"
+      }
+    },
+    {
+      "id": "kiso_sugaku_heimen-023",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "直線と角",
+      "prompt": "多角形の外角の和は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "多角形の外角の和は、辺の数によらず360°です。",
+      "choices": [
+        {
+          "value": "360°",
+          "display": "360°"
+        },
+        {
+          "value": "180°",
+          "display": "180°"
+        },
+        {
+          "value": "270°",
+          "display": "270°"
+        }
+      ],
+      "answer": "360°",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1数学・平面図形（下書きNSU2）",
+        "sourceFile": "kiso_sugaku_heimen.json"
+      }
+    },
+    {
+      "id": "kiso_sugaku_heimen-024",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "直線と角",
+      "prompt": "四角形に引ける対角線は何本？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "四角形の各頂点から向かい合う頂点へ引く対角線は2本です。",
+      "choices": [
+        {
+          "value": "2本",
+          "display": "2本"
+        },
+        {
+          "value": "1本",
+          "display": "1本"
+        },
+        {
+          "value": "4本",
+          "display": "4本"
+        }
+      ],
+      "answer": "2本",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1数学・平面図形（下書きNSU2）",
+        "sourceFile": "kiso_sugaku_heimen.json"
+      }
+    },
+    {
+      "id": "kiso_sugaku_heimen-025",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "直線と角",
+      "prompt": "2直線が垂直に交わるときできる4つの角は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "垂直なら4角とも90°です。",
+      "choices": [
+        {
+          "value": "2つが鋭角",
+          "display": "2つが鋭角"
+        },
+        {
+          "value": "すべて鈍角",
+          "display": "すべて鈍角"
+        },
+        {
+          "value": "すべて直角",
+          "display": "すべて直角"
+        }
+      ],
+      "answer": "すべて直角",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1数学・平面図形（下書きNSU2）",
+        "sourceFile": "kiso_sugaku_heimen.json"
+      }
+    },
+    {
+      "id": "kiso_sugaku_heimen-026",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "垂直と平行",
+      "prompt": "平行線の間の距離はどの部分でも？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "平行線はどこでも等距離です。",
+      "choices": [
+        {
+          "value": "広がる",
+          "display": "広がる"
+        },
+        {
+          "value": "狭まる",
+          "display": "狭まる"
+        },
+        {
+          "value": "同じ",
+          "display": "同じ"
+        }
+      ],
+      "answer": "同じ",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1数学・平面図形（下書きNSU2）",
+        "sourceFile": "kiso_sugaku_heimen.json"
+      }
+    },
+    {
+      "id": "kiso_sugaku_heimen-027",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "垂直と平行",
+      "prompt": "同じ平面で、2直線がそれぞれ同じ直線と直角に交わるとき、2直線の関係は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "同じ平面で同じ直線に垂直な2直線は、互いに平行です。",
+      "choices": [
+        {
+          "value": "平行",
+          "display": "平行"
+        },
+        {
+          "value": "垂直",
+          "display": "垂直"
+        },
+        {
+          "value": "交わる",
+          "display": "交わる"
+        }
+      ],
+      "answer": "平行",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1数学・平面図形（下書きNSU2）",
+        "sourceFile": "kiso_sugaku_heimen.json"
+      }
+    },
+    {
+      "id": "kiso_sugaku_heimen-028",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "垂直と平行",
+      "prompt": "2直線が平行なとき、同位角の大きさは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "平行線の性質で同位角は等しい。",
+      "choices": [
+        {
+          "value": "互いに違う",
+          "display": "互いに違う"
+        },
+        {
+          "value": "補角",
+          "display": "補角"
+        },
+        {
+          "value": "等しい",
+          "display": "等しい"
+        }
+      ],
+      "answer": "等しい",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1数学・平面図形（下書きNSU2）",
+        "sourceFile": "kiso_sugaku_heimen.json"
+      }
+    },
+    {
+      "id": "kiso_sugaku_heimen-029",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "垂直と平行",
+      "prompt": "2直線が平行なとき、錯角の大きさは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "平行線では錯角も等しい。",
+      "choices": [
+        {
+          "value": "和が90°",
+          "display": "和が90°"
+        },
+        {
+          "value": "補角になる",
+          "display": "補角になる"
+        },
+        {
+          "value": "等しい",
+          "display": "等しい"
+        }
+      ],
+      "answer": "等しい",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1数学・平面図形（下書きNSU2）",
+        "sourceFile": "kiso_sugaku_heimen.json"
+      }
+    },
+    {
+      "id": "kiso_sugaku_heimen-030",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "垂直と平行",
+      "prompt": "点から直線に下ろす最短の線分と直線の関係は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "垂線は直線に垂直です。",
+      "choices": [
+        {
+          "value": "垂直",
+          "display": "垂直"
+        },
+        {
+          "value": "平行",
+          "display": "平行"
+        },
+        {
+          "value": "錯角",
+          "display": "錯角"
+        }
+      ],
+      "answer": "垂直",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1数学・平面図形（下書きNSU2）",
+        "sourceFile": "kiso_sugaku_heimen.json"
+      }
+    },
+    {
+      "id": "kiso_sugaku_heimen-031",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "垂直と平行",
+      "prompt": "点から直線に下ろした垂線が交わる点の呼び方は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "垂線が直線と交わる点です。",
+      "choices": [
+        {
+          "value": "頂点",
+          "display": "頂点"
+        },
+        {
+          "value": "垂線の足",
+          "display": "垂線の足"
+        },
+        {
+          "value": "中点",
+          "display": "中点"
+        }
+      ],
+      "answer": "垂線の足",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1数学・平面図形（下書きNSU2）",
+        "sourceFile": "kiso_sugaku_heimen.json"
+      }
+    },
+    {
+      "id": "kiso_sugaku_heimen-032",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "垂直と平行",
+      "prompt": "三角形の頂点から対辺に下ろした垂線を何という？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "高さは対辺への垂線です。",
+      "choices": [
+        {
+          "value": "高さ",
+          "display": "高さ"
+        },
+        {
+          "value": "二等分線",
+          "display": "二等分線"
+        },
+        {
+          "value": "中線",
+          "display": "中線"
+        }
+      ],
+      "answer": "高さ",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1数学・平面図形（下書きNSU2）",
+        "sourceFile": "kiso_sugaku_heimen.json"
+      }
+    },
+    {
+      "id": "kiso_sugaku_heimen-033",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "垂直と平行",
+      "prompt": "長方形の4辺のうち向かい合う辺の関係は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "長方形は向かい合う辺が平行です。",
+      "choices": [
+        {
+          "value": "平行",
+          "display": "平行"
+        },
+        {
+          "value": "合同",
+          "display": "合同"
+        },
+        {
+          "value": "垂直",
+          "display": "垂直"
+        }
+      ],
+      "answer": "平行",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1数学・平面図形（下書きNSU2）",
+        "sourceFile": "kiso_sugaku_heimen.json"
+      }
+    },
+    {
+      "id": "kiso_sugaku_heimen-034",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "垂直と平行",
+      "prompt": "長方形の隣り合う辺の関係は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "隣る辺は直角で垂直です。",
+      "choices": [
+        {
+          "value": "平行",
+          "display": "平行"
+        },
+        {
+          "value": "垂直",
+          "display": "垂直"
+        },
+        {
+          "value": "対称",
+          "display": "対称"
+        }
+      ],
+      "answer": "垂直",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1数学・平面図形（下書きNSU2）",
+        "sourceFile": "kiso_sugaku_heimen.json"
+      }
+    },
+    {
+      "id": "kiso_sugaku_heimen-035",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "垂直と平行",
+      "prompt": "平行四辺形の向かい合う辺は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "対辺は平行で長さも等しい。",
+      "choices": [
+        {
+          "value": "長さが異なる",
+          "display": "長さが異なる"
+        },
+        {
+          "value": "垂直",
+          "display": "垂直"
+        },
+        {
+          "value": "平行かつ等しい",
+          "display": "平行かつ等しい"
+        }
+      ],
+      "answer": "平行かつ等しい",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1数学・平面図形（下書きNSU2）",
+        "sourceFile": "kiso_sugaku_heimen.json"
+      }
+    },
+    {
+      "id": "kiso_sugaku_heimen-036",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "垂直と平行",
+      "prompt": "向かい合う1組の辺だけが平行な四角形を何という？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "1組だけ向き合う辺が平行な四角形を台形といいます。",
+      "choices": [
+        {
+          "value": "ひし形",
+          "display": "ひし形"
+        },
+        {
+          "value": "平行四辺形",
+          "display": "平行四辺形"
+        },
+        {
+          "value": "台形",
+          "display": "台形"
+        }
+      ],
+      "answer": "台形",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1数学・平面図形（下書きNSU2）",
+        "sourceFile": "kiso_sugaku_heimen.json"
+      }
+    },
+    {
+      "id": "kiso_sugaku_heimen-037",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "垂直と平行",
+      "prompt": "平行線と横断線で、同側の内角2つの和は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "同側内角の和は180°です。",
+      "choices": [
+        {
+          "value": "120°",
+          "display": "120°"
+        },
+        {
+          "value": "180°",
+          "display": "180°"
+        },
+        {
+          "value": "90°",
+          "display": "90°"
+        }
+      ],
+      "answer": "180°",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1数学・平面図形（下書きNSU2）",
+        "sourceFile": "kiso_sugaku_heimen.json"
+      }
+    },
+    {
+      "id": "kiso_sugaku_heimen-038",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "垂直と平行",
+      "prompt": "2直線が平行でないとき、1本の横断線が作る同位角は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "平行でなければ、その同位角は等しくない。",
+      "choices": [
+        {
+          "value": "90°になる",
+          "display": "90°になる"
+        },
+        {
+          "value": "等しくなる",
+          "display": "等しくなる"
+        },
+        {
+          "value": "等しくならない",
+          "display": "等しくならない"
+        }
+      ],
+      "answer": "等しくならない",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1数学・平面図形（下書きNSU2）",
+        "sourceFile": "kiso_sugaku_heimen.json"
+      }
+    },
+    {
+      "id": "kiso_sugaku_heimen-039",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "垂直と平行",
+      "prompt": "垂直な2直線の一方と鋭角40°をなす直線が、もう一方となす鋭角は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "垂直な直線どうしは90°です。90°−40°=50°です。",
+      "choices": [
+        {
+          "value": "90°",
+          "display": "90°"
+        },
+        {
+          "value": "50°",
+          "display": "50°"
+        },
+        {
+          "value": "40°",
+          "display": "40°"
+        }
+      ],
+      "answer": "50°",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1数学・平面図形（下書きNSU2）",
+        "sourceFile": "kiso_sugaku_heimen.json"
+      }
+    },
+    {
+      "id": "kiso_sugaku_heimen-040",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "垂直と平行",
+      "prompt": "平行な直線a、bがある。直線cがaと直角に交わるとき、cとbの関係は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "同じ平面で平行な2直線の一方に垂直な直線は、もう一方にも垂直です。",
+      "choices": [
+        {
+          "value": "斜めに交わる",
+          "display": "斜めに交わる"
+        },
+        {
+          "value": "垂直",
+          "display": "垂直"
+        },
+        {
+          "value": "平行",
+          "display": "平行"
+        }
+      ],
+      "answer": "垂直",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1数学・平面図形（下書きNSU2）",
+        "sourceFile": "kiso_sugaku_heimen.json"
+      }
+    },
+    {
+      "id": "kiso_sugaku_heimen-041",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "垂直と平行",
+      "prompt": "長方形の2本の対角線の長さは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "長方形では2本の対角線の長さは等しくなります。",
+      "choices": [
+        {
+          "value": "等しい",
+          "display": "等しい"
+        },
+        {
+          "value": "片方が長い",
+          "display": "片方が長い"
+        },
+        {
+          "value": "辺と同じ長さ",
+          "display": "辺と同じ長さ"
+        }
+      ],
+      "answer": "等しい",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1数学・平面図形（下書きNSU2）",
+        "sourceFile": "kiso_sugaku_heimen.json"
+      }
+    },
+    {
+      "id": "kiso_sugaku_heimen-042",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "垂直と平行",
+      "prompt": "ひし形の2本の対角線の関係は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "ひし形の対角線は垂直に交わります。長さが等しいのは正方形のときです。",
+      "choices": [
+        {
+          "value": "垂直に交わる",
+          "display": "垂直に交わる"
+        },
+        {
+          "value": "平行になる",
+          "display": "平行になる"
+        },
+        {
+          "value": "長さが等しい",
+          "display": "長さが等しい"
+        }
+      ],
+      "answer": "垂直に交わる",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1数学・平面図形（下書きNSU2）",
+        "sourceFile": "kiso_sugaku_heimen.json"
+      }
+    },
+    {
+      "id": "kiso_sugaku_heimen-043",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "垂直と平行",
+      "prompt": "正方形は、長方形のうち4つの辺の長さがすべて？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "正方形は4辺の長さがすべて等しい長方形です。",
+      "choices": [
+        {
+          "value": "異なる",
+          "display": "異なる"
+        },
+        {
+          "value": "2倍ずつ違う",
+          "display": "2倍ずつ違う"
+        },
+        {
+          "value": "等しい",
+          "display": "等しい"
+        }
+      ],
+      "answer": "等しい",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1数学・平面図形（下書きNSU2）",
+        "sourceFile": "kiso_sugaku_heimen.json"
+      }
+    },
+    {
+      "id": "kiso_sugaku_heimen-044",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "垂直と平行",
+      "prompt": "平面上で直線lに平行な別の直線は、lと？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "平行な2直線は延長しても交わりません。",
+      "choices": [
+        {
+          "value": "1点で交わる",
+          "display": "1点で交わる"
+        },
+        {
+          "value": "直角に交わる",
+          "display": "直角に交わる"
+        },
+        {
+          "value": "どこまで延ばしても交わらない",
+          "display": "どこまで延ばしても交わらない"
+        }
+      ],
+      "answer": "どこまで延ばしても交わらない",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1数学・平面図形（下書きNSU2）",
+        "sourceFile": "kiso_sugaku_heimen.json"
+      }
+    },
+    {
+      "id": "kiso_sugaku_heimen-045",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "作図",
+      "prompt": "作図で長さや角の大きさを写すときに使う道具は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "作図では分度器を使わず、長さや角の大きさはコンパスで写します。",
+      "choices": [
+        {
+          "value": "三角定規",
+          "display": "三角定規"
+        },
+        {
+          "value": "コンパス",
+          "display": "コンパス"
+        },
+        {
+          "value": "分度器",
+          "display": "分度器"
+        }
+      ],
+      "answer": "コンパス",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1数学・平面図形（下書きNSU2）",
+        "sourceFile": "kiso_sugaku_heimen.json"
+      }
+    },
+    {
+      "id": "kiso_sugaku_heimen-046",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "図形の移動",
+      "prompt": "図形を一定方向に等しいだけ動かす移動は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "向きを変えずに動かします。",
+      "choices": [
+        {
+          "value": "対称移動",
+          "display": "対称移動"
+        },
+        {
+          "value": "平行移動",
+          "display": "平行移動"
+        },
+        {
+          "value": "回転移動",
+          "display": "回転移動"
+        }
+      ],
+      "answer": "平行移動",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1数学・平面図形（下書きNSU2）",
+        "sourceFile": "kiso_sugaku_heimen.json"
+      }
+    },
+    {
+      "id": "kiso_sugaku_heimen-047",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "図形の移動",
+      "prompt": "図形を一定の点のまわりに回す移動は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "回転中心と角度を決めます。",
+      "choices": [
+        {
+          "value": "平行移動",
+          "display": "平行移動"
+        },
+        {
+          "value": "回転移動",
+          "display": "回転移動"
+        },
+        {
+          "value": "対称移動",
+          "display": "対称移動"
+        }
+      ],
+      "answer": "回転移動",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1数学・平面図形（下書きNSU2）",
+        "sourceFile": "kiso_sugaku_heimen.json"
+      }
+    },
+    {
+      "id": "kiso_sugaku_heimen-048",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "図形の移動",
+      "prompt": "直線を軸として図形を裏返す移動は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "軸に関して対称に映します。",
+      "choices": [
+        {
+          "value": "回転移動",
+          "display": "回転移動"
+        },
+        {
+          "value": "対称移動",
+          "display": "対称移動"
+        },
+        {
+          "value": "平行移動",
+          "display": "平行移動"
+        }
+      ],
+      "answer": "対称移動",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1数学・平面図形（下書きNSU2）",
+        "sourceFile": "kiso_sugaku_heimen.json"
+      }
+    },
+    {
+      "id": "kiso_sugaku_heimen-049",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "図形の移動",
+      "prompt": "図形を平行移動したとき、元の図形と変わるものは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "平行移動では形・大きさ・向きは変わらず、位置だけが変わります。",
+      "choices": [
+        {
+          "value": "辺の長さ",
+          "display": "辺の長さ"
+        },
+        {
+          "value": "角の大きさ",
+          "display": "角の大きさ"
+        },
+        {
+          "value": "位置",
+          "display": "位置"
+        }
+      ],
+      "answer": "位置",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1数学・平面図形（下書きNSU2）",
+        "sourceFile": "kiso_sugaku_heimen.json"
+      }
+    },
+    {
+      "id": "kiso_sugaku_heimen-050",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "図形の移動",
+      "prompt": "回転移動で変わらないのは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "回転でも合同です。",
+      "choices": [
+        {
+          "value": "辺の向き",
+          "display": "辺の向き"
+        },
+        {
+          "value": "頂点の順序",
+          "display": "頂点の順序"
+        },
+        {
+          "value": "形と大きさ",
+          "display": "形と大きさ"
+        }
+      ],
+      "answer": "形と大きさ",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1数学・平面図形（下書きNSU2）",
+        "sourceFile": "kiso_sugaku_heimen.json"
+      }
+    },
+    {
+      "id": "kiso_sugaku_heimen-051",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "図形の移動",
+      "prompt": "対称移動後の図形と元の図形は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "大きさも形も同じです。",
+      "choices": [
+        {
+          "value": "合同",
+          "display": "合同"
+        },
+        {
+          "value": "面積が2倍",
+          "display": "面積が2倍"
+        },
+        {
+          "value": "形が異なる",
+          "display": "形が異なる"
+        }
+      ],
+      "answer": "合同",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1数学・平面図形（下書きNSU2）",
+        "sourceFile": "kiso_sugaku_heimen.json"
+      }
+    },
+    {
+      "id": "kiso_sugaku_heimen-052",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "図形の移動",
+      "prompt": "対称移動の軸上の点は、移動後どこに移る？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "軸上の点は動きません。",
+      "choices": [
+        {
+          "value": "180°回転した点",
+          "display": "180°回転した点"
+        },
+        {
+          "value": "同じ位置",
+          "display": "同じ位置"
+        },
+        {
+          "value": "軸から離れた点",
+          "display": "軸から離れた点"
+        }
+      ],
+      "answer": "同じ位置",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1数学・平面図形（下書きNSU2）",
+        "sourceFile": "kiso_sugaku_heimen.json"
+      }
+    },
+    {
+      "id": "kiso_sugaku_heimen-053",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "図形の移動",
+      "prompt": "点Aを点Bに重ねる平行移動の向きは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "AをBに重ねるので、AからBの向きに動かします。",
+      "choices": [
+        {
+          "value": "BからAの向き",
+          "display": "BからAの向き"
+        },
+        {
+          "value": "垂直な向き",
+          "display": "垂直な向き"
+        },
+        {
+          "value": "AからBの向き",
+          "display": "AからBの向き"
+        }
+      ],
+      "answer": "AからBの向き",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1数学・平面図形（下書きNSU2）",
+        "sourceFile": "kiso_sugaku_heimen.json"
+      }
+    },
+    {
+      "id": "kiso_sugaku_heimen-054",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "図形の移動",
+      "prompt": "右向きの矢印を、点Oのまわりに180°回すと先はどちらか",
+      "meaning": null,
+      "hint": null,
+      "explanation": "180°回転すると向きは逆向きになります。",
+      "choices": [
+        {
+          "value": "上向き",
+          "display": "上向き"
+        },
+        {
+          "value": "右向きのまま",
+          "display": "右向きのまま"
+        },
+        {
+          "value": "左向き",
+          "display": "左向き"
+        }
+      ],
+      "answer": "左向き",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1数学・平面図形（下書きNSU2）",
+        "sourceFile": "kiso_sugaku_heimen.json"
+      }
+    },
+    {
+      "id": "kiso_sugaku_heimen-055",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "図形の移動",
+      "prompt": "線対称な図形で、対称の軸で折ったとき重なり合う点を何という？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "対称の軸で折り重なる点同士を対応する点といいます。",
+      "choices": [
+        {
+          "value": "垂線の足",
+          "display": "垂線の足"
+        },
+        {
+          "value": "対応する点",
+          "display": "対応する点"
+        },
+        {
+          "value": "回転の中心",
+          "display": "回転の中心"
+        }
+      ],
+      "answer": "対応する点",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1数学・平面図形（下書きNSU2）",
+        "sourceFile": "kiso_sugaku_heimen.json"
+      }
+    },
+    {
+      "id": "kiso_sugaku_heimen-056",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "図形の移動",
+      "prompt": "平行移動で頂点(1,2)が(4,2)に移ったときの移動量は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "xが1から4で右に3です。",
+      "choices": [
+        {
+          "value": "右に3",
+          "display": "右に3"
+        },
+        {
+          "value": "左に3",
+          "display": "左に3"
+        },
+        {
+          "value": "上に3",
+          "display": "上に3"
+        }
+      ],
+      "answer": "右に3",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1数学・平面図形（下書きNSU2）",
+        "sourceFile": "kiso_sugaku_heimen.json"
+      }
+    },
+    {
+      "id": "kiso_sugaku_heimen-057",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "図形の移動",
+      "prompt": "平行移動で頂点(2,5)が(2,1)に移ったときの移動量は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "yが5から1で下に4です。",
+      "choices": [
+        {
+          "value": "下に4",
+          "display": "下に4"
+        },
+        {
+          "value": "上に4",
+          "display": "上に4"
+        },
+        {
+          "value": "右に4",
+          "display": "右に4"
+        }
+      ],
+      "answer": "下に4",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1数学・平面図形（下書きNSU2）",
+        "sourceFile": "kiso_sugaku_heimen.json"
+      }
+    },
+    {
+      "id": "kiso_sugaku_heimen-058",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "図形の移動",
+      "prompt": "原点を中心に反時計回りに90°回転した点(3,0)の像は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "反時計回りに90°で(0,3)です。",
+      "choices": [
+        {
+          "value": "(-3,0)",
+          "display": "(-3,0)"
+        },
+        {
+          "value": "(0,3)",
+          "display": "(0,3)"
+        },
+        {
+          "value": "(0,-3)",
+          "display": "(0,-3)"
+        }
+      ],
+      "answer": "(0,3)",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1数学・平面図形（下書きNSU2）",
+        "sourceFile": "kiso_sugaku_heimen.json"
+      }
+    },
+    {
+      "id": "kiso_sugaku_heimen-059",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "図形の移動",
+      "prompt": "原点中心に180°回転した点(2,0)の像は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "180°で符号が反転します。",
+      "choices": [
+        {
+          "value": "(0,2)",
+          "display": "(0,2)"
+        },
+        {
+          "value": "(2,0)",
+          "display": "(2,0)"
+        },
+        {
+          "value": "(-2,0)",
+          "display": "(-2,0)"
+        }
+      ],
+      "answer": "(-2,0)",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1数学・平面図形（下書きNSU2）",
+        "sourceFile": "kiso_sugaku_heimen.json"
+      }
+    },
+    {
+      "id": "kiso_sugaku_heimen-060",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "図形の移動",
+      "prompt": "x軸に関する対称移動で点(3,2)の像は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "x軸対称でyの符号が変わります。",
+      "choices": [
+        {
+          "value": "(-3,-2)",
+          "display": "(-3,-2)"
+        },
+        {
+          "value": "(-3,2)",
+          "display": "(-3,2)"
+        },
+        {
+          "value": "(3,-2)",
+          "display": "(3,-2)"
+        }
+      ],
+      "answer": "(3,-2)",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1数学・平面図形（下書きNSU2）",
+        "sourceFile": "kiso_sugaku_heimen.json"
+      }
+    },
+    {
+      "id": "kiso_sugaku_heimen-061",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "図形の移動",
+      "prompt": "y軸に関する対称移動で点(3,2)の像は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "y軸対称でxの符号が変わります。",
+      "choices": [
+        {
+          "value": "(-3,2)",
+          "display": "(-3,2)"
+        },
+        {
+          "value": "(3,-2)",
+          "display": "(3,-2)"
+        },
+        {
+          "value": "(2,3)",
+          "display": "(2,3)"
+        }
+      ],
+      "answer": "(-3,2)",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1数学・平面図形（下書きNSU2）",
+        "sourceFile": "kiso_sugaku_heimen.json"
+      }
+    },
+    {
+      "id": "kiso_sugaku_heimen-062",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "図形の移動",
+      "prompt": "原点に関する対称移動で点(2,-1)の像は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "x,y両方の符号が反転します。",
+      "choices": [
+        {
+          "value": "(-2,-1)",
+          "display": "(-2,-1)"
+        },
+        {
+          "value": "(-2,1)",
+          "display": "(-2,1)"
+        },
+        {
+          "value": "(2,1)",
+          "display": "(2,1)"
+        }
+      ],
+      "answer": "(-2,1)",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1数学・平面図形（下書きNSU2）",
+        "sourceFile": "kiso_sugaku_heimen.json"
+      }
+    },
+    {
+      "id": "kiso_sugaku_heimen-063",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "図形の移動",
+      "prompt": "図形を一定の角度だけ回すとき、動かさずに固定する点を何という？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "回すときの固定点です。",
+      "choices": [
+        {
+          "value": "対称の軸",
+          "display": "対称の軸"
+        },
+        {
+          "value": "移動の向き",
+          "display": "移動の向き"
+        },
+        {
+          "value": "回転の中心",
+          "display": "回転の中心"
+        }
+      ],
+      "answer": "回転の中心",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1数学・平面図形（下書きNSU2）",
+        "sourceFile": "kiso_sugaku_heimen.json"
+      }
+    },
+    {
+      "id": "kiso_sugaku_heimen-064",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "図形の移動",
+      "prompt": "図形を折り返して裏返すとき、折り目になる直線を何という？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "裏返しの基準線です。",
+      "choices": [
+        {
+          "value": "対称の軸",
+          "display": "対称の軸"
+        },
+        {
+          "value": "回転の中心",
+          "display": "回転の中心"
+        },
+        {
+          "value": "平行な直線",
+          "display": "平行な直線"
+        }
+      ],
+      "answer": "対称の軸",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1数学・平面図形（下書きNSU2）",
+        "sourceFile": "kiso_sugaku_heimen.json"
+      }
+    },
+    {
+      "id": "kiso_sugaku_heimen-065",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "図形の移動",
+      "prompt": "平行移動・回転移動・対称移動の3つに共通して保存されるものは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "これらの移動では辺の長さと角の大きさは変わりません。",
+      "choices": [
+        {
+          "value": "辺の長さと角の大きさ",
+          "display": "辺の長さと角の大きさ"
+        },
+        {
+          "value": "図形の位置",
+          "display": "図形の位置"
+        },
+        {
+          "value": "辺の向き",
+          "display": "辺の向き"
+        }
+      ],
+      "answer": "辺の長さと角の大きさ",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1数学・平面図形（下書きNSU2）",
+        "sourceFile": "kiso_sugaku_heimen.json"
+      }
+    },
+    {
+      "id": "kiso_sugaku_heimen-066",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "図形の移動",
+      "prompt": "点Oのまわりに180°だけ回転する移動を、特に何移動という？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "180°回転の移動を点対称移動といいます。",
+      "choices": [
+        {
+          "value": "平行移動",
+          "display": "平行移動"
+        },
+        {
+          "value": "線対称移動",
+          "display": "線対称移動"
+        },
+        {
+          "value": "点対称移動",
+          "display": "点対称移動"
+        }
+      ],
+      "answer": "点対称移動",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1数学・平面図形（下書きNSU2）",
+        "sourceFile": "kiso_sugaku_heimen.json"
+      }
+    },
+    {
+      "id": "kiso_sugaku_heimen-067",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "図形の移動",
+      "prompt": "点(2, 3)を右に4、下に1だけ平行移動した点の座標は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "右に4、下に1動かすとxは+4、yは-1になります。",
+      "choices": [
+        {
+          "value": "(-2, 4)",
+          "display": "(-2, 4)"
+        },
+        {
+          "value": "(3, 7)",
+          "display": "(3, 7)"
+        },
+        {
+          "value": "(6, 2)",
+          "display": "(6, 2)"
+        }
+      ],
+      "answer": "(6, 2)",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1数学・平面図形（下書きNSU2）",
+        "sourceFile": "kiso_sugaku_heimen.json"
+      }
+    },
+    {
+      "id": "kiso_sugaku_heimen-068",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "図形の移動",
+      "prompt": "線分を対称移動すると長さは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "距離は保存されます。",
+      "choices": [
+        {
+          "value": "変わらない",
+          "display": "変わらない"
+        },
+        {
+          "value": "2倍",
+          "display": "2倍"
+        },
+        {
+          "value": "半分",
+          "display": "半分"
+        }
+      ],
+      "answer": "変わらない",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1数学・平面図形（下書きNSU2）",
+        "sourceFile": "kiso_sugaku_heimen.json"
+      }
+    },
+    {
+      "id": "kiso_sugaku_heimen-069",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "図形の移動",
+      "prompt": "同じ直線lについて対称移動を2回続けると、図形はどうなる？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "同じ軸について2回対称移動すると元の位置に戻ります。",
+      "choices": [
+        {
+          "value": "元の位置に戻る",
+          "display": "元の位置に戻る"
+        },
+        {
+          "value": "90°回転する",
+          "display": "90°回転する"
+        },
+        {
+          "value": "2倍に拡大される",
+          "display": "2倍に拡大される"
+        }
+      ],
+      "answer": "元の位置に戻る",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1数学・平面図形（下書きNSU2）",
+        "sourceFile": "kiso_sugaku_heimen.json"
+      }
+    },
+    {
+      "id": "kiso_sugaku_heimen-070",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "図形の移動",
+      "prompt": "点を回転移動で動かすとき、中心との距離は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "中心からの距離は保存されます。",
+      "choices": [
+        {
+          "value": "半分になる",
+          "display": "半分になる"
+        },
+        {
+          "value": "変わらない",
+          "display": "変わらない"
+        },
+        {
+          "value": "2倍になる",
+          "display": "2倍になる"
+        }
+      ],
+      "answer": "変わらない",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1数学・平面図形（下書きNSU2）",
+        "sourceFile": "kiso_sugaku_heimen.json"
+      }
+    },
+    {
+      "id": "kiso_sugaku_heimen-071",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "作図",
+      "prompt": "線分ABの垂直二等分線上の点は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "垂直二等分線上の点は、AとBから同じ距離にあります。",
+      "choices": [
+        {
+          "value": "Bの方が近い",
+          "display": "Bの方が近い"
+        },
+        {
+          "value": "AとBから等距離",
+          "display": "AとBから等距離"
+        },
+        {
+          "value": "Aの方が近い",
+          "display": "Aの方が近い"
+        }
+      ],
+      "answer": "AとBから等距離",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1数学・平面図形（下書きNSU2）",
+        "sourceFile": "kiso_sugaku_heimen.json"
+      }
+    },
+    {
+      "id": "kiso_sugaku_heimen-072",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "作図",
+      "prompt": "角の二等分線上の点は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "角の二等分線上の点は、角の2辺から同じ距離にあります。",
+      "choices": [
+        {
+          "value": "1辺の方が近い",
+          "display": "1辺の方が近い"
+        },
+        {
+          "value": "2辺から等距離",
+          "display": "2辺から等距離"
+        },
+        {
+          "value": "頂点に最も近い",
+          "display": "頂点に最も近い"
+        }
+      ],
+      "answer": "2辺から等距離",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1数学・平面図形（下書きNSU2）",
+        "sourceFile": "kiso_sugaku_heimen.json"
+      }
+    },
+    {
+      "id": "kiso_sugaku_heimen-073",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "作図",
+      "prompt": "コンパスと定規で基本的な図形を作ることを何という？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "定規とコンパスを使う基本的な作図を基本作図といいます。",
+      "choices": [
+        {
+          "value": "基本作図",
+          "display": "基本作図"
+        },
+        {
+          "value": "比例作図",
+          "display": "比例作図"
+        },
+        {
+          "value": "自由作図",
+          "display": "自由作図"
+        }
+      ],
+      "answer": "基本作図",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1数学・平面図形（下書きNSU2）",
+        "sourceFile": "kiso_sugaku_heimen.json"
+      }
+    },
+    {
+      "id": "kiso_sugaku_heimen-074",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "作図",
+      "prompt": "垂直二等分線を作図するとき、同じ半径の円弧を描く中心は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "線分の両端を中心に同じ半径の円弧を描き、交点を結びます。",
+      "choices": [
+        {
+          "value": "線分の両端",
+          "display": "線分の両端"
+        },
+        {
+          "value": "三角形の頂点",
+          "display": "三角形の頂点"
+        },
+        {
+          "value": "線分の中点",
+          "display": "線分の中点"
+        }
+      ],
+      "answer": "線分の両端",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1数学・平面図形（下書きNSU2）",
+        "sourceFile": "kiso_sugaku_heimen.json"
+      }
+    },
+    {
+      "id": "kiso_sugaku_heimen-075",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "作図",
+      "prompt": "与えられた角と同じ大きさの角を別の場所に作るには？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "角の移動や合同で作図します。",
+      "choices": [
+        {
+          "value": "面積を測る",
+          "display": "面積を測る"
+        },
+        {
+          "value": "合同な角を移す",
+          "display": "合同な角を移す"
+        },
+        {
+          "value": "対角線を引く",
+          "display": "対角線を引く"
+        }
+      ],
+      "answer": "合同な角を移す",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1数学・平面図形（下書きNSU2）",
+        "sourceFile": "kiso_sugaku_heimen.json"
+      }
+    },
+    {
+      "id": "kiso_sugaku_heimen-076",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "作図",
+      "prompt": "三角形の3辺の垂直二等分線が1点で交わるとき、その点から3つの頂点までの距離は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "その交点は各頂点まで同じ距離にあります。",
+      "choices": [
+        {
+          "value": "すべて異なる",
+          "display": "すべて異なる"
+        },
+        {
+          "value": "1つが長い",
+          "display": "1つが長い"
+        },
+        {
+          "value": "すべて等しい",
+          "display": "すべて等しい"
+        }
+      ],
+      "answer": "すべて等しい",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1数学・平面図形（下書きNSU2）",
+        "sourceFile": "kiso_sugaku_heimen.json"
+      }
+    },
+    {
+      "id": "kiso_sugaku_heimen-077",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "作図",
+      "prompt": "三角形の3つの角の二等分線が1点で交わるとき、その点から3つの辺までの距離は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "その交点は3辺までの距離がすべて等しくなります。",
+      "choices": [
+        {
+          "value": "2倍ずつ変わる",
+          "display": "2倍ずつ変わる"
+        },
+        {
+          "value": "すべて等しい",
+          "display": "すべて等しい"
+        },
+        {
+          "value": "頂点ごとに違う",
+          "display": "頂点ごとに違う"
+        }
+      ],
+      "answer": "すべて等しい",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1数学・平面図形（下書きNSU2）",
+        "sourceFile": "kiso_sugaku_heimen.json"
+      }
+    },
+    {
+      "id": "kiso_sugaku_heimen-078",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "作図",
+      "prompt": "円の中心と円周上の点を結ぶ線分は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "中心から円周への線分です。",
+      "choices": [
+        {
+          "value": "弦",
+          "display": "弦"
+        },
+        {
+          "value": "半径",
+          "display": "半径"
+        },
+        {
+          "value": "直径",
+          "display": "直径"
+        }
+      ],
+      "answer": "半径",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1数学・平面図形（下書きNSU2）",
+        "sourceFile": "kiso_sugaku_heimen.json"
+      }
+    },
+    {
+      "id": "kiso_sugaku_heimen-079",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "作図",
+      "prompt": "円周上の2点を結ぶ線分は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "円の内側を通る線分です。",
+      "choices": [
+        {
+          "value": "接線",
+          "display": "接線"
+        },
+        {
+          "value": "半径",
+          "display": "半径"
+        },
+        {
+          "value": "弦",
+          "display": "弦"
+        }
+      ],
+      "answer": "弦",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1数学・平面図形（下書きNSU2）",
+        "sourceFile": "kiso_sugaku_heimen.json"
+      }
+    },
+    {
+      "id": "kiso_sugaku_heimen-080",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "作図",
+      "prompt": "円の中心を通る直径は弦のうち？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "直径は最長の弦です。",
+      "choices": [
+        {
+          "value": "最も短い弦",
+          "display": "最も短い弦"
+        },
+        {
+          "value": "最も長い弦",
+          "display": "最も長い弦"
+        },
+        {
+          "value": "半径と同じ",
+          "display": "半径と同じ"
+        }
+      ],
+      "answer": "最も長い弦",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1数学・平面図形（下書きNSU2）",
+        "sourceFile": "kiso_sugaku_heimen.json"
+      }
+    },
+    {
+      "id": "kiso_sugaku_heimen-081",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "作図",
+      "prompt": "線分ABの垂直二等分線は、線分ABのどの点を通る？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "垂直二等分線は線分の中点を通ります。",
+      "choices": [
+        {
+          "value": "3等分点",
+          "display": "3等分点"
+        },
+        {
+          "value": "中点",
+          "display": "中点"
+        },
+        {
+          "value": "端点A",
+          "display": "端点A"
+        }
+      ],
+      "answer": "中点",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1数学・平面図形（下書きNSU2）",
+        "sourceFile": "kiso_sugaku_heimen.json"
+      }
+    },
+    {
+      "id": "kiso_sugaku_heimen-082",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "作図",
+      "prompt": "60°の角に角の二等分線を引くと、分かれた1つの角は何度？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "60°を二等分すると30°になります。",
+      "choices": [
+        {
+          "value": "15°",
+          "display": "15°"
+        },
+        {
+          "value": "45°",
+          "display": "45°"
+        },
+        {
+          "value": "30°",
+          "display": "30°"
+        }
+      ],
+      "answer": "30°",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1数学・平面図形（下書きNSU2）",
+        "sourceFile": "kiso_sugaku_heimen.json"
+      }
+    },
+    {
+      "id": "kiso_sugaku_heimen-083",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "作図",
+      "prompt": "点Pから直線lまでの距離を表す線分はどれ？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "点から直線への距離は垂線の長さで表します。",
+      "choices": [
+        {
+          "value": "lの垂直二等分線",
+          "display": "lの垂直二等分線"
+        },
+        {
+          "value": "Pからlに下ろした垂線",
+          "display": "Pからlに下ろした垂線"
+        },
+        {
+          "value": "Pを通りlに平行な線",
+          "display": "Pを通りlに平行な線"
+        }
+      ],
+      "answer": "Pからlに下ろした垂線",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1数学・平面図形（下書きNSU2）",
+        "sourceFile": "kiso_sugaku_heimen.json"
+      }
+    },
+    {
+      "id": "kiso_sugaku_heimen-084",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "作図",
+      "prompt": "線分ABと同じ長さの線分を写すとき、コンパスを開く幅は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "コンパスをABの長さに開いて、その長さを写します。",
+      "choices": [
+        {
+          "value": "ABの長さ",
+          "display": "ABの長さ"
+        },
+        {
+          "value": "ABの半分",
+          "display": "ABの半分"
+        },
+        {
+          "value": "ABの2倍",
+          "display": "ABの2倍"
+        }
+      ],
+      "answer": "ABの長さ",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1数学・平面図形（下書きNSU2）",
+        "sourceFile": "kiso_sugaku_heimen.json"
+      }
+    },
+    {
+      "id": "kiso_sugaku_heimen-085",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "作図",
+      "prompt": "直線lに平行で、点Pを通る直線の作図の基本は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "錯角が等しければ平行です。",
+      "choices": [
+        {
+          "value": "直径を引く",
+          "display": "直径を引く"
+        },
+        {
+          "value": "外角を120°",
+          "display": "外角を120°"
+        },
+        {
+          "value": "錯角を作る",
+          "display": "錯角を作る"
+        }
+      ],
+      "answer": "錯角を作る",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1数学・平面図形（下書きNSU2）",
+        "sourceFile": "kiso_sugaku_heimen.json"
+      }
+    },
+    {
+      "id": "kiso_sugaku_heimen-086",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "作図",
+      "prompt": "線分ABの中点Mを作図するとき、使う基本作図は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "線分ABの垂直二等分線とABとの交点が中点Mです。",
+      "choices": [
+        {
+          "value": "垂直二等分線",
+          "display": "垂直二等分線"
+        },
+        {
+          "value": "角の二等分線",
+          "display": "角の二等分線"
+        },
+        {
+          "value": "接線の作図",
+          "display": "接線の作図"
+        }
+      ],
+      "answer": "垂直二等分線",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1数学・平面図形（下書きNSU2）",
+        "sourceFile": "kiso_sugaku_heimen.json"
+      }
+    },
+    {
+      "id": "kiso_sugaku_heimen-087",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "作図",
+      "prompt": "直線l上にない点Pを通るlの垂線を作図するとき、最初にすることは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "まずPを中心に円をかき、lとの交点を2つつくります。",
+      "choices": [
+        {
+          "value": "Pを中心にlと2点で交わる円をかく",
+          "display": "Pを中心にlと2点で交わる円をかく"
+        },
+        {
+          "value": "lの中点を定規で測る",
+          "display": "lの中点を定規で測る"
+        },
+        {
+          "value": "分度器で90°を測る",
+          "display": "分度器で90°を測る"
+        }
+      ],
+      "answer": "Pを中心にlと2点で交わる円をかく",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1数学・平面図形（下書きNSU2）",
+        "sourceFile": "kiso_sugaku_heimen.json"
+      }
+    },
+    {
+      "id": "kiso_sugaku_heimen-088",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "作図",
+      "prompt": "1辺ABから正方形を作図するとき、AとBからABに対して引く線は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "正方形では各頂点から辺に垂直な同じ長さの辺を作ります。",
+      "choices": [
+        {
+          "value": "角の二等分線",
+          "display": "角の二等分線"
+        },
+        {
+          "value": "同じ長さの垂線",
+          "display": "同じ長さの垂線"
+        },
+        {
+          "value": "60°の線",
+          "display": "60°の線"
+        }
+      ],
+      "answer": "同じ長さの垂線",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1数学・平面図形（下書きNSU2）",
+        "sourceFile": "kiso_sugaku_heimen.json"
+      }
+    },
+    {
+      "id": "kiso_sugaku_heimen-089",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "作図",
+      "prompt": "線分の垂直二等分線を作図するとき、コンパスで描く円弧の半径は線分の長さに対してどうする？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "円弧の半径は線分の長さの半分より大きくします。",
+      "choices": [
+        {
+          "value": "2分の1ちょうどにする",
+          "display": "2分の1ちょうどにする"
+        },
+        {
+          "value": "2分の1より大きくする",
+          "display": "2分の1より大きくする"
+        },
+        {
+          "value": "2分の1より小さくする",
+          "display": "2分の1より小さくする"
+        }
+      ],
+      "answer": "2分の1より大きくする",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1数学・平面図形（下書きNSU2）",
+        "sourceFile": "kiso_sugaku_heimen.json"
+      }
+    },
+    {
+      "id": "kiso_sugaku_heimen-090",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "作図",
+      "prompt": "円弧を描く道具は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "コンパスで弧を描きます。",
+      "choices": [
+        {
+          "value": "三角定規",
+          "display": "三角定規"
+        },
+        {
+          "value": "分度器",
+          "display": "分度器"
+        },
+        {
+          "value": "コンパス",
+          "display": "コンパス"
+        }
+      ],
+      "answer": "コンパス",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1数学・平面図形（下書きNSU2）",
+        "sourceFile": "kiso_sugaku_heimen.json"
+      }
+    },
+    {
+      "id": "kiso_sugaku_heimen-091",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "作図",
+      "prompt": "角の大きさを測る道具は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "分度器で度数を読みます。",
+      "choices": [
+        {
+          "value": "目盛定規",
+          "display": "目盛定規"
+        },
+        {
+          "value": "分度器",
+          "display": "分度器"
+        },
+        {
+          "value": "コンパス",
+          "display": "コンパス"
+        }
+      ],
+      "answer": "分度器",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1数学・平面図形（下書きNSU2）",
+        "sourceFile": "kiso_sugaku_heimen.json"
+      }
+    },
+    {
+      "id": "kiso_sugaku_heimen-092",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "作図",
+      "prompt": "定規とコンパスで60°を作図するとき、もとにする図形は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "正三角形の角は60°なので、60°の作図に使います。",
+      "choices": [
+        {
+          "value": "ひし形",
+          "display": "ひし形"
+        },
+        {
+          "value": "正三角形",
+          "display": "正三角形"
+        },
+        {
+          "value": "正方形",
+          "display": "正方形"
+        }
+      ],
+      "answer": "正三角形",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1数学・平面図形（下書きNSU2）",
+        "sourceFile": "kiso_sugaku_heimen.json"
+      }
+    },
+    {
+      "id": "kiso_sugaku_heimen-093",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "作図",
+      "prompt": "直線上の点を通る垂線を作図することは、その点での何°の角の二等分線と同じ？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "直線に対する垂線は、その点での180°の角の二等分線と同じです。",
+      "choices": [
+        {
+          "value": "180°",
+          "display": "180°"
+        },
+        {
+          "value": "90°",
+          "display": "90°"
+        },
+        {
+          "value": "360°",
+          "display": "360°"
+        }
+      ],
+      "answer": "180°",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1数学・平面図形（下書きNSU2）",
+        "sourceFile": "kiso_sugaku_heimen.json"
+      }
+    },
+    {
+      "id": "kiso_sugaku_heimen-094",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "円と接線",
+      "prompt": "同じ大きさの2つの円が点Pで外から接するとき、2つの中心とPは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "どちらの半径もPでの接線に垂直なので、2つの中心とPは一直線上に並びます。",
+      "choices": [
+        {
+          "value": "一直線上にある",
+          "display": "一直線上にある"
+        },
+        {
+          "value": "正三角形をつくる",
+          "display": "正三角形をつくる"
+        },
+        {
+          "value": "直角三角形をつくる",
+          "display": "直角三角形をつくる"
+        }
+      ],
+      "answer": "一直線上にある",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1数学・平面図形（下書きNSU2）",
+        "sourceFile": "kiso_sugaku_heimen.json"
+      }
+    },
+    {
+      "id": "kiso_sugaku_heimen-095",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "おうぎ形",
+      "prompt": "円をかくとき、コンパスを開く幅は円のどの長さと同じ？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "コンパスを開く幅は円の半径と同じ長さにします。",
+      "choices": [
+        {
+          "value": "半径",
+          "display": "半径"
+        },
+        {
+          "value": "直径",
+          "display": "直径"
+        },
+        {
+          "value": "円周",
+          "display": "円周"
+        }
+      ],
+      "answer": "半径",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1数学・平面図形（下書きNSU2）",
+        "sourceFile": "kiso_sugaku_heimen.json"
+      }
+    },
+    {
+      "id": "kiso_sugaku_heimen-096",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "おうぎ形",
+      "prompt": "半径6cm、中心角90°のおうぎ形の面積は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "πr²×90/360=9πです。",
+      "choices": [
+        {
+          "value": "36πcm²",
+          "display": "36πcm²"
+        },
+        {
+          "value": "9πcm²",
+          "display": "9πcm²"
+        },
+        {
+          "value": "18πcm²",
+          "display": "18πcm²"
+        }
+      ],
+      "answer": "9πcm²",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1数学・平面図形（下書きNSU2）",
+        "sourceFile": "kiso_sugaku_heimen.json"
+      }
+    },
+    {
+      "id": "kiso_sugaku_heimen-097",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "おうぎ形",
+      "prompt": "中心角50°の扇形は、円全体の何分のいくつ？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "扇形の割合は50/360＝5/36です。",
+      "choices": [
+        {
+          "value": "5/36",
+          "display": "5/36"
+        },
+        {
+          "value": "5/72",
+          "display": "5/72"
+        },
+        {
+          "value": "1/12",
+          "display": "1/12"
+        }
+      ],
+      "answer": "5/36",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1数学・平面図形（下書きNSU2）",
+        "sourceFile": "kiso_sugaku_heimen.json"
+      }
+    },
+    {
+      "id": "kiso_sugaku_heimen-098",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "おうぎ形",
+      "prompt": "半径10cm、中心角90°のおうぎ形の面積は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "π×100×1/4=25π。",
+      "choices": [
+        {
+          "value": "10πcm²",
+          "display": "10πcm²"
+        },
+        {
+          "value": "100πcm²",
+          "display": "100πcm²"
+        },
+        {
+          "value": "25πcm²",
+          "display": "25πcm²"
+        }
+      ],
+      "answer": "25πcm²",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1数学・平面図形（下書きNSU2）",
+        "sourceFile": "kiso_sugaku_heimen.json"
+      }
+    },
+    {
+      "id": "kiso_sugaku_heimen-099",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "おうぎ形",
+      "prompt": "半径11cm、中心角72°のおうぎ形の面積は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "面積は11²π×72/360＝121π/5 cm²です。",
+      "choices": [
+        {
+          "value": "121π/15 cm²",
+          "display": "121π/15 cm²"
+        },
+        {
+          "value": "121π/5 cm²",
+          "display": "121π/5 cm²"
+        },
+        {
+          "value": "121π/10 cm²",
+          "display": "121π/10 cm²"
+        }
+      ],
+      "answer": "121π/5 cm²",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1数学・平面図形（下書きNSU2）",
+        "sourceFile": "kiso_sugaku_heimen.json"
+      }
+    },
+    {
+      "id": "kiso_sugaku_heimen-100",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "おうぎ形",
+      "prompt": "半径7cm、中心角90°のおうぎ形の面積は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "π×7²×90/360=49π/4cm²です。",
+      "choices": [
+        {
+          "value": "49π/4 cm²",
+          "display": "49π/4 cm²"
+        },
+        {
+          "value": "49π/2 cm²",
+          "display": "49π/2 cm²"
+        },
+        {
+          "value": "49π/3 cm²",
+          "display": "49π/3 cm²"
+        }
+      ],
+      "answer": "49π/4 cm²",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1数学・平面図形（下書きNSU2）",
+        "sourceFile": "kiso_sugaku_heimen.json"
+      }
+    },
+    {
+      "id": "kiso_sugaku_heimen-101",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "おうぎ形",
+      "prompt": "半径13cm、中心角40°の扇形の面積は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "面積は13²π×40/360＝169π/9 cm²です。",
+      "choices": [
+        {
+          "value": "169π/9 cm²",
+          "display": "169π/9 cm²"
+        },
+        {
+          "value": "169π/18 cm²",
+          "display": "169π/18 cm²"
+        },
+        {
+          "value": "169π/12 cm²",
+          "display": "169π/12 cm²"
+        }
+      ],
+      "answer": "169π/9 cm²",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1数学・平面図形（下書きNSU2）",
+        "sourceFile": "kiso_sugaku_heimen.json"
+      }
+    },
+    {
+      "id": "kiso_sugaku_heimen-102",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "おうぎ形",
+      "prompt": "半径14cm、中心角45°のおうぎ形の面積は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "面積は14²π×45/360＝49π/2 cm²です。",
+      "choices": [
+        {
+          "value": "49π/2 cm²",
+          "display": "49π/2 cm²"
+        },
+        {
+          "value": "49π/4 cm²",
+          "display": "49π/4 cm²"
+        },
+        {
+          "value": "49π/8 cm²",
+          "display": "49π/8 cm²"
+        }
+      ],
+      "answer": "49π/2 cm²",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1数学・平面図形（下書きNSU2）",
+        "sourceFile": "kiso_sugaku_heimen.json"
+      }
+    },
+    {
+      "id": "kiso_sugaku_heimen-103",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "おうぎ形",
+      "prompt": "半径2cm、中心角90°のおうぎ形の面積は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "π×4×1/4=π。",
+      "choices": [
+        {
+          "value": "4πcm²",
+          "display": "4πcm²"
+        },
+        {
+          "value": "πcm²",
+          "display": "πcm²"
+        },
+        {
+          "value": "2πcm²",
+          "display": "2πcm²"
+        }
+      ],
+      "answer": "πcm²",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1数学・平面図形（下書きNSU2）",
+        "sourceFile": "kiso_sugaku_heimen.json"
+      }
+    },
+    {
+      "id": "kiso_sugaku_heimen-104",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "おうぎ形",
+      "prompt": "半径15cm、中心角24°の扇形の面積は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "面積は15²π×24/360＝15π cm²です。",
+      "choices": [
+        {
+          "value": "20π cm²",
+          "display": "20π cm²"
+        },
+        {
+          "value": "15π cm²",
+          "display": "15π cm²"
+        },
+        {
+          "value": "10π cm²",
+          "display": "10π cm²"
+        }
+      ],
+      "answer": "15π cm²",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1数学・平面図形（下書きNSU2）",
+        "sourceFile": "kiso_sugaku_heimen.json"
+      }
+    },
+    {
+      "id": "kiso_sugaku_heimen-105",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "おうぎ形",
+      "prompt": "半径16cm、中心角30°の扇形の弧の長さは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "弧の長さは2×16π×30/360＝8π/3 cmです。",
+      "choices": [
+        {
+          "value": "8π/3 cm",
+          "display": "8π/3 cm"
+        },
+        {
+          "value": "4π/3 cm",
+          "display": "4π/3 cm"
+        },
+        {
+          "value": "16π/3 cm",
+          "display": "16π/3 cm"
+        }
+      ],
+      "answer": "8π/3 cm",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1数学・平面図形（下書きNSU2）",
+        "sourceFile": "kiso_sugaku_heimen.json"
+      }
+    },
+    {
+      "id": "kiso_sugaku_heimen-106",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "おうぎ形",
+      "prompt": "半径3cm、中心角60°の弧の長さは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "2π×3×60/360=π。",
+      "choices": [
+        {
+          "value": "2πcm",
+          "display": "2πcm"
+        },
+        {
+          "value": "πcm",
+          "display": "πcm"
+        },
+        {
+          "value": "3πcm",
+          "display": "3πcm"
+        }
+      ],
+      "answer": "πcm",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1数学・平面図形（下書きNSU2）",
+        "sourceFile": "kiso_sugaku_heimen.json"
+      }
+    },
+    {
+      "id": "kiso_sugaku_heimen-107",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "おうぎ形",
+      "prompt": "半径7cm、中心角60°の弧の長さは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "2π×7×60/360=7π/3cmです。",
+      "choices": [
+        {
+          "value": "14π/3 cm",
+          "display": "14π/3 cm"
+        },
+        {
+          "value": "7π/3 cm",
+          "display": "7π/3 cm"
+        },
+        {
+          "value": "7π/2 cm",
+          "display": "7π/2 cm"
+        }
+      ],
+      "answer": "7π/3 cm",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1数学・平面図形（下書きNSU2）",
+        "sourceFile": "kiso_sugaku_heimen.json"
+      }
+    },
+    {
+      "id": "kiso_sugaku_heimen-108",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "おうぎ形",
+      "prompt": "半径5cm、中心角120°の弧の長さは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "2π×5×120/360=10π/3cmです。",
+      "choices": [
+        {
+          "value": "5π/3 cm",
+          "display": "5π/3 cm"
+        },
+        {
+          "value": "20π/3 cm",
+          "display": "20π/3 cm"
+        },
+        {
+          "value": "10π/3 cm",
+          "display": "10π/3 cm"
+        }
+      ],
+      "answer": "10π/3 cm",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1数学・平面図形（下書きNSU2）",
+        "sourceFile": "kiso_sugaku_heimen.json"
+      }
+    },
+    {
+      "id": "kiso_sugaku_heimen-109",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "おうぎ形",
+      "prompt": "半径17cm、中心角30°のおうぎ形の弧の長さは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "弧の長さは2×17π×30/360＝17π/6 cmです。",
+      "choices": [
+        {
+          "value": "17π/12 cm",
+          "display": "17π/12 cm"
+        },
+        {
+          "value": "17π/3 cm",
+          "display": "17π/3 cm"
+        },
+        {
+          "value": "17π/6 cm",
+          "display": "17π/6 cm"
+        }
+      ],
+      "answer": "17π/6 cm",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1数学・平面図形（下書きNSU2）",
+        "sourceFile": "kiso_sugaku_heimen.json"
+      }
+    },
+    {
+      "id": "kiso_sugaku_heimen-110",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "おうぎ形",
+      "prompt": "半径9cm、中心角40°の弧の長さは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "2π×9×40/360=2π。",
+      "choices": [
+        {
+          "value": "3πcm",
+          "display": "3πcm"
+        },
+        {
+          "value": "2πcm",
+          "display": "2πcm"
+        },
+        {
+          "value": "πcm",
+          "display": "πcm"
+        }
+      ],
+      "answer": "2πcm",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1数学・平面図形（下書きNSU2）",
+        "sourceFile": "kiso_sugaku_heimen.json"
+      }
+    },
+    {
+      "id": "kiso_sugaku_heimen-111",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "おうぎ形",
+      "prompt": "半径6cm、中心角180°の弧の長さは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "半円の弧長はπr=6π。",
+      "choices": [
+        {
+          "value": "2πcm",
+          "display": "2πcm"
+        },
+        {
+          "value": "3πcm",
+          "display": "3πcm"
+        },
+        {
+          "value": "6πcm",
+          "display": "6πcm"
+        }
+      ],
+      "answer": "6πcm",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1数学・平面図形（下書きNSU2）",
+        "sourceFile": "kiso_sugaku_heimen.json"
+      }
+    },
+    {
+      "id": "kiso_sugaku_heimen-112",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "おうぎ形",
+      "prompt": "半径3cm、中心角180°の弧の長さは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "半円の弧の長さは円周の半分で、3πcmです。",
+      "choices": [
+        {
+          "value": "3πcm",
+          "display": "3πcm"
+        },
+        {
+          "value": "9πcm",
+          "display": "9πcm"
+        },
+        {
+          "value": "6πcm",
+          "display": "6πcm"
+        }
+      ],
+      "answer": "3πcm",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1数学・平面図形（下書きNSU2）",
+        "sourceFile": "kiso_sugaku_heimen.json"
+      }
+    },
+    {
+      "id": "kiso_sugaku_heimen-113",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "おうぎ形",
+      "prompt": "おうぎ形の面積公式（半径r、中心角n°）は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "円面積の割合で求めます。",
+      "choices": [
+        {
+          "value": "πr²×n/360",
+          "display": "πr²×n/360"
+        },
+        {
+          "value": "πr²×n/180",
+          "display": "πr²×n/180"
+        },
+        {
+          "value": "2πr×n/360",
+          "display": "2πr×n/360"
+        }
+      ],
+      "answer": "πr²×n/360",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1数学・平面図形（下書きNSU2）",
+        "sourceFile": "kiso_sugaku_heimen.json"
+      }
+    },
+    {
+      "id": "kiso_sugaku_heimen-114",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "おうぎ形",
+      "prompt": "おうぎ形の弧の長さの公式（半径r、中心角n°）は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "円周2πrのうち中心角n°が占める割合をかけます。",
+      "choices": [
+        {
+          "value": "πr²×n/360",
+          "display": "πr²×n/360"
+        },
+        {
+          "value": "2πr×n/360",
+          "display": "2πr×n/360"
+        },
+        {
+          "value": "πr×n/360",
+          "display": "πr×n/360"
+        }
+      ],
+      "answer": "2πr×n/360",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1数学・平面図形（下書きNSU2）",
+        "sourceFile": "kiso_sugaku_heimen.json"
+      }
+    },
+    {
+      "id": "kiso_sugaku_heimen-115",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "おうぎ形",
+      "prompt": "半径を固定して中心角だけ広げたとき面積は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "同じ半径なら角度に比例します。",
+      "choices": [
+        {
+          "value": "増える",
+          "display": "増える"
+        },
+        {
+          "value": "減る",
+          "display": "減る"
+        },
+        {
+          "value": "変わらない",
+          "display": "変わらない"
+        }
+      ],
+      "answer": "増える",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1数学・平面図形（下書きNSU2）",
+        "sourceFile": "kiso_sugaku_heimen.json"
+      }
+    },
+    {
+      "id": "kiso_sugaku_heimen-116",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "おうぎ形",
+      "prompt": "半径が2倍になると面積（同じ角度）は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "面積は半径の2乗に比例。",
+      "choices": [
+        {
+          "value": "8倍",
+          "display": "8倍"
+        },
+        {
+          "value": "4倍",
+          "display": "4倍"
+        },
+        {
+          "value": "2倍",
+          "display": "2倍"
+        }
+      ],
+      "answer": "4倍",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1数学・平面図形（下書きNSU2）",
+        "sourceFile": "kiso_sugaku_heimen.json"
+      }
+    },
+    {
+      "id": "kiso_sugaku_heimen-117",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "おうぎ形",
+      "prompt": "半径を3倍にすると円の面積は何倍？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "円の面積は半径の2乗に比例するので3²=9倍です。",
+      "choices": [
+        {
+          "value": "9倍",
+          "display": "9倍"
+        },
+        {
+          "value": "6倍",
+          "display": "6倍"
+        },
+        {
+          "value": "3倍",
+          "display": "3倍"
+        }
+      ],
+      "answer": "9倍",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1数学・平面図形（下書きNSU2）",
+        "sourceFile": "kiso_sugaku_heimen.json"
+      }
+    },
+    {
+      "id": "kiso_sugaku_heimen-118",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "おうぎ形",
+      "prompt": "円周は直径dを使うとどう表せる？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "円周は直径に円周率をかけて求めます。",
+      "choices": [
+        {
+          "value": "πd",
+          "display": "πd"
+        },
+        {
+          "value": "2πd",
+          "display": "2πd"
+        },
+        {
+          "value": "πd²",
+          "display": "πd²"
+        }
+      ],
+      "answer": "πd",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1数学・平面図形（下書きNSU2）",
+        "sourceFile": "kiso_sugaku_heimen.json"
+      }
+    },
+    {
+      "id": "kiso_sugaku_heimen-119",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "おうぎ形",
+      "prompt": "直径6cmの円の半径は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "半径は直径の半分。",
+      "choices": [
+        {
+          "value": "3cm",
+          "display": "3cm"
+        },
+        {
+          "value": "12cm",
+          "display": "12cm"
+        },
+        {
+          "value": "6cm",
+          "display": "6cm"
+        }
+      ],
+      "answer": "3cm",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1数学・平面図形（下書きNSU2）",
+        "sourceFile": "kiso_sugaku_heimen.json"
+      }
+    },
+    {
+      "id": "kiso_sugaku_heimen-120",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "おうぎ形",
+      "prompt": "半径4cm、中心角270°のおうぎ形の面積は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "円の3/4なので12π。",
+      "choices": [
+        {
+          "value": "4πcm²",
+          "display": "4πcm²"
+        },
+        {
+          "value": "8πcm²",
+          "display": "8πcm²"
+        },
+        {
+          "value": "12πcm²",
+          "display": "12πcm²"
+        }
+      ],
+      "answer": "12πcm²",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1数学・平面図形（下書きNSU2）",
+        "sourceFile": "kiso_sugaku_heimen.json"
+      }
+    },
+    {
+      "id": "kiso_sugaku_heimen-121",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "おうぎ形",
+      "prompt": "半径6cm、中心角30°の弧の長さは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "2π×6×30/360=π。",
+      "choices": [
+        {
+          "value": "πcm",
+          "display": "πcm"
+        },
+        {
+          "value": "2πcm",
+          "display": "2πcm"
+        },
+        {
+          "value": "3πcm",
+          "display": "3πcm"
+        }
+      ],
+      "answer": "πcm",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1数学・平面図形（下書きNSU2）",
+        "sourceFile": "kiso_sugaku_heimen.json"
+      }
+    },
+    {
+      "id": "kiso_sugaku_heimen-122",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "おうぎ形",
+      "prompt": "半径10cm、中心角18°のおうぎ形の面積は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "π×100×18/360=5π。",
+      "choices": [
+        {
+          "value": "10πcm²",
+          "display": "10πcm²"
+        },
+        {
+          "value": "5πcm²",
+          "display": "5πcm²"
+        },
+        {
+          "value": "18πcm²",
+          "display": "18πcm²"
+        }
+      ],
+      "answer": "5πcm²",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1数学・平面図形（下書きNSU2）",
+        "sourceFile": "kiso_sugaku_heimen.json"
+      }
+    },
+    {
+      "id": "kiso_sugaku_heimen-123",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "おうぎ形",
+      "prompt": "半径3cm、中心角240°のおうぎ形の面積は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "円の2/3で6π。",
+      "choices": [
+        {
+          "value": "9πcm²",
+          "display": "9πcm²"
+        },
+        {
+          "value": "6πcm²",
+          "display": "6πcm²"
+        },
+        {
+          "value": "3πcm²",
+          "display": "3πcm²"
+        }
+      ],
+      "answer": "6πcm²",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1数学・平面図形（下書きNSU2）",
+        "sourceFile": "kiso_sugaku_heimen.json"
+      }
+    },
+    {
+      "id": "kiso_sugaku_heimen-124",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "おうぎ形",
+      "prompt": "半径4cm、中心角150°のおうぎ形の面積は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "π×16×150/360=20π/3です。",
+      "choices": [
+        {
+          "value": "5π/3 cm²",
+          "display": "5π/3 cm²"
+        },
+        {
+          "value": "20π/3 cm²",
+          "display": "20π/3 cm²"
+        },
+        {
+          "value": "10π/3 cm²",
+          "display": "10π/3 cm²"
+        }
+      ],
+      "answer": "20π/3 cm²",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1数学・平面図形（下書きNSU2）",
+        "sourceFile": "kiso_sugaku_heimen.json"
+      }
+    },
+    {
+      "id": "kiso_sugaku_heimen-125",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "おうぎ形",
+      "prompt": "半径2cm、中心角360°のおうぎ形の面積は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "360°は円全体で4π。",
+      "choices": [
+        {
+          "value": "4πcm²",
+          "display": "4πcm²"
+        },
+        {
+          "value": "8πcm²",
+          "display": "8πcm²"
+        },
+        {
+          "value": "16πcm²",
+          "display": "16πcm²"
+        }
+      ],
+      "answer": "4πcm²",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1数学・平面図形（下書きNSU2）",
+        "sourceFile": "kiso_sugaku_heimen.json"
+      }
+    },
+    {
+      "id": "kiso_sugaku_heimen-126",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "おうぎ形",
+      "prompt": "半径5cm、中心角90°の弧の長さは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "2π×5×1/4=5π/2。",
+      "choices": [
+        {
+          "value": "5π/4 cm",
+          "display": "5π/4 cm"
+        },
+        {
+          "value": "15π/4 cm",
+          "display": "15π/4 cm"
+        },
+        {
+          "value": "5π/2 cm",
+          "display": "5π/2 cm"
+        }
+      ],
+      "answer": "5π/2 cm",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1数学・平面図形（下書きNSU2）",
+        "sourceFile": "kiso_sugaku_heimen.json"
+      }
+    },
+    {
+      "id": "kiso_sugaku_heimen-127",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "おうぎ形",
+      "prompt": "同じ半径で中心角が2倍なら弧の長さは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "弧長は中心角に比例します。",
+      "choices": [
+        {
+          "value": "同じ",
+          "display": "同じ"
+        },
+        {
+          "value": "4倍",
+          "display": "4倍"
+        },
+        {
+          "value": "2倍",
+          "display": "2倍"
+        }
+      ],
+      "answer": "2倍",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1数学・平面図形（下書きNSU2）",
+        "sourceFile": "kiso_sugaku_heimen.json"
+      }
+    },
+    {
+      "id": "kiso_sugaku_heimen-128",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "おうぎ形",
+      "prompt": "おうぎ形の周りの長さは、弧の長さと何の和？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "おうぎ形の周の長さは弧と2本の半径の合計です。",
+      "choices": [
+        {
+          "value": "半径1本分の長さ",
+          "display": "半径1本分の長さ"
+        },
+        {
+          "value": "半径2本分の長さ",
+          "display": "半径2本分の長さ"
+        },
+        {
+          "value": "直径2本分の長さ",
+          "display": "直径2本分の長さ"
+        }
+      ],
+      "answer": "半径2本分の長さ",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1数学・平面図形（下書きNSU2）",
+        "sourceFile": "kiso_sugaku_heimen.json"
+      }
+    },
+    {
+      "id": "kiso_sugaku_heimen-129",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "おうぎ形",
+      "prompt": "半径18cm、中心角20°の扇形の面積は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "面積は18²π×20/360＝18π cm²です。",
+      "choices": [
+        {
+          "value": "18π cm²",
+          "display": "18π cm²"
+        },
+        {
+          "value": "9π cm²",
+          "display": "9π cm²"
+        },
+        {
+          "value": "36π cm²",
+          "display": "36π cm²"
+        }
+      ],
+      "answer": "18π cm²",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1数学・平面図形（下書きNSU2）",
+        "sourceFile": "kiso_sugaku_heimen.json"
+      }
+    },
+    {
+      "id": "kiso_sugaku_heimen-130",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "おうぎ形",
+      "prompt": "半径1cm、中心角90°のおうぎ形の面積は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "最小単位でπ/4。",
+      "choices": [
+        {
+          "value": "π/4 cm²",
+          "display": "π/4 cm²"
+        },
+        {
+          "value": "π/2 cm²",
+          "display": "π/2 cm²"
+        },
+        {
+          "value": "πcm²",
+          "display": "πcm²"
+        }
+      ],
+      "answer": "π/4 cm²",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1数学・平面図形（下書きNSU2）",
+        "sourceFile": "kiso_sugaku_heimen.json"
+      }
+    },
+    {
+      "id": "kiso_sugaku_heimen-131",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "円と接線",
+      "prompt": "円と1点だけで交わる直線を何という？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "接点はちょうど1つです。",
+      "choices": [
+        {
+          "value": "直径",
+          "display": "直径"
+        },
+        {
+          "value": "弦",
+          "display": "弦"
+        },
+        {
+          "value": "接線",
+          "display": "接線"
+        }
+      ],
+      "answer": "接線",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1数学・平面図形（下書きNSU2）",
+        "sourceFile": "kiso_sugaku_heimen.json"
+      }
+    },
+    {
+      "id": "kiso_sugaku_heimen-132",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "円と接線",
+      "prompt": "接線と半径が接点でなす角は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "半径は接線に垂直です。",
+      "choices": [
+        {
+          "value": "60°",
+          "display": "60°"
+        },
+        {
+          "value": "45°",
+          "display": "45°"
+        },
+        {
+          "value": "90°",
+          "display": "90°"
+        }
+      ],
+      "answer": "90°",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1数学・平面図形（下書きNSU2）",
+        "sourceFile": "kiso_sugaku_heimen.json"
+      }
+    },
+    {
+      "id": "kiso_sugaku_heimen-133",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "円と接線",
+      "prompt": "円の外の点から引ける接線は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "外点からは接線が2本。",
+      "choices": [
+        {
+          "value": "1本",
+          "display": "1本"
+        },
+        {
+          "value": "2本",
+          "display": "2本"
+        },
+        {
+          "value": "無数",
+          "display": "無数"
+        }
+      ],
+      "answer": "2本",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1数学・平面図形（下書きNSU2）",
+        "sourceFile": "kiso_sugaku_heimen.json"
+      }
+    },
+    {
+      "id": "kiso_sugaku_heimen-134",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "円と接線",
+      "prompt": "円の中心から弦に垂線を下ろすと、弦はどう分けられる？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "円の中心から弦に垂線を下ろすと、弦を二等分します。",
+      "choices": [
+        {
+          "value": "3等分される",
+          "display": "3等分される"
+        },
+        {
+          "value": "2等分される",
+          "display": "2等分される"
+        },
+        {
+          "value": "長さは変わらない",
+          "display": "長さは変わらない"
+        }
+      ],
+      "answer": "2等分される",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1数学・平面図形（下書きNSU2）",
+        "sourceFile": "kiso_sugaku_heimen.json"
+      }
+    },
+    {
+      "id": "kiso_sugaku_heimen-135",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "円と接線",
+      "prompt": "円の外の点Pから円に2本の接線を引くとき、Pから2つの接点までの長さの関係は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "外の点から引いた2本の接線の、接点までの長さは等しいです。",
+      "choices": [
+        {
+          "value": "いつも等しい",
+          "display": "いつも等しい"
+        },
+        {
+          "value": "半径と等しい",
+          "display": "半径と等しい"
+        },
+        {
+          "value": "半周と等しい",
+          "display": "半周と等しい"
+        }
+      ],
+      "answer": "いつも等しい",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1数学・平面図形（下書きNSU2）",
+        "sourceFile": "kiso_sugaku_heimen.json"
+      }
+    },
+    {
+      "id": "kiso_sugaku_heimen-136",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "円と接線",
+      "prompt": "直径の長さは半径の何倍？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "直径は半径の2倍です。",
+      "choices": [
+        {
+          "value": "1倍",
+          "display": "1倍"
+        },
+        {
+          "value": "3倍",
+          "display": "3倍"
+        },
+        {
+          "value": "2倍",
+          "display": "2倍"
+        }
+      ],
+      "answer": "2倍",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1数学・平面図形（下書きNSU2）",
+        "sourceFile": "kiso_sugaku_heimen.json"
+      }
+    },
+    {
+      "id": "kiso_sugaku_heimen-137",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "円と接線",
+      "prompt": "おうぎ形で、2本の半径が作る角を何という？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "中心にある角を中心角といいます。",
+      "choices": [
+        {
+          "value": "対頂角",
+          "display": "対頂角"
+        },
+        {
+          "value": "中心角",
+          "display": "中心角"
+        },
+        {
+          "value": "外角",
+          "display": "外角"
+        }
+      ],
+      "answer": "中心角",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1数学・平面図形（下書きNSU2）",
+        "sourceFile": "kiso_sugaku_heimen.json"
+      }
+    },
+    {
+      "id": "kiso_sugaku_heimen-138",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "円と接線",
+      "prompt": "円と直線の共有点が0個のとき、その直線はどうか",
+      "meaning": null,
+      "hint": null,
+      "explanation": "共有点がないので円と直線は離れています。",
+      "choices": [
+        {
+          "value": "接している",
+          "display": "接している"
+        },
+        {
+          "value": "2点で交わる",
+          "display": "2点で交わる"
+        },
+        {
+          "value": "離れている",
+          "display": "離れている"
+        }
+      ],
+      "answer": "離れている",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1数学・平面図形（下書きNSU2）",
+        "sourceFile": "kiso_sugaku_heimen.json"
+      }
+    },
+    {
+      "id": "kiso_sugaku_heimen-139",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "円と接線",
+      "prompt": "中心が同じで半径の長さが違う円を何という？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "中心を共有する複数の円です。",
+      "choices": [
+        {
+          "value": "外接円",
+          "display": "外接円"
+        },
+        {
+          "value": "接円",
+          "display": "接円"
+        },
+        {
+          "value": "同心円",
+          "display": "同心円"
+        }
+      ],
+      "answer": "同心円",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1数学・平面図形（下書きNSU2）",
+        "sourceFile": "kiso_sugaku_heimen.json"
+      }
+    },
+    {
+      "id": "kiso_sugaku_heimen-140",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "円と接線",
+      "prompt": "円周上の1点で接線は何本引ける？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "その点での接線は1本だけです。",
+      "choices": [
+        {
+          "value": "0本",
+          "display": "0本"
+        },
+        {
+          "value": "2本",
+          "display": "2本"
+        },
+        {
+          "value": "1本",
+          "display": "1本"
+        }
+      ],
+      "answer": "1本",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1数学・平面図形（下書きNSU2）",
+        "sourceFile": "kiso_sugaku_heimen.json"
+      }
+    },
+    {
+      "id": "kiso_sugaku_heimen-141",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "円と接線",
+      "prompt": "円の外部にある点と中心の距離は、半径より？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "外部の点は中心から半径より遠いです。",
+      "choices": [
+        {
+          "value": "等しい",
+          "display": "等しい"
+        },
+        {
+          "value": "小さい",
+          "display": "小さい"
+        },
+        {
+          "value": "大きい",
+          "display": "大きい"
+        }
+      ],
+      "answer": "大きい",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1数学・平面図形（下書きNSU2）",
+        "sourceFile": "kiso_sugaku_heimen.json"
+      }
+    },
+    {
+      "id": "kiso_sugaku_heimen-142",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "円と接線",
+      "prompt": "円の接線と、接点を通る半径とが作る角は何度？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "接線は接点を通る半径と直角に交わります。",
+      "choices": [
+        {
+          "value": "90°（直角）",
+          "display": "90°（直角）"
+        },
+        {
+          "value": "45°（鋭角）",
+          "display": "45°（鋭角）"
+        },
+        {
+          "value": "180°（平角）",
+          "display": "180°（平角）"
+        }
+      ],
+      "answer": "90°（直角）",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1数学・平面図形（下書きNSU2）",
+        "sourceFile": "kiso_sugaku_heimen.json"
+      }
+    },
+    {
+      "id": "kiso_sugaku_heimen-143",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "円と接線",
+      "prompt": "接線上の点（接点以外）は円に対して？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "接線は接点だけで円に接します。",
+      "choices": [
+        {
+          "value": "円の内部",
+          "display": "円の内部"
+        },
+        {
+          "value": "円周上",
+          "display": "円周上"
+        },
+        {
+          "value": "外側にある",
+          "display": "外側にある"
+        }
+      ],
+      "answer": "外側にある",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1数学・平面図形（下書きNSU2）",
+        "sourceFile": "kiso_sugaku_heimen.json"
+      }
+    },
+    {
+      "id": "kiso_sugaku_heimen-144",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "円と接線",
+      "prompt": "半径5cmの円で、中心から4cmの点は円に対して？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "距離4<半径5なので内部です。",
+      "choices": [
+        {
+          "value": "円周上",
+          "display": "円周上"
+        },
+        {
+          "value": "円の内部",
+          "display": "円の内部"
+        },
+        {
+          "value": "円の外部",
+          "display": "円の外部"
+        }
+      ],
+      "answer": "円の内部",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1数学・平面図形（下書きNSU2）",
+        "sourceFile": "kiso_sugaku_heimen.json"
+      }
+    },
+    {
+      "id": "kiso_sugaku_heimen-145",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "円と接線",
+      "prompt": "半径5cmの円で、中心から5cmの点は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "距離=半径なら円周上。",
+      "choices": [
+        {
+          "value": "円周上",
+          "display": "円周上"
+        },
+        {
+          "value": "外部",
+          "display": "外部"
+        },
+        {
+          "value": "内部",
+          "display": "内部"
+        }
+      ],
+      "answer": "円周上",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1数学・平面図形（下書きNSU2）",
+        "sourceFile": "kiso_sugaku_heimen.json"
+      }
+    },
+    {
+      "id": "kiso_sugaku_heimen-146",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "円と接線",
+      "prompt": "半径5cmの円で、直径の両端から引いた2本の接線の関係は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "直径の両端の接線は互いに平行になります。",
+      "choices": [
+        {
+          "value": "平行",
+          "display": "平行"
+        },
+        {
+          "value": "垂直",
+          "display": "垂直"
+        },
+        {
+          "value": "1点で交わる",
+          "display": "1点で交わる"
+        }
+      ],
+      "answer": "平行",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1数学・平面図形（下書きNSU2）",
+        "sourceFile": "kiso_sugaku_heimen.json"
+      }
+    },
+    {
+      "id": "kiso_sugaku_heimen-147",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "円と接線",
+      "prompt": "円の内部の点からその円に引ける接線は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "内部の点からは接線は引けません。",
+      "choices": [
+        {
+          "value": "1本",
+          "display": "1本"
+        },
+        {
+          "value": "0本",
+          "display": "0本"
+        },
+        {
+          "value": "2本",
+          "display": "2本"
+        }
+      ],
+      "answer": "0本",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1数学・平面図形（下書きNSU2）",
+        "sourceFile": "kiso_sugaku_heimen.json"
+      }
+    },
+    {
+      "id": "kiso_sugaku_heimen-148",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "円と接線",
+      "prompt": "円周上の2点A, Bを結ぶ線分ABと、AからBまでの円周の部分をそれぞれ何という？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "円周上の2点を結ぶ線分を弦、円周の部分を弧といいます。",
+      "choices": [
+        {
+          "value": "半径、直径",
+          "display": "半径、直径"
+        },
+        {
+          "value": "接線、中心角",
+          "display": "接線、中心角"
+        },
+        {
+          "value": "弦、弧",
+          "display": "弦、弧"
+        }
+      ],
+      "answer": "弦、弧",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1数学・平面図形（下書きNSU2）",
+        "sourceFile": "kiso_sugaku_heimen.json"
+      }
+    },
+    {
+      "id": "kiso_sugaku_heimen-149",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "円と接線",
+      "prompt": "円の中心と円周上の点を結ぶ半径は、円周と何点共有する？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "半径の端点は円周上の1点なので、共有するのは1点です。",
+      "choices": [
+        {
+          "value": "3点",
+          "display": "3点"
+        },
+        {
+          "value": "1点",
+          "display": "1点"
+        },
+        {
+          "value": "2点",
+          "display": "2点"
+        }
+      ],
+      "answer": "1点",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1数学・平面図形（下書きNSU2）",
+        "sourceFile": "kiso_sugaku_heimen.json"
+      }
+    },
+    {
+      "id": "kiso_sugaku_heimen-150",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "円と接線",
+      "prompt": "円の中心を通る弦を特に何という？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "中心を通る弦を直径といいます。",
+      "choices": [
+        {
+          "value": "直径",
+          "display": "直径"
+        },
+        {
+          "value": "半径",
+          "display": "半径"
+        },
+        {
+          "value": "接線",
+          "display": "接線"
+        }
+      ],
+      "answer": "直径",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1数学・平面図形（下書きNSU2）",
+        "sourceFile": "kiso_sugaku_heimen.json"
+      }
+    }
+  ]
+}

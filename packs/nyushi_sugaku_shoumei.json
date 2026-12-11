@@ -1,0 +1,4672 @@
+{
+  "schemaVersion": 1,
+  "pack": {
+    "id": "study.content.nyushi_sugaku_shoumei",
+    "version": 1,
+    "title": "高校入試 証明の根拠",
+    "mode": "single",
+    "gradeBand": [
+      "中3"
+    ],
+    "settings": {
+      "choiceCount": 3,
+      "shuffleEachPresentation": true
+    },
+    "source": {
+      "path": "content/nyushi_sugaku_shoumei.json",
+      "adoptionStatus": "DONE"
+    }
+  },
+  "items": [
+    {
+      "id": "nyushi_sugaku_shoumei-001",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "三角形の合同条件",
+      "prompt": "AB=DE,BC=EF,CA=FDで△ABC≡△DEFの根拠は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "AB=DE,BC=EF,CA=FDの3組の辺が対応して等しいので、三辺相等で合同です。",
+      "choices": [
+        {
+          "value": "3組の辺がそれぞれ等しい",
+          "display": "3組の辺がそれぞれ等しい"
+        },
+        {
+          "value": "2組の辺とその間の角がそれぞれ等しい",
+          "display": "2組の辺とその間の角がそれぞれ等しい"
+        },
+        {
+          "value": "1組の辺とその両端の角がそれぞれ等しい",
+          "display": "1組の辺とその両端の角がそれぞれ等しい"
+        }
+      ],
+      "answer": "3組の辺がそれぞれ等しい",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・合同",
+        "sourceFile": "nyushi_sugaku_shoumei.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_shoumei-002",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "三角形の合同条件",
+      "prompt": "AB=DE,∠A=∠D,AC=DFで合同の根拠は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "AB=DE,∠A=∠D,AC=DFは2組の辺とその間の角が対応して等しいので合同です。",
+      "choices": [
+        {
+          "value": "3組の辺がそれぞれ等しい",
+          "display": "3組の辺がそれぞれ等しい"
+        },
+        {
+          "value": "2組の辺とその間の角がそれぞれ等しい",
+          "display": "2組の辺とその間の角がそれぞれ等しい"
+        },
+        {
+          "value": "1組の辺とその両端の角がそれぞれ等しい",
+          "display": "1組の辺とその両端の角がそれぞれ等しい"
+        }
+      ],
+      "answer": "2組の辺とその間の角がそれぞれ等しい",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・合同",
+        "sourceFile": "nyushi_sugaku_shoumei.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_shoumei-003",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "三角形の合同条件",
+      "prompt": "∠A=∠D,AB=DE,∠B=∠Eで合同の根拠は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "∠A=∠D,AB=DE,∠B=∠Eは1組の辺とその両端の角が対応して等しいので合同です。",
+      "choices": [
+        {
+          "value": "3組の辺の長さがそれぞれ等しい",
+          "display": "3組の辺の長さがそれぞれ等しい"
+        },
+        {
+          "value": "2組の辺の長さとその間の角がそれぞれ等しい",
+          "display": "2組の辺の長さとその間の角がそれぞれ等しい"
+        },
+        {
+          "value": "1組の辺とその両端の角がそれぞれ等しい",
+          "display": "1組の辺とその両端の角がそれぞれ等しい"
+        }
+      ],
+      "answer": "1組の辺とその両端の角がそれぞれ等しい",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・合同",
+        "sourceFile": "nyushi_sugaku_shoumei.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_shoumei-004",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "三角形の合同条件",
+      "prompt": "∠B=∠E,BC=EF,∠C=∠Fで合同の根拠は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "∠B=∠E,BC=EF,∠C=∠Fは1組の辺とその両端の角が対応して等しいので合同です。",
+      "choices": [
+        {
+          "value": "1組の辺とその両端の角がそれぞれ等しい",
+          "display": "1組の辺とその両端の角がそれぞれ等しい"
+        },
+        {
+          "value": "3組の辺がそれぞれ等しい",
+          "display": "3組の辺がそれぞれ等しい"
+        },
+        {
+          "value": "2組の辺とその間の角がそれぞれ等しい",
+          "display": "2組の辺とその間の角がそれぞれ等しい"
+        }
+      ],
+      "answer": "1組の辺とその両端の角がそれぞれ等しい",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・合同",
+        "sourceFile": "nyushi_sugaku_shoumei.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_shoumei-005",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "三角形の合同条件",
+      "prompt": "∠C=∠F=90°,AB=DE,BC=EFで直角の合同根拠は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "∠C=∠F=90°,AB=DE,BC=EFより、斜辺と他の1辺がそれぞれ等しいので合同です。",
+      "choices": [
+        {
+          "value": "3組の辺がそれぞれ等しい",
+          "display": "3組の辺がそれぞれ等しい"
+        },
+        {
+          "value": "斜辺と他の1辺がそれぞれ等しい",
+          "display": "斜辺と他の1辺がそれぞれ等しい"
+        },
+        {
+          "value": "2組の辺とその間の角がそれぞれ等しい",
+          "display": "2組の辺とその間の角がそれぞれ等しい"
+        }
+      ],
+      "answer": "斜辺と他の1辺がそれぞれ等しい",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・合同",
+        "sourceFile": "nyushi_sugaku_shoumei.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_shoumei-006",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "三角形の合同条件",
+      "prompt": "3組の辺がそれぞれ等しいとき合同の根拠は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "対応する3組の辺が等しいので、三辺相等で合同です。",
+      "choices": [
+        {
+          "value": "2組の辺とその間の角がそれぞれ等しい",
+          "display": "2組の辺とその間の角がそれぞれ等しい"
+        },
+        {
+          "value": "1組の辺とその両端の角がそれぞれ等しい",
+          "display": "1組の辺とその両端の角がそれぞれ等しい"
+        },
+        {
+          "value": "3組の辺がそれぞれ等しい",
+          "display": "3組の辺がそれぞれ等しい"
+        }
+      ],
+      "answer": "3組の辺がそれぞれ等しい",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・合同",
+        "sourceFile": "nyushi_sugaku_shoumei.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_shoumei-007",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "三角形の合同条件",
+      "prompt": "2組の辺と挟む角が等しいとき合同の根拠は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "2組の辺とその間の角が対応して等しいので合同です。",
+      "choices": [
+        {
+          "value": "2組の辺とその間の角がそれぞれ等しい",
+          "display": "2組の辺とその間の角がそれぞれ等しい"
+        },
+        {
+          "value": "3組の辺がそれぞれ等しい",
+          "display": "3組の辺がそれぞれ等しい"
+        },
+        {
+          "value": "1組の辺とその両端の角がそれぞれ等しい",
+          "display": "1組の辺とその両端の角がそれぞれ等しい"
+        }
+      ],
+      "answer": "2組の辺とその間の角がそれぞれ等しい",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・合同",
+        "sourceFile": "nyushi_sugaku_shoumei.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_shoumei-008",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "三角形の合同条件",
+      "prompt": "1組の辺と両端の角が等しいときの根拠は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "1組の辺とその両端の角が対応して等しいので合同です。",
+      "choices": [
+        {
+          "value": "3組の辺がそれぞれ等しい",
+          "display": "3組の辺がそれぞれ等しい"
+        },
+        {
+          "value": "1組の辺とその両端の角がそれぞれ等しい",
+          "display": "1組の辺とその両端の角がそれぞれ等しい"
+        },
+        {
+          "value": "2組の辺とその間の角がそれぞれ等しい",
+          "display": "2組の辺とその間の角がそれぞれ等しい"
+        }
+      ],
+      "answer": "1組の辺とその両端の角がそれぞれ等しい",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・合同",
+        "sourceFile": "nyushi_sugaku_shoumei.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_shoumei-009",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "三角形の合同条件",
+      "prompt": "∠P=∠R,PQ=RS,∠Q=∠Sで合同の根拠は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "∠P=∠R,PQ=RS,∠Q=∠Sは1組の辺とその両端の角が対応して等しいので合同です。",
+      "choices": [
+        {
+          "value": "3組の辺の長さがそれぞれ等しい",
+          "display": "3組の辺の長さがそれぞれ等しい"
+        },
+        {
+          "value": "2組の辺の長さとその間の角がそれぞれ等しい",
+          "display": "2組の辺の長さとその間の角がそれぞれ等しい"
+        },
+        {
+          "value": "1組の辺とその両端の角がそれぞれ等しい",
+          "display": "1組の辺とその両端の角がそれぞれ等しい"
+        }
+      ],
+      "answer": "1組の辺とその両端の角がそれぞれ等しい",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・合同",
+        "sourceFile": "nyushi_sugaku_shoumei.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_shoumei-010",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "三角形の合同条件",
+      "prompt": "斜辺と1組の直角辺が等しいときの根拠は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "直角三角形で斜辺と他の1辺が等しいため合同です。",
+      "choices": [
+        {
+          "value": "斜辺と他の1辺がそれぞれ等しい",
+          "display": "斜辺と他の1辺がそれぞれ等しい"
+        },
+        {
+          "value": "3組の辺がそれぞれ等しい",
+          "display": "3組の辺がそれぞれ等しい"
+        },
+        {
+          "value": "2組の辺とその間の角がそれぞれ等しい",
+          "display": "2組の辺とその間の角がそれぞれ等しい"
+        }
+      ],
+      "answer": "斜辺と他の1辺がそれぞれ等しい",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・合同",
+        "sourceFile": "nyushi_sugaku_shoumei.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_shoumei-011",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "三角形の合同条件",
+      "prompt": "PQ=RS,QR=ST,PR=RTのとき合同根拠は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "PQ=RS,QR=ST,PR=RTの3組の辺が対応して等しいので、三辺相等で合同です。",
+      "choices": [
+        {
+          "value": "2組の辺とその間の角がそれぞれ等しい",
+          "display": "2組の辺とその間の角がそれぞれ等しい"
+        },
+        {
+          "value": "3組の辺がそれぞれ等しい",
+          "display": "3組の辺がそれぞれ等しい"
+        },
+        {
+          "value": "1組の辺とその両端の角がそれぞれ等しい",
+          "display": "1組の辺とその両端の角がそれぞれ等しい"
+        }
+      ],
+      "answer": "3組の辺がそれぞれ等しい",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・合同",
+        "sourceFile": "nyushi_sugaku_shoumei.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_shoumei-012",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "三角形の合同条件",
+      "prompt": "MN=PQ,∠M=∠P,MP=PRで合同根拠は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "MN=PQ,∠M=∠P,MP=PRは2組の辺とその間の角が対応して等しいので合同です。",
+      "choices": [
+        {
+          "value": "3組の辺がそれぞれ等しい",
+          "display": "3組の辺がそれぞれ等しい"
+        },
+        {
+          "value": "1組の辺とその両端の角がそれぞれ等しい",
+          "display": "1組の辺とその両端の角がそれぞれ等しい"
+        },
+        {
+          "value": "2組の辺とその間の角がそれぞれ等しい",
+          "display": "2組の辺とその間の角がそれぞれ等しい"
+        }
+      ],
+      "answer": "2組の辺とその間の角がそれぞれ等しい",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・合同",
+        "sourceFile": "nyushi_sugaku_shoumei.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_shoumei-013",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "三角形の合同条件",
+      "prompt": "∠X=∠A,XY=AB,∠Y=∠Bで合同根拠は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "∠X=∠A,XY=AB,∠Y=∠Bは1組の辺とその両端の角が対応して等しいので合同です。",
+      "choices": [
+        {
+          "value": "1組の辺とその両端の角がそれぞれ等しい",
+          "display": "1組の辺とその両端の角がそれぞれ等しい"
+        },
+        {
+          "value": "3組の辺の長さがそれぞれ等しい",
+          "display": "3組の辺の長さがそれぞれ等しい"
+        },
+        {
+          "value": "2組の辺の長さとその間の角がそれぞれ等しい",
+          "display": "2組の辺の長さとその間の角がそれぞれ等しい"
+        }
+      ],
+      "answer": "1組の辺とその両端の角がそれぞれ等しい",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・合同",
+        "sourceFile": "nyushi_sugaku_shoumei.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_shoumei-014",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "三角形の合同条件",
+      "prompt": "∠C=∠F,AC=DF,∠A=∠Dで合同の根拠は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "∠C=∠F,AC=DF,∠A=∠Dは1組の辺とその両端の角が対応して等しいので合同です。",
+      "choices": [
+        {
+          "value": "3組の辺の長さがそれぞれ等しい",
+          "display": "3組の辺の長さがそれぞれ等しい"
+        },
+        {
+          "value": "1組の辺とその両端の角がそれぞれ等しい",
+          "display": "1組の辺とその両端の角がそれぞれ等しい"
+        },
+        {
+          "value": "2組の辺の長さとその間の角がそれぞれ等しい",
+          "display": "2組の辺の長さとその間の角がそれぞれ等しい"
+        }
+      ],
+      "answer": "1組の辺とその両端の角がそれぞれ等しい",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・合同",
+        "sourceFile": "nyushi_sugaku_shoumei.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_shoumei-015",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "三角形の合同条件",
+      "prompt": "∠B=∠E=90°,AC=DF,AB=DEで合同根拠は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "∠B=∠E=90°,AC=DF,AB=DEより、斜辺と他の1辺がそれぞれ等しいので合同です。",
+      "choices": [
+        {
+          "value": "3組の辺がそれぞれ等しい",
+          "display": "3組の辺がそれぞれ等しい"
+        },
+        {
+          "value": "2組の辺とその間の角がそれぞれ等しい",
+          "display": "2組の辺とその間の角がそれぞれ等しい"
+        },
+        {
+          "value": "斜辺と他の1辺がそれぞれ等しい",
+          "display": "斜辺と他の1辺がそれぞれ等しい"
+        }
+      ],
+      "answer": "斜辺と他の1辺がそれぞれ等しい",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・合同",
+        "sourceFile": "nyushi_sugaku_shoumei.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_shoumei-016",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "三角形の合同条件",
+      "prompt": "AD=BE,DE=EF,AE=BFで合同の根拠は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "AD=BE,DE=EF,AE=BFの3組の辺が対応して等しいので、三辺相等で合同です。",
+      "choices": [
+        {
+          "value": "3組の辺がそれぞれ等しい",
+          "display": "3組の辺がそれぞれ等しい"
+        },
+        {
+          "value": "2組の辺とその間の角がそれぞれ等しい",
+          "display": "2組の辺とその間の角がそれぞれ等しい"
+        },
+        {
+          "value": "1組の辺とその両端の角がそれぞれ等しい",
+          "display": "1組の辺とその両端の角がそれぞれ等しい"
+        }
+      ],
+      "answer": "3組の辺がそれぞれ等しい",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・合同",
+        "sourceFile": "nyushi_sugaku_shoumei.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_shoumei-017",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "三角形の合同条件",
+      "prompt": "GH=KL,∠G=∠K,GI=KMで合同の根拠は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "GH=KL,∠G=∠K,GI=KMは2組の辺とその間の角が対応して等しいので合同です。",
+      "choices": [
+        {
+          "value": "3組の辺がそれぞれ等しい",
+          "display": "3組の辺がそれぞれ等しい"
+        },
+        {
+          "value": "2組の辺とその間の角がそれぞれ等しい",
+          "display": "2組の辺とその間の角がそれぞれ等しい"
+        },
+        {
+          "value": "1組の辺とその両端の角がそれぞれ等しい",
+          "display": "1組の辺とその両端の角がそれぞれ等しい"
+        }
+      ],
+      "answer": "2組の辺とその間の角がそれぞれ等しい",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・合同",
+        "sourceFile": "nyushi_sugaku_shoumei.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_shoumei-018",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "三角形の合同条件",
+      "prompt": "∠M=∠P,MN=PQ,∠N=∠Qで合同の根拠は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "∠M=∠P,MN=PQ,∠N=∠Qは1組の辺とその両端の角が対応して等しいので合同です。",
+      "choices": [
+        {
+          "value": "3組の辺の長さがそれぞれ等しい",
+          "display": "3組の辺の長さがそれぞれ等しい"
+        },
+        {
+          "value": "2組の辺の長さとその間の角がそれぞれ等しい",
+          "display": "2組の辺の長さとその間の角がそれぞれ等しい"
+        },
+        {
+          "value": "1組の辺とその両端の角がそれぞれ等しい",
+          "display": "1組の辺とその両端の角がそれぞれ等しい"
+        }
+      ],
+      "answer": "1組の辺とその両端の角がそれぞれ等しい",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・合同",
+        "sourceFile": "nyushi_sugaku_shoumei.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_shoumei-019",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "三角形の合同条件",
+      "prompt": "∠F=∠I,FG=IJ,∠G=∠Jで合同の根拠は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "∠F=∠I,FG=IJ,∠G=∠Jは1組の辺とその両端の角が対応して等しいので合同です。",
+      "choices": [
+        {
+          "value": "1組の辺とその両端の角がそれぞれ等しい",
+          "display": "1組の辺とその両端の角がそれぞれ等しい"
+        },
+        {
+          "value": "3組の辺の長さがそれぞれ等しい",
+          "display": "3組の辺の長さがそれぞれ等しい"
+        },
+        {
+          "value": "2組の辺の長さとその間の角がそれぞれ等しい",
+          "display": "2組の辺の長さとその間の角がそれぞれ等しい"
+        }
+      ],
+      "answer": "1組の辺とその両端の角がそれぞれ等しい",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・合同",
+        "sourceFile": "nyushi_sugaku_shoumei.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_shoumei-020",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "三角形の合同条件",
+      "prompt": "∠P=∠S=90°,QR=TU,PQ=STで合同根拠は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "∠P=∠S=90°,QR=TU,PQ=STより、斜辺と他の1辺がそれぞれ等しいので合同です。",
+      "choices": [
+        {
+          "value": "3組の辺がそれぞれ等しい",
+          "display": "3組の辺がそれぞれ等しい"
+        },
+        {
+          "value": "斜辺と他の1辺がそれぞれ等しい",
+          "display": "斜辺と他の1辺がそれぞれ等しい"
+        },
+        {
+          "value": "2組の辺とその間の角がそれぞれ等しい",
+          "display": "2組の辺とその間の角がそれぞれ等しい"
+        }
+      ],
+      "answer": "斜辺と他の1辺がそれぞれ等しい",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・合同",
+        "sourceFile": "nyushi_sugaku_shoumei.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_shoumei-021",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "三角形の合同条件",
+      "prompt": "辺3組が順に等しいときの合同根拠は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "3組の辺が順に等しいので、三辺相等で合同です。",
+      "choices": [
+        {
+          "value": "2組の辺とその間の角がそれぞれ等しい",
+          "display": "2組の辺とその間の角がそれぞれ等しい"
+        },
+        {
+          "value": "1組の辺とその両端の角がそれぞれ等しい",
+          "display": "1組の辺とその両端の角がそれぞれ等しい"
+        },
+        {
+          "value": "3組の辺がそれぞれ等しい",
+          "display": "3組の辺がそれぞれ等しい"
+        }
+      ],
+      "answer": "3組の辺がそれぞれ等しい",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・合同",
+        "sourceFile": "nyushi_sugaku_shoumei.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_shoumei-022",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "三角形の合同条件",
+      "prompt": "2辺とその挟角が等しいときの根拠は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "2組の辺と挟まれた角が対応して等しいので合同です。",
+      "choices": [
+        {
+          "value": "2組の辺とその間の角がそれぞれ等しい",
+          "display": "2組の辺とその間の角がそれぞれ等しい"
+        },
+        {
+          "value": "3組の辺がそれぞれ等しい",
+          "display": "3組の辺がそれぞれ等しい"
+        },
+        {
+          "value": "1組の辺とその両端の角がそれぞれ等しい",
+          "display": "1組の辺とその両端の角がそれぞれ等しい"
+        }
+      ],
+      "answer": "2組の辺とその間の角がそれぞれ等しい",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・合同",
+        "sourceFile": "nyushi_sugaku_shoumei.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_shoumei-023",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "三角形の合同条件",
+      "prompt": "1辺と両端の角が等しい合同根拠は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "一辺とその両端の角が対応して等しいので合同です。",
+      "choices": [
+        {
+          "value": "3組の辺の長さがそれぞれ等しい",
+          "display": "3組の辺の長さがそれぞれ等しい"
+        },
+        {
+          "value": "1組の辺とその両端の角がそれぞれ等しい",
+          "display": "1組の辺とその両端の角がそれぞれ等しい"
+        },
+        {
+          "value": "2組の辺の長さとその間の角がそれぞれ等しい",
+          "display": "2組の辺の長さとその間の角がそれぞれ等しい"
+        }
+      ],
+      "answer": "1組の辺とその両端の角がそれぞれ等しい",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・合同",
+        "sourceFile": "nyushi_sugaku_shoumei.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_shoumei-024",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "三角形の合同条件",
+      "prompt": "∠D=∠G,DE=GH,∠E=∠Hで合同の根拠は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "∠D=∠G,DE=GH,∠E=∠Hは1組の辺とその両端の角が対応して等しいので合同です。",
+      "choices": [
+        {
+          "value": "3組の辺がそれぞれ等しい",
+          "display": "3組の辺がそれぞれ等しい"
+        },
+        {
+          "value": "2組の辺とその間の角がそれぞれ等しい",
+          "display": "2組の辺とその間の角がそれぞれ等しい"
+        },
+        {
+          "value": "1組の辺とその両端の角がそれぞれ等しい",
+          "display": "1組の辺とその両端の角がそれぞれ等しい"
+        }
+      ],
+      "answer": "1組の辺とその両端の角がそれぞれ等しい",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・合同",
+        "sourceFile": "nyushi_sugaku_shoumei.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_shoumei-025",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "三角形の合同条件",
+      "prompt": "2つの直角三角形で、斜辺と他の1辺がそれぞれ等しいときの合同条件は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "2つの直角三角形より、斜辺と他の1辺がそれぞれ等しいので合同です。",
+      "choices": [
+        {
+          "value": "斜辺と他の1辺がそれぞれ等しい",
+          "display": "斜辺と他の1辺がそれぞれ等しい"
+        },
+        {
+          "value": "3組の辺がそれぞれ等しい",
+          "display": "3組の辺がそれぞれ等しい"
+        },
+        {
+          "value": "2組の辺とその間の角がそれぞれ等しい",
+          "display": "2組の辺とその間の角がそれぞれ等しい"
+        }
+      ],
+      "answer": "斜辺と他の1辺がそれぞれ等しい",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・合同",
+        "sourceFile": "nyushi_sugaku_shoumei.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_shoumei-026",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "三角形の相似条件",
+      "prompt": "∠A=∠D,∠B=∠Eなら相似の根拠は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "∠A=∠D,∠B=∠Eの2組の角がそれぞれ等しいので、三角形は相似です。",
+      "choices": [
+        {
+          "value": "3組の辺の比がそれぞれ等しい",
+          "display": "3組の辺の比がそれぞれ等しい"
+        },
+        {
+          "value": "2組の角がそれぞれ等しい",
+          "display": "2組の角がそれぞれ等しい"
+        },
+        {
+          "value": "2組の辺の比とその間の角がそれぞれ等しい",
+          "display": "2組の辺の比とその間の角がそれぞれ等しい"
+        }
+      ],
+      "answer": "2組の角がそれぞれ等しい",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・相似",
+        "sourceFile": "nyushi_sugaku_shoumei.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_shoumei-027",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "三角形の相似条件",
+      "prompt": "AB:DE=BC:EFかつ∠B=∠Eなら相似根拠は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "AB:DE=BC:EFかつ∠B=∠Eとその間の角が対応して等しいので相似です。",
+      "choices": [
+        {
+          "value": "3組の対応する辺の比がそれぞれ等しい",
+          "display": "3組の対応する辺の比がそれぞれ等しい"
+        },
+        {
+          "value": "2組の角の大きさが組ごとにそれぞれ等しい",
+          "display": "2組の角の大きさが組ごとにそれぞれ等しい"
+        },
+        {
+          "value": "2組の辺の比とその間の角がそれぞれ等しい",
+          "display": "2組の辺の比とその間の角がそれぞれ等しい"
+        }
+      ],
+      "answer": "2組の辺の比とその間の角がそれぞれ等しい",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・相似",
+        "sourceFile": "nyushi_sugaku_shoumei.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_shoumei-028",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "三角形の相似条件",
+      "prompt": "AB:DE=BC:EF=CA:FDなら相似の根拠は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "AB:DE=BC:EF=CA:FDより、対応する3組の辺の比がすべて等しいので相似です。",
+      "choices": [
+        {
+          "value": "3組の辺の比がすべて等しい",
+          "display": "3組の辺の比がすべて等しい"
+        },
+        {
+          "value": "2組の辺の比とその間の角がすべて等しい",
+          "display": "2組の辺の比とその間の角がすべて等しい"
+        },
+        {
+          "value": "2組の角がすべて等しい",
+          "display": "2組の角がすべて等しい"
+        }
+      ],
+      "answer": "3組の辺の比がすべて等しい",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・相似",
+        "sourceFile": "nyushi_sugaku_shoumei.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_shoumei-029",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "三角形の相似条件",
+      "prompt": "2組の角がそれぞれ等しいとき相似根拠は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "対応する2組の角が等しいので、三角形は相似です。",
+      "choices": [
+        {
+          "value": "3組の辺の比がそれぞれ等しい",
+          "display": "3組の辺の比がそれぞれ等しい"
+        },
+        {
+          "value": "2組の角がそれぞれ等しい",
+          "display": "2組の角がそれぞれ等しい"
+        },
+        {
+          "value": "2組の辺の比とその間の角がそれぞれ等しい",
+          "display": "2組の辺の比とその間の角がそれぞれ等しい"
+        }
+      ],
+      "answer": "2組の角がそれぞれ等しい",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・相似",
+        "sourceFile": "nyushi_sugaku_shoumei.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_shoumei-030",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "三角形の相似条件",
+      "prompt": "辺の比2組と挟角が等しいときの根拠は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "2組の辺の比とその間の角が等しいので相似です。",
+      "choices": [
+        {
+          "value": "3組の対応する辺の比がそれぞれ等しい",
+          "display": "3組の対応する辺の比がそれぞれ等しい"
+        },
+        {
+          "value": "2組の角の大きさが組ごとにそれぞれ等しい",
+          "display": "2組の角の大きさが組ごとにそれぞれ等しい"
+        },
+        {
+          "value": "2組の辺の比とその間の角がそれぞれ等しい",
+          "display": "2組の辺の比とその間の角がそれぞれ等しい"
+        }
+      ],
+      "answer": "2組の辺の比とその間の角がそれぞれ等しい",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・相似",
+        "sourceFile": "nyushi_sugaku_shoumei.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_shoumei-031",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "三角形の相似条件",
+      "prompt": "3組の辺の比がすべて等しいときの根拠は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "対応する3組の辺の比が等しいため、三角形は相似です。",
+      "choices": [
+        {
+          "value": "3組の辺の比がすべて等しい",
+          "display": "3組の辺の比がすべて等しい"
+        },
+        {
+          "value": "2組の辺の比とその間の角がすべて等しい",
+          "display": "2組の辺の比とその間の角がすべて等しい"
+        },
+        {
+          "value": "2組の角がすべて等しい",
+          "display": "2組の角がすべて等しい"
+        }
+      ],
+      "answer": "3組の辺の比がすべて等しい",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・相似",
+        "sourceFile": "nyushi_sugaku_shoumei.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_shoumei-032",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "三角形の相似条件",
+      "prompt": "∠P=∠R,∠Q=∠Sで△PQR∽△RSTの根拠は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "∠P=∠R,∠Q=∠Sの2組の角がそれぞれ等しいので、三角形は相似です。",
+      "choices": [
+        {
+          "value": "3組の辺の比がそれぞれ等しい",
+          "display": "3組の辺の比がそれぞれ等しい"
+        },
+        {
+          "value": "2組の角がそれぞれ等しい",
+          "display": "2組の角がそれぞれ等しい"
+        },
+        {
+          "value": "2組の辺の比とその間の角がそれぞれ等しい",
+          "display": "2組の辺の比とその間の角がそれぞれ等しい"
+        }
+      ],
+      "answer": "2組の角がそれぞれ等しい",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・相似",
+        "sourceFile": "nyushi_sugaku_shoumei.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_shoumei-033",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "三角形の相似条件",
+      "prompt": "PQ:RS=QR:STかつ∠Q=∠Sなら根拠は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "PQ:RS=QR:STかつ∠Q=∠Sとその間の角が対応して等しいので相似です。",
+      "choices": [
+        {
+          "value": "3組の対応する辺の比がそれぞれ等しい",
+          "display": "3組の対応する辺の比がそれぞれ等しい"
+        },
+        {
+          "value": "2組の角の大きさが組ごとにそれぞれ等しい",
+          "display": "2組の角の大きさが組ごとにそれぞれ等しい"
+        },
+        {
+          "value": "2組の辺の比とその間の角がそれぞれ等しい",
+          "display": "2組の辺の比とその間の角がそれぞれ等しい"
+        }
+      ],
+      "answer": "2組の辺の比とその間の角がそれぞれ等しい",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・相似",
+        "sourceFile": "nyushi_sugaku_shoumei.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_shoumei-034",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "三角形の相似条件",
+      "prompt": "PQ:RS=QR:ST=PR:RTのときの根拠は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "PQ:RS=QR:ST=PR:RTより、対応する3組の辺の比がすべて等しいので相似です。",
+      "choices": [
+        {
+          "value": "3組の辺の比がすべて等しい",
+          "display": "3組の辺の比がすべて等しい"
+        },
+        {
+          "value": "2組の辺の比とその間の角がすべて等しい",
+          "display": "2組の辺の比とその間の角がすべて等しい"
+        },
+        {
+          "value": "2組の角がすべて等しい",
+          "display": "2組の角がすべて等しい"
+        }
+      ],
+      "answer": "3組の辺の比がすべて等しい",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・相似",
+        "sourceFile": "nyushi_sugaku_shoumei.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_shoumei-035",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "三角形の相似条件",
+      "prompt": "∠X=∠M,∠Y=∠Nなら相似の根拠は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "∠X=∠M,∠Y=∠Nの2組の角がそれぞれ等しいので、三角形は相似です。",
+      "choices": [
+        {
+          "value": "3組の辺の比がそれぞれ等しい",
+          "display": "3組の辺の比がそれぞれ等しい"
+        },
+        {
+          "value": "2組の角がそれぞれ等しい",
+          "display": "2組の角がそれぞれ等しい"
+        },
+        {
+          "value": "2組の辺の比とその間の角がそれぞれ等しい",
+          "display": "2組の辺の比とその間の角がそれぞれ等しい"
+        }
+      ],
+      "answer": "2組の角がそれぞれ等しい",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・相似",
+        "sourceFile": "nyushi_sugaku_shoumei.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_shoumei-036",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "三角形の相似条件",
+      "prompt": "辺比が2組とその挟角が等しい相似根拠は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "2組の辺の比が等しく、その間の角も等しいので相似です。",
+      "choices": [
+        {
+          "value": "3組の対応する辺の比がそれぞれ等しい",
+          "display": "3組の対応する辺の比がそれぞれ等しい"
+        },
+        {
+          "value": "2組の角の大きさが組ごとにそれぞれ等しい",
+          "display": "2組の角の大きさが組ごとにそれぞれ等しい"
+        },
+        {
+          "value": "2組の辺の比とその間の角がそれぞれ等しい",
+          "display": "2組の辺の比とその間の角がそれぞれ等しい"
+        }
+      ],
+      "answer": "2組の辺の比とその間の角がそれぞれ等しい",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・相似",
+        "sourceFile": "nyushi_sugaku_shoumei.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_shoumei-037",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "三角形の相似条件",
+      "prompt": "3辺の比がそろうときの相似根拠は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "対応する3辺の比がそろうので、三角形は相似です。",
+      "choices": [
+        {
+          "value": "3組の辺の比がすべて等しい",
+          "display": "3組の辺の比がすべて等しい"
+        },
+        {
+          "value": "2組の辺の比とその間の角がすべて等しい",
+          "display": "2組の辺の比とその間の角がすべて等しい"
+        },
+        {
+          "value": "2組の角がすべて等しい",
+          "display": "2組の角がすべて等しい"
+        }
+      ],
+      "answer": "3組の辺の比がすべて等しい",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・相似",
+        "sourceFile": "nyushi_sugaku_shoumei.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_shoumei-038",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "三角形の相似条件",
+      "prompt": "対応する2角が等しいときの相似根拠は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "2組の角が対応して等しいため、三角形は相似です。",
+      "choices": [
+        {
+          "value": "3組の辺の比がそれぞれ等しい",
+          "display": "3組の辺の比がそれぞれ等しい"
+        },
+        {
+          "value": "2組の角がそれぞれ等しい",
+          "display": "2組の角がそれぞれ等しい"
+        },
+        {
+          "value": "2組の辺の比とその間の角がそれぞれ等しい",
+          "display": "2組の辺の比とその間の角がそれぞれ等しい"
+        }
+      ],
+      "answer": "2組の角がそれぞれ等しい",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・相似",
+        "sourceFile": "nyushi_sugaku_shoumei.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_shoumei-039",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "三角形の相似条件",
+      "prompt": "AB:XY=BC:YZかつ∠B=∠Yの根拠は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "AB:XY＝BC:YZで、その間の∠B＝∠Yも等しいので相似です。",
+      "choices": [
+        {
+          "value": "3組の対応する辺の比がそれぞれ等しい",
+          "display": "3組の対応する辺の比がそれぞれ等しい"
+        },
+        {
+          "value": "2組の角の大きさが組ごとにそれぞれ等しい",
+          "display": "2組の角の大きさが組ごとにそれぞれ等しい"
+        },
+        {
+          "value": "2組の辺の比とその間の角がそれぞれ等しい",
+          "display": "2組の辺の比とその間の角がそれぞれ等しい"
+        }
+      ],
+      "answer": "2組の辺の比とその間の角がそれぞれ等しい",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・相似",
+        "sourceFile": "nyushi_sugaku_shoumei.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_shoumei-040",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "三角形の相似条件",
+      "prompt": "MN:QR=NO:RS=MO:QSの根拠は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "3組の対応する辺の比が等しいので、2つの三角形は相似です。",
+      "choices": [
+        {
+          "value": "3組の辺の比がすべて等しい",
+          "display": "3組の辺の比がすべて等しい"
+        },
+        {
+          "value": "2組の辺の比とその間の角がすべて等しい",
+          "display": "2組の辺の比とその間の角がすべて等しい"
+        },
+        {
+          "value": "2組の角がすべて等しい",
+          "display": "2組の角がすべて等しい"
+        }
+      ],
+      "answer": "3組の辺の比がすべて等しい",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・相似",
+        "sourceFile": "nyushi_sugaku_shoumei.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_shoumei-041",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "三角形の相似条件",
+      "prompt": "∠C=∠F,∠B=∠Eなら△ABC∽△DEFの根拠は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "∠C=∠F,∠B=∠Eの2組の角がそれぞれ等しいので、三角形は相似です。",
+      "choices": [
+        {
+          "value": "3組の辺の比がそれぞれ等しい",
+          "display": "3組の辺の比がそれぞれ等しい"
+        },
+        {
+          "value": "2組の角がそれぞれ等しい",
+          "display": "2組の角がそれぞれ等しい"
+        },
+        {
+          "value": "2組の辺の比とその間の角がそれぞれ等しい",
+          "display": "2組の辺の比とその間の角がそれぞれ等しい"
+        }
+      ],
+      "answer": "2組の角がそれぞれ等しい",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・相似",
+        "sourceFile": "nyushi_sugaku_shoumei.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_shoumei-042",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "三角形の相似条件",
+      "prompt": "DE:GH=EF:HI,∠E=∠Hの根拠は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "2組の辺の比が等しく、間の∠Eと∠Hも等しいので相似です。",
+      "choices": [
+        {
+          "value": "3組の対応する辺の比がそれぞれ等しい",
+          "display": "3組の対応する辺の比がそれぞれ等しい"
+        },
+        {
+          "value": "2組の角の大きさが組ごとにそれぞれ等しい",
+          "display": "2組の角の大きさが組ごとにそれぞれ等しい"
+        },
+        {
+          "value": "2組の辺の比とその間の角がそれぞれ等しい",
+          "display": "2組の辺の比とその間の角がそれぞれ等しい"
+        }
+      ],
+      "answer": "2組の辺の比とその間の角がそれぞれ等しい",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・相似",
+        "sourceFile": "nyushi_sugaku_shoumei.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_shoumei-043",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "三角形の相似条件",
+      "prompt": "全辺の比が等しいときの相似根拠は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "対応する辺の比が3組とも等しいので、三角形は相似です。",
+      "choices": [
+        {
+          "value": "3組の辺の比がすべて等しい",
+          "display": "3組の辺の比がすべて等しい"
+        },
+        {
+          "value": "2組の辺の比とその間の角がすべて等しい",
+          "display": "2組の辺の比とその間の角がすべて等しい"
+        },
+        {
+          "value": "2組の角がすべて等しい",
+          "display": "2組の角がすべて等しい"
+        }
+      ],
+      "answer": "3組の辺の比がすべて等しい",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・相似",
+        "sourceFile": "nyushi_sugaku_shoumei.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_shoumei-044",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "三角形の相似条件",
+      "prompt": "∠K=∠L,∠M=∠Nの相似根拠は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "対応する2組の角が等しいことから、三角形は相似です。",
+      "choices": [
+        {
+          "value": "3組の辺の比がそれぞれ等しい",
+          "display": "3組の辺の比がそれぞれ等しい"
+        },
+        {
+          "value": "2組の角がそれぞれ等しい",
+          "display": "2組の角がそれぞれ等しい"
+        },
+        {
+          "value": "2組の辺の比とその間の角がそれぞれ等しい",
+          "display": "2組の辺の比とその間の角がそれぞれ等しい"
+        }
+      ],
+      "answer": "2組の角がそれぞれ等しい",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・相似",
+        "sourceFile": "nyushi_sugaku_shoumei.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_shoumei-045",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "三角形の相似条件",
+      "prompt": "2辺の比と挟角から相似とする根拠は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "辺の比が2組で等しく、その間の角も等しいため相似です。",
+      "choices": [
+        {
+          "value": "3組の対応する辺の比がそれぞれ等しい",
+          "display": "3組の対応する辺の比がそれぞれ等しい"
+        },
+        {
+          "value": "2組の角の大きさが組ごとにそれぞれ等しい",
+          "display": "2組の角の大きさが組ごとにそれぞれ等しい"
+        },
+        {
+          "value": "2組の辺の比とその間の角がそれぞれ等しい",
+          "display": "2組の辺の比とその間の角がそれぞれ等しい"
+        }
+      ],
+      "answer": "2組の辺の比とその間の角がそれぞれ等しい",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・相似",
+        "sourceFile": "nyushi_sugaku_shoumei.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_shoumei-046",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "三角形の相似条件",
+      "prompt": "3辺の対応比が等しい相似の根拠は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "対応する3辺の比がそろっているので、三角形は相似です。",
+      "choices": [
+        {
+          "value": "3組の辺の比がすべて等しい",
+          "display": "3組の辺の比がすべて等しい"
+        },
+        {
+          "value": "2組の辺の比とその間の角がすべて等しい",
+          "display": "2組の辺の比とその間の角がすべて等しい"
+        },
+        {
+          "value": "2組の角がすべて等しい",
+          "display": "2組の角がすべて等しい"
+        }
+      ],
+      "answer": "3組の辺の比がすべて等しい",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・相似",
+        "sourceFile": "nyushi_sugaku_shoumei.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_shoumei-047",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "三角形の相似条件",
+      "prompt": "∠A=∠Pと∠B=∠Qだけで相似の根拠は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "∠A=∠Pと∠B=∠Qだけの2組の角がそれぞれ等しいので、三角形は相似です。",
+      "choices": [
+        {
+          "value": "3組の辺の比がそれぞれ等しい",
+          "display": "3組の辺の比がそれぞれ等しい"
+        },
+        {
+          "value": "2組の角がそれぞれ等しい",
+          "display": "2組の角がそれぞれ等しい"
+        },
+        {
+          "value": "2組の辺の比とその間の角がそれぞれ等しい",
+          "display": "2組の辺の比とその間の角がそれぞれ等しい"
+        }
+      ],
+      "answer": "2組の角がそれぞれ等しい",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・相似",
+        "sourceFile": "nyushi_sugaku_shoumei.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_shoumei-048",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "三角形の相似条件",
+      "prompt": "∠B=∠F,辺比AB:DF=BC:FEの根拠は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "AB:DF＝BC:FEで、その間の角も等しいので相似です。",
+      "choices": [
+        {
+          "value": "3組の対応する辺の比がそれぞれ等しい",
+          "display": "3組の対応する辺の比がそれぞれ等しい"
+        },
+        {
+          "value": "2組の角の大きさが組ごとにそれぞれ等しい",
+          "display": "2組の角の大きさが組ごとにそれぞれ等しい"
+        },
+        {
+          "value": "2組の辺の比とその間の角がそれぞれ等しい",
+          "display": "2組の辺の比とその間の角がそれぞれ等しい"
+        }
+      ],
+      "answer": "2組の辺の比とその間の角がそれぞれ等しい",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・相似",
+        "sourceFile": "nyushi_sugaku_shoumei.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_shoumei-049",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "三角形の相似条件",
+      "prompt": "PQ/XY=QR/YZ=PR/XZのときの根拠は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "PQ/XY=QR/YZ=PR/XZより、対応する3組の辺の比がすべて等しいので相似です。",
+      "choices": [
+        {
+          "value": "3組の辺の比がすべて等しい",
+          "display": "3組の辺の比がすべて等しい"
+        },
+        {
+          "value": "2組の辺の比とその間の角がすべて等しい",
+          "display": "2組の辺の比とその間の角がすべて等しい"
+        },
+        {
+          "value": "2組の角がすべて等しい",
+          "display": "2組の角がすべて等しい"
+        }
+      ],
+      "answer": "3組の辺の比がすべて等しい",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・相似",
+        "sourceFile": "nyushi_sugaku_shoumei.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_shoumei-050",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "三角形の相似条件",
+      "prompt": "∠D=∠G,∠E=∠Hで相似とみる根拠は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "∠D=∠G,∠E=∠Hの2組の角がそれぞれ等しいので、三角形は相似です。",
+      "choices": [
+        {
+          "value": "3組の辺の比がそれぞれ等しい",
+          "display": "3組の辺の比がそれぞれ等しい"
+        },
+        {
+          "value": "2組の角がそれぞれ等しい",
+          "display": "2組の角がそれぞれ等しい"
+        },
+        {
+          "value": "2組の辺の比とその間の角がそれぞれ等しい",
+          "display": "2組の辺の比とその間の角がそれぞれ等しい"
+        }
+      ],
+      "answer": "2組の角がそれぞれ等しい",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・相似",
+        "sourceFile": "nyushi_sugaku_shoumei.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_shoumei-051",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "平行線の性質",
+      "prompt": "l//mで∠1と∠2が錯角なら∠1=∠2の根拠は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "∠1と∠2は錯角なので、平行線の性質で等しいです。",
+      "choices": [
+        {
+          "value": "同側内角の和は180°",
+          "display": "同側内角の和は180°"
+        },
+        {
+          "value": "円周角の定理",
+          "display": "円周角の定理"
+        },
+        {
+          "value": "錯角が等しい",
+          "display": "錯角が等しい"
+        }
+      ],
+      "answer": "錯角が等しい",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・平行線",
+        "sourceFile": "nyushi_sugaku_shoumei.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_shoumei-052",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "平行線の性質",
+      "prompt": "l//mで∠3と∠4が同位角なら∠3=∠4の根拠は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "∠3と∠4は同位角なので、平行線の性質で等しいです。",
+      "choices": [
+        {
+          "value": "同位角が等しい",
+          "display": "同位角が等しい"
+        },
+        {
+          "value": "円周角の定理",
+          "display": "円周角の定理"
+        },
+        {
+          "value": "錯角が等しい",
+          "display": "錯角が等しい"
+        }
+      ],
+      "answer": "同位角が等しい",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・平行線",
+        "sourceFile": "nyushi_sugaku_shoumei.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_shoumei-053",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "平行線の性質",
+      "prompt": "錯角∠x=∠yならl//mとする根拠は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "錯角が等しいので、2直線は平行といえます。",
+      "choices": [
+        {
+          "value": "同位角が等しい",
+          "display": "同位角が等しい"
+        },
+        {
+          "value": "錯角が等しい",
+          "display": "錯角が等しい"
+        },
+        {
+          "value": "対頂角は等しい",
+          "display": "対頂角は等しい"
+        }
+      ],
+      "answer": "錯角が等しい",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・平行線",
+        "sourceFile": "nyushi_sugaku_shoumei.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_shoumei-054",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "平行線の性質",
+      "prompt": "同位角∠s=∠tなら2直線が平行の根拠は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "同位角が等しいので、2直線は平行といえます。",
+      "choices": [
+        {
+          "value": "対頂角は等しい",
+          "display": "対頂角は等しい"
+        },
+        {
+          "value": "同側内角の和は180°",
+          "display": "同側内角の和は180°"
+        },
+        {
+          "value": "同位角が等しい",
+          "display": "同位角が等しい"
+        }
+      ],
+      "answer": "同位角が等しい",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・平行線",
+        "sourceFile": "nyushi_sugaku_shoumei.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_shoumei-055",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "平行線の性質",
+      "prompt": "∠Aと∠Bが錯角で等しければl//mの根拠は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "∠Aと∠Bは錯角で等しいので、2直線は平行です。",
+      "choices": [
+        {
+          "value": "錯角が等しい",
+          "display": "錯角が等しい"
+        },
+        {
+          "value": "同側内角の和は180°",
+          "display": "同側内角の和は180°"
+        },
+        {
+          "value": "円周角の定理",
+          "display": "円周角の定理"
+        }
+      ],
+      "answer": "錯角が等しい",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・平行線",
+        "sourceFile": "nyushi_sugaku_shoumei.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_shoumei-056",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "平行線の性質",
+      "prompt": "∠Cと∠Dが同位角で等しければ平行の根拠は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "∠Cと∠Dは同位角で等しいので、2直線は平行です。",
+      "choices": [
+        {
+          "value": "円周角の定理",
+          "display": "円周角の定理"
+        },
+        {
+          "value": "同位角が等しい",
+          "display": "同位角が等しい"
+        },
+        {
+          "value": "錯角が等しい",
+          "display": "錯角が等しい"
+        }
+      ],
+      "answer": "同位角が等しい",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・平行線",
+        "sourceFile": "nyushi_sugaku_shoumei.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_shoumei-057",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "平行線の性質",
+      "prompt": "l//mにnが交わる。nの反対側、lとmの間の2角が等しい根拠は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "平行な2直線を横切る直線の反対側にある内側の角は等しくなります。",
+      "choices": [
+        {
+          "value": "同位角が等しい",
+          "display": "同位角が等しい"
+        },
+        {
+          "value": "対頂角は等しい",
+          "display": "対頂角は等しい"
+        },
+        {
+          "value": "錯角が等しい",
+          "display": "錯角が等しい"
+        }
+      ],
+      "answer": "錯角が等しい",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・平行線",
+        "sourceFile": "nyushi_sugaku_shoumei.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_shoumei-058",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "平行線の性質",
+      "prompt": "l//mにnが交わる。nの同じ側でl・mと同じ位置の2角が等しい根拠は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "平行な2直線を横切る直線と同じ位置にある角は等しくなります。",
+      "choices": [
+        {
+          "value": "同位角が等しい",
+          "display": "同位角が等しい"
+        },
+        {
+          "value": "対頂角は等しい",
+          "display": "対頂角は等しい"
+        },
+        {
+          "value": "同側内角の和は180°",
+          "display": "同側内角の和は180°"
+        }
+      ],
+      "answer": "同位角が等しい",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・平行線",
+        "sourceFile": "nyushi_sugaku_shoumei.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_shoumei-059",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "平行線の性質",
+      "prompt": "l//mで同側内角が76°と104°より和180°の根拠は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "76°と104°の和が180°なので、同側内角の条件に合います。",
+      "choices": [
+        {
+          "value": "対頂角は等しい",
+          "display": "対頂角は等しい"
+        },
+        {
+          "value": "同側内角の和は180°",
+          "display": "同側内角の和は180°"
+        },
+        {
+          "value": "円周角の定理",
+          "display": "円周角の定理"
+        }
+      ],
+      "answer": "同側内角の和は180°",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・平行線",
+        "sourceFile": "nyushi_sugaku_shoumei.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_shoumei-060",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "平行線の性質",
+      "prompt": "同側内角の和が180°なら平行の根拠は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "同側内角の和が180°なら、2直線は平行といえます。",
+      "choices": [
+        {
+          "value": "円周角の定理",
+          "display": "円周角の定理"
+        },
+        {
+          "value": "錯角が等しい",
+          "display": "錯角が等しい"
+        },
+        {
+          "value": "同側内角の和は180°",
+          "display": "同側内角の和は180°"
+        }
+      ],
+      "answer": "同側内角の和は180°",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・平行線",
+        "sourceFile": "nyushi_sugaku_shoumei.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_shoumei-061",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "平行線の性質",
+      "prompt": "平行な2直線で同側内角の一方が70°なら他方を求める根拠は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "同側内角は補い合うので、180°−70°＝110°です。",
+      "choices": [
+        {
+          "value": "同側内角の和は180°",
+          "display": "同側内角の和は180°"
+        },
+        {
+          "value": "錯角が等しい",
+          "display": "錯角が等しい"
+        },
+        {
+          "value": "円周角の定理",
+          "display": "円周角の定理"
+        }
+      ],
+      "answer": "同側内角の和は180°",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・平行線",
+        "sourceFile": "nyushi_sugaku_shoumei.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_shoumei-062",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "平行線の性質",
+      "prompt": "平行な2直線で同側内角の一方が125°なら他方を求める根拠は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "同側内角は補い合うので、180°−125°＝55°です。",
+      "choices": [
+        {
+          "value": "錯角が等しい",
+          "display": "錯角が等しい"
+        },
+        {
+          "value": "同側内角の和は180°",
+          "display": "同側内角の和は180°"
+        },
+        {
+          "value": "同位角が等しい",
+          "display": "同位角が等しい"
+        }
+      ],
+      "answer": "同側内角の和は180°",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・平行線",
+        "sourceFile": "nyushi_sugaku_shoumei.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_shoumei-063",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "平行線の性質",
+      "prompt": "同側内角の和が180°なら2直線が平行といえる根拠は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "同側内角の和が180°なので、2直線は平行といえます。",
+      "choices": [
+        {
+          "value": "同位角が等しい",
+          "display": "同位角が等しい"
+        },
+        {
+          "value": "円周角の定理",
+          "display": "円周角の定理"
+        },
+        {
+          "value": "同側内角の和は180°",
+          "display": "同側内角の和は180°"
+        }
+      ],
+      "answer": "同側内角の和は180°",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・平行線",
+        "sourceFile": "nyushi_sugaku_shoumei.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_shoumei-064",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "平行線の性質",
+      "prompt": "同位角が等しいとき2直線が平行といえる根拠は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "同位角が等しいので、2直線は平行といえます。",
+      "choices": [
+        {
+          "value": "同位角が等しい",
+          "display": "同位角が等しい"
+        },
+        {
+          "value": "円周角の定理",
+          "display": "円周角の定理"
+        },
+        {
+          "value": "錯角が等しい",
+          "display": "錯角が等しい"
+        }
+      ],
+      "answer": "同位角が等しい",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・平行線",
+        "sourceFile": "nyushi_sugaku_shoumei.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_shoumei-065",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "平行線の性質",
+      "prompt": "平行な2直線で同位角の一方が38°なら他方の根拠は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "平行線の同位角は等しく、もう一方も38°です。",
+      "choices": [
+        {
+          "value": "錯角が等しい",
+          "display": "錯角が等しい"
+        },
+        {
+          "value": "同位角が等しい",
+          "display": "同位角が等しい"
+        },
+        {
+          "value": "対頂角は等しい",
+          "display": "対頂角は等しい"
+        }
+      ],
+      "answer": "同位角が等しい",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・平行線",
+        "sourceFile": "nyushi_sugaku_shoumei.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_shoumei-066",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "平行線の性質",
+      "prompt": "平行な2直線で同側内角の一方が115°なら他方の根拠は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "同側内角は補い合うので、180°−115°＝65°です。",
+      "choices": [
+        {
+          "value": "錯角が等しい",
+          "display": "錯角が等しい"
+        },
+        {
+          "value": "同側内角の和は180°",
+          "display": "同側内角の和は180°"
+        },
+        {
+          "value": "同位角が等しい",
+          "display": "同位角が等しい"
+        }
+      ],
+      "answer": "同側内角の和は180°",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・平行線",
+        "sourceFile": "nyushi_sugaku_shoumei.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_shoumei-067",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "平行線の性質",
+      "prompt": "平行で同側内角の一方が68°なら他方112°の根拠は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "同側内角は補い合うので、180°−68°＝112°です。",
+      "choices": [
+        {
+          "value": "同側内角の和は180°",
+          "display": "同側内角の和は180°"
+        },
+        {
+          "value": "対頂角は等しい",
+          "display": "対頂角は等しい"
+        },
+        {
+          "value": "円周角の定理",
+          "display": "円周角の定理"
+        }
+      ],
+      "answer": "同側内角の和は180°",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・平行線",
+        "sourceFile": "nyushi_sugaku_shoumei.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_shoumei-068",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "平行線の性質",
+      "prompt": "同側内角の一方が85°で他方が95°なら平行の根拠は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "85°と95°の和は180°なので、同側内角の条件に合います。",
+      "choices": [
+        {
+          "value": "円周角の定理",
+          "display": "円周角の定理"
+        },
+        {
+          "value": "同側内角の和は180°",
+          "display": "同側内角の和は180°"
+        },
+        {
+          "value": "錯角が等しい",
+          "display": "錯角が等しい"
+        }
+      ],
+      "answer": "同側内角の和は180°",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・平行線",
+        "sourceFile": "nyushi_sugaku_shoumei.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_shoumei-069",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "平行線の性質",
+      "prompt": "∠2と∠3が対頂角なら∠2=∠3の根拠は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "∠2と∠3は対頂角なので、大きさは等しくなります。",
+      "choices": [
+        {
+          "value": "錯角が等しい",
+          "display": "錯角が等しい"
+        },
+        {
+          "value": "同位角が等しい",
+          "display": "同位角が等しい"
+        },
+        {
+          "value": "対頂角は等しい",
+          "display": "対頂角は等しい"
+        }
+      ],
+      "answer": "対頂角は等しい",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・平行線",
+        "sourceFile": "nyushi_sugaku_shoumei.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_shoumei-070",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "平行線の性質",
+      "prompt": "平行で同側内角の一方が44°なら他方136°の根拠は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "同側内角は補い合うので、180°−44°＝136°です。",
+      "choices": [
+        {
+          "value": "同位角が等しい",
+          "display": "同位角が等しい"
+        },
+        {
+          "value": "同側内角の和は180°",
+          "display": "同側内角の和は180°"
+        },
+        {
+          "value": "錯角が等しい",
+          "display": "錯角が等しい"
+        }
+      ],
+      "answer": "同側内角の和は180°",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・平行線",
+        "sourceFile": "nyushi_sugaku_shoumei.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_shoumei-071",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "平行線の性質",
+      "prompt": "平行で同側内角の一方が90°なら他方90°の根拠は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "同側内角は補い合うので、180°−90°＝90°です。",
+      "choices": [
+        {
+          "value": "同側内角の和は180°",
+          "display": "同側内角の和は180°"
+        },
+        {
+          "value": "同位角が等しい",
+          "display": "同位角が等しい"
+        },
+        {
+          "value": "円周角の定理",
+          "display": "円周角の定理"
+        }
+      ],
+      "answer": "同側内角の和は180°",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・平行線",
+        "sourceFile": "nyushi_sugaku_shoumei.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_shoumei-072",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "平行線の性質",
+      "prompt": "錯角が等しいとき2直線が平行といえる根拠は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "錯角が等しいので、2直線は平行といえます。",
+      "choices": [
+        {
+          "value": "円周角の定理",
+          "display": "円周角の定理"
+        },
+        {
+          "value": "錯角が等しい",
+          "display": "錯角が等しい"
+        },
+        {
+          "value": "対頂角は等しい",
+          "display": "対頂角は等しい"
+        }
+      ],
+      "answer": "錯角が等しい",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・平行線",
+        "sourceFile": "nyushi_sugaku_shoumei.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_shoumei-073",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "平行線の性質",
+      "prompt": "交点で対頂角の一方が127°なら他方も127°の根拠は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "交点の対頂角は等しいので、もう一方も127°です。",
+      "choices": [
+        {
+          "value": "同側内角の和は180°",
+          "display": "同側内角の和は180°"
+        },
+        {
+          "value": "対頂角は等しい",
+          "display": "対頂角は等しい"
+        },
+        {
+          "value": "同位角が等しい",
+          "display": "同位角が等しい"
+        }
+      ],
+      "answer": "対頂角は等しい",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・平行線",
+        "sourceFile": "nyushi_sugaku_shoumei.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_shoumei-074",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "平行線の性質",
+      "prompt": "平行で同側内角の一方が127°なら他方53°の根拠は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "同側内角の和は180°なので、180°−127°＝53°です。",
+      "choices": [
+        {
+          "value": "同位角が等しい",
+          "display": "同位角が等しい"
+        },
+        {
+          "value": "同側内角の和は180°",
+          "display": "同側内角の和は180°"
+        },
+        {
+          "value": "対頂角は等しい",
+          "display": "対頂角は等しい"
+        }
+      ],
+      "answer": "同側内角の和は180°",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・平行線",
+        "sourceFile": "nyushi_sugaku_shoumei.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_shoumei-075",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "平行線の性質",
+      "prompt": "∠1=58°の対頂角∠2=58°の根拠は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "∠1と∠2は対頂角なので、角の大きさは等しいです。",
+      "choices": [
+        {
+          "value": "同側内角の和は180°",
+          "display": "同側内角の和は180°"
+        },
+        {
+          "value": "円周角の定理",
+          "display": "円周角の定理"
+        },
+        {
+          "value": "対頂角は等しい",
+          "display": "対頂角は等しい"
+        }
+      ],
+      "answer": "対頂角は等しい",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・平行線",
+        "sourceFile": "nyushi_sugaku_shoumei.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_shoumei-076",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "円周角の定理",
+      "prompt": "同じ弧の中心角80°に対する円周角40°の根拠は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "同じ弧に対する円周角は中心角の半分で、80°÷2＝40°です。",
+      "choices": [
+        {
+          "value": "円周角の定理",
+          "display": "円周角の定理"
+        },
+        {
+          "value": "錯角が等しい",
+          "display": "錯角が等しい"
+        },
+        {
+          "value": "同位角が等しい",
+          "display": "同位角が等しい"
+        }
+      ],
+      "answer": "円周角の定理",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・円",
+        "sourceFile": "nyushi_sugaku_shoumei.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_shoumei-077",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "円周角の定理",
+      "prompt": "弧XYに対する円周角∠P=∠Qの根拠は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "同じ弧XYに対する円周角なので、∠Pと∠Qは等しくなります。",
+      "choices": [
+        {
+          "value": "同位角が等しい",
+          "display": "同位角が等しい"
+        },
+        {
+          "value": "同じ弧に対する円周角",
+          "display": "同じ弧に対する円周角"
+        },
+        {
+          "value": "二等辺三角形の底角は等しい",
+          "display": "二等辺三角形の底角は等しい"
+        }
+      ],
+      "answer": "同じ弧に対する円周角",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・円",
+        "sourceFile": "nyushi_sugaku_shoumei.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_shoumei-078",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "円周角の定理",
+      "prompt": "直径を弦とする円周角が90°の根拠は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "直径に対する円周角は90°なので、この角は直角です。",
+      "choices": [
+        {
+          "value": "二等辺三角形の底角は等しい",
+          "display": "二等辺三角形の底角は等しい"
+        },
+        {
+          "value": "外角の定理",
+          "display": "外角の定理"
+        },
+        {
+          "value": "直径に対する円周角は直角",
+          "display": "直径に対する円周角は直角"
+        }
+      ],
+      "answer": "直径に対する円周角は直角",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・円",
+        "sourceFile": "nyushi_sugaku_shoumei.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_shoumei-079",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "円周角の定理",
+      "prompt": "中心角56°の弧の円周角が28°になる根拠は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "円周角は同じ弧の中心角の半分なので、56°÷2＝28°です。",
+      "choices": [
+        {
+          "value": "円周角は中心角の半分",
+          "display": "円周角は中心角の半分"
+        },
+        {
+          "value": "円周角どうしは等しい",
+          "display": "円周角どうしは等しい"
+        },
+        {
+          "value": "直径に対する円周角は直角",
+          "display": "直径に対する円周角は直角"
+        }
+      ],
+      "answer": "円周角は中心角の半分",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・円",
+        "sourceFile": "nyushi_sugaku_shoumei.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_shoumei-080",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "円周角の定理",
+      "prompt": "中心角72°の弧の円周角が36°になる根拠は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "円周角は同じ弧の中心角の半分なので、72°÷2＝36°です。",
+      "choices": [
+        {
+          "value": "円周角どうしは等しい",
+          "display": "円周角どうしは等しい"
+        },
+        {
+          "value": "円周角は中心角の半分",
+          "display": "円周角は中心角の半分"
+        },
+        {
+          "value": "直径に対する円周角は直角",
+          "display": "直径に対する円周角は直角"
+        }
+      ],
+      "answer": "円周角は中心角の半分",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・円",
+        "sourceFile": "nyushi_sugaku_shoumei.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_shoumei-081",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "円周角の定理",
+      "prompt": "中心角96°の弧の円周角が48°になる根拠は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "円周角は同じ弧の中心角の半分なので、96°÷2＝48°です。",
+      "choices": [
+        {
+          "value": "円周角どうしは等しい",
+          "display": "円周角どうしは等しい"
+        },
+        {
+          "value": "直径に対する円周角は直角",
+          "display": "直径に対する円周角は直角"
+        },
+        {
+          "value": "円周角は中心角の半分",
+          "display": "円周角は中心角の半分"
+        }
+      ],
+      "answer": "円周角は中心角の半分",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・円",
+        "sourceFile": "nyushi_sugaku_shoumei.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_shoumei-082",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "円周角の定理",
+      "prompt": "中心角108°の弧の円周角が54°になる根拠は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "円周角は同じ弧の中心角の半分なので、108°÷2＝54°です。",
+      "choices": [
+        {
+          "value": "円周角は中心角の半分",
+          "display": "円周角は中心角の半分"
+        },
+        {
+          "value": "円周角どうしは等しい",
+          "display": "円周角どうしは等しい"
+        },
+        {
+          "value": "直径に対する円周角は直角",
+          "display": "直径に対する円周角は直角"
+        }
+      ],
+      "answer": "円周角は中心角の半分",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・円",
+        "sourceFile": "nyushi_sugaku_shoumei.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_shoumei-083",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "円周角の定理",
+      "prompt": "中心角120°の弧の円周角が60°になる根拠は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "円周角は同じ弧の中心角の半分なので、120°÷2＝60°です。",
+      "choices": [
+        {
+          "value": "円周角どうしは等しい",
+          "display": "円周角どうしは等しい"
+        },
+        {
+          "value": "円周角は中心角の半分",
+          "display": "円周角は中心角の半分"
+        },
+        {
+          "value": "直径に対する円周角は直角",
+          "display": "直径に対する円周角は直角"
+        }
+      ],
+      "answer": "円周角は中心角の半分",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・円",
+        "sourceFile": "nyushi_sugaku_shoumei.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_shoumei-084",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "円周角の定理",
+      "prompt": "中心角132°の弧の円周角が66°になる根拠は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "円周角は同じ弧の中心角の半分なので、132°÷2＝66°です。",
+      "choices": [
+        {
+          "value": "円周角どうしは等しい",
+          "display": "円周角どうしは等しい"
+        },
+        {
+          "value": "直径に対する円周角は直角",
+          "display": "直径に対する円周角は直角"
+        },
+        {
+          "value": "円周角は中心角の半分",
+          "display": "円周角は中心角の半分"
+        }
+      ],
+      "answer": "円周角は中心角の半分",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・円",
+        "sourceFile": "nyushi_sugaku_shoumei.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_shoumei-085",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "円周角の定理",
+      "prompt": "中心角64°の弧の円周角が32°になる根拠は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "円周角は同じ弧の中心角の半分なので、64°÷2＝32°です。",
+      "choices": [
+        {
+          "value": "円周角は中心角の半分",
+          "display": "円周角は中心角の半分"
+        },
+        {
+          "value": "円周角どうしは等しい",
+          "display": "円周角どうしは等しい"
+        },
+        {
+          "value": "直径に対する円周角は直角",
+          "display": "直径に対する円周角は直角"
+        }
+      ],
+      "answer": "円周角は中心角の半分",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・円",
+        "sourceFile": "nyushi_sugaku_shoumei.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_shoumei-086",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "円周角の定理",
+      "prompt": "中心角88°の弧の円周角が44°になる根拠は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "円周角は同じ弧の中心角の半分なので、88°÷2＝44°です。",
+      "choices": [
+        {
+          "value": "円周角どうしは等しい",
+          "display": "円周角どうしは等しい"
+        },
+        {
+          "value": "円周角は中心角の半分",
+          "display": "円周角は中心角の半分"
+        },
+        {
+          "value": "直径に対する円周角は直角",
+          "display": "直径に対する円周角は直角"
+        }
+      ],
+      "answer": "円周角は中心角の半分",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・円",
+        "sourceFile": "nyushi_sugaku_shoumei.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_shoumei-087",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "円周角の定理",
+      "prompt": "中心角100°の弧の円周角が50°になる根拠は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "円周角は同じ弧の中心角の半分なので、100°÷2＝50°です。",
+      "choices": [
+        {
+          "value": "円周角どうしは等しい",
+          "display": "円周角どうしは等しい"
+        },
+        {
+          "value": "直径に対する円周角は直角",
+          "display": "直径に対する円周角は直角"
+        },
+        {
+          "value": "円周角は中心角の半分",
+          "display": "円周角は中心角の半分"
+        }
+      ],
+      "answer": "円周角は中心角の半分",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・円",
+        "sourceFile": "nyushi_sugaku_shoumei.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_shoumei-088",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "円周角の定理",
+      "prompt": "中心角116°の弧の円周角が58°になる根拠は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "円周角は同じ弧の中心角の半分なので、116°÷2＝58°です。",
+      "choices": [
+        {
+          "value": "円周角は中心角の半分",
+          "display": "円周角は中心角の半分"
+        },
+        {
+          "value": "円周角どうしは等しい",
+          "display": "円周角どうしは等しい"
+        },
+        {
+          "value": "直径に対する円周角は直角",
+          "display": "直径に対する円周角は直角"
+        }
+      ],
+      "answer": "円周角は中心角の半分",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・円",
+        "sourceFile": "nyushi_sugaku_shoumei.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_shoumei-089",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "円周角の定理",
+      "prompt": "中心角52°の弧の円周角が26°になる根拠は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "円周角は同じ弧の中心角の半分なので、52°÷2＝26°です。",
+      "choices": [
+        {
+          "value": "円周角どうしは等しい",
+          "display": "円周角どうしは等しい"
+        },
+        {
+          "value": "円周角は中心角の半分",
+          "display": "円周角は中心角の半分"
+        },
+        {
+          "value": "直径に対する円周角は直角",
+          "display": "直径に対する円周角は直角"
+        }
+      ],
+      "answer": "円周角は中心角の半分",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・円",
+        "sourceFile": "nyushi_sugaku_shoumei.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_shoumei-090",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "円周角の定理",
+      "prompt": "中心角76°の弧の円周角が38°になる根拠は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "円周角は同じ弧の中心角の半分なので、76°÷2＝38°です。",
+      "choices": [
+        {
+          "value": "円周角どうしは等しい",
+          "display": "円周角どうしは等しい"
+        },
+        {
+          "value": "直径に対する円周角は直角",
+          "display": "直径に対する円周角は直角"
+        },
+        {
+          "value": "円周角は中心角の半分",
+          "display": "円周角は中心角の半分"
+        }
+      ],
+      "answer": "円周角は中心角の半分",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・円",
+        "sourceFile": "nyushi_sugaku_shoumei.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_shoumei-091",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "円周角の定理",
+      "prompt": "中心角104°の弧の円周角が52°になる根拠は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "円周角は同じ弧の中心角の半分なので、104°÷2＝52°です。",
+      "choices": [
+        {
+          "value": "円周角は中心角の半分",
+          "display": "円周角は中心角の半分"
+        },
+        {
+          "value": "円周角どうしは等しい",
+          "display": "円周角どうしは等しい"
+        },
+        {
+          "value": "直径に対する円周角は直角",
+          "display": "直径に対する円周角は直角"
+        }
+      ],
+      "answer": "円周角は中心角の半分",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・円",
+        "sourceFile": "nyushi_sugaku_shoumei.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_shoumei-092",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "円周角の定理",
+      "prompt": "中心角128°の弧の円周角が64°になる根拠は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "円周角は同じ弧の中心角の半分なので、128°÷2＝64°です。",
+      "choices": [
+        {
+          "value": "円周角どうしは等しい",
+          "display": "円周角どうしは等しい"
+        },
+        {
+          "value": "円周角は中心角の半分",
+          "display": "円周角は中心角の半分"
+        },
+        {
+          "value": "直径に対する円周角は直角",
+          "display": "直径に対する円周角は直角"
+        }
+      ],
+      "answer": "円周角は中心角の半分",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・円",
+        "sourceFile": "nyushi_sugaku_shoumei.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_shoumei-093",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "円周角の定理",
+      "prompt": "中心角60°の弧の円周角が30°になる根拠は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "円周角は同じ弧の中心角の半分なので、60°÷2＝30°です。",
+      "choices": [
+        {
+          "value": "円周角どうしは等しい",
+          "display": "円周角どうしは等しい"
+        },
+        {
+          "value": "直径に対する円周角は直角",
+          "display": "直径に対する円周角は直角"
+        },
+        {
+          "value": "円周角は中心角の半分",
+          "display": "円周角は中心角の半分"
+        }
+      ],
+      "answer": "円周角は中心角の半分",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・円",
+        "sourceFile": "nyushi_sugaku_shoumei.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_shoumei-094",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "円周角の定理",
+      "prompt": "中心角92°の弧の円周角が46°になる根拠は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "円周角は同じ弧の中心角の半分なので、92°÷2＝46°です。",
+      "choices": [
+        {
+          "value": "円周角は中心角の半分",
+          "display": "円周角は中心角の半分"
+        },
+        {
+          "value": "円周角どうしは等しい",
+          "display": "円周角どうしは等しい"
+        },
+        {
+          "value": "直径に対する円周角は直角",
+          "display": "直径に対する円周角は直角"
+        }
+      ],
+      "answer": "円周角は中心角の半分",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・円",
+        "sourceFile": "nyushi_sugaku_shoumei.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_shoumei-095",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "円周角の定理",
+      "prompt": "中心角136°の弧の円周角が68°になる根拠は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "円周角は同じ弧の中心角の半分なので、136°÷2＝68°です。",
+      "choices": [
+        {
+          "value": "円周角どうしは等しい",
+          "display": "円周角どうしは等しい"
+        },
+        {
+          "value": "円周角は中心角の半分",
+          "display": "円周角は中心角の半分"
+        },
+        {
+          "value": "直径に対する円周角は直角",
+          "display": "直径に対する円周角は直角"
+        }
+      ],
+      "answer": "円周角は中心角の半分",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・円",
+        "sourceFile": "nyushi_sugaku_shoumei.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_shoumei-096",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "円周角の定理",
+      "prompt": "中心角44°の弧の円周角が22°になる根拠は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "円周角は同じ弧の中心角の半分なので、44°÷2＝22°です。",
+      "choices": [
+        {
+          "value": "円周角どうしは等しい",
+          "display": "円周角どうしは等しい"
+        },
+        {
+          "value": "直径に対する円周角は直角",
+          "display": "直径に対する円周角は直角"
+        },
+        {
+          "value": "円周角は中心角の半分",
+          "display": "円周角は中心角の半分"
+        }
+      ],
+      "answer": "円周角は中心角の半分",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・円",
+        "sourceFile": "nyushi_sugaku_shoumei.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_shoumei-097",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "円周角の定理",
+      "prompt": "中心角68°の弧の円周角が34°になる根拠は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "円周角は同じ弧の中心角の半分なので、68°÷2＝34°です。",
+      "choices": [
+        {
+          "value": "円周角は中心角の半分",
+          "display": "円周角は中心角の半分"
+        },
+        {
+          "value": "円周角どうしは等しい",
+          "display": "円周角どうしは等しい"
+        },
+        {
+          "value": "直径に対する円周角は直角",
+          "display": "直径に対する円周角は直角"
+        }
+      ],
+      "answer": "円周角は中心角の半分",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・円",
+        "sourceFile": "nyushi_sugaku_shoumei.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_shoumei-098",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "円周角の定理",
+      "prompt": "中心角84°の弧の円周角が42°になる根拠は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "円周角は同じ弧の中心角の半分なので、84°÷2＝42°です。",
+      "choices": [
+        {
+          "value": "円周角どうしは等しい",
+          "display": "円周角どうしは等しい"
+        },
+        {
+          "value": "円周角は中心角の半分",
+          "display": "円周角は中心角の半分"
+        },
+        {
+          "value": "直径に対する円周角は直角",
+          "display": "直径に対する円周角は直角"
+        }
+      ],
+      "answer": "円周角は中心角の半分",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・円",
+        "sourceFile": "nyushi_sugaku_shoumei.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_shoumei-099",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "円周角の定理",
+      "prompt": "中心角112°の弧の円周角が56°になる根拠は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "円周角は同じ弧の中心角の半分なので、112°÷2＝56°です。",
+      "choices": [
+        {
+          "value": "円周角どうしは等しい",
+          "display": "円周角どうしは等しい"
+        },
+        {
+          "value": "直径に対する円周角は直角",
+          "display": "直径に対する円周角は直角"
+        },
+        {
+          "value": "円周角は中心角の半分",
+          "display": "円周角は中心角の半分"
+        }
+      ],
+      "answer": "円周角は中心角の半分",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・円",
+        "sourceFile": "nyushi_sugaku_shoumei.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_shoumei-100",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "円周角の定理",
+      "prompt": "中心角124°の弧の円周角が62°になる根拠は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "円周角は同じ弧の中心角の半分なので、124°÷2＝62°です。",
+      "choices": [
+        {
+          "value": "円周角は中心角の半分",
+          "display": "円周角は中心角の半分"
+        },
+        {
+          "value": "円周角どうしは等しい",
+          "display": "円周角どうしは等しい"
+        },
+        {
+          "value": "直径に対する円周角は直角",
+          "display": "直径に対する円周角は直角"
+        }
+      ],
+      "answer": "円周角は中心角の半分",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・円",
+        "sourceFile": "nyushi_sugaku_shoumei.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_shoumei-101",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "二等辺三角形の性質",
+      "prompt": "AB=ACなら∠B=∠Cの根拠は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "AB=ACより△ABCは二等辺三角形で、底角の∠Bと∠Cが等しいです。",
+      "choices": [
+        {
+          "value": "外角の定理",
+          "display": "外角の定理"
+        },
+        {
+          "value": "二等辺三角形の底角は等しい",
+          "display": "二等辺三角形の底角は等しい"
+        },
+        {
+          "value": "平行四辺形の対角は等しい",
+          "display": "平行四辺形の対角は等しい"
+        }
+      ],
+      "answer": "二等辺三角形の底角は等しい",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・二等辺",
+        "sourceFile": "nyushi_sugaku_shoumei.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_shoumei-102",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "二等辺三角形の性質",
+      "prompt": "△ABCで∠B=∠CならAB=ACとなる根拠は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "∠B=∠Cなので、その対辺ABとACは等しくなります。",
+      "choices": [
+        {
+          "value": "平行四辺形の対角は等しい",
+          "display": "平行四辺形の対角は等しい"
+        },
+        {
+          "value": "二等辺三角形の底角は等しい",
+          "display": "二等辺三角形の底角は等しい"
+        },
+        {
+          "value": "三角形で等しい角の対辺は等しい",
+          "display": "三角形で等しい角の対辺は等しい"
+        }
+      ],
+      "answer": "三角形で等しい角の対辺は等しい",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・二等辺",
+        "sourceFile": "nyushi_sugaku_shoumei.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_shoumei-103",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "二等辺三角形の性質",
+      "prompt": "座標平面上にA(0,0)、B(5,0)、C(0,5)をとる。AB=ACとなる△ABCで、∠Bと∠Cが等しい根拠は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "AB=AC=5なので△ABCは二等辺三角形です。底角の定理から∠B=∠Cです。",
+      "choices": [
+        {
+          "value": "二等辺三角形の底角は等しい",
+          "display": "二等辺三角形の底角は等しい"
+        },
+        {
+          "value": "三角形で等しい角の対辺は等しい",
+          "display": "三角形で等しい角の対辺は等しい"
+        },
+        {
+          "value": "三角形の内角の和は180°",
+          "display": "三角形の内角の和は180°"
+        }
+      ],
+      "answer": "二等辺三角形の底角は等しい",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・二等辺",
+        "sourceFile": "nyushi_sugaku_shoumei.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_shoumei-104",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "二等辺三角形の性質",
+      "prompt": "△PQRで∠Q=∠RならPQ=PRとなる根拠は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "∠Q=∠Rなので、その対辺PQとPRは等しくなります。",
+      "choices": [
+        {
+          "value": "外角の定理",
+          "display": "外角の定理"
+        },
+        {
+          "value": "三角形で等しい角の対辺は等しい",
+          "display": "三角形で等しい角の対辺は等しい"
+        },
+        {
+          "value": "平行四辺形の対角は等しい",
+          "display": "平行四辺形の対角は等しい"
+        }
+      ],
+      "answer": "三角形で等しい角の対辺は等しい",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・二等辺",
+        "sourceFile": "nyushi_sugaku_shoumei.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_shoumei-105",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "二等辺三角形の性質",
+      "prompt": "二等辺三角形ABCでAB=AC。頂角Aの二等分線ADを引いた図で、底角BとCが等しい根拠は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "AB=ACより△ABCは二等辺三角形です。二等辺三角形の底角は等しくなります。",
+      "choices": [
+        {
+          "value": "平行四辺形の対角は等しい",
+          "display": "平行四辺形の対角は等しい"
+        },
+        {
+          "value": "二等辺三角形の両腰が等しい",
+          "display": "二等辺三角形の両腰が等しい"
+        },
+        {
+          "value": "二等辺三角形の底角は等しい",
+          "display": "二等辺三角形の底角は等しい"
+        }
+      ],
+      "answer": "二等辺三角形の底角は等しい",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・二等辺",
+        "sourceFile": "nyushi_sugaku_shoumei.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_shoumei-106",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "二等辺三角形の性質",
+      "prompt": "△MNOで∠M=∠NならMO=NOとなる根拠は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "∠M=∠Nなので、その対辺MOとNOは等しくなります。",
+      "choices": [
+        {
+          "value": "三角形で等しい角の対辺は等しい",
+          "display": "三角形で等しい角の対辺は等しい"
+        },
+        {
+          "value": "二等辺三角形の底角は等しい",
+          "display": "二等辺三角形の底角は等しい"
+        },
+        {
+          "value": "外角の定理",
+          "display": "外角の定理"
+        }
+      ],
+      "answer": "三角形で等しい角の対辺は等しい",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・二等辺",
+        "sourceFile": "nyushi_sugaku_shoumei.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_shoumei-107",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "二等辺三角形の性質",
+      "prompt": "△PQRでRP=RQなら∠P=∠Qの根拠は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "RP=RQより二等辺三角形なので、∠Pと∠Qは底角として等しいです。",
+      "choices": [
+        {
+          "value": "外角の定理",
+          "display": "外角の定理"
+        },
+        {
+          "value": "二等辺三角形の底角は等しい",
+          "display": "二等辺三角形の底角は等しい"
+        },
+        {
+          "value": "平行四辺形の対角は等しい",
+          "display": "平行四辺形の対角は等しい"
+        }
+      ],
+      "answer": "二等辺三角形の底角は等しい",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・二等辺",
+        "sourceFile": "nyushi_sugaku_shoumei.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_shoumei-108",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "二等辺三角形の性質",
+      "prompt": "△XYZで∠Y=∠ZならXY=XZとなる根拠は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "∠Y=∠Zなので、その対辺XYとXZは等しくなります。",
+      "choices": [
+        {
+          "value": "平行四辺形の対角は等しい",
+          "display": "平行四辺形の対角は等しい"
+        },
+        {
+          "value": "二等辺三角形の底角は等しい",
+          "display": "二等辺三角形の底角は等しい"
+        },
+        {
+          "value": "三角形で等しい角の対辺は等しい",
+          "display": "三角形で等しい角の対辺は等しい"
+        }
+      ],
+      "answer": "三角形で等しい角の対辺は等しい",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・二等辺",
+        "sourceFile": "nyushi_sugaku_shoumei.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_shoumei-109",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "二等辺三角形の性質",
+      "prompt": "円Oの弦ABの両端から、円周上の点Cまでの長さがCA=CBである。△ABCの底角AとBが等しい根拠は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "CA=CBなので△ABCは二等辺三角形です。二等辺三角形の底角は等しくなります。",
+      "choices": [
+        {
+          "value": "二等辺三角形の底角は等しい",
+          "display": "二等辺三角形の底角は等しい"
+        },
+        {
+          "value": "三角形で等しい角の対辺は等しい",
+          "display": "三角形で等しい角の対辺は等しい"
+        },
+        {
+          "value": "三角形の外角は隣り合わない2角の和に等しい",
+          "display": "三角形の外角は隣り合わない2角の和に等しい"
+        }
+      ],
+      "answer": "二等辺三角形の底角は等しい",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・二等辺",
+        "sourceFile": "nyushi_sugaku_shoumei.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_shoumei-110",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "二等辺三角形の性質",
+      "prompt": "三角形で等しい角に向かい合う2辺が等しい根拠は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "三角形では、等しい角の向かい合う辺は等しくなります。",
+      "choices": [
+        {
+          "value": "外角の定理",
+          "display": "外角の定理"
+        },
+        {
+          "value": "三角形で等しい角の対辺は等しい",
+          "display": "三角形で等しい角の対辺は等しい"
+        },
+        {
+          "value": "平行四辺形の対角は等しい",
+          "display": "平行四辺形の対角は等しい"
+        }
+      ],
+      "answer": "三角形で等しい角の対辺は等しい",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・二等辺",
+        "sourceFile": "nyushi_sugaku_shoumei.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_shoumei-111",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "二等辺三角形の性質",
+      "prompt": "AB=ACから底角が等しい根拠は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "ABとACが等しいため、△ABCの底角∠B、∠Cも等しいです。",
+      "choices": [
+        {
+          "value": "平行四辺形の対角は等しい",
+          "display": "平行四辺形の対角は等しい"
+        },
+        {
+          "value": "二等辺三角形の両腰が等しい",
+          "display": "二等辺三角形の両腰が等しい"
+        },
+        {
+          "value": "二等辺三角形の底角は等しい",
+          "display": "二等辺三角形の底角は等しい"
+        }
+      ],
+      "answer": "二等辺三角形の底角は等しい",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・二等辺",
+        "sourceFile": "nyushi_sugaku_shoumei.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_shoumei-112",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "二等辺三角形の性質",
+      "prompt": "△PQRで∠P=∠QならPR=QRとなる根拠は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "∠P=∠Qなので、その対辺PRとQRは等しくなります。",
+      "choices": [
+        {
+          "value": "三角形で等しい角の対辺は等しい",
+          "display": "三角形で等しい角の対辺は等しい"
+        },
+        {
+          "value": "二等辺三角形の底角は等しい",
+          "display": "二等辺三角形の底角は等しい"
+        },
+        {
+          "value": "外角の定理",
+          "display": "外角の定理"
+        }
+      ],
+      "answer": "三角形で等しい角の対辺は等しい",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・二等辺",
+        "sourceFile": "nyushi_sugaku_shoumei.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_shoumei-113",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "二等辺三角形の性質",
+      "prompt": "PQ=PRで∠Q=∠Rの根拠は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "PQ=PRより二等辺三角形なので、∠Qと∠Rは底角として等しいです。",
+      "choices": [
+        {
+          "value": "外角の定理",
+          "display": "外角の定理"
+        },
+        {
+          "value": "二等辺三角形の底角は等しい",
+          "display": "二等辺三角形の底角は等しい"
+        },
+        {
+          "value": "平行四辺形の対角は等しい",
+          "display": "平行四辺形の対角は等しい"
+        }
+      ],
+      "answer": "二等辺三角形の底角は等しい",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・二等辺",
+        "sourceFile": "nyushi_sugaku_shoumei.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_shoumei-114",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "二等辺三角形の性質",
+      "prompt": "△DEFで∠E=∠FならDE=DFとなる根拠は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "∠E=∠Fなので、その対辺DEとDFは等しくなります。",
+      "choices": [
+        {
+          "value": "平行四辺形の対角は等しい",
+          "display": "平行四辺形の対角は等しい"
+        },
+        {
+          "value": "二等辺三角形の底角は等しい",
+          "display": "二等辺三角形の底角は等しい"
+        },
+        {
+          "value": "三角形で等しい角の対辺は等しい",
+          "display": "三角形で等しい角の対辺は等しい"
+        }
+      ],
+      "answer": "三角形で等しい角の対辺は等しい",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・二等辺",
+        "sourceFile": "nyushi_sugaku_shoumei.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_shoumei-115",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "二等辺三角形の性質",
+      "prompt": "円Oの半径OA・OBでできる△OABで、∠OAB=∠OBAの根拠は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "OA=OBは円Oの半径なので、△OABは二等辺三角形です。",
+      "choices": [
+        {
+          "value": "二等辺三角形の底角は等しい",
+          "display": "二等辺三角形の底角は等しい"
+        },
+        {
+          "value": "三角形で等しい角の対辺は等しい",
+          "display": "三角形で等しい角の対辺は等しい"
+        },
+        {
+          "value": "三角形の内角の和は180°",
+          "display": "三角形の内角の和は180°"
+        }
+      ],
+      "answer": "二等辺三角形の底角は等しい",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・二等辺",
+        "sourceFile": "nyushi_sugaku_shoumei.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_shoumei-116",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "二等辺三角形の性質",
+      "prompt": "△ABCで∠A=∠BならCA=CBとなる根拠は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "∠A=∠Bなので、その対辺CAとCBは等しくなります。",
+      "choices": [
+        {
+          "value": "外角の定理",
+          "display": "外角の定理"
+        },
+        {
+          "value": "三角形で等しい角の対辺は等しい",
+          "display": "三角形で等しい角の対辺は等しい"
+        },
+        {
+          "value": "平行四辺形の対角は等しい",
+          "display": "平行四辺形の対角は等しい"
+        }
+      ],
+      "answer": "三角形で等しい角の対辺は等しい",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・二等辺",
+        "sourceFile": "nyushi_sugaku_shoumei.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_shoumei-117",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "二等辺三角形の性質",
+      "prompt": "紙を折り、辺ABと辺ACが重なるようにした。AB=ACの△ABCで、底角BとCが等しい根拠は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "AB=ACの△ABCは二等辺三角形です。その底角である∠Bと∠Cは等しくなります。",
+      "choices": [
+        {
+          "value": "平行四辺形の対角は等しい",
+          "display": "平行四辺形の対角は等しい"
+        },
+        {
+          "value": "三角形で等しい角の対辺は等しい",
+          "display": "三角形で等しい角の対辺は等しい"
+        },
+        {
+          "value": "二等辺三角形の底角は等しい",
+          "display": "二等辺三角形の底角は等しい"
+        }
+      ],
+      "answer": "二等辺三角形の底角は等しい",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・二等辺",
+        "sourceFile": "nyushi_sugaku_shoumei.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_shoumei-118",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "二等辺三角形の性質",
+      "prompt": "△RSTで∠S=∠TならRS=RTとなる根拠は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "∠S=∠Tなので、その対辺RSとRTは等しくなります。",
+      "choices": [
+        {
+          "value": "三角形で等しい角の対辺は等しい",
+          "display": "三角形で等しい角の対辺は等しい"
+        },
+        {
+          "value": "二等辺三角形の底角は等しい",
+          "display": "二等辺三角形の底角は等しい"
+        },
+        {
+          "value": "外角の定理",
+          "display": "外角の定理"
+        }
+      ],
+      "answer": "三角形で等しい角の対辺は等しい",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・二等辺",
+        "sourceFile": "nyushi_sugaku_shoumei.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_shoumei-119",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "二等辺三角形の性質",
+      "prompt": "AB=ACの二等辺で∠B=∠Cの根拠は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "∠Bと∠CはAB=ACに対する底角なので、互いに等しくなります。",
+      "choices": [
+        {
+          "value": "外角の定理",
+          "display": "外角の定理"
+        },
+        {
+          "value": "二等辺三角形の底角は等しい",
+          "display": "二等辺三角形の底角は等しい"
+        },
+        {
+          "value": "平行四辺形の対角は等しい",
+          "display": "平行四辺形の対角は等しい"
+        }
+      ],
+      "answer": "二等辺三角形の底角は等しい",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・二等辺",
+        "sourceFile": "nyushi_sugaku_shoumei.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_shoumei-120",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "二等辺三角形の性質",
+      "prompt": "△KLMで∠K=∠LならKM=LMとなる根拠は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "∠K=∠Lなので、その対辺KMとLMは等しくなります。",
+      "choices": [
+        {
+          "value": "平行四辺形の対角は等しい",
+          "display": "平行四辺形の対角は等しい"
+        },
+        {
+          "value": "二等辺三角形の底角は等しい",
+          "display": "二等辺三角形の底角は等しい"
+        },
+        {
+          "value": "三角形で等しい角の対辺は等しい",
+          "display": "三角形で等しい角の対辺は等しい"
+        }
+      ],
+      "answer": "三角形で等しい角の対辺は等しい",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・二等辺",
+        "sourceFile": "nyushi_sugaku_shoumei.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_shoumei-121",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "二等辺三角形の性質",
+      "prompt": "ひし形WXYZの辺WXとXYで△WXYをつくる。∠XWYと∠WYXが等しい根拠は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "ひし形の辺WXとXYは等しいので△WXYは二等辺三角形です。底角も等しくなります。",
+      "choices": [
+        {
+          "value": "二等辺三角形の底角は等しい",
+          "display": "二等辺三角形の底角は等しい"
+        },
+        {
+          "value": "三角形で等しい角の対辺は等しい",
+          "display": "三角形で等しい角の対辺は等しい"
+        },
+        {
+          "value": "三角形の外角は隣り合わない2角の和に等しい",
+          "display": "三角形の外角は隣り合わない2角の和に等しい"
+        }
+      ],
+      "answer": "二等辺三角形の底角は等しい",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・二等辺",
+        "sourceFile": "nyushi_sugaku_shoumei.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_shoumei-122",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "二等辺三角形の性質",
+      "prompt": "△UVWで∠U=∠VならWU=WVとなる根拠は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "∠U=∠Vなので、その対辺WUとWVは等しくなります。",
+      "choices": [
+        {
+          "value": "外角の定理",
+          "display": "外角の定理"
+        },
+        {
+          "value": "三角形で等しい角の対辺は等しい",
+          "display": "三角形で等しい角の対辺は等しい"
+        },
+        {
+          "value": "平行四辺形の対角は等しい",
+          "display": "平行四辺形の対角は等しい"
+        }
+      ],
+      "answer": "三角形で等しい角の対辺は等しい",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・二等辺",
+        "sourceFile": "nyushi_sugaku_shoumei.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_shoumei-123",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "二等辺三角形の性質",
+      "prompt": "△DEFでDE=DFのときの底角根拠は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "DE=DFより二等辺三角形となり、底角が等しいです。",
+      "choices": [
+        {
+          "value": "平行四辺形の対角は等しい",
+          "display": "平行四辺形の対角は等しい"
+        },
+        {
+          "value": "二等辺三角形の両腰が等しい",
+          "display": "二等辺三角形の両腰が等しい"
+        },
+        {
+          "value": "二等辺三角形の底角は等しい",
+          "display": "二等辺三角形の底角は等しい"
+        }
+      ],
+      "answer": "二等辺三角形の底角は等しい",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・二等辺",
+        "sourceFile": "nyushi_sugaku_shoumei.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_shoumei-124",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "二等辺三角形の性質",
+      "prompt": "△GHIで∠G=∠HならGI=HIとなる根拠は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "∠G=∠Hなので、その対辺GIとHIは等しくなります。",
+      "choices": [
+        {
+          "value": "三角形で等しい角の対辺は等しい",
+          "display": "三角形で等しい角の対辺は等しい"
+        },
+        {
+          "value": "二等辺三角形の底角は等しい",
+          "display": "二等辺三角形の底角は等しい"
+        },
+        {
+          "value": "外角の定理",
+          "display": "外角の定理"
+        }
+      ],
+      "answer": "三角形で等しい角の対辺は等しい",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・二等辺",
+        "sourceFile": "nyushi_sugaku_shoumei.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_shoumei-125",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "二等辺三角形の性質",
+      "prompt": "体育館の屋根を支える三角形の骨組みPQRで、斜材PQ=PRである。底角QとRが等しい根拠は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "PQ=PRなので△PQRは二等辺三角形です。二等辺三角形の底角は等しくなります。",
+      "choices": [
+        {
+          "value": "三角形の外角は隣り合わない2角の和に等しい",
+          "display": "三角形の外角は隣り合わない2角の和に等しい"
+        },
+        {
+          "value": "二等辺三角形の底角は等しい",
+          "display": "二等辺三角形の底角は等しい"
+        },
+        {
+          "value": "平行四辺形の対角は等しい",
+          "display": "平行四辺形の対角は等しい"
+        }
+      ],
+      "answer": "二等辺三角形の底角は等しい",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・二等辺",
+        "sourceFile": "nyushi_sugaku_shoumei.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_shoumei-126",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "平行四辺形の性質",
+      "prompt": "平行四辺形ABCDに対角線ACを引く。△ABCと△CDAの合同を使うとき、辺ABとCDが等しい根拠は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "平行四辺形の対辺は等しいので、AB=CDです。対角線で分けた三角形の合同でも確かめられます。",
+      "choices": [
+        {
+          "value": "二等辺三角形の底角は等しい",
+          "display": "二等辺三角形の底角は等しい"
+        },
+        {
+          "value": "平行四辺形の対角は等しい",
+          "display": "平行四辺形の対角は等しい"
+        },
+        {
+          "value": "平行四辺形の対辺は等しい",
+          "display": "平行四辺形の対辺は等しい"
+        }
+      ],
+      "answer": "平行四辺形の対辺は等しい",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・平行四辺形",
+        "sourceFile": "nyushi_sugaku_shoumei.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_shoumei-127",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "平行四辺形の性質",
+      "prompt": "平行四辺形ABCDで∠A=70°なら、∠C=70°の根拠は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "平行四辺形では向かい合う角の大きさが等しいので、∠A=∠Cです。",
+      "choices": [
+        {
+          "value": "平行四辺形の対角は等しい",
+          "display": "平行四辺形の対角は等しい"
+        },
+        {
+          "value": "平行四辺形の対辺は等しい",
+          "display": "平行四辺形の対辺は等しい"
+        },
+        {
+          "value": "平行四辺形の対角線が互いを二等分",
+          "display": "平行四辺形の対角線が互いを二等分"
+        }
+      ],
+      "answer": "平行四辺形の対角は等しい",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・平行四辺形",
+        "sourceFile": "nyushi_sugaku_shoumei.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_shoumei-128",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "平行四辺形の性質",
+      "prompt": "平行四辺形ABCDの対角線の交点をOとすると、AO=COの根拠は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "対角線は交点Oで互いに二等分されるので、AO=COです。",
+      "choices": [
+        {
+          "value": "平行四辺形の対角は等しい",
+          "display": "平行四辺形の対角は等しい"
+        },
+        {
+          "value": "平行四辺形の対角線が互いを二等分",
+          "display": "平行四辺形の対角線が互いを二等分"
+        },
+        {
+          "value": "二等辺三角形の底角は等しい",
+          "display": "二等辺三角形の底角は等しい"
+        }
+      ],
+      "answer": "平行四辺形の対角線が互いを二等分",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・平行四辺形",
+        "sourceFile": "nyushi_sugaku_shoumei.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_shoumei-129",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "平行四辺形の性質",
+      "prompt": "ABCDが平行四辺形でAB=CDの根拠は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "ABとCDは平行四辺形の対辺なので、長さは等しくなります。",
+      "choices": [
+        {
+          "value": "二等辺三角形の底角は等しい",
+          "display": "二等辺三角形の底角は等しい"
+        },
+        {
+          "value": "平行四辺形の対角は等しい",
+          "display": "平行四辺形の対角は等しい"
+        },
+        {
+          "value": "平行四辺形の対辺は等しい",
+          "display": "平行四辺形の対辺は等しい"
+        }
+      ],
+      "answer": "平行四辺形の対辺は等しい",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・平行四辺形",
+        "sourceFile": "nyushi_sugaku_shoumei.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_shoumei-130",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "平行四辺形の性質",
+      "prompt": "∠A=∠Cの根拠（平行四辺形）は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "∠Aと∠Cは平行四辺形の対角なので、大きさは等しくなります。",
+      "choices": [
+        {
+          "value": "平行四辺形の対角は等しい",
+          "display": "平行四辺形の対角は等しい"
+        },
+        {
+          "value": "平行四辺形の対辺は等しい",
+          "display": "平行四辺形の対辺は等しい"
+        },
+        {
+          "value": "平行四辺形の対角線が互いを二等分",
+          "display": "平行四辺形の対角線が互いを二等分"
+        }
+      ],
+      "answer": "平行四辺形の対角は等しい",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・平行四辺形",
+        "sourceFile": "nyushi_sugaku_shoumei.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_shoumei-131",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "平行四辺形の性質",
+      "prompt": "平行四辺形ABCDの対角線の交点をOとすると、AO=COとなる根拠は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "対角線は交点Oで二等分されるので、AO=COです。",
+      "choices": [
+        {
+          "value": "平行四辺形の対角は等しい",
+          "display": "平行四辺形の対角は等しい"
+        },
+        {
+          "value": "平行四辺形の対角線が互いを二等分",
+          "display": "平行四辺形の対角線が互いを二等分"
+        },
+        {
+          "value": "二等辺三角形の底角は等しい",
+          "display": "二等辺三角形の底角は等しい"
+        }
+      ],
+      "answer": "平行四辺形の対角線が互いを二等分",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・平行四辺形",
+        "sourceFile": "nyushi_sugaku_shoumei.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_shoumei-132",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "平行四辺形の性質",
+      "prompt": "平行四辺形の形をした看板で、上辺PQは7cmだった。向かい合う下辺RSの長さを求める根拠は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "平行四辺形の対辺PQとRSは等しいため、RSも7cmです。",
+      "choices": [
+        {
+          "value": "二等辺三角形の底角は等しい",
+          "display": "二等辺三角形の底角は等しい"
+        },
+        {
+          "value": "平行四辺形の対角は等しい",
+          "display": "平行四辺形の対角は等しい"
+        },
+        {
+          "value": "平行四辺形の対辺は等しい",
+          "display": "平行四辺形の対辺は等しい"
+        }
+      ],
+      "answer": "平行四辺形の対辺は等しい",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・平行四辺形",
+        "sourceFile": "nyushi_sugaku_shoumei.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_shoumei-133",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "平行四辺形の性質",
+      "prompt": "平行四辺形ABCDで∠A=∠Cとなる根拠は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "∠Aと∠Cは平行四辺形の対角なので、大きさは等しくなります。",
+      "choices": [
+        {
+          "value": "平行四辺形の対角は等しい",
+          "display": "平行四辺形の対角は等しい"
+        },
+        {
+          "value": "平行四辺形の対辺は等しい",
+          "display": "平行四辺形の対辺は等しい"
+        },
+        {
+          "value": "平行四辺形の対角線が互いを二等分",
+          "display": "平行四辺形の対角線が互いを二等分"
+        }
+      ],
+      "answer": "平行四辺形の対角は等しい",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・平行四辺形",
+        "sourceFile": "nyushi_sugaku_shoumei.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_shoumei-134",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "平行四辺形の性質",
+      "prompt": "平行四辺形ABCDの対角線が互いを二等分する根拠は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "平行四辺形ABCDでは、対角線は交点で互いを二等分します。",
+      "choices": [
+        {
+          "value": "平行四辺形の対角は等しい",
+          "display": "平行四辺形の対角は等しい"
+        },
+        {
+          "value": "平行四辺形の対角線が互いを二等分",
+          "display": "平行四辺形の対角線が互いを二等分"
+        },
+        {
+          "value": "二等辺三角形の底角は等しい",
+          "display": "二等辺三角形の底角は等しい"
+        }
+      ],
+      "answer": "平行四辺形の対角線が互いを二等分",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・平行四辺形",
+        "sourceFile": "nyushi_sugaku_shoumei.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_shoumei-135",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "平行四辺形の性質",
+      "prompt": "平行四辺形PQRSでPQ=RSとなる根拠は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "PQとRSは平行四辺形の対辺なので、長さは等しくなります。",
+      "choices": [
+        {
+          "value": "二等辺三角形の底角は等しい",
+          "display": "二等辺三角形の底角は等しい"
+        },
+        {
+          "value": "平行四辺形の対角は等しい",
+          "display": "平行四辺形の対角は等しい"
+        },
+        {
+          "value": "平行四辺形の対辺は等しい",
+          "display": "平行四辺形の対辺は等しい"
+        }
+      ],
+      "answer": "平行四辺形の対辺は等しい",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・平行四辺形",
+        "sourceFile": "nyushi_sugaku_shoumei.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_shoumei-136",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "平行四辺形の性質",
+      "prompt": "平行四辺形で∠B=∠Dの根拠は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "∠Bと∠Dは平行四辺形の対角なので、大きさは等しくなります。",
+      "choices": [
+        {
+          "value": "平行四辺形の対角は等しい",
+          "display": "平行四辺形の対角は等しい"
+        },
+        {
+          "value": "平行四辺形の対辺は等しい",
+          "display": "平行四辺形の対辺は等しい"
+        },
+        {
+          "value": "平行四辺形の対角線が互いを二等分",
+          "display": "平行四辺形の対角線が互いを二等分"
+        }
+      ],
+      "answer": "平行四辺形の対角は等しい",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・平行四辺形",
+        "sourceFile": "nyushi_sugaku_shoumei.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_shoumei-137",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "平行四辺形の性質",
+      "prompt": "平行四辺形PQRSの対角線PRとQSの交点をOとすると、PO=ROとなる根拠は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "対角線は交点Oで二等分されるので、PO=ROです。",
+      "choices": [
+        {
+          "value": "平行四辺形の対角は等しい",
+          "display": "平行四辺形の対角は等しい"
+        },
+        {
+          "value": "平行四辺形の対角線が互いを二等分",
+          "display": "平行四辺形の対角線が互いを二等分"
+        },
+        {
+          "value": "二等辺三角形の底角は等しい",
+          "display": "二等辺三角形の底角は等しい"
+        }
+      ],
+      "answer": "平行四辺形の対角線が互いを二等分",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・平行四辺形",
+        "sourceFile": "nyushi_sugaku_shoumei.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_shoumei-138",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "平行四辺形の性質",
+      "prompt": "平行四辺形MNOPでMN=OPとなる根拠は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "MNとOPは平行四辺形の対辺なので、長さは等しくなります。",
+      "choices": [
+        {
+          "value": "二等辺三角形の底角は等しい",
+          "display": "二等辺三角形の底角は等しい"
+        },
+        {
+          "value": "平行四辺形の対角は等しい",
+          "display": "平行四辺形の対角は等しい"
+        },
+        {
+          "value": "平行四辺形の対辺は等しい",
+          "display": "平行四辺形の対辺は等しい"
+        }
+      ],
+      "answer": "平行四辺形の対辺は等しい",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・平行四辺形",
+        "sourceFile": "nyushi_sugaku_shoumei.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_shoumei-139",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "平行四辺形の性質",
+      "prompt": "平行四辺形EFGHで∠E=110°なら、∠G=110°の根拠は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "平行四辺形では向かい合う角の大きさが等しいので、∠E=∠Gです。",
+      "choices": [
+        {
+          "value": "平行四辺形の対角は等しい",
+          "display": "平行四辺形の対角は等しい"
+        },
+        {
+          "value": "平行四辺形の対辺は等しい",
+          "display": "平行四辺形の対辺は等しい"
+        },
+        {
+          "value": "平行四辺形の対角線が互いを二等分",
+          "display": "平行四辺形の対角線が互いを二等分"
+        }
+      ],
+      "answer": "平行四辺形の対角は等しい",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・平行四辺形",
+        "sourceFile": "nyushi_sugaku_shoumei.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_shoumei-140",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "平行四辺形の性質",
+      "prompt": "平行四辺形ABCDの対角線の交点Oが両対角線の中点となる根拠は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "平行四辺形ABCDでは、交点Oが対角線ACとBDの中点です。",
+      "choices": [
+        {
+          "value": "平行四辺形の対角は等しい",
+          "display": "平行四辺形の対角は等しい"
+        },
+        {
+          "value": "平行四辺形の対角線が互いを二等分",
+          "display": "平行四辺形の対角線が互いを二等分"
+        },
+        {
+          "value": "二等辺三角形の底角は等しい",
+          "display": "二等辺三角形の底角は等しい"
+        }
+      ],
+      "answer": "平行四辺形の対角線が互いを二等分",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・平行四辺形",
+        "sourceFile": "nyushi_sugaku_shoumei.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_shoumei-141",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "平行四辺形の性質",
+      "prompt": "平行四辺形の紙を対角線で切って二つの三角形にした。辺ABが9cmなら、反対側の辺CDが9cmとなる根拠は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "平行四辺形の対辺ABとCDは等しいので、CDも9cmです。",
+      "choices": [
+        {
+          "value": "二等辺三角形の底角は等しい",
+          "display": "二等辺三角形の底角は等しい"
+        },
+        {
+          "value": "平行四辺形の対角は等しい",
+          "display": "平行四辺形の対角は等しい"
+        },
+        {
+          "value": "平行四辺形の対辺は等しい",
+          "display": "平行四辺形の対辺は等しい"
+        }
+      ],
+      "answer": "平行四辺形の対辺は等しい",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・平行四辺形",
+        "sourceFile": "nyushi_sugaku_shoumei.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_shoumei-142",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "平行四辺形の性質",
+      "prompt": "平行四辺形PQRSで∠P=∠Rとなる根拠は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "∠Pと∠Rは平行四辺形の対角なので、大きさは等しくなります。",
+      "choices": [
+        {
+          "value": "平行四辺形の対角は等しい",
+          "display": "平行四辺形の対角は等しい"
+        },
+        {
+          "value": "平行四辺形の対辺は等しい",
+          "display": "平行四辺形の対辺は等しい"
+        },
+        {
+          "value": "平行四辺形の対角線が互いを二等分",
+          "display": "平行四辺形の対角線が互いを二等分"
+        }
+      ],
+      "answer": "平行四辺形の対角は等しい",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・平行四辺形",
+        "sourceFile": "nyushi_sugaku_shoumei.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_shoumei-143",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "平行四辺形の性質",
+      "prompt": "平行四辺形ABCDの対角線ACとBDが互いを二等分する根拠は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "平行四辺形ABCDでは、対角線ACとBDは交点で互いを二等分します。",
+      "choices": [
+        {
+          "value": "平行四辺形の対角は等しい",
+          "display": "平行四辺形の対角は等しい"
+        },
+        {
+          "value": "平行四辺形の対角線が互いを二等分",
+          "display": "平行四辺形の対角線が互いを二等分"
+        },
+        {
+          "value": "二等辺三角形の底角は等しい",
+          "display": "二等辺三角形の底角は等しい"
+        }
+      ],
+      "answer": "平行四辺形の対角線が互いを二等分",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・平行四辺形",
+        "sourceFile": "nyushi_sugaku_shoumei.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_shoumei-144",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "平行四辺形の性質",
+      "prompt": "平行四辺形ABCDでAD=BCとなる根拠は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "ADとBCは平行四辺形の対辺なので、長さは等しくなります。",
+      "choices": [
+        {
+          "value": "二等辺三角形の底角は等しい",
+          "display": "二等辺三角形の底角は等しい"
+        },
+        {
+          "value": "平行四辺形の対角は等しい",
+          "display": "平行四辺形の対角は等しい"
+        },
+        {
+          "value": "平行四辺形の対辺は等しい",
+          "display": "平行四辺形の対辺は等しい"
+        }
+      ],
+      "answer": "平行四辺形の対辺は等しい",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・平行四辺形",
+        "sourceFile": "nyushi_sugaku_shoumei.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_shoumei-145",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "平行四辺形の性質",
+      "prompt": "平行四辺形ABCDで∠B=105°なら、∠D=105°の根拠は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "平行四辺形では向かい合う角の大きさが等しいので、∠B=∠Dです。",
+      "choices": [
+        {
+          "value": "平行四辺形の対角は等しい",
+          "display": "平行四辺形の対角は等しい"
+        },
+        {
+          "value": "平行四辺形の対辺は等しい",
+          "display": "平行四辺形の対辺は等しい"
+        },
+        {
+          "value": "平行四辺形の対角線が互いを二等分",
+          "display": "平行四辺形の対角線が互いを二等分"
+        }
+      ],
+      "answer": "平行四辺形の対角は等しい",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・平行四辺形",
+        "sourceFile": "nyushi_sugaku_shoumei.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_shoumei-146",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "平行四辺形の性質",
+      "prompt": "平行四辺形ABCDの対角線ACとBDの交点OでAO=COとなる根拠は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "対角線は交点Oで二等分されるので、AO=COです。",
+      "choices": [
+        {
+          "value": "平行四辺形の対角は等しい",
+          "display": "平行四辺形の対角は等しい"
+        },
+        {
+          "value": "平行四辺形の対角線が互いを二等分",
+          "display": "平行四辺形の対角線が互いを二等分"
+        },
+        {
+          "value": "二等辺三角形の底角は等しい",
+          "display": "二等辺三角形の底角は等しい"
+        }
+      ],
+      "answer": "平行四辺形の対角線が互いを二等分",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・平行四辺形",
+        "sourceFile": "nyushi_sugaku_shoumei.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_shoumei-147",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "平行四辺形の性質",
+      "prompt": "平行四辺形ABCDで、辺BCの長さが6cmと分かっている。向かい合う辺ADの長さを求める根拠は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "平行四辺形の対辺は等しいため、AD=BC=6cmです。",
+      "choices": [
+        {
+          "value": "二等辺三角形の底角は等しい",
+          "display": "二等辺三角形の底角は等しい"
+        },
+        {
+          "value": "平行四辺形の対角は等しい",
+          "display": "平行四辺形の対角は等しい"
+        },
+        {
+          "value": "平行四辺形の対辺は等しい",
+          "display": "平行四辺形の対辺は等しい"
+        }
+      ],
+      "answer": "平行四辺形の対辺は等しい",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・平行四辺形",
+        "sourceFile": "nyushi_sugaku_shoumei.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_shoumei-148",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "平行四辺形の性質",
+      "prompt": "平行四辺形で∠Bと∠Dが等しい根拠は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "∠Bと∠Dは平行四辺形の対角なので、大きさは等しくなります。",
+      "choices": [
+        {
+          "value": "平行四辺形の対角は等しい",
+          "display": "平行四辺形の対角は等しい"
+        },
+        {
+          "value": "平行四辺形の対辺は等しい",
+          "display": "平行四辺形の対辺は等しい"
+        },
+        {
+          "value": "平行四辺形の対角線が互いを二等分",
+          "display": "平行四辺形の対角線が互いを二等分"
+        }
+      ],
+      "answer": "平行四辺形の対角は等しい",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・平行四辺形",
+        "sourceFile": "nyushi_sugaku_shoumei.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_shoumei-149",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "平行四辺形の性質",
+      "prompt": "平行四辺形WXYZの対角線WYとXZの交点OでWO=OYとなる根拠は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "対角線WYはOで二等分されるので、WO=OYです。",
+      "choices": [
+        {
+          "value": "平行四辺形の対角は等しい",
+          "display": "平行四辺形の対角は等しい"
+        },
+        {
+          "value": "平行四辺形の対角線が互いを二等分",
+          "display": "平行四辺形の対角線が互いを二等分"
+        },
+        {
+          "value": "二等辺三角形の底角は等しい",
+          "display": "二等辺三角形の底角は等しい"
+        }
+      ],
+      "answer": "平行四辺形の対角線が互いを二等分",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・平行四辺形",
+        "sourceFile": "nyushi_sugaku_shoumei.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_shoumei-150",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "平行四辺形の性質",
+      "prompt": "平行四辺形PQRSで、∠P+∠Q+∠R+∠S=360°となる根拠は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "四角形の内角の和は360°なので、4つの角の和は360°です。",
+      "choices": [
+        {
+          "value": "四角形の内角の和は180°",
+          "display": "四角形の内角の和は180°"
+        },
+        {
+          "value": "四角形の内角の和は360°",
+          "display": "四角形の内角の和は360°"
+        },
+        {
+          "value": "平行四辺形の対角線が互いを二等分",
+          "display": "平行四辺形の対角線が互いを二等分"
+        }
+      ],
+      "answer": "四角形の内角の和は360°",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・平行四辺形",
+        "sourceFile": "nyushi_sugaku_shoumei.json"
+      }
+    }
+  ]
+}

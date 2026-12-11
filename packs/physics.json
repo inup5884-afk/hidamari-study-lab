@@ -1,0 +1,3000 @@
+{
+  "schemaVersion": 1,
+  "pack": {
+    "id": "study.content.physics",
+    "version": 1,
+    "title": "物理",
+    "mode": "single",
+    "gradeBand": [
+      "中2",
+      "中3",
+      "高1"
+    ],
+    "settings": {
+      "choiceCount": 3,
+      "shuffleEachPresentation": true
+    },
+    "source": {
+      "path": "content/physics.json",
+      "adoptionStatus": "DONE"
+    }
+  },
+  "items": [
+    {
+      "id": "physics-001",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "力と運動",
+      "prompt": "ばねの変形が小さい範囲で、ばねののびは加える力とどのような関係になる？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "ばねには、加えた力と伸びが比例する範囲があります。この比例関係をフックの法則といいます。力を除くと元に戻る弾性限界内でも、比例関係が成り立つのは比例限界までです。",
+      "choices": [
+        {
+          "value": "比例する",
+          "display": "比例する"
+        },
+        {
+          "value": "反比例する",
+          "display": "反比例する"
+        },
+        {
+          "value": "力によらず一定",
+          "display": "力によらず一定"
+        }
+      ],
+      "answer": "比例する",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1・中2理科教科書・力の性質",
+        "sourceFile": "physics.json"
+      }
+    },
+    {
+      "id": "physics-002",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "力と運動",
+      "prompt": "弾性限界内で 2 N の力を加えると 4 cm のびるばねに、同じ範囲で 5 N の力を加えたときののびは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "1 N あたり 2 cm のびるばねなので、5 N の力を加えると 2 × 5 = 10 cm のびます。",
+      "choices": [
+        {
+          "value": "8 cm",
+          "display": "8 cm"
+        },
+        {
+          "value": "10 cm",
+          "display": "10 cm"
+        },
+        {
+          "value": "12 cm",
+          "display": "12 cm"
+        }
+      ],
+      "answer": "10 cm",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1・中2理科教科書・フックの法則",
+        "sourceFile": "physics.json"
+      }
+    },
+    {
+      "id": "physics-003",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "力と運動",
+      "prompt": "同じ大きさの力を面に対して垂直に加えるとき、力がはたらく面積を半分にすると圧力はどうなる？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "圧力は「面を垂直に押す力の大きさ ÷ 面積」で求めるため、力の大きさが同じまま面積が半分になると圧力は 2倍になります。",
+      "choices": [
+        {
+          "value": "半分になる",
+          "display": "半分になる"
+        },
+        {
+          "value": "変わらない",
+          "display": "変わらない"
+        },
+        {
+          "value": "2倍になる",
+          "display": "2倍になる"
+        }
+      ],
+      "answer": "2倍になる",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1・中2理科教科書・圧力",
+        "sourceFile": "physics.json"
+      }
+    },
+    {
+      "id": "physics-004",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "力と運動",
+      "prompt": "重さ 60 N の箱が、面積 2 m² の底面で水平な床を垂直に押しているときの圧力は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "圧力（Pa）は「面を垂直に押す力（N）÷ 面積（m²）」で計算するため、60 ÷ 2 = 30 Pa になります。",
+      "choices": [
+        {
+          "value": "30 Pa",
+          "display": "30 Pa"
+        },
+        {
+          "value": "60 Pa",
+          "display": "60 Pa"
+        },
+        {
+          "value": "120 Pa",
+          "display": "120 Pa"
+        }
+      ],
+      "answer": "30 Pa",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1・中2理科教科書・圧力",
+        "sourceFile": "physics.json"
+      }
+    },
+    {
+      "id": "physics-005",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "力と運動",
+      "prompt": "1 つの物体にはたらく 2 つの力がつり合うとき、2 つの力の向きはどうなっている？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "1 つの物体にはたらく 2 力がつり合う条件は、大きさが等しく、一直線上で、向きが反対であることです。",
+      "choices": [
+        {
+          "value": "同じ向き",
+          "display": "同じ向き"
+        },
+        {
+          "value": "反対向き",
+          "display": "反対向き"
+        },
+        {
+          "value": "直角の向き",
+          "display": "直角の向き"
+        }
+      ],
+      "answer": "反対向き",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1・中2理科教科書・力のつり合い",
+        "sourceFile": "physics.json"
+      }
+    },
+    {
+      "id": "physics-006",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "力と運動",
+      "prompt": "地球上で質量 600 g の物体を月面に持っていくと、この物体の質量はどうなる？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "質量は物体そのものの量なので、重力の大きさが地球と異なる月へ持っていっても 600 g のまま変わりません。重さ（重力）は地球の約 6分の1 になります。",
+      "choices": [
+        {
+          "value": "約 100 g に減る",
+          "display": "約 100 g に減る"
+        },
+        {
+          "value": "600 g のまま変わらない",
+          "display": "600 g のまま変わらない"
+        },
+        {
+          "value": "約 3600 g に増える",
+          "display": "約 3600 g に増える"
+        }
+      ],
+      "answer": "600 g のまま変わらない",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1・中2理科教科書・重さと質量",
+        "sourceFile": "physics.json"
+      }
+    },
+    {
+      "id": "physics-007",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "力と運動",
+      "prompt": "100 g の物体にはたらく重力を約 1 N とするとき、地球上で質量 2.5 kg の物体にはたらく重力はおよそ何 N？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "2.5 kg は 2500 g なので、100 g あたり約 1 N で計算すると、およそ 25 N の重力がはたらきます。",
+      "choices": [
+        {
+          "value": "2.5 N",
+          "display": "2.5 N"
+        },
+        {
+          "value": "25 N",
+          "display": "25 N"
+        },
+        {
+          "value": "250 N",
+          "display": "250 N"
+        }
+      ],
+      "answer": "25 N",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1・中2理科教科書・重力の大きさ",
+        "sourceFile": "physics.json"
+      }
+    },
+    {
+      "id": "physics-008",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "力と運動",
+      "prompt": "一直線上で同じ向きにはたらく 3 N の力と 5 N の力を合わせた合力の大きさは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "一直線上で同じ向きにはたらく 2 つの力の合力は、それぞれの大きさの和になるため 3 + 5 = 8 N です。反対向きであれば差の 2 N になります。",
+      "choices": [
+        {
+          "value": "2 N",
+          "display": "2 N"
+        },
+        {
+          "value": "8 N",
+          "display": "8 N"
+        },
+        {
+          "value": "15 N",
+          "display": "15 N"
+        }
+      ],
+      "answer": "8 N",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2・中3理科教科書・力の合成",
+        "sourceFile": "physics.json"
+      }
+    },
+    {
+      "id": "physics-009",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "力と運動",
+      "prompt": "水中で物体が受ける水圧の大きさは、水面からの深さが深くなるほどどうなる？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "水圧はその深さより上にある水の重さによって生じるため、水面から深くなるほど大きくなります。",
+      "choices": [
+        {
+          "value": "小さくなる",
+          "display": "小さくなる"
+        },
+        {
+          "value": "変わらない",
+          "display": "変わらない"
+        },
+        {
+          "value": "大きくなる",
+          "display": "大きくなる"
+        }
+      ],
+      "answer": "大きくなる",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3理科教科書・水圧と浮力",
+        "sourceFile": "physics.json"
+      }
+    },
+    {
+      "id": "physics-010",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "力と運動",
+      "prompt": "密度が一様な水中に物体を完全に沈めたとき、沈めた深さをさらに深くすると物体にはたらく浮力の大きさは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "浮力は物体が水中で押しのけた水の重さに等しいため、物体全体が水中に沈んでいれば、深さが変わっても浮力の大きさは変わりません。",
+      "choices": [
+        {
+          "value": "深いほど大きくなる",
+          "display": "深いほど大きくなる"
+        },
+        {
+          "value": "変わらない",
+          "display": "変わらない"
+        },
+        {
+          "value": "深いほど小さくなる",
+          "display": "深いほど小さくなる"
+        }
+      ],
+      "answer": "変わらない",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3理科教科書・水圧と浮力",
+        "sourceFile": "physics.json"
+      }
+    },
+    {
+      "id": "physics-011",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "力と運動",
+      "prompt": "空気中で重さが 5 N の物体を水中に完全に沈めてばねばかりで支えると 3 N を示した。物体にはたらく浮力の大きさは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "下向きの重力 5 N に対して上向きの浮力がはたらくため、ばねばかりが支える力は 5 - 3 = 2 N だけ小さくなります。この差が浮力の大きさです。",
+      "choices": [
+        {
+          "value": "2 N",
+          "display": "2 N"
+        },
+        {
+          "value": "3 N",
+          "display": "3 N"
+        },
+        {
+          "value": "8 N",
+          "display": "8 N"
+        }
+      ],
+      "answer": "2 N",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3理科教科書・浮力の大きさ",
+        "sourceFile": "physics.json"
+      }
+    },
+    {
+      "id": "physics-012",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "力と運動",
+      "prompt": "1 秒間に 50 回打点する記録タイマーを使って、5 打点ごとにテープを切ったとき、テープ 1 本分にかかる時間は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "1 秒間に 50 打点なので 1 打点の間隔は 0.02 秒です。5 打点ごとに区切ると 0.02 × 5 = 0.1 秒になります。",
+      "choices": [
+        {
+          "value": "0.02 秒",
+          "display": "0.02 秒"
+        },
+        {
+          "value": "0.1 秒",
+          "display": "0.1 秒"
+        },
+        {
+          "value": "0.5 秒",
+          "display": "0.5 秒"
+        }
+      ],
+      "answer": "0.1 秒",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3理科教科書・記録タイマーと運動",
+        "sourceFile": "physics.json"
+      }
+    },
+    {
+      "id": "physics-013",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "力と運動",
+      "prompt": "水平でなめらかな床の上で物体を押して放したあと、空気の抵抗や摩擦など水平方向の力がはたらかなければ、その後どうなる？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "水平面内で合力がゼロなら、物体は静止を続けるか、運動している場合は同じ速さで一直線上を進み続けます（慣性の法則）。",
+      "choices": [
+        {
+          "value": "しだいに速さが遅くなって止まる",
+          "display": "しだいに速さが遅くなって止まる"
+        },
+        {
+          "value": "同じ速さでまっすぐ進み続ける",
+          "display": "同じ速さでまっすぐ進み続ける"
+        },
+        {
+          "value": "しだいに速さが速くなる",
+          "display": "しだいに速さが速くなる"
+        }
+      ],
+      "answer": "同じ速さでまっすぐ進み続ける",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3理科教科書・運動と力",
+        "sourceFile": "physics.json"
+      }
+    },
+    {
+      "id": "physics-014",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "力と運動",
+      "prompt": "重さ 20 N の荷物を、真上にゆっくりと 3 m 持ち上げたときに手が荷物にした仕事は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "仕事（J）は「力の大きさ（N）× 力の向きに動かした距離（m）」で求めるため、20 × 3 = 60 J になります。",
+      "choices": [
+        {
+          "value": "23 J",
+          "display": "23 J"
+        },
+        {
+          "value": "60 J",
+          "display": "60 J"
+        },
+        {
+          "value": "120 J",
+          "display": "120 J"
+        }
+      ],
+      "answer": "60 J",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3理科教科書・仕事とエネルギー",
+        "sourceFile": "physics.json"
+      }
+    },
+    {
+      "id": "physics-015",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "力と運動",
+      "prompt": "滑車の重さや摩擦を考えないとき、動滑車 1 つとひもを使って重さ 40 N の荷物を真上にゆっくり 2 m 持ち上げるには？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "動滑車（滑車の重さと摩擦を考えないとき）を使うと引く力は半分になりますが、ひもを引く距離は 2 倍になり、仕事の大きさは変わりません。",
+      "choices": [
+        {
+          "value": "20 N の力で 4 m 引く",
+          "display": "20 N の力で 4 m 引く"
+        },
+        {
+          "value": "20 N の力で 2 m 引く",
+          "display": "20 N の力で 2 m 引く"
+        },
+        {
+          "value": "40 N の力で 4 m 引く",
+          "display": "40 N の力で 4 m 引く"
+        }
+      ],
+      "answer": "20 N の力で 4 m 引く",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3理科教科書・仕事の原理",
+        "sourceFile": "physics.json"
+      }
+    },
+    {
+      "id": "physics-016",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "力と運動",
+      "prompt": "摩擦や空気の抵抗を考えないとき、質量を変えずに物体の速さだけを 2 倍にすると、運動エネルギーは何倍になる？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "運動エネルギーは質量に比例し、速さの 2 乗に比例します。そのため、速さが 2 倍になると運動エネルギーは 2² = 4 倍になります。",
+      "choices": [
+        {
+          "value": "2 倍",
+          "display": "2 倍"
+        },
+        {
+          "value": "4 倍",
+          "display": "4 倍"
+        },
+        {
+          "value": "8 倍",
+          "display": "8 倍"
+        }
+      ],
+      "answer": "4 倍",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3理科教科書・運動エネルギー",
+        "sourceFile": "physics.json"
+      }
+    },
+    {
+      "id": "physics-017",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "力と運動",
+      "prompt": "東向きに 20 m/s で走る電車 A と同じ向きに 15 m/s で走る電車 B があるとき、A から見た B の相対速度は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "A から見た B の相対速度は「B の速度 - A の速度」です。東向きを正とすると 15 - 20 = -5 m/s となり、西向きに 5 m/s 進んでいるように見えます。",
+      "choices": [
+        {
+          "value": "東向きに 5 m/s",
+          "display": "東向きに 5 m/s"
+        },
+        {
+          "value": "西向きに 5 m/s",
+          "display": "西向きに 5 m/s"
+        },
+        {
+          "value": "東向きに 35 m/s",
+          "display": "東向きに 35 m/s"
+        }
+      ],
+      "answer": "西向きに 5 m/s",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校「物理基礎」教科書・相対速度",
+        "sourceFile": "physics.json"
+      }
+    },
+    {
+      "id": "physics-018",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "力と運動",
+      "prompt": "一直線上を東向きに 4 m/s で進む物体が、一定の加速度で 3 秒後に東向きに 10 m/s になった。加速度の大きさは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "加速度は「速度の変化 ÷ かかった時間」で求めます。(10 - 4) ÷ 3 = 2 m/s² になります。",
+      "choices": [
+        {
+          "value": "2 m/s²",
+          "display": "2 m/s²"
+        },
+        {
+          "value": "3 m/s²",
+          "display": "3 m/s²"
+        },
+        {
+          "value": "6 m/s²",
+          "display": "6 m/s²"
+        }
+      ],
+      "answer": "2 m/s²",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校「物理基礎」教科書・加速度",
+        "sourceFile": "physics.json"
+      }
+    },
+    {
+      "id": "physics-019",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "力と運動",
+      "prompt": "空気の抵抗を考えないとき、同じ高さから同時に静かに放した重い鉄球と軽いプラスチック球が地面に着く順番は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "空気の抵抗がなければ、自由落下の加速度（重力加速度）は物体の質量によらず一定であるため、同じ高さから放せば同時に地面に着きます。",
+      "choices": [
+        {
+          "value": "重い鉄球が先に着く",
+          "display": "重い鉄球が先に着く"
+        },
+        {
+          "value": "軽いプラスチック球が先に着く",
+          "display": "軽いプラスチック球が先に着く"
+        },
+        {
+          "value": "同時に地面に着く",
+          "display": "同時に地面に着く"
+        }
+      ],
+      "answer": "同時に地面に着く",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校「物理基礎」教科書・自由落下",
+        "sourceFile": "physics.json"
+      }
+    },
+    {
+      "id": "physics-020",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "力と運動",
+      "prompt": "空気の抵抗を考えず重力加速度の大きさを 9.8 m/s² とするとき、自由落下を始めてから 2 秒後の速さは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "自由落下の速さは v = gt で求められるため、9.8 × 2 = 19.6 m/s になります。1 秒ごとに 9.8 m/s ずつ速さが増えます。",
+      "choices": [
+        {
+          "value": "4.9 m/s",
+          "display": "4.9 m/s"
+        },
+        {
+          "value": "9.8 m/s",
+          "display": "9.8 m/s"
+        },
+        {
+          "value": "19.6 m/s",
+          "display": "19.6 m/s"
+        }
+      ],
+      "answer": "19.6 m/s",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校「物理基礎」教科書・自由落下",
+        "sourceFile": "physics.json"
+      }
+    },
+    {
+      "id": "physics-021",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "力と運動",
+      "prompt": "なめらかな水平面上に置かれた質量 2 kg の物体に、水平方向に 6 N の一定の力を加え続けたときの加速度の大きさは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "運動方程式 ma = F に m = 2 kg、F = 6 N を代入すると、a = 6 ÷ 2 = 3 m/s² になります。",
+      "choices": [
+        {
+          "value": "3 m/s²",
+          "display": "3 m/s²"
+        },
+        {
+          "value": "4 m/s²",
+          "display": "4 m/s²"
+        },
+        {
+          "value": "12 m/s²",
+          "display": "12 m/s²"
+        }
+      ],
+      "answer": "3 m/s²",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校「物理基礎」教科書・運動の法則",
+        "sourceFile": "physics.json"
+      }
+    },
+    {
+      "id": "physics-022",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "力と運動",
+      "prompt": "あらい水平面上に静止している物体を横向きに引いたとき、物体が動き出す直前にはたらく最大の摩擦力は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "物体が動き出す直前にはたらく最大の静止摩擦力を最大摩擦力といいます。動摩擦力はすべって動いている間にはたらく摩擦力、垂直抗力は面が物体を垂直に押し返す力です。",
+      "choices": [
+        {
+          "value": "動摩擦力",
+          "display": "動摩擦力"
+        },
+        {
+          "value": "最大摩擦力",
+          "display": "最大摩擦力"
+        },
+        {
+          "value": "垂直抗力",
+          "display": "垂直抗力"
+        }
+      ],
+      "answer": "最大摩擦力",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校「物理基礎」教科書・摩擦力",
+        "sourceFile": "physics.json"
+      }
+    },
+    {
+      "id": "physics-023",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "力と運動",
+      "prompt": "水平面上で静止している質量 2 kg の物体を、重力加速度 9.8 m/s² のもとで面が支える垂直抗力の大きさは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "物体にはたらく重力 mg = 2 × 9.8 = 19.6 N と垂直抗力がつり合っているため、垂直抗力の大きさも 19.6 N になります。",
+      "choices": [
+        {
+          "value": "2 N",
+          "display": "2 N"
+        },
+        {
+          "value": "9.8 N",
+          "display": "9.8 N"
+        },
+        {
+          "value": "19.6 N",
+          "display": "19.6 N"
+        }
+      ],
+      "answer": "19.6 N",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校「物理基礎」教科書・力のつり合い",
+        "sourceFile": "physics.json"
+      }
+    },
+    {
+      "id": "physics-024",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "力と運動",
+      "prompt": "空気抵抗なしで、質量 2 kg の物体を高さ 5 m から静かに放した。地上での運動エネルギーは？（g＝9.8）",
+      "meaning": null,
+      "hint": null,
+      "explanation": "はじめの重力による位置エネルギー mgh = 2 × 9.8 × 5 = 98 J が、力学的エネルギー保存の法則により高さ 0 m で運動エネルギーに変わるため 98 J です。",
+      "choices": [
+        {
+          "value": "49 J",
+          "display": "49 J"
+        },
+        {
+          "value": "98 J",
+          "display": "98 J"
+        },
+        {
+          "value": "196 J",
+          "display": "196 J"
+        }
+      ],
+      "answer": "98 J",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校「物理基礎」教科書・力学的エネルギーの保存",
+        "sourceFile": "physics.json"
+      }
+    },
+    {
+      "id": "physics-025",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "電気と磁気",
+      "prompt": "2 つの豆電球を 1 本の道すじでつないだ直列回路で、各部分に流れる電流の大きさは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "枝分かれのない直列回路では電流の道すじが 1 本しかないため、回路のどの部分でも流れる電流の大きさは等しくなります。",
+      "choices": [
+        {
+          "value": "どこも同じ",
+          "display": "どこも同じ"
+        },
+        {
+          "value": "電源に近いほど大きい",
+          "display": "電源に近いほど大きい"
+        },
+        {
+          "value": "電源から遠いほど大きい",
+          "display": "電源から遠いほど大きい"
+        }
+      ],
+      "answer": "どこも同じ",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科教科書・電流とその利用",
+        "sourceFile": "physics.json"
+      }
+    },
+    {
+      "id": "physics-026",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "電気と磁気",
+      "prompt": "導線の電気抵抗を考えないとき、2 つの抵抗器を枝分かれさせてつないだ並列回路で、それぞれの抵抗器に加わる電圧の大きさは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "導線の抵抗を考えない並列回路では、枝分かれした各部分に電源と同じ大きさの電圧が加わります。",
+      "choices": [
+        {
+          "value": "電源の電圧と等しい",
+          "display": "電源の電圧と等しい"
+        },
+        {
+          "value": "電源の電圧の半分になる",
+          "display": "電源の電圧の半分になる"
+        },
+        {
+          "value": "抵抗が大きいほど大きい",
+          "display": "抵抗が大きいほど大きい"
+        }
+      ],
+      "answer": "電源の電圧と等しい",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科教科書・電流とその利用",
+        "sourceFile": "physics.json"
+      }
+    },
+    {
+      "id": "physics-027",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "電気と磁気",
+      "prompt": "電気抵抗が 5 Ω の電熱線に 10 V の電圧を加えたとき、電熱線に流れる電流の大きさは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "オームの法則「電流（A）= 電圧（V）÷ 抵抗（Ω）」より、10 ÷ 5 = 2 A の電流が流れます。",
+      "choices": [
+        {
+          "value": "0.5 A",
+          "display": "0.5 A"
+        },
+        {
+          "value": "2 A",
+          "display": "2 A"
+        },
+        {
+          "value": "50 A",
+          "display": "50 A"
+        }
+      ],
+      "answer": "2 A",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科教科書・オームの法則",
+        "sourceFile": "physics.json"
+      }
+    },
+    {
+      "id": "physics-028",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "電気と磁気",
+      "prompt": "電気抵抗 4 Ω と 6 Ω の抵抗器を直列につないだとき、回路全体の抵抗の大きさは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "直列につなぐと電流が通りにくくなるため、全体の抵抗はそれぞれの抵抗の和になり、4 + 6 = 10 Ω です。",
+      "choices": [
+        {
+          "value": "2.4 Ω",
+          "display": "2.4 Ω"
+        },
+        {
+          "value": "5 Ω",
+          "display": "5 Ω"
+        },
+        {
+          "value": "10 Ω",
+          "display": "10 Ω"
+        }
+      ],
+      "answer": "10 Ω",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科教科書・直列回路と並列回路の抵抗",
+        "sourceFile": "physics.json"
+      }
+    },
+    {
+      "id": "physics-029",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "電気と磁気",
+      "prompt": "＋の電気を帯びたストローと、－の電気を帯びたストローを近づけると、2 本はどうなる？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "異なる種類の電気（＋と－）どうしは引き合い、同じ種類の電気（＋と＋、－と－）どうしはしりぞけ合います。",
+      "choices": [
+        {
+          "value": "引き合う",
+          "display": "引き合う"
+        },
+        {
+          "value": "しりぞけ合う",
+          "display": "しりぞけ合う"
+        },
+        {
+          "value": "何の力もはたらかない",
+          "display": "何の力もはたらかない"
+        }
+      ],
+      "answer": "引き合う",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科教科書・静電気",
+        "sourceFile": "physics.json"
+      }
+    },
+    {
+      "id": "physics-030",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "電気と磁気",
+      "prompt": "金属線の中を実際に流れて電流の正体となっている、マイナスの電気を帯びた小さな粒は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "金属の中ではマイナスの電気を帯びた電子（自由電子）が動くことで電流が流れます。陽子はプラスの電気をもち、中性子は電気を帯びていません。",
+      "choices": [
+        {
+          "value": "陽子",
+          "display": "陽子"
+        },
+        {
+          "value": "電子",
+          "display": "電子"
+        },
+        {
+          "value": "中性子",
+          "display": "中性子"
+        }
+      ],
+      "answer": "電子",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科教科書・電流の正体",
+        "sourceFile": "physics.json"
+      }
+    },
+    {
+      "id": "physics-031",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "電気と磁気",
+      "prompt": "電子が導線の中を移動する向きと、回路図などで表す電流の向きとの関係は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "電流の向きは電源の＋極から－極へ約束されていますが、マイナスの電気をもつ電子は－極から＋極へ移動するため、互いに反対向きになります。",
+      "choices": [
+        {
+          "value": "同じ向き",
+          "display": "同じ向き"
+        },
+        {
+          "value": "互いに反対向き",
+          "display": "互いに反対向き"
+        },
+        {
+          "value": "垂直な向き",
+          "display": "垂直な向き"
+        }
+      ],
+      "answer": "互いに反対向き",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科教科書・電子の流れと電流の向き",
+        "sourceFile": "physics.json"
+      }
+    },
+    {
+      "id": "physics-032",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "電気と磁気",
+      "prompt": "電流計を回路につないで電流の大きさを測るとき、はかりたい部分に対してどのようにつなぐ？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "電流計は調べたい部分に流れる電流をそのまま通すため直列につなぎます。一方、電圧計は 2 点間の電圧を測るため並列につなぎます。",
+      "choices": [
+        {
+          "value": "直列につなぐ",
+          "display": "直列につなぐ"
+        },
+        {
+          "value": "並列につなぐ",
+          "display": "並列につなぐ"
+        },
+        {
+          "value": "電源の＋極だけにつなぐ",
+          "display": "電源の＋極だけにつなぐ"
+        }
+      ],
+      "answer": "直列につなぐ",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科教科書・電流計と電圧計",
+        "sourceFile": "physics.json"
+      }
+    },
+    {
+      "id": "physics-033",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "電気と磁気",
+      "prompt": "棒磁石のまわりにある磁界の向き（磁力線の向き）は、磁石の外ではどちらの極からどちらの極へ向かうと決められている？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "磁界の向きは、その場所に置いた方位磁針の N 極がさす向きと決められており、磁石の外では N 極から出て S 極へ向かいます。",
+      "choices": [
+        {
+          "value": "N極から出てS極に入る",
+          "display": "N極から出てS極に入る"
+        },
+        {
+          "value": "S極から出てN極に入る",
+          "display": "S極から出てN極に入る"
+        },
+        {
+          "value": "磁石の中央から両端へ向かう",
+          "display": "磁石の中央から両端へ向かう"
+        }
+      ],
+      "answer": "N極から出てS極に入る",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2・中3理科教科書・磁界",
+        "sourceFile": "physics.json"
+      }
+    },
+    {
+      "id": "physics-034",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "電気と磁気",
+      "prompt": "磁界の中で電流が受ける力の向きを逆にするには、電流と磁界の向きをどうすればよい？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "電流か磁界のどちらか一方だけを逆にすると力の向きが逆になります。両方を同時に逆にすると、力の向きは元のまま変わりません。",
+      "choices": [
+        {
+          "value": "電流と磁界のうちどちらか一方だけを逆にする",
+          "display": "電流と磁界のうちどちらか一方だけを逆にする"
+        },
+        {
+          "value": "電流と磁界の両方を同時に逆にする",
+          "display": "電流と磁界の両方を同時に逆にする"
+        },
+        {
+          "value": "電流を流す時間だけを長くする",
+          "display": "電流を流す時間だけを長くする"
+        }
+      ],
+      "answer": "電流と磁界のうちどちらか一方だけを逆にする",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2・中3理科教科書・電流が磁界から受ける力",
+        "sourceFile": "physics.json"
+      }
+    },
+    {
+      "id": "physics-035",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "電気と磁気",
+      "prompt": "コイルに棒磁石を出し入れして誘導電流を発生させるとき、より大きな誘導電流を流す方法はどれ？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "誘導電流はコイル内の磁界が変化するときに発生し、磁石を速く動かして磁界を急激に変化させるほど大きな電流が流れます。",
+      "choices": [
+        {
+          "value": "磁石をゆっくり動かす",
+          "display": "磁石をゆっくり動かす"
+        },
+        {
+          "value": "磁石を速く動かす",
+          "display": "磁石を速く動かす"
+        },
+        {
+          "value": "磁石をコイルの中で止める",
+          "display": "磁石をコイルの中で止める"
+        }
+      ],
+      "answer": "磁石を速く動かす",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2・中3理科教科書・電磁誘導",
+        "sourceFile": "physics.json"
+      }
+    },
+    {
+      "id": "physics-036",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "電気と磁気",
+      "prompt": "100 V の電圧を加えると 2 A の電流が流れる電気器具の消費電力は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "電力（W）は「電圧（V）× 電流（A）」で求められるため、100 × 2 = 200 W です。",
+      "choices": [
+        {
+          "value": "50 W",
+          "display": "50 W"
+        },
+        {
+          "value": "102 W",
+          "display": "102 W"
+        },
+        {
+          "value": "200 W",
+          "display": "200 W"
+        }
+      ],
+      "answer": "200 W",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2・中3理科教科書・電力",
+        "sourceFile": "physics.json"
+      }
+    },
+    {
+      "id": "physics-037",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "電気と磁気",
+      "prompt": "消費電力 500 W のドライヤーを 10 秒間使ったときに消費する電力量は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "電力量（J）は「電力（W）× 時間（秒）」で求めるため、500 × 10 = 5000 J になります。",
+      "choices": [
+        {
+          "value": "50 J",
+          "display": "50 J"
+        },
+        {
+          "value": "500 J",
+          "display": "500 J"
+        },
+        {
+          "value": "5000 J",
+          "display": "5000 J"
+        }
+      ],
+      "answer": "5000 J",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2・中3理科教科書・電力量と発熱量",
+        "sourceFile": "physics.json"
+      }
+    },
+    {
+      "id": "physics-038",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "電気と磁気",
+      "prompt": "6 Ω の抵抗器を 2 つ並列につないだとき、回路全体の合成抵抗の大きさは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "同じ抵抗値の抵抗器を 2 つ並列につなぐと電流の通り道が 2 倍になるため、全体の抵抗は半分の 3 Ω になります。",
+      "choices": [
+        {
+          "value": "3 Ω",
+          "display": "3 Ω"
+        },
+        {
+          "value": "6 Ω",
+          "display": "6 Ω"
+        },
+        {
+          "value": "12 Ω",
+          "display": "12 Ω"
+        }
+      ],
+      "answer": "3 Ω",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2・中3理科教科書・並列回路の抵抗",
+        "sourceFile": "physics.json"
+      }
+    },
+    {
+      "id": "physics-039",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "電気と磁気",
+      "prompt": "消費電力が 100 W で一定に保たれる電熱線を、使う時間だけ 2 倍にすると発生する熱量はどうなる？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "電熱線から発生する熱量（J）は「電力（W）× 時間（秒）」で求めるため、同じ電力であれば時間が 2 倍になると熱量も 2 倍になります。",
+      "choices": [
+        {
+          "value": "変わらない",
+          "display": "変わらない"
+        },
+        {
+          "value": "2 倍になる",
+          "display": "2 倍になる"
+        },
+        {
+          "value": "4 倍になる",
+          "display": "4 倍になる"
+        }
+      ],
+      "answer": "2 倍になる",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2・中3理科教科書・電流による発熱",
+        "sourceFile": "physics.json"
+      }
+    },
+    {
+      "id": "physics-040",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "電気と磁気",
+      "prompt": "日本の家庭用コンセントに届く電気（交流）の周波数は、東日本と西日本でどうなっている？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "日本の電力の周波数は、おおむね富士川などを境に東日本側が 50 Hz、西日本側が 60 Hz になっています。",
+      "choices": [
+        {
+          "value": "東日本が 50 Hz、西日本が 60 Hz",
+          "display": "東日本が 50 Hz、西日本が 60 Hz"
+        },
+        {
+          "value": "東日本が 60 Hz、西日本が 50 Hz",
+          "display": "東日本が 60 Hz、西日本が 50 Hz"
+        },
+        {
+          "value": "全国で同じ 50 Hz",
+          "display": "全国で同じ 50 Hz"
+        }
+      ],
+      "answer": "東日本が 50 Hz、西日本が 60 Hz",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2・中3理科教科書・直流と交流",
+        "sourceFile": "physics.json"
+      }
+    },
+    {
+      "id": "physics-041",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "電気と磁気",
+      "prompt": "導線の断面を 4 秒間に 12 C（クーロン）の電気量が通過したとき、流れている電流の大きさは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "電流の大きさ I（A）は 1 秒あたりに通過する電気量 q（C）で表されるため、I = q ÷ t = 12 ÷ 4 = 3 A になります。",
+      "choices": [
+        {
+          "value": "3 A",
+          "display": "3 A"
+        },
+        {
+          "value": "8 A",
+          "display": "8 A"
+        },
+        {
+          "value": "48 A",
+          "display": "48 A"
+        }
+      ],
+      "answer": "3 A",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校「物理基礎」教科書・電流と電気量",
+        "sourceFile": "physics.json"
+      }
+    },
+    {
+      "id": "physics-042",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "電気と磁気",
+      "prompt": "同じ材質・同じ温度で断面積が同じ導線の長さを 2 倍にすると、電気抵抗の大きさは何倍になる？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "導線の電気抵抗は長さに比例し、断面積に反比例します。そのため長さを 2 倍にすると抵抗も 2 倍になります。",
+      "choices": [
+        {
+          "value": "半分",
+          "display": "半分"
+        },
+        {
+          "value": "変わらない",
+          "display": "変わらない"
+        },
+        {
+          "value": "2 倍",
+          "display": "2 倍"
+        }
+      ],
+      "answer": "2 倍",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校「物理基礎」教科書・電気抵抗と抵抗率",
+        "sourceFile": "physics.json"
+      }
+    },
+    {
+      "id": "physics-043",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "電気と磁気",
+      "prompt": "同じ材質・同じ温度で長さが同じ導線の断面積を 2 倍にすると、電気抵抗の大きさは何倍になる？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "電気抵抗は断面積に反比例するため、通り道である断面積が 2 倍に広がると抵抗は 2分の1倍になります。",
+      "choices": [
+        {
+          "value": "2分の1倍",
+          "display": "2分の1倍"
+        },
+        {
+          "value": "2 倍",
+          "display": "2 倍"
+        },
+        {
+          "value": "4 倍",
+          "display": "4 倍"
+        }
+      ],
+      "answer": "2分の1倍",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校「物理基礎」教科書・電気抵抗と抵抗率",
+        "sourceFile": "physics.json"
+      }
+    },
+    {
+      "id": "physics-044",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "電気と磁気",
+      "prompt": "電気をよく通す「導体」と、ほとんど通さない「不導体（絶縁体）」の中間の性質をもつ物質を何という？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "ケイ素（シリコン）のように、温度や不純物などの条件によって電気の通しやすさが変わる性質をもつ物質を半導体といいます。",
+      "choices": [
+        {
+          "value": "超伝導体",
+          "display": "超伝導体"
+        },
+        {
+          "value": "半導体",
+          "display": "半導体"
+        },
+        {
+          "value": "電解質",
+          "display": "電解質"
+        }
+      ],
+      "answer": "半導体",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校「物理基礎」教科書・導体と半導体",
+        "sourceFile": "physics.json"
+      }
+    },
+    {
+      "id": "physics-045",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "電気と磁気",
+      "prompt": "抵抗値 10 Ω の抵抗に 2 A の電流を 5 秒間流したときに発生するジュール熱は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "ジュール熱は Q = I²Rt で求められるため、2² × 10 × 5 = 4 × 10 × 5 = 200 J になります。",
+      "choices": [
+        {
+          "value": "40 J",
+          "display": "40 J"
+        },
+        {
+          "value": "100 J",
+          "display": "100 J"
+        },
+        {
+          "value": "200 J",
+          "display": "200 J"
+        }
+      ],
+      "answer": "200 J",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校「物理基礎」教科書・ジュール熱",
+        "sourceFile": "physics.json"
+      }
+    },
+    {
+      "id": "physics-046",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "電気と磁気",
+      "prompt": "エネルギーの損失がない理想的な変圧器で、1次コイルの巻き数が 100 回、2次コイルの巻き数が 300 回のとき、1次側に 10 V の交流電圧をかけると 2次側の電圧は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "理想的な変圧器では 1次側と 2次側の電圧の比が巻き数の比に等しいため、巻き数が 3 倍なら電圧も 3 倍の 30 V になります。",
+      "choices": [
+        {
+          "value": "3.3 V",
+          "display": "3.3 V"
+        },
+        {
+          "value": "30 V",
+          "display": "30 V"
+        },
+        {
+          "value": "300 V",
+          "display": "300 V"
+        }
+      ],
+      "answer": "30 V",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校「物理基礎」教科書・交流と変圧器",
+        "sourceFile": "physics.json"
+      }
+    },
+    {
+      "id": "physics-047",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "電気と磁気",
+      "prompt": "電池の内部抵抗や導線の抵抗を考えないとき、電源の電圧を一定のまま抵抗器 1 つの抵抗値だけを 2 倍にすると、抵抗での消費電力はどうなる？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "電圧 V が一定のとき、消費電力は P = V² / R と表せるため、抵抗 R が 2 倍になると消費電力は 2分の1倍になります。",
+      "choices": [
+        {
+          "value": "2分の1倍になる",
+          "display": "2分の1倍になる"
+        },
+        {
+          "value": "2 倍になる",
+          "display": "2 倍になる"
+        },
+        {
+          "value": "4 倍になる",
+          "display": "4 倍になる"
+        }
+      ],
+      "answer": "2分の1倍になる",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校「物理基礎」教科書・電力と抵抗",
+        "sourceFile": "physics.json"
+      }
+    },
+    {
+      "id": "physics-048",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "電気と磁気",
+      "prompt": "電磁波のうち、可視光線よりも波長が長く、暖房器具やテレビのリモコンなどに利用されるものは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "赤外線は可視光線の赤色側より波長が長い電磁波で、熱作用が大きい性質があります。紫外線や X 線は可視光線より波長が短い電磁波です。",
+      "choices": [
+        {
+          "value": "紫外線",
+          "display": "紫外線"
+        },
+        {
+          "value": "赤外線",
+          "display": "赤外線"
+        },
+        {
+          "value": "X線",
+          "display": "X線"
+        }
+      ],
+      "answer": "赤外線",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校「物理基礎」教科書・電磁波",
+        "sourceFile": "physics.json"
+      }
+    },
+    {
+      "id": "physics-049",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "光",
+      "prompt": "光が平らな鏡で反射するとき、入射角と反射角の大きさの関係は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "光が鏡などの平らな面で反射するとき、入射角と反射角は同じ大きさになります。これを光の反射の法則といいます。",
+      "choices": [
+        {
+          "value": "等しい",
+          "display": "等しい"
+        },
+        {
+          "value": "入射角が大きい",
+          "display": "入射角が大きい"
+        },
+        {
+          "value": "反射角が大きい",
+          "display": "反射角が大きい"
+        }
+      ],
+      "answer": "等しい",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校理科教科書・光の反射",
+        "sourceFile": "physics.json"
+      }
+    },
+    {
+      "id": "physics-050",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "光",
+      "prompt": "光が空気中から水中へ斜めに入るとき、入射角と屈折角の大きさの関係は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "光が空気から水やガラスへ斜めに進むと、境界面の垂線に近づく向きに折れ曲がるため、屈折角は入射角より小さくなります。",
+      "choices": [
+        {
+          "value": "入射角と屈折角は等しい",
+          "display": "入射角と屈折角は等しい"
+        },
+        {
+          "value": "入射角の方が大きい",
+          "display": "入射角の方が大きい"
+        },
+        {
+          "value": "屈折角の方が大きい",
+          "display": "屈折角の方が大きい"
+        }
+      ],
+      "answer": "入射角の方が大きい",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校理科教科書・光の屈折",
+        "sourceFile": "physics.json"
+      }
+    },
+    {
+      "id": "physics-051",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "光",
+      "prompt": "光が水中から空気中へ斜めに出るとき、入射角と屈折角の大きさの関係は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "光が水から空気へ斜めに出るときは、境界面の垂線から離れる向きに曲がるため、屈折角が入射角より大きくなります。",
+      "choices": [
+        {
+          "value": "入射角の方が大きい",
+          "display": "入射角の方が大きい"
+        },
+        {
+          "value": "屈折角の方が大きい",
+          "display": "屈折角の方が大きい"
+        },
+        {
+          "value": "入射角と屈折角は等しい",
+          "display": "入射角と屈折角は等しい"
+        }
+      ],
+      "answer": "屈折角の方が大きい",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校理科教科書・光の屈折",
+        "sourceFile": "physics.json"
+      }
+    },
+    {
+      "id": "physics-052",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "光",
+      "prompt": "身長 160 cm の人が、垂直に立てた平面鏡の前に立って自分の全身を映すために必要な鏡の最小の縦の長さは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "光の反射の法則により、頭の先と足先からの光が反射して目に届く範囲は身長の半分の高さで足りるため、80 cm の鏡があれば全身を映せます。",
+      "choices": [
+        {
+          "value": "40 cm",
+          "display": "40 cm"
+        },
+        {
+          "value": "80 cm",
+          "display": "80 cm"
+        },
+        {
+          "value": "160 cm",
+          "display": "160 cm"
+        }
+      ],
+      "answer": "80 cm",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校理科教科書・平面鏡と像",
+        "sourceFile": "physics.json"
+      }
+    },
+    {
+      "id": "physics-053",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "光",
+      "prompt": "光が鏡面に対して垂直に（真上から）当たったとき、入射角は何度か？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "入射角は鏡の面との角度ではなく、鏡面に垂直な線（法線）と入射光がつくる角なので、垂直に当たったときは 0° です。",
+      "choices": [
+        {
+          "value": "0°",
+          "display": "0°"
+        },
+        {
+          "value": "45°",
+          "display": "45°"
+        },
+        {
+          "value": "90°",
+          "display": "90°"
+        }
+      ],
+      "answer": "0°",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校理科教科書・入射角の定義",
+        "sourceFile": "physics.json"
+      }
+    },
+    {
+      "id": "physics-054",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "光",
+      "prompt": "光が鏡面と 30° の角をなして（面から 30° 傾いて）当たったとき、反射角は何度か？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "入射角は鏡面に垂直な線（法線）との角度なので 90° - 30° = 60° となり、反射角も等しく 60° になります。",
+      "choices": [
+        {
+          "value": "30°",
+          "display": "30°"
+        },
+        {
+          "value": "60°",
+          "display": "60°"
+        },
+        {
+          "value": "90°",
+          "display": "90°"
+        }
+      ],
+      "answer": "60°",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校理科教科書・光の反射",
+        "sourceFile": "physics.json"
+      }
+    },
+    {
+      "id": "physics-055",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "光",
+      "prompt": "水底のコインを空気中から斜めに見ると、実際の深さよりどのように見える？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "コインから出た光が水面で空気側へ大きく屈折して目に届くため、光の延長線上にある実際より浅い場所に像が見えます。",
+      "choices": [
+        {
+          "value": "深い位置に沈んで見える",
+          "display": "深い位置に沈んで見える"
+        },
+        {
+          "value": "浅い位置に浮き上がって見える",
+          "display": "浅い位置に浮き上がって見える"
+        },
+        {
+          "value": "実際の深さと同じ位置に見える",
+          "display": "実際の深さと同じ位置に見える"
+        }
+      ],
+      "answer": "浅い位置に浮き上がって見える",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校理科教科書・光の屈折と見え方",
+        "sourceFile": "physics.json"
+      }
+    },
+    {
+      "id": "physics-056",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "光",
+      "prompt": "凸レンズの光軸に平行な光を入射させると、レンズを通った光は反対側のどこに集まる？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "凸レンズの光軸に平行な光は、レンズで屈折したあと 1 点に集まります。この点を焦点といいます。",
+      "choices": [
+        {
+          "value": "焦点",
+          "display": "焦点"
+        },
+        {
+          "value": "レンズの中心",
+          "display": "レンズの中心"
+        },
+        {
+          "value": "焦点の 2 倍の位置",
+          "display": "焦点の 2 倍の位置"
+        }
+      ],
+      "answer": "焦点",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校理科教科書・凸レンズ",
+        "sourceFile": "physics.json"
+      }
+    },
+    {
+      "id": "physics-057",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "光",
+      "prompt": "焦点距離 10 cm の凸レンズから 20 cm の位置に置いた物体の実像の大きさは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "物体を焦点距離の 2 倍の位置に置くと、反対側の焦点距離の 2 倍の位置に、物体と同じ大きさで上下左右が逆の実像ができます。",
+      "choices": [
+        {
+          "value": "物体より小さい",
+          "display": "物体より小さい"
+        },
+        {
+          "value": "物体と同じ大きさ",
+          "display": "物体と同じ大きさ"
+        },
+        {
+          "value": "物体より大きい",
+          "display": "物体より大きい"
+        }
+      ],
+      "answer": "物体と同じ大きさ",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校理科教科書・凸レンズでできる像",
+        "sourceFile": "physics.json"
+      }
+    },
+    {
+      "id": "physics-058",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "光",
+      "prompt": "凸レンズの焦点より内側に物体を置いたとき、レンズ越しに見える正立の拡大された像を何という？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "虚像は、光が実際に集まるのではなく、光を逆向きに延長した先に物体があるように見える像です。この問題のように凸レンズの焦点より内側に物体を置くと、正立で拡大された虚像が見えます。",
+      "choices": [
+        {
+          "value": "実像",
+          "display": "実像"
+        },
+        {
+          "value": "虚像",
+          "display": "虚像"
+        },
+        {
+          "value": "鏡像",
+          "display": "鏡像"
+        }
+      ],
+      "answer": "虚像",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校理科教科書・凸レンズでできる像",
+        "sourceFile": "physics.json"
+      }
+    },
+    {
+      "id": "physics-059",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "光",
+      "prompt": "凸レンズでスクリーンに実像を映しているとき、レンズの上半分を黒い紙でおおうと、スクリーン上の像はどうなる？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "物体の各点から出た光はレンズ全体を通ってスクリーンに集まるため、半分をおおっても通る光の量が減るだけで像の形は欠けずに暗く映ります。",
+      "choices": [
+        {
+          "value": "像の上半分が消える",
+          "display": "像の上半分が消える"
+        },
+        {
+          "value": "像の下半分が消える",
+          "display": "像の下半分が消える"
+        },
+        {
+          "value": "像全体の形は変わらず、少し暗くなる",
+          "display": "像全体の形は変わらず、少し暗くなる"
+        }
+      ],
+      "answer": "像全体の形は変わらず、少し暗くなる",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校理科教科書・凸レンズのしくみ",
+        "sourceFile": "physics.json"
+      }
+    },
+    {
+      "id": "physics-060",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "光",
+      "prompt": "物体を凸レンズの焦点距離の 2 倍より遠くに置いたとき、反対側のスクリーンにうつるはっきりした実像の向きと大きさは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "焦点距離の 2 倍より外側に物体があると、焦点と焦点距離の 2 倍の間に、上下左右が逆向き（倒立）で物体より小さい実像ができます。",
+      "choices": [
+        {
+          "value": "上下左右が逆向きで、物体より小さい",
+          "display": "上下左右が逆向きで、物体より小さい"
+        },
+        {
+          "value": "上下左右が逆向きで、物体より大きい",
+          "display": "上下左右が逆向きで、物体より大きい"
+        },
+        {
+          "value": "物体と同じ向きで、物体より小さい",
+          "display": "物体と同じ向きで、物体より小さい"
+        }
+      ],
+      "answer": "上下左右が逆向きで、物体より小さい",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校理科教科書・凸レンズでできる像",
+        "sourceFile": "physics.json"
+      }
+    },
+    {
+      "id": "physics-061",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "光",
+      "prompt": "光が境界面で全反射を起こすのは、どちらの媒質からどちらの媒質へ進むとき？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "全反射は屈折率の大きい媒質（水やガラス）から小さい媒質（空気）へ、大きな入射角で光が進むときに起こります。",
+      "choices": [
+        {
+          "value": "空気中から水中へ進むとき",
+          "display": "空気中から水中へ進むとき"
+        },
+        {
+          "value": "水中やガラス中から空気中へ進むとき",
+          "display": "水中やガラス中から空気中へ進むとき"
+        },
+        {
+          "value": "空気中からガラス中へ進むとき",
+          "display": "空気中からガラス中へ進むとき"
+        }
+      ],
+      "answer": "水中やガラス中から空気中へ進むとき",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校理科・高校物理基礎資料・全反射",
+        "sourceFile": "physics.json"
+      }
+    },
+    {
+      "id": "physics-062",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "光",
+      "prompt": "太陽の白い光をプリズムに通すと、赤や紫などいろいろな色の光に分かれる現象を何という？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "白い光が波長（色）ごとの屈折率の違いによって異なる角度に曲がり、虹のような色の帯（スペクトル）に分かれることを光の分散といいます。",
+      "choices": [
+        {
+          "value": "光の分散",
+          "display": "光の分散"
+        },
+        {
+          "value": "光の干渉",
+          "display": "光の干渉"
+        },
+        {
+          "value": "乱反射",
+          "display": "乱反射"
+        }
+      ],
+      "answer": "光の分散",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校理科・高校科学と人間生活・光のスペクトル",
+        "sourceFile": "physics.json"
+      }
+    },
+    {
+      "id": "physics-063",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "光",
+      "prompt": "太陽の光をプリズムで分けたとき、赤色の光と紫色の光ではどちらのほうが大きく屈折する（曲がる）？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "ガラスなどの中では波長の短い紫色の光ほど屈折率が大きくなるため、赤色の光よりも大きく曲がります。",
+      "choices": [
+        {
+          "value": "赤色の光",
+          "display": "赤色の光"
+        },
+        {
+          "value": "紫色の光",
+          "display": "紫色の光"
+        },
+        {
+          "value": "どちらも同じ角度だけ曲がる",
+          "display": "どちらも同じ角度だけ曲がる"
+        }
+      ],
+      "answer": "紫色の光",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校理科・高校物理基礎資料・光の分散",
+        "sourceFile": "physics.json"
+      }
+    },
+    {
+      "id": "physics-064",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "光",
+      "prompt": "表面がざらざらした紙などに光が当たって、いろいろな向きに反射する現象を何という？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "紙や壁のように細かい凹凸がある面では光がさまざまな向きに反射するため、どの方向からも物体を見ることができます。これを乱反射といいます。",
+      "choices": [
+        {
+          "value": "全反射",
+          "display": "全反射"
+        },
+        {
+          "value": "乱反射",
+          "display": "乱反射"
+        },
+        {
+          "value": "屈折",
+          "display": "屈折"
+        }
+      ],
+      "answer": "乱反射",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校理科教科書・光の反射",
+        "sourceFile": "physics.json"
+      }
+    },
+    {
+      "id": "physics-065",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "光",
+      "prompt": "真空中を進む光の速さは、1 秒間におよそ何 km か？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "真空中の光速は約 3.0 × 10⁸ m/s（秒速約 30 万 km）です。約 340 m/s は常温付近の空気中の音速にあたります。",
+      "choices": [
+        {
+          "value": "約 340 km",
+          "display": "約 340 km"
+        },
+        {
+          "value": "約 30 万 km",
+          "display": "約 30 万 km"
+        },
+        {
+          "value": "約 3000 km",
+          "display": "約 3000 km"
+        }
+      ],
+      "answer": "約 30 万 km",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校「物理基礎」・科学と人間生活・光の速さ",
+        "sourceFile": "physics.json"
+      }
+    },
+    {
+      "id": "physics-066",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "光",
+      "prompt": "光速 3.0×10⁸ m/s、太陽と地球の距離 1.5×10¹¹ m。光の到達時間は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "時間 = 距離 ÷ 速さ で計算すると、(1.5 × 10¹¹) ÷ (3.0 × 10⁸) = 0.5 × 10³ = 約 500 秒（約 8 分 20 秒）になります。",
+      "choices": [
+        {
+          "value": "約 50 秒",
+          "display": "約 50 秒"
+        },
+        {
+          "value": "約 500 秒",
+          "display": "約 500 秒"
+        },
+        {
+          "value": "約 5000 秒",
+          "display": "約 5000 秒"
+        }
+      ],
+      "answer": "約 500 秒",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校「物理基礎」・地学基礎・光速の計算",
+        "sourceFile": "physics.json"
+      }
+    },
+    {
+      "id": "physics-067",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "光",
+      "prompt": "人の目に見える光（可視光線）の中で、もっとも波長が長い色と短い色の組み合わせは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "可視光線は波長が約 380 nm〜780 nm の電磁波で、紫から青、緑、黄、赤の順に波長が長くなります。",
+      "choices": [
+        {
+          "value": "長いのが赤、短いのが紫",
+          "display": "長いのが赤、短いのが紫"
+        },
+        {
+          "value": "長いのが紫、短いのが赤",
+          "display": "長いのが紫、短いのが赤"
+        },
+        {
+          "value": "長いのが緑、短いのが黄",
+          "display": "長いのが緑、短いのが黄"
+        }
+      ],
+      "answer": "長いのが赤、短いのが紫",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校「物理基礎」・科学と人間生活・可視光線",
+        "sourceFile": "physics.json"
+      }
+    },
+    {
+      "id": "physics-068",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "光",
+      "prompt": "光が空気中から水中へ斜めに進むとき、光の「振動数」はどうなる？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "波が別の媒質に入るとき、進む速さと波長は変化しますが、1 秒あたりの波の回数である振動数は媒質が変わっても変化しません。",
+      "choices": [
+        {
+          "value": "大きくなる",
+          "display": "大きくなる"
+        },
+        {
+          "value": "小さくなる",
+          "display": "小さくなる"
+        },
+        {
+          "value": "変わらない",
+          "display": "変わらない"
+        }
+      ],
+      "answer": "変わらない",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校「物理基礎」教科書・波の屈折と振動数",
+        "sourceFile": "physics.json"
+      }
+    },
+    {
+      "id": "physics-069",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "光",
+      "prompt": "光が空気中から水中へ進むとき、光の速さは空気中と比べてどうなる？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "光は空気中に比べて、水やガラスなど屈折率の大きい物質中では進む速さが遅くなります。この速さの違いが屈折の原因です。",
+      "choices": [
+        {
+          "value": "速くなる",
+          "display": "速くなる"
+        },
+        {
+          "value": "遅くなる",
+          "display": "遅くなる"
+        },
+        {
+          "value": "変わらない",
+          "display": "変わらない"
+        }
+      ],
+      "answer": "遅くなる",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校「物理基礎」・科学と人間生活・光の屈折",
+        "sourceFile": "physics.json"
+      }
+    },
+    {
+      "id": "physics-070",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "光",
+      "prompt": "真空中を進む赤色の光と青色の光の速さを比べると、どちらが速い？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "真空中ではどの色の光（どの波長の電磁波）も約 3.0 × 10⁸ m/s の同じ速さで進みます。水中やガラス中では波長によって速さが異なります。",
+      "choices": [
+        {
+          "value": "赤色の光の方が速い",
+          "display": "赤色の光の方が速い"
+        },
+        {
+          "value": "青色の光の方が速い",
+          "display": "青色の光の方が速い"
+        },
+        {
+          "value": "どちらも同じ速さ",
+          "display": "どちらも同じ速さ"
+        }
+      ],
+      "answer": "どちらも同じ速さ",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校「物理基礎」教科書・光と電磁波",
+        "sourceFile": "physics.json"
+      }
+    },
+    {
+      "id": "physics-071",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "光",
+      "prompt": "光ファイバーで光を閉じ込めて送るとき、中心部（コア）とまわりを覆う部分（クラッド）の屈折率の関係は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "全反射は屈折率の大きい媒質から小さい媒質へ進むときに起こるため、光を通すコアの屈折率を外側のクラッドより大きくして光を閉じ込めます。",
+      "choices": [
+        {
+          "value": "コアの方がクラッドより大きい",
+          "display": "コアの方がクラッドより大きい"
+        },
+        {
+          "value": "クラッドの方がコアより大きい",
+          "display": "クラッドの方がコアより大きい"
+        },
+        {
+          "value": "コアとクラッドは同じ屈折率",
+          "display": "コアとクラッドは同じ屈折率"
+        }
+      ],
+      "answer": "コアの方がクラッドより大きい",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校「科学と人間生活」・物理基礎資料・光ファイバー",
+        "sourceFile": "physics.json"
+      }
+    },
+    {
+      "id": "physics-072",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "光",
+      "prompt": "電磁波を波長が長いものから順に並べたとき、正しい組み合わせはどれ？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "電磁波は波長の長い方から電波、赤外線、可視光線、紫外線、X線・γ線の順に並び、波長が短いほど振動数が高くなります。",
+      "choices": [
+        {
+          "value": "電波 → 赤外線 → 可視光線 → 紫外線",
+          "display": "電波 → 赤外線 → 可視光線 → 紫外線"
+        },
+        {
+          "value": "紫外線 → 可視光線 → 赤外線 → 電波",
+          "display": "紫外線 → 可視光線 → 赤外線 → 電波"
+        },
+        {
+          "value": "赤外線 → 電波 → 紫外線 → 可視光線",
+          "display": "赤外線 → 電波 → 紫外線 → 可視光線"
+        }
+      ],
+      "answer": "電波 → 赤外線 → 可視光線 → 紫外線",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校「物理基礎」教科書・電磁波のスペクトル",
+        "sourceFile": "physics.json"
+      }
+    },
+    {
+      "id": "physics-073",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "音",
+      "prompt": "音の高さを決めるのは、音源の振動の何という量？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "1 秒間に振動する回数である振動数が多いほど高い音になり、少ないほど低い音になります。振幅は音の大きさを決める要素です。",
+      "choices": [
+        {
+          "value": "振動数",
+          "display": "振動数"
+        },
+        {
+          "value": "振幅",
+          "display": "振幅"
+        },
+        {
+          "value": "音速",
+          "display": "音速"
+        }
+      ],
+      "answer": "振動数",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校理科教科書・音の性質",
+        "sourceFile": "physics.json"
+      }
+    },
+    {
+      "id": "physics-074",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "音",
+      "prompt": "音の大きさ（強弱）を決めるのは、音源の振動の何という量？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "振動の幅である振幅が大きいほど大きな音になり、小さいほど小さな音になります。振動数は音の高さを決める要素です。",
+      "choices": [
+        {
+          "value": "振動数",
+          "display": "振動数"
+        },
+        {
+          "value": "振幅",
+          "display": "振幅"
+        },
+        {
+          "value": "波長",
+          "display": "波長"
+        }
+      ],
+      "answer": "振幅",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校理科教科書・音の性質",
+        "sourceFile": "physics.json"
+      }
+    },
+    {
+      "id": "physics-075",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "音",
+      "prompt": "同じ太さ・同じ強さの張りのギターの弦で、おさえる位置を変えて振動する長さを短くすると、出る音の高さはどうなる？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "太さや張りが同じであれば、弦の振動する部分が短いほど振動数が増えるため、高い音が出ます。",
+      "choices": [
+        {
+          "value": "高くなる",
+          "display": "高くなる"
+        },
+        {
+          "value": "低くなる",
+          "display": "低くなる"
+        },
+        {
+          "value": "変わらない",
+          "display": "変わらない"
+        }
+      ],
+      "answer": "高くなる",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校理科教科書・弦の振動と音",
+        "sourceFile": "physics.json"
+      }
+    },
+    {
+      "id": "physics-076",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "音",
+      "prompt": "同じ長さ・同じ太さの弦を、さらに強く張ったときにはじいて出る音の高さはどうなる？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "同じ長さ・太さの弦であれば、強く張るほど弦の振動数が大きくなるため、より高い音が出ます。",
+      "choices": [
+        {
+          "value": "高くなる",
+          "display": "高くなる"
+        },
+        {
+          "value": "低くなる",
+          "display": "低くなる"
+        },
+        {
+          "value": "変わらない",
+          "display": "変わらない"
+        }
+      ],
+      "answer": "高くなる",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校理科教科書・弦の振動と音",
+        "sourceFile": "physics.json"
+      }
+    },
+    {
+      "id": "physics-077",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "音",
+      "prompt": "空気を抜いていくガラス容器内の時計の音は？（固体を通る振動は無視）",
+      "meaning": null,
+      "hint": null,
+      "explanation": "音は空気などの物質（媒質）の振動として伝わります。時計や容器の振動が固体を通して外へ伝わる影響を考えない条件では、空気を抜くほど音が小さくなり、真空中では伝わらなくなります。",
+      "choices": [
+        {
+          "value": "だんだん小さくなり聞こえなくなる",
+          "display": "だんだん小さくなり聞こえなくなる"
+        },
+        {
+          "value": "音の高さだけ高くなる",
+          "display": "音の高さだけ高くなる"
+        },
+        {
+          "value": "変わらない",
+          "display": "変わらない"
+        }
+      ],
+      "answer": "だんだん小さくなり聞こえなくなる",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校理科教科書・音の伝わり方",
+        "sourceFile": "physics.json"
+      }
+    },
+    {
+      "id": "physics-078",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "音",
+      "prompt": "15 ℃ 付近の空気中を伝わる音の速さは、秒速何 m 程度か？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "空気中の音速は気温によって少し変わりますが、15 ℃ の空気中では約 340 m/s です。",
+      "choices": [
+        {
+          "value": "約 34 m/s",
+          "display": "約 34 m/s"
+        },
+        {
+          "value": "約 340 m/s",
+          "display": "約 340 m/s"
+        },
+        {
+          "value": "約 3400 m/s",
+          "display": "約 3400 m/s"
+        }
+      ],
+      "answer": "約 340 m/s",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校理科教科書・音の速さ",
+        "sourceFile": "physics.json"
+      }
+    },
+    {
+      "id": "physics-079",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "音",
+      "prompt": "花火が光って 3 秒後に音が聞こえた。花火までの距離は？（音速 340 m/s）",
+      "meaning": null,
+      "hint": null,
+      "explanation": "光は非常に速くほぼ瞬間的に届くため、音が進んだ距離から 340 × 3 = 約 1020 m と求められます。",
+      "choices": [
+        {
+          "value": "約 340 m",
+          "display": "約 340 m"
+        },
+        {
+          "value": "約 680 m",
+          "display": "約 680 m"
+        },
+        {
+          "value": "約 1020 m",
+          "display": "約 1020 m"
+        }
+      ],
+      "answer": "約 1020 m",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校理科教科書・音の速さの計算",
+        "sourceFile": "physics.json"
+      }
+    },
+    {
+      "id": "physics-080",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "音",
+      "prompt": "横軸が時間を表すオシロスコープの波形で、山の高さ（振幅）は同じで横幅（波の間隔）がよりせまい音の特徴は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "横軸が時間のとき、波の間隔がせまいほど短い時間に多く振動しており振動数が大きいため、高い音を表します。",
+      "choices": [
+        {
+          "value": "より大きい音",
+          "display": "より大きい音"
+        },
+        {
+          "value": "より高い音",
+          "display": "より高い音"
+        },
+        {
+          "value": "より低い音",
+          "display": "より低い音"
+        }
+      ],
+      "answer": "より高い音",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校理科教科書・音の波形",
+        "sourceFile": "physics.json"
+      }
+    },
+    {
+      "id": "physics-081",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "音",
+      "prompt": "常温・常圧の空気、水、鉄の 3 つの物質の中を音が伝わるとき、もっとも音速が速いのはどれ？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "この問題で比べる常温・常圧では、鉄中の音速はおよそ 5000 m/s、水中はおよそ 1500 m/s、空気中はおよそ 340 m/s です。したがって、この三つの中では鉄が最も速くなります。",
+      "choices": [
+        {
+          "value": "空気",
+          "display": "空気"
+        },
+        {
+          "value": "水",
+          "display": "水"
+        },
+        {
+          "value": "鉄",
+          "display": "鉄"
+        }
+      ],
+      "answer": "鉄",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校理科・高校物理基礎資料・音速",
+        "sourceFile": "physics.json"
+      }
+    },
+    {
+      "id": "physics-082",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "音",
+      "prompt": "音速を 340 m/s とするとき、大きな壁に向かって声を出してから 2 秒後に反射音（やまびこ）が聞こえた。壁までの距離は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "2 秒間は音が壁まで行って戻ってくる往復の時間なので、片道は 1 秒です。そのため壁までの距離は 340 × 1 = 340 m になります。",
+      "choices": [
+        {
+          "value": "170 m",
+          "display": "170 m"
+        },
+        {
+          "value": "340 m",
+          "display": "340 m"
+        },
+        {
+          "value": "680 m",
+          "display": "680 m"
+        }
+      ],
+      "answer": "340 m",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校理科教科書・音の反射",
+        "sourceFile": "physics.json"
+      }
+    },
+    {
+      "id": "physics-083",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "音",
+      "prompt": "1 秒間に 440 回振動する「ラ」の音（440 Hz）が、0.5 秒間に振動する回数は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "振動数 440 Hz は 1 秒間に 440 回振動することを表すため、その半分の 0.5 秒間では 440 × 0.5 = 220 回振動します。",
+      "choices": [
+        {
+          "value": "220 回",
+          "display": "220 回"
+        },
+        {
+          "value": "440 回",
+          "display": "440 回"
+        },
+        {
+          "value": "880 回",
+          "display": "880 回"
+        }
+      ],
+      "answer": "220 回",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校理科・高校物理基礎・振動数",
+        "sourceFile": "physics.json"
+      }
+    },
+    {
+      "id": "physics-084",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "音",
+      "prompt": "振動数が 100 Hz の音源が 1 回の振動にかかる時間（周期）は何秒？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "周期 T（秒）と振動数 f（Hz）は逆数の関係（T = 1 / f）にあるため、1 ÷ 100 = 0.01 秒になります。",
+      "choices": [
+        {
+          "value": "0.01 秒",
+          "display": "0.01 秒"
+        },
+        {
+          "value": "0.1 秒",
+          "display": "0.1 秒"
+        },
+        {
+          "value": "100 秒",
+          "display": "100 秒"
+        }
+      ],
+      "answer": "0.01 秒",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校「物理基礎」・中学発展・周期と振動数",
+        "sourceFile": "physics.json"
+      }
+    },
+    {
+      "id": "physics-085",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "音",
+      "prompt": "人が耳で聞くことができる音（可聴域）の振動数のおよその範囲は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "人が聞き取れる音はおよそ 20 Hz から 20000 Hz（20 kHz）の間とされています。20000 Hz を超える高い音は超音波と呼ばれます。",
+      "choices": [
+        {
+          "value": "約 20 Hz 〜 20000 Hz",
+          "display": "約 20 Hz 〜 20000 Hz"
+        },
+        {
+          "value": "約 2 Hz 〜 200 Hz",
+          "display": "約 2 Hz 〜 200 Hz"
+        },
+        {
+          "value": "約 20000 Hz 以上のみ",
+          "display": "約 20000 Hz 以上のみ"
+        }
+      ],
+      "answer": "約 20 Hz 〜 20000 Hz",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校理科資料・高校物理基礎教科書・可聴域",
+        "sourceFile": "physics.json"
+      }
+    },
+    {
+      "id": "physics-086",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "音",
+      "prompt": "魚群探知機や医療用のエコー検査などで使われる、人の耳に聞こえないほど振動数が高い音波を何という？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "人の可聴域の上限（約 20000 Hz）を超える振動数をもつ音波を超音波といいます。直進性が高く反射しやすいため探知や検査に利用されます。",
+      "choices": [
+        {
+          "value": "電磁波",
+          "display": "電磁波"
+        },
+        {
+          "value": "超音波",
+          "display": "超音波"
+        },
+        {
+          "value": "低周波音",
+          "display": "低周波音"
+        }
+      ],
+      "answer": "超音波",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校理科・高校物理基礎資料・超音波",
+        "sourceFile": "physics.json"
+      }
+    },
+    {
+      "id": "physics-087",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "音",
+      "prompt": "空気の組成や圧力が同じで気温が 0 ℃ から 30 ℃ に上がると、空気中を伝わる音の速さはどうなる？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "空気中の音速は気温が高いほど速くなります。およそ「331.5 + 0.6t（m/s）」（t は摂氏温度）で表されます。",
+      "choices": [
+        {
+          "value": "速くなる",
+          "display": "速くなる"
+        },
+        {
+          "value": "遅くなる",
+          "display": "遅くなる"
+        },
+        {
+          "value": "気温によらず変わらない",
+          "display": "気温によらず変わらない"
+        }
+      ],
+      "answer": "速くなる",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校「物理基礎」・中学理科資料・音速と気温",
+        "sourceFile": "physics.json"
+      }
+    },
+    {
+      "id": "physics-088",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "音",
+      "prompt": "音の3要素のうち、音色は何の違いで生じる？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "音の 3 要素のうち、大きさは振幅、高さは振動数（周期）、音色は波形のかたちの違いに対応しています。",
+      "choices": [
+        {
+          "value": "波の振幅",
+          "display": "波の振幅"
+        },
+        {
+          "value": "波の周期",
+          "display": "波の周期"
+        },
+        {
+          "value": "波形のかたち",
+          "display": "波形のかたち"
+        }
+      ],
+      "answer": "波形のかたち",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校理科・高校物理基礎・音の 3 要素",
+        "sourceFile": "physics.json"
+      }
+    },
+    {
+      "id": "physics-089",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "音",
+      "prompt": "音速 340 m/s の空気中を振動数 170 Hz の音が伝わるとき、その音波の波長は何 m か？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "波の基本式 v = fλ より、波長 λ = v ÷ f = 340 ÷ 170 = 2 m になります。",
+      "choices": [
+        {
+          "value": "0.5 m",
+          "display": "0.5 m"
+        },
+        {
+          "value": "2 m",
+          "display": "2 m"
+        },
+        {
+          "value": "5 m",
+          "display": "5 m"
+        }
+      ],
+      "answer": "2 m",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校「物理基礎」教科書・波の基本式",
+        "sourceFile": "physics.json"
+      }
+    },
+    {
+      "id": "physics-090",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "音",
+      "prompt": "振動数 200 Hz で波長 1.7 m の音波が空気中を伝わるとき、この音の速さは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "波の速さは v = fλ で求められるため、200 × 1.7 = 340 m/s になります。",
+      "choices": [
+        {
+          "value": "170 m/s",
+          "display": "170 m/s"
+        },
+        {
+          "value": "340 m/s",
+          "display": "340 m/s"
+        },
+        {
+          "value": "680 m/s",
+          "display": "680 m/s"
+        }
+      ],
+      "answer": "340 m/s",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校「物理基礎」教科書・波の基本式",
+        "sourceFile": "physics.json"
+      }
+    },
+    {
+      "id": "physics-091",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "音",
+      "prompt": "振動数が 440 Hz のおんさと 443 Hz のおんさを同時に鳴らしたとき、1 秒間に聞こえるうなりの回数は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "1 秒あたりのうなりの回数は、2 つの音の振動数の差 |f₁ - f₂| に等しくなるため、443 - 440 = 3 回になります。",
+      "choices": [
+        {
+          "value": "1 回",
+          "display": "1 回"
+        },
+        {
+          "value": "3 回",
+          "display": "3 回"
+        },
+        {
+          "value": "6 回",
+          "display": "6 回"
+        }
+      ],
+      "answer": "3 回",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校「物理基礎」教科書・音のうなり",
+        "sourceFile": "physics.json"
+      }
+    },
+    {
+      "id": "physics-092",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "音",
+      "prompt": "同じ固有振動数をもつおんさを 2 つ並べて一方だけをたたくと、離して置いたもう一方のおんさも自然に鳴り始める現象は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "物体がもつ固有振動数と同じ振動数の音や振動を外から受けると、激しく振動し始める現象を共鳴（共振）といいます。",
+      "choices": [
+        {
+          "value": "うなり",
+          "display": "うなり"
+        },
+        {
+          "value": "共鳴（共振）",
+          "display": "共鳴（共振）"
+        },
+        {
+          "value": "全反射",
+          "display": "全反射"
+        }
+      ],
+      "answer": "共鳴（共振）",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校「物理基礎」教科書・共鳴",
+        "sourceFile": "physics.json"
+      }
+    },
+    {
+      "id": "physics-093",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "音",
+      "prompt": "一端が閉じ、他端が開いている閉管にできる基本振動について、空気の変位の定常波では、管の閉じた端と開いた端はそれぞれ何になる？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "空気の変位について見ると、閉管では空気が動けない閉じた端が変位の節になり、空気が大きく動ける開いた端（開口端）が変位の腹になります。",
+      "choices": [
+        {
+          "value": "閉じた端が節、開いた端が腹",
+          "display": "閉じた端が節、開いた端が腹"
+        },
+        {
+          "value": "閉じた端が腹、開いた端が節",
+          "display": "閉じた端が腹、開いた端が節"
+        },
+        {
+          "value": "両端とも節",
+          "display": "両端とも節"
+        }
+      ],
+      "answer": "閉じた端が節、開いた端が腹",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校「物理基礎」教科書・気柱の共鳴",
+        "sourceFile": "physics.json"
+      }
+    },
+    {
+      "id": "physics-094",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "音",
+      "prompt": "開口端補正を考えないとき、長さ 0.5 m の閉管にできる基本振動（もっとも波長の長い定常波）の波長は何 m？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "閉管の基本振動では管の長さ L の中に 4分の1 波長が入るため、波長 λ = 4L = 4 × 0.5 = 2 m になります。",
+      "choices": [
+        {
+          "value": "0.5 m",
+          "display": "0.5 m"
+        },
+        {
+          "value": "1 m",
+          "display": "1 m"
+        },
+        {
+          "value": "2 m",
+          "display": "2 m"
+        }
+      ],
+      "answer": "2 m",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校「物理基礎」教科書・閉管の固有振動",
+        "sourceFile": "physics.json"
+      }
+    },
+    {
+      "id": "physics-095",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "音",
+      "prompt": "開口端補正を考えないとき、両端が開いている長さ 0.5 m の開管にできる基本振動の波長は何 m？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "開管の基本振動では管の両端が腹・中央が節となり、管の長さ L の中に 2分の1 波長が入るため、波長 λ = 2L = 2 × 0.5 = 1 m になります。",
+      "choices": [
+        {
+          "value": "0.5 m",
+          "display": "0.5 m"
+        },
+        {
+          "value": "1 m",
+          "display": "1 m"
+        },
+        {
+          "value": "2 m",
+          "display": "2 m"
+        }
+      ],
+      "answer": "1 m",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校「物理基礎」教科書・開管の固有振動",
+        "sourceFile": "physics.json"
+      }
+    },
+    {
+      "id": "physics-096",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "音",
+      "prompt": "両端を固定した長さ 0.5 m の弦をはじいたとき、弦全体にできる基本振動（腹が 1 つだけできる振動）の波長は何 m？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "両端が固定された弦の基本振動では、弦の長さ L の中に 2分の1 波長が入るため、波長 λ = 2L = 2 × 0.5 = 1 m になります。",
+      "choices": [
+        {
+          "value": "0.25 m",
+          "display": "0.25 m"
+        },
+        {
+          "value": "0.5 m",
+          "display": "0.5 m"
+        },
+        {
+          "value": "1 m",
+          "display": "1 m"
+        }
+      ],
+      "answer": "1 m",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校「物理基礎」教科書・弦の固有振動",
+        "sourceFile": "physics.json"
+      }
+    }
+  ]
+}

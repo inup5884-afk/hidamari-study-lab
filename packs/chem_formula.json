@@ -1,0 +1,3000 @@
+{
+  "schemaVersion": 1,
+  "pack": {
+    "id": "study.content.chem_formula",
+    "version": 1,
+    "title": "化学式と化学変化",
+    "mode": "single",
+    "gradeBand": [
+      "中2",
+      "中3",
+      "高1"
+    ],
+    "settings": {
+      "choiceCount": 3,
+      "shuffleEachPresentation": true
+    },
+    "source": {
+      "path": "content/chem_formula.json",
+      "adoptionStatus": "DONE"
+    }
+  },
+  "items": [
+    {
+      "id": "chem_formula-001",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "化学式",
+      "prompt": "「水」の化学式は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "水は水素原子2個と酸素原子1個が結びついた H2O です。H2O2 は過酸化水素を表します。",
+      "choices": [
+        {
+          "value": "H2O",
+          "display": "H₂O"
+        },
+        {
+          "value": "HO2",
+          "display": "HO₂"
+        },
+        {
+          "value": "H2O2",
+          "display": "H₂O₂"
+        }
+      ],
+      "answer": "H2O",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科教科書・化学変化と原子・分子",
+        "sourceFile": "chem_formula.json"
+      }
+    },
+    {
+      "id": "chem_formula-002",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "化学式",
+      "prompt": "「二酸化炭素」の化学式は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "二酸化炭素は炭素原子1個に酸素原子2個が結びついた CO2 です。CO は一酸化炭素を表します。",
+      "choices": [
+        {
+          "value": "CO",
+          "display": "CO"
+        },
+        {
+          "value": "CO2",
+          "display": "CO₂"
+        },
+        {
+          "value": "C2O",
+          "display": "C₂O"
+        }
+      ],
+      "answer": "CO2",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科教科書・化学変化と原子・分子",
+        "sourceFile": "chem_formula.json"
+      }
+    },
+    {
+      "id": "chem_formula-003",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "化学式",
+      "prompt": "空気中に約21％含まれる気体「酸素（分子）」の化学式は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "気体の酸素は酸素原子2個が結びついた分子で、化学式は O2 です。O3 はオゾン、N2 は窒素を表します。",
+      "choices": [
+        {
+          "value": "O3",
+          "display": "O₃"
+        },
+        {
+          "value": "N2",
+          "display": "N₂"
+        },
+        {
+          "value": "O2",
+          "display": "O₂"
+        }
+      ],
+      "answer": "O2",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科教科書・化学変化と原子・分子",
+        "sourceFile": "chem_formula.json"
+      }
+    },
+    {
+      "id": "chem_formula-004",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "化学式",
+      "prompt": "空気の約78％を占める気体「窒素（分子）」の化学式は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "気体の窒素は窒素原子2個からなる分子で、化学式は N2 です。NO2 は二酸化窒素、NH3 はアンモニアを表します。",
+      "choices": [
+        {
+          "value": "N2",
+          "display": "N₂"
+        },
+        {
+          "value": "NO2",
+          "display": "NO₂"
+        },
+        {
+          "value": "NH3",
+          "display": "NH₃"
+        }
+      ],
+      "answer": "N2",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科教科書・化学変化と原子・分子",
+        "sourceFile": "chem_formula.json"
+      }
+    },
+    {
+      "id": "chem_formula-005",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "化学式",
+      "prompt": "最も軽い気体「水素（分子）」の化学式は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "気体の水素は水素原子2個が結びついた分子で、化学式は H2 です。He はヘリウムの元素記号、H2S は硫化水素の化学式です。",
+      "choices": [
+        {
+          "value": "He",
+          "display": "He"
+        },
+        {
+          "value": "H2",
+          "display": "H₂"
+        },
+        {
+          "value": "H2S",
+          "display": "H₂S"
+        }
+      ],
+      "answer": "H2",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科教科書・化学変化と原子・分子",
+        "sourceFile": "chem_formula.json"
+      }
+    },
+    {
+      "id": "chem_formula-006",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "化学式",
+      "prompt": "食塩の主成分である「塩化ナトリウム」の化学式は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "塩化ナトリウムはナトリウムと塩素が 1：1 の割合で結びついた NaCl です。KCl は塩化カリウムを表します。",
+      "choices": [
+        {
+          "value": "Na2Cl",
+          "display": "Na₂Cl"
+        },
+        {
+          "value": "KCl",
+          "display": "KCl"
+        },
+        {
+          "value": "NaCl",
+          "display": "NaCl"
+        }
+      ],
+      "answer": "NaCl",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科教科書・化学変化と原子・分子",
+        "sourceFile": "chem_formula.json"
+      }
+    },
+    {
+      "id": "chem_formula-007",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "化学式",
+      "prompt": "熱分解の実験で用いる「炭酸水素ナトリウム」の化学式は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "重曹とも呼ばれる炭酸水素ナトリウムの化学式は NaHCO3 です。熱分解で残る炭酸ナトリウムは Na2CO3 です。",
+      "choices": [
+        {
+          "value": "NaHCO3",
+          "display": "NaHCO₃"
+        },
+        {
+          "value": "Na2CO3",
+          "display": "Na₂CO₃"
+        },
+        {
+          "value": "NaCO3",
+          "display": "NaCO₃"
+        }
+      ],
+      "answer": "NaHCO3",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科教科書・物質の成り立ち",
+        "sourceFile": "chem_formula.json"
+      }
+    },
+    {
+      "id": "chem_formula-008",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "化学式",
+      "prompt": "銅を空気中で十分に加熱してできる黒色の「酸化銅(II)」の化学式は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "黒色の酸化銅(II)は銅原子と酸素原子が 1：1 で結びついた CuO です。銅原子2個と酸素原子1個の Cu2O は酸化銅(I)で赤色です。",
+      "choices": [
+        {
+          "value": "Cu2O",
+          "display": "Cu₂O"
+        },
+        {
+          "value": "CuO",
+          "display": "CuO"
+        },
+        {
+          "value": "CuO2",
+          "display": "CuO₂"
+        }
+      ],
+      "answer": "CuO",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科教科書・化学変化と質量",
+        "sourceFile": "chem_formula.json"
+      }
+    },
+    {
+      "id": "chem_formula-009",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "化学変化",
+      "prompt": "鉄粉と硫黄の粉末を混ぜて加熱したときにできる黒色の物質は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "鉄と硫黄が化合すると、もとの鉄や硫黄とは性質の異なる黒色の硫化鉄ができます。塩化鉄は鉄と塩素の化合物です。",
+      "choices": [
+        {
+          "value": "酸化鉄",
+          "display": "酸化鉄"
+        },
+        {
+          "value": "塩化鉄",
+          "display": "塩化鉄"
+        },
+        {
+          "value": "硫化鉄",
+          "display": "硫化鉄"
+        }
+      ],
+      "answer": "硫化鉄",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科教科書・物質どうしの化学変化",
+        "sourceFile": "chem_formula.json"
+      }
+    },
+    {
+      "id": "chem_formula-010",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "化学変化",
+      "prompt": "酸化銀を加熱して分解したときに発生する気体は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "酸化銀（Ag2O）を加熱すると、銀（Ag）と酸素（O2）に分解されます。発生した酸素は火のついた線香を激しく燃やします。",
+      "choices": [
+        {
+          "value": "酸素",
+          "display": "酸素"
+        },
+        {
+          "value": "水素",
+          "display": "水素"
+        },
+        {
+          "value": "二酸化炭素",
+          "display": "二酸化炭素"
+        }
+      ],
+      "answer": "酸素",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科教科書・物質の分解",
+        "sourceFile": "chem_formula.json"
+      }
+    },
+    {
+      "id": "chem_formula-011",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "化学変化",
+      "prompt": "酸化銀を加熱して十分に分解したあと、試験管の底に残る物質は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "酸化銀が熱分解されると酸素が気体として出ていき、試験管には白い粉末状の銀が残ります。ガラス棒などでこすると金属光沢が見られます。",
+      "choices": [
+        {
+          "value": "銅",
+          "display": "銅"
+        },
+        {
+          "value": "銀",
+          "display": "銀"
+        },
+        {
+          "value": "炭酸ナトリウム",
+          "display": "炭酸ナトリウム"
+        }
+      ],
+      "answer": "銀",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科教科書・物質の分解",
+        "sourceFile": "chem_formula.json"
+      }
+    },
+    {
+      "id": "chem_formula-012",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "化学変化",
+      "prompt": "炭酸水素ナトリウムを加熱して分解したときに発生する、石灰水を白くにごらせる気体は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "炭酸水素ナトリウムの熱分解では、炭酸ナトリウム・水・二酸化炭素ができます。このうち二酸化炭素は石灰水を白くにごらせる性質があります。",
+      "choices": [
+        {
+          "value": "酸素",
+          "display": "酸素"
+        },
+        {
+          "value": "アンモニア",
+          "display": "アンモニア"
+        },
+        {
+          "value": "二酸化炭素",
+          "display": "二酸化炭素"
+        }
+      ],
+      "answer": "二酸化炭素",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科教科書・物質の分解",
+        "sourceFile": "chem_formula.json"
+      }
+    },
+    {
+      "id": "chem_formula-013",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "化学変化",
+      "prompt": "炭酸水素ナトリウムを加熱して分解したあと、試験管内に残る白色の固体は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "炭酸水素ナトリウム（NaHCO3）が熱分解すると、試験管内には炭酸ナトリウム（Na2CO3）という白色の固体が残ります。もとの物質より水に溶けやすく強いアルカリ性を示します。",
+      "choices": [
+        {
+          "value": "炭酸ナトリウム",
+          "display": "炭酸ナトリウム"
+        },
+        {
+          "value": "水酸化ナトリウム",
+          "display": "水酸化ナトリウム"
+        },
+        {
+          "value": "塩化ナトリウム",
+          "display": "塩化ナトリウム"
+        }
+      ],
+      "answer": "炭酸ナトリウム",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科教科書・物質の分解",
+        "sourceFile": "chem_formula.json"
+      }
+    },
+    {
+      "id": "chem_formula-014",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "化学変化",
+      "prompt": "水に少量の水酸化ナトリウムを溶かして電気分解したとき、陰極（−極）側に発生する気体は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "水の電気分解では、陰極側に水素（H2）、陽極側に酸素（O2）が発生します。水酸化ナトリウムは純水に電流を流れやすくするために加えます。",
+      "choices": [
+        {
+          "value": "酸素",
+          "display": "酸素"
+        },
+        {
+          "value": "水素",
+          "display": "水素"
+        },
+        {
+          "value": "塩素",
+          "display": "塩素"
+        }
+      ],
+      "answer": "水素",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科教科書・物質の分解",
+        "sourceFile": "chem_formula.json"
+      }
+    },
+    {
+      "id": "chem_formula-015",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "化学変化",
+      "prompt": "水の電気分解で発生する気体の体積の割合「水素：酸素」は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "水（H2O）2分子が電気分解されると水素（H2）2分子と酸素（O2）1分子ができるため、発生する気体の体積比は 水素：酸素 ＝ 2：1 になります。",
+      "choices": [
+        {
+          "value": "1：2",
+          "display": "1：2"
+        },
+        {
+          "value": "1：1",
+          "display": "1：1"
+        },
+        {
+          "value": "2：1",
+          "display": "2：1"
+        }
+      ],
+      "answer": "2：1",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科教科書・化学変化と原子・分子",
+        "sourceFile": "chem_formula.json"
+      }
+    },
+    {
+      "id": "chem_formula-016",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "化学変化",
+      "prompt": "マグネシウムのリボンを空気中で激しく燃やしたときにできる白い物質は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "マグネシウムは空気中の酸素と激しく化合して、白い酸化マグネシウム（MgO）になります。反応後の質量は結びついた酸素の分だけ大きくなります。",
+      "choices": [
+        {
+          "value": "酸化マグネシウム",
+          "display": "酸化マグネシウム"
+        },
+        {
+          "value": "硫化マグネシウム",
+          "display": "硫化マグネシウム"
+        },
+        {
+          "value": "塩化マグネシウム",
+          "display": "塩化マグネシウム"
+        }
+      ],
+      "answer": "酸化マグネシウム",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科教科書・酸化と還元",
+        "sourceFile": "chem_formula.json"
+      }
+    },
+    {
+      "id": "chem_formula-017",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "イオン",
+      "prompt": "原子の内部にあり、マイナスの電気を帯びているとても小さな粒は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "原子はプラスの電気を帯びた原子核と、そのまわりにあるマイナスの電気を帯びた電子でできています。陽子はプラスの電気をもち、中性子は電気を帯びていません。",
+      "choices": [
+        {
+          "value": "陽子",
+          "display": "陽子"
+        },
+        {
+          "value": "電子",
+          "display": "電子"
+        },
+        {
+          "value": "中性子",
+          "display": "中性子"
+        }
+      ],
+      "answer": "電子",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2〜中3理科教科書・原子のつくり",
+        "sourceFile": "chem_formula.json"
+      }
+    },
+    {
+      "id": "chem_formula-018",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "イオン",
+      "prompt": "原子の中心にあり、プラスの電気を帯びている部分を何という？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "原子核には陽子があり、多くの原子核には電気を帯びない中性子もあります。通常の水素原子の原子核は陽子1個からなります。原子核のまわりをマイナスの電子が取り巻いています。",
+      "choices": [
+        {
+          "value": "電子",
+          "display": "電子"
+        },
+        {
+          "value": "分子",
+          "display": "分子"
+        },
+        {
+          "value": "原子核",
+          "display": "原子核"
+        }
+      ],
+      "answer": "原子核",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2〜中3理科教科書・原子のつくり",
+        "sourceFile": "chem_formula.json"
+      }
+    },
+    {
+      "id": "chem_formula-019",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "イオン",
+      "prompt": "原子核を構成する粒のうち、プラスの電気を帯びているものは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "原子核を構成する粒のうち、陽子はプラスの電気を帯びています。中性子は電気を帯びず、電子は原子核のまわりにあるマイナスの粒子です。通常の水素原子の原子核には中性子がありません。",
+      "choices": [
+        {
+          "value": "陽子",
+          "display": "陽子"
+        },
+        {
+          "value": "中性子",
+          "display": "中性子"
+        },
+        {
+          "value": "電子",
+          "display": "電子"
+        }
+      ],
+      "answer": "陽子",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2〜中3理科教科書・原子のつくり",
+        "sourceFile": "chem_formula.json"
+      }
+    },
+    {
+      "id": "chem_formula-020",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "イオン",
+      "prompt": "原子や原子の集まりが、電子の過不足によって電気を帯びた粒子を何という？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "原子が電子を失ったり受け取ったりして電気を帯びたものをイオンといいます。分子はいくつかの原子が結びついた電気的に中性の粒子です。",
+      "choices": [
+        {
+          "value": "分子",
+          "display": "分子"
+        },
+        {
+          "value": "イオン",
+          "display": "イオン"
+        },
+        {
+          "value": "原子核",
+          "display": "原子核"
+        }
+      ],
+      "answer": "イオン",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2〜中3理科教科書・水溶液とイオン",
+        "sourceFile": "chem_formula.json"
+      }
+    },
+    {
+      "id": "chem_formula-021",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "イオン",
+      "prompt": "次のうち、電流が流れる水溶液は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "食塩（塩化ナトリウム）は水に溶けると陽イオンと陰イオンに分かれるため電流が流れます。砂糖やエタノールはイオンに分かれないため電流が流れません。",
+      "choices": [
+        {
+          "value": "砂糖水",
+          "display": "砂糖水"
+        },
+        {
+          "value": "エタノール水溶液",
+          "display": "エタノール水溶液"
+        },
+        {
+          "value": "食塩水",
+          "display": "食塩水"
+        }
+      ],
+      "answer": "食塩水",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2〜中3理科教科書・水溶液と電流",
+        "sourceFile": "chem_formula.json"
+      }
+    },
+    {
+      "id": "chem_formula-022",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "イオン",
+      "prompt": "次のうち、水に溶かしてもイオンに分かれず、電流が流れない物質は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "砂糖は非電解質と呼ばれ、水に溶けても分子のまま散らばるため電流が流れません。塩化ナトリウムや塩化銅は水に溶けるとイオンに分かれます。",
+      "choices": [
+        {
+          "value": "砂糖（スクロース）",
+          "display": "砂糖（スクロース）"
+        },
+        {
+          "value": "塩化ナトリウム",
+          "display": "塩化ナトリウム"
+        },
+        {
+          "value": "塩化銅",
+          "display": "塩化銅"
+        }
+      ],
+      "answer": "砂糖（スクロース）",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2〜中3理科教科書・水溶液と電流",
+        "sourceFile": "chem_formula.json"
+      }
+    },
+    {
+      "id": "chem_formula-023",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "イオン",
+      "prompt": "電流が流れる水溶液中で、＋極（陽極）の方へ引き寄せられるのはどちらのイオン？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "異なる種類の電気どうしは引き合うため、マイナスの電気を帯びた陰イオンは＋極へ引かれます。プラスの陽イオンは−極へ引き寄せられます。",
+      "choices": [
+        {
+          "value": "陽イオン",
+          "display": "陽イオン"
+        },
+        {
+          "value": "陰イオン",
+          "display": "陰イオン"
+        },
+        {
+          "value": "分子",
+          "display": "分子"
+        }
+      ],
+      "answer": "陰イオン",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2〜中3理科教科書・水溶液とイオン",
+        "sourceFile": "chem_formula.json"
+      }
+    },
+    {
+      "id": "chem_formula-024",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "イオン",
+      "prompt": "水の電気分解で、純粋な水に少量の水酸化ナトリウムを加える主な理由は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "純粋な水はほとんど電離しないため電流が流れにくいです。水酸化ナトリウムを加えると水中にイオンが増え、電気分解が進みやすくなります。",
+      "choices": [
+        {
+          "value": "水を早く凍らせるため",
+          "display": "水を早く凍らせるため"
+        },
+        {
+          "value": "二酸化炭素を吸収するため",
+          "display": "二酸化炭素を吸収するため"
+        },
+        {
+          "value": "電気を通しやすくするため",
+          "display": "電気を通しやすくするため"
+        }
+      ],
+      "answer": "電気を通しやすくするため",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科教科書・水の電気分解",
+        "sourceFile": "chem_formula.json"
+      }
+    },
+    {
+      "id": "chem_formula-025",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "物質の性質",
+      "prompt": "水に非常によく溶け、刺激臭があって空気より軽く、水溶液がアルカリ性を示す気体は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "アンモニアは特有の刺激臭をもつ無色の気体で、空気より軽いため上方置換法で集めます。水に溶けるとアルカリ性を示します。",
+      "choices": [
+        {
+          "value": "アンモニア",
+          "display": "アンモニア"
+        },
+        {
+          "value": "二酸化炭素",
+          "display": "二酸化炭素"
+        },
+        {
+          "value": "塩素",
+          "display": "塩素"
+        }
+      ],
+      "answer": "アンモニア",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科教科書・気体の性質",
+        "sourceFile": "chem_formula.json"
+      }
+    },
+    {
+      "id": "chem_formula-026",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "物質の性質",
+      "prompt": "空気より密度が小さく水に溶けやすいアンモニアを集めるのに適した気体の集め方は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "アンモニアは空気より軽く水に非常に溶けやすいため、口を下に向けた容器に上側からためる上方置換法で集めます。",
+      "choices": [
+        {
+          "value": "下方置換法",
+          "display": "下方置換法"
+        },
+        {
+          "value": "上方置換法",
+          "display": "上方置換法"
+        },
+        {
+          "value": "水上置換法",
+          "display": "水上置換法"
+        }
+      ],
+      "answer": "上方置換法",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科教科書・気体の集め方",
+        "sourceFile": "chem_formula.json"
+      }
+    },
+    {
+      "id": "chem_formula-027",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "物質の性質",
+      "prompt": "鉄と硫黄の加熱でできた硫化鉄にうすい塩酸を加えたとき、発生する腐卵臭のある気体は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "硫化鉄（FeS）にうすい塩酸を加えると、独特の腐卵臭をもつ有毒な硫化水素（H2S）が発生します。もとの鉄に塩酸を加えるとにおいのない水素が出ます。",
+      "choices": [
+        {
+          "value": "水素",
+          "display": "水素"
+        },
+        {
+          "value": "塩素",
+          "display": "塩素"
+        },
+        {
+          "value": "硫化水素",
+          "display": "硫化水素"
+        }
+      ],
+      "answer": "硫化水素",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科教科書・物質どうしの化学変化",
+        "sourceFile": "chem_formula.json"
+      }
+    },
+    {
+      "id": "chem_formula-028",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "物質の性質",
+      "prompt": "鉄と硫黄を加熱してできた硫化鉄の性質として正しいのは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "鉄と硫黄が化合してできる硫化鉄は、鉄とは異なる物質です。混合物のように磁石で鉄だけを取り出すことはできません。",
+      "choices": [
+        {
+          "value": "磁石につかない",
+          "display": "磁石につかない"
+        },
+        {
+          "value": "鉄と同じ銀白色だ",
+          "display": "鉄と同じ銀白色だ"
+        },
+        {
+          "value": "水にすぐ溶ける",
+          "display": "水にすぐ溶ける"
+        }
+      ],
+      "answer": "磁石につかない",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科教科書・物質どうしの化学変化",
+        "sourceFile": "chem_formula.json"
+      }
+    },
+    {
+      "id": "chem_formula-029",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "物質の性質",
+      "prompt": "塩化コバルト紙は、水（水分）にふれると青色から何色に変化する？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "乾燥した状態で青色の塩化コバルト紙は、水にふれると桃色（赤色）に変化します。化学変化で水が生じたかの確認によく使われます。",
+      "choices": [
+        {
+          "value": "緑色",
+          "display": "緑色"
+        },
+        {
+          "value": "桃色",
+          "display": "桃色"
+        },
+        {
+          "value": "黒色",
+          "display": "黒色"
+        }
+      ],
+      "answer": "桃色",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科教科書・物質の分解",
+        "sourceFile": "chem_formula.json"
+      }
+    },
+    {
+      "id": "chem_formula-030",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "物質の性質",
+      "prompt": "鉄、銅、アルミニウムなどに共通してみられる「たたいてのばすと薄く広がる性質」を何という？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "金属をたたいて薄く広げられる性質を展性、引きのばして線状にできる性質を延性といいます。金属光沢や電気伝導性なども金属に共通の性質です。",
+      "choices": [
+        {
+          "value": "延性",
+          "display": "延性"
+        },
+        {
+          "value": "磁性",
+          "display": "磁性"
+        },
+        {
+          "value": "展性",
+          "display": "展性"
+        }
+      ],
+      "answer": "展性",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科教科書・金属の性質",
+        "sourceFile": "chem_formula.json"
+      }
+    },
+    {
+      "id": "chem_formula-031",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "物質の性質",
+      "prompt": "鉄が酸素とゆっくり結びついてできるさびを防ぐために、表面に亜鉛などをめっきする主な目的は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "鉄のさびは酸素や水と反応する酸化によって進みます。塗装などで表面をおおうと、鉄が空気中の酸素や水に直接ふれにくくなります。亜鉛めっきは表面をおおうほか、傷がついた場合にも亜鉛が先に酸化して鉄を守る働きがあります。",
+      "choices": [
+        {
+          "value": "酸素や水とふれさせないため",
+          "display": "酸素や水とふれさせないため"
+        },
+        {
+          "value": "磁石につきやすくするため",
+          "display": "磁石につきやすくするため"
+        },
+        {
+          "value": "質量を軽くするため",
+          "display": "質量を軽くするため"
+        }
+      ],
+      "answer": "酸素や水とふれさせないため",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科教科書・酸化と生活",
+        "sourceFile": "chem_formula.json"
+      }
+    },
+    {
+      "id": "chem_formula-032",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "物質の性質",
+      "prompt": "使い捨てカイロが温かくなるのは、主に鉄粉のどんな化学変化による発熱を利用している？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "使い捨てカイロでは、鉄粉が空気中の酸素と結びついて酸化するときに出る熱を利用しています。食塩や水などはこの酸化を速める役割を果たしています。",
+      "choices": [
+        {
+          "value": "還元",
+          "display": "還元"
+        },
+        {
+          "value": "酸化",
+          "display": "酸化"
+        },
+        {
+          "value": "熱分解",
+          "display": "熱分解"
+        }
+      ],
+      "answer": "酸化",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科教科書・化学変化と熱",
+        "sourceFile": "chem_formula.json"
+      }
+    },
+    {
+      "id": "chem_formula-033",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "化学式",
+      "prompt": "「アンモニア」の化学式は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "アンモニアは窒素原子1個と水素原子3個からなる分子で、化学式は NH3 です。NH4+ はアンモニウムイオンのイオン式です。",
+      "choices": [
+        {
+          "value": "NH4",
+          "display": "NH₄"
+        },
+        {
+          "value": "N3H",
+          "display": "N₃H"
+        },
+        {
+          "value": "NH3",
+          "display": "NH₃"
+        }
+      ],
+      "answer": "NH3",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3理科教科書・気体とイオン",
+        "sourceFile": "chem_formula.json"
+      }
+    },
+    {
+      "id": "chem_formula-034",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "化学式",
+      "prompt": "塩酸にとけている気体「塩化水素」の化学式は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "塩化水素は水素原子1個と塩素原子1個が結びついた HCl です。水に溶かした水溶液を塩酸と呼びます。",
+      "choices": [
+        {
+          "value": "HCl",
+          "display": "HCl"
+        },
+        {
+          "value": "H2Cl",
+          "display": "H₂Cl"
+        },
+        {
+          "value": "NaCl",
+          "display": "NaCl"
+        }
+      ],
+      "answer": "HCl",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3理科教科書・酸とアルカリ",
+        "sourceFile": "chem_formula.json"
+      }
+    },
+    {
+      "id": "chem_formula-035",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "化学式",
+      "prompt": "「水酸化ナトリウム」の化学式は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "水酸化ナトリウムは Na+ と水酸化物イオン OH- が 1：1 で結びついた NaOH です。代表的な強いアルカリ性の物質です。",
+      "choices": [
+        {
+          "value": "Na(OH)2",
+          "display": "Na(OH)₂"
+        },
+        {
+          "value": "NaOH",
+          "display": "NaOH"
+        },
+        {
+          "value": "Na2OH",
+          "display": "Na₂OH"
+        }
+      ],
+      "answer": "NaOH",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3理科教科書・酸とアルカリ",
+        "sourceFile": "chem_formula.json"
+      }
+    },
+    {
+      "id": "chem_formula-036",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "化学式",
+      "prompt": "「硫酸」の化学式は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "硫酸の化学式は H2SO4 です。1分子あたり最大2個の水素イオン（H+）を出せる2価の酸です。",
+      "choices": [
+        {
+          "value": "HSO4",
+          "display": "HSO₄"
+        },
+        {
+          "value": "H2SO3",
+          "display": "H₂SO₃"
+        },
+        {
+          "value": "H2SO4",
+          "display": "H₂SO₄"
+        }
+      ],
+      "answer": "H2SO4",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3理科教科書・酸とアルカリ",
+        "sourceFile": "chem_formula.json"
+      }
+    },
+    {
+      "id": "chem_formula-037",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "化学式",
+      "prompt": "石灰水の溶質である「水酸化カルシウム」の化学式は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "水酸化カルシウムは Ca2+ 1個と OH- 2個が結びついているため、OH をかっこでくくって Ca(OH)2 と書きます。",
+      "choices": [
+        {
+          "value": "Ca(OH)2",
+          "display": "Ca(OH)₂"
+        },
+        {
+          "value": "CaOH2",
+          "display": "CaOH₂"
+        },
+        {
+          "value": "Ca2OH",
+          "display": "Ca₂OH"
+        }
+      ],
+      "answer": "Ca(OH)2",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3理科教科書・酸とアルカリ",
+        "sourceFile": "chem_formula.json"
+      }
+    },
+    {
+      "id": "chem_formula-038",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "化学式",
+      "prompt": "電気分解の実験でよく使う「塩化銅(II)」の化学式は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "塩化銅(II)は2価の銅イオン（Cu2+）1個と1価の塩化物イオン（Cl-）2個からなり、化学式は CuCl2 です。",
+      "choices": [
+        {
+          "value": "CuCl",
+          "display": "CuCl"
+        },
+        {
+          "value": "CuCl2",
+          "display": "CuCl₂"
+        },
+        {
+          "value": "Cu2Cl",
+          "display": "Cu₂Cl"
+        }
+      ],
+      "answer": "CuCl2",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3理科教科書・化学変化とイオン",
+        "sourceFile": "chem_formula.json"
+      }
+    },
+    {
+      "id": "chem_formula-039",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "化学式",
+      "prompt": "鉄と硫黄が 1：1 で化合してできる「硫化鉄(II)」の化学式は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "鉄原子と硫黄原子が 1：1 の割合で結びついた硫化鉄(II)の化学式は FeS です。FeS2 は二硫化鉄を表します。",
+      "choices": [
+        {
+          "value": "Fe2S",
+          "display": "Fe₂S"
+        },
+        {
+          "value": "FeS2",
+          "display": "FeS₂"
+        },
+        {
+          "value": "FeS",
+          "display": "FeS"
+        }
+      ],
+      "answer": "FeS",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3理科教科書・化学変化と化学式",
+        "sourceFile": "chem_formula.json"
+      }
+    },
+    {
+      "id": "chem_formula-040",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "化学式",
+      "prompt": "炭酸水素ナトリウムの熱分解で生じる「炭酸ナトリウム」の化学式は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "炭酸ナトリウムはナトリウムイオン2個と炭酸イオン1個が結びついた Na2CO3 です。NaHCO3 は炭酸水素ナトリウムを表します。",
+      "choices": [
+        {
+          "value": "Na2CO3",
+          "display": "Na₂CO₃"
+        },
+        {
+          "value": "NaCO3",
+          "display": "NaCO₃"
+        },
+        {
+          "value": "NaHCO3",
+          "display": "NaHCO₃"
+        }
+      ],
+      "answer": "Na2CO3",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3理科教科書・化学変化と化学式",
+        "sourceFile": "chem_formula.json"
+      }
+    },
+    {
+      "id": "chem_formula-041",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "化学変化",
+      "prompt": "炭素電極を用いて塩化銅水溶液を電気分解したとき、陰極（−極）の表面に付着する赤褐色の物質は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "水溶液中の銅イオン（Cu2+）が陰極に引き寄せられて電子を2個受け取り、赤褐色の金属の銅となって付着します。",
+      "choices": [
+        {
+          "value": "塩素",
+          "display": "塩素"
+        },
+        {
+          "value": "銅",
+          "display": "銅"
+        },
+        {
+          "value": "酸化銅",
+          "display": "酸化銅"
+        }
+      ],
+      "answer": "銅",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3理科教科書・電気分解とイオン",
+        "sourceFile": "chem_formula.json"
+      }
+    },
+    {
+      "id": "chem_formula-042",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "化学変化",
+      "prompt": "炭素電極を用いて塩化銅水溶液を電気分解したとき、陽極（＋極）から発生する刺激臭のある気体は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "塩化物イオン（Cl-）が陽極で電子を放出して塩素原子になり、2個結びついて塩素（Cl2）の気体として発生します。",
+      "choices": [
+        {
+          "value": "水素",
+          "display": "水素"
+        },
+        {
+          "value": "酸素",
+          "display": "酸素"
+        },
+        {
+          "value": "塩素",
+          "display": "塩素"
+        }
+      ],
+      "answer": "塩素",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3理科教科書・電気分解とイオン",
+        "sourceFile": "chem_formula.json"
+      }
+    },
+    {
+      "id": "chem_formula-043",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "化学変化",
+      "prompt": "亜鉛の小片にうすい塩酸を加えたとき、泡となって発生する気体は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "亜鉛やマグネシウムなどの金属はうすい塩酸と反応して溶け、水素の気体を発生します。銅や銀はうすい塩酸には溶けません。",
+      "choices": [
+        {
+          "value": "水素",
+          "display": "水素"
+        },
+        {
+          "value": "塩素",
+          "display": "塩素"
+        },
+        {
+          "value": "二酸化炭素",
+          "display": "二酸化炭素"
+        }
+      ],
+      "answer": "水素",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3理科教科書・酸と金属の反応",
+        "sourceFile": "chem_formula.json"
+      }
+    },
+    {
+      "id": "chem_formula-044",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "化学変化",
+      "prompt": "石灰石（炭酸カルシウム）にうすい塩酸を加えたときに発生する気体は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "炭酸カルシウム（CaCO3）にうすい塩酸を加えると二酸化炭素（CO2）が発生します。実験室で二酸化炭素をつくるときの定番の反応です。",
+      "choices": [
+        {
+          "value": "水素",
+          "display": "水素"
+        },
+        {
+          "value": "二酸化炭素",
+          "display": "二酸化炭素"
+        },
+        {
+          "value": "塩素",
+          "display": "塩素"
+        }
+      ],
+      "answer": "二酸化炭素",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3理科教科書・気体の発生",
+        "sourceFile": "chem_formula.json"
+      }
+    },
+    {
+      "id": "chem_formula-045",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "化学変化",
+      "prompt": "塩酸と水酸化ナトリウム水溶液を過不足なく中和させたときにできる塩（えん）は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "H+ と OH- が結びついて水（H2O）が生じます。Na+ と Cl- は水溶液中に残り、水を蒸発させると塩化ナトリウムの結晶が得られます。",
+      "choices": [
+        {
+          "value": "硫酸ナトリウム",
+          "display": "硫酸ナトリウム"
+        },
+        {
+          "value": "炭酸ナトリウム",
+          "display": "炭酸ナトリウム"
+        },
+        {
+          "value": "塩化ナトリウム",
+          "display": "塩化ナトリウム"
+        }
+      ],
+      "answer": "塩化ナトリウム",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3理科教科書・中和と塩",
+        "sourceFile": "chem_formula.json"
+      }
+    },
+    {
+      "id": "chem_formula-046",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "化学変化",
+      "prompt": "うすい硫酸と水酸化バリウム水溶液を混ぜて中和させたとき、白い沈殿として生じる塩（えん）は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "バリウムイオンと硫酸イオンが結びつくと、水に非常に溶けにくい硫酸バリウム（BaSO4）の白色沈殿が生じます。",
+      "choices": [
+        {
+          "value": "硫酸バリウム",
+          "display": "硫酸バリウム"
+        },
+        {
+          "value": "塩化バリウム",
+          "display": "塩化バリウム"
+        },
+        {
+          "value": "水酸化ナトリウム",
+          "display": "水酸化ナトリウム"
+        }
+      ],
+      "answer": "硫酸バリウム",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3理科教科書・中和と塩",
+        "sourceFile": "chem_formula.json"
+      }
+    },
+    {
+      "id": "chem_formula-047",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "化学変化",
+      "prompt": "石灰水に二酸化炭素を通したとき、白くにごる原因となる新しくできた物質は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "石灰水に含まれる水酸化カルシウムと二酸化炭素が反応すると、水に溶けにくい炭酸カルシウム（CaCO3）の粒ができて白くにごります。",
+      "choices": [
+        {
+          "value": "酸化カルシウム",
+          "display": "酸化カルシウム"
+        },
+        {
+          "value": "炭酸カルシウム",
+          "display": "炭酸カルシウム"
+        },
+        {
+          "value": "塩化カルシウム",
+          "display": "塩化カルシウム"
+        }
+      ],
+      "answer": "炭酸カルシウム",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3理科教科書・塩の生成",
+        "sourceFile": "chem_formula.json"
+      }
+    },
+    {
+      "id": "chem_formula-048",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "化学変化",
+      "prompt": "亜鉛板と銅板をうすい塩酸に入れた電池で、溶け出す（−極の）金属は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "亜鉛は銅より陽イオンになりやすいため、電子を放出して亜鉛イオン（Zn2+）となり、うすい塩酸の中へ溶け出します。",
+      "choices": [
+        {
+          "value": "銅板",
+          "display": "銅板"
+        },
+        {
+          "value": "どちらも溶けない",
+          "display": "どちらも溶けない"
+        },
+        {
+          "value": "亜鉛板",
+          "display": "亜鉛板"
+        }
+      ],
+      "answer": "亜鉛板",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3理科教科書・化学電池とイオン",
+        "sourceFile": "chem_formula.json"
+      }
+    },
+    {
+      "id": "chem_formula-049",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "イオン",
+      "prompt": "酸性の水溶液に共通して含まれている陽イオンは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "塩酸や硫酸など酸性の水溶液には、電離によって生じた水素イオン（H+）が共通して含まれています。水酸化物イオン（OH-）はアルカリ性の水溶液に共通します。",
+      "choices": [
+        {
+          "value": "水素イオン",
+          "display": "水素イオン"
+        },
+        {
+          "value": "水酸化物イオン",
+          "display": "水酸化物イオン"
+        },
+        {
+          "value": "ナトリウムイオン",
+          "display": "ナトリウムイオン"
+        }
+      ],
+      "answer": "水素イオン",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3理科教科書・酸とアルカリ",
+        "sourceFile": "chem_formula.json"
+      }
+    },
+    {
+      "id": "chem_formula-050",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "イオン",
+      "prompt": "アルカリ性の水溶液に共通して含まれている陰イオンは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "水酸化ナトリウムやアンモニアなどのアルカリ性の水溶液には水酸化物イオン（OH-）が含まれています。赤色リトマス紙を青く変えるなどアルカリ性の性質のもとになります。",
+      "choices": [
+        {
+          "value": "塩化物イオン",
+          "display": "塩化物イオン"
+        },
+        {
+          "value": "水酸化物イオン",
+          "display": "水酸化物イオン"
+        },
+        {
+          "value": "水素イオン",
+          "display": "水素イオン"
+        }
+      ],
+      "answer": "水酸化物イオン",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3理科教科書・酸とアルカリ",
+        "sourceFile": "chem_formula.json"
+      }
+    },
+    {
+      "id": "chem_formula-051",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "イオン",
+      "prompt": "「水素イオン」を表すイオン式は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "水素原子が電子を1個失ってできる1価の陽イオンは H+ と表します。OH- は水酸化物イオンのイオン式です。",
+      "choices": [
+        {
+          "value": "H-",
+          "display": "H-"
+        },
+        {
+          "value": "OH-",
+          "display": "OH-"
+        },
+        {
+          "value": "H+",
+          "display": "H+"
+        }
+      ],
+      "answer": "H+",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3理科教科書・イオン式",
+        "sourceFile": "chem_formula.json"
+      }
+    },
+    {
+      "id": "chem_formula-052",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "イオン",
+      "prompt": "「水酸化物イオン」を表すイオン式は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "酸素原子と水素原子の集まりがマイナスの電気を帯びた1価の陰イオンが OH- です。O2- は酸化物イオンを表します。",
+      "choices": [
+        {
+          "value": "OH-",
+          "display": "OH-"
+        },
+        {
+          "value": "H+",
+          "display": "H+"
+        },
+        {
+          "value": "O2-",
+          "display": "O₂-"
+        }
+      ],
+      "answer": "OH-",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3理科教科書・イオン式",
+        "sourceFile": "chem_formula.json"
+      }
+    },
+    {
+      "id": "chem_formula-053",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "イオン",
+      "prompt": "「ナトリウムイオン」を表すイオン式は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "ナトリウム原子は電子を1個失って1価の陽イオンになりやすいため、イオン式は Na+ となります。",
+      "choices": [
+        {
+          "value": "Na-",
+          "display": "Na-"
+        },
+        {
+          "value": "Na+",
+          "display": "Na+"
+        },
+        {
+          "value": "Na2+",
+          "display": "Na₂+"
+        }
+      ],
+      "answer": "Na+",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3理科教科書・イオン式",
+        "sourceFile": "chem_formula.json"
+      }
+    },
+    {
+      "id": "chem_formula-054",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "イオン",
+      "prompt": "「塩化物イオン」を表すイオン式は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "塩素原子は電子を1個受け取って1価の陰イオンになりやすいため、イオン式は Cl- となります。",
+      "choices": [
+        {
+          "value": "Cl+",
+          "display": "Cl+"
+        },
+        {
+          "value": "Cl2-",
+          "display": "Cl₂-"
+        },
+        {
+          "value": "Cl-",
+          "display": "Cl-"
+        }
+      ],
+      "answer": "Cl-",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3理科教科書・イオン式",
+        "sourceFile": "chem_formula.json"
+      }
+    },
+    {
+      "id": "chem_formula-055",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "イオン",
+      "prompt": "「アンモニウムイオン」を表すイオン式は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "アンモニア分子（NH3）に水素イオン（H+）が結びついてできる1価の陽イオンは NH4+ と表します。",
+      "choices": [
+        {
+          "value": "NH4+",
+          "display": "NH₄+"
+        },
+        {
+          "value": "NH3+",
+          "display": "NH₃+"
+        },
+        {
+          "value": "NH4-",
+          "display": "NH₄-"
+        }
+      ],
+      "answer": "NH4+",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3理科教科書・イオン式",
+        "sourceFile": "chem_formula.json"
+      }
+    },
+    {
+      "id": "chem_formula-056",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "イオン",
+      "prompt": "中和で水ができるとき、H+ と OH- が結びつく数の比は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "1個の水素イオン（H+）と1個の水酸化物イオン（OH-）が結びついて1個の水分子（H2O）ができるため、数の割合は 1：1 です。",
+      "choices": [
+        {
+          "value": "2：1",
+          "display": "2：1"
+        },
+        {
+          "value": "1：1",
+          "display": "1：1"
+        },
+        {
+          "value": "1：2",
+          "display": "1：2"
+        }
+      ],
+      "answer": "1：1",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3理科教科書・中和とイオン",
+        "sourceFile": "chem_formula.json"
+      }
+    },
+    {
+      "id": "chem_formula-057",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "物質の性質",
+      "prompt": "硫酸銅(II)を水に溶かしたとき、銅イオン（Cu2+）によって水溶液は何色になる？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "水溶液中の銅イオン（Cu2+）は青色を示すため、硫酸銅(II)水溶液は青色を示します。塩化銅(II)水溶液も十分にうすいときは青色に見えますが、濃いときは緑色がかって見えます。",
+      "choices": [
+        {
+          "value": "黄色",
+          "display": "黄色"
+        },
+        {
+          "value": "無色",
+          "display": "無色"
+        },
+        {
+          "value": "青色",
+          "display": "青色"
+        }
+      ],
+      "answer": "青色",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3理科教科書・イオンと水溶液",
+        "sourceFile": "chem_formula.json"
+      }
+    },
+    {
+      "id": "chem_formula-058",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "物質の性質",
+      "prompt": "塩素（Cl2）の気体が水に溶けた水を、赤いインクで染めた布につけるとどうなる？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "塩素には強い漂白・殺菌作用があるため、水に溶かした塩素水は赤いインクの色などを抜いて脱色します。",
+      "choices": [
+        {
+          "value": "脱色される",
+          "display": "脱色される"
+        },
+        {
+          "value": "さらに濃く染まる",
+          "display": "さらに濃く染まる"
+        },
+        {
+          "value": "黒くこげる",
+          "display": "黒くこげる"
+        }
+      ],
+      "answer": "脱色される",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3理科教科書・電気分解と気体の性質",
+        "sourceFile": "chem_formula.json"
+      }
+    },
+    {
+      "id": "chem_formula-059",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "物質の性質",
+      "prompt": "BTB 溶液に加えた後の混合液が pH 5程度のとき、BTB 溶液は何色になる？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "BTB 溶液の変色域は pH 6.0～7.6 です。加えた後の混合液が pH 5程度なら変色域より低いため黄色、中性付近では緑色、変色域を超えてアルカリ性になると青色になります。",
+      "choices": [
+        {
+          "value": "青色",
+          "display": "青色"
+        },
+        {
+          "value": "黄色",
+          "display": "黄色"
+        },
+        {
+          "value": "緑色",
+          "display": "緑色"
+        }
+      ],
+      "answer": "黄色",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3理科教科書・酸とアルカリ",
+        "sourceFile": "chem_formula.json"
+      }
+    },
+    {
+      "id": "chem_formula-060",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "物質の性質",
+      "prompt": "アルカリ性の水溶液に青色リトマス紙をつけるとどうなる？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "アルカリ性の水溶液は赤色リトマス紙を青色に変えますが、もともと青色のリトマス紙につけても青色のまま変化しません。",
+      "choices": [
+        {
+          "value": "赤色に変わる",
+          "display": "赤色に変わる"
+        },
+        {
+          "value": "無色に脱色される",
+          "display": "無色に脱色される"
+        },
+        {
+          "value": "青色のまま変化しない",
+          "display": "青色のまま変化しない"
+        }
+      ],
+      "answer": "青色のまま変化しない",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3理科教科書・酸とアルカリ",
+        "sourceFile": "chem_formula.json"
+      }
+    },
+    {
+      "id": "chem_formula-061",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "物質の性質",
+      "prompt": "うすい塩酸やうすい硫酸に入れても反応せず、水素を発生しない金属は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "マグネシウムや亜鉛はうすい酸と反応して水素を発生しますが、銅はイオンになりにくいためうすい塩酸やうすい硫酸とは反応しません。",
+      "choices": [
+        {
+          "value": "銅",
+          "display": "銅"
+        },
+        {
+          "value": "マグネシウム",
+          "display": "マグネシウム"
+        },
+        {
+          "value": "亜鉛",
+          "display": "亜鉛"
+        }
+      ],
+      "answer": "銅",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3理科教科書・金属とイオン",
+        "sourceFile": "chem_formula.json"
+      }
+    },
+    {
+      "id": "chem_formula-062",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "物質の性質",
+      "prompt": "ナトリウムイオンと塩化物イオンを含む水溶液を蒸発させて乾かすと、再び出てくる結晶は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "食塩は水に溶けてイオンに分かれていますが、水を蒸発させると Na+ と Cl- が再び結びつき、もとの塩化ナトリウムの結晶に戻ります。",
+      "choices": [
+        {
+          "value": "水酸化ナトリウム",
+          "display": "水酸化ナトリウム"
+        },
+        {
+          "value": "塩化ナトリウム",
+          "display": "塩化ナトリウム"
+        },
+        {
+          "value": "炭酸ナトリウム",
+          "display": "炭酸ナトリウム"
+        }
+      ],
+      "answer": "塩化ナトリウム",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3理科教科書・電解質とイオン",
+        "sourceFile": "chem_formula.json"
+      }
+    },
+    {
+      "id": "chem_formula-063",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "物質の性質",
+      "prompt": "塩酸と水酸化ナトリウム水溶液を混ぜて中和反応が進むとき、水溶液の温度はどうなる？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "中和反応は熱を放出する発熱反応であるため、酸とアルカリが反応して水ができると水溶液の温度は上がります。",
+      "choices": [
+        {
+          "value": "下がる",
+          "display": "下がる"
+        },
+        {
+          "value": "変わらない",
+          "display": "変わらない"
+        },
+        {
+          "value": "上がる",
+          "display": "上がる"
+        }
+      ],
+      "answer": "上がる",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3理科教科書・中和と熱",
+        "sourceFile": "chem_formula.json"
+      }
+    },
+    {
+      "id": "chem_formula-064",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "物質の性質",
+      "prompt": "塩化アンモニウムと水酸化バリウムを混ぜて反応させると、容器の温度はどうなる？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "塩化アンモニウムと水酸化バリウムの反応は代表的な吸熱反応であり、周囲から熱を吸収するため容器が冷たくなります。",
+      "choices": [
+        {
+          "value": "下がる",
+          "display": "下がる"
+        },
+        {
+          "value": "上がる",
+          "display": "上がる"
+        },
+        {
+          "value": "変わらない",
+          "display": "変わらない"
+        }
+      ],
+      "answer": "下がる",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2〜中3理科教科書・吸熱反応",
+        "sourceFile": "chem_formula.json"
+      }
+    },
+    {
+      "id": "chem_formula-065",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "化学式",
+      "prompt": "石灰石や大理石の主成分である「炭酸カルシウム」の化学式（組成式）は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "炭酸カルシウムは 2価の Ca2+ と 2価の炭酸イオンが 1：1 で結びついた CaCO3 です。貝殻や卵の殻などにも含まれています。",
+      "choices": [
+        {
+          "value": "Ca2CO3",
+          "display": "Ca₂CO₃"
+        },
+        {
+          "value": "CaCO3",
+          "display": "CaCO₃"
+        },
+        {
+          "value": "Ca(CO3)2",
+          "display": "Ca(CO₃)₂"
+        }
+      ],
+      "answer": "CaCO3",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校「化学基礎」教科書・組成式",
+        "sourceFile": "chem_formula.json"
+      }
+    },
+    {
+      "id": "chem_formula-066",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "化学式",
+      "prompt": "化学実験で使われる強塩基「水酸化バリウム」の化学式（組成式）は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "バリウムイオン（Ba2+）1個に対して水酸化物イオン（OH-）2個が結びつくため、OH をかっこで囲んで Ba(OH)2 と表します。",
+      "choices": [
+        {
+          "value": "BaOH",
+          "display": "BaOH"
+        },
+        {
+          "value": "BaOH2",
+          "display": "BaOH₂"
+        },
+        {
+          "value": "Ba(OH)2",
+          "display": "Ba(OH)₂"
+        }
+      ],
+      "answer": "Ba(OH)2",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校「化学基礎」教科書・代表的な塩基",
+        "sourceFile": "chem_formula.json"
+      }
+    },
+    {
+      "id": "chem_formula-067",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "化学式",
+      "prompt": "塩化物イオンの検出に用いられる「硝酸銀」の化学式（組成式）は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "銀イオン（Ag+）と硝酸イオン（NO3-）が 1：1 で結びついた硝酸銀の化学式は AgNO3 です。塩化物イオンと反応して白色の塩化銀（AgCl）の沈殿をつくります。",
+      "choices": [
+        {
+          "value": "AgNO3",
+          "display": "AgNO₃"
+        },
+        {
+          "value": "Ag(NO3)2",
+          "display": "Ag(NO₃)₂"
+        },
+        {
+          "value": "Ag2NO3",
+          "display": "Ag₂NO₃"
+        }
+      ],
+      "answer": "AgNO3",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校「化学基礎」教科書・組成式とイオン",
+        "sourceFile": "chem_formula.json"
+      }
+    },
+    {
+      "id": "chem_formula-068",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "化学式",
+      "prompt": "食酢の酸味の成分である「酢酸」の示性式は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "酢酸の示性式は CH3COOH で、-COOH（カルボキシ基）が酸性の性質に関わります。CH3OH はメタノール、HCOOH はギ酸を表します。",
+      "choices": [
+        {
+          "value": "CH3OH",
+          "display": "CH₃OH"
+        },
+        {
+          "value": "CH3COOH",
+          "display": "CH₃COOH"
+        },
+        {
+          "value": "HCOOH",
+          "display": "HCOOH"
+        }
+      ],
+      "answer": "CH3COOH",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校「化学基礎」教科書・代表的な弱酸",
+        "sourceFile": "chem_formula.json"
+      }
+    },
+    {
+      "id": "chem_formula-069",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "化学式",
+      "prompt": "酸素の同素体であり、特有のにおいをもつ「オゾン」の化学式は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "オゾンは酸素原子3個からなる分子で、化学式は O3 です。酸素原子2個からなる酸素（O2）とは同素体の関係にあります。",
+      "choices": [
+        {
+          "value": "O2",
+          "display": "O₂"
+        },
+        {
+          "value": "O4",
+          "display": "O₄"
+        },
+        {
+          "value": "O3",
+          "display": "O₃"
+        }
+      ],
+      "answer": "O3",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校「化学基礎」教科書・同素体",
+        "sourceFile": "chem_formula.json"
+      }
+    },
+    {
+      "id": "chem_formula-070",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "化学式",
+      "prompt": "赤さびなどの成分に含まれる「酸化鉄(III)」の化学式（組成式）は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "酸化鉄(III)は3価の鉄イオン（Fe3+）2個と2価の酸化物イオン（O2-）3個で電気的につり合う Fe2O3 です。FeO は酸化鉄(II)を表します。",
+      "choices": [
+        {
+          "value": "Fe2O3",
+          "display": "Fe₂O₃"
+        },
+        {
+          "value": "FeO",
+          "display": "FeO"
+        },
+        {
+          "value": "Fe3O2",
+          "display": "Fe₃O₂"
+        }
+      ],
+      "answer": "Fe2O3",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校「化学基礎」教科書・イオン結晶の組成式",
+        "sourceFile": "chem_formula.json"
+      }
+    },
+    {
+      "id": "chem_formula-071",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "化学式",
+      "prompt": "「酸化アルミニウム」の化学式（組成式）は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "アルミニウムイオン（Al3+）2個と酸化物イオン（O2-）3個が結びついて電荷の合計が 0 になるため、組成式は Al2O3 となります。",
+      "choices": [
+        {
+          "value": "AlO",
+          "display": "AlO"
+        },
+        {
+          "value": "Al2O3",
+          "display": "Al₂O₃"
+        },
+        {
+          "value": "Al3O2",
+          "display": "Al₃O₂"
+        }
+      ],
+      "answer": "Al2O3",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校「化学基礎」教科書・イオン結晶の組成式",
+        "sourceFile": "chem_formula.json"
+      }
+    },
+    {
+      "id": "chem_formula-072",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "化学式",
+      "prompt": "都市ガスの主成分として知られる最も単純な炭化水素「メタン」の化学式は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "メタンは炭素原子1個に水素原子4個が共有結合した CH4 です。C2H6 はエタン、C3H8 はプロパンを表します。",
+      "choices": [
+        {
+          "value": "C2H6",
+          "display": "C₂H₆"
+        },
+        {
+          "value": "C3H8",
+          "display": "C₃H₈"
+        },
+        {
+          "value": "CH4",
+          "display": "CH₄"
+        }
+      ],
+      "answer": "CH4",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校「化学基礎」教科書・共有結合と分子",
+        "sourceFile": "chem_formula.json"
+      }
+    },
+    {
+      "id": "chem_formula-073",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "化学変化",
+      "prompt": "メタンの完全燃焼の化学反応式「CH4 ＋ □O2 → CO2 ＋ 2H2O」で、□に入る係数は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "右辺に酸素原子が CO2 で2個、2H2O で2個の合計4個あるため、左辺の O2 の係数は 2 になります。化学反応式では両辺の原子の数をそろえます。",
+      "choices": [
+        {
+          "value": "2",
+          "display": "2"
+        },
+        {
+          "value": "1",
+          "display": "1"
+        },
+        {
+          "value": "3",
+          "display": "3"
+        }
+      ],
+      "answer": "2",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校「化学基礎」教科書・化学反応式",
+        "sourceFile": "chem_formula.json"
+      }
+    },
+    {
+      "id": "chem_formula-074",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "化学変化",
+      "prompt": "アンモニア生成の化学反応式「N2 ＋ □H2 → 2NH3」で、□に入る係数は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "右辺の 2NH3 には水素原子が 2×3＝6個含まれるため、左辺の H2 の係数は 3 になります。左辺の N2 も右辺の 2NH3 も窒素原子を2個ずつ含んでいます。",
+      "choices": [
+        {
+          "value": "2",
+          "display": "2"
+        },
+        {
+          "value": "3",
+          "display": "3"
+        },
+        {
+          "value": "6",
+          "display": "6"
+        }
+      ],
+      "answer": "3",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校「化学基礎」教科書・化学反応式",
+        "sourceFile": "chem_formula.json"
+      }
+    },
+    {
+      "id": "chem_formula-075",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "化学変化",
+      "prompt": "酸化還元反応において、物質が電子（e-）を失う変化を何という？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "高校化学基礎では、酸素との結合だけでなく電子を失う変化を酸化、電子を受け取る変化を還元と定義します。",
+      "choices": [
+        {
+          "value": "還元",
+          "display": "還元"
+        },
+        {
+          "value": "中和",
+          "display": "中和"
+        },
+        {
+          "value": "酸化",
+          "display": "酸化"
+        }
+      ],
+      "answer": "酸化",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校「化学基礎」教科書・酸化と還元",
+        "sourceFile": "chem_formula.json"
+      }
+    },
+    {
+      "id": "chem_formula-076",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "化学変化",
+      "prompt": "酸化還元反応において、ある原子の「酸化数」が減少する変化を何という？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "反応の前後で酸化数が増える変化を酸化、酸化数が減る変化を還元といいます。酸化と還元は一方だけが単独で起こることはなく対になって進みます。",
+      "choices": [
+        {
+          "value": "還元",
+          "display": "還元"
+        },
+        {
+          "value": "酸化",
+          "display": "酸化"
+        },
+        {
+          "value": "電離",
+          "display": "電離"
+        }
+      ],
+      "answer": "還元",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校「化学基礎」教科書・酸化数",
+        "sourceFile": "chem_formula.json"
+      }
+    },
+    {
+      "id": "chem_formula-077",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "化学変化",
+      "prompt": "酸・塩基のブレンステッド・ローリーの定義で、相手に水素イオン（H+）を与える物質を何という？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "ブレンステッド・ローリーの定義では、水素イオン（H+）を相手に与える物質を酸、受け取る物質を塩基と呼びます。",
+      "choices": [
+        {
+          "value": "塩基",
+          "display": "塩基"
+        },
+        {
+          "value": "酸",
+          "display": "酸"
+        },
+        {
+          "value": "塩（えん）",
+          "display": "塩（えん）"
+        }
+      ],
+      "answer": "酸",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校「化学基礎」教科書・酸と塩基",
+        "sourceFile": "chem_formula.json"
+      }
+    },
+    {
+      "id": "chem_formula-078",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "化学変化",
+      "prompt": "過酸化水素（H2O2）に少量の酸化マンガン(IV)を加えると分解して発生する気体は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "過酸化水素は酸化マンガン(IV)を触媒として水（H2O）と酸素（O2）に分解されます。酸化マンガン(IV)自身は反応の前後で変化しません。",
+      "choices": [
+        {
+          "value": "水素",
+          "display": "水素"
+        },
+        {
+          "value": "塩素",
+          "display": "塩素"
+        },
+        {
+          "value": "酸素",
+          "display": "酸素"
+        }
+      ],
+      "answer": "酸素",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校「化学基礎」教科書・気体の発生と触媒",
+        "sourceFile": "chem_formula.json"
+      }
+    },
+    {
+      "id": "chem_formula-079",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "化学変化",
+      "prompt": "硝酸銀水溶液に塩化ナトリウム水溶液を加えたときの白色沈殿は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "銀イオン（Ag+）と塩化物イオン（Cl-）が結びつくと、水に溶けにくい塩化銀（AgCl）の白色沈殿が生じます。NaNO3 は水に溶けたまま残ります。",
+      "choices": [
+        {
+          "value": "AgCl",
+          "display": "AgCl"
+        },
+        {
+          "value": "NaNO3",
+          "display": "NaNO₃"
+        },
+        {
+          "value": "Ag2O",
+          "display": "Ag₂O"
+        }
+      ],
+      "answer": "AgCl",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校「化学基礎」教科書・イオンの反応",
+        "sourceFile": "chem_formula.json"
+      }
+    },
+    {
+      "id": "chem_formula-080",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "化学変化",
+      "prompt": "銅（Cu）を硝酸銀（AgNO3）水溶液に浸したとき、銅の表面に析出する金属は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "銅は銀よりイオン化傾向が大きいため、銅が電子を放出して Cu2+ として溶け出し、水溶液中の Ag+ が電子を受け取って金属の銀が析出します。",
+      "choices": [
+        {
+          "value": "銅",
+          "display": "銅"
+        },
+        {
+          "value": "銀",
+          "display": "銀"
+        },
+        {
+          "value": "水銀",
+          "display": "水銀"
+        }
+      ],
+      "answer": "銀",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校「化学基礎」教科書・金属のイオン化傾向",
+        "sourceFile": "chem_formula.json"
+      }
+    },
+    {
+      "id": "chem_formula-081",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "イオン",
+      "prompt": "原子番号17の塩素原子が 1価の陰イオン Cl- になると、電子は何個？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "中性の塩素原子は陽子17個と電子17個をもっています。電子を1個受け取って 1価の陰イオン Cl- になると、電子は合計18個になります。",
+      "choices": [
+        {
+          "value": "16個",
+          "display": "16個"
+        },
+        {
+          "value": "17個",
+          "display": "17個"
+        },
+        {
+          "value": "18個",
+          "display": "18個"
+        }
+      ],
+      "answer": "18個",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校「化学基礎」教科書・原子の電子配置とイオン",
+        "sourceFile": "chem_formula.json"
+      }
+    },
+    {
+      "id": "chem_formula-082",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "イオン",
+      "prompt": "「硝酸イオン」を表す 1価の陰イオンのイオン式は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "硝酸（HNO3）が電離して H+ を1個放出したあとに残る1価の陰イオンが硝酸イオン（NO3-）です。NH4+ はアンモニウムイオンを表します。",
+      "choices": [
+        {
+          "value": "NO3-",
+          "display": "NO₃-"
+        },
+        {
+          "value": "NO2-",
+          "display": "NO₂-"
+        },
+        {
+          "value": "NH4+",
+          "display": "NH₄+"
+        }
+      ],
+      "answer": "NO3-",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校「化学基礎」教科書・多原子イオン",
+        "sourceFile": "chem_formula.json"
+      }
+    },
+    {
+      "id": "chem_formula-083",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "イオン",
+      "prompt": "Ca(OH)2 1 mol が完全に電離すると、OH- は何 mol 生じる？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "Ca(OH)2 は1つの式あたり OH- を2個含む2価の塩基です。そのため 1 mol が完全に電離すると Ca2+ が 1 mol、OH- が 2 mol 生じます。",
+      "choices": [
+        {
+          "value": "1 mol",
+          "display": "1 mol"
+        },
+        {
+          "value": "2 mol",
+          "display": "2 mol"
+        },
+        {
+          "value": "3 mol",
+          "display": "3 mol"
+        }
+      ],
+      "answer": "2 mol",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校「化学基礎」教科書・酸と塩基の価数",
+        "sourceFile": "chem_formula.json"
+      }
+    },
+    {
+      "id": "chem_formula-084",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "イオン",
+      "prompt": "次の酸のうち、水中でほとんどすべての分子が電離する「強酸」はどれ？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "塩酸（HCl水溶液）は電離度がほぼ1に近い強酸です。酢酸（CH3COOH）や炭酸（H2CO3）は一部しか電離しない弱酸に分類されます。",
+      "choices": [
+        {
+          "value": "酢酸",
+          "display": "酢酸"
+        },
+        {
+          "value": "炭酸",
+          "display": "炭酸"
+        },
+        {
+          "value": "塩酸",
+          "display": "塩酸"
+        }
+      ],
+      "answer": "塩酸",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校「化学基礎」教科書・酸と塩基の強弱",
+        "sourceFile": "chem_formula.json"
+      }
+    },
+    {
+      "id": "chem_formula-085",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "イオン",
+      "prompt": "次の塩基のうち、一部しか電離しない「弱塩基」に分類されるものはどれ？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "アンモニアは水中で一部だけが電離して水酸化物イオンを生じる弱塩基です。水酸化ナトリウムや水酸化カリウムはほとんど完全に電離する強塩基です。",
+      "choices": [
+        {
+          "value": "アンモニア",
+          "display": "アンモニア"
+        },
+        {
+          "value": "水酸化ナトリウム",
+          "display": "水酸化ナトリウム"
+        },
+        {
+          "value": "水酸化カリウム",
+          "display": "水酸化カリウム"
+        }
+      ],
+      "answer": "アンモニア",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校「化学基礎」教科書・酸と塩基の強弱",
+        "sourceFile": "chem_formula.json"
+      }
+    },
+    {
+      "id": "chem_formula-086",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "イオン",
+      "prompt": "カリウム、亜鉛、銀のうち、最もイオン化傾向が大きい（陽イオンになりやすい）金属は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "金属のイオン化傾向は K > Ca > Na > Mg > Al > Zn > Fe > ... > Cu > Ag の順になるため、この3つではカリウムが最も大きくなります。",
+      "choices": [
+        {
+          "value": "亜鉛",
+          "display": "亜鉛"
+        },
+        {
+          "value": "カリウム",
+          "display": "カリウム"
+        },
+        {
+          "value": "銀",
+          "display": "銀"
+        }
+      ],
+      "answer": "カリウム",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校「化学基礎」教科書・金属のイオン化傾向",
+        "sourceFile": "chem_formula.json"
+      }
+    },
+    {
+      "id": "chem_formula-087",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "イオン",
+      "prompt": "鉄、銅、銀のうち、最もイオン化傾向が小さい（陽イオンになりにくい）金属は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "3つの中でイオン化傾向は 鉄 > 銅 > 銀 の順であり、銀が最もイオン化しにくい金属です。そのため自然界でも単体で存在しやすい性質があります。",
+      "choices": [
+        {
+          "value": "鉄",
+          "display": "鉄"
+        },
+        {
+          "value": "銅",
+          "display": "銅"
+        },
+        {
+          "value": "銀",
+          "display": "銀"
+        }
+      ],
+      "answer": "銀",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校「化学基礎」教科書・金属のイオン化傾向",
+        "sourceFile": "chem_formula.json"
+      }
+    },
+    {
+      "id": "chem_formula-088",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "イオン",
+      "prompt": "H2 や O2 など、単体をつくっている原子の「酸化数」はいくつと定められている？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "単体中の原子の酸化数は 0 と決められています。単原子イオンの酸化数は、そのイオンの電荷の符号を含めた数値と一致します。",
+      "choices": [
+        {
+          "value": "0",
+          "display": "0"
+        },
+        {
+          "value": "+1",
+          "display": "+1"
+        },
+        {
+          "value": "-2",
+          "display": "-2"
+        }
+      ],
+      "answer": "0",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校「化学基礎」教科書・酸化数",
+        "sourceFile": "chem_formula.json"
+      }
+    },
+    {
+      "id": "chem_formula-089",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "物質の性質",
+      "prompt": "次のうち、1種類の物質だけでできている「純物質」はどれ？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "二酸化炭素（CO2）は1種類の化合物からなる純物質です。空気は窒素や酸素などの混合物、塩酸は塩化水素を水に溶かした混合物です。",
+      "choices": [
+        {
+          "value": "空気",
+          "display": "空気"
+        },
+        {
+          "value": "二酸化炭素",
+          "display": "二酸化炭素"
+        },
+        {
+          "value": "塩酸",
+          "display": "塩酸"
+        }
+      ],
+      "answer": "二酸化炭素",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校「化学基礎」教科書・物質の構成",
+        "sourceFile": "chem_formula.json"
+      }
+    },
+    {
+      "id": "chem_formula-090",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "物質の性質",
+      "prompt": "次のうち、2種類以上の物質が混ざり合っている「混合物」はどれ？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "海水は水に塩化ナトリウムなどが溶けているため混合物です。純水（H2O）や塩化ナトリウム（NaCl）は決まった化学式で表せる純物質です。",
+      "choices": [
+        {
+          "value": "純水",
+          "display": "純水"
+        },
+        {
+          "value": "塩化ナトリウム",
+          "display": "塩化ナトリウム"
+        },
+        {
+          "value": "海水",
+          "display": "海水"
+        }
+      ],
+      "answer": "海水",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校「化学基礎」教科書・物質の構成",
+        "sourceFile": "chem_formula.json"
+      }
+    },
+    {
+      "id": "chem_formula-091",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "物質の性質",
+      "prompt": "炎色反応で、ナトリウム（Na）を含む物質を炎の中に入れたときに見られる炎の色は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "炎色反応ではナトリウムは黄色、カリウムは赤紫色、銅は青緑色を示します。花火の色づけなどにも応用されている性質です。",
+      "choices": [
+        {
+          "value": "黄色",
+          "display": "黄色"
+        },
+        {
+          "value": "赤紫色",
+          "display": "赤紫色"
+        },
+        {
+          "value": "青緑色",
+          "display": "青緑色"
+        }
+      ],
+      "answer": "黄色",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校「化学基礎」教科書・炎色反応",
+        "sourceFile": "chem_formula.json"
+      }
+    },
+    {
+      "id": "chem_formula-092",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "物質の性質",
+      "prompt": "炎色反応で、カリウム（K）を含む物質を炎の中に入れたときに見られる炎の色は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "カリウムの炎色反応は赤紫色（淡紫色）です。黄色はナトリウム、黄緑色はバリウムの炎色反応で見られます。",
+      "choices": [
+        {
+          "value": "黄色",
+          "display": "黄色"
+        },
+        {
+          "value": "赤紫色",
+          "display": "赤紫色"
+        },
+        {
+          "value": "黄緑色",
+          "display": "黄緑色"
+        }
+      ],
+      "answer": "赤紫色",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校「化学基礎」教科書・炎色反応",
+        "sourceFile": "chem_formula.json"
+      }
+    },
+    {
+      "id": "chem_formula-093",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "物質の性質",
+      "prompt": "常温・常圧で液体の状態にある金属元素の単体はどれ？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "金属の単体の多くは常温・常圧で固体ですが、水銀（Hg）は常温・常圧で液体として存在します。非金属では臭素（Br2）が常温で液体です。",
+      "choices": [
+        {
+          "value": "ナトリウム",
+          "display": "ナトリウム"
+        },
+        {
+          "value": "アルミニウム",
+          "display": "アルミニウム"
+        },
+        {
+          "value": "水銀",
+          "display": "水銀"
+        }
+      ],
+      "answer": "水銀",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校「化学基礎」教科書・物質の三態と元素",
+        "sourceFile": "chem_formula.json"
+      }
+    },
+    {
+      "id": "chem_formula-094",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "物質の性質",
+      "prompt": "25℃の水溶液で、pH（水素イオン指数）が 7 より小さいとき、その水溶液は何性を示す？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "25℃のとき、pH ＝ 7 が中性、pH < 7 が酸性、pH > 7 が塩基性（アルカリ性）です。pH が小さいほど水素イオン濃度が高くなります。",
+      "choices": [
+        {
+          "value": "酸性",
+          "display": "酸性"
+        },
+        {
+          "value": "中性",
+          "display": "中性"
+        },
+        {
+          "value": "塩基性",
+          "display": "塩基性"
+        }
+      ],
+      "answer": "酸性",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校「化学基礎」教科書・pHと水素イオン濃度",
+        "sourceFile": "chem_formula.json"
+      }
+    },
+    {
+      "id": "chem_formula-095",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "物質の性質",
+      "prompt": "0℃・1.013×10⁵ Pa で、気体 1 mol の体積は約何 L？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "0℃・1.013×10⁵ Pa（標準状態）では、気体の種類によらず 1 mol の体積は約 22.4 L です。",
+      "choices": [
+        {
+          "value": "11.2 L",
+          "display": "11.2 L"
+        },
+        {
+          "value": "22.4 L",
+          "display": "22.4 L"
+        },
+        {
+          "value": "44.8 L",
+          "display": "44.8 L"
+        }
+      ],
+      "answer": "22.4 L",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校「化学基礎」教科書・物質量と気体の体積",
+        "sourceFile": "chem_formula.json"
+      }
+    },
+    {
+      "id": "chem_formula-096",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "物質の性質",
+      "prompt": "エタノールと水の混合物を加熱し、沸点の違いを利用して分離する操作を何という？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "沸点の違いを利用して液体どうしの混合物から成分を分ける方法を蒸留といいます。固体と液体をろ紙で分けるのがろ過です。昇華法は、昇華する固体を加熱して液体を経ずに気体にし、冷やして固体として取り出す方法です。",
+      "choices": [
+        {
+          "value": "ろ過",
+          "display": "ろ過"
+        },
+        {
+          "value": "昇華法",
+          "display": "昇華法"
+        },
+        {
+          "value": "蒸留",
+          "display": "蒸留"
+        }
+      ],
+      "answer": "蒸留",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校「化学基礎」教科書・混合物の分離",
+        "sourceFile": "chem_formula.json"
+      }
+    }
+  ]
+}

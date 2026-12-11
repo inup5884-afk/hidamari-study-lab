@@ -1,0 +1,6222 @@
+{
+  "schemaVersion": 1,
+  "pack": {
+    "id": "study.content.nyushi_sugaku_keisan",
+    "version": 1,
+    "title": "高校入試 計算",
+    "mode": "single",
+    "gradeBand": [
+      "中3"
+    ],
+    "settings": {
+      "choiceCount": 3,
+      "shuffleEachPresentation": true
+    },
+    "source": {
+      "path": "content/nyushi_sugaku_keisan.json",
+      "adoptionStatus": "DONE"
+    }
+  },
+  "items": [
+    {
+      "id": "nyushi_sugaku_keisan-001",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "正負の数",
+      "prompt": "(-11)+(+8)を足すと？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "-11+(8)=-3。異符号なら絶対値の差、同符号なら絶対値を足して符号をつけます。",
+      "choices": [
+        {
+          "value": "-3",
+          "display": "-3"
+        },
+        {
+          "value": "-1",
+          "display": "-1"
+        },
+        {
+          "value": "-6",
+          "display": "-6"
+        }
+      ],
+      "answer": "-3",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・正負の数",
+        "sourceFile": "nyushi_sugaku_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_keisan-002",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "正負の数",
+      "prompt": "(+13)+(-9)を足すと？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "13+(-9)=4。異符号なら絶対値の差、同符号なら絶対値を足して符号をつけます。",
+      "choices": [
+        {
+          "value": "6",
+          "display": "6"
+        },
+        {
+          "value": "4",
+          "display": "4"
+        },
+        {
+          "value": "1",
+          "display": "1"
+        }
+      ],
+      "answer": "4",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・正負の数",
+        "sourceFile": "nyushi_sugaku_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_keisan-003",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "正負の数",
+      "prompt": "(-7)+(-5)を足すと？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "-7+(-5)=-12。異符号なら絶対値の差、同符号なら絶対値を足して符号をつけます。",
+      "choices": [
+        {
+          "value": "-10",
+          "display": "-10"
+        },
+        {
+          "value": "-15",
+          "display": "-15"
+        },
+        {
+          "value": "-12",
+          "display": "-12"
+        }
+      ],
+      "answer": "-12",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・正負の数",
+        "sourceFile": "nyushi_sugaku_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_keisan-004",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "正負の数",
+      "prompt": "5から12を引くと？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "5-(12)=-7なので-7になります。",
+      "choices": [
+        {
+          "value": "-7",
+          "display": "-7"
+        },
+        {
+          "value": "-5",
+          "display": "-5"
+        },
+        {
+          "value": "-10",
+          "display": "-10"
+        }
+      ],
+      "answer": "-7",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・正負の数",
+        "sourceFile": "nyushi_sugaku_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_keisan-005",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "正負の数",
+      "prompt": "-3から-8を引くと？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "-3-(-8)=5なので5になります。",
+      "choices": [
+        {
+          "value": "7",
+          "display": "7"
+        },
+        {
+          "value": "5",
+          "display": "5"
+        },
+        {
+          "value": "2",
+          "display": "2"
+        }
+      ],
+      "answer": "5",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・正負の数",
+        "sourceFile": "nyushi_sugaku_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_keisan-006",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "正負の数",
+      "prompt": "(-4)×(+6)の値は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "(-4)×6=-24。異符号の積は負になります。",
+      "choices": [
+        {
+          "value": "-22",
+          "display": "-22"
+        },
+        {
+          "value": "-27",
+          "display": "-27"
+        },
+        {
+          "value": "-24",
+          "display": "-24"
+        }
+      ],
+      "answer": "-24",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・正負の数",
+        "sourceFile": "nyushi_sugaku_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_keisan-007",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "正負の数",
+      "prompt": "(+7)×(-5)の値は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "7×(-5)=-35。異符号の積は負になります。",
+      "choices": [
+        {
+          "value": "-35",
+          "display": "-35"
+        },
+        {
+          "value": "-33",
+          "display": "-33"
+        },
+        {
+          "value": "-38",
+          "display": "-38"
+        }
+      ],
+      "answer": "-35",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・正負の数",
+        "sourceFile": "nyushi_sugaku_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_keisan-008",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "正負の数",
+      "prompt": "(-9)×(-3)の値は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "-9と-3は同符号なので積は正です。絶対値の積は9×3=27、積は27です。",
+      "choices": [
+        {
+          "value": "29",
+          "display": "29"
+        },
+        {
+          "value": "27",
+          "display": "27"
+        },
+        {
+          "value": "24",
+          "display": "24"
+        }
+      ],
+      "answer": "27",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・正負の数",
+        "sourceFile": "nyushi_sugaku_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_keisan-009",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "正負の数",
+      "prompt": "-48÷(8)の値は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "-48÷(8)=-6。異符号の割り算なので、商は負になります。",
+      "choices": [
+        {
+          "value": "-4",
+          "display": "-4"
+        },
+        {
+          "value": "-9",
+          "display": "-9"
+        },
+        {
+          "value": "-6",
+          "display": "-6"
+        }
+      ],
+      "answer": "-6",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・正負の数",
+        "sourceFile": "nyushi_sugaku_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_keisan-010",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "正負の数",
+      "prompt": "63÷(-9)の値は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "63÷(-9)=-7。異符号の割り算なので、商は負になります。",
+      "choices": [
+        {
+          "value": "-7",
+          "display": "-7"
+        },
+        {
+          "value": "-5",
+          "display": "-5"
+        },
+        {
+          "value": "-10",
+          "display": "-10"
+        }
+      ],
+      "answer": "-7",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・正負の数",
+        "sourceFile": "nyushi_sugaku_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_keisan-011",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "正負の数",
+      "prompt": "10+3×(-4)の値は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "かけ算を先に計算します。10+3×(-4)=10−12=−2。",
+      "choices": [
+        {
+          "value": "0",
+          "display": "0"
+        },
+        {
+          "value": "-2",
+          "display": "-2"
+        },
+        {
+          "value": "-5",
+          "display": "-5"
+        }
+      ],
+      "answer": "-2",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・正負の数",
+        "sourceFile": "nyushi_sugaku_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_keisan-012",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "正負の数",
+      "prompt": "-2+5×(3)の値は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "−2+5×3=13。かけ算を先にしてから足します。",
+      "choices": [
+        {
+          "value": "15",
+          "display": "15"
+        },
+        {
+          "value": "10",
+          "display": "10"
+        },
+        {
+          "value": "13",
+          "display": "13"
+        }
+      ],
+      "answer": "13",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・正負の数",
+        "sourceFile": "nyushi_sugaku_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_keisan-013",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "正負の数",
+      "prompt": "((-2))^4の値は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "(-2)×(-2)×(-2)×(-2)=16。負の数でも、かける回数が偶数なら正、奇数なら負です。",
+      "choices": [
+        {
+          "value": "16",
+          "display": "16"
+        },
+        {
+          "value": "18",
+          "display": "18"
+        },
+        {
+          "value": "13",
+          "display": "13"
+        }
+      ],
+      "answer": "16",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・正負の数",
+        "sourceFile": "nyushi_sugaku_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_keisan-014",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "正負の数",
+      "prompt": "((-3))^3の値は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "(-3)×(-3)×(-3)=-27。負の数でも、かける回数が偶数なら正、奇数なら負です。",
+      "choices": [
+        {
+          "value": "-25",
+          "display": "-25"
+        },
+        {
+          "value": "-27",
+          "display": "-27"
+        },
+        {
+          "value": "-30",
+          "display": "-30"
+        }
+      ],
+      "answer": "-27",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・正負の数",
+        "sourceFile": "nyushi_sugaku_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_keisan-015",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "正負の数",
+      "prompt": "|-15|の値は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "絶対値は0からの距離なので負になりません。|-15|=15です。",
+      "choices": [
+        {
+          "value": "17",
+          "display": "17"
+        },
+        {
+          "value": "12",
+          "display": "12"
+        },
+        {
+          "value": "15",
+          "display": "15"
+        }
+      ],
+      "answer": "15",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・正負の数",
+        "sourceFile": "nyushi_sugaku_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_keisan-016",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "正負の数",
+      "prompt": "(+20)+(-13)を足すと？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "20+(-13)=7。異符号なら絶対値の差、同符号なら絶対値を足して符号をつけます。",
+      "choices": [
+        {
+          "value": "7",
+          "display": "7"
+        },
+        {
+          "value": "9",
+          "display": "9"
+        },
+        {
+          "value": "4",
+          "display": "4"
+        }
+      ],
+      "answer": "7",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・正負の数",
+        "sourceFile": "nyushi_sugaku_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_keisan-017",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "正負の数",
+      "prompt": "-6から11を引くと？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "-6-(11)=-17なので-17になります。",
+      "choices": [
+        {
+          "value": "-15",
+          "display": "-15"
+        },
+        {
+          "value": "-17",
+          "display": "-17"
+        },
+        {
+          "value": "-20",
+          "display": "-20"
+        }
+      ],
+      "answer": "-17",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・正負の数",
+        "sourceFile": "nyushi_sugaku_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_keisan-018",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "正負の数",
+      "prompt": "(-12)×(+5)の値は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "(-12)×5=-60。異符号の積は負になります。",
+      "choices": [
+        {
+          "value": "-58",
+          "display": "-58"
+        },
+        {
+          "value": "-63",
+          "display": "-63"
+        },
+        {
+          "value": "-60",
+          "display": "-60"
+        }
+      ],
+      "answer": "-60",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・正負の数",
+        "sourceFile": "nyushi_sugaku_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_keisan-019",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "正負の数",
+      "prompt": "56÷(-7)の値は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "56÷(-7)=-8。異符号の割り算なので、商は負になります。",
+      "choices": [
+        {
+          "value": "-8",
+          "display": "-8"
+        },
+        {
+          "value": "-6",
+          "display": "-6"
+        },
+        {
+          "value": "-11",
+          "display": "-11"
+        }
+      ],
+      "answer": "-8",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・正負の数",
+        "sourceFile": "nyushi_sugaku_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_keisan-020",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "正負の数",
+      "prompt": "-8+2×(6)の値は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "−8+2×6=4。かけ算を先にしてから足します。",
+      "choices": [
+        {
+          "value": "6",
+          "display": "6"
+        },
+        {
+          "value": "4",
+          "display": "4"
+        },
+        {
+          "value": "1",
+          "display": "1"
+        }
+      ],
+      "answer": "4",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・正負の数",
+        "sourceFile": "nyushi_sugaku_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_keisan-021",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "正負の数",
+      "prompt": "(-14)+(+14)を足すと？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "-14+(14)=0。異符号なら絶対値の差、同符号なら絶対値を足して符号をつけます。",
+      "choices": [
+        {
+          "value": "2",
+          "display": "2"
+        },
+        {
+          "value": "-3",
+          "display": "-3"
+        },
+        {
+          "value": "0",
+          "display": "0"
+        }
+      ],
+      "answer": "0",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・正負の数",
+        "sourceFile": "nyushi_sugaku_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_keisan-022",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "正負の数",
+      "prompt": "18から-25を引くと？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "18-(-25)=43なので43になります。",
+      "choices": [
+        {
+          "value": "43",
+          "display": "43"
+        },
+        {
+          "value": "45",
+          "display": "45"
+        },
+        {
+          "value": "40",
+          "display": "40"
+        }
+      ],
+      "answer": "43",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・正負の数",
+        "sourceFile": "nyushi_sugaku_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_keisan-023",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "正負の数",
+      "prompt": "(+11)×(+11)の値は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "11と11は同符号なので積は正です。絶対値の積は11×11=121、積は121です。",
+      "choices": [
+        {
+          "value": "123",
+          "display": "123"
+        },
+        {
+          "value": "121",
+          "display": "121"
+        },
+        {
+          "value": "118",
+          "display": "118"
+        }
+      ],
+      "answer": "121",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・正負の数",
+        "sourceFile": "nyushi_sugaku_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_keisan-024",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "正負の数",
+      "prompt": "((-1))^5の値は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "(-1)×(-1)×(-1)×(-1)×(-1)=-1。負の数でも、かける回数が偶数なら正、奇数なら負です。",
+      "choices": [
+        {
+          "value": "1",
+          "display": "1"
+        },
+        {
+          "value": "-4",
+          "display": "-4"
+        },
+        {
+          "value": "-1",
+          "display": "-1"
+        }
+      ],
+      "answer": "-1",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・正負の数",
+        "sourceFile": "nyushi_sugaku_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_keisan-025",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "正負の数",
+      "prompt": "|0|の値は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "絶対値は0からの距離なので負になりません。|0|=0です。",
+      "choices": [
+        {
+          "value": "0",
+          "display": "0"
+        },
+        {
+          "value": "2",
+          "display": "2"
+        },
+        {
+          "value": "-3",
+          "display": "-3"
+        }
+      ],
+      "answer": "0",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・正負の数",
+        "sourceFile": "nyushi_sugaku_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_keisan-026",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "文字式",
+      "prompt": "5xとマイナス2xを足すと？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "5x+(-2)x=(5+(-2))x=3x。同類項は係数を足し、xは残します。",
+      "choices": [
+        {
+          "value": "7x",
+          "display": "7x"
+        },
+        {
+          "value": "3x",
+          "display": "3x"
+        },
+        {
+          "value": "x",
+          "display": "x"
+        }
+      ],
+      "answer": "3x",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・文字式",
+        "sourceFile": "nyushi_sugaku_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_keisan-027",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "文字式",
+      "prompt": "マイナス4xと7xを足すと？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "-4x+(7)x=(-4+(7))x=3x。同類項は係数を足し、xは残します。",
+      "choices": [
+        {
+          "value": "11x",
+          "display": "11x"
+        },
+        {
+          "value": "マイナス11x",
+          "display": "マイナス11x"
+        },
+        {
+          "value": "3x",
+          "display": "3x"
+        }
+      ],
+      "answer": "3x",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・文字式",
+        "sourceFile": "nyushi_sugaku_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_keisan-028",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "文字式",
+      "prompt": "3xと3xを足すと？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "3x+(3)x=(3+(3))x=6x。同類項は係数を足し、xは残します。",
+      "choices": [
+        {
+          "value": "6x",
+          "display": "6x"
+        },
+        {
+          "value": "9x",
+          "display": "9x"
+        },
+        {
+          "value": "x",
+          "display": "x"
+        }
+      ],
+      "answer": "6x",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・文字式",
+        "sourceFile": "nyushi_sugaku_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_keisan-029",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "文字式",
+      "prompt": "x=3のとき2xプラス5は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "2×(3)+5=11。xに3を代入し、かけ算のあと定数を足し引きします。",
+      "choices": [
+        {
+          "value": "8",
+          "display": "8"
+        },
+        {
+          "value": "11",
+          "display": "11"
+        },
+        {
+          "value": "9",
+          "display": "9"
+        }
+      ],
+      "answer": "11",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・文字式",
+        "sourceFile": "nyushi_sugaku_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_keisan-030",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "文字式",
+      "prompt": "x=2のときマイナスxプラス4は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "-1×(2)+4=2。xに2を代入し、かけ算のあと定数を足し引きします。",
+      "choices": [
+        {
+          "value": "6",
+          "display": "6"
+        },
+        {
+          "value": "1",
+          "display": "1"
+        },
+        {
+          "value": "2",
+          "display": "2"
+        }
+      ],
+      "answer": "2",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・文字式",
+        "sourceFile": "nyushi_sugaku_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_keisan-031",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "文字式",
+      "prompt": "x=4のとき3xマイナス2は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "3×(4)−2=10。xに4を代入し、かけ算のあと定数を足し引きします。",
+      "choices": [
+        {
+          "value": "10",
+          "display": "10"
+        },
+        {
+          "value": "8",
+          "display": "8"
+        },
+        {
+          "value": "14",
+          "display": "14"
+        }
+      ],
+      "answer": "10",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・文字式",
+        "sourceFile": "nyushi_sugaku_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_keisan-032",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "文字式",
+      "prompt": "x=5のときマイナス2xプラス7は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "-2×(5)+7=-3。xに5を代入し、かけ算のあと定数を足し引きします。",
+      "choices": [
+        {
+          "value": "3",
+          "display": "3"
+        },
+        {
+          "value": "-3",
+          "display": "-3"
+        },
+        {
+          "value": "-13",
+          "display": "-13"
+        }
+      ],
+      "answer": "-3",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・文字式",
+        "sourceFile": "nyushi_sugaku_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_keisan-033",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "文字式",
+      "prompt": "8xとマイナス8xを足すと？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "(8x)+(-8x)=(8+(-8))x=0。xの係数だけを足します。",
+      "choices": [
+        {
+          "value": "16x",
+          "display": "16x"
+        },
+        {
+          "value": "4",
+          "display": "4"
+        },
+        {
+          "value": "0",
+          "display": "0"
+        }
+      ],
+      "answer": "0",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・文字式",
+        "sourceFile": "nyushi_sugaku_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_keisan-034",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "文字式",
+      "prompt": "x=1のとき4xマイナス1は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "4×(1)−1=3。xに1を代入し、かけ算のあと定数を足し引きします。",
+      "choices": [
+        {
+          "value": "3",
+          "display": "3"
+        },
+        {
+          "value": "5",
+          "display": "5"
+        },
+        {
+          "value": "7",
+          "display": "7"
+        }
+      ],
+      "answer": "3",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・文字式",
+        "sourceFile": "nyushi_sugaku_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_keisan-035",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "文字式",
+      "prompt": "マイナス6xとマイナス3xを足すと？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "(-6x)+(-3x)=(-6+(-3))x=-9x。xの係数だけを足します。",
+      "choices": [
+        {
+          "value": "マイナス3x",
+          "display": "マイナス3x"
+        },
+        {
+          "value": "マイナス9x",
+          "display": "マイナス9x"
+        },
+        {
+          "value": "マイナス5x",
+          "display": "マイナス5x"
+        }
+      ],
+      "answer": "マイナス9x",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・文字式",
+        "sourceFile": "nyushi_sugaku_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_keisan-036",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "文字式",
+      "prompt": "xと4xを足すと？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "(1x)+(4x)=(1+(4))x=5x。xの係数だけを足します。",
+      "choices": [
+        {
+          "value": "3x",
+          "display": "3x"
+        },
+        {
+          "value": "マイナス3x",
+          "display": "マイナス3x"
+        },
+        {
+          "value": "5x",
+          "display": "5x"
+        }
+      ],
+      "answer": "5x",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・文字式",
+        "sourceFile": "nyushi_sugaku_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_keisan-037",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "文字式",
+      "prompt": "x=2のとき5xは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "5×(2)=10。xに2を代入し、かけ算のあと定数を足し引きします。",
+      "choices": [
+        {
+          "value": "10",
+          "display": "10"
+        },
+        {
+          "value": "7",
+          "display": "7"
+        },
+        {
+          "value": "12",
+          "display": "12"
+        }
+      ],
+      "answer": "10",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・文字式",
+        "sourceFile": "nyushi_sugaku_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_keisan-038",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "文字式",
+      "prompt": "x=3のとき4xプラス1は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "4×(3)+1=13。xに3を代入し、かけ算のあと定数を足し引きします。",
+      "choices": [
+        {
+          "value": "16",
+          "display": "16"
+        },
+        {
+          "value": "13",
+          "display": "13"
+        },
+        {
+          "value": "15",
+          "display": "15"
+        }
+      ],
+      "answer": "13",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・文字式",
+        "sourceFile": "nyushi_sugaku_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_keisan-039",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "文字式",
+      "prompt": "9xとマイナス5xを足すと？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "(9x)+(-5x)=(9+(-5))x=4x。xの係数だけを足します。",
+      "choices": [
+        {
+          "value": "マイナス5x",
+          "display": "マイナス5x"
+        },
+        {
+          "value": "14x",
+          "display": "14x"
+        },
+        {
+          "value": "4x",
+          "display": "4x"
+        }
+      ],
+      "answer": "4x",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・文字式",
+        "sourceFile": "nyushi_sugaku_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_keisan-040",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "文字式",
+      "prompt": "x=2のときマイナス3xプラス10は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "-3×(2)+10=4。xに2を代入し、かけ算のあと定数を足し引きします。",
+      "choices": [
+        {
+          "value": "4",
+          "display": "4"
+        },
+        {
+          "value": "7",
+          "display": "7"
+        },
+        {
+          "value": "16",
+          "display": "16"
+        }
+      ],
+      "answer": "4",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・文字式",
+        "sourceFile": "nyushi_sugaku_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_keisan-041",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "文字式",
+      "prompt": "x=2のとき5xマイナス4は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "5×(2)−4=6。xに2を代入し、かけ算のあと定数を足し引きします。",
+      "choices": [
+        {
+          "value": "16",
+          "display": "16"
+        },
+        {
+          "value": "6",
+          "display": "6"
+        },
+        {
+          "value": "4",
+          "display": "4"
+        }
+      ],
+      "answer": "6",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・文字式",
+        "sourceFile": "nyushi_sugaku_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_keisan-042",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "文字式",
+      "prompt": "2xとマイナス7xを足すと？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "(2x)+(-7x)=(2+(-7))x=-5x。xの係数だけを足します。",
+      "choices": [
+        {
+          "value": "5x",
+          "display": "5x"
+        },
+        {
+          "value": "11x",
+          "display": "11x"
+        },
+        {
+          "value": "マイナス5x",
+          "display": "マイナス5x"
+        }
+      ],
+      "answer": "マイナス5x",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・文字式",
+        "sourceFile": "nyushi_sugaku_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_keisan-043",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "文字式",
+      "prompt": "x=1のとき6xマイナス3は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "6×(1)−3=3。xに1を代入し、かけ算のあと定数を足し引きします。",
+      "choices": [
+        {
+          "value": "3",
+          "display": "3"
+        },
+        {
+          "value": "9",
+          "display": "9"
+        },
+        {
+          "value": "7",
+          "display": "7"
+        }
+      ],
+      "answer": "3",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・文字式",
+        "sourceFile": "nyushi_sugaku_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_keisan-044",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "文字式",
+      "prompt": "マイナスxと6xを足すと？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "(-1x)+(6x)=(-1+(6))x=5x。xの係数だけを足します。",
+      "choices": [
+        {
+          "value": "7x",
+          "display": "7x"
+        },
+        {
+          "value": "5x",
+          "display": "5x"
+        },
+        {
+          "value": "マイナス3x",
+          "display": "マイナス3x"
+        }
+      ],
+      "answer": "5x",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・文字式",
+        "sourceFile": "nyushi_sugaku_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_keisan-045",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "文字式",
+      "prompt": "x=5のとき2xプラス6は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "2×(5)+6=16。xに5を代入し、かけ算のあと定数を足し引きします。",
+      "choices": [
+        {
+          "value": "19",
+          "display": "19"
+        },
+        {
+          "value": "20",
+          "display": "20"
+        },
+        {
+          "value": "16",
+          "display": "16"
+        }
+      ],
+      "answer": "16",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・文字式",
+        "sourceFile": "nyushi_sugaku_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_keisan-046",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "文字式",
+      "prompt": "x=0のとき7xプラス2は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "7×(0)+2=2。xに0を代入し、かけ算のあと定数を足し引きします。",
+      "choices": [
+        {
+          "value": "2",
+          "display": "2"
+        },
+        {
+          "value": "0",
+          "display": "0"
+        },
+        {
+          "value": "9",
+          "display": "9"
+        }
+      ],
+      "answer": "2",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・文字式",
+        "sourceFile": "nyushi_sugaku_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_keisan-047",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "文字式",
+      "prompt": "10xと5xを足すと？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "(10x)+(5x)=(10+(5))x=15x。xの係数だけを足します。",
+      "choices": [
+        {
+          "value": "マイナス5x",
+          "display": "マイナス5x"
+        },
+        {
+          "value": "15x",
+          "display": "15x"
+        },
+        {
+          "value": "5x",
+          "display": "5x"
+        }
+      ],
+      "answer": "15x",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・文字式",
+        "sourceFile": "nyushi_sugaku_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_keisan-048",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "文字式",
+      "prompt": "x=6のときxプラス9は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "1×(6)+9=15。xに6を代入し、かけ算のあと定数を足し引きします。",
+      "choices": [
+        {
+          "value": "18",
+          "display": "18"
+        },
+        {
+          "value": "12",
+          "display": "12"
+        },
+        {
+          "value": "15",
+          "display": "15"
+        }
+      ],
+      "answer": "15",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・文字式",
+        "sourceFile": "nyushi_sugaku_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_keisan-049",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "文字式",
+      "prompt": "x=2のときマイナス2xマイナス5は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "-2×(2)−5=-9。xに2を代入し、かけ算のあと定数を足し引きします。",
+      "choices": [
+        {
+          "value": "-9",
+          "display": "-9"
+        },
+        {
+          "value": "-11",
+          "display": "-11"
+        },
+        {
+          "value": "1",
+          "display": "1"
+        }
+      ],
+      "answer": "-9",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・文字式",
+        "sourceFile": "nyushi_sugaku_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_keisan-050",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "文字式",
+      "prompt": "4xとマイナス9xを足すと？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "(4x)+(-9x)=(4+(-9))x=-5x。xの係数だけを足します。",
+      "choices": [
+        {
+          "value": "マイナス13x",
+          "display": "マイナス13x"
+        },
+        {
+          "value": "マイナス5x",
+          "display": "マイナス5x"
+        },
+        {
+          "value": "5x",
+          "display": "5x"
+        }
+      ],
+      "answer": "マイナス5x",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・文字式",
+        "sourceFile": "nyushi_sugaku_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_keisan-051",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "式の展開",
+      "prompt": "(x+2)(x+5)のxの係数は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "(1x+2)(1x+5)= 1x²+(1×5+2×1)x+(2)×(5)。xの係数は5+(2)=7。",
+      "choices": [
+        {
+          "value": "10",
+          "display": "10"
+        },
+        {
+          "value": "3",
+          "display": "3"
+        },
+        {
+          "value": "7",
+          "display": "7"
+        }
+      ],
+      "answer": "7",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・式の展開",
+        "sourceFile": "nyushi_sugaku_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_keisan-052",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "式の展開",
+      "prompt": "(x+3)(x+4)の定数項は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "(3)×(4)=12が定数項です。定数どうしをかけます。",
+      "choices": [
+        {
+          "value": "12",
+          "display": "12"
+        },
+        {
+          "value": "7",
+          "display": "7"
+        },
+        {
+          "value": "16",
+          "display": "16"
+        }
+      ],
+      "answer": "12",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・式の展開",
+        "sourceFile": "nyushi_sugaku_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_keisan-053",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "式の展開",
+      "prompt": "(x+1)(x+6)のx²の係数は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "(1x+1)(1x+6)のx²項は1x×1xなので、1×1=1です。",
+      "choices": [
+        {
+          "value": "6",
+          "display": "6"
+        },
+        {
+          "value": "1",
+          "display": "1"
+        },
+        {
+          "value": "7",
+          "display": "7"
+        }
+      ],
+      "answer": "1",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・式の展開",
+        "sourceFile": "nyushi_sugaku_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_keisan-054",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "式の展開",
+      "prompt": "(2x+1)(3x+2)のx²の係数は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "(2x+1)(3x+2)のx²項は2x×3xなので、2×3=6です。",
+      "choices": [
+        {
+          "value": "5",
+          "display": "5"
+        },
+        {
+          "value": "8",
+          "display": "8"
+        },
+        {
+          "value": "6",
+          "display": "6"
+        }
+      ],
+      "answer": "6",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・式の展開",
+        "sourceFile": "nyushi_sugaku_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_keisan-055",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "式の展開",
+      "prompt": "(xマイナス4)²の定数項は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "(-4)×(-4)=16が定数項です。定数どうしをかけます。",
+      "choices": [
+        {
+          "value": "16",
+          "display": "16"
+        },
+        {
+          "value": "-16",
+          "display": "-16"
+        },
+        {
+          "value": "8",
+          "display": "8"
+        }
+      ],
+      "answer": "16",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・式の展開",
+        "sourceFile": "nyushi_sugaku_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_keisan-056",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "式の展開",
+      "prompt": "(x+5)(xマイナス5)を展開すると？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "(1x+5)(1x−5)=x²−25。両端の積と真ん中の項をまとめます。",
+      "choices": [
+        {
+          "value": "x²+25",
+          "display": "x²+25"
+        },
+        {
+          "value": "x²マイナス25",
+          "display": "x²マイナス25"
+        },
+        {
+          "value": "x²マイナス10",
+          "display": "x²マイナス10"
+        }
+      ],
+      "answer": "x²マイナス25",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・式の展開",
+        "sourceFile": "nyushi_sugaku_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_keisan-057",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "式の展開",
+      "prompt": "(xマイナス3)(x+7)のxの係数は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "(1x−3)(1x+7)= 1x²+(1×7+-3×1)x+(-3)×(7)。xの係数は7+(-3)=4。",
+      "choices": [
+        {
+          "value": "7",
+          "display": "7"
+        },
+        {
+          "value": "10",
+          "display": "10"
+        },
+        {
+          "value": "4",
+          "display": "4"
+        }
+      ],
+      "answer": "4",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・式の展開",
+        "sourceFile": "nyushi_sugaku_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_keisan-058",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "式の展開",
+      "prompt": "(xマイナス2)(x+6)の定数項は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "(-2)×(6)=-12が定数項です。定数どうしをかけます。",
+      "choices": [
+        {
+          "value": "-12",
+          "display": "-12"
+        },
+        {
+          "value": "-9",
+          "display": "-9"
+        },
+        {
+          "value": "8",
+          "display": "8"
+        }
+      ],
+      "answer": "-12",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・式の展開",
+        "sourceFile": "nyushi_sugaku_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_keisan-059",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "式の展開",
+      "prompt": "(3x+2)(x+4)のx²の係数は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "(3x+2)(1x+4)のx²項は3x×1xなので、3×1=3です。",
+      "choices": [
+        {
+          "value": "4",
+          "display": "4"
+        },
+        {
+          "value": "3",
+          "display": "3"
+        },
+        {
+          "value": "7",
+          "display": "7"
+        }
+      ],
+      "answer": "3",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・式の展開",
+        "sourceFile": "nyushi_sugaku_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_keisan-060",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "式の展開",
+      "prompt": "(x+6)²の定数項は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "(6)×(6)=36が定数項です。定数どうしをかけます。",
+      "choices": [
+        {
+          "value": "12",
+          "display": "12"
+        },
+        {
+          "value": "40",
+          "display": "40"
+        },
+        {
+          "value": "36",
+          "display": "36"
+        }
+      ],
+      "answer": "36",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・式の展開",
+        "sourceFile": "nyushi_sugaku_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_keisan-061",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "式の展開",
+      "prompt": "(x+4)(xマイナス1)のxの係数は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "(1x+4)(1x−1)= 1x²+(1×-1+4×1)x+(4)×(-1)。xの係数は-1+(4)=3。",
+      "choices": [
+        {
+          "value": "3",
+          "display": "3"
+        },
+        {
+          "value": "6",
+          "display": "6"
+        },
+        {
+          "value": "5",
+          "display": "5"
+        }
+      ],
+      "answer": "3",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・式の展開",
+        "sourceFile": "nyushi_sugaku_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_keisan-062",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "式の展開",
+      "prompt": "(x+5)(xマイナス3)の定数項は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "(5)×(-3)=-15が定数項です。定数どうしをかけます。",
+      "choices": [
+        {
+          "value": "-12",
+          "display": "-12"
+        },
+        {
+          "value": "-15",
+          "display": "-15"
+        },
+        {
+          "value": "15",
+          "display": "15"
+        }
+      ],
+      "answer": "-15",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・式の展開",
+        "sourceFile": "nyushi_sugaku_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_keisan-063",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "式の展開",
+      "prompt": "(x+2)(x+3)のx²の係数は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "(1x+2)(1x+3)のx²項は1x×1xなので、1×1=1です。",
+      "choices": [
+        {
+          "value": "5",
+          "display": "5"
+        },
+        {
+          "value": "6",
+          "display": "6"
+        },
+        {
+          "value": "1",
+          "display": "1"
+        }
+      ],
+      "answer": "1",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・式の展開",
+        "sourceFile": "nyushi_sugaku_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_keisan-064",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "式の展開",
+      "prompt": "(x+3)(xマイナス3)を展開すると？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "(1x+3)(1x−3)=x²−9。両端の積と真ん中の項をまとめます。",
+      "choices": [
+        {
+          "value": "x²マイナス9",
+          "display": "x²マイナス9"
+        },
+        {
+          "value": "x²+9",
+          "display": "x²+9"
+        },
+        {
+          "value": "x²マイナス6",
+          "display": "x²マイナス6"
+        }
+      ],
+      "answer": "x²マイナス9",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・式の展開",
+        "sourceFile": "nyushi_sugaku_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_keisan-065",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "式の展開",
+      "prompt": "(2x+3)(4x+1)のx²の係数は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "(2x+3)(4x+1)のx²項は2x×4xなので、2×4=8です。",
+      "choices": [
+        {
+          "value": "6",
+          "display": "6"
+        },
+        {
+          "value": "8",
+          "display": "8"
+        },
+        {
+          "value": "10",
+          "display": "10"
+        }
+      ],
+      "answer": "8",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・式の展開",
+        "sourceFile": "nyushi_sugaku_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_keisan-066",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "式の展開",
+      "prompt": "(x+5)²の定数項は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "(5)×(5)=25が定数項です。定数どうしをかけます。",
+      "choices": [
+        {
+          "value": "10",
+          "display": "10"
+        },
+        {
+          "value": "5",
+          "display": "5"
+        },
+        {
+          "value": "25",
+          "display": "25"
+        }
+      ],
+      "answer": "25",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・式の展開",
+        "sourceFile": "nyushi_sugaku_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_keisan-067",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "式の展開",
+      "prompt": "(xマイナス5)(xマイナス2)のxの係数は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "(1x−5)(1x−2)= 1x²+(1×-2+-5×1)x+(-5)×(-2)。xの係数は-2+(-5)=-7。",
+      "choices": [
+        {
+          "value": "-7",
+          "display": "-7"
+        },
+        {
+          "value": "-4",
+          "display": "-4"
+        },
+        {
+          "value": "3",
+          "display": "3"
+        }
+      ],
+      "answer": "-7",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・式の展開",
+        "sourceFile": "nyushi_sugaku_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_keisan-068",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "式の展開",
+      "prompt": "(x+7)(x+2)の定数項は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "(7)×(2)=14が定数項です。定数どうしをかけます。",
+      "choices": [
+        {
+          "value": "9",
+          "display": "9"
+        },
+        {
+          "value": "14",
+          "display": "14"
+        },
+        {
+          "value": "5",
+          "display": "5"
+        }
+      ],
+      "answer": "14",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・式の展開",
+        "sourceFile": "nyushi_sugaku_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_keisan-069",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "式の展開",
+      "prompt": "(xマイナス1)(x+8)のx²の係数は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "(1x−1)(1x+8)のx²項は1x×1xなので、1×1=1です。",
+      "choices": [
+        {
+          "value": "7",
+          "display": "7"
+        },
+        {
+          "value": "9",
+          "display": "9"
+        },
+        {
+          "value": "1",
+          "display": "1"
+        }
+      ],
+      "answer": "1",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・式の展開",
+        "sourceFile": "nyushi_sugaku_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_keisan-070",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "式の展開",
+      "prompt": "(x+2)(xマイナス2)を展開すると？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "(1x+2)(1x−2)=x²−4。両端の積と真ん中の項をまとめます。",
+      "choices": [
+        {
+          "value": "x²マイナス4",
+          "display": "x²マイナス4"
+        },
+        {
+          "value": "x²+4",
+          "display": "x²+4"
+        },
+        {
+          "value": "x²+2",
+          "display": "x²+2"
+        }
+      ],
+      "answer": "x²マイナス4",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・式の展開",
+        "sourceFile": "nyushi_sugaku_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_keisan-071",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "式の展開",
+      "prompt": "(x+5)(2x+3)のx²の係数は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "(1x+5)(2x+3)のx²項は1x×2xなので、1×2=2です。",
+      "choices": [
+        {
+          "value": "3",
+          "display": "3"
+        },
+        {
+          "value": "2",
+          "display": "2"
+        },
+        {
+          "value": "5",
+          "display": "5"
+        }
+      ],
+      "answer": "2",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・式の展開",
+        "sourceFile": "nyushi_sugaku_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_keisan-072",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "式の展開",
+      "prompt": "(xマイナス7)²の定数項は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "(-7)×(-7)=49が定数項です。定数どうしをかけます。",
+      "choices": [
+        {
+          "value": "-49",
+          "display": "-49"
+        },
+        {
+          "value": "14",
+          "display": "14"
+        },
+        {
+          "value": "49",
+          "display": "49"
+        }
+      ],
+      "answer": "49",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・式の展開",
+        "sourceFile": "nyushi_sugaku_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_keisan-073",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "式の展開",
+      "prompt": "(x+6)(xマイナス4)のxの係数は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "(1x+6)(1x−4)= 1x²+(1×-4+6×1)x+(6)×(-4)。xの係数は-4+(6)=2。",
+      "choices": [
+        {
+          "value": "2",
+          "display": "2"
+        },
+        {
+          "value": "10",
+          "display": "10"
+        },
+        {
+          "value": "6",
+          "display": "6"
+        }
+      ],
+      "answer": "2",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・式の展開",
+        "sourceFile": "nyushi_sugaku_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_keisan-074",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "式の展開",
+      "prompt": "(xマイナス4)(xマイナス5)の定数項は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "(-4)×(-5)=20が定数項です。定数どうしをかけます。",
+      "choices": [
+        {
+          "value": "-20",
+          "display": "-20"
+        },
+        {
+          "value": "20",
+          "display": "20"
+        },
+        {
+          "value": "-9",
+          "display": "-9"
+        }
+      ],
+      "answer": "20",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・式の展開",
+        "sourceFile": "nyushi_sugaku_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_keisan-075",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "式の展開",
+      "prompt": "(x+7)(xマイナス7)を展開すると？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "(1x+7)(1x−7)=x²−49。両端の積と真ん中の項をまとめます。",
+      "choices": [
+        {
+          "value": "x²+49",
+          "display": "x²+49"
+        },
+        {
+          "value": "x²+7",
+          "display": "x²+7"
+        },
+        {
+          "value": "x²マイナス49",
+          "display": "x²マイナス49"
+        }
+      ],
+      "answer": "x²マイナス49",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・式の展開",
+        "sourceFile": "nyushi_sugaku_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_keisan-076",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "因数分解",
+      "prompt": "x²+7x+12を因数分解すると？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "x²+7x+12=(x+3)(x+4)。共通因数でくくるか、和と積が合う数で因数分解します。",
+      "choices": [
+        {
+          "value": "(x+3)(x+4)",
+          "display": "(x+3)(x+4)"
+        },
+        {
+          "value": "(x+2)(x+5)",
+          "display": "(x+2)(x+5)"
+        },
+        {
+          "value": "(x+1)(x+12)",
+          "display": "(x+1)(x+12)"
+        }
+      ],
+      "answer": "(x+3)(x+4)",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・因数分解",
+        "sourceFile": "nyushi_sugaku_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_keisan-077",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "因数分解",
+      "prompt": "x²マイナス25を因数分解すると？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "x²−25=(x+5)(xマイナス5)。共通因数でくくるか、和と積が合う数で因数分解します。",
+      "choices": [
+        {
+          "value": "(x-5)²",
+          "display": "(x-5)²"
+        },
+        {
+          "value": "(x+5)(xマイナス5)",
+          "display": "(x+5)(xマイナス5)"
+        },
+        {
+          "value": "(x+10)(x-10)",
+          "display": "(x+10)(x-10)"
+        }
+      ],
+      "answer": "(x+5)(xマイナス5)",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・因数分解",
+        "sourceFile": "nyushi_sugaku_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_keisan-078",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "因数分解",
+      "prompt": "3x²+6xを因数分解すると？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "3x²+6x=3x(x+2)。共通因数でくくるか、和と積が合う数で因数分解します。",
+      "choices": [
+        {
+          "value": "(x+2)(x+3)",
+          "display": "(x+2)(x+3)"
+        },
+        {
+          "value": "3x+6",
+          "display": "3x+6"
+        },
+        {
+          "value": "3x(x+2)",
+          "display": "3x(x+2)"
+        }
+      ],
+      "answer": "3x(x+2)",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・因数分解",
+        "sourceFile": "nyushi_sugaku_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_keisan-079",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "因数分解",
+      "prompt": "x²マイナス5x+6を因数分解すると？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "x²−5x+6=(xマイナス3)(xマイナス2)。共通因数でくくるか、和と積が合う数で因数分解します。",
+      "choices": [
+        {
+          "value": "(xマイナス3)(xマイナス2)",
+          "display": "(xマイナス3)(xマイナス2)"
+        },
+        {
+          "value": "(x+2)(x+3)",
+          "display": "(x+2)(x+3)"
+        },
+        {
+          "value": "(x-1)(x-6)",
+          "display": "(x-1)(x-6)"
+        }
+      ],
+      "answer": "(xマイナス3)(xマイナス2)",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・因数分解",
+        "sourceFile": "nyushi_sugaku_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_keisan-080",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "因数分解",
+      "prompt": "x²マイナス16を因数分解すると？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "x²−16=(x+4)(xマイナス4)。共通因数でくくるか、和と積が合う数で因数分解します。",
+      "choices": [
+        {
+          "value": "(x-4)²",
+          "display": "(x-4)²"
+        },
+        {
+          "value": "(x+4)(xマイナス4)",
+          "display": "(x+4)(xマイナス4)"
+        },
+        {
+          "value": "(x+8)(x-8)",
+          "display": "(x+8)(x-8)"
+        }
+      ],
+      "answer": "(x+4)(xマイナス4)",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・因数分解",
+        "sourceFile": "nyushi_sugaku_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_keisan-081",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "因数分解",
+      "prompt": "2x²マイナス8xを因数分解すると？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "2x²−8x=2x(xマイナス4)。共通因数でくくるか、和と積が合う数で因数分解します。",
+      "choices": [
+        {
+          "value": "2(x+4)",
+          "display": "2(x+4)"
+        },
+        {
+          "value": "x²-4x",
+          "display": "x²-4x"
+        },
+        {
+          "value": "2x(xマイナス4)",
+          "display": "2x(xマイナス4)"
+        }
+      ],
+      "answer": "2x(xマイナス4)",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・因数分解",
+        "sourceFile": "nyushi_sugaku_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_keisan-082",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "因数分解",
+      "prompt": "x²+xマイナス12を因数分解すると？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "x²+x−12=(xマイナス3)(x+4)。共通因数でくくるか、和と積が合う数で因数分解します。",
+      "choices": [
+        {
+          "value": "(xマイナス3)(x+4)",
+          "display": "(xマイナス3)(x+4)"
+        },
+        {
+          "value": "(x+3)(x+4)",
+          "display": "(x+3)(x+4)"
+        },
+        {
+          "value": "(x-2)(x+6)",
+          "display": "(x-2)(x+6)"
+        }
+      ],
+      "answer": "(xマイナス3)(x+4)",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・因数分解",
+        "sourceFile": "nyushi_sugaku_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_keisan-083",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "因数分解",
+      "prompt": "x²マイナス36を因数分解すると？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "x²−36=(x+6)(xマイナス6)。共通因数でくくるか、和と積が合う数で因数分解します。",
+      "choices": [
+        {
+          "value": "(x-6)²",
+          "display": "(x-6)²"
+        },
+        {
+          "value": "(x+6)(xマイナス6)",
+          "display": "(x+6)(xマイナス6)"
+        },
+        {
+          "value": "(x+3)(x-3)",
+          "display": "(x+3)(x-3)"
+        }
+      ],
+      "answer": "(x+6)(xマイナス6)",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・因数分解",
+        "sourceFile": "nyushi_sugaku_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_keisan-084",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "因数分解",
+      "prompt": "5x²+15xを因数分解すると？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "5x²+15x=5x(x+3)。共通因数でくくるか、和と積が合う数で因数分解します。",
+      "choices": [
+        {
+          "value": "5(x+3)",
+          "display": "5(x+3)"
+        },
+        {
+          "value": "x²+3x",
+          "display": "x²+3x"
+        },
+        {
+          "value": "5x(x+3)",
+          "display": "5x(x+3)"
+        }
+      ],
+      "answer": "5x(x+3)",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・因数分解",
+        "sourceFile": "nyushi_sugaku_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_keisan-085",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "因数分解",
+      "prompt": "x²マイナス7x+10を因数分解すると？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "x²−7x+10=(xマイナス5)(xマイナス2)。共通因数でくくるか、和と積が合う数で因数分解します。",
+      "choices": [
+        {
+          "value": "(xマイナス5)(xマイナス2)",
+          "display": "(xマイナス5)(xマイナス2)"
+        },
+        {
+          "value": "(x+2)(x+5)",
+          "display": "(x+2)(x+5)"
+        },
+        {
+          "value": "(x-1)(x-10)",
+          "display": "(x-1)(x-10)"
+        }
+      ],
+      "answer": "(xマイナス5)(xマイナス2)",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・因数分解",
+        "sourceFile": "nyushi_sugaku_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_keisan-086",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "因数分解",
+      "prompt": "x²+8x+15を因数分解すると？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "x²+8x+15=(x+3)(x+5)。共通因数でくくるか、和と積が合う数で因数分解します。",
+      "choices": [
+        {
+          "value": "(x+1)(x+15)",
+          "display": "(x+1)(x+15)"
+        },
+        {
+          "value": "(x+3)(x+5)",
+          "display": "(x+3)(x+5)"
+        },
+        {
+          "value": "(x+4)(x+4)",
+          "display": "(x+4)(x+4)"
+        }
+      ],
+      "answer": "(x+3)(x+5)",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・因数分解",
+        "sourceFile": "nyushi_sugaku_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_keisan-087",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "因数分解",
+      "prompt": "x²マイナス49を因数分解すると？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "x²−49=(x+7)(xマイナス7)。共通因数でくくるか、和と積が合う数で因数分解します。",
+      "choices": [
+        {
+          "value": "(x-7)²",
+          "display": "(x-7)²"
+        },
+        {
+          "value": "(x+7)²",
+          "display": "(x+7)²"
+        },
+        {
+          "value": "(x+7)(xマイナス7)",
+          "display": "(x+7)(xマイナス7)"
+        }
+      ],
+      "answer": "(x+7)(xマイナス7)",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・因数分解",
+        "sourceFile": "nyushi_sugaku_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_keisan-088",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "因数分解",
+      "prompt": "4x²マイナス12xを因数分解すると？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "4x²−12x=4x(xマイナス3)。共通因数でくくるか、和と積が合う数で因数分解します。",
+      "choices": [
+        {
+          "value": "4x(xマイナス3)",
+          "display": "4x(xマイナス3)"
+        },
+        {
+          "value": "4(x+3)",
+          "display": "4(x+3)"
+        },
+        {
+          "value": "x²-3x",
+          "display": "x²-3x"
+        }
+      ],
+      "answer": "4x(xマイナス3)",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・因数分解",
+        "sourceFile": "nyushi_sugaku_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_keisan-089",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "因数分解",
+      "prompt": "x²+5x+4を因数分解すると？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "x²+5x+4=(x+1)(x+4)。共通因数でくくるか、和と積が合う数で因数分解します。",
+      "choices": [
+        {
+          "value": "(x+2)²",
+          "display": "(x+2)²"
+        },
+        {
+          "value": "(x+1)(x+4)",
+          "display": "(x+1)(x+4)"
+        },
+        {
+          "value": "(x+1)(x+5)",
+          "display": "(x+1)(x+5)"
+        }
+      ],
+      "answer": "(x+1)(x+4)",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・因数分解",
+        "sourceFile": "nyushi_sugaku_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_keisan-090",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "因数分解",
+      "prompt": "x²マイナス9を因数分解すると？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "x²−9=(x+3)(xマイナス3)。共通因数でくくるか、和と積が合う数で因数分解します。",
+      "choices": [
+        {
+          "value": "(x-3)²",
+          "display": "(x-3)²"
+        },
+        {
+          "value": "x(x-9)",
+          "display": "x(x-9)"
+        },
+        {
+          "value": "(x+3)(xマイナス3)",
+          "display": "(x+3)(xマイナス3)"
+        }
+      ],
+      "answer": "(x+3)(xマイナス3)",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・因数分解",
+        "sourceFile": "nyushi_sugaku_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_keisan-091",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "因数分解",
+      "prompt": "x²+5xを因数分解すると？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "x²+5x=x(x+5)。共通因数でくくるか、和と積が合う数で因数分解します。",
+      "choices": [
+        {
+          "value": "x(x+5)",
+          "display": "x(x+5)"
+        },
+        {
+          "value": "(x+10)",
+          "display": "(x+10)"
+        },
+        {
+          "value": "5(x+1)",
+          "display": "5(x+1)"
+        }
+      ],
+      "answer": "x(x+5)",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・因数分解",
+        "sourceFile": "nyushi_sugaku_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_keisan-092",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "因数分解",
+      "prompt": "x²マイナスxマイナス30を因数分解すると？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "x²−x−30=(xマイナス6)(x+5)。共通因数でくくるか、和と積が合う数で因数分解します。",
+      "choices": [
+        {
+          "value": "(xマイナス5)(x+6)",
+          "display": "(xマイナス5)(x+6)"
+        },
+        {
+          "value": "(xマイナス6)(x+5)",
+          "display": "(xマイナス6)(x+5)"
+        },
+        {
+          "value": "(x+2)(x-15)",
+          "display": "(x+2)(x-15)"
+        }
+      ],
+      "answer": "(xマイナス6)(x+5)",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・因数分解",
+        "sourceFile": "nyushi_sugaku_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_keisan-093",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "因数分解",
+      "prompt": "x²マイナス64を因数分解すると？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "x²−64=(x+8)(xマイナス8)。共通因数でくくるか、和と積が合う数で因数分解します。",
+      "choices": [
+        {
+          "value": "(x-8)²",
+          "display": "(x-8)²"
+        },
+        {
+          "value": "(x+4)(x-4)",
+          "display": "(x+4)(x-4)"
+        },
+        {
+          "value": "(x+8)(xマイナス8)",
+          "display": "(x+8)(xマイナス8)"
+        }
+      ],
+      "answer": "(x+8)(xマイナス8)",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・因数分解",
+        "sourceFile": "nyushi_sugaku_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_keisan-094",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "因数分解",
+      "prompt": "6x²+18xを因数分解すると？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "6x²+18x=6x(x+3)。共通因数でくくるか、和と積が合う数で因数分解します。",
+      "choices": [
+        {
+          "value": "6x(x+3)",
+          "display": "6x(x+3)"
+        },
+        {
+          "value": "6(x+2)",
+          "display": "6(x+2)"
+        },
+        {
+          "value": "2x²+6x",
+          "display": "2x²+6x"
+        }
+      ],
+      "answer": "6x(x+3)",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・因数分解",
+        "sourceFile": "nyushi_sugaku_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_keisan-095",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "因数分解",
+      "prompt": "x²+9x+20を因数分解すると？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "x²+9x+20=(x+4)(x+5)。共通因数でくくるか、和と積が合う数で因数分解します。",
+      "choices": [
+        {
+          "value": "(x+2)(x+10)",
+          "display": "(x+2)(x+10)"
+        },
+        {
+          "value": "(x+4)(x+5)",
+          "display": "(x+4)(x+5)"
+        },
+        {
+          "value": "(x+3)(x+7)",
+          "display": "(x+3)(x+7)"
+        }
+      ],
+      "answer": "(x+4)(x+5)",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・因数分解",
+        "sourceFile": "nyushi_sugaku_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_keisan-096",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "因数分解",
+      "prompt": "x²マイナス3x+2を因数分解すると？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "x²−3x+2=(xマイナス2)(xマイナス1)。共通因数でくくるか、和と積が合う数で因数分解します。",
+      "choices": [
+        {
+          "value": "(x+1)(x+2)",
+          "display": "(x+1)(x+2)"
+        },
+        {
+          "value": "(x-1)(x+2)",
+          "display": "(x-1)(x+2)"
+        },
+        {
+          "value": "(xマイナス2)(xマイナス1)",
+          "display": "(xマイナス2)(xマイナス1)"
+        }
+      ],
+      "answer": "(xマイナス2)(xマイナス1)",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・因数分解",
+        "sourceFile": "nyushi_sugaku_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_keisan-097",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "因数分解",
+      "prompt": "x²マイナス81を因数分解すると？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "x²−81=(x+9)(xマイナス9)。共通因数でくくるか、和と積が合う数で因数分解します。",
+      "choices": [
+        {
+          "value": "(x+9)(xマイナス9)",
+          "display": "(x+9)(xマイナス9)"
+        },
+        {
+          "value": "(x-9)²",
+          "display": "(x-9)²"
+        },
+        {
+          "value": "(x+9)²",
+          "display": "(x+9)²"
+        }
+      ],
+      "answer": "(x+9)(xマイナス9)",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・因数分解",
+        "sourceFile": "nyushi_sugaku_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_keisan-098",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "因数分解",
+      "prompt": "2x²+10xを因数分解すると？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "2x²+10x=2x(x+5)。共通因数でくくるか、和と積が合う数で因数分解します。",
+      "choices": [
+        {
+          "value": "2(x+5)",
+          "display": "2(x+5)"
+        },
+        {
+          "value": "2x(x+5)",
+          "display": "2x(x+5)"
+        },
+        {
+          "value": "x²+5x",
+          "display": "x²+5x"
+        }
+      ],
+      "answer": "2x(x+5)",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・因数分解",
+        "sourceFile": "nyushi_sugaku_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_keisan-099",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "因数分解",
+      "prompt": "x²+6x+8を因数分解すると？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "x²+6x+8=(x+2)(x+4)。共通因数でくくるか、和と積が合う数で因数分解します。",
+      "choices": [
+        {
+          "value": "(x+1)(x+8)",
+          "display": "(x+1)(x+8)"
+        },
+        {
+          "value": "(x+3)(x+3)",
+          "display": "(x+3)(x+3)"
+        },
+        {
+          "value": "(x+2)(x+4)",
+          "display": "(x+2)(x+4)"
+        }
+      ],
+      "answer": "(x+2)(x+4)",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・因数分解",
+        "sourceFile": "nyushi_sugaku_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_keisan-100",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "因数分解",
+      "prompt": "x²マイナス100を因数分解すると？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "x²−100=(x+10)(xマイナス10)。共通因数でくくるか、和と積が合う数で因数分解します。",
+      "choices": [
+        {
+          "value": "(x+10)(xマイナス10)",
+          "display": "(x+10)(xマイナス10)"
+        },
+        {
+          "value": "(x-10)²",
+          "display": "(x-10)²"
+        },
+        {
+          "value": "(x+5)(x-5)",
+          "display": "(x+5)(x-5)"
+        }
+      ],
+      "answer": "(x+10)(xマイナス10)",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・因数分解",
+        "sourceFile": "nyushi_sugaku_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_keisan-101",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "平方根",
+      "prompt": "√64の値は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "8²=64なので、√64=8です。平方根は2乗して元の数になる数です。",
+      "choices": [
+        {
+          "value": "11",
+          "display": "11"
+        },
+        {
+          "value": "8",
+          "display": "8"
+        },
+        {
+          "value": "32",
+          "display": "32"
+        }
+      ],
+      "answer": "8",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・平方根",
+        "sourceFile": "nyushi_sugaku_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_keisan-102",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "平方根",
+      "prompt": "√81の値は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "9²=81なので、√81=9です。平方根は2乗して元の数になる数です。",
+      "choices": [
+        {
+          "value": "12",
+          "display": "12"
+        },
+        {
+          "value": "27",
+          "display": "27"
+        },
+        {
+          "value": "9",
+          "display": "9"
+        }
+      ],
+      "answer": "9",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・平方根",
+        "sourceFile": "nyushi_sugaku_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_keisan-103",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "平方根",
+      "prompt": "√12を簡単にすると？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "√12=√(2²×3)=2√3。平方数を根号の外に出します。",
+      "choices": [
+        {
+          "value": "2√3",
+          "display": "2√3"
+        },
+        {
+          "value": "4√3",
+          "display": "4√3"
+        },
+        {
+          "value": "√6",
+          "display": "√6"
+        }
+      ],
+      "answer": "2√3",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・平方根",
+        "sourceFile": "nyushi_sugaku_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_keisan-104",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "平方根",
+      "prompt": "√50を簡単にすると？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "√50=√(5²×2)=5√2。平方数を根号の外に出します。",
+      "choices": [
+        {
+          "value": "25√2",
+          "display": "25√2"
+        },
+        {
+          "value": "5√2",
+          "display": "5√2"
+        },
+        {
+          "value": "5√5",
+          "display": "5√5"
+        }
+      ],
+      "answer": "5√2",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・平方根",
+        "sourceFile": "nyushi_sugaku_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_keisan-105",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "平方根",
+      "prompt": "2√3+3√3を計算すると？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "(2+3)√3=5√3。根号の中が同じなので係数を足します。",
+      "choices": [
+        {
+          "value": "8√3",
+          "display": "8√3"
+        },
+        {
+          "value": "√3",
+          "display": "√3"
+        },
+        {
+          "value": "5√3",
+          "display": "5√3"
+        }
+      ],
+      "answer": "5√3",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・平方根",
+        "sourceFile": "nyushi_sugaku_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_keisan-106",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "平方根",
+      "prompt": "√121の値は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "11²=121なので、√121=11です。平方根は2乗して元の数になる数です。",
+      "choices": [
+        {
+          "value": "11",
+          "display": "11"
+        },
+        {
+          "value": "14",
+          "display": "14"
+        },
+        {
+          "value": "12",
+          "display": "12"
+        }
+      ],
+      "answer": "11",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・平方根",
+        "sourceFile": "nyushi_sugaku_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_keisan-107",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "平方根",
+      "prompt": "√18を簡単にすると？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "√18=√(3²×2)=3√2。平方数を根号の外に出します。",
+      "choices": [
+        {
+          "value": "2√3",
+          "display": "2√3"
+        },
+        {
+          "value": "3√2",
+          "display": "3√2"
+        },
+        {
+          "value": "9√2",
+          "display": "9√2"
+        }
+      ],
+      "answer": "3√2",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・平方根",
+        "sourceFile": "nyushi_sugaku_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_keisan-108",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "平方根",
+      "prompt": "√72を簡単にすると？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "√72=√(6²×2)=6√2。平方数を根号の外に出します。",
+      "choices": [
+        {
+          "value": "8√2",
+          "display": "8√2"
+        },
+        {
+          "value": "3√3",
+          "display": "3√3"
+        },
+        {
+          "value": "6√2",
+          "display": "6√2"
+        }
+      ],
+      "answer": "6√2",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・平方根",
+        "sourceFile": "nyushi_sugaku_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_keisan-109",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "平方根",
+      "prompt": "2√2+3√2を計算すると？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "(2+3)√2=5√2。根号の中が同じなので係数を足します。",
+      "choices": [
+        {
+          "value": "5√2",
+          "display": "5√2"
+        },
+        {
+          "value": "√2",
+          "display": "√2"
+        },
+        {
+          "value": "6√2",
+          "display": "6√2"
+        }
+      ],
+      "answer": "5√2",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・平方根",
+        "sourceFile": "nyushi_sugaku_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_keisan-110",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "平方根",
+      "prompt": "√144の値は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "12²=144なので、√144=12です。平方根は2乗して元の数になる数です。",
+      "choices": [
+        {
+          "value": "14",
+          "display": "14"
+        },
+        {
+          "value": "12",
+          "display": "12"
+        },
+        {
+          "value": "72",
+          "display": "72"
+        }
+      ],
+      "answer": "12",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・平方根",
+        "sourceFile": "nyushi_sugaku_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_keisan-111",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "平方根",
+      "prompt": "√100の値は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "10²=100なので、√100=10です。平方根は2乗して元の数になる数です。",
+      "choices": [
+        {
+          "value": "20",
+          "display": "20"
+        },
+        {
+          "value": "50",
+          "display": "50"
+        },
+        {
+          "value": "10",
+          "display": "10"
+        }
+      ],
+      "answer": "10",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・平方根",
+        "sourceFile": "nyushi_sugaku_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_keisan-112",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "平方根",
+      "prompt": "√8を簡単にすると？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "√8=√(2²×2)=2√2。平方数を根号の外に出します。",
+      "choices": [
+        {
+          "value": "2√2",
+          "display": "2√2"
+        },
+        {
+          "value": "3√2",
+          "display": "3√2"
+        },
+        {
+          "value": "√12",
+          "display": "√12"
+        }
+      ],
+      "answer": "2√2",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・平方根",
+        "sourceFile": "nyushi_sugaku_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_keisan-113",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "平方根",
+      "prompt": "√45を簡単にすると？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "√45=√(3²×5)=3√5。平方数を根号の外に出します。",
+      "choices": [
+        {
+          "value": "5√3",
+          "display": "5√3"
+        },
+        {
+          "value": "3√5",
+          "display": "3√5"
+        },
+        {
+          "value": "9√5",
+          "display": "9√5"
+        }
+      ],
+      "answer": "3√5",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・平方根",
+        "sourceFile": "nyushi_sugaku_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_keisan-114",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "平方根",
+      "prompt": "2√5+3√5を計算すると？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "(2+3)√5=5√5。根号の中が同じなので係数を足します。",
+      "choices": [
+        {
+          "value": "√5",
+          "display": "√5"
+        },
+        {
+          "value": "5√10",
+          "display": "5√10"
+        },
+        {
+          "value": "5√5",
+          "display": "5√5"
+        }
+      ],
+      "answer": "5√5",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・平方根",
+        "sourceFile": "nyushi_sugaku_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_keisan-115",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "平方根",
+      "prompt": "√196の値は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "14²=196なので、√196=14です。平方根は2乗して元の数になる数です。",
+      "choices": [
+        {
+          "value": "14",
+          "display": "14"
+        },
+        {
+          "value": "13",
+          "display": "13"
+        },
+        {
+          "value": "98",
+          "display": "98"
+        }
+      ],
+      "answer": "14",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・平方根",
+        "sourceFile": "nyushi_sugaku_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_keisan-116",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "平方根",
+      "prompt": "√27を簡単にすると？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "√27=√(3²×3)=3√3。平方数を根号の外に出します。",
+      "choices": [
+        {
+          "value": "9√3",
+          "display": "9√3"
+        },
+        {
+          "value": "3√3",
+          "display": "3√3"
+        },
+        {
+          "value": "2√7",
+          "display": "2√7"
+        }
+      ],
+      "answer": "3√3",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・平方根",
+        "sourceFile": "nyushi_sugaku_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_keisan-117",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "平方根",
+      "prompt": "√20を簡単にすると？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "√20=√(2²×5)=2√5。平方数を根号の外に出します。",
+      "choices": [
+        {
+          "value": "4√5",
+          "display": "4√5"
+        },
+        {
+          "value": "5√2",
+          "display": "5√2"
+        },
+        {
+          "value": "2√5",
+          "display": "2√5"
+        }
+      ],
+      "answer": "2√5",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・平方根",
+        "sourceFile": "nyushi_sugaku_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_keisan-118",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "平方根",
+      "prompt": "2√7+3√7を計算すると？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "(2+3)√7=5√7。根号の中が同じなので係数を足します。",
+      "choices": [
+        {
+          "value": "5√7",
+          "display": "5√7"
+        },
+        {
+          "value": "√7",
+          "display": "√7"
+        },
+        {
+          "value": "6√7",
+          "display": "6√7"
+        }
+      ],
+      "answer": "5√7",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・平方根",
+        "sourceFile": "nyushi_sugaku_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_keisan-119",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "平方根",
+      "prompt": "√169の値は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "13²=169なので、√169=13です。平方根は2乗して元の数になる数です。",
+      "choices": [
+        {
+          "value": "12",
+          "display": "12"
+        },
+        {
+          "value": "13",
+          "display": "13"
+        },
+        {
+          "value": "84",
+          "display": "84"
+        }
+      ],
+      "answer": "13",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・平方根",
+        "sourceFile": "nyushi_sugaku_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_keisan-120",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "平方根",
+      "prompt": "√32を簡単にすると？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "√32=√(4²×2)=4√2。平方数を根号の外に出します。",
+      "choices": [
+        {
+          "value": "3√2",
+          "display": "3√2"
+        },
+        {
+          "value": "8√2",
+          "display": "8√2"
+        },
+        {
+          "value": "4√2",
+          "display": "4√2"
+        }
+      ],
+      "answer": "4√2",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・平方根",
+        "sourceFile": "nyushi_sugaku_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_keisan-121",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "平方根",
+      "prompt": "√48を簡単にすると？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "√48=√(4²×3)=4√3。平方数を根号の外に出します。",
+      "choices": [
+        {
+          "value": "4√3",
+          "display": "4√3"
+        },
+        {
+          "value": "6√2",
+          "display": "6√2"
+        },
+        {
+          "value": "5√3",
+          "display": "5√3"
+        }
+      ],
+      "answer": "4√3",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・平方根",
+        "sourceFile": "nyushi_sugaku_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_keisan-122",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "平方根",
+      "prompt": "2√6+3√6を計算すると？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "(2+3)√6=5√6。根号の中が同じなので係数を足します。",
+      "choices": [
+        {
+          "value": "√6",
+          "display": "√6"
+        },
+        {
+          "value": "5√6",
+          "display": "5√6"
+        },
+        {
+          "value": "6√6",
+          "display": "6√6"
+        }
+      ],
+      "answer": "5√6",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・平方根",
+        "sourceFile": "nyushi_sugaku_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_keisan-123",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "平方根",
+      "prompt": "√225の値は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "15²=225なので、√225=15です。平方根は2乗して元の数になる数です。",
+      "choices": [
+        {
+          "value": "14",
+          "display": "14"
+        },
+        {
+          "value": "75",
+          "display": "75"
+        },
+        {
+          "value": "15",
+          "display": "15"
+        }
+      ],
+      "answer": "15",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・平方根",
+        "sourceFile": "nyushi_sugaku_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_keisan-124",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "平方根",
+      "prompt": "√75を簡単にすると？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "√75=√(5²×3)=5√3。平方数を根号の外に出します。",
+      "choices": [
+        {
+          "value": "5√3",
+          "display": "5√3"
+        },
+        {
+          "value": "3√5",
+          "display": "3√5"
+        },
+        {
+          "value": "15√3",
+          "display": "15√3"
+        }
+      ],
+      "answer": "5√3",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・平方根",
+        "sourceFile": "nyushi_sugaku_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_keisan-125",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "平方根",
+      "prompt": "√400の値は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "20²=400なので、√400=20です。平方根は2乗して元の数になる数です。",
+      "choices": [
+        {
+          "value": "40",
+          "display": "40"
+        },
+        {
+          "value": "20",
+          "display": "20"
+        },
+        {
+          "value": "200",
+          "display": "200"
+        }
+      ],
+      "answer": "20",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・平方根",
+        "sourceFile": "nyushi_sugaku_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_keisan-126",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "一次方程式",
+      "prompt": "4x+(マイナス3)=13のxは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "移項して4x=16にします。両辺を4で割るとx=4です。",
+      "choices": [
+        {
+          "value": "7",
+          "display": "7"
+        },
+        {
+          "value": "5",
+          "display": "5"
+        },
+        {
+          "value": "4",
+          "display": "4"
+        }
+      ],
+      "answer": "4",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・一次方程式",
+        "sourceFile": "nyushi_sugaku_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_keisan-127",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "一次方程式",
+      "prompt": "マイナス5x+(8)=-7のxは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "移項して-5x=-15にします。両辺を-5で割るとx=3です。",
+      "choices": [
+        {
+          "value": "3",
+          "display": "3"
+        },
+        {
+          "value": "6",
+          "display": "6"
+        },
+        {
+          "value": "-3",
+          "display": "-3"
+        }
+      ],
+      "answer": "3",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・一次方程式",
+        "sourceFile": "nyushi_sugaku_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_keisan-128",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "一次方程式",
+      "prompt": "3x+2=5x+(マイナス4)のxは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "移項して-2x=-6にします。両辺を-2で割るとx=3です。",
+      "choices": [
+        {
+          "value": "2",
+          "display": "2"
+        },
+        {
+          "value": "3",
+          "display": "3"
+        },
+        {
+          "value": "6",
+          "display": "6"
+        }
+      ],
+      "answer": "3",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・一次方程式",
+        "sourceFile": "nyushi_sugaku_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_keisan-129",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "一次方程式",
+      "prompt": "6x+(5)=29のxは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "移項して6x=24にします。両辺を6で割るとx=4です。",
+      "choices": [
+        {
+          "value": "5",
+          "display": "5"
+        },
+        {
+          "value": "6",
+          "display": "6"
+        },
+        {
+          "value": "4",
+          "display": "4"
+        }
+      ],
+      "answer": "4",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・一次方程式",
+        "sourceFile": "nyushi_sugaku_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_keisan-130",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "一次方程式",
+      "prompt": "2x+7=4x+1のxは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "移項して-2x=-6にします。両辺を-2で割るとx=3です。",
+      "choices": [
+        {
+          "value": "3",
+          "display": "3"
+        },
+        {
+          "value": "2",
+          "display": "2"
+        },
+        {
+          "value": "4",
+          "display": "4"
+        }
+      ],
+      "answer": "3",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・一次方程式",
+        "sourceFile": "nyushi_sugaku_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_keisan-131",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "一次方程式",
+      "prompt": "7x+(マイナス2)=19のxは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "移項して7x=21にします。両辺を7で割るとx=3です。",
+      "choices": [
+        {
+          "value": "6",
+          "display": "6"
+        },
+        {
+          "value": "3",
+          "display": "3"
+        },
+        {
+          "value": "4",
+          "display": "4"
+        }
+      ],
+      "answer": "3",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・一次方程式",
+        "sourceFile": "nyushi_sugaku_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_keisan-132",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "一次方程式",
+      "prompt": "マイナス3x+(6)=0のxは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "-3x+6=0より、-3x=-6なのでx=2です。",
+      "choices": [
+        {
+          "value": "-3",
+          "display": "-3"
+        },
+        {
+          "value": "6",
+          "display": "6"
+        },
+        {
+          "value": "2",
+          "display": "2"
+        }
+      ],
+      "answer": "2",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・一次方程式",
+        "sourceFile": "nyushi_sugaku_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_keisan-133",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "一次方程式",
+      "prompt": "5x+1=2x+(マイナス2)のxは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "移項して3x=-3にします。両辺を3で割るとx=-1です。",
+      "choices": [
+        {
+          "value": "-1",
+          "display": "-1"
+        },
+        {
+          "value": "2",
+          "display": "2"
+        },
+        {
+          "value": "1",
+          "display": "1"
+        }
+      ],
+      "answer": "-1",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・一次方程式",
+        "sourceFile": "nyushi_sugaku_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_keisan-134",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "一次方程式",
+      "prompt": "8x+(4)=20のxは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "移項して8x=16にします。両辺を8で割るとx=2です。",
+      "choices": [
+        {
+          "value": "5",
+          "display": "5"
+        },
+        {
+          "value": "2",
+          "display": "2"
+        },
+        {
+          "value": "3",
+          "display": "3"
+        }
+      ],
+      "answer": "2",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・一次方程式",
+        "sourceFile": "nyushi_sugaku_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_keisan-135",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "一次方程式",
+      "prompt": "4x+3=2x+7のxは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "移項して2x=4にします。両辺を2で割るとx=2です。",
+      "choices": [
+        {
+          "value": "1",
+          "display": "1"
+        },
+        {
+          "value": "3",
+          "display": "3"
+        },
+        {
+          "value": "2",
+          "display": "2"
+        }
+      ],
+      "answer": "2",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・一次方程式",
+        "sourceFile": "nyushi_sugaku_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_keisan-136",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "一次方程式",
+      "prompt": "9x+(マイナス1)=17のxは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "移項して9x=18にします。両辺を9で割るとx=2です。",
+      "choices": [
+        {
+          "value": "2",
+          "display": "2"
+        },
+        {
+          "value": "5",
+          "display": "5"
+        },
+        {
+          "value": "3",
+          "display": "3"
+        }
+      ],
+      "answer": "2",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・一次方程式",
+        "sourceFile": "nyushi_sugaku_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_keisan-137",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "一次方程式",
+      "prompt": "マイナス2x+(マイナス5)=7のxは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "移項して-2x=12にします。両辺を-2で割るとx=-6です。",
+      "choices": [
+        {
+          "value": "-3",
+          "display": "-3"
+        },
+        {
+          "value": "-6",
+          "display": "-6"
+        },
+        {
+          "value": "6",
+          "display": "6"
+        }
+      ],
+      "answer": "-6",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・一次方程式",
+        "sourceFile": "nyushi_sugaku_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_keisan-138",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "一次方程式",
+      "prompt": "6x+4=3x+1のxは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "移項して3x=-3にします。両辺を3で割るとx=-1です。",
+      "choices": [
+        {
+          "value": "2",
+          "display": "2"
+        },
+        {
+          "value": "0",
+          "display": "0"
+        },
+        {
+          "value": "-1",
+          "display": "-1"
+        }
+      ],
+      "answer": "-1",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・一次方程式",
+        "sourceFile": "nyushi_sugaku_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_keisan-139",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "一次方程式",
+      "prompt": "5x+(7)=22のxは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "移項して5x=15にします。両辺を5で割るとx=3です。",
+      "choices": [
+        {
+          "value": "3",
+          "display": "3"
+        },
+        {
+          "value": "6",
+          "display": "6"
+        },
+        {
+          "value": "5",
+          "display": "5"
+        }
+      ],
+      "answer": "3",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・一次方程式",
+        "sourceFile": "nyushi_sugaku_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_keisan-140",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "一次方程式",
+      "prompt": "x+5=3x+1のxは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "移項して-2x=-4にします。両辺を-2で割るとx=2です。",
+      "choices": [
+        {
+          "value": "5",
+          "display": "5"
+        },
+        {
+          "value": "2",
+          "display": "2"
+        },
+        {
+          "value": "-2",
+          "display": "-2"
+        }
+      ],
+      "answer": "2",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・一次方程式",
+        "sourceFile": "nyushi_sugaku_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_keisan-141",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "一次方程式",
+      "prompt": "10x+(3)=43のxは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "移項して10x=40にします。両辺を10で割るとx=4です。",
+      "choices": [
+        {
+          "value": "7",
+          "display": "7"
+        },
+        {
+          "value": "5",
+          "display": "5"
+        },
+        {
+          "value": "4",
+          "display": "4"
+        }
+      ],
+      "answer": "4",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・一次方程式",
+        "sourceFile": "nyushi_sugaku_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_keisan-142",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "一次方程式",
+      "prompt": "マイナス4x+(9)=1のxは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "移項して-4x=-8にします。両辺を-4で割るとx=2です。",
+      "choices": [
+        {
+          "value": "2",
+          "display": "2"
+        },
+        {
+          "value": "5",
+          "display": "5"
+        },
+        {
+          "value": "-2",
+          "display": "-2"
+        }
+      ],
+      "answer": "2",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・一次方程式",
+        "sourceFile": "nyushi_sugaku_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_keisan-143",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "一次方程式",
+      "prompt": "5x+2=2x+8のxは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "移項して3x=6にします。両辺を3で割るとx=2です。",
+      "choices": [
+        {
+          "value": "1",
+          "display": "1"
+        },
+        {
+          "value": "2",
+          "display": "2"
+        },
+        {
+          "value": "3",
+          "display": "3"
+        }
+      ],
+      "answer": "2",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・一次方程式",
+        "sourceFile": "nyushi_sugaku_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_keisan-144",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "一次方程式",
+      "prompt": "3x+(マイナス8)=-2のxは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "移項して3x=6にします。両辺を3で割るとx=2です。",
+      "choices": [
+        {
+          "value": "5",
+          "display": "5"
+        },
+        {
+          "value": "4",
+          "display": "4"
+        },
+        {
+          "value": "2",
+          "display": "2"
+        }
+      ],
+      "answer": "2",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・一次方程式",
+        "sourceFile": "nyushi_sugaku_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_keisan-145",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "一次方程式",
+      "prompt": "3x+1=x+7のxは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "移項して2x=6にします。両辺を2で割るとx=3です。",
+      "choices": [
+        {
+          "value": "3",
+          "display": "3"
+        },
+        {
+          "value": "2",
+          "display": "2"
+        },
+        {
+          "value": "4",
+          "display": "4"
+        }
+      ],
+      "answer": "3",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・一次方程式",
+        "sourceFile": "nyushi_sugaku_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_keisan-146",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "一次方程式",
+      "prompt": "11x+(マイナス6)=38のxは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "移項して11x=44にします。両辺を11で割るとx=4です。",
+      "choices": [
+        {
+          "value": "7",
+          "display": "7"
+        },
+        {
+          "value": "4",
+          "display": "4"
+        },
+        {
+          "value": "3",
+          "display": "3"
+        }
+      ],
+      "answer": "4",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・一次方程式",
+        "sourceFile": "nyushi_sugaku_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_keisan-147",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "一次方程式",
+      "prompt": "マイナス6x+(マイナス4)=8のxは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "移項して-6x=12にします。両辺を-6で割るとx=-2です。",
+      "choices": [
+        {
+          "value": "1",
+          "display": "1"
+        },
+        {
+          "value": "2",
+          "display": "2"
+        },
+        {
+          "value": "-2",
+          "display": "-2"
+        }
+      ],
+      "answer": "-2",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・一次方程式",
+        "sourceFile": "nyushi_sugaku_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_keisan-148",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "一次方程式",
+      "prompt": "3x+2=x+8のxは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "移項して2x=6にします。両辺を2で割るとx=3です。",
+      "choices": [
+        {
+          "value": "3",
+          "display": "3"
+        },
+        {
+          "value": "2",
+          "display": "2"
+        },
+        {
+          "value": "4",
+          "display": "4"
+        }
+      ],
+      "answer": "3",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・一次方程式",
+        "sourceFile": "nyushi_sugaku_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_keisan-149",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "一次方程式",
+      "prompt": "2x+(11)=25のxは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "移項して2x=14にします。両辺を2で割るとx=7です。",
+      "choices": [
+        {
+          "value": "10",
+          "display": "10"
+        },
+        {
+          "value": "7",
+          "display": "7"
+        },
+        {
+          "value": "8",
+          "display": "8"
+        }
+      ],
+      "answer": "7",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・一次方程式",
+        "sourceFile": "nyushi_sugaku_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_keisan-150",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "一次方程式",
+      "prompt": "2x+3=x+9のxは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "移項して1x=6にします。両辺を1で割るとx=6です。",
+      "choices": [
+        {
+          "value": "5",
+          "display": "5"
+        },
+        {
+          "value": "7",
+          "display": "7"
+        },
+        {
+          "value": "6",
+          "display": "6"
+        }
+      ],
+      "answer": "6",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・一次方程式",
+        "sourceFile": "nyushi_sugaku_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_keisan-151",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "連立方程式",
+      "prompt": "x+y=10とxマイナスy=2のxは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "x+y=10、x-y=2でyを消去するとx=6、y=4。求めるx=6です。",
+      "choices": [
+        {
+          "value": "6",
+          "display": "6"
+        },
+        {
+          "value": "5",
+          "display": "5"
+        },
+        {
+          "value": "10",
+          "display": "10"
+        }
+      ],
+      "answer": "6",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・連立方程式",
+        "sourceFile": "nyushi_sugaku_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_keisan-152",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "連立方程式",
+      "prompt": "2x+3y=13とx+y=5のyは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "2x+3y=13、x+y=5を連立してxを消去するとy=3、式に戻してx=2。求めるy=3です。",
+      "choices": [
+        {
+          "value": "2",
+          "display": "2"
+        },
+        {
+          "value": "3",
+          "display": "3"
+        },
+        {
+          "value": "1",
+          "display": "1"
+        }
+      ],
+      "answer": "3",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・連立方程式",
+        "sourceFile": "nyushi_sugaku_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_keisan-153",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "連立方程式",
+      "prompt": "2x+3y=20とx+2y=11のx+yは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "2x+3y=20、x+2y=11を加減してx=7、y=2。x+y=7+2=9です。",
+      "choices": [
+        {
+          "value": "7",
+          "display": "7"
+        },
+        {
+          "value": "10",
+          "display": "10"
+        },
+        {
+          "value": "9",
+          "display": "9"
+        }
+      ],
+      "answer": "9",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・連立方程式",
+        "sourceFile": "nyushi_sugaku_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_keisan-154",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "連立方程式",
+      "prompt": "x+y=8とxマイナスy=4のxは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "x+y=8、x-y=4でyを消去するとx=6、y=2。求めるx=6です。",
+      "choices": [
+        {
+          "value": "6",
+          "display": "6"
+        },
+        {
+          "value": "9",
+          "display": "9"
+        },
+        {
+          "value": "4",
+          "display": "4"
+        }
+      ],
+      "answer": "6",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・連立方程式",
+        "sourceFile": "nyushi_sugaku_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_keisan-155",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "連立方程式",
+      "prompt": "3x+2y=16とx+y=6のyは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "3x+2y=16、x+y=6を連立してxを消去するとy=2、式に戻してx=4。求めるy=2です。",
+      "choices": [
+        {
+          "value": "4",
+          "display": "4"
+        },
+        {
+          "value": "2",
+          "display": "2"
+        },
+        {
+          "value": "3",
+          "display": "3"
+        }
+      ],
+      "answer": "2",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・連立方程式",
+        "sourceFile": "nyushi_sugaku_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_keisan-156",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "連立方程式",
+      "prompt": "x+y=12とxマイナスy=6のxは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "x+y=12、x-y=6でyを消去するとx=9、y=3。求めるx=9です。",
+      "choices": [
+        {
+          "value": "8",
+          "display": "8"
+        },
+        {
+          "value": "13",
+          "display": "13"
+        },
+        {
+          "value": "9",
+          "display": "9"
+        }
+      ],
+      "answer": "9",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・連立方程式",
+        "sourceFile": "nyushi_sugaku_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_keisan-157",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "連立方程式",
+      "prompt": "x+4y=17とx+y=5のyは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "x+4y=17、x+y=5を連立してxを消去するとy=4、式に戻してx=1。求めるy=4です。",
+      "choices": [
+        {
+          "value": "4",
+          "display": "4"
+        },
+        {
+          "value": "3",
+          "display": "3"
+        },
+        {
+          "value": "5",
+          "display": "5"
+        }
+      ],
+      "answer": "4",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・連立方程式",
+        "sourceFile": "nyushi_sugaku_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_keisan-158",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "連立方程式",
+      "prompt": "2x+3y=18とx+2y=11のx+yは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "2x+3y=18、x+2y=11を加減してx=3、y=4。x+y=3+4=7です。",
+      "choices": [
+        {
+          "value": "6",
+          "display": "6"
+        },
+        {
+          "value": "7",
+          "display": "7"
+        },
+        {
+          "value": "8",
+          "display": "8"
+        }
+      ],
+      "answer": "7",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・連立方程式",
+        "sourceFile": "nyushi_sugaku_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_keisan-159",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "連立方程式",
+      "prompt": "x+y=6とxマイナスy=2のxは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "x+y=6、x-y=2でyを消去するとx=4、y=2。求めるx=4です。",
+      "choices": [
+        {
+          "value": "3",
+          "display": "3"
+        },
+        {
+          "value": "5",
+          "display": "5"
+        },
+        {
+          "value": "4",
+          "display": "4"
+        }
+      ],
+      "answer": "4",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・連立方程式",
+        "sourceFile": "nyushi_sugaku_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_keisan-160",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "連立方程式",
+      "prompt": "2x+3y=19とx+y=7のyは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "2x+3y=19、x+y=7を連立してxを消去するとy=5、式に戻してx=2。求めるy=5です。",
+      "choices": [
+        {
+          "value": "5",
+          "display": "5"
+        },
+        {
+          "value": "3",
+          "display": "3"
+        },
+        {
+          "value": "4",
+          "display": "4"
+        }
+      ],
+      "answer": "5",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・連立方程式",
+        "sourceFile": "nyushi_sugaku_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_keisan-161",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "連立方程式",
+      "prompt": "2x+3y=22とx+2y=14のx+yは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "2x+3y=22、x+2y=14を加減してx=2、y=6。x+y=2+6=8です。",
+      "choices": [
+        {
+          "value": "6",
+          "display": "6"
+        },
+        {
+          "value": "8",
+          "display": "8"
+        },
+        {
+          "value": "10",
+          "display": "10"
+        }
+      ],
+      "answer": "8",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・連立方程式",
+        "sourceFile": "nyushi_sugaku_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_keisan-162",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "連立方程式",
+      "prompt": "x+y=14とxマイナスy=6のxは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "x+y=14、x-y=6でyを消去するとx=10、y=4。求めるx=10です。",
+      "choices": [
+        {
+          "value": "9",
+          "display": "9"
+        },
+        {
+          "value": "8",
+          "display": "8"
+        },
+        {
+          "value": "10",
+          "display": "10"
+        }
+      ],
+      "answer": "10",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・連立方程式",
+        "sourceFile": "nyushi_sugaku_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_keisan-163",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "連立方程式",
+      "prompt": "4x+3y=22とx+y=6のyは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "4x+3y=22、x+y=6を連立してxを消去するとy=2、式に戻してx=4。求めるy=2です。",
+      "choices": [
+        {
+          "value": "2",
+          "display": "2"
+        },
+        {
+          "value": "3",
+          "display": "3"
+        },
+        {
+          "value": "4",
+          "display": "4"
+        }
+      ],
+      "answer": "2",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・連立方程式",
+        "sourceFile": "nyushi_sugaku_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_keisan-164",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "連立方程式",
+      "prompt": "2x+3y=15とx+2y=9のx+yは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "2x+3y=15、x+2y=9を加減してx=3、y=3。x+y=3+3=6です。",
+      "choices": [
+        {
+          "value": "5",
+          "display": "5"
+        },
+        {
+          "value": "6",
+          "display": "6"
+        },
+        {
+          "value": "7",
+          "display": "7"
+        }
+      ],
+      "answer": "6",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・連立方程式",
+        "sourceFile": "nyushi_sugaku_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_keisan-165",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "連立方程式",
+      "prompt": "x+y=9とxマイナスy=1のxは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "x+y=9、x-y=1でyを消去するとx=5、y=4。求めるx=5です。",
+      "choices": [
+        {
+          "value": "4",
+          "display": "4"
+        },
+        {
+          "value": "6",
+          "display": "6"
+        },
+        {
+          "value": "5",
+          "display": "5"
+        }
+      ],
+      "answer": "5",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・連立方程式",
+        "sourceFile": "nyushi_sugaku_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_keisan-166",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "連立方程式",
+      "prompt": "2x+5y=23とx+y=7のyは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "2x+5y=23、x+y=7を連立してxを消去するとy=3、式に戻してx=4。求めるy=3です。",
+      "choices": [
+        {
+          "value": "3",
+          "display": "3"
+        },
+        {
+          "value": "2",
+          "display": "2"
+        },
+        {
+          "value": "5",
+          "display": "5"
+        }
+      ],
+      "answer": "3",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・連立方程式",
+        "sourceFile": "nyushi_sugaku_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_keisan-167",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "連立方程式",
+      "prompt": "2x+3y=17とx+2y=10のx+yは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "2x+3y=17、x+2y=10を加減してx=4、y=3。x+y=4+3=7です。",
+      "choices": [
+        {
+          "value": "6",
+          "display": "6"
+        },
+        {
+          "value": "7",
+          "display": "7"
+        },
+        {
+          "value": "9",
+          "display": "9"
+        }
+      ],
+      "answer": "7",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・連立方程式",
+        "sourceFile": "nyushi_sugaku_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_keisan-168",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "連立方程式",
+      "prompt": "x+y=7とxマイナスy=3のxは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "x+y=7、x-y=3でyを消去するとx=5、y=2。求めるx=5です。",
+      "choices": [
+        {
+          "value": "4",
+          "display": "4"
+        },
+        {
+          "value": "3",
+          "display": "3"
+        },
+        {
+          "value": "5",
+          "display": "5"
+        }
+      ],
+      "answer": "5",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・連立方程式",
+        "sourceFile": "nyushi_sugaku_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_keisan-169",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "連立方程式",
+      "prompt": "2x+y=9とx+y=5のyは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "2x+y=9、x+y=5を連立してxを消去するとy=1、式に戻してx=4。求めるy=1です。",
+      "choices": [
+        {
+          "value": "1",
+          "display": "1"
+        },
+        {
+          "value": "2",
+          "display": "2"
+        },
+        {
+          "value": "4",
+          "display": "4"
+        }
+      ],
+      "answer": "1",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・連立方程式",
+        "sourceFile": "nyushi_sugaku_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_keisan-170",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "連立方程式",
+      "prompt": "2x+3y=14とx+2y=9のx+yは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "2x+3y=14、x+2y=9を加減してx=1、y=4。x+y=1+4=5です。",
+      "choices": [
+        {
+          "value": "4",
+          "display": "4"
+        },
+        {
+          "value": "5",
+          "display": "5"
+        },
+        {
+          "value": "6",
+          "display": "6"
+        }
+      ],
+      "answer": "5",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・連立方程式",
+        "sourceFile": "nyushi_sugaku_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_keisan-171",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "連立方程式",
+      "prompt": "x+y=11とxマイナスy=5のxは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "x+y=11、x-y=5でyを消去するとx=8、y=3。求めるx=8です。",
+      "choices": [
+        {
+          "value": "7",
+          "display": "7"
+        },
+        {
+          "value": "6",
+          "display": "6"
+        },
+        {
+          "value": "8",
+          "display": "8"
+        }
+      ],
+      "answer": "8",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・連立方程式",
+        "sourceFile": "nyushi_sugaku_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_keisan-172",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "連立方程式",
+      "prompt": "3x+4y=18とx+y=6のyは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "3x+4y=18、x+y=6を連立してxを消去するとy=0、式に戻してx=6。求めるy=0です。",
+      "choices": [
+        {
+          "value": "0",
+          "display": "0"
+        },
+        {
+          "value": "1",
+          "display": "1"
+        },
+        {
+          "value": "2",
+          "display": "2"
+        }
+      ],
+      "answer": "0",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・連立方程式",
+        "sourceFile": "nyushi_sugaku_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_keisan-173",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "連立方程式",
+      "prompt": "2x+3y=19とx+2y=12のx+yは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "2x+3y=19、x+2y=12を加減してx=2、y=5。x+y=2+5=7です。",
+      "choices": [
+        {
+          "value": "6",
+          "display": "6"
+        },
+        {
+          "value": "7",
+          "display": "7"
+        },
+        {
+          "value": "8",
+          "display": "8"
+        }
+      ],
+      "answer": "7",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・連立方程式",
+        "sourceFile": "nyushi_sugaku_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_keisan-174",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "連立方程式",
+      "prompt": "x+y=5とxマイナスy=1のxは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "x+y=5、x-y=1でyを消去するとx=3、y=2。求めるx=3です。",
+      "choices": [
+        {
+          "value": "2",
+          "display": "2"
+        },
+        {
+          "value": "4",
+          "display": "4"
+        },
+        {
+          "value": "3",
+          "display": "3"
+        }
+      ],
+      "answer": "3",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・連立方程式",
+        "sourceFile": "nyushi_sugaku_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_keisan-175",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "連立方程式",
+      "prompt": "x+3y=10とx+y=4のyは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "x+3y=10、x+y=4を連立してxを消去するとy=3、式に戻してx=1。求めるy=3です。",
+      "choices": [
+        {
+          "value": "3",
+          "display": "3"
+        },
+        {
+          "value": "1",
+          "display": "1"
+        },
+        {
+          "value": "2",
+          "display": "2"
+        }
+      ],
+      "answer": "3",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・連立方程式",
+        "sourceFile": "nyushi_sugaku_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_keisan-176",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "二次方程式",
+      "prompt": "x²マイナス5x+6=0の小さい方のxは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "x²−5x+6=(x−2)(x−3)=0より、解は2と3。小さい方の解はx=2です。",
+      "choices": [
+        {
+          "value": "3",
+          "display": "3"
+        },
+        {
+          "value": "2",
+          "display": "2"
+        },
+        {
+          "value": "1",
+          "display": "1"
+        }
+      ],
+      "answer": "2",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・二次方程式",
+        "sourceFile": "nyushi_sugaku_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_keisan-177",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "二次方程式",
+      "prompt": "x²マイナス7x+12=0の2解の和は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "解は3と4なので、解の和=3+(4)=7です。x²の係数が1の二次方程式で使えます。",
+      "choices": [
+        {
+          "value": "10",
+          "display": "10"
+        },
+        {
+          "value": "-7",
+          "display": "-7"
+        },
+        {
+          "value": "7",
+          "display": "7"
+        }
+      ],
+      "answer": "7",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・二次方程式",
+        "sourceFile": "nyushi_sugaku_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_keisan-178",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "二次方程式",
+      "prompt": "x²マイナス5x+6=0の2解の積は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "解は2と3なので、解の積=2×(3)=6です。定数項と一致します。",
+      "choices": [
+        {
+          "value": "6",
+          "display": "6"
+        },
+        {
+          "value": "9",
+          "display": "9"
+        },
+        {
+          "value": "-6",
+          "display": "-6"
+        }
+      ],
+      "answer": "6",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・二次方程式",
+        "sourceFile": "nyushi_sugaku_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_keisan-179",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "二次方程式",
+      "prompt": "x²+xマイナス12=0の小さい方のxは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "x²+x−12=(x+4)(x−3)=0より、解は-4と3。小さい方の解はx=-4です。",
+      "choices": [
+        {
+          "value": "3",
+          "display": "3"
+        },
+        {
+          "value": "-4",
+          "display": "-4"
+        },
+        {
+          "value": "-3",
+          "display": "-3"
+        }
+      ],
+      "answer": "-4",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・二次方程式",
+        "sourceFile": "nyushi_sugaku_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_keisan-180",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "二次方程式",
+      "prompt": "x²+3x+2=0の2解の和は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "解は-2と-1なので、解の和=-2+(-1)=-3です。x²の係数が1の二次方程式で使えます。",
+      "choices": [
+        {
+          "value": "0",
+          "display": "0"
+        },
+        {
+          "value": "3",
+          "display": "3"
+        },
+        {
+          "value": "-3",
+          "display": "-3"
+        }
+      ],
+      "answer": "-3",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・二次方程式",
+        "sourceFile": "nyushi_sugaku_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_keisan-181",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "二次方程式",
+      "prompt": "x²マイナス6x+8=0の小さい方のxは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "x²−6x+8=(x−2)(x−4)=0より、解は2と4。小さい方の解はx=2です。",
+      "choices": [
+        {
+          "value": "2",
+          "display": "2"
+        },
+        {
+          "value": "4",
+          "display": "4"
+        },
+        {
+          "value": "3",
+          "display": "3"
+        }
+      ],
+      "answer": "2",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・二次方程式",
+        "sourceFile": "nyushi_sugaku_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_keisan-182",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "二次方程式",
+      "prompt": "x²マイナス6x+8=0の2解の積は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "解は2と4なので、解の積=2×(4)=8です。定数項と一致します。",
+      "choices": [
+        {
+          "value": "-8",
+          "display": "-8"
+        },
+        {
+          "value": "8",
+          "display": "8"
+        },
+        {
+          "value": "12",
+          "display": "12"
+        }
+      ],
+      "answer": "8",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・二次方程式",
+        "sourceFile": "nyushi_sugaku_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_keisan-183",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "二次方程式",
+      "prompt": "x²+2xマイナス15=0の小さい方のxは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "x²+2x−15=(x+5)(x−3)=0より、解は-5と3。小さい方の解はx=-5です。",
+      "choices": [
+        {
+          "value": "3",
+          "display": "3"
+        },
+        {
+          "value": "-3",
+          "display": "-3"
+        },
+        {
+          "value": "-5",
+          "display": "-5"
+        }
+      ],
+      "answer": "-5",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・二次方程式",
+        "sourceFile": "nyushi_sugaku_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_keisan-184",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "二次方程式",
+      "prompt": "x²+2xマイナス15=0の2解の和は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "解は-5と3なので、解の和=-5+(3)=-2です。x²の係数が1の二次方程式で使えます。",
+      "choices": [
+        {
+          "value": "-2",
+          "display": "-2"
+        },
+        {
+          "value": "2",
+          "display": "2"
+        },
+        {
+          "value": "15",
+          "display": "15"
+        }
+      ],
+      "answer": "-2",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・二次方程式",
+        "sourceFile": "nyushi_sugaku_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_keisan-185",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "二次方程式",
+      "prompt": "x²+2xマイナス15=0の2解の積は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "解は-5と3なので、解の積=-5×(3)=-15です。定数項と一致します。",
+      "choices": [
+        {
+          "value": "15",
+          "display": "15"
+        },
+        {
+          "value": "-15",
+          "display": "-15"
+        },
+        {
+          "value": "-2",
+          "display": "-2"
+        }
+      ],
+      "answer": "-15",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・二次方程式",
+        "sourceFile": "nyushi_sugaku_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_keisan-186",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "二次方程式",
+      "prompt": "x²マイナス8x+15=0の小さい方のxは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "x²−8x+15=(x−3)(x−5)=0より、解は3と5。小さい方の解はx=3です。",
+      "choices": [
+        {
+          "value": "5",
+          "display": "5"
+        },
+        {
+          "value": "4",
+          "display": "4"
+        },
+        {
+          "value": "3",
+          "display": "3"
+        }
+      ],
+      "answer": "3",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・二次方程式",
+        "sourceFile": "nyushi_sugaku_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_keisan-187",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "二次方程式",
+      "prompt": "x²マイナス8x+15=0の2解の和は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "解は3と5なので、解の和=3+(5)=8です。x²の係数が1の二次方程式で使えます。",
+      "choices": [
+        {
+          "value": "8",
+          "display": "8"
+        },
+        {
+          "value": "-8",
+          "display": "-8"
+        },
+        {
+          "value": "15",
+          "display": "15"
+        }
+      ],
+      "answer": "8",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・二次方程式",
+        "sourceFile": "nyushi_sugaku_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_keisan-188",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "二次方程式",
+      "prompt": "x²マイナス8x+15=0の2解の積は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "解は3と5なので、解の積=3×(5)=15です。定数項と一致します。",
+      "choices": [
+        {
+          "value": "-15",
+          "display": "-15"
+        },
+        {
+          "value": "15",
+          "display": "15"
+        },
+        {
+          "value": "8",
+          "display": "8"
+        }
+      ],
+      "answer": "15",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・二次方程式",
+        "sourceFile": "nyushi_sugaku_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_keisan-189",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "二次方程式",
+      "prompt": "x²+4xマイナス5=0の小さい方のxは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "x²+4x−5=(x+5)(x−1)=0より、解は-5と1。小さい方の解はx=-5です。",
+      "choices": [
+        {
+          "value": "1",
+          "display": "1"
+        },
+        {
+          "value": "-1",
+          "display": "-1"
+        },
+        {
+          "value": "-5",
+          "display": "-5"
+        }
+      ],
+      "answer": "-5",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・二次方程式",
+        "sourceFile": "nyushi_sugaku_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_keisan-190",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "二次方程式",
+      "prompt": "x²+4xマイナス5=0の2解の和は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "解は-5と1なので、解の和=-5+(1)=-4です。x²の係数が1の二次方程式で使えます。",
+      "choices": [
+        {
+          "value": "-4",
+          "display": "-4"
+        },
+        {
+          "value": "4",
+          "display": "4"
+        },
+        {
+          "value": "5",
+          "display": "5"
+        }
+      ],
+      "answer": "-4",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・二次方程式",
+        "sourceFile": "nyushi_sugaku_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_keisan-191",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "二次方程式",
+      "prompt": "x²+4xマイナス5=0の2解の積は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "解は-5と1なので、解の積=-5×(1)=-5です。定数項と一致します。",
+      "choices": [
+        {
+          "value": "5",
+          "display": "5"
+        },
+        {
+          "value": "-5",
+          "display": "-5"
+        },
+        {
+          "value": "-4",
+          "display": "-4"
+        }
+      ],
+      "answer": "-5",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・二次方程式",
+        "sourceFile": "nyushi_sugaku_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_keisan-192",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "二次方程式",
+      "prompt": "x²マイナス9x+20=0の小さい方のxは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "x²−9x+20=(x−4)(x−5)=0より、解は4と5。小さい方の解はx=4です。",
+      "choices": [
+        {
+          "value": "5",
+          "display": "5"
+        },
+        {
+          "value": "3",
+          "display": "3"
+        },
+        {
+          "value": "4",
+          "display": "4"
+        }
+      ],
+      "answer": "4",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・二次方程式",
+        "sourceFile": "nyushi_sugaku_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_keisan-193",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "二次方程式",
+      "prompt": "x²マイナス9x+20=0の2解の和は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "解は4と5なので、解の和=4+(5)=9です。x²の係数が1の二次方程式で使えます。",
+      "choices": [
+        {
+          "value": "9",
+          "display": "9"
+        },
+        {
+          "value": "-9",
+          "display": "-9"
+        },
+        {
+          "value": "20",
+          "display": "20"
+        }
+      ],
+      "answer": "9",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・二次方程式",
+        "sourceFile": "nyushi_sugaku_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_keisan-194",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "二次方程式",
+      "prompt": "x²マイナス9x+20=0の2解の積は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "解は4と5なので、解の積=4×(5)=20です。定数項と一致します。",
+      "choices": [
+        {
+          "value": "-20",
+          "display": "-20"
+        },
+        {
+          "value": "20",
+          "display": "20"
+        },
+        {
+          "value": "9",
+          "display": "9"
+        }
+      ],
+      "answer": "20",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・二次方程式",
+        "sourceFile": "nyushi_sugaku_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_keisan-195",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "二次方程式",
+      "prompt": "x²マイナス16=0の小さい方のxは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "x²−16=(x+4)(x−4)=0より、解は-4と4。小さい方の解はx=-4です。",
+      "choices": [
+        {
+          "value": "4",
+          "display": "4"
+        },
+        {
+          "value": "0",
+          "display": "0"
+        },
+        {
+          "value": "-4",
+          "display": "-4"
+        }
+      ],
+      "answer": "-4",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・二次方程式",
+        "sourceFile": "nyushi_sugaku_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_keisan-196",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "二次方程式",
+      "prompt": "x²マイナス16=0の2解の和は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "解は-4と4なので、解の和=-4+(4)=0です。x²の係数が1の二次方程式で使えます。",
+      "choices": [
+        {
+          "value": "0",
+          "display": "0"
+        },
+        {
+          "value": "-16",
+          "display": "-16"
+        },
+        {
+          "value": "16",
+          "display": "16"
+        }
+      ],
+      "answer": "0",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・二次方程式",
+        "sourceFile": "nyushi_sugaku_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_keisan-197",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "二次方程式",
+      "prompt": "x²マイナス16=0の2解の積は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "解は-4と4なので、解の積=-4×(4)=-16です。定数項と一致します。",
+      "choices": [
+        {
+          "value": "16",
+          "display": "16"
+        },
+        {
+          "value": "-16",
+          "display": "-16"
+        },
+        {
+          "value": "0",
+          "display": "0"
+        }
+      ],
+      "answer": "-16",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・二次方程式",
+        "sourceFile": "nyushi_sugaku_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_keisan-198",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "二次方程式",
+      "prompt": "x²マイナス4x+3=0の小さい方のxは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "x²−4x+3=(x−1)(x−3)=0より、解は1と3。小さい方の解はx=1です。",
+      "choices": [
+        {
+          "value": "3",
+          "display": "3"
+        },
+        {
+          "value": "2",
+          "display": "2"
+        },
+        {
+          "value": "1",
+          "display": "1"
+        }
+      ],
+      "answer": "1",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・二次方程式",
+        "sourceFile": "nyushi_sugaku_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_keisan-199",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "二次方程式",
+      "prompt": "x²マイナス4x+3=0の2解の和は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "解は1と3なので、解の和=1+(3)=4です。x²の係数が1の二次方程式で使えます。",
+      "choices": [
+        {
+          "value": "4",
+          "display": "4"
+        },
+        {
+          "value": "-4",
+          "display": "-4"
+        },
+        {
+          "value": "3",
+          "display": "3"
+        }
+      ],
+      "answer": "4",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・二次方程式",
+        "sourceFile": "nyushi_sugaku_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_keisan-200",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "二次方程式",
+      "prompt": "x²マイナス4x+3=0の2解の積は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "解は1と3なので、解の積=1×(3)=3です。定数項と一致します。",
+      "choices": [
+        {
+          "value": "-3",
+          "display": "-3"
+        },
+        {
+          "value": "3",
+          "display": "3"
+        },
+        {
+          "value": "4",
+          "display": "4"
+        }
+      ],
+      "answer": "3",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・二次方程式",
+        "sourceFile": "nyushi_sugaku_keisan.json"
+      }
+    }
+  ]
+}

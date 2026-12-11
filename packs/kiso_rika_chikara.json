@@ -1,0 +1,4672 @@
+{
+  "schemaVersion": 1,
+  "pack": {
+    "id": "study.content.kiso_rika_chikara",
+    "version": 1,
+    "title": "中1 力のはたらき",
+    "mode": "single",
+    "gradeBand": [
+      "中1"
+    ],
+    "settings": {
+      "choiceCount": 3,
+      "shuffleEachPresentation": true
+    },
+    "source": {
+      "path": "content/kiso_rika_chikara.json",
+      "adoptionStatus": "DONE"
+    }
+  },
+  "items": [
+    {
+      "id": "kiso_rika_chikara-001",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "力の三つのはたらき",
+      "prompt": "おもりを上に持ち上げる力のはたらきは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "静止していた物体を動かすのは、力の「物体を動かす」はたらきです。",
+      "choices": [
+        {
+          "value": "物体を動かす",
+          "display": "物体を動かす"
+        },
+        {
+          "value": "形だけ変える",
+          "display": "形だけ変える"
+        },
+        {
+          "value": "方向だけ変える",
+          "display": "方向だけ変える"
+        }
+      ],
+      "answer": "物体を動かす",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1理科・力のはたらき（下書きNSU1）",
+        "sourceFile": "kiso_rika_chikara.json"
+      }
+    },
+    {
+      "id": "kiso_rika_chikara-002",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "力の三つのはたらき",
+      "prompt": "ねんどをこねて平たくするのは力のどのはたらき？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "物体の形を変えるのは、力の「形を変える」はたらきです。",
+      "choices": [
+        {
+          "value": "物体を動かす",
+          "display": "物体を動かす"
+        },
+        {
+          "value": "形だけ変える",
+          "display": "形だけ変える"
+        },
+        {
+          "value": "方向だけ変える",
+          "display": "方向だけ変える"
+        }
+      ],
+      "answer": "形だけ変える",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1理科・力のはたらき（下書きNSU1）",
+        "sourceFile": "kiso_rika_chikara.json"
+      }
+    },
+    {
+      "id": "kiso_rika_chikara-003",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "力の三つのはたらき",
+      "prompt": "ばねをのばしたときの反発はどの力？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "伸ばされたばねは元の長さに戻ろうとして、弾性力を生じます。",
+      "choices": [
+        {
+          "value": "重力",
+          "display": "重力"
+        },
+        {
+          "value": "摩擦力",
+          "display": "摩擦力"
+        },
+        {
+          "value": "弾性力",
+          "display": "弾性力"
+        }
+      ],
+      "answer": "弾性力",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1理科・力のはたらき（下書きNSU1）",
+        "sourceFile": "kiso_rika_chikara.json"
+      }
+    },
+    {
+      "id": "kiso_rika_chikara-004",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "力の三つのはたらき",
+      "prompt": "じしゃくのN極同士が離れるのは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "同じN極どうしには互いに遠ざける向きの力がはたらきます。",
+      "choices": [
+        {
+          "value": "反発する",
+          "display": "反発する"
+        },
+        {
+          "value": "引き合う",
+          "display": "引き合う"
+        },
+        {
+          "value": "つり合う",
+          "display": "つり合う"
+        }
+      ],
+      "answer": "反発する",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1理科・力のはたらき（下書きNSU1）",
+        "sourceFile": "kiso_rika_chikara.json"
+      }
+    },
+    {
+      "id": "kiso_rika_chikara-005",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "力の三つのはたらき",
+      "prompt": "糸を引く力の名前は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "糸を引くと、糸に沿って張力が伝わります。",
+      "choices": [
+        {
+          "value": "重力",
+          "display": "重力"
+        },
+        {
+          "value": "張力",
+          "display": "張力"
+        },
+        {
+          "value": "浮力",
+          "display": "浮力"
+        }
+      ],
+      "answer": "張力",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1理科・力のはたらき（下書きNSU1）",
+        "sourceFile": "kiso_rika_chikara.json"
+      }
+    },
+    {
+      "id": "kiso_rika_chikara-006",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "力の三つのはたらき",
+      "prompt": "棚板にのせた本が板を押す向きは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "棚に置いた本は重力で棚板を下向きに押します。",
+      "choices": [
+        {
+          "value": "上向き",
+          "display": "上向き"
+        },
+        {
+          "value": "横方向",
+          "display": "横方向"
+        },
+        {
+          "value": "下向き",
+          "display": "下向き"
+        }
+      ],
+      "answer": "下向き",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1理科・力のはたらき（下書きNSU1）",
+        "sourceFile": "kiso_rika_chikara.json"
+      }
+    },
+    {
+      "id": "kiso_rika_chikara-007",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "重力",
+      "prompt": "地球上の物体には必ずどの力がはたらく？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "地球が物体を引く力を重力といい、地球上の物体にはたらきます。",
+      "choices": [
+        {
+          "value": "重力",
+          "display": "重力"
+        },
+        {
+          "value": "磁力",
+          "display": "磁力"
+        },
+        {
+          "value": "弾性力",
+          "display": "弾性力"
+        }
+      ],
+      "answer": "重力",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1理科・力のはたらき（下書きNSU1）",
+        "sourceFile": "kiso_rika_chikara.json"
+      }
+    },
+    {
+      "id": "kiso_rika_chikara-008",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "力の表し方",
+      "prompt": "力の大きさ・向き・作用点を合わせて何という？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "力を表すときは、大きさ・向き・作用点の三つを示すため、これらを力の三要素といいます。",
+      "choices": [
+        {
+          "value": "力の三種類",
+          "display": "力の三種類"
+        },
+        {
+          "value": "力の三要素",
+          "display": "力の三要素"
+        },
+        {
+          "value": "力の三方向",
+          "display": "力の三方向"
+        }
+      ],
+      "answer": "力の三要素",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "学習用に作成した問題。",
+        "sourceFile": "kiso_rika_chikara.json"
+      }
+    },
+    {
+      "id": "kiso_rika_chikara-009",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "重力",
+      "prompt": "同じ場所で、質量だけが2倍の物体の重力の大きさは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "同じ場所では重さは質量に比例するので、質量が2倍なら重力も2倍です。",
+      "choices": [
+        {
+          "value": "以前の半分",
+          "display": "以前の半分"
+        },
+        {
+          "value": "変わらない",
+          "display": "変わらない"
+        },
+        {
+          "value": "以前の2倍",
+          "display": "以前の2倍"
+        }
+      ],
+      "answer": "以前の2倍",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1理科・力のはたらき（下書きNSU1）",
+        "sourceFile": "kiso_rika_chikara.json"
+      }
+    },
+    {
+      "id": "kiso_rika_chikara-010",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "重力",
+      "prompt": "地球の表面で月面より重力が強い主な理由は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "地球は月より質量が大きく、表面付近で物体をより強く引きます。",
+      "choices": [
+        {
+          "value": "地球の質量が大きい",
+          "display": "地球の質量が大きい"
+        },
+        {
+          "value": "地球の自転が月より速い",
+          "display": "地球の自転が月より速い"
+        },
+        {
+          "value": "月の質量が大きい",
+          "display": "月の質量が大きい"
+        }
+      ],
+      "answer": "地球の質量が大きい",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1理科・力のはたらき（下書きNSU1）",
+        "sourceFile": "kiso_rika_chikara.json"
+      }
+    },
+    {
+      "id": "kiso_rika_chikara-011",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "重力",
+      "prompt": "物体の重さは何を表す？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "物体が地球などから引かれる力の大きさを、その物体の重さといいます。",
+      "choices": [
+        {
+          "value": "質量",
+          "display": "質量"
+        },
+        {
+          "value": "重力の大きさ",
+          "display": "重力の大きさ"
+        },
+        {
+          "value": "密度",
+          "display": "密度"
+        }
+      ],
+      "answer": "重力の大きさ",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1理科・力のはたらき（下書きNSU1）",
+        "sourceFile": "kiso_rika_chikara.json"
+      }
+    },
+    {
+      "id": "kiso_rika_chikara-012",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "重力",
+      "prompt": "重さの単位は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "重さは力の大きさなので、ニュートン（N）で表します。",
+      "choices": [
+        {
+          "value": "グラム",
+          "display": "グラム"
+        },
+        {
+          "value": "メートル",
+          "display": "メートル"
+        },
+        {
+          "value": "ニュートン",
+          "display": "ニュートン"
+        }
+      ],
+      "answer": "ニュートン",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1理科・力のはたらき（下書きNSU1）",
+        "sourceFile": "kiso_rika_chikara.json"
+      }
+    },
+    {
+      "id": "kiso_rika_chikara-013",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "重力",
+      "prompt": "地球上で、100 gの物体の重さは約？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "100 g＝1 kg÷10なので、重さは(1 kg÷10)×10 N/kg＝約1 Nです。",
+      "choices": [
+        {
+          "value": "1 N",
+          "display": "1 N"
+        },
+        {
+          "value": "2 N",
+          "display": "2 N"
+        },
+        {
+          "value": "10 N",
+          "display": "10 N"
+        }
+      ],
+      "answer": "1 N",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1理科・力のはたらき（下書きNSU1）",
+        "sourceFile": "kiso_rika_chikara.json"
+      }
+    },
+    {
+      "id": "kiso_rika_chikara-014",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "重力",
+      "prompt": "地球上で、500 gの物体の重さは約？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "500 g＝1 kg÷2なので、重さは(1 kg÷2)×10 N/kg＝約5 Nです。",
+      "choices": [
+        {
+          "value": "4 N",
+          "display": "4 N"
+        },
+        {
+          "value": "5 N",
+          "display": "5 N"
+        },
+        {
+          "value": "50 N",
+          "display": "50 N"
+        }
+      ],
+      "answer": "5 N",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1理科・力のはたらき（下書きNSU1）",
+        "sourceFile": "kiso_rika_chikara.json"
+      }
+    },
+    {
+      "id": "kiso_rika_chikara-015",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "重力",
+      "prompt": "地球上で、2 kgの物体の重さは約？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "重さは質量×約10 N/kgなので、2 kg×10 N/kg＝約20 Nです。",
+      "choices": [
+        {
+          "value": "2 N",
+          "display": "2 N"
+        },
+        {
+          "value": "200 N",
+          "display": "200 N"
+        },
+        {
+          "value": "20 N",
+          "display": "20 N"
+        }
+      ],
+      "answer": "20 N",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1理科・力のはたらき（下書きNSU1）",
+        "sourceFile": "kiso_rika_chikara.json"
+      }
+    },
+    {
+      "id": "kiso_rika_chikara-016",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "重力",
+      "prompt": "質量の単位は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "質量の単位はグラム（g）やキログラム（kg）で、ニュートンは重さの単位です。",
+      "choices": [
+        {
+          "value": "グラム",
+          "display": "グラム"
+        },
+        {
+          "value": "ニュートン",
+          "display": "ニュートン"
+        },
+        {
+          "value": "パスカル",
+          "display": "パスカル"
+        }
+      ],
+      "answer": "グラム",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1理科・力のはたらき（下書きNSU1）",
+        "sourceFile": "kiso_rika_chikara.json"
+      }
+    },
+    {
+      "id": "kiso_rika_chikara-017",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "重力",
+      "prompt": "重さと質量が比例するのはどこ？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "同じ場所では質量1 kgあたりの重力が同じなので、重さと質量は比例します。",
+      "choices": [
+        {
+          "value": "どこでも",
+          "display": "どこでも"
+        },
+        {
+          "value": "同一の場所",
+          "display": "同一の場所"
+        },
+        {
+          "value": "真空中のみ",
+          "display": "真空中のみ"
+        }
+      ],
+      "answer": "同一の場所",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1理科・力のはたらき（下書きNSU1）",
+        "sourceFile": "kiso_rika_chikara.json"
+      }
+    },
+    {
+      "id": "kiso_rika_chikara-018",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "重力",
+      "prompt": "物体を月に運ぶと質量は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "質量は物体そのものの量なので、月へ運んでも変化しません。",
+      "choices": [
+        {
+          "value": "軽くなる",
+          "display": "軽くなる"
+        },
+        {
+          "value": "重くなる",
+          "display": "重くなる"
+        },
+        {
+          "value": "変わらない",
+          "display": "変わらない"
+        }
+      ],
+      "answer": "変わらない",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1理科・力のはたらき（下書きNSU1）",
+        "sourceFile": "kiso_rika_chikara.json"
+      }
+    },
+    {
+      "id": "kiso_rika_chikara-019",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "重力",
+      "prompt": "物体を月に運ぶと重さは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "月面では重力が地球より弱く、同じ物体の重さが小さくなります。",
+      "choices": [
+        {
+          "value": "小さくなる",
+          "display": "小さくなる"
+        },
+        {
+          "value": "大きくなる",
+          "display": "大きくなる"
+        },
+        {
+          "value": "変わらない",
+          "display": "変わらない"
+        }
+      ],
+      "answer": "小さくなる",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1理科・力のはたらき（下書きNSU1）",
+        "sourceFile": "kiso_rika_chikara.json"
+      }
+    },
+    {
+      "id": "kiso_rika_chikara-020",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "重力",
+      "prompt": "重力の大きさを決めるのは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "重力は物体の質量が大きいほど大きく、場所の重力の強さによっても変わります。",
+      "choices": [
+        {
+          "value": "体積",
+          "display": "体積"
+        },
+        {
+          "value": "質量と場所",
+          "display": "質量と場所"
+        },
+        {
+          "value": "温度",
+          "display": "温度"
+        }
+      ],
+      "answer": "質量と場所",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1理科・力のはたらき（下書きNSU1）",
+        "sourceFile": "kiso_rika_chikara.json"
+      }
+    },
+    {
+      "id": "kiso_rika_chikara-021",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "重力",
+      "prompt": "100 N の物体の質量は約？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "地球上では重さは質量1 kgあたり約10 Nなので、100 N÷10 N/kg＝10 kgです。",
+      "choices": [
+        {
+          "value": "100 kg",
+          "display": "100 kg"
+        },
+        {
+          "value": "1 kg",
+          "display": "1 kg"
+        },
+        {
+          "value": "10 kg",
+          "display": "10 kg"
+        }
+      ],
+      "answer": "10 kg",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1理科・力のはたらき（下書きNSU1）",
+        "sourceFile": "kiso_rika_chikara.json"
+      }
+    },
+    {
+      "id": "kiso_rika_chikara-022",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "弾性力",
+      "prompt": "ばねに力を加えると伸びが力に比例するのは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "ばねの伸びが加えた力に比例する関係をフックの法則といいます。",
+      "choices": [
+        {
+          "value": "フックの法則",
+          "display": "フックの法則"
+        },
+        {
+          "value": "慣性の法則",
+          "display": "慣性の法則"
+        },
+        {
+          "value": "作用反作用",
+          "display": "作用反作用"
+        }
+      ],
+      "answer": "フックの法則",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1理科・力のはたらき（下書きNSU1）",
+        "sourceFile": "kiso_rika_chikara.json"
+      }
+    },
+    {
+      "id": "kiso_rika_chikara-023",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "弾性力",
+      "prompt": "1 Nで2 cmのびるばねに3 Nでは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "伸びは力に比例するので、2 cm×3＝6 cmです。",
+      "choices": [
+        {
+          "value": "5 cm",
+          "display": "5 cm"
+        },
+        {
+          "value": "6 cm",
+          "display": "6 cm"
+        },
+        {
+          "value": "8 cm",
+          "display": "8 cm"
+        }
+      ],
+      "answer": "6 cm",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1理科・力のはたらき（下書きNSU1）",
+        "sourceFile": "kiso_rika_chikara.json"
+      }
+    },
+    {
+      "id": "kiso_rika_chikara-024",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "弾性力",
+      "prompt": "1 Nで4 cmのびるばねに2 Nでは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "力が2倍になると伸びも2倍なので、4 cm×2＝8 cmです。",
+      "choices": [
+        {
+          "value": "6 cm",
+          "display": "6 cm"
+        },
+        {
+          "value": "2 cm",
+          "display": "2 cm"
+        },
+        {
+          "value": "8 cm",
+          "display": "8 cm"
+        }
+      ],
+      "answer": "8 cm",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1理科・力のはたらき（下書きNSU1）",
+        "sourceFile": "kiso_rika_chikara.json"
+      }
+    },
+    {
+      "id": "kiso_rika_chikara-025",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "弾性力",
+      "prompt": "2 Nで10 cmのびるばねに1 Nでは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "力が半分なら伸びも半分なので、10 cm÷2＝5 cmです。",
+      "choices": [
+        {
+          "value": "5 cm",
+          "display": "5 cm"
+        },
+        {
+          "value": "20 cm",
+          "display": "20 cm"
+        },
+        {
+          "value": "2 cm",
+          "display": "2 cm"
+        }
+      ],
+      "answer": "5 cm",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1理科・力のはたらき（下書きNSU1）",
+        "sourceFile": "kiso_rika_chikara.json"
+      }
+    },
+    {
+      "id": "kiso_rika_chikara-026",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "弾性力",
+      "prompt": "比例限界を超えるとばねは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "比例限界を超えると、力を取り除いてもばねが元の長さに戻らないことがあります。",
+      "choices": [
+        {
+          "value": "必ず元に戻る",
+          "display": "必ず元に戻る"
+        },
+        {
+          "value": "元に戻らないことがある",
+          "display": "元に戻らないことがある"
+        },
+        {
+          "value": "伸びない",
+          "display": "伸びない"
+        }
+      ],
+      "answer": "元に戻らないことがある",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1理科・力のはたらき（下書きNSU1）",
+        "sourceFile": "kiso_rika_chikara.json"
+      }
+    },
+    {
+      "id": "kiso_rika_chikara-027",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "弾性力",
+      "prompt": "ばねの弾性力の向きは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "ばねの弾性力は、変形したばねを元の形に戻す向きにはたらきます。",
+      "choices": [
+        {
+          "value": "伸ばす向き",
+          "display": "伸ばす向き"
+        },
+        {
+          "value": "下向きだけ",
+          "display": "下向きだけ"
+        },
+        {
+          "value": "元に戻す向き",
+          "display": "元に戻す向き"
+        }
+      ],
+      "answer": "元に戻す向き",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1理科・力のはたらき（下書きNSU1）",
+        "sourceFile": "kiso_rika_chikara.json"
+      }
+    },
+    {
+      "id": "kiso_rika_chikara-028",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "弾性力",
+      "prompt": "ばね定数が大きいばねは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "同じ力で伸びが小さいばねほど変形しにくく、硬いばねです。",
+      "choices": [
+        {
+          "value": "硬い",
+          "display": "硬い"
+        },
+        {
+          "value": "柔らかい",
+          "display": "柔らかい"
+        },
+        {
+          "value": "伸びない",
+          "display": "伸びない"
+        }
+      ],
+      "answer": "硬い",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1理科・力のはたらき（下書きNSU1）",
+        "sourceFile": "kiso_rika_chikara.json"
+      }
+    },
+    {
+      "id": "kiso_rika_chikara-029",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "弾性力",
+      "prompt": "5 Nで15 cmのばねの1 Nあたりのびは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "1 Nあたりの伸びは15 cm÷5 N＝3 cmです。",
+      "choices": [
+        {
+          "value": "5 cm",
+          "display": "5 cm"
+        },
+        {
+          "value": "3 cm",
+          "display": "3 cm"
+        },
+        {
+          "value": "15 cm",
+          "display": "15 cm"
+        }
+      ],
+      "answer": "3 cm",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1理科・力のはたらき（下書きNSU1）",
+        "sourceFile": "kiso_rika_chikara.json"
+      }
+    },
+    {
+      "id": "kiso_rika_chikara-030",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "弾性力",
+      "prompt": "4 Nで12 cmのばねに6 Nでは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "伸びは力に比例するため、12 cm÷4 N×6 N＝18 cmです。",
+      "choices": [
+        {
+          "value": "16 cm",
+          "display": "16 cm"
+        },
+        {
+          "value": "24 cm",
+          "display": "24 cm"
+        },
+        {
+          "value": "18 cm",
+          "display": "18 cm"
+        }
+      ],
+      "answer": "18 cm",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1理科・力のはたらき（下書きNSU1）",
+        "sourceFile": "kiso_rika_chikara.json"
+      }
+    },
+    {
+      "id": "kiso_rika_chikara-031",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "弾性力",
+      "prompt": "1 Nで3 cmのびるばねに4 Nでは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "1 Nあたり3 cmのびるばねなので、4 Nでは3 cm×4＝12 cmです。",
+      "choices": [
+        {
+          "value": "12 cm",
+          "display": "12 cm"
+        },
+        {
+          "value": "10 cm",
+          "display": "10 cm"
+        },
+        {
+          "value": "9 cm",
+          "display": "9 cm"
+        }
+      ],
+      "answer": "12 cm",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1理科・力のはたらき（下書きNSU1）",
+        "sourceFile": "kiso_rika_chikara.json"
+      }
+    },
+    {
+      "id": "kiso_rika_chikara-032",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "弾性力",
+      "prompt": "弾性限界内で力を除くとばねは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "弾性限界内では、力を除くと弾性力でばねが元の形に戻ります。",
+      "choices": [
+        {
+          "value": "短くなる",
+          "display": "短くなる"
+        },
+        {
+          "value": "元の形に戻る",
+          "display": "元の形に戻る"
+        },
+        {
+          "value": "曲がる",
+          "display": "曲がる"
+        }
+      ],
+      "answer": "元の形に戻る",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1理科・力のはたらき（下書きNSU1）",
+        "sourceFile": "kiso_rika_chikara.json"
+      }
+    },
+    {
+      "id": "kiso_rika_chikara-033",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "弾性力",
+      "prompt": "ばねの伸びを測る道具は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "定規の目盛りで、ばねの長さを測って伸びを求めます。",
+      "choices": [
+        {
+          "value": "温度計",
+          "display": "温度計"
+        },
+        {
+          "value": "ばねはかり",
+          "display": "ばねはかり"
+        },
+        {
+          "value": "定規",
+          "display": "定規"
+        }
+      ],
+      "answer": "定規",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1理科・力のはたらき（下書きNSU1）",
+        "sourceFile": "kiso_rika_chikara.json"
+      }
+    },
+    {
+      "id": "kiso_rika_chikara-034",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "弾性力",
+      "prompt": "フックの法則が成り立たないのは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "比例限界を超えると、伸びが力に比例しなくなるためフックの法則は成り立ちません。",
+      "choices": [
+        {
+          "value": "比例限界を超えたとき",
+          "display": "比例限界を超えたとき"
+        },
+        {
+          "value": "小さい力のとき",
+          "display": "小さい力のとき"
+        },
+        {
+          "value": "常に",
+          "display": "常に"
+        }
+      ],
+      "answer": "比例限界を超えたとき",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1理科・力のはたらき（下書きNSU1）",
+        "sourceFile": "kiso_rika_chikara.json"
+      }
+    },
+    {
+      "id": "kiso_rika_chikara-035",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "弾性力",
+      "prompt": "ばねにつるしたおもりが静止すると弾性力と？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "静止したおもりでは、上向きの弾性力と下向きの重力が同じ大きさでつり合います。",
+      "choices": [
+        {
+          "value": "磁力がつり合う",
+          "display": "磁力がつり合う"
+        },
+        {
+          "value": "重力がつり合う",
+          "display": "重力がつり合う"
+        },
+        {
+          "value": "摩擦力がゼロ",
+          "display": "摩擦力がゼロ"
+        }
+      ],
+      "answer": "重力がつり合う",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1理科・力のはたらき（下書きNSU1）",
+        "sourceFile": "kiso_rika_chikara.json"
+      }
+    },
+    {
+      "id": "kiso_rika_chikara-036",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "弾性力",
+      "prompt": "2倍の力を加えたとき伸びも2倍になる関係は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "伸びが力に比例する範囲では、力を2倍にすると伸びも2倍になります。",
+      "choices": [
+        {
+          "value": "反比例",
+          "display": "反比例"
+        },
+        {
+          "value": "無関係",
+          "display": "無関係"
+        },
+        {
+          "value": "比例",
+          "display": "比例"
+        }
+      ],
+      "answer": "比例",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1理科・力のはたらき（下書きNSU1）",
+        "sourceFile": "kiso_rika_chikara.json"
+      }
+    },
+    {
+      "id": "kiso_rika_chikara-037",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "摩擦力",
+      "prompt": "静止摩擦力の向きは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "静止摩擦力は、物体が動き出そうとする向きと反対向きにはたらきます。",
+      "choices": [
+        {
+          "value": "動こうとする向きと反対",
+          "display": "動こうとする向きと反対"
+        },
+        {
+          "value": "重力と同じ",
+          "display": "重力と同じ"
+        },
+        {
+          "value": "常に右",
+          "display": "常に右"
+        }
+      ],
+      "answer": "動こうとする向きと反対",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1理科・力のはたらき（下書きNSU1）",
+        "sourceFile": "kiso_rika_chikara.json"
+      }
+    },
+    {
+      "id": "kiso_rika_chikara-038",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "摩擦力",
+      "prompt": "滑った靴底は摩擦力が？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "靴底が滑るのは、靴底と地面の間にはたらく摩擦力が小さいためです。",
+      "choices": [
+        {
+          "value": "大きい",
+          "display": "大きい"
+        },
+        {
+          "value": "小さい",
+          "display": "小さい"
+        },
+        {
+          "value": "ゼロ固定",
+          "display": "ゼロ固定"
+        }
+      ],
+      "answer": "小さい",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1理科・力のはたらき（下書きNSU1）",
+        "sourceFile": "kiso_rika_chikara.json"
+      }
+    },
+    {
+      "id": "kiso_rika_chikara-039",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "摩擦力",
+      "prompt": "摩擦で発生しやすいのは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "こすれ合う面では運動エネルギーの一部が熱に変わるため、摩擦熱が生じます。",
+      "choices": [
+        {
+          "value": "光",
+          "display": "光"
+        },
+        {
+          "value": "音だけ",
+          "display": "音だけ"
+        },
+        {
+          "value": "熱",
+          "display": "熱"
+        }
+      ],
+      "answer": "熱",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1理科・力のはたらき（下書きNSU1）",
+        "sourceFile": "kiso_rika_chikara.json"
+      }
+    },
+    {
+      "id": "kiso_rika_chikara-040",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "摩擦力",
+      "prompt": "空気中の羽根のゆっくり落下は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "羽根が落ちるとき空気から受ける抵抗力が運動を妨げ、落下を遅くします。",
+      "choices": [
+        {
+          "value": "空気抵抗",
+          "display": "空気抵抗"
+        },
+        {
+          "value": "浮力だけ",
+          "display": "浮力だけ"
+        },
+        {
+          "value": "張力",
+          "display": "張力"
+        }
+      ],
+      "answer": "空気抵抗",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1理科・力のはたらき（下書きNSU1）",
+        "sourceFile": "kiso_rika_chikara.json"
+      }
+    },
+    {
+      "id": "kiso_rika_chikara-041",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "摩擦力",
+      "prompt": "摩擦を大きくする方法は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "面を粗くすると接触面がかみ合いやすくなり、摩擦力が大きくなります。",
+      "choices": [
+        {
+          "value": "油を塗る",
+          "display": "油を塗る"
+        },
+        {
+          "value": "面を粗くする",
+          "display": "面を粗くする"
+        },
+        {
+          "value": "面を滑らかに",
+          "display": "面を滑らかに"
+        }
+      ],
+      "answer": "面を粗くする",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1理科・力のはたらき（下書きNSU1）",
+        "sourceFile": "kiso_rika_chikara.json"
+      }
+    },
+    {
+      "id": "kiso_rika_chikara-042",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "摩擦力",
+      "prompt": "摩擦を小さくする方法は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "潤滑剤が接触面に入ると面どうしの引っかかりが減り、摩擦が小さくなります。",
+      "choices": [
+        {
+          "value": "荷重を増やす",
+          "display": "荷重を増やす"
+        },
+        {
+          "value": "面を粗く",
+          "display": "面を粗く"
+        },
+        {
+          "value": "潤滑剤を使う",
+          "display": "潤滑剤を使う"
+        }
+      ],
+      "answer": "潤滑剤を使う",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1理科・力のはたらき（下書きNSU1）",
+        "sourceFile": "kiso_rika_chikara.json"
+      }
+    },
+    {
+      "id": "kiso_rika_chikara-043",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "摩擦力",
+      "prompt": "車輪が転がるときの抵抗は主に？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "車輪が転がると接触部分の変形などによる転がり摩擦が生じます。",
+      "choices": [
+        {
+          "value": "転がり摩擦",
+          "display": "転がり摩擦"
+        },
+        {
+          "value": "磁力",
+          "display": "磁力"
+        },
+        {
+          "value": "浮力",
+          "display": "浮力"
+        }
+      ],
+      "answer": "転がり摩擦",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1理科・力のはたらき（下書きNSU1）",
+        "sourceFile": "kiso_rika_chikara.json"
+      }
+    },
+    {
+      "id": "kiso_rika_chikara-044",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "摩擦力",
+      "prompt": "水平な床を右へ滑る箱にはたらく摩擦力の向きは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "動いている箱と床の間の摩擦力は、箱の滑る向きと反対の左向きにはたらきます。",
+      "choices": [
+        {
+          "value": "上向き",
+          "display": "上向き"
+        },
+        {
+          "value": "左向き",
+          "display": "左向き"
+        },
+        {
+          "value": "右向き",
+          "display": "右向き"
+        }
+      ],
+      "answer": "左向き",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1理科・力のはたらき（下書きNSU1）",
+        "sourceFile": "kiso_rika_chikara.json"
+      }
+    },
+    {
+      "id": "kiso_rika_chikara-045",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "摩擦力",
+      "prompt": "同一平面で動摩擦力と静止摩擦の比較は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "多くの場合、動き出す直前の最大静止摩擦力は動摩擦力より大きくなります。",
+      "choices": [
+        {
+          "value": "動の方が常に大きい",
+          "display": "動の方が常に大きい"
+        },
+        {
+          "value": "常に等しい",
+          "display": "常に等しい"
+        },
+        {
+          "value": "静止の方が大きいことが多い",
+          "display": "静止の方が大きいことが多い"
+        }
+      ],
+      "answer": "静止の方が大きいことが多い",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1理科・力のはたらき（下書きNSU1）",
+        "sourceFile": "kiso_rika_chikara.json"
+      }
+    },
+    {
+      "id": "kiso_rika_chikara-046",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "摩擦力",
+      "prompt": "摩擦係数が大きいと滑りは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "摩擦係数が大きい面ほど摩擦力が強く、物体は滑りにくくなります。",
+      "choices": [
+        {
+          "value": "起きにくい",
+          "display": "起きにくい"
+        },
+        {
+          "value": "起きやすい",
+          "display": "起きやすい"
+        },
+        {
+          "value": "変わらない",
+          "display": "変わらない"
+        }
+      ],
+      "answer": "起きにくい",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1理科・力のはたらき（下書きNSU1）",
+        "sourceFile": "kiso_rika_chikara.json"
+      }
+    },
+    {
+      "id": "kiso_rika_chikara-047",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "摩擦力",
+      "prompt": "サーフボードのワックスは摩擦を？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "足と板の摩擦を大きくして、立ち足が滑りにくくなります。",
+      "choices": [
+        {
+          "value": "小さくする",
+          "display": "小さくする"
+        },
+        {
+          "value": "大きくする",
+          "display": "大きくする"
+        },
+        {
+          "value": "なくす",
+          "display": "なくす"
+        }
+      ],
+      "answer": "大きくする",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1理科・力のはたらき（下書きNSU1）",
+        "sourceFile": "kiso_rika_chikara.json"
+      }
+    },
+    {
+      "id": "kiso_rika_chikara-048",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "摩擦力",
+      "prompt": "タイヤの溝の役割は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "タイヤの溝は路面をとらえ、タイヤと路面の摩擦を保って滑りを防ぎます。",
+      "choices": [
+        {
+          "value": "軽くする",
+          "display": "軽くする"
+        },
+        {
+          "value": "見た目",
+          "display": "見た目"
+        },
+        {
+          "value": "摩擦を確保",
+          "display": "摩擦を確保"
+        }
+      ],
+      "answer": "摩擦を確保",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1理科・力のはたらき（下書きNSU1）",
+        "sourceFile": "kiso_rika_chikara.json"
+      }
+    },
+    {
+      "id": "kiso_rika_chikara-049",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "摩擦力",
+      "prompt": "摩擦熱が問題になる例は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "ブレーキでは摩擦で運動エネルギーが熱に変わるため、ブレーキ部分が発熱します。",
+      "choices": [
+        {
+          "value": "ブレーキの発熱",
+          "display": "ブレーキの発熱"
+        },
+        {
+          "value": "浮力",
+          "display": "浮力"
+        },
+        {
+          "value": "重力だけ",
+          "display": "重力だけ"
+        }
+      ],
+      "answer": "ブレーキの発熱",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1理科・力のはたらき（下書きNSU1）",
+        "sourceFile": "kiso_rika_chikara.json"
+      }
+    },
+    {
+      "id": "kiso_rika_chikara-050",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "摩擦力",
+      "prompt": "机の上で静止する本にはたらく鉛直方向の力は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "本には下向きの重力と机からの上向きの垂直抗力がはたらき、鉛直方向でつり合います。",
+      "choices": [
+        {
+          "value": "重力と摩擦力",
+          "display": "重力と摩擦力"
+        },
+        {
+          "value": "重力と垂直抗力",
+          "display": "重力と垂直抗力"
+        },
+        {
+          "value": "磁力と浮力",
+          "display": "磁力と浮力"
+        }
+      ],
+      "answer": "重力と垂直抗力",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "学習用に作成した問題。",
+        "sourceFile": "kiso_rika_chikara.json"
+      }
+    },
+    {
+      "id": "kiso_rika_chikara-051",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "摩擦力",
+      "prompt": "物体が等速直線運動するときの合力は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "等速直線運動では速度が変化しないため、物体にはたらく合力はゼロです。",
+      "choices": [
+        {
+          "value": "重力だけ",
+          "display": "重力だけ"
+        },
+        {
+          "value": "摩擦力だけ",
+          "display": "摩擦力だけ"
+        },
+        {
+          "value": "ゼロ",
+          "display": "ゼロ"
+        }
+      ],
+      "answer": "ゼロ",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1理科・力のはたらき（下書きNSU1）",
+        "sourceFile": "kiso_rika_chikara.json"
+      }
+    },
+    {
+      "id": "kiso_rika_chikara-052",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "磁力",
+      "prompt": "じしゃくのN極とS極は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "異なる極のN極とS極の間には、互いに引き合う磁力がはたらきます。",
+      "choices": [
+        {
+          "value": "引き合う",
+          "display": "引き合う"
+        },
+        {
+          "value": "反発する",
+          "display": "反発する"
+        },
+        {
+          "value": "無関係",
+          "display": "無関係"
+        }
+      ],
+      "answer": "引き合う",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1理科・力のはたらき（下書きNSU1）",
+        "sourceFile": "kiso_rika_chikara.json"
+      }
+    },
+    {
+      "id": "kiso_rika_chikara-053",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "磁力",
+      "prompt": "鉄釘に磁力が伝わる現象は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "鉄釘が磁石の近くで磁化され、磁石に引かれるようになる現象を誘磁といいます。",
+      "choices": [
+        {
+          "value": "帯電",
+          "display": "帯電"
+        },
+        {
+          "value": "誘磁",
+          "display": "誘磁"
+        },
+        {
+          "value": "放電",
+          "display": "放電"
+        }
+      ],
+      "answer": "誘磁",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1理科・力のはたらき（下書きNSU1）",
+        "sourceFile": "kiso_rika_chikara.json"
+      }
+    },
+    {
+      "id": "kiso_rika_chikara-054",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "磁力",
+      "prompt": "磁石の周囲で磁力がはたらく空間を何という？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "磁石の磁力が及ぶ空間を磁界といいます。",
+      "choices": [
+        {
+          "value": "電流",
+          "display": "電流"
+        },
+        {
+          "value": "磁極",
+          "display": "磁極"
+        },
+        {
+          "value": "磁界",
+          "display": "磁界"
+        }
+      ],
+      "answer": "磁界",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "学習用に作成した問題。",
+        "sourceFile": "kiso_rika_chikara.json"
+      }
+    },
+    {
+      "id": "kiso_rika_chikara-055",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "磁力",
+      "prompt": "磁力が最も強い部分は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "磁石では磁力が両端の磁極に集中し、そこで最も強くなります。",
+      "choices": [
+        {
+          "value": "磁極",
+          "display": "磁極"
+        },
+        {
+          "value": "中央",
+          "display": "中央"
+        },
+        {
+          "value": "外側だけ",
+          "display": "外側だけ"
+        }
+      ],
+      "answer": "磁極",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1理科・力のはたらき（下書きNSU1）",
+        "sourceFile": "kiso_rika_chikara.json"
+      }
+    },
+    {
+      "id": "kiso_rika_chikara-056",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "磁力",
+      "prompt": "磁力の向きは力の図で？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "力の図では、矢印の向きで力がはたらく方向を表します。",
+      "choices": [
+        {
+          "value": "数字だけ",
+          "display": "数字だけ"
+        },
+        {
+          "value": "矢印で表す",
+          "display": "矢印で表す"
+        },
+        {
+          "value": "色で表す",
+          "display": "色で表す"
+        }
+      ],
+      "answer": "矢印で表す",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1理科・力のはたらき（下書きNSU1）",
+        "sourceFile": "kiso_rika_chikara.json"
+      }
+    },
+    {
+      "id": "kiso_rika_chikara-057",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "磁力",
+      "prompt": "コイルに電流を流すと生じるのは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "コイルに電流を流すと磁界が生じ、鉄心を入れると電磁石として働きます。",
+      "choices": [
+        {
+          "value": "重力のみ",
+          "display": "重力のみ"
+        },
+        {
+          "value": "浮力",
+          "display": "浮力"
+        },
+        {
+          "value": "電磁石",
+          "display": "電磁石"
+        }
+      ],
+      "answer": "電磁石",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1理科・力のはたらき（下書きNSU1）",
+        "sourceFile": "kiso_rika_chikara.json"
+      }
+    },
+    {
+      "id": "kiso_rika_chikara-058",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "磁力",
+      "prompt": "じしゃくから離れると磁力は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "磁石から遠ざかるほど磁界が弱くなるため、磁力も弱まります。",
+      "choices": [
+        {
+          "value": "弱まる",
+          "display": "弱まる"
+        },
+        {
+          "value": "強まる",
+          "display": "強まる"
+        },
+        {
+          "value": "不変",
+          "display": "不変"
+        }
+      ],
+      "answer": "弱まる",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1理科・力のはたらき（下書きNSU1）",
+        "sourceFile": "kiso_rika_chikara.json"
+      }
+    },
+    {
+      "id": "kiso_rika_chikara-059",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "磁力",
+      "prompt": "コンパスの針が向くのは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "コンパスの針は地球の磁界から力を受け、その向きにそろいます。",
+      "choices": [
+        {
+          "value": "重力だけ",
+          "display": "重力だけ"
+        },
+        {
+          "value": "磁力",
+          "display": "磁力"
+        },
+        {
+          "value": "弾性力",
+          "display": "弾性力"
+        }
+      ],
+      "answer": "磁力",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1理科・力のはたらき（下書きNSU1）",
+        "sourceFile": "kiso_rika_chikara.json"
+      }
+    },
+    {
+      "id": "kiso_rika_chikara-060",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "磁力",
+      "prompt": "磁力線の密度が大きいほど磁力は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "磁力線が密な場所ほど磁界が強く、磁石の力も強くはたらきます。",
+      "choices": [
+        {
+          "value": "弱い",
+          "display": "弱い"
+        },
+        {
+          "value": "ゼロ",
+          "display": "ゼロ"
+        },
+        {
+          "value": "強い",
+          "display": "強い"
+        }
+      ],
+      "answer": "強い",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1理科・力のはたらき（下書きNSU1）",
+        "sourceFile": "kiso_rika_chikara.json"
+      }
+    },
+    {
+      "id": "kiso_rika_chikara-061",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "磁力",
+      "prompt": "磁石に最もくっつきやすい金属は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "鉄は磁石によく誘磁されます。",
+      "choices": [
+        {
+          "value": "鉄",
+          "display": "鉄"
+        },
+        {
+          "value": "銅",
+          "display": "銅"
+        },
+        {
+          "value": "アルミニウム",
+          "display": "アルミニウム"
+        }
+      ],
+      "answer": "鉄",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1理科・力のはたらき（下書きNSU1）",
+        "sourceFile": "kiso_rika_chikara.json"
+      }
+    },
+    {
+      "id": "kiso_rika_chikara-062",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "磁力",
+      "prompt": "2つの磁石を近づけると力は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "磁石間の距離が変わると磁極間の磁力の大きさも変化します。",
+      "choices": [
+        {
+          "value": "常にゼロ",
+          "display": "常にゼロ"
+        },
+        {
+          "value": "距離で変わる",
+          "display": "距離で変わる"
+        },
+        {
+          "value": "質量だけ",
+          "display": "質量だけ"
+        }
+      ],
+      "answer": "距離で変わる",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1理科・力のはたらき（下書きNSU1）",
+        "sourceFile": "kiso_rika_chikara.json"
+      }
+    },
+    {
+      "id": "kiso_rika_chikara-063",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "電気の力",
+      "prompt": "正電気と負電気は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "正と負の電荷は符号が反対なので、互いに引き合います。",
+      "choices": [
+        {
+          "value": "反発する",
+          "display": "反発する"
+        },
+        {
+          "value": "無関係",
+          "display": "無関係"
+        },
+        {
+          "value": "引き合う",
+          "display": "引き合う"
+        }
+      ],
+      "answer": "引き合う",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1理科・力のはたらき（下書きNSU1）",
+        "sourceFile": "kiso_rika_chikara.json"
+      }
+    },
+    {
+      "id": "kiso_rika_chikara-064",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "電気の力",
+      "prompt": "同符号の電荷は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "同じ符号の電荷どうしは反発するため、互いに離れる向きに動きます。",
+      "choices": [
+        {
+          "value": "反発する",
+          "display": "反発する"
+        },
+        {
+          "value": "引き合う",
+          "display": "引き合う"
+        },
+        {
+          "value": "つり合う",
+          "display": "つり合う"
+        }
+      ],
+      "answer": "反発する",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1理科・力のはたらき（下書きNSU1）",
+        "sourceFile": "kiso_rika_chikara.json"
+      }
+    },
+    {
+      "id": "kiso_rika_chikara-065",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "電気の力",
+      "prompt": "帯電した物体が軽い紙を引くのは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "帯電した物体は電気力を及ぼすため、軽い紙を引き寄せられます。",
+      "choices": [
+        {
+          "value": "重力のみ",
+          "display": "重力のみ"
+        },
+        {
+          "value": "電気の力",
+          "display": "電気の力"
+        },
+        {
+          "value": "張力",
+          "display": "張力"
+        }
+      ],
+      "answer": "電気の力",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1理科・力のはたらき（下書きNSU1）",
+        "sourceFile": "kiso_rika_chikara.json"
+      }
+    },
+    {
+      "id": "kiso_rika_chikara-066",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "電気の力",
+      "prompt": "静電気で髪が広がるのは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "同じ符号に帯電した髪の毛どうしは反発し、互いに離れて広がります。",
+      "choices": [
+        {
+          "value": "引き合い",
+          "display": "引き合い"
+        },
+        {
+          "value": "重力",
+          "display": "重力"
+        },
+        {
+          "value": "同符号で反発",
+          "display": "同符号で反発"
+        }
+      ],
+      "answer": "同符号で反発",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1理科・力のはたらき（下書きNSU1）",
+        "sourceFile": "kiso_rika_chikara.json"
+      }
+    },
+    {
+      "id": "kiso_rika_chikara-067",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "電気の力",
+      "prompt": "電気力の大きさの単位は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "電気力も力の一種なので、その大きさはニュートン（N）で表します。",
+      "choices": [
+        {
+          "value": "ニュートン",
+          "display": "ニュートン"
+        },
+        {
+          "value": "クーロンで量る電荷",
+          "display": "クーロンで量る電荷"
+        },
+        {
+          "value": "メートル",
+          "display": "メートル"
+        }
+      ],
+      "answer": "ニュートン",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1理科・力のはたらき（下書きNSU1）",
+        "sourceFile": "kiso_rika_chikara.json"
+      }
+    },
+    {
+      "id": "kiso_rika_chikara-068",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "電気の力",
+      "prompt": "銅のように電気を通す物質では電荷は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "銅では電荷が移動できるため、電流が流れやすく電気をよく通します。",
+      "choices": [
+        {
+          "value": "動かない",
+          "display": "動かない"
+        },
+        {
+          "value": "動きやすい",
+          "display": "動きやすい"
+        },
+        {
+          "value": "消える",
+          "display": "消える"
+        }
+      ],
+      "answer": "動きやすい",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1理科・力のはたらき（下書きNSU1）",
+        "sourceFile": "kiso_rika_chikara.json"
+      }
+    },
+    {
+      "id": "kiso_rika_chikara-069",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "電気の力",
+      "prompt": "電気を通しにくい物質の例は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "ガラスでは電荷が移動しにくいため、電気を通しにくい性質があります。",
+      "choices": [
+        {
+          "value": "鉄釘",
+          "display": "鉄釘"
+        },
+        {
+          "value": "アルミ箔",
+          "display": "アルミ箔"
+        },
+        {
+          "value": "ガラス",
+          "display": "ガラス"
+        }
+      ],
+      "answer": "ガラス",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1理科・力のはたらき（下書きNSU1）",
+        "sourceFile": "kiso_rika_chikara.json"
+      }
+    },
+    {
+      "id": "kiso_rika_chikara-070",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "電気の力",
+      "prompt": "雷は大気中の？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "雷は雲や地面にたまった電荷が一気に移動する放電です。",
+      "choices": [
+        {
+          "value": "放電",
+          "display": "放電"
+        },
+        {
+          "value": "誘磁",
+          "display": "誘磁"
+        },
+        {
+          "value": "圧力だけ",
+          "display": "圧力だけ"
+        }
+      ],
+      "answer": "放電",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1理科・力のはたらき（下書きNSU1）",
+        "sourceFile": "kiso_rika_chikara.json"
+      }
+    },
+    {
+      "id": "kiso_rika_chikara-071",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "力の表し方",
+      "prompt": "伸びを目盛りで読み、力を測る器具で伸びる部品は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "ばねばかりは、ばねの伸びを目盛りで読み、力の大きさを測ります。",
+      "choices": [
+        {
+          "value": "目盛り板",
+          "display": "目盛り板"
+        },
+        {
+          "value": "ばね",
+          "display": "ばね"
+        },
+        {
+          "value": "指針",
+          "display": "指針"
+        }
+      ],
+      "answer": "ばね",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1理科・力のはたらき（下書きNSU1）",
+        "sourceFile": "kiso_rika_chikara.json"
+      }
+    },
+    {
+      "id": "kiso_rika_chikara-072",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "力の表し方",
+      "prompt": "力が物体にはたらく場所を何という？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "作用点は、力が物体にはたらく位置を表す力の三要素の一つです。",
+      "choices": [
+        {
+          "value": "力の大きさ",
+          "display": "力の大きさ"
+        },
+        {
+          "value": "力の向き",
+          "display": "力の向き"
+        },
+        {
+          "value": "作用点",
+          "display": "作用点"
+        }
+      ],
+      "answer": "作用点",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1理科・力のはたらき（下書きNSU1）",
+        "sourceFile": "kiso_rika_chikara.json"
+      }
+    },
+    {
+      "id": "kiso_rika_chikara-073",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "重力",
+      "prompt": "重力は地面に触れていない物体にも働く？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "重力は地球が物体を引く力なので、地面に触れていない物体にも働きます。",
+      "choices": [
+        {
+          "value": "離れていても働く",
+          "display": "離れていても働く"
+        },
+        {
+          "value": "地面に触れた時だけ働く",
+          "display": "地面に触れた時だけ働く"
+        },
+        {
+          "value": "接触して働く",
+          "display": "接触して働く"
+        }
+      ],
+      "answer": "離れていても働く",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1理科・力のはたらき（下書きNSU1）",
+        "sourceFile": "kiso_rika_chikara.json"
+      }
+    },
+    {
+      "id": "kiso_rika_chikara-074",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "力の表し方",
+      "prompt": "物体に働く力の大きさを測る器具は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "ばねばかりは、ばねの伸びを使って物体にはたらく力の大きさを測ります。",
+      "choices": [
+        {
+          "value": "てんびん",
+          "display": "てんびん"
+        },
+        {
+          "value": "ばねばかり",
+          "display": "ばねばかり"
+        },
+        {
+          "value": "デジタル計量器",
+          "display": "デジタル計量器"
+        }
+      ],
+      "answer": "ばねばかり",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1理科・力のはたらき（下書きNSU1）",
+        "sourceFile": "kiso_rika_chikara.json"
+      }
+    },
+    {
+      "id": "kiso_rika_chikara-075",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "弾性力",
+      "prompt": "同じ力で引いたとき、よく伸びるばねはどちら？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "同じ力なら、硬いばねより柔らかいばねのほうが大きく伸びます。",
+      "choices": [
+        {
+          "value": "非常に硬いばね",
+          "display": "非常に硬いばね"
+        },
+        {
+          "value": "硬いばね",
+          "display": "硬いばね"
+        },
+        {
+          "value": "柔らかいばね",
+          "display": "柔らかいばね"
+        }
+      ],
+      "answer": "柔らかいばね",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1理科・力のはたらき（下書きNSU1）",
+        "sourceFile": "kiso_rika_chikara.json"
+      }
+    },
+    {
+      "id": "kiso_rika_chikara-076",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "力の表し方",
+      "prompt": "力の大きさを図で表す要素は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "力を表す矢印の長さを変えることで、力の大きさを示します。",
+      "choices": [
+        {
+          "value": "矢印の長さ",
+          "display": "矢印の長さ"
+        },
+        {
+          "value": "色",
+          "display": "色"
+        },
+        {
+          "value": "枠線",
+          "display": "枠線"
+        }
+      ],
+      "answer": "矢印の長さ",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1理科・力のはたらき（下書きNSU1）",
+        "sourceFile": "kiso_rika_chikara.json"
+      }
+    },
+    {
+      "id": "kiso_rika_chikara-077",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "力の表し方",
+      "prompt": "力の向きを図で表す要素は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "力を表す矢印が指す方向が、力の向きです。",
+      "choices": [
+        {
+          "value": "文字サイズ",
+          "display": "文字サイズ"
+        },
+        {
+          "value": "矢印の向き",
+          "display": "矢印の向き"
+        },
+        {
+          "value": "点線",
+          "display": "点線"
+        }
+      ],
+      "answer": "矢印の向き",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1理科・力のはたらき（下書きNSU1）",
+        "sourceFile": "kiso_rika_chikara.json"
+      }
+    },
+    {
+      "id": "kiso_rika_chikara-078",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "力の表し方",
+      "prompt": "力の作用点を図で示すのは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "矢印の始点は、力が物体にはたらく作用点を示します。",
+      "choices": [
+        {
+          "value": "矢印の先端だけ",
+          "display": "矢印の先端だけ"
+        },
+        {
+          "value": "中心線",
+          "display": "中心線"
+        },
+        {
+          "value": "矢印の始点",
+          "display": "矢印の始点"
+        }
+      ],
+      "answer": "矢印の始点",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1理科・力のはたらき（下書きNSU1）",
+        "sourceFile": "kiso_rika_chikara.json"
+      }
+    },
+    {
+      "id": "kiso_rika_chikara-079",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "力の表し方",
+      "prompt": "10 Nの力の矢印は5 Nより？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "同じ縮尺なら10 Nは5 Nの2倍なので、矢印も2倍の長さにします。",
+      "choices": [
+        {
+          "value": "長く描く",
+          "display": "長く描く"
+        },
+        {
+          "value": "短く描く",
+          "display": "短く描く"
+        },
+        {
+          "value": "同じ長さ",
+          "display": "同じ長さ"
+        }
+      ],
+      "answer": "長く描く",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1理科・力のはたらき（下書きNSU1）",
+        "sourceFile": "kiso_rika_chikara.json"
+      }
+    },
+    {
+      "id": "kiso_rika_chikara-080",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "力のつり合い",
+      "prompt": "同じ物体にはたらく、つり合う2力の向きは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "2力がつり合うには、同じ物体に同一直線上で反対向きにはたらく必要があります。",
+      "choices": [
+        {
+          "value": "同じ向き",
+          "display": "同じ向き"
+        },
+        {
+          "value": "反対向き",
+          "display": "反対向き"
+        },
+        {
+          "value": "直角の向き",
+          "display": "直角の向き"
+        }
+      ],
+      "answer": "反対向き",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1理科・力のはたらき（下書きNSU1）",
+        "sourceFile": "kiso_rika_chikara.json"
+      }
+    },
+    {
+      "id": "kiso_rika_chikara-081",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "力の表し方",
+      "prompt": "水平右向き5 Nを表す矢印の向きは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "水平右向きの力を表す矢印は、右を向きます。",
+      "choices": [
+        {
+          "value": "左",
+          "display": "左"
+        },
+        {
+          "value": "下",
+          "display": "下"
+        },
+        {
+          "value": "右",
+          "display": "右"
+        }
+      ],
+      "answer": "右",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1理科・力のはたらき（下書きNSU1）",
+        "sourceFile": "kiso_rika_chikara.json"
+      }
+    },
+    {
+      "id": "kiso_rika_chikara-082",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "力の表し方",
+      "prompt": "水に浸った物体にはたらく浮力の向きは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "液体中の物体には、液体から鉛直上向きの浮力がはたらきます。",
+      "choices": [
+        {
+          "value": "上向き",
+          "display": "上向き"
+        },
+        {
+          "value": "下向き",
+          "display": "下向き"
+        },
+        {
+          "value": "水平",
+          "display": "水平"
+        }
+      ],
+      "answer": "上向き",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1理科・力のはたらき（下書きNSU1）",
+        "sourceFile": "kiso_rika_chikara.json"
+      }
+    },
+    {
+      "id": "kiso_rika_chikara-083",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "力の表し方",
+      "prompt": "重力を図示するとき矢印は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "重力は地球の中心に向かってはたらくので、地表では下向きです。",
+      "choices": [
+        {
+          "value": "上向き",
+          "display": "上向き"
+        },
+        {
+          "value": "下向き",
+          "display": "下向き"
+        },
+        {
+          "value": "左右",
+          "display": "左右"
+        }
+      ],
+      "answer": "下向き",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1理科・力のはたらき（下書きNSU1）",
+        "sourceFile": "kiso_rika_chikara.json"
+      }
+    },
+    {
+      "id": "kiso_rika_chikara-084",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "重さと質量",
+      "prompt": "物体の質量を測る器具は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "上皿てんびんは物体と分銅を比べ、質量を測ります。",
+      "choices": [
+        {
+          "value": "ばねばかり",
+          "display": "ばねばかり"
+        },
+        {
+          "value": "メスシリンダー",
+          "display": "メスシリンダー"
+        },
+        {
+          "value": "上皿てんびん",
+          "display": "上皿てんびん"
+        }
+      ],
+      "answer": "上皿てんびん",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1理科・力のはたらき（下書きNSU1）",
+        "sourceFile": "kiso_rika_chikara.json"
+      }
+    },
+    {
+      "id": "kiso_rika_chikara-085",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "力の表し方",
+      "prompt": "一直線上で反対向きの力2つがつり合う合力は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "同じ一直線上の反対向きで等しい2力は打ち消し合うため、合力は0 Nです。",
+      "choices": [
+        {
+          "value": "0 N",
+          "display": "0 N"
+        },
+        {
+          "value": "2倍",
+          "display": "2倍"
+        },
+        {
+          "value": "半分",
+          "display": "半分"
+        }
+      ],
+      "answer": "0 N",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1理科・力のはたらき（下書きNSU1）",
+        "sourceFile": "kiso_rika_chikara.json"
+      }
+    },
+    {
+      "id": "kiso_rika_chikara-086",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "力の表し方",
+      "prompt": "力のつり合いの式は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "つり合う2力は等しい大きさで反対向き、同一直線上にはたらきます。",
+      "choices": [
+        {
+          "value": "F1だけ",
+          "display": "F1だけ"
+        },
+        {
+          "value": "F1とF2が等大反向",
+          "display": "F1とF2が等大反向"
+        },
+        {
+          "value": "質量だけ",
+          "display": "質量だけ"
+        }
+      ],
+      "answer": "F1とF2が等大反向",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1理科・力のはたらき（下書きNSU1）",
+        "sourceFile": "kiso_rika_chikara.json"
+      }
+    },
+    {
+      "id": "kiso_rika_chikara-087",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "力の表し方",
+      "prompt": "物体が静止し2力がつり合うなら合力は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "2力がつり合うと互いに打ち消し合うため、合力は0になります。",
+      "choices": [
+        {
+          "value": "最大",
+          "display": "最大"
+        },
+        {
+          "value": "不定",
+          "display": "不定"
+        },
+        {
+          "value": "0",
+          "display": "0"
+        }
+      ],
+      "answer": "0",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1理科・力のはたらき（下書きNSU1）",
+        "sourceFile": "kiso_rika_chikara.json"
+      }
+    },
+    {
+      "id": "kiso_rika_chikara-088",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "力のつり合い",
+      "prompt": "2力がつり合う条件は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "2力は大きさが等しく、反対向きで、同一直線上にあるとつり合います。",
+      "choices": [
+        {
+          "value": "等大・反向・一直線",
+          "display": "等大・反向・一直線"
+        },
+        {
+          "value": "同向き",
+          "display": "同向き"
+        },
+        {
+          "value": "直角",
+          "display": "直角"
+        }
+      ],
+      "answer": "等大・反向・一直線",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1理科・力のはたらき（下書きNSU1）",
+        "sourceFile": "kiso_rika_chikara.json"
+      }
+    },
+    {
+      "id": "kiso_rika_chikara-089",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "力のつり合い",
+      "prompt": "糸でつるしたおもりが止まる状態は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "止まったおもりには糸の張力と重力が反対向きに働き、つり合っています。",
+      "choices": [
+        {
+          "value": "加速",
+          "display": "加速"
+        },
+        {
+          "value": "つり合い",
+          "display": "つり合い"
+        },
+        {
+          "value": "落下",
+          "display": "落下"
+        }
+      ],
+      "answer": "つり合い",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1理科・力のはたらき（下書きNSU1）",
+        "sourceFile": "kiso_rika_chikara.json"
+      }
+    },
+    {
+      "id": "kiso_rika_chikara-090",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "力のつり合い",
+      "prompt": "天びんが水平なら2つのおもりは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "水平な天びんでは、左右の重さによる回転させるはたらきがつり合っています。",
+      "choices": [
+        {
+          "value": "落下する",
+          "display": "落下する"
+        },
+        {
+          "value": "回転する",
+          "display": "回転する"
+        },
+        {
+          "value": "つり合っている",
+          "display": "つり合っている"
+        }
+      ],
+      "answer": "つり合っている",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1理科・力のはたらき（下書きNSU1）",
+        "sourceFile": "kiso_rika_chikara.json"
+      }
+    },
+    {
+      "id": "kiso_rika_chikara-091",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "力のつり合い",
+      "prompt": "3 N 右向きと3 N 左向きの合力は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "3 Nずつの右向きと左向きの力は打ち消し合い、合力が0 Nになります。",
+      "choices": [
+        {
+          "value": "0 N",
+          "display": "0 N"
+        },
+        {
+          "value": "6 N",
+          "display": "6 N"
+        },
+        {
+          "value": "3 N",
+          "display": "3 N"
+        }
+      ],
+      "answer": "0 N",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1理科・力のはたらき（下書きNSU1）",
+        "sourceFile": "kiso_rika_chikara.json"
+      }
+    },
+    {
+      "id": "kiso_rika_chikara-092",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "力のつり合い",
+      "prompt": "等大で反向の2力が一直線上で働くと合力は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "等しい大きさで反対向きの一直線上の力は打ち消し合い、合力はゼロです。",
+      "choices": [
+        {
+          "value": "2倍になる",
+          "display": "2倍になる"
+        },
+        {
+          "value": "ゼロ",
+          "display": "ゼロ"
+        },
+        {
+          "value": "半分になる",
+          "display": "半分になる"
+        }
+      ],
+      "answer": "ゼロ",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1理科・力のはたらき（下書きNSU1）",
+        "sourceFile": "kiso_rika_chikara.json"
+      }
+    },
+    {
+      "id": "kiso_rika_chikara-093",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "力のつり合い",
+      "prompt": "つり合いのとき物体の運動は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "合力が0なら運動状態は変化せず、静止または等速直線運動を続けます。",
+      "choices": [
+        {
+          "value": "必ず加速",
+          "display": "必ず加速"
+        },
+        {
+          "value": "必ず回転",
+          "display": "必ず回転"
+        },
+        {
+          "value": "変化しない",
+          "display": "変化しない"
+        }
+      ],
+      "answer": "変化しない",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1理科・力のはたらき（下書きNSU1）",
+        "sourceFile": "kiso_rika_chikara.json"
+      }
+    },
+    {
+      "id": "kiso_rika_chikara-094",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "力のつり合い",
+      "prompt": "揺れ戻ったおもりの静止位置は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "おもりが静止した位置では、重力と糸の張力がつり合っています。",
+      "choices": [
+        {
+          "value": "つり合いの位置",
+          "display": "つり合いの位置"
+        },
+        {
+          "value": "最高",
+          "display": "最高"
+        },
+        {
+          "value": "最低だけ",
+          "display": "最低だけ"
+        }
+      ],
+      "answer": "つり合いの位置",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1理科・力のはたらき（下書きNSU1）",
+        "sourceFile": "kiso_rika_chikara.json"
+      }
+    },
+    {
+      "id": "kiso_rika_chikara-095",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "摩擦力",
+      "prompt": "摩擦力が小さい床の上で物体はどう滑る？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "摩擦力が小さいと運動を妨げる力も弱く、物体は滑りやすくなります。",
+      "choices": [
+        {
+          "value": "滑りにくくなる",
+          "display": "滑りにくくなる"
+        },
+        {
+          "value": "滑りやすくなる",
+          "display": "滑りやすくなる"
+        },
+        {
+          "value": "動きにくくなる",
+          "display": "動きにくくなる"
+        }
+      ],
+      "answer": "滑りやすくなる",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1理科・力のはたらき（下書きNSU1）",
+        "sourceFile": "kiso_rika_chikara.json"
+      }
+    },
+    {
+      "id": "kiso_rika_chikara-096",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "重さと質量",
+      "prompt": "質量は物体の何を表す量？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "質量は物体に働く重力とは異なり、物体そのものの量を表します。",
+      "choices": [
+        {
+          "value": "体積",
+          "display": "体積"
+        },
+        {
+          "value": "場所で変わる量",
+          "display": "場所で変わる量"
+        },
+        {
+          "value": "物体そのものの量",
+          "display": "物体そのものの量"
+        }
+      ],
+      "answer": "物体そのものの量",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1理科・力のはたらき（下書きNSU1）",
+        "sourceFile": "kiso_rika_chikara.json"
+      }
+    },
+    {
+      "id": "kiso_rika_chikara-097",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "力のつり合い",
+      "prompt": "静止している物体にはたらく10 Nと10 Nの反対向きの力は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "反対向きで大きさが等しい2力は互いに打ち消し合い、つり合います。",
+      "choices": [
+        {
+          "value": "つり合う",
+          "display": "つり合う"
+        },
+        {
+          "value": "必ず動く",
+          "display": "必ず動く"
+        },
+        {
+          "value": "浮く",
+          "display": "浮く"
+        }
+      ],
+      "answer": "つり合う",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "学習用に作成した問題。",
+        "sourceFile": "kiso_rika_chikara.json"
+      }
+    },
+    {
+      "id": "kiso_rika_chikara-098",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "重さと質量",
+      "prompt": "質量300 gの物体の重さ約は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "地球上では重さは質量1 kgあたり約10 Nなので、0.3 kg×10 N/kg＝3 Nです。",
+      "choices": [
+        {
+          "value": "30 N",
+          "display": "30 N"
+        },
+        {
+          "value": "3 N",
+          "display": "3 N"
+        },
+        {
+          "value": "0.3 N",
+          "display": "0.3 N"
+        }
+      ],
+      "answer": "3 N",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1理科・力のはたらき（下書きNSU1）",
+        "sourceFile": "kiso_rika_chikara.json"
+      }
+    },
+    {
+      "id": "kiso_rika_chikara-099",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "重さと質量",
+      "prompt": "質量1.5 kgの物体の重さ約は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "1.5 kg×約10 N/kg＝約15 Nです。",
+      "choices": [
+        {
+          "value": "1.5 N",
+          "display": "1.5 N"
+        },
+        {
+          "value": "150 N",
+          "display": "150 N"
+        },
+        {
+          "value": "15 N",
+          "display": "15 N"
+        }
+      ],
+      "answer": "15 N",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1理科・力のはたらき（下書きNSU1）",
+        "sourceFile": "kiso_rika_chikara.json"
+      }
+    },
+    {
+      "id": "kiso_rika_chikara-100",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "重さと質量",
+      "prompt": "重さ8 Nの物体の質量は約？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "地球上では質量＝重さ÷約10 N/kgなので、8 N÷10 N/kg＝0.8 kg＝800 gです.",
+      "choices": [
+        {
+          "value": "800 g",
+          "display": "800 g"
+        },
+        {
+          "value": "80 g",
+          "display": "80 g"
+        },
+        {
+          "value": "8 kg",
+          "display": "8 kg"
+        }
+      ],
+      "answer": "800 g",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1理科・力のはたらき（下書きNSU1）",
+        "sourceFile": "kiso_rika_chikara.json"
+      }
+    },
+    {
+      "id": "kiso_rika_chikara-101",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "重さと質量",
+      "prompt": "地球で質量200 gの重さは約？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "地球上では0.2 kg×約10 N/kg＝約2 Nです。",
+      "choices": [
+        {
+          "value": "20 N",
+          "display": "20 N"
+        },
+        {
+          "value": "2 N",
+          "display": "2 N"
+        },
+        {
+          "value": "0.2 N",
+          "display": "0.2 N"
+        }
+      ],
+      "answer": "2 N",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1理科・力のはたらき（下書きNSU1）",
+        "sourceFile": "kiso_rika_chikara.json"
+      }
+    },
+    {
+      "id": "kiso_rika_chikara-102",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "重さと質量",
+      "prompt": "N/kgで表されるのは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "重さ（N）÷質量（kg）の単位は N/kg で、重力加速度を表します。",
+      "choices": [
+        {
+          "value": "質量",
+          "display": "質量"
+        },
+        {
+          "value": "密度",
+          "display": "密度"
+        },
+        {
+          "value": "重力加速度",
+          "display": "重力加速度"
+        }
+      ],
+      "answer": "重力加速度",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1理科・力のはたらき（下書きNSU1）",
+        "sourceFile": "kiso_rika_chikara.json"
+      }
+    },
+    {
+      "id": "kiso_rika_chikara-103",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "重さと質量",
+      "prompt": "質量と重さが違う理由は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "質量は物体の量、重さは物体にはたらく重力という力なので別の量です。",
+      "choices": [
+        {
+          "value": "重さは力だから",
+          "display": "重さは力だから"
+        },
+        {
+          "value": "同じ物理量",
+          "display": "同じ物理量"
+        },
+        {
+          "value": "単位がないから",
+          "display": "単位がないから"
+        }
+      ],
+      "answer": "重さは力だから",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1理科・力のはたらき（下書きNSU1）",
+        "sourceFile": "kiso_rika_chikara.json"
+      }
+    },
+    {
+      "id": "kiso_rika_chikara-104",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "重さと質量",
+      "prompt": "ばねはかりが測るのは主に？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "ばねはかりは物体がのせる力の大きさ、すなわち重さを測ります。",
+      "choices": [
+        {
+          "value": "温度",
+          "display": "温度"
+        },
+        {
+          "value": "重さ",
+          "display": "重さ"
+        },
+        {
+          "value": "体積",
+          "display": "体積"
+        }
+      ],
+      "answer": "重さ",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1理科・力のはたらき（下書きNSU1）",
+        "sourceFile": "kiso_rika_chikara.json"
+      }
+    },
+    {
+      "id": "kiso_rika_chikara-105",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "重さと質量",
+      "prompt": "力のつり合い実験で、ばねばかりを使って測るのは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "力のつり合い実験では、ばねばかりなどを使って、はたらく力の大きさを測ります。",
+      "choices": [
+        {
+          "value": "力の向き",
+          "display": "力の向き"
+        },
+        {
+          "value": "力の作用点",
+          "display": "力の作用点"
+        },
+        {
+          "value": "力の大きさ",
+          "display": "力の大きさ"
+        }
+      ],
+      "answer": "力の大きさ",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1理科・力のはたらき（下書きNSU1）",
+        "sourceFile": "kiso_rika_chikara.json"
+      }
+    },
+    {
+      "id": "kiso_rika_chikara-106",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "重さと質量",
+      "prompt": "50 gの物体の重さは約？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "50 gは1 kgの20分の1なので、重さは約10 Nの20分の1で0.5 Nです。",
+      "choices": [
+        {
+          "value": "0.5 N",
+          "display": "0.5 N"
+        },
+        {
+          "value": "5 N",
+          "display": "5 N"
+        },
+        {
+          "value": "50 N",
+          "display": "50 N"
+        }
+      ],
+      "answer": "0.5 N",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1理科・力のはたらき（下書きNSU1）",
+        "sourceFile": "kiso_rika_chikara.json"
+      }
+    },
+    {
+      "id": "kiso_rika_chikara-107",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "重さと質量",
+      "prompt": "4 kgの物体の重さは約？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "4 kg×約10 N/kg＝約40 Nです.",
+      "choices": [
+        {
+          "value": "4 N",
+          "display": "4 N"
+        },
+        {
+          "value": "40 N",
+          "display": "40 N"
+        },
+        {
+          "value": "400 N",
+          "display": "400 N"
+        }
+      ],
+      "answer": "40 N",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1理科・力のはたらき（下書きNSU1）",
+        "sourceFile": "kiso_rika_chikara.json"
+      }
+    },
+    {
+      "id": "kiso_rika_chikara-108",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "力の三つのはたらき",
+      "prompt": "ボールを押すと動き始める力のはたらきは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "ボールを押す力が加わると、静止していたボールを動かせます。",
+      "choices": [
+        {
+          "value": "形だけ変える",
+          "display": "形だけ変える"
+        },
+        {
+          "value": "方向だけ変える",
+          "display": "方向だけ変える"
+        },
+        {
+          "value": "物体を動かす",
+          "display": "物体を動かす"
+        }
+      ],
+      "answer": "物体を動かす",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1理科・力のはたらき（下書きNSU1）",
+        "sourceFile": "kiso_rika_chikara.json"
+      }
+    },
+    {
+      "id": "kiso_rika_chikara-109",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "フックの法則",
+      "prompt": "0.5 Nで1 cmのびるばねに4 Nでは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "4 Nは0.5 Nの8倍なので、ばねの伸びも8倍の8 cmです。",
+      "choices": [
+        {
+          "value": "8 cm",
+          "display": "8 cm"
+        },
+        {
+          "value": "4 cm",
+          "display": "4 cm"
+        },
+        {
+          "value": "2 cm",
+          "display": "2 cm"
+        }
+      ],
+      "answer": "8 cm",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1理科・力のはたらき（下書きNSU1）",
+        "sourceFile": "kiso_rika_chikara.json"
+      }
+    },
+    {
+      "id": "kiso_rika_chikara-110",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "フックの法則",
+      "prompt": "6 Nで18 cmのばねに3 Nでは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "伸びは力に比例するので、18 cm÷6 N×3 N＝9 cmです。",
+      "choices": [
+        {
+          "value": "6 cm",
+          "display": "6 cm"
+        },
+        {
+          "value": "9 cm",
+          "display": "9 cm"
+        },
+        {
+          "value": "12 cm",
+          "display": "12 cm"
+        }
+      ],
+      "answer": "9 cm",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1理科・力のはたらき（下書きNSU1）",
+        "sourceFile": "kiso_rika_chikara.json"
+      }
+    },
+    {
+      "id": "kiso_rika_chikara-111",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "重力",
+      "prompt": "1 kgの物体の重さは約？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "1 kg×約10 N/kg＝約10 Nです。",
+      "choices": [
+        {
+          "value": "1 N",
+          "display": "1 N"
+        },
+        {
+          "value": "100 N",
+          "display": "100 N"
+        },
+        {
+          "value": "10 N",
+          "display": "10 N"
+        }
+      ],
+      "answer": "10 N",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1理科・力のはたらき（下書きNSU1）",
+        "sourceFile": "kiso_rika_chikara.json"
+      }
+    },
+    {
+      "id": "kiso_rika_chikara-112",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "摩擦力",
+      "prompt": "ブロックをゆっくり押すと動き始めるのは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "押す力が最大静止摩擦力を超えると、ブロックは動き出します。",
+      "choices": [
+        {
+          "value": "最大静止摩擦を超えた",
+          "display": "最大静止摩擦を超えた"
+        },
+        {
+          "value": "重力がゼロ",
+          "display": "重力がゼロ"
+        },
+        {
+          "value": "磁力",
+          "display": "磁力"
+        }
+      ],
+      "answer": "最大静止摩擦を超えた",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1理科・力のはたらき（下書きNSU1）",
+        "sourceFile": "kiso_rika_chikara.json"
+      }
+    },
+    {
+      "id": "kiso_rika_chikara-113",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "磁力",
+      "prompt": "U字磁石の極と極の間の磁力線は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "磁石の外側では磁力線がN極から出てS極へ向かいます。",
+      "choices": [
+        {
+          "value": "S極からN極だけ",
+          "display": "S極からN極だけ"
+        },
+        {
+          "value": "N極からS極",
+          "display": "N極からS極"
+        },
+        {
+          "value": "無方向",
+          "display": "無方向"
+        }
+      ],
+      "answer": "N極からS極",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1理科・力のはたらき（下書きNSU1）",
+        "sourceFile": "kiso_rika_chikara.json"
+      }
+    },
+    {
+      "id": "kiso_rika_chikara-114",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "電気の力",
+      "prompt": "毛布でこすったペットボトルが紙を寄せるのは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "毛布でこすって帯電したボトルと紙の間に電気力がはたらきます。",
+      "choices": [
+        {
+          "value": "重力",
+          "display": "重力"
+        },
+        {
+          "value": "張力",
+          "display": "張力"
+        },
+        {
+          "value": "静電気",
+          "display": "静電気"
+        }
+      ],
+      "answer": "静電気",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1理科・力のはたらき（下書きNSU1）",
+        "sourceFile": "kiso_rika_chikara.json"
+      }
+    },
+    {
+      "id": "kiso_rika_chikara-115",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "力の表し方",
+      "prompt": "力3 Nを図示する矢印は2 Nより？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "同じ縮尺なら3 Nの力は2 Nより大きく、矢印を長く描きます。",
+      "choices": [
+        {
+          "value": "長い",
+          "display": "長い"
+        },
+        {
+          "value": "短い",
+          "display": "短い"
+        },
+        {
+          "value": "点のみ",
+          "display": "点のみ"
+        }
+      ],
+      "answer": "長い",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1理科・力のはたらき（下書きNSU1）",
+        "sourceFile": "kiso_rika_chikara.json"
+      }
+    },
+    {
+      "id": "kiso_rika_chikara-116",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "力のつり合い",
+      "prompt": "右2 N・左5 Nの力を受ける物体の合力の向きは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "反対向きの力は差をとり、大きい左向きの5 Nが勝るので合力は左向きです。",
+      "choices": [
+        {
+          "value": "右",
+          "display": "右"
+        },
+        {
+          "value": "左",
+          "display": "左"
+        },
+        {
+          "value": "上",
+          "display": "上"
+        }
+      ],
+      "answer": "左",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "学習用に作成した問題。",
+        "sourceFile": "kiso_rika_chikara.json"
+      }
+    },
+    {
+      "id": "kiso_rika_chikara-117",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "重さと質量",
+      "prompt": "質量600 gの重さは約？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "0.6 kg×約10 N/kg＝約6 Nです。",
+      "choices": [
+        {
+          "value": "60 N",
+          "display": "60 N"
+        },
+        {
+          "value": "0.6 N",
+          "display": "0.6 N"
+        },
+        {
+          "value": "6 N",
+          "display": "6 N"
+        }
+      ],
+      "answer": "6 N",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1理科・力のはたらき（下書きNSU1）",
+        "sourceFile": "kiso_rika_chikara.json"
+      }
+    },
+    {
+      "id": "kiso_rika_chikara-118",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "弾性力",
+      "prompt": "0.2 Nで1 cmのびるばねに5 Nでは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "0.2 Nで1 cm伸びるため、5 Nはその25倍で、1 cm×25＝25 cmです。",
+      "choices": [
+        {
+          "value": "25 cm",
+          "display": "25 cm"
+        },
+        {
+          "value": "5 cm",
+          "display": "5 cm"
+        },
+        {
+          "value": "10 cm",
+          "display": "10 cm"
+        }
+      ],
+      "answer": "25 cm",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1理科・力のはたらき（下書きNSU1）",
+        "sourceFile": "kiso_rika_chikara.json"
+      }
+    },
+    {
+      "id": "kiso_rika_chikara-119",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "重力",
+      "prompt": "質量50 kgの重さは約？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "50 kg×約10 N/kg＝約500 Nです。",
+      "choices": [
+        {
+          "value": "50 N",
+          "display": "50 N"
+        },
+        {
+          "value": "500 N",
+          "display": "500 N"
+        },
+        {
+          "value": "5 N",
+          "display": "5 N"
+        }
+      ],
+      "answer": "500 N",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1理科・力のはたらき（下書きNSU1）",
+        "sourceFile": "kiso_rika_chikara.json"
+      }
+    },
+    {
+      "id": "kiso_rika_chikara-120",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "摩擦力",
+      "prompt": "静止した箱を右へ引く力と摩擦の関係は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "静止した箱では右向きの引く力と左向きの摩擦力が等大でつり合います。",
+      "choices": [
+        {
+          "value": "摩擦が大きい",
+          "display": "摩擦が大きい"
+        },
+        {
+          "value": "摩擦がゼロ",
+          "display": "摩擦がゼロ"
+        },
+        {
+          "value": "等大反向",
+          "display": "等大反向"
+        }
+      ],
+      "answer": "等大反向",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1理科・力のはたらき（下書きNSU1）",
+        "sourceFile": "kiso_rika_chikara.json"
+      }
+    },
+    {
+      "id": "kiso_rika_chikara-121",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "力の三つのはたらき",
+      "prompt": "曲がった道でボールの向きが変わるのは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "曲がる向きへ力がはたらくため、ボールの進む方向が変わります。",
+      "choices": [
+        {
+          "value": "力の方向を変える",
+          "display": "力の方向を変える"
+        },
+        {
+          "value": "圧力だけ",
+          "display": "圧力だけ"
+        },
+        {
+          "value": "浮力",
+          "display": "浮力"
+        }
+      ],
+      "answer": "力の方向を変える",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1理科・力のはたらき（下書きNSU1）",
+        "sourceFile": "kiso_rika_chikara.json"
+      }
+    },
+    {
+      "id": "kiso_rika_chikara-122",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "電気の力",
+      "prompt": "ドアノブに触れたときのピリッとする現象は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "ドアノブの静電気が体へ移るときの放電で、ピリッと感じます。",
+      "choices": [
+        {
+          "value": "磁力",
+          "display": "磁力"
+        },
+        {
+          "value": "静電気",
+          "display": "静電気"
+        },
+        {
+          "value": "重力",
+          "display": "重力"
+        }
+      ],
+      "answer": "静電気",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1理科・力のはたらき（下書きNSU1）",
+        "sourceFile": "kiso_rika_chikara.json"
+      }
+    },
+    {
+      "id": "kiso_rika_chikara-123",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "重力",
+      "prompt": "0.3 kgの物体の重さは約？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "0.3 kg×約10 N/kg＝約3 Nです。",
+      "choices": [
+        {
+          "value": "30 N",
+          "display": "30 N"
+        },
+        {
+          "value": "0.3 N",
+          "display": "0.3 N"
+        },
+        {
+          "value": "3 N",
+          "display": "3 N"
+        }
+      ],
+      "answer": "3 N",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1理科・力のはたらき（下書きNSU1）",
+        "sourceFile": "kiso_rika_chikara.json"
+      }
+    },
+    {
+      "id": "kiso_rika_chikara-124",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "重力",
+      "prompt": "質量0.8 kgの重さは約？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "0.8 kg×約10 N/kg＝約8 Nです.",
+      "choices": [
+        {
+          "value": "8 N",
+          "display": "8 N"
+        },
+        {
+          "value": "80 N",
+          "display": "80 N"
+        },
+        {
+          "value": "0.8 N",
+          "display": "0.8 N"
+        }
+      ],
+      "answer": "8 N",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1理科・力のはたらき（下書きNSU1）",
+        "sourceFile": "kiso_rika_chikara.json"
+      }
+    },
+    {
+      "id": "kiso_rika_chikara-125",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "フックの法則",
+      "prompt": "1 Nで5 cmのびるばねに2 Nでは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "1 Nで5 cm伸びるので、2 Nでは5 cm×2＝10 cmです。",
+      "choices": [
+        {
+          "value": "7 cm",
+          "display": "7 cm"
+        },
+        {
+          "value": "10 cm",
+          "display": "10 cm"
+        },
+        {
+          "value": "5 cm",
+          "display": "5 cm"
+        }
+      ],
+      "answer": "10 cm",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1理科・力のはたらき（下書きNSU1）",
+        "sourceFile": "kiso_rika_chikara.json"
+      }
+    },
+    {
+      "id": "kiso_rika_chikara-126",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "フックの法則",
+      "prompt": "2 Nで6 cmのばねに4 Nでは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "伸びは力に比例するので、6 cm÷2 N×4 N＝12 cmです。",
+      "choices": [
+        {
+          "value": "8 cm",
+          "display": "8 cm"
+        },
+        {
+          "value": "6 cm",
+          "display": "6 cm"
+        },
+        {
+          "value": "12 cm",
+          "display": "12 cm"
+        }
+      ],
+      "answer": "12 cm",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1理科・力のはたらき（下書きNSU1）",
+        "sourceFile": "kiso_rika_chikara.json"
+      }
+    },
+    {
+      "id": "kiso_rika_chikara-127",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "力の三つのはたらき",
+      "prompt": "机の上の本を支えて落下を防ぐ、机からの力のはたらきは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "机から本への上向きの力が重力を支え、本が落ちずに静止します。",
+      "choices": [
+        {
+          "value": "物体を支える",
+          "display": "物体を支える"
+        },
+        {
+          "value": "物体を動かす",
+          "display": "物体を動かす"
+        },
+        {
+          "value": "形を変える",
+          "display": "形を変える"
+        }
+      ],
+      "answer": "物体を支える",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1理科・力のはたらき（下書きNSU1）",
+        "sourceFile": "kiso_rika_chikara.json"
+      }
+    },
+    {
+      "id": "kiso_rika_chikara-128",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "磁力",
+      "prompt": "釘が磁石に引き寄せられるのは何の力？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "磁石と鉄の釘の間にはたらき、釘を引き寄せる力は磁力です。",
+      "choices": [
+        {
+          "value": "張力",
+          "display": "張力"
+        },
+        {
+          "value": "磁力",
+          "display": "磁力"
+        },
+        {
+          "value": "浮力",
+          "display": "浮力"
+        }
+      ],
+      "answer": "磁力",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1理科・力のはたらき（下書きNSU1）",
+        "sourceFile": "kiso_rika_chikara.json"
+      }
+    },
+    {
+      "id": "kiso_rika_chikara-129",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "電気の力",
+      "prompt": "プラスチックをこすって羽が舞い上がるのは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "こすって帯電したプラスチックと羽の間の電気力が羽を引きつけます。",
+      "choices": [
+        {
+          "value": "弾性力",
+          "display": "弾性力"
+        },
+        {
+          "value": "摩擦力",
+          "display": "摩擦力"
+        },
+        {
+          "value": "静電気",
+          "display": "静電気"
+        }
+      ],
+      "answer": "静電気",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1理科・力のはたらき（下書きNSU1）",
+        "sourceFile": "kiso_rika_chikara.json"
+      }
+    },
+    {
+      "id": "kiso_rika_chikara-130",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "力のつり合い",
+      "prompt": "上下から等大の力がつり合うとき物体は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "上下の等しい力がつり合うと合力は0となり、物体は静止を続けられます。",
+      "choices": [
+        {
+          "value": "静止できる",
+          "display": "静止できる"
+        },
+        {
+          "value": "必ず上昇",
+          "display": "必ず上昇"
+        },
+        {
+          "value": "必ず下降",
+          "display": "必ず下降"
+        }
+      ],
+      "answer": "静止できる",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1理科・力のはたらき（下書きNSU1）",
+        "sourceFile": "kiso_rika_chikara.json"
+      }
+    },
+    {
+      "id": "kiso_rika_chikara-131",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "重さと質量",
+      "prompt": "質量250 gの重さは約？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "250 gは1 kgの4分の1なので、重さは約10 Nの4分の1で2.5 Nです。",
+      "choices": [
+        {
+          "value": "25 N",
+          "display": "25 N"
+        },
+        {
+          "value": "2.5 N",
+          "display": "2.5 N"
+        },
+        {
+          "value": "0.25 N",
+          "display": "0.25 N"
+        }
+      ],
+      "answer": "2.5 N",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1理科・力のはたらき（下書きNSU1）",
+        "sourceFile": "kiso_rika_chikara.json"
+      }
+    },
+    {
+      "id": "kiso_rika_chikara-132",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "力の三つのはたらき",
+      "prompt": "粘土を押し潰す力のはたらきの名前は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "粘土を押す力が物体に加わると、粘土の形が変わります。",
+      "choices": [
+        {
+          "value": "物体を動かす",
+          "display": "物体を動かす"
+        },
+        {
+          "value": "方向を変える",
+          "display": "方向を変える"
+        },
+        {
+          "value": "形を変える",
+          "display": "形を変える"
+        }
+      ],
+      "answer": "形を変える",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1理科・力のはたらき（下書きNSU1）",
+        "sourceFile": "kiso_rika_chikara.json"
+      }
+    },
+    {
+      "id": "kiso_rika_chikara-133",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "弾性力",
+      "prompt": "8 Nで24 cmのばねに4 Nでは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "伸びは力に比例するため、24 cm÷8 N×4 N＝12 cmです。",
+      "choices": [
+        {
+          "value": "12 cm",
+          "display": "12 cm"
+        },
+        {
+          "value": "16 cm",
+          "display": "16 cm"
+        },
+        {
+          "value": "8 cm",
+          "display": "8 cm"
+        }
+      ],
+      "answer": "12 cm",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1理科・力のはたらき（下書きNSU1）",
+        "sourceFile": "kiso_rika_chikara.json"
+      }
+    },
+    {
+      "id": "kiso_rika_chikara-134",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "重力",
+      "prompt": "質量1500 gの重さは約？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "1500 gは100 gの15倍なので、重さは1 N×15＝15 Nです。",
+      "choices": [
+        {
+          "value": "150 N",
+          "display": "150 N"
+        },
+        {
+          "value": "15 N",
+          "display": "15 N"
+        },
+        {
+          "value": "1.5 N",
+          "display": "1.5 N"
+        }
+      ],
+      "answer": "15 N",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1理科・力のはたらき（下書きNSU1）",
+        "sourceFile": "kiso_rika_chikara.json"
+      }
+    },
+    {
+      "id": "kiso_rika_chikara-135",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "摩擦力",
+      "prompt": "新しい靴底は古い靴底より摩擦は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "新しい靴底は溝が残って路面をとらえやすく、摩擦を保てます。",
+      "choices": [
+        {
+          "value": "小さい",
+          "display": "小さい"
+        },
+        {
+          "value": "ゼロ",
+          "display": "ゼロ"
+        },
+        {
+          "value": "大きい",
+          "display": "大きい"
+        }
+      ],
+      "answer": "大きい",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1理科・力のはたらき（下書きNSU1）",
+        "sourceFile": "kiso_rika_chikara.json"
+      }
+    },
+    {
+      "id": "kiso_rika_chikara-136",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "摩擦力",
+      "prompt": "落下中の物体に働く空気抵抗の向きは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "空気抵抗は落下する物体の運動を妨げるため、上向きにはたらきます。",
+      "choices": [
+        {
+          "value": "上向き",
+          "display": "上向き"
+        },
+        {
+          "value": "下向き",
+          "display": "下向き"
+        },
+        {
+          "value": "横向き",
+          "display": "横向き"
+        }
+      ],
+      "answer": "上向き",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1理科・力のはたらき（下書きNSU1）",
+        "sourceFile": "kiso_rika_chikara.json"
+      }
+    },
+    {
+      "id": "kiso_rika_chikara-137",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "電気の力",
+      "prompt": "落雷は雲と地面の間で起こる？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "雲と地面の間で電気が一気に移動する放電が落雷です。",
+      "choices": [
+        {
+          "value": "磁力の反発",
+          "display": "磁力の反発"
+        },
+        {
+          "value": "大規模な放電",
+          "display": "大規模な放電"
+        },
+        {
+          "value": "圧力の変化",
+          "display": "圧力の変化"
+        }
+      ],
+      "answer": "大規模な放電",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1理科・力のはたらき（下書きNSU1）",
+        "sourceFile": "kiso_rika_chikara.json"
+      }
+    },
+    {
+      "id": "kiso_rika_chikara-138",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "磁力",
+      "prompt": "磁石につけた軟鉄を磁石から離すと、磁性はどうなる？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "軟鉄は磁石を離すと磁化が消えやすいため、磁性をほとんど失います。",
+      "choices": [
+        {
+          "value": "電気を帯びる",
+          "display": "電気を帯びる"
+        },
+        {
+          "value": "必ず強くなる",
+          "display": "必ず強くなる"
+        },
+        {
+          "value": "ほとんど失う",
+          "display": "ほとんど失う"
+        }
+      ],
+      "answer": "ほとんど失う",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "学習用に作成した問題。",
+        "sourceFile": "kiso_rika_chikara.json"
+      }
+    },
+    {
+      "id": "kiso_rika_chikara-139",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "力のつり合い",
+      "prompt": "糸が切れない最大のひく力は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "糸が切れる直前の最大の張力を、その糸の限界張力といいます。",
+      "choices": [
+        {
+          "value": "限界張力",
+          "display": "限界張力"
+        },
+        {
+          "value": "重力",
+          "display": "重力"
+        },
+        {
+          "value": "浮力",
+          "display": "浮力"
+        }
+      ],
+      "answer": "限界張力",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1理科・力のはたらき（下書きNSU1）",
+        "sourceFile": "kiso_rika_chikara.json"
+      }
+    },
+    {
+      "id": "kiso_rika_chikara-140",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "重さと質量",
+      "prompt": "重さ12 Nの物体の質量は約？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "12 N÷約10 N/kg＝約1.2 kgです。",
+      "choices": [
+        {
+          "value": "12 kg",
+          "display": "12 kg"
+        },
+        {
+          "value": "1.2 kg",
+          "display": "1.2 kg"
+        },
+        {
+          "value": "120 g",
+          "display": "120 g"
+        }
+      ],
+      "answer": "1.2 kg",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1理科・力のはたらき（下書きNSU1）",
+        "sourceFile": "kiso_rika_chikara.json"
+      }
+    },
+    {
+      "id": "kiso_rika_chikara-141",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "フックの法則",
+      "prompt": "10 Nで30 cmのばねの1 Nあたりのびは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "1 Nあたりの伸びは30 cm÷10 N＝3 cmです。",
+      "choices": [
+        {
+          "value": "10 cm",
+          "display": "10 cm"
+        },
+        {
+          "value": "30 cm",
+          "display": "30 cm"
+        },
+        {
+          "value": "3 cm",
+          "display": "3 cm"
+        }
+      ],
+      "answer": "3 cm",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1理科・力のはたらき（下書きNSU1）",
+        "sourceFile": "kiso_rika_chikara.json"
+      }
+    },
+    {
+      "id": "kiso_rika_chikara-142",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "重力",
+      "prompt": "月面で重さは地球より？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "月面では重力が地球より弱いため、同じ物体の重さは小さくなります。",
+      "choices": [
+        {
+          "value": "小さい",
+          "display": "小さい"
+        },
+        {
+          "value": "大きい",
+          "display": "大きい"
+        },
+        {
+          "value": "同じ",
+          "display": "同じ"
+        }
+      ],
+      "answer": "小さい",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1理科・力のはたらき（下書きNSU1）",
+        "sourceFile": "kiso_rika_chikara.json"
+      }
+    },
+    {
+      "id": "kiso_rika_chikara-143",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "摩擦力",
+      "prompt": "車のブレーキが摩擦で？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "ブレーキの摩擦力が車輪の運動を妨げるため、車は止まります。",
+      "choices": [
+        {
+          "value": "加速する",
+          "display": "加速する"
+        },
+        {
+          "value": "止まる",
+          "display": "止まる"
+        },
+        {
+          "value": "浮く",
+          "display": "浮く"
+        }
+      ],
+      "answer": "止まる",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1理科・力のはたらき（下書きNSU1）",
+        "sourceFile": "kiso_rika_chikara.json"
+      }
+    },
+    {
+      "id": "kiso_rika_chikara-144",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "力の三つのはたらき",
+      "prompt": "野球のボールの進路が曲がるのは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "ボールに横向きの力がはたらくと、運動の向きが変わり進路が曲がります。",
+      "choices": [
+        {
+          "value": "形だけ変える",
+          "display": "形だけ変える"
+        },
+        {
+          "value": "圧力だけ",
+          "display": "圧力だけ"
+        },
+        {
+          "value": "方向を変える",
+          "display": "方向を変える"
+        }
+      ],
+      "answer": "方向を変える",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1理科・力のはたらき（下書きNSU1）",
+        "sourceFile": "kiso_rika_chikara.json"
+      }
+    },
+    {
+      "id": "kiso_rika_chikara-145",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "弾性力",
+      "prompt": "0.4 Nで2 cmのばねに10 Nでは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "1 Nあたりの伸びは2 cm÷0.4 N＝5 cmなので、10 Nでは5 cm×10＝50 cmです。",
+      "choices": [
+        {
+          "value": "50 cm",
+          "display": "50 cm"
+        },
+        {
+          "value": "20 cm",
+          "display": "20 cm"
+        },
+        {
+          "value": "5 cm",
+          "display": "5 cm"
+        }
+      ],
+      "answer": "50 cm",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1理科・力のはたらき（下書きNSU1）",
+        "sourceFile": "kiso_rika_chikara.json"
+      }
+    },
+    {
+      "id": "kiso_rika_chikara-146",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "電気の力",
+      "prompt": "避雷針は雷の電荷を？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "避雷針は雷の電気を地面へ導いて建物を守ります。",
+      "choices": [
+        {
+          "value": "空気にためる",
+          "display": "空気にためる"
+        },
+        {
+          "value": "地面へ逃がす",
+          "display": "地面へ逃がす"
+        },
+        {
+          "value": "加熱する",
+          "display": "加熱する"
+        }
+      ],
+      "answer": "地面へ逃がす",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1理科・力のはたらき（下書きNSU1）",
+        "sourceFile": "kiso_rika_chikara.json"
+      }
+    },
+    {
+      "id": "kiso_rika_chikara-147",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "磁力",
+      "prompt": "N極どうしの距離を縮めると、磁力はどうなる？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "同じ磁極を近づけると、距離が縮まり磁力が強くなります。",
+      "choices": [
+        {
+          "value": "弱くなる",
+          "display": "弱くなる"
+        },
+        {
+          "value": "変わらない",
+          "display": "変わらない"
+        },
+        {
+          "value": "強くなる",
+          "display": "強くなる"
+        }
+      ],
+      "answer": "強くなる",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1理科・力のはたらき（下書きNSU1）",
+        "sourceFile": "kiso_rika_chikara.json"
+      }
+    },
+    {
+      "id": "kiso_rika_chikara-148",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "力の表し方",
+      "prompt": "5 Nの矢印を描くとき注意するのは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "力の矢印では、向きと大きさに合う長さの両方を示します。",
+      "choices": [
+        {
+          "value": "向きと長さ",
+          "display": "向きと長さ"
+        },
+        {
+          "value": "色だけ",
+          "display": "色だけ"
+        },
+        {
+          "value": "点線",
+          "display": "点線"
+        }
+      ],
+      "answer": "向きと長さ",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1理科・力のはたらき（下書きNSU1）",
+        "sourceFile": "kiso_rika_chikara.json"
+      }
+    },
+    {
+      "id": "kiso_rika_chikara-149",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "重さと質量",
+      "prompt": "質量700 gの重さは約？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "0.7 kg×約10 N/kg＝約7 Nです。",
+      "choices": [
+        {
+          "value": "70 N",
+          "display": "70 N"
+        },
+        {
+          "value": "7 N",
+          "display": "7 N"
+        },
+        {
+          "value": "0.7 N",
+          "display": "0.7 N"
+        }
+      ],
+      "answer": "7 N",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1理科・力のはたらき（下書きNSU1）",
+        "sourceFile": "kiso_rika_chikara.json"
+      }
+    },
+    {
+      "id": "kiso_rika_chikara-150",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "摩擦力",
+      "prompt": "斜面を下る箱に働く摩擦の向きは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "斜面を下る物体を妨げる摩擦力は、斜面に沿って上向きにはたらきます。",
+      "choices": [
+        {
+          "value": "下向き",
+          "display": "下向き"
+        },
+        {
+          "value": "右向き固定",
+          "display": "右向き固定"
+        },
+        {
+          "value": "上向き",
+          "display": "上向き"
+        }
+      ],
+      "answer": "上向き",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1理科・力のはたらき（下書きNSU1）",
+        "sourceFile": "kiso_rika_chikara.json"
+      }
+    }
+  ]
+}

@@ -1,0 +1,3000 @@
+{
+  "schemaVersion": 1,
+  "pack": {
+    "id": "study.content.health_pe",
+    "version": 1,
+    "title": "保健体育",
+    "mode": "single",
+    "gradeBand": [
+      "中2",
+      "中3",
+      "高1"
+    ],
+    "settings": {
+      "choiceCount": 3,
+      "shuffleEachPresentation": true
+    },
+    "source": {
+      "path": "content/health_pe.json",
+      "adoptionStatus": "DONE"
+    }
+  },
+  "items": [
+    {
+      "id": "health_pe-001",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "体のしくみ",
+      "prompt": "体をつくるもとになる主な栄養素は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "たんぱく質は筋肉や血液など体をつくるもとになる主な栄養素です。炭水化物は主に活動のエネルギー源になり、ビタミンは体の調子を整える働きをします。",
+      "choices": [
+        {
+          "value": "たんぱく質",
+          "display": "たんぱく質"
+        },
+        {
+          "value": "炭水化物",
+          "display": "炭水化物"
+        },
+        {
+          "value": "ビタミン",
+          "display": "ビタミン"
+        }
+      ],
+      "answer": "たんぱく質",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校保健体育教科書・健康な生活と栄養",
+        "sourceFile": "health_pe.json"
+      }
+    },
+    {
+      "id": "health_pe-002",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "体のしくみ",
+      "prompt": "主に活動のエネルギー源になる、米やパンなどに多く含まれる栄養素は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "炭水化物は米やパン、めん類などに多く含まれ、体を動かす主なエネルギー源になります。無機質は骨や歯の構成や体の働きに関わり、ビタミンは体の調子を整えます。",
+      "choices": [
+        {
+          "value": "無機質",
+          "display": "無機質"
+        },
+        {
+          "value": "炭水化物",
+          "display": "炭水化物"
+        },
+        {
+          "value": "ビタミン",
+          "display": "ビタミン"
+        }
+      ],
+      "answer": "炭水化物",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校保健体育教科書・栄養と健康",
+        "sourceFile": "health_pe.json"
+      }
+    },
+    {
+      "id": "health_pe-003",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "体のしくみ",
+      "prompt": "骨や歯をつくるもとになり、体の調子を整える働きもある栄養素の総称は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "カルシウムや鉄などの無機質（ミネラル）は、骨や歯の構成や体の働きの調節に関わります。食物繊維は消化されずに腸の働きを助け、脂肪酸は脂質を構成する成分です。",
+      "choices": [
+        {
+          "value": "食物繊維",
+          "display": "食物繊維"
+        },
+        {
+          "value": "脂肪酸",
+          "display": "脂肪酸"
+        },
+        {
+          "value": "無機質",
+          "display": "無機質"
+        }
+      ],
+      "answer": "無機質",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校保健体育教科書・栄養素の働き",
+        "sourceFile": "health_pe.json"
+      }
+    },
+    {
+      "id": "health_pe-004",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "体のしくみ",
+      "prompt": "骨格筋と骨を結びつけている丈夫な組織を何という？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "腱（けん）は筋肉と骨を結びつけて力を伝える丈夫な組織です。靭帯（じんたい）は骨と骨をつなぎ、軟骨は関節で骨の先端をおおって衝撃を和らげます。",
+      "choices": [
+        {
+          "value": "腱",
+          "display": "腱"
+        },
+        {
+          "value": "軟骨",
+          "display": "軟骨"
+        },
+        {
+          "value": "靭帯",
+          "display": "靭帯"
+        }
+      ],
+      "answer": "腱",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校保健体育教科書・運動器のしくみ",
+        "sourceFile": "health_pe.json"
+      }
+    },
+    {
+      "id": "health_pe-005",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "体のしくみ",
+      "prompt": "関節で骨と骨とをつなぎ、関節がはずれるのを防ぐ丈夫な組織は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "靭帯（じんたい）は関節で骨と骨を結びつけて動きを支える組織です。横隔膜は呼吸に関わる筋肉、毛細血管は全身に血液を行き渡らせる細い血管です。",
+      "choices": [
+        {
+          "value": "毛細血管",
+          "display": "毛細血管"
+        },
+        {
+          "value": "靭帯",
+          "display": "靭帯"
+        },
+        {
+          "value": "横隔膜",
+          "display": "横隔膜"
+        }
+      ],
+      "answer": "靭帯",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校保健体育教科書・運動器のしくみ",
+        "sourceFile": "health_pe.json"
+      }
+    },
+    {
+      "id": "health_pe-006",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "体のしくみ",
+      "prompt": "運動中に呼吸が速くなるとき、肺で血液との間にガス交換を行う小さな袋は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "肺胞は肺の末端にある小さな袋で、まわりの毛細血管との間でガス交換を行います。気管は空気の通り道、心室は心臓から血液を送り出す部屋です。",
+      "choices": [
+        {
+          "value": "気管",
+          "display": "気管"
+        },
+        {
+          "value": "心室",
+          "display": "心室"
+        },
+        {
+          "value": "肺胞",
+          "display": "肺胞"
+        }
+      ],
+      "answer": "肺胞",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校保健体育教科書・呼吸器のしくみ",
+        "sourceFile": "health_pe.json"
+      }
+    },
+    {
+      "id": "health_pe-007",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "体のしくみ",
+      "prompt": "血液を全身へ送り出すポンプの働きをする臓器は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "心臓は筋肉の収縮と拡張によって血液を全身へ送り出す臓器です。肝臓は栄養分の貯蔵や有害物質の分解を担い、腎臓は血液から老廃物をろ過して尿をつくります。",
+      "choices": [
+        {
+          "value": "心臓",
+          "display": "心臓"
+        },
+        {
+          "value": "腎臓",
+          "display": "腎臓"
+        },
+        {
+          "value": "肝臓",
+          "display": "肝臓"
+        }
+      ],
+      "answer": "心臓",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校保健体育教科書・循環器のしくみ",
+        "sourceFile": "health_pe.json"
+      }
+    },
+    {
+      "id": "health_pe-008",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "体のしくみ",
+      "prompt": "1分間に心臓が拍動する回数を何という？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "心拍数は1分間に心臓が拍動する回数のことです。血圧は血液が血管の壁を押す力、肺活量は息を最大限に吸い込んでから吐き出せる空気の量を表します。",
+      "choices": [
+        {
+          "value": "血圧",
+          "display": "血圧"
+        },
+        {
+          "value": "心拍数",
+          "display": "心拍数"
+        },
+        {
+          "value": "肺活量",
+          "display": "肺活量"
+        }
+      ],
+      "answer": "心拍数",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校保健体育教科書・運動と循環機能",
+        "sourceFile": "health_pe.json"
+      }
+    },
+    {
+      "id": "health_pe-009",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "体のしくみ",
+      "prompt": "血液中で酸素を運ぶ働きをする血球は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "赤血球はヘモグロビンを含み、肺で取り入れた酸素を全身に運びます。白血球は体内に侵入した病原体と戦い、血小板は出血時に血液を固める働きをします。",
+      "choices": [
+        {
+          "value": "白血球",
+          "display": "白血球"
+        },
+        {
+          "value": "血小板",
+          "display": "血小板"
+        },
+        {
+          "value": "赤血球",
+          "display": "赤血球"
+        }
+      ],
+      "answer": "赤血球",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校保健体育教科書・血液の成分と働き",
+        "sourceFile": "health_pe.json"
+      }
+    },
+    {
+      "id": "health_pe-010",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "体のしくみ",
+      "prompt": "体内に侵入した細菌などの異物を攻撃し、体を守る働きをする血球は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "白血球は体に入ってきた細菌やウイルスなどの異物を排除する免疫の働きを担います。赤血球は酸素を運び、血しょうは血液の液体成分として栄養分などを運びます。",
+      "choices": [
+        {
+          "value": "白血球",
+          "display": "白血球"
+        },
+        {
+          "value": "血しょう",
+          "display": "血しょう"
+        },
+        {
+          "value": "赤血球",
+          "display": "赤血球"
+        }
+      ],
+      "answer": "白血球",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校保健体育教科書・血液と免疫",
+        "sourceFile": "health_pe.json"
+      }
+    },
+    {
+      "id": "health_pe-011",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "体のしくみ",
+      "prompt": "傷口で血液を固めるはたらきをする血液成分は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "血小板は傷口に集まり、血小板血栓をつくって止血に関わります。赤血球は酸素を運び、血しょうは栄養分などを運ぶ液体成分です。",
+      "choices": [
+        {
+          "value": "赤血球",
+          "display": "赤血球"
+        },
+        {
+          "value": "血小板",
+          "display": "血小板"
+        },
+        {
+          "value": "血しょう",
+          "display": "血しょう"
+        }
+      ],
+      "answer": "血小板",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校保健体育教科書・血液の成分と働き",
+        "sourceFile": "health_pe.json"
+      }
+    },
+    {
+      "id": "health_pe-012",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "体のしくみ",
+      "prompt": "心臓から送り出された血液が血管の壁を押す力を何という？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "血圧は心臓から出た血液が動脈の壁を押す圧力のことです。脈拍は心臓の拍動が手首などの動脈に伝わる回数、心拍出量は心臓が送り出す血液の量です。",
+      "choices": [
+        {
+          "value": "脈拍",
+          "display": "脈拍"
+        },
+        {
+          "value": "心拍出量",
+          "display": "心拍出量"
+        },
+        {
+          "value": "血圧",
+          "display": "血圧"
+        }
+      ],
+      "answer": "血圧",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校保健体育教科書・循環器の働き",
+        "sourceFile": "health_pe.json"
+      }
+    },
+    {
+      "id": "health_pe-013",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "体のしくみ",
+      "prompt": "心臓の働きや消化、体温調節など、自分の意思とは関係なく調整する神経は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "自律神経は交感神経と副交感神経からなり、内臓の働きや体温などを無意識のうちに調節します。感覚神経は刺激を脳に伝え、運動神経は脳の指令を筋肉に伝えます。",
+      "choices": [
+        {
+          "value": "自律神経",
+          "display": "自律神経"
+        },
+        {
+          "value": "運動神経",
+          "display": "運動神経"
+        },
+        {
+          "value": "感覚神経",
+          "display": "感覚神経"
+        }
+      ],
+      "answer": "自律神経",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校保健体育教科書・神経の働き",
+        "sourceFile": "health_pe.json"
+      }
+    },
+    {
+      "id": "health_pe-014",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "体のしくみ",
+      "prompt": "自律神経のうち、活動しているときや緊張しているときに優位に働くのは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "交感神経は日中や運動時、緊張時に優位となり、心拍数を上げるなど体を活動しやすい状態にします。副交感神経は休息や睡眠時に優位となり、体をリラックスさせます。",
+      "choices": [
+        {
+          "value": "視神経",
+          "display": "視神経"
+        },
+        {
+          "value": "交感神経",
+          "display": "交感神経"
+        },
+        {
+          "value": "副交感神経",
+          "display": "副交感神経"
+        }
+      ],
+      "answer": "交感神経",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校保健体育教科書・自律神経と休養",
+        "sourceFile": "health_pe.json"
+      }
+    },
+    {
+      "id": "health_pe-015",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "体のしくみ",
+      "prompt": "酸素を取り入れながら比較的長い時間続けられる全身運動を何という？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "ウォーキングやジョギングなどの有酸素運動は、体内に酸素を取り込みながらエネルギーを生み出す運動です。無酸素運動は短時間に大きな力を出す運動、静的ストレッチは筋肉をゆっくり伸ばす運動です。",
+      "choices": [
+        {
+          "value": "無酸素運動",
+          "display": "無酸素運動"
+        },
+        {
+          "value": "静的ストレッチ",
+          "display": "静的ストレッチ"
+        },
+        {
+          "value": "有酸素運動",
+          "display": "有酸素運動"
+        }
+      ],
+      "answer": "有酸素運動",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校保健体育教科書・運動と体の適応",
+        "sourceFile": "health_pe.json"
+      }
+    },
+    {
+      "id": "health_pe-016",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "体のしくみ",
+      "prompt": "全身の持久力に関わり、肺や心臓が酸素を取り込み運ぶ能力を何という？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "呼吸循環機能（心肺持久力）は、肺で酸素を取り入れ心臓と血管で全身へ運ぶ働きを指します。免疫機能は病原体から体を守る仕組み、反射機能は刺激に無意識で素早く反応する仕組みです。",
+      "choices": [
+        {
+          "value": "呼吸循環機能",
+          "display": "呼吸循環機能"
+        },
+        {
+          "value": "反射機能",
+          "display": "反射機能"
+        },
+        {
+          "value": "免疫機能",
+          "display": "免疫機能"
+        }
+      ],
+      "answer": "呼吸循環機能",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校保健体育教科書・運動による体の発達",
+        "sourceFile": "health_pe.json"
+      }
+    },
+    {
+      "id": "health_pe-017",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "体のしくみ",
+      "prompt": "暑いと汗をかき体温を下げるなど、体内環境を保つ働きは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "恒常性（ホメオスタシス）は、自律神経やホルモンなどの働きによって体内の状態を安定に保つ性質です。可塑性は経験や環境に応じて体の構造や働きなどが変化する性質、耐性は同じ薬や刺激に慣れて反応が弱くなることを指します。",
+      "choices": [
+        {
+          "value": "可塑性",
+          "display": "可塑性"
+        },
+        {
+          "value": "恒常性",
+          "display": "恒常性"
+        },
+        {
+          "value": "耐性",
+          "display": "耐性"
+        }
+      ],
+      "answer": "恒常性",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高等学校保健体育教科書・現代社会と健康",
+        "sourceFile": "health_pe.json"
+      }
+    },
+    {
+      "id": "health_pe-018",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "体のしくみ",
+      "prompt": "思春期の体の発達を促す働きがあるホルモンは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "成長ホルモンは下垂体から分泌され、骨や筋肉など体の成長を促します。インスリンは血糖値の調節、アドレナリンは緊張時の体の反応に関わります。",
+      "choices": [
+        {
+          "value": "成長ホルモン",
+          "display": "成長ホルモン"
+        },
+        {
+          "value": "インスリン",
+          "display": "インスリン"
+        },
+        {
+          "value": "アドレナリン",
+          "display": "アドレナリン"
+        }
+      ],
+      "answer": "成長ホルモン",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高等学校保健体育教科書・体の調整機能",
+        "sourceFile": "health_pe.json"
+      }
+    },
+    {
+      "id": "health_pe-019",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "体のしくみ",
+      "prompt": "糖尿病の治療で血糖値を下げるために補うホルモンは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "インスリンはすい臓から分泌され、血糖値を下げる働きをするホルモンです。アドレナリンは緊張時などに心拍数や血糖値を上げる方向に働き、メラトニンは睡眠のリズムに関わります。",
+      "choices": [
+        {
+          "value": "インスリン",
+          "display": "インスリン"
+        },
+        {
+          "value": "アドレナリン",
+          "display": "アドレナリン"
+        },
+        {
+          "value": "メラトニン",
+          "display": "メラトニン"
+        }
+      ],
+      "answer": "インスリン",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高等学校保健体育教科書・生活習慣とホルモン",
+        "sourceFile": "health_pe.json"
+      }
+    },
+    {
+      "id": "health_pe-020",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "体のしくみ",
+      "prompt": "覚醒・安静時に生命維持だけで消費される最小限のエネルギーは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "基礎代謝は体温を保ったり心臓を動かしたりするため、動かなくても消費されるエネルギーのことです。運動強度は運動のきつさの度合い、水分代謝は体内の水分の出入りを指します。",
+      "choices": [
+        {
+          "value": "新陳代謝",
+          "display": "新陳代謝"
+        },
+        {
+          "value": "基礎代謝",
+          "display": "基礎代謝"
+        },
+        {
+          "value": "活動代謝",
+          "display": "活動代謝"
+        }
+      ],
+      "answer": "基礎代謝",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高等学校保健体育教科書・栄養とエネルギー",
+        "sourceFile": "health_pe.json"
+      }
+    },
+    {
+      "id": "health_pe-021",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "体のしくみ",
+      "prompt": "持久的な運動で体内に酸素を取り込み利用できる最大量を示す指標を何という？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "最大酸素摂取量は1分間に体内に取り込める酸素の最大量で、全身持久力の指標になります。最大血圧は心臓が収縮したときの血圧、肺活量は息を大きく吸って吐き出せる空気の量です。",
+      "choices": [
+        {
+          "value": "最大血圧",
+          "display": "最大血圧"
+        },
+        {
+          "value": "肺活量",
+          "display": "肺活量"
+        },
+        {
+          "value": "最大酸素摂取量",
+          "display": "最大酸素摂取量"
+        }
+      ],
+      "answer": "最大酸素摂取量",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高等学校保健体育教科書・体力とトレーニング",
+        "sourceFile": "health_pe.json"
+      }
+    },
+    {
+      "id": "health_pe-022",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "体のしくみ",
+      "prompt": "脳の中で、睡眠リズムの調整やストレス反応など恒常性の維持に関わる中枢は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "視床下部は自律神経やホルモンの分泌を統合し、体温や食欲、睡眠などの調節に関わる中枢です。小脳は体のバランスや運動の調整を担い、延髄は呼吸や心拍などの生命維持の中枢として働きます。",
+      "choices": [
+        {
+          "value": "視床下部",
+          "display": "視床下部"
+        },
+        {
+          "value": "小脳",
+          "display": "小脳"
+        },
+        {
+          "value": "延髄",
+          "display": "延髄"
+        }
+      ],
+      "answer": "視床下部",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高等学校保健体育教科書・脳と自律機能",
+        "sourceFile": "health_pe.json"
+      }
+    },
+    {
+      "id": "health_pe-023",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "体のしくみ",
+      "prompt": "自律神経のうち、休息しているときや食後に優位になり、体を回復させる方向に働くのは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "副交感神経はリラックス時や睡眠中に優位となり、心拍数を落ち着かせ消化の働きを高めます。交感神経は活動・緊張時に優位に働き、体性神経は感覚や運動の指令を伝えます。",
+      "choices": [
+        {
+          "value": "交感神経",
+          "display": "交感神経"
+        },
+        {
+          "value": "副交感神経",
+          "display": "副交感神経"
+        },
+        {
+          "value": "体性神経",
+          "display": "体性神経"
+        }
+      ],
+      "answer": "副交感神経",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高等学校保健体育教科書・自律神経と休養",
+        "sourceFile": "health_pe.json"
+      }
+    },
+    {
+      "id": "health_pe-024",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "体のしくみ",
+      "prompt": "睡眠のうち、急速な眼球運動を伴い、体は休んでいるが脳は活発に動いて夢を見やすい眠りを何という？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "レム睡眠は急速眼球運動を伴い、夢を見やすいとされる眠りの状態です。ノンレム睡眠は脳の休息に関わる眠りの状態、概日リズムは約1日周期の生体リズムを指します。",
+      "choices": [
+        {
+          "value": "ノンレム睡眠",
+          "display": "ノンレム睡眠"
+        },
+        {
+          "value": "概日リズム",
+          "display": "概日リズム"
+        },
+        {
+          "value": "レム睡眠",
+          "display": "レム睡眠"
+        }
+      ],
+      "answer": "レム睡眠",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高等学校保健体育教科書・休養と睡眠",
+        "sourceFile": "health_pe.json"
+      }
+    },
+    {
+      "id": "health_pe-025",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "健康と生活",
+      "prompt": "健康を保つために大切な、運動・栄養と並ぶもう1つの生活の基本要素は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "健康づくりでは適切な運動、バランスのよい食事（栄養）、十分な休養・睡眠の3つが互いに支え合います。無理な長時間作業は疲労をためやすいため休息との切り替えが大切です。",
+      "choices": [
+        {
+          "value": "休養・睡眠",
+          "display": "休養・睡眠"
+        },
+        {
+          "value": "競争・勝負",
+          "display": "競争・勝負"
+        },
+        {
+          "value": "長時間作業",
+          "display": "長時間作業"
+        }
+      ],
+      "answer": "休養・睡眠",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校保健体育教科書・健康な生活の設計",
+        "sourceFile": "health_pe.json"
+      }
+    },
+    {
+      "id": "health_pe-026",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "健康と生活",
+      "prompt": "運動や作業を続けることで心や体の働きが一時的に低下する現象を何という？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "疲労は活動によって体や心に負担がかかり、休養が必要であることを知らせるサインです。感染は病原体が体内に入って増えること、アレルギーは特定の物質に免疫が過剰に反応することです。",
+      "choices": [
+        {
+          "value": "感染",
+          "display": "感染"
+        },
+        {
+          "value": "疲労",
+          "display": "疲労"
+        },
+        {
+          "value": "アレルギー",
+          "display": "アレルギー"
+        }
+      ],
+      "answer": "疲労",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校保健体育教科書・休養・睡眠と健康",
+        "sourceFile": "health_pe.json"
+      }
+    },
+    {
+      "id": "health_pe-027",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "健康と生活",
+      "prompt": "外からの刺激によって心や体に生じる緊張や負担の状態を何という？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "ストレスは環境の変化や人間関係などの刺激（ストレッサー）によって心や体に生じる反応や緊張状態です。リラックスは緊張がほぐれた状態、ホメオスタシスは体内環境を一定に保つ仕組みを指します。",
+      "choices": [
+        {
+          "value": "リラックス",
+          "display": "リラックス"
+        },
+        {
+          "value": "ホメオスタシス",
+          "display": "ホメオスタシス"
+        },
+        {
+          "value": "ストレス",
+          "display": "ストレス"
+        }
+      ],
+      "answer": "ストレス",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校保健体育教科書・ストレスへの対処",
+        "sourceFile": "health_pe.json"
+      }
+    },
+    {
+      "id": "health_pe-028",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "健康と生活",
+      "prompt": "規則正しい睡眠や食事のリズムをつくり出す、体に備わった約1日周期の仕組みは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "体内時計は睡眠や体温、ホルモンの分泌を約1日の周期で調整する仕組みで、朝の光を浴びることで整いやすくなります。反射神経は刺激への素早い反応、免疫記憶は病原体の情報を覚えておく働きです。",
+      "choices": [
+        {
+          "value": "体内時計",
+          "display": "体内時計"
+        },
+        {
+          "value": "反射神経",
+          "display": "反射神経"
+        },
+        {
+          "value": "免疫記憶",
+          "display": "免疫記憶"
+        }
+      ],
+      "answer": "体内時計",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校保健体育教科書・生活リズムと睡眠",
+        "sourceFile": "health_pe.json"
+      }
+    },
+    {
+      "id": "health_pe-029",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "健康と生活",
+      "prompt": "主食・主菜・副菜などを組み合わせ、必要な栄養素を偏りなくとる食事の考え方は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "主食・主菜・副菜などをそろえたバランスのよい食事は、発育や健康維持に必要な栄養素をとる基本です。欠食は食事を抜くこと、偏食は特定の食品に偏って食べることです。",
+      "choices": [
+        {
+          "value": "偏食",
+          "display": "偏食"
+        },
+        {
+          "value": "バランスのよい食事",
+          "display": "バランスのよい食事"
+        },
+        {
+          "value": "欠食",
+          "display": "欠食"
+        }
+      ],
+      "answer": "バランスのよい食事",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校保健体育教科書・食生活と健康",
+        "sourceFile": "health_pe.json"
+      }
+    },
+    {
+      "id": "health_pe-030",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "健康と生活",
+      "prompt": "深呼吸やストレッチなどで心や体の緊張をほぐし、落ち着かせる方法を何という？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "リラクセーションは腹式呼吸や軽いストレッチなどによって心身の緊張を和らげる方法です。オーバートレーニングは過度な運動で疲労が抜けない状態、フラッシュバックは過去の強い体験が突然よみがえる現象です。",
+      "choices": [
+        {
+          "value": "オーバートレーニング",
+          "display": "オーバートレーニング"
+        },
+        {
+          "value": "フラッシュバック",
+          "display": "フラッシュバック"
+        },
+        {
+          "value": "リラクセーション",
+          "display": "リラクセーション"
+        }
+      ],
+      "answer": "リラクセーション",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校保健体育教科書・ストレスへの対処",
+        "sourceFile": "health_pe.json"
+      }
+    },
+    {
+      "id": "health_pe-031",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "健康と生活",
+      "prompt": "屋外から取り入れる空気や室内の空気の入れ替えを行い、室内の空気を清潔に保つことを何という？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "換気は室内の汚れた空気を外に出し、新鮮な空気を取り入れて空気環境を整えることです。加湿は室内の湿度を上げること、遮光は光をさえぎることを指します。",
+      "choices": [
+        {
+          "value": "換気",
+          "display": "換気"
+        },
+        {
+          "value": "加湿",
+          "display": "加湿"
+        },
+        {
+          "value": "遮光",
+          "display": "遮光"
+        }
+      ],
+      "answer": "換気",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校保健体育教科書・空気環境と健康",
+        "sourceFile": "health_pe.json"
+      }
+    },
+    {
+      "id": "health_pe-032",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "健康と生活",
+      "prompt": "周囲の人がたばこの煙を吸い込むことは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "受動喫煙は喫煙者の周囲にいる人が意図せずたばこの煙を吸い込んでしまうことです。能動喫煙は喫煙者本人がたばこを吸うこと、空気感染は病原体の微粒子を吸い込むことを指します。",
+      "choices": [
+        {
+          "value": "能動喫煙",
+          "display": "能動喫煙"
+        },
+        {
+          "value": "受動喫煙",
+          "display": "受動喫煙"
+        },
+        {
+          "value": "分煙",
+          "display": "分煙"
+        }
+      ],
+      "answer": "受動喫煙",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校保健体育教科書・喫煙と健康",
+        "sourceFile": "health_pe.json"
+      }
+    },
+    {
+      "id": "health_pe-033",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "健康と生活",
+      "prompt": "たばこの煙に含まれ、強い依存性を引き起こす主な物質は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "ニコチンはたばこに含まれる有害物質で、血管を収縮させ、強い依存性ももたらします。グルコースはエネルギー源となるブドウ糖、カルシウムは骨や歯をつくる無機質です。",
+      "choices": [
+        {
+          "value": "グルコース",
+          "display": "グルコース"
+        },
+        {
+          "value": "カルシウム",
+          "display": "カルシウム"
+        },
+        {
+          "value": "ニコチン",
+          "display": "ニコチン"
+        }
+      ],
+      "answer": "ニコチン",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校保健体育教科書・喫煙の害",
+        "sourceFile": "health_pe.json"
+      }
+    },
+    {
+      "id": "health_pe-034",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "健康と生活",
+      "prompt": "たばこの煙に含まれ、発がん性物質を多く含む茶色のネバネバした物質は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "タールはたばこの煙の粒子成分で、発がん性物質を多く含みます。酸素は呼吸で取り込む気体、コラーゲンは皮膚や骨に含まれるたんぱく質です。",
+      "choices": [
+        {
+          "value": "タール",
+          "display": "タール"
+        },
+        {
+          "value": "酸素",
+          "display": "酸素"
+        },
+        {
+          "value": "コラーゲン",
+          "display": "コラーゲン"
+        }
+      ],
+      "answer": "タール",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校保健体育教科書・喫煙の害",
+        "sourceFile": "health_pe.json"
+      }
+    },
+    {
+      "id": "health_pe-035",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "健康と生活",
+      "prompt": "たばこの煙に含まれ、血液中のヘモグロビンと結びついて酸素の運搬を妨げる気体は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "一酸化炭素は酸素よりずっと強くヘモグロビンと結びつくため、体の酸素不足を招きます。窒素は空気の約8割を占める気体、水蒸気は気体になった水のことです。",
+      "choices": [
+        {
+          "value": "窒素",
+          "display": "窒素"
+        },
+        {
+          "value": "一酸化炭素",
+          "display": "一酸化炭素"
+        },
+        {
+          "value": "水蒸気",
+          "display": "水蒸気"
+        }
+      ],
+      "answer": "一酸化炭素",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校保健体育教科書・喫煙の害",
+        "sourceFile": "health_pe.json"
+      }
+    },
+    {
+      "id": "health_pe-036",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "健康と生活",
+      "prompt": "飲酒によって体内に入ったアルコールを主に分解する臓器は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "アルコールは主に肝臓で分解されます。その過程では有害な中間物質も生じ、さらに分解されて最終的に体外へ排出されます。胃は食べ物の消化やアルコールの一部の吸収に関わり、肺は呼吸によるガス交換を行います。",
+      "choices": [
+        {
+          "value": "胃",
+          "display": "胃"
+        },
+        {
+          "value": "肺",
+          "display": "肺"
+        },
+        {
+          "value": "肝臓",
+          "display": "肝臓"
+        }
+      ],
+      "answer": "肝臓",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校保健体育教科書・飲酒と健康",
+        "sourceFile": "health_pe.json"
+      }
+    },
+    {
+      "id": "health_pe-037",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "健康と生活",
+      "prompt": "短時間に多量のアルコールを摂取し、意識障害や呼吸困難などを起こす危険な状態は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "急性アルコール中毒は血中のアルコール濃度が急上昇して脳の働きが麻痺し、命に関わる危険がある状態です。二日酔いは飲酒翌日の不調、熱中症は高温環境での体温調節障害です。",
+      "choices": [
+        {
+          "value": "急性アルコール中毒",
+          "display": "急性アルコール中毒"
+        },
+        {
+          "value": "二日酔い",
+          "display": "二日酔い"
+        },
+        {
+          "value": "熱中症",
+          "display": "熱中症"
+        }
+      ],
+      "answer": "急性アルコール中毒",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校保健体育教科書・飲酒の害",
+        "sourceFile": "health_pe.json"
+      }
+    },
+    {
+      "id": "health_pe-038",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "健康と生活",
+      "prompt": "薬物を繰り返し使ううちに、同じ量では以前と同じ効果が得られなくなる現象を何という？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "薬物乱用を続けると体が薬物に慣れて効きにくくなる耐性が生じ、使用量が増える危険があります。免疫は病原体から体を守る仕組み、適応は環境に合わせて変化することです。",
+      "choices": [
+        {
+          "value": "免疫",
+          "display": "免疫"
+        },
+        {
+          "value": "耐性",
+          "display": "耐性"
+        },
+        {
+          "value": "適応",
+          "display": "適応"
+        }
+      ],
+      "answer": "耐性",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校保健体育教科書・薬物乱用の防止",
+        "sourceFile": "health_pe.json"
+      }
+    },
+    {
+      "id": "health_pe-039",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "健康と生活",
+      "prompt": "薬物などを使用し続けた結果、自分の意思でやめることが難しくなる状態を何という？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "依存症（薬物依存など）は精神的・身体的に薬物を求め続け、コントロールできなくなる状態です。拒絶反応は移植された臓器などを異物として排除する反応、貧血は酸素を運ぶ働きが落ちた状態です。",
+      "choices": [
+        {
+          "value": "拒絶反応",
+          "display": "拒絶反応"
+        },
+        {
+          "value": "貧血",
+          "display": "貧血"
+        },
+        {
+          "value": "依存症",
+          "display": "依存症"
+        }
+      ],
+      "answer": "依存症",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校保健体育教科書・薬物乱用の防止",
+        "sourceFile": "health_pe.json"
+      }
+    },
+    {
+      "id": "health_pe-040",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "健康と生活",
+      "prompt": "法律で禁止されている薬物を使用したり、医薬品を医療以外の目的で使用したりすることを何という？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "薬物乱用は違法薬物の使用だけでなく、本来の目的や用法から外れて医薬品を使うことも含みます。応急処置はけがや急病のときに行う手当、予防接種は感染症を防ぐための接種です。",
+      "choices": [
+        {
+          "value": "薬物乱用",
+          "display": "薬物乱用"
+        },
+        {
+          "value": "応急処置",
+          "display": "応急処置"
+        },
+        {
+          "value": "予防接種",
+          "display": "予防接種"
+        }
+      ],
+      "answer": "薬物乱用",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校保健体育教科書・薬物乱用の防止",
+        "sourceFile": "health_pe.json"
+      }
+    },
+    {
+      "id": "health_pe-041",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "健康と生活",
+      "prompt": "WHO憲章の健康の定義で、肉体的・精神的なものとともに挙げられているもう一つの側面は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "WHO（世界保健機関）の憲章では、健康とは単に病気でないだけでなく、肉体的・精神的・社会的に良好な状態（ウェルビーイング）とされています。",
+      "choices": [
+        {
+          "value": "経済的",
+          "display": "経済的"
+        },
+        {
+          "value": "社会的",
+          "display": "社会的"
+        },
+        {
+          "value": "遺伝的",
+          "display": "遺伝的"
+        }
+      ],
+      "answer": "社会的",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高等学校保健体育教科書・健康の成り立ち",
+        "sourceFile": "health_pe.json"
+      }
+    },
+    {
+      "id": "health_pe-042",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "健康と生活",
+      "prompt": "人々が自らの健康を管理し改善できるようにする取り組みは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "個人の行動と社会環境の両面から健康を高める取り組みです。",
+      "choices": [
+        {
+          "value": "ヘルスリテラシー",
+          "display": "ヘルスリテラシー"
+        },
+        {
+          "value": "セルフメディケーション",
+          "display": "セルフメディケーション"
+        },
+        {
+          "value": "ヘルスプロモーション",
+          "display": "ヘルスプロモーション"
+        }
+      ],
+      "answer": "ヘルスプロモーション",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高等学校保健体育教科書・ヘルスプロモーション",
+        "sourceFile": "health_pe.json"
+      }
+    },
+    {
+      "id": "health_pe-043",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "健康と生活",
+      "prompt": "健康に関する正しい情報を入手し、理解・評価して活用できる力を何という？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "ヘルスリテラシーは健康や医療に関する情報を見極め、自分の健康づくりに活かす力のことです。基礎体力は運動や日常生活を支える体の力、メディア規制は情報発信に対する制限を指します。",
+      "choices": [
+        {
+          "value": "ヘルスリテラシー",
+          "display": "ヘルスリテラシー"
+        },
+        {
+          "value": "メディア規制",
+          "display": "メディア規制"
+        },
+        {
+          "value": "基礎体力",
+          "display": "基礎体力"
+        }
+      ],
+      "answer": "ヘルスリテラシー",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高等学校保健体育教科書・保健医療制度と情報",
+        "sourceFile": "health_pe.json"
+      }
+    },
+    {
+      "id": "health_pe-044",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "健康と生活",
+      "prompt": "たばこの煙のうち、喫煙者本人が口から直接吸い込む煙を何という？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "主流煙は喫煙者が口から吸い込む煙です。副流煙はたばこの火のついた部分から出る煙で、含まれる物質の種類や濃度は主流煙と異なります。",
+      "choices": [
+        {
+          "value": "副流煙",
+          "display": "副流煙"
+        },
+        {
+          "value": "主流煙",
+          "display": "主流煙"
+        },
+        {
+          "value": "排気ガス",
+          "display": "排気ガス"
+        }
+      ],
+      "answer": "主流煙",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高等学校保健体育教科書・喫煙と健康",
+        "sourceFile": "health_pe.json"
+      }
+    },
+    {
+      "id": "health_pe-045",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "健康と生活",
+      "prompt": "生きがいや満足度も含めた「生活の質」を表す略語は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "QOL（Quality of Life）は生活の質を意味し、心身の健康や生きがいなど暮らしの満足度を含めて考える指標です。WHOは保健分野の国連専門機関、AEDは心臓のけいれんに電気ショックを与える機器です。",
+      "choices": [
+        {
+          "value": "QOL",
+          "display": "QOL"
+        },
+        {
+          "value": "WHO",
+          "display": "WHO"
+        },
+        {
+          "value": "AED",
+          "display": "AED"
+        }
+      ],
+      "answer": "QOL",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高等学校保健体育教科書・健康と意思決定",
+        "sourceFile": "health_pe.json"
+      }
+    },
+    {
+      "id": "health_pe-046",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "健康と生活",
+      "prompt": "自分の気持ちを言葉にして身近な人や専門窓口に相談するなど、ストレスへの対処行動を何という？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "ストレスコーピングはストレスにうまく対処するための工夫や行動のことです。ストレッサーはストレスの原因となる刺激、ストレス反応はそれによって心身に現れる変化を指します。",
+      "choices": [
+        {
+          "value": "ストレスコーピング",
+          "display": "ストレスコーピング"
+        },
+        {
+          "value": "ストレス反応",
+          "display": "ストレス反応"
+        },
+        {
+          "value": "ストレッサー",
+          "display": "ストレッサー"
+        }
+      ],
+      "answer": "ストレスコーピング",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高等学校保健体育教科書・精神の健康とストレス",
+        "sourceFile": "health_pe.json"
+      }
+    },
+    {
+      "id": "health_pe-047",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "健康と生活",
+      "prompt": "ストレスの原因となる環境の変化や人間関係、騒音などの刺激そのものを何という？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "ストレッサーは心身にストレス反応を引き起こす外部からの刺激や出来事のことです。コーピングはそのストレスへの対処行動、リラクセーションは緊張を和らげる方法を指します。",
+      "choices": [
+        {
+          "value": "リラクセーション",
+          "display": "リラクセーション"
+        },
+        {
+          "value": "ストレッサー",
+          "display": "ストレッサー"
+        },
+        {
+          "value": "コーピング",
+          "display": "コーピング"
+        }
+      ],
+      "answer": "ストレッサー",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高等学校保健体育教科書・ストレスの仕組み",
+        "sourceFile": "health_pe.json"
+      }
+    },
+    {
+      "id": "health_pe-048",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "健康と生活",
+      "prompt": "職業生活や家庭生活、地域活動などの時間の調和を図り、充実した生活を送る考え方を何という？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "ワーク・ライフ・バランスは仕事と私生活の調和を保ち、心身の健康や充実感を高める考え方です。インフォームド・コンセントは医療での説明と同意、ノーマライゼーションは障害の有無にかかわらず共生する社会を目指す理念です。",
+      "choices": [
+        {
+          "value": "インフォームド・コンセント",
+          "display": "インフォームド・コンセント"
+        },
+        {
+          "value": "ノーマライゼーション",
+          "display": "ノーマライゼーション"
+        },
+        {
+          "value": "ワーク・ライフ・バランス",
+          "display": "ワーク・ライフ・バランス"
+        }
+      ],
+      "answer": "ワーク・ライフ・バランス",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高等学校保健体育教科書・労働と健康",
+        "sourceFile": "health_pe.json"
+      }
+    },
+    {
+      "id": "health_pe-049",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "病気の予防",
+      "prompt": "ウイルスや細菌などの病原体がからだに入って増えることを何という？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "感染は病原体が体内に侵入して定着・増殖することです。発症は感染の結果として発熱などの症状が現れること、免疫は病原体から体を守る仕組みを指します。",
+      "choices": [
+        {
+          "value": "感染",
+          "display": "感染"
+        },
+        {
+          "value": "免疫",
+          "display": "免疫"
+        },
+        {
+          "value": "発症",
+          "display": "発症"
+        }
+      ],
+      "answer": "感染",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校保健体育教科書・感染症の成り立ち",
+        "sourceFile": "health_pe.json"
+      }
+    },
+    {
+      "id": "health_pe-050",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "病気の予防",
+      "prompt": "病原体が体に入って増えたあと、発熱やせきなどの症状が実際に現れることを何という？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "発症は体内で増えた病原体などの影響で、病気の症状が現れることです。予防は病気にかからないよう防ぐこと、治癒は病気が治ることを指します。",
+      "choices": [
+        {
+          "value": "予防",
+          "display": "予防"
+        },
+        {
+          "value": "発症",
+          "display": "発症"
+        },
+        {
+          "value": "治癒",
+          "display": "治癒"
+        }
+      ],
+      "answer": "発症",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校保健体育教科書・感染症の成り立ち",
+        "sourceFile": "health_pe.json"
+      }
+    },
+    {
+      "id": "health_pe-051",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "病気の予防",
+      "prompt": "病原体に感染してから症状が現れるまでの期間を何という？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "潜伏期間は病原体が体に入ってから症状が出るまでの期間で、その間にも他の人へうつる場合があります。回復期は症状が治まって体調が戻っていく時期を指します。",
+      "choices": [
+        {
+          "value": "回復期",
+          "display": "回復期"
+        },
+        {
+          "value": "検査期間",
+          "display": "検査期間"
+        },
+        {
+          "value": "潜伏期間",
+          "display": "潜伏期間"
+        }
+      ],
+      "answer": "潜伏期間",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校保健体育教科書・感染症の経過",
+        "sourceFile": "health_pe.json"
+      }
+    },
+    {
+      "id": "health_pe-052",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "病気の予防",
+      "prompt": "感染症の発生を防ぐ3つの柱は、「感染源をなくす」「感染経路を断つ」と、あと1つは何を高めること？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "感染症の予防には、感染源対策・感染経路の遮断に加え、栄養や休養、予防接種などで体の抵抗力（免疫力）を高めることが大切です。体温や食欲だけでは感染を直接防ぐ柱にはなりません。",
+      "choices": [
+        {
+          "value": "抵抗力",
+          "display": "抵抗力"
+        },
+        {
+          "value": "体温",
+          "display": "体温"
+        },
+        {
+          "value": "食欲",
+          "display": "食欲"
+        }
+      ],
+      "answer": "抵抗力",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校保健体育教科書・感染症の予防",
+        "sourceFile": "health_pe.json"
+      }
+    },
+    {
+      "id": "health_pe-053",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "病気の予防",
+      "prompt": "せきやくしゃみによって、病原体が鼻や口から入る感染経路は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "飛沫感染はせきやくしゃみで出る水分を含んだしぶき（飛沫）を通じて病原体がうつる経路です。接触感染は皮膚や物を介してうつる経路、経口感染は食べ物や水など口から入ってうつる経路です。",
+      "choices": [
+        {
+          "value": "接触感染",
+          "display": "接触感染"
+        },
+        {
+          "value": "飛沫感染",
+          "display": "飛沫感染"
+        },
+        {
+          "value": "経口感染",
+          "display": "経口感染"
+        }
+      ],
+      "answer": "飛沫感染",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校保健体育教科書・主な感染経路",
+        "sourceFile": "health_pe.json"
+      }
+    },
+    {
+      "id": "health_pe-054",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "病気の予防",
+      "prompt": "手すりやタオルなどを触った手で目や鼻、口に触れることで病原体がうつる感染経路は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "接触感染は病原体が付着した皮膚や物の表面に触れることで広がるため、手洗いが有効な予防になります。飛沫感染はせきなどのしぶきによる感染、空気感染は空気中を漂う微粒子を吸い込む感染です。",
+      "choices": [
+        {
+          "value": "飛沫感染",
+          "display": "飛沫感染"
+        },
+        {
+          "value": "空気感染",
+          "display": "空気感染"
+        },
+        {
+          "value": "接触感染",
+          "display": "接触感染"
+        }
+      ],
+      "answer": "接触感染",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校保健体育教科書・主な感染経路",
+        "sourceFile": "health_pe.json"
+      }
+    },
+    {
+      "id": "health_pe-055",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "病気の予防",
+      "prompt": "食中毒を防ぐ3原則は、菌を「つけない」「増やさない」と、あと1つは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "食中毒予防の3原則は「つけない（洗浄・手洗い）」「増やさない（低温保存など）」「やっつける（加熱・消毒）」です。見た目やにおいだけでは菌の有無を見分けられないため、この3原則が基本になります。",
+      "choices": [
+        {
+          "value": "やっつける",
+          "display": "やっつける"
+        },
+        {
+          "value": "見分ける",
+          "display": "見分ける"
+        },
+        {
+          "value": "持ち歩く",
+          "display": "持ち歩く"
+        }
+      ],
+      "answer": "やっつける",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校保健体育教科書・食中毒の予防",
+        "sourceFile": "health_pe.json"
+      }
+    },
+    {
+      "id": "health_pe-056",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "病気の予防",
+      "prompt": "ワクチンを接種して病原体に対する免疫をあらかじめつくり、発症や重症化を防ぐ方法を何という？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "予防接種はワクチンで免疫をつけ、感染症の発症や重症化を防ぐ方法です。応急手当・人工呼吸とは別です。",
+      "choices": [
+        {
+          "value": "応急手当",
+          "display": "応急手当"
+        },
+        {
+          "value": "予防接種",
+          "display": "予防接種"
+        },
+        {
+          "value": "人工呼吸",
+          "display": "人工呼吸"
+        }
+      ],
+      "answer": "予防接種",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校保健体育教科書・感染症と免疫",
+        "sourceFile": "health_pe.json"
+      }
+    },
+    {
+      "id": "health_pe-057",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "病気の予防",
+      "prompt": "食事・運動・休養・喫煙・飲酒などの生活習慣が発症や進行に関わる病気の総称は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "生活習慣病はがん、心臓病、脳卒中、糖尿病など、日々の生活習慣が深く関わって起きる病気の総称です。感染症は病原体による病気、アレルギー疾患は免疫の過剰反応による病気です。",
+      "choices": [
+        {
+          "value": "感染症",
+          "display": "感染症"
+        },
+        {
+          "value": "アレルギー疾患",
+          "display": "アレルギー疾患"
+        },
+        {
+          "value": "生活習慣病",
+          "display": "生活習慣病"
+        }
+      ],
+      "answer": "生活習慣病",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校保健体育教科書・生活習慣病の予防",
+        "sourceFile": "health_pe.json"
+      }
+    },
+    {
+      "id": "health_pe-058",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "病気の予防",
+      "prompt": "花粉や特定の食べ物などに免疫が過剰に反応し、くしゃみやじんましんなどが起きる状態は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "アレルギーは体を守るはずの免疫が、花粉や特定の食品などに過剰に反応して症状が出る状態です。脱水症状は体内の水分や塩分が不足した状態、骨折は骨が折れたりひびが入ったりした状態です。",
+      "choices": [
+        {
+          "value": "アレルギー",
+          "display": "アレルギー"
+        },
+        {
+          "value": "脱水症状",
+          "display": "脱水症状"
+        },
+        {
+          "value": "骨折",
+          "display": "骨折"
+        }
+      ],
+      "answer": "アレルギー",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校保健体育教科書・体の防御機能とアレルギー",
+        "sourceFile": "health_pe.json"
+      }
+    },
+    {
+      "id": "health_pe-059",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "病気の予防",
+      "prompt": "生活習慣病の1つで、血管の内側に脂肪などがたまり、血管が硬く狭くなる状態を何という？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "動脈硬化は血管の弾力が失われて血液の通り道が狭くなる状態で、心臓病や脳卒中の原因になります。貧血は血液が酸素を運ぶ力が低下した状態、低血圧は血圧が低い状態です。",
+      "choices": [
+        {
+          "value": "貧血",
+          "display": "貧血"
+        },
+        {
+          "value": "動脈硬化",
+          "display": "動脈硬化"
+        },
+        {
+          "value": "低血圧",
+          "display": "低血圧"
+        }
+      ],
+      "answer": "動脈硬化",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校保健体育教科書・生活習慣病と循環器",
+        "sourceFile": "health_pe.json"
+      }
+    },
+    {
+      "id": "health_pe-060",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "病気の予防",
+      "prompt": "動脈硬化などが原因で、脳の血管が詰まったり破れたりして起きる病気の総称は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "脳卒中（脳血管疾患）は脳梗塞や脳出血など、脳の血管の障害によって急に神経症状が現れる病気の総称です。喘息は気道の炎症による呼吸の病気、結核は結核菌による感染症です。",
+      "choices": [
+        {
+          "value": "喘息",
+          "display": "喘息"
+        },
+        {
+          "value": "結核",
+          "display": "結核"
+        },
+        {
+          "value": "脳卒中",
+          "display": "脳卒中"
+        }
+      ],
+      "answer": "脳卒中",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校保健体育教科書・主な生活習慣病",
+        "sourceFile": "health_pe.json"
+      }
+    },
+    {
+      "id": "health_pe-061",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "病気の予防",
+      "prompt": "病気や異常を早い段階で見つけ出し、適切な対応につなげるために行う検査や健康診断の役割を何という？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "定期的な健康診断や検診は、自覚症状がないうちに病気を見つける早期発見に役立ちます。自然治癒は自然に治ること、自己判断は専門家の確認を経ずに自分で決めることを指します。",
+      "choices": [
+        {
+          "value": "早期発見",
+          "display": "早期発見"
+        },
+        {
+          "value": "自然治癒",
+          "display": "自然治癒"
+        },
+        {
+          "value": "自己判断",
+          "display": "自己判断"
+        }
+      ],
+      "answer": "早期発見",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校保健体育教科書・健康診断と疾病予防",
+        "sourceFile": "health_pe.json"
+      }
+    },
+    {
+      "id": "health_pe-062",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "病気の予防",
+      "prompt": "せきやくしゃみをするとき、マスクやティッシュ、袖などで口と鼻をおおって飛沫を防ぐマナーを何という？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "咳エチケットは飛沫感染を広げないため、マスクの着用や袖で口鼻をおおう行動のことです。水分補給は体の水分を補うこと、整理運動は運動後に体を落ち着かせる運動を指します。",
+      "choices": [
+        {
+          "value": "水分補給",
+          "display": "水分補給"
+        },
+        {
+          "value": "咳エチケット",
+          "display": "咳エチケット"
+        },
+        {
+          "value": "整理運動",
+          "display": "整理運動"
+        }
+      ],
+      "answer": "咳エチケット",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校保健体育教科書・感染症の予防行動",
+        "sourceFile": "health_pe.json"
+      }
+    },
+    {
+      "id": "health_pe-063",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "病気の予防",
+      "prompt": "体内に侵入した特定の病原体や異物に反応し、それを攻撃するために体がつくるたんぱく質を何という？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "抗体は体内に入った病原体（抗原）に合わせて免疫の働きでつくられ、病原体の働きを抑えます。抗原は免疫反応を引き起こす異物そのもの、酵素は消化などの化学反応を助ける物質です。",
+      "choices": [
+        {
+          "value": "抗原",
+          "display": "抗原"
+        },
+        {
+          "value": "酵素",
+          "display": "酵素"
+        },
+        {
+          "value": "抗体",
+          "display": "抗体"
+        }
+      ],
+      "answer": "抗体",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校保健体育教科書・免疫の仕組み",
+        "sourceFile": "health_pe.json"
+      }
+    },
+    {
+      "id": "health_pe-064",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "病気の予防",
+      "prompt": "せきが続く、発熱があるなど体調が悪いときに、感染を広げないために大切な行動は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "発熱やせきなどの症状があるときは無理をせず休養することで、自分の回復を助け周囲への感染拡大も防げます。激しい運動や人混みへの外出は症状の悪化や感染の広がりにつながります。",
+      "choices": [
+        {
+          "value": "外出を控え休養する",
+          "display": "外出を控え休養する"
+        },
+        {
+          "value": "激しい運動をする",
+          "display": "激しい運動をする"
+        },
+        {
+          "value": "人混みに出かける",
+          "display": "人混みに出かける"
+        }
+      ],
+      "answer": "外出を控え休養する",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校保健体育教科書・感染症への対応",
+        "sourceFile": "health_pe.json"
+      }
+    },
+    {
+      "id": "health_pe-065",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "病気の予防",
+      "prompt": "健康な時期から生活習慣を整えたり予防接種を受けたりして、そもそも病気にかからないようにする段階を何という？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "一次予防は病気の発症そのものを防ぐ取り組みで、生活習慣の改善や予防接種が当たります。二次予防は検診などによる早期発見・早期治療、三次予防はリハビリテーションなどで再発や悪化を防ぐ段階です。",
+      "choices": [
+        {
+          "value": "二次予防",
+          "display": "二次予防"
+        },
+        {
+          "value": "一次予防",
+          "display": "一次予防"
+        },
+        {
+          "value": "三次予防",
+          "display": "三次予防"
+        }
+      ],
+      "answer": "一次予防",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高等学校保健体育教科書・疾病の予防と対策",
+        "sourceFile": "health_pe.json"
+      }
+    },
+    {
+      "id": "health_pe-066",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "病気の予防",
+      "prompt": "がん検診や定期健康診断などで病気を早く見つけ、重症化を防ぐ段階を何という？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "二次予防は自覚症状が乏しいうちに検査で異常を見つけ、早い対応で悪化を防ぐ段階です。一次予防は発症前の健康づくり、三次予防は発症後の社会復帰や機能回復の支援を指します。",
+      "choices": [
+        {
+          "value": "一次予防",
+          "display": "一次予防"
+        },
+        {
+          "value": "三次予防",
+          "display": "三次予防"
+        },
+        {
+          "value": "二次予防",
+          "display": "二次予防"
+        }
+      ],
+      "answer": "二次予防",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高等学校保健体育教科書・疾病の予防と対策",
+        "sourceFile": "health_pe.json"
+      }
+    },
+    {
+      "id": "health_pe-067",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "病気の予防",
+      "prompt": "社会全体で多くの人が免疫を持つことで、感染症が広がりにくくなる状態を何という？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "集団免疫は集団の多くの人が免疫を獲得することで感染の連鎖が断たれ、免疫を持たない人も守られやすくなる状態です。自然免疫は生まれつき備わる防御機構、アレルギー反応は免疫の過剰反応を指します。",
+      "choices": [
+        {
+          "value": "集団免疫",
+          "display": "集団免疫"
+        },
+        {
+          "value": "自然免疫",
+          "display": "自然免疫"
+        },
+        {
+          "value": "アレルギー反応",
+          "display": "アレルギー反応"
+        }
+      ],
+      "answer": "集団免疫",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高等学校保健体育教科書・感染症の予防",
+        "sourceFile": "health_pe.json"
+      }
+    },
+    {
+      "id": "health_pe-068",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "病気の予防",
+      "prompt": "近年になって新しく認識され、世界的に広がるおそれがある感染症を何という？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "新興感染症は近年になって新しく認識され、地域的あるいは世界的に公衆衛生上の問題となっている感染症です。再興感染症はかつて減少していた感染症が再び流行する状態、生活習慣病は生活習慣が関わる病気の総称です。",
+      "choices": [
+        {
+          "value": "再興感染症",
+          "display": "再興感染症"
+        },
+        {
+          "value": "新興感染症",
+          "display": "新興感染症"
+        },
+        {
+          "value": "生活習慣病",
+          "display": "生活習慣病"
+        }
+      ],
+      "answer": "新興感染症",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高等学校保健体育教科書・現代の感染症",
+        "sourceFile": "health_pe.json"
+      }
+    },
+    {
+      "id": "health_pe-069",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "病気の予防",
+      "prompt": "結核などのように、一度は患者数が減ったものの、再び流行するようになった感染症を何という？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "再興感染症は以前は抑えられていた感染症が、耐性菌の出現や国際交流の活発化などで再び増加しているものです。新興感染症は新しく現れた感染症、遺伝性疾患は遺伝子の変化に関わる病気です。",
+      "choices": [
+        {
+          "value": "新興感染症",
+          "display": "新興感染症"
+        },
+        {
+          "value": "遺伝性疾患",
+          "display": "遺伝性疾患"
+        },
+        {
+          "value": "再興感染症",
+          "display": "再興感染症"
+        }
+      ],
+      "answer": "再興感染症",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高等学校保健体育教科書・現代の感染症",
+        "sourceFile": "health_pe.json"
+      }
+    },
+    {
+      "id": "health_pe-070",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "病気の予防",
+      "prompt": "通常の抵抗力があれば発症しにくい弱い病原体が、抵抗力の落ちた人に感染して発症することを何という？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "日和見感染は疲労や病気などで免疫力が低下したときに、普段は害を起こしにくい微生物によって発症する感染症です。飛沫感染はしぶきによる感染経路、接触感染は皮膚や物を介した感染経路です。",
+      "choices": [
+        {
+          "value": "日和見感染",
+          "display": "日和見感染"
+        },
+        {
+          "value": "飛沫感染",
+          "display": "飛沫感染"
+        },
+        {
+          "value": "接触感染",
+          "display": "接触感染"
+        }
+      ],
+      "answer": "日和見感染",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高等学校保健体育教科書・感染症と免疫",
+        "sourceFile": "health_pe.json"
+      }
+    },
+    {
+      "id": "health_pe-071",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "病気の予防",
+      "prompt": "発病後に機能回復訓練や再発防止を行い、社会生活への復帰を支える予防の段階を何という？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "三次予防は病気や障害を負ったあとに機能回復（リハビリテーション）や再発予防を進め、社会生活に戻ることを支える段階です。一次予防は発症前の予防、二次予防は早期発見の段階を指します。",
+      "choices": [
+        {
+          "value": "一次予防",
+          "display": "一次予防"
+        },
+        {
+          "value": "三次予防",
+          "display": "三次予防"
+        },
+        {
+          "value": "二次予防",
+          "display": "二次予防"
+        }
+      ],
+      "answer": "三次予防",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高等学校保健体育教科書・疾病の予防と対策",
+        "sourceFile": "health_pe.json"
+      }
+    },
+    {
+      "id": "health_pe-072",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "病気の予防",
+      "prompt": "せきなどで出たしぶきの水分が蒸発して小さくなった粒子が空気中を漂い、それを吸い込んでうつる感染経路は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "空気感染（飛沫核感染）は、乾燥して軽くなった微粒子が空気中を長時間漂い、離れた人にもうつる感染経路です。接触感染は皮膚や物を介してうつる経路、経口感染は食べ物など口から入ってうつる経路です。",
+      "choices": [
+        {
+          "value": "接触感染",
+          "display": "接触感染"
+        },
+        {
+          "value": "経口感染",
+          "display": "経口感染"
+        },
+        {
+          "value": "空気感染",
+          "display": "空気感染"
+        }
+      ],
+      "answer": "空気感染",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高等学校保健体育教科書・感染症の予防",
+        "sourceFile": "health_pe.json"
+      }
+    },
+    {
+      "id": "health_pe-073",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "けがの手当て",
+      "prompt": "けがや急病が起きたとき、医師や救急隊に引き継ぐまでに行う一時的な手当てを何という？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "応急手当はけがや急病の悪化を防ぎ命を守るため、その場で行う一時的な手当てのことです。予防接種は感染症を防ぐ接種、健康診断は体の状態を定期的に調べる検査です。",
+      "choices": [
+        {
+          "value": "応急手当",
+          "display": "応急手当"
+        },
+        {
+          "value": "予防接種",
+          "display": "予防接種"
+        },
+        {
+          "value": "健康診断",
+          "display": "健康診断"
+        }
+      ],
+      "answer": "応急手当",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校保健体育教科書・応急手当の意義",
+        "sourceFile": "health_pe.json"
+      }
+    },
+    {
+      "id": "health_pe-074",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "けがの手当て",
+      "prompt": "転んだときなどに、皮膚の表面がこすれて傷ついた状態を何という？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "擦過傷（さっかしょう）は、皮膚がこすれて表面が傷ついた状態です。打撲は体に鈍い力が加わって起きるけが、捻挫は関節まわりの組織を傷めた状態を指します。",
+      "choices": [
+        {
+          "value": "打撲（だぼく）",
+          "display": "打撲（だぼく）"
+        },
+        {
+          "value": "擦過傷（さっかしょう）",
+          "display": "擦過傷（さっかしょう）"
+        },
+        {
+          "value": "捻挫（ねんざ）",
+          "display": "捻挫（ねんざ）"
+        }
+      ],
+      "answer": "擦過傷（さっかしょう）",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校保健体育教科書・けがの種類",
+        "sourceFile": "health_pe.json"
+      }
+    },
+    {
+      "id": "health_pe-075",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "けがの手当て",
+      "prompt": "出血を止めることを何という？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "止血は出血を止めることです。固定は体の一部が動かないようにすること、冷却は温度を下げることを指します。",
+      "choices": [
+        {
+          "value": "止血",
+          "display": "止血"
+        },
+        {
+          "value": "固定",
+          "display": "固定"
+        },
+        {
+          "value": "冷却",
+          "display": "冷却"
+        }
+      ],
+      "answer": "止血",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校保健体育教科書・止血の意味",
+        "sourceFile": "health_pe.json"
+      }
+    },
+    {
+      "id": "health_pe-076",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "けがの手当て",
+      "prompt": "事故や災害などによって、人がけがをしたり命を失ったりする健康被害を何という？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "傷害は事故などによって人の体や健康に生じる被害です。感染は病原体が体内に侵入して増えること、疲労は活動によって心身の働きが一時的に低下することを指します。",
+      "choices": [
+        {
+          "value": "傷害",
+          "display": "傷害"
+        },
+        {
+          "value": "感染",
+          "display": "感染"
+        },
+        {
+          "value": "疲労",
+          "display": "疲労"
+        }
+      ],
+      "answer": "傷害",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校保健体育教科書・傷害の防止",
+        "sourceFile": "health_pe.json"
+      }
+    },
+    {
+      "id": "health_pe-077",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "けがの手当て",
+      "prompt": "熱湯や火などによって皮膚や体の組織が損傷した状態を何という？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "熱傷（ねっしょう）は、熱によって皮膚や体の組織が損傷した状態です。捻挫は関節まわりの組織のけが、脱臼は関節をつくる骨が正常な位置から外れた状態を指します。",
+      "choices": [
+        {
+          "value": "熱傷",
+          "display": "熱傷"
+        },
+        {
+          "value": "捻挫",
+          "display": "捻挫"
+        },
+        {
+          "value": "脱臼",
+          "display": "脱臼"
+        }
+      ],
+      "answer": "熱傷",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校保健体育教科書・けがの種類",
+        "sourceFile": "health_pe.json"
+      }
+    },
+    {
+      "id": "health_pe-078",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "けがの手当て",
+      "prompt": "鼻の中の血管が傷ついて鼻から出血することを何という？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "鼻出血は鼻の中から血が出ることです。内出血は皮膚の外に出ず、体内の組織などに血液がたまることを指します。貧血は血液が酸素を運ぶ働きが低下した状態です。",
+      "choices": [
+        {
+          "value": "鼻出血",
+          "display": "鼻出血"
+        },
+        {
+          "value": "内出血",
+          "display": "内出血"
+        },
+        {
+          "value": "貧血",
+          "display": "貧血"
+        }
+      ],
+      "answer": "鼻出血",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校保健体育教科書・けがの種類",
+        "sourceFile": "health_pe.json"
+      }
+    },
+    {
+      "id": "health_pe-079",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "けがの手当て",
+      "prompt": "関節が正常な範囲を超えて曲がり、靭帯などを傷めた状態を何という？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "捻挫は関節に無理な力が加わって靭帯や関節包などが傷ついた状態です。熱傷はやけどのこと、貧血は酸素を運ぶ働きが落ちた状態を指します。",
+      "choices": [
+        {
+          "value": "捻挫",
+          "display": "捻挫"
+        },
+        {
+          "value": "熱傷",
+          "display": "熱傷"
+        },
+        {
+          "value": "貧血",
+          "display": "貧血"
+        }
+      ],
+      "answer": "捻挫",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校保健体育教科書・運動器のけが",
+        "sourceFile": "health_pe.json"
+      }
+    },
+    {
+      "id": "health_pe-080",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "けがの手当て",
+      "prompt": "骨にひびが入ったり、折れたりした状態を何という？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "骨折は骨にひびが入ったり、折れたりした状態です。脱臼は関節をつくる骨が正常な位置から外れた状態、捻挫は関節まわりの組織を傷めた状態を指します。",
+      "choices": [
+        {
+          "value": "脱臼",
+          "display": "脱臼"
+        },
+        {
+          "value": "骨折",
+          "display": "骨折"
+        },
+        {
+          "value": "捻挫",
+          "display": "捻挫"
+        }
+      ],
+      "answer": "骨折",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校保健体育教科書・けがの種類",
+        "sourceFile": "health_pe.json"
+      }
+    },
+    {
+      "id": "health_pe-081",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "けがの手当て",
+      "prompt": "心臓がけいれんして血液を送り出せない状態の人に電気ショックを与え、動きを戻す機器は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "AED（自動体外式除細動器）は心臓の状態を自動で解析し、必要な場合に電気ショックを与える救命機器です。MRIは磁気を使って体内を撮る検査装置、X線装置はエックス線で体を撮影する検査装置です。",
+      "choices": [
+        {
+          "value": "MRI",
+          "display": "MRI"
+        },
+        {
+          "value": "X線装置",
+          "display": "X線装置"
+        },
+        {
+          "value": "AED",
+          "display": "AED"
+        }
+      ],
+      "answer": "AED",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校保健体育教科書・心肺蘇生とAED",
+        "sourceFile": "health_pe.json"
+      }
+    },
+    {
+      "id": "health_pe-082",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "けがの手当て",
+      "prompt": "心臓の働きが急に止まり、全身に血液を送り出せなくなった状態を何という？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "心停止は、心臓の働きが止まり全身に血液を十分に送り出せなくなった状態です。脳卒中は脳の血管の障害、熱中症は暑さなどで体温調節に支障が生じる健康障害を指します。",
+      "choices": [
+        {
+          "value": "心停止",
+          "display": "心停止"
+        },
+        {
+          "value": "脳卒中",
+          "display": "脳卒中"
+        },
+        {
+          "value": "熱中症",
+          "display": "熱中症"
+        }
+      ],
+      "answer": "心停止",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校保健体育教科書・心停止と救命",
+        "sourceFile": "health_pe.json"
+      }
+    },
+    {
+      "id": "health_pe-083",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "けがの手当て",
+      "prompt": "胸骨圧迫やAEDなど、心停止が疑われる人に対して市民も行う救命のための初期対応を何という？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "一次救命処置は、心停止が疑われる人に対して胸骨圧迫やAEDなどを用いて行う初期の救命処置です。定期検診は病気の早期発見のための検査、外科手術は医療機関で行う治療です。",
+      "choices": [
+        {
+          "value": "定期検診",
+          "display": "定期検診"
+        },
+        {
+          "value": "一次救命処置",
+          "display": "一次救命処置"
+        },
+        {
+          "value": "外科手術",
+          "display": "外科手術"
+        }
+      ],
+      "answer": "一次救命処置",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校保健体育教科書・救命処置の用語",
+        "sourceFile": "health_pe.json"
+      }
+    },
+    {
+      "id": "health_pe-084",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "けがの手当て",
+      "prompt": "高温多湿の環境で体温調節がうまくいかなくなり、めまいや立ちくらみなどが起きる障害を何という？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "熱中症は暑い環境などで体内の水分や塩分のバランスが崩れたり、熱がこもったりして起きる障害です。低体温症は体温が下がりすぎる状態、凍傷は寒さで皮膚などの組織が傷つく障害です。",
+      "choices": [
+        {
+          "value": "低体温症",
+          "display": "低体温症"
+        },
+        {
+          "value": "凍傷",
+          "display": "凍傷"
+        },
+        {
+          "value": "熱中症",
+          "display": "熱中症"
+        }
+      ],
+      "answer": "熱中症",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校保健体育教科書・熱中症の予防と手当",
+        "sourceFile": "health_pe.json"
+      }
+    },
+    {
+      "id": "health_pe-085",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "けがの手当て",
+      "prompt": "体内の水分が不足した状態を何という？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "脱水症は、体内の水分が不足した状態です。熱中症は暑さなどで体温調節に支障が生じる健康障害、低体温症は体温が下がりすぎた状態を指します。",
+      "choices": [
+        {
+          "value": "脱水症",
+          "display": "脱水症"
+        },
+        {
+          "value": "熱中症",
+          "display": "熱中症"
+        },
+        {
+          "value": "低体温症",
+          "display": "低体温症"
+        }
+      ],
+      "answer": "脱水症",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校保健体育教科書・健康と水分",
+        "sourceFile": "health_pe.json"
+      }
+    },
+    {
+      "id": "health_pe-086",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "けがの手当て",
+      "prompt": "意識の状態が通常と異なり、呼びかけへの反応が弱くなったり、反応がなくなったりする状態を何という？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "意識障害は、呼びかけへの反応が弱い、または反応がないなど、意識の状態に異常があることです。筋肉痛は筋肉の痛み、視力低下は見え方が弱くなることを指します。",
+      "choices": [
+        {
+          "value": "意識障害",
+          "display": "意識障害"
+        },
+        {
+          "value": "筋肉痛",
+          "display": "筋肉痛"
+        },
+        {
+          "value": "視力低下",
+          "display": "視力低下"
+        }
+      ],
+      "answer": "意識障害",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校保健体育教科書・健康に関する用語",
+        "sourceFile": "health_pe.json"
+      }
+    },
+    {
+      "id": "health_pe-087",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "けがの手当て",
+      "prompt": "救急対応の前に周囲の危険を確かめ、救助者の安全を守る活動は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "危険予知活動は、作業や活動に潜む危険を前もって考え、事故を防ぐための対策を話し合う活動です。健康診断は健康状態を調べる検査、体力測定は運動能力などを測ることです。",
+      "choices": [
+        {
+          "value": "危険予知活動",
+          "display": "危険予知活動"
+        },
+        {
+          "value": "健康診断",
+          "display": "健康診断"
+        },
+        {
+          "value": "体力測定",
+          "display": "体力測定"
+        }
+      ],
+      "answer": "危険予知活動",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校保健体育教科書・傷害の防止",
+        "sourceFile": "health_pe.json"
+      }
+    },
+    {
+      "id": "health_pe-088",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "けがの手当て",
+      "prompt": "けがの防止では、事故の直接のきっかけになる行動を「人的要因」、施設や道具などの状態を何という？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "事故や傷害の発生には、焦りや不注意といった人的要因と、設備の不備や床の濡れなどの環境要因が関わります。遺伝要因は生まれつきの体質に関わる要因、気候要因は気温や天候に関わる要因です。",
+      "choices": [
+        {
+          "value": "環境要因",
+          "display": "環境要因"
+        },
+        {
+          "value": "遺伝要因",
+          "display": "遺伝要因"
+        },
+        {
+          "value": "気候要因",
+          "display": "気候要因"
+        }
+      ],
+      "answer": "環境要因",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校保健体育教科書・傷害の防止",
+        "sourceFile": "health_pe.json"
+      }
+    },
+    {
+      "id": "health_pe-089",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "けがの手当て",
+      "prompt": "救助時に救助者自身や周囲の安全をまず確保する原則は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "救護活動では救助者が巻き込まれて被害が拡大するのを防ぐため、安全確認による二次災害の防止が基本となります。危険な場所では無理に近づかず安全確保や通報を優先します。",
+      "choices": [
+        {
+          "value": "一次救命処置",
+          "display": "一次救命処置"
+        },
+        {
+          "value": "二次災害の防止",
+          "display": "二次災害の防止"
+        },
+        {
+          "value": "応急手当",
+          "display": "応急手当"
+        }
+      ],
+      "answer": "二次災害の防止",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高等学校保健体育教科書・応急手当と安全",
+        "sourceFile": "health_pe.json"
+      }
+    },
+    {
+      "id": "health_pe-090",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "けがの手当て",
+      "prompt": "心停止の予防・通報・応急処置・医療が途切れず続く流れを何という？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "予防・通報・一次救命・集中治療がつながり、救命率を高める考え方です。",
+      "choices": [
+        {
+          "value": "感染の連鎖",
+          "display": "感染の連鎖"
+        },
+        {
+          "value": "応急手当",
+          "display": "応急手当"
+        },
+        {
+          "value": "救命の連鎖",
+          "display": "救命の連鎖"
+        }
+      ],
+      "answer": "救命の連鎖",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高等学校保健体育教科書・救命処置の意義",
+        "sourceFile": "health_pe.json"
+      }
+    },
+    {
+      "id": "health_pe-091",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "けがの手当て",
+      "prompt": "スポーツ活動中に起きやすい、ぶつかるなどの1回の大きな外力で生じるけがを何という？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "スポーツ外傷は骨折や捻挫、打撲のように、1回の大きな衝撃によって突発的に起こるけがのことです。スポーツ障害は同じ動作の繰り返しによる疲労骨折などの慢性的なトラブル、生活習慣病は日々の生活習慣に関わる病気です。",
+      "choices": [
+        {
+          "value": "スポーツ外傷",
+          "display": "スポーツ外傷"
+        },
+        {
+          "value": "スポーツ障害",
+          "display": "スポーツ障害"
+        },
+        {
+          "value": "生活習慣病",
+          "display": "生活習慣病"
+        }
+      ],
+      "answer": "スポーツ外傷",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高等学校保健体育教科書・安全な運動とけがの予防",
+        "sourceFile": "health_pe.json"
+      }
+    },
+    {
+      "id": "health_pe-092",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "けがの手当て",
+      "prompt": "同じ動作を過度・反復して続けることで、骨や腱などに少しずつ負担が蓄積して起きるトラブルを何という？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "スポーツ障害は使いすぎ（オーバーユース）によって野球肘や疲労骨折などが徐々に起こる状態です。スポーツ外傷は1回の強い外力で起こる突発的なけが、熱傷はやけどのことです。",
+      "choices": [
+        {
+          "value": "スポーツ外傷",
+          "display": "スポーツ外傷"
+        },
+        {
+          "value": "スポーツ障害",
+          "display": "スポーツ障害"
+        },
+        {
+          "value": "熱傷",
+          "display": "熱傷"
+        }
+      ],
+      "answer": "スポーツ障害",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高等学校保健体育教科書・安全な運動とけがの予防",
+        "sourceFile": "health_pe.json"
+      }
+    },
+    {
+      "id": "health_pe-093",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "けがの手当て",
+      "prompt": "主運動の前に筋温や心拍数を上げ、体を動きやすくする運動は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "準備運動で筋温や心拍数を上げると、運動に取り組みやすくなります。",
+      "choices": [
+        {
+          "value": "ウォーミングアップ",
+          "display": "ウォーミングアップ"
+        },
+        {
+          "value": "クーリングダウン",
+          "display": "クーリングダウン"
+        },
+        {
+          "value": "アイシング",
+          "display": "アイシング"
+        }
+      ],
+      "answer": "ウォーミングアップ",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高等学校保健体育教科書・運動と健康",
+        "sourceFile": "health_pe.json"
+      }
+    },
+    {
+      "id": "health_pe-094",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "けがの手当て",
+      "prompt": "筋肉や関節をゆっくり伸ばす運動を何という？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "ストレッチングは筋肉や関節をゆっくり伸ばす運動です。ダッシュは短い距離を全力に近い速さで走ること、投てきは物を投げる運動を指します。",
+      "choices": [
+        {
+          "value": "ストレッチング",
+          "display": "ストレッチング"
+        },
+        {
+          "value": "ダッシュ",
+          "display": "ダッシュ"
+        },
+        {
+          "value": "投てき",
+          "display": "投てき"
+        }
+      ],
+      "answer": "ストレッチング",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高等学校保健体育教科書・運動と健康",
+        "sourceFile": "health_pe.json"
+      }
+    },
+    {
+      "id": "health_pe-095",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "けがの手当て",
+      "prompt": "頭部に強い衝撃を受けたあと、一時的な意識の混乱や記憶の抜けなどが起こる脳のけがを何という？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "脳しんとうは、頭部への衝撃で一時的に意識や記憶、認知などに変化が起こる脳のけがです。熱中症は暑さなどによる健康障害、捻挫は関節まわりの組織のけがを指します。",
+      "choices": [
+        {
+          "value": "脳しんとう",
+          "display": "脳しんとう"
+        },
+        {
+          "value": "熱中症",
+          "display": "熱中症"
+        },
+        {
+          "value": "捻挫",
+          "display": "捻挫"
+        }
+      ],
+      "answer": "脳しんとう",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高等学校保健体育教科書・脳しんとうの基礎知識",
+        "sourceFile": "health_pe.json"
+      }
+    },
+    {
+      "id": "health_pe-096",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "けがの手当て",
+      "prompt": "関節をつくる骨が正常な位置から外れた状態を何という？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "脱臼は、関節をつくる骨が正常な位置から外れた状態です。骨折は骨にひびが入ったり折れたりすること、打撲は体に鈍い力が加わって起きるけがを指します。",
+      "choices": [
+        {
+          "value": "骨折",
+          "display": "骨折"
+        },
+        {
+          "value": "脱臼",
+          "display": "脱臼"
+        },
+        {
+          "value": "打撲",
+          "display": "打撲"
+        }
+      ],
+      "answer": "脱臼",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高等学校保健体育教科書・けがの種類",
+        "sourceFile": "health_pe.json"
+      }
+    }
+  ]
+}

@@ -1,0 +1,3279 @@
+{
+  "schemaVersion": 1,
+  "pack": {
+    "id": "study.content.grammar_en",
+    "version": 1,
+    "title": "英文法",
+    "mode": "single",
+    "gradeBand": [
+      "中2",
+      "中3",
+      "高1"
+    ],
+    "settings": {
+      "choiceCount": 3,
+      "shuffleEachPresentation": true
+    },
+    "source": {
+      "path": "content/grammar_en.json",
+      "adoptionStatus": "DONE"
+    }
+  },
+  "items": [
+    {
+      "id": "grammar_en-001",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "時制",
+      "prompt": "Ken ___ his homework at eight last night.（ケンは昨夜8時に宿題をしていました。）",
+      "meaning": null,
+      "hint": null,
+      "explanation": "過去のある時点（昨夜8時）に行われていた動作には、過去進行形（was / were + 動詞のing形）を使います。",
+      "choices": [
+        {
+          "value": "was doing",
+          "display": "was doing"
+        },
+        {
+          "value": "does",
+          "display": "does"
+        },
+        {
+          "value": "will do",
+          "display": "will do"
+        }
+      ],
+      "answer": "was doing",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2英語教科書・過去進行形",
+        "sourceFile": "grammar_en.json"
+      }
+    },
+    {
+      "id": "grammar_en-002",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "時制",
+      "prompt": "The sun ___ in the east.（太陽は東から昇ります。）",
+      "meaning": null,
+      "hint": null,
+      "explanation": "太陽が東から昇るような変わらぬ事実や自然の法則は、現在形で表します。主語が3人称単数なので語尾に -s が付きます。",
+      "choices": [
+        {
+          "value": "rose",
+          "display": "rose"
+        },
+        {
+          "value": "rises",
+          "display": "rises"
+        },
+        {
+          "value": "rising",
+          "display": "rising"
+        }
+      ],
+      "answer": "rises",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2英語教科書・一般動詞の現在形",
+        "sourceFile": "grammar_en.json"
+      }
+    },
+    {
+      "id": "grammar_en-003",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "時制",
+      "prompt": "We ___ to Nara on a school trip last year.（私たちは昨年、修学旅行で奈良へ行きました。）",
+      "meaning": null,
+      "hint": null,
+      "explanation": "last year（昨年）のように過去を表す語句があるので、動詞は過去形の went にします。",
+      "choices": [
+        {
+          "value": "go",
+          "display": "go"
+        },
+        {
+          "value": "will go",
+          "display": "will go"
+        },
+        {
+          "value": "went",
+          "display": "went"
+        }
+      ],
+      "answer": "went",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2英語教科書・一般動詞の過去形",
+        "sourceFile": "grammar_en.json"
+      }
+    },
+    {
+      "id": "grammar_en-004",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "時制",
+      "prompt": "Listen! Someone ___ the piano in the music room.（聞いて！音楽室でだれかがピアノを弾いています。）",
+      "meaning": null,
+      "hint": null,
+      "explanation": "Listen! は今まさに起こっていることに注意を向ける呼びかけなので、現在進行形（is + 動詞のing形）を使います。",
+      "choices": [
+        {
+          "value": "is playing",
+          "display": "is playing"
+        },
+        {
+          "value": "played",
+          "display": "played"
+        },
+        {
+          "value": "plays",
+          "display": "plays"
+        }
+      ],
+      "answer": "is playing",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2英語教科書・現在進行形",
+        "sourceFile": "grammar_en.json"
+      }
+    },
+    {
+      "id": "grammar_en-005",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "時制",
+      "prompt": "If it ___ tomorrow, we will stay at home.（もし明日雨が降ったら、私たちは家にいます。）",
+      "meaning": null,
+      "hint": null,
+      "explanation": "明日の現実的な条件を表す if 節では未来のことでも現在形を使い、主語 it に合わせて rains。",
+      "choices": [
+        {
+          "value": "rains",
+          "display": "rains"
+        },
+        {
+          "value": "rain",
+          "display": "rain"
+        },
+        {
+          "value": "raining",
+          "display": "raining"
+        }
+      ],
+      "answer": "rains",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2英語教科書・条件を表す接続詞 if",
+        "sourceFile": "grammar_en.json"
+      }
+    },
+    {
+      "id": "grammar_en-006",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "時制",
+      "prompt": "I have ___ in Kyoto since 2020.（私は2020年からずっと京都に住んでいます。）",
+      "meaning": null,
+      "hint": null,
+      "explanation": "現在完了形は have / has + 過去分詞の形で表します。since 2020 とともに「ずっと〜している（継続）」を表します。",
+      "choices": [
+        {
+          "value": "live",
+          "display": "live"
+        },
+        {
+          "value": "living",
+          "display": "living"
+        },
+        {
+          "value": "lived",
+          "display": "lived"
+        }
+      ],
+      "answer": "lived",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3英語教科書・現在完了形（継続）",
+        "sourceFile": "grammar_en.json"
+      }
+    },
+    {
+      "id": "grammar_en-007",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "時制",
+      "prompt": "Have you ___ visited Okinawa?（あなたは今までに沖縄を訪れたことがありますか。）",
+      "meaning": null,
+      "hint": null,
+      "explanation": "現在完了形の疑問文で「今までに〜したことがありますか」と経験を尋ねるときは ever を使います。",
+      "choices": [
+        {
+          "value": "ever",
+          "display": "ever"
+        },
+        {
+          "value": "just",
+          "display": "just"
+        },
+        {
+          "value": "yet",
+          "display": "yet"
+        }
+      ],
+      "answer": "ever",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3英語教科書・現在完了形（経験）",
+        "sourceFile": "grammar_en.json"
+      }
+    },
+    {
+      "id": "grammar_en-008",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "時制",
+      "prompt": "Mika has already ___ reading that novel.（ミカはすでにその小説を読み終えました。）",
+      "meaning": null,
+      "hint": null,
+      "explanation": "has + already + 過去分詞で現在完了形の完了用法（すでに〜し終えた）を表します。",
+      "choices": [
+        {
+          "value": "finish",
+          "display": "finish"
+        },
+        {
+          "value": "finished",
+          "display": "finished"
+        },
+        {
+          "value": "finishing",
+          "display": "finishing"
+        }
+      ],
+      "answer": "finished",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3英語教科書・現在完了形（完了）",
+        "sourceFile": "grammar_en.json"
+      }
+    },
+    {
+      "id": "grammar_en-009",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "時制",
+      "prompt": "How long have you ___ this dog?（あなたはこの犬をどのくらいの間飼っていますか。）",
+      "meaning": null,
+      "hint": null,
+      "explanation": "継続を表す現在完了形の疑問文でも have + 主語 + 過去分詞の語順になるため、過去分詞 had が入ります。",
+      "choices": [
+        {
+          "value": "having",
+          "display": "having"
+        },
+        {
+          "value": "have",
+          "display": "have"
+        },
+        {
+          "value": "had",
+          "display": "had"
+        }
+      ],
+      "answer": "had",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3英語教科書・現在完了形（継続の疑問文）",
+        "sourceFile": "grammar_en.json"
+      }
+    },
+    {
+      "id": "grammar_en-010",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "時制",
+      "prompt": "It has been ___ for two hours.（2時間ずっと雨が降り続いています。）",
+      "meaning": null,
+      "hint": null,
+      "explanation": "現在完了進行形は have / has + been + 動詞のing形で「ずっと〜し続けている」を表します。",
+      "choices": [
+        {
+          "value": "raining",
+          "display": "raining"
+        },
+        {
+          "value": "rained",
+          "display": "rained"
+        },
+        {
+          "value": "rain",
+          "display": "rain"
+        }
+      ],
+      "answer": "raining",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3英語教科書・現在完了進行形",
+        "sourceFile": "grammar_en.json"
+      }
+    },
+    {
+      "id": "grammar_en-011",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "時制",
+      "prompt": "When I got there, the train had ___.",
+      "meaning": null,
+      "hint": null,
+      "explanation": "過去のある時点よりさらに前の出来事を表すときは、過去完了形（had + 過去分詞）を使います。",
+      "choices": [
+        {
+          "value": "leave",
+          "display": "leave"
+        },
+        {
+          "value": "left",
+          "display": "left"
+        },
+        {
+          "value": "leaving",
+          "display": "leaving"
+        }
+      ],
+      "answer": "left",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高1英語コミュニケーションI・過去完了形",
+        "sourceFile": "grammar_en.json"
+      }
+    },
+    {
+      "id": "grammar_en-012",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "時制",
+      "prompt": "I ___ my key yesterday, so I could not open the door.（昨日かぎをなくしてしまったので、ドアを開けられませんでした。）",
+      "meaning": null,
+      "hint": null,
+      "explanation": "yesterday のように過去のはっきりした時を表す語句とは、現在完了形ではなく過去形を一緒に使います。",
+      "choices": [
+        {
+          "value": "have lost",
+          "display": "have lost"
+        },
+        {
+          "value": "lose",
+          "display": "lose"
+        },
+        {
+          "value": "lost",
+          "display": "lost"
+        }
+      ],
+      "answer": "lost",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高1英語コミュニケーションI・過去形と現在完了形",
+        "sourceFile": "grammar_en.json"
+      }
+    },
+    {
+      "id": "grammar_en-013",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "時制",
+      "prompt": "I will call you as soon as I ___ at the airport.（空港に着いたらすぐあなたに電話します。）",
+      "meaning": null,
+      "hint": null,
+      "explanation": "as soon as（〜するとすぐ）も時を表す接続詞なので、未来の内容であっても節の中では現在形を使います。",
+      "choices": [
+        {
+          "value": "arrive",
+          "display": "arrive"
+        },
+        {
+          "value": "will arrive",
+          "display": "will arrive"
+        },
+        {
+          "value": "arrived",
+          "display": "arrived"
+        }
+      ],
+      "answer": "arrive",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高1英語コミュニケーションI・時を表す副詞節",
+        "sourceFile": "grammar_en.json"
+      }
+    },
+    {
+      "id": "grammar_en-014",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "時制",
+      "prompt": "By next month, she will have ___ here for five years.（来月で、彼女はここに5年間住んだことになります。）",
+      "meaning": null,
+      "hint": null,
+      "explanation": "未来完了形は will have + 過去分詞の形で、未来のある時点までの継続や完了を表します。",
+      "choices": [
+        {
+          "value": "live",
+          "display": "live"
+        },
+        {
+          "value": "lived",
+          "display": "lived"
+        },
+        {
+          "value": "living",
+          "display": "living"
+        }
+      ],
+      "answer": "lived",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高1英語コミュニケーションI・未来完了形",
+        "sourceFile": "grammar_en.json"
+      }
+    },
+    {
+      "id": "grammar_en-015",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "時制",
+      "prompt": "She ___ a brother who lives in Sapporo.（彼女には札幌に住んでいる兄がいます。）",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「持っている・（家族が）いる」という意味の動詞 have は状態を表すため、ふつう進行形にせず現在形にします。",
+      "choices": [
+        {
+          "value": "is having",
+          "display": "is having"
+        },
+        {
+          "value": "having",
+          "display": "having"
+        },
+        {
+          "value": "has",
+          "display": "has"
+        }
+      ],
+      "answer": "has",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高1英語コミュニケーションI・状態動詞",
+        "sourceFile": "grammar_en.json"
+      }
+    },
+    {
+      "id": "grammar_en-016",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "助動詞",
+      "prompt": "You ___ study hard for tomorrow's test.（あなたは明日のテストに向けて一生懸命勉強しなければなりません。）",
+      "meaning": null,
+      "hint": null,
+      "explanation": "助動詞 must の後ろには to を付けず、そのまま動詞の原形を続けます。",
+      "choices": [
+        {
+          "value": "must",
+          "display": "must"
+        },
+        {
+          "value": "must to",
+          "display": "must to"
+        },
+        {
+          "value": "are must",
+          "display": "are must"
+        }
+      ],
+      "answer": "must",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2英語教科書・助動詞 must",
+        "sourceFile": "grammar_en.json"
+      }
+    },
+    {
+      "id": "grammar_en-017",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "助動詞",
+      "prompt": "She ___ to get up early every morning.（彼女は毎朝早く起きなければなりません。）",
+      "meaning": null,
+      "hint": null,
+      "explanation": "have to は主語が3人称単数現在のとき has to になります。must や should の直後には to を置けません。",
+      "choices": [
+        {
+          "value": "must",
+          "display": "must"
+        },
+        {
+          "value": "has",
+          "display": "has"
+        },
+        {
+          "value": "should",
+          "display": "should"
+        }
+      ],
+      "answer": "has",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2英語教科書・have to",
+        "sourceFile": "grammar_en.json"
+      }
+    },
+    {
+      "id": "grammar_en-018",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "助動詞",
+      "prompt": "You ___ not run in the hallway.（廊下を走ってはいけません。）",
+      "meaning": null,
+      "hint": null,
+      "explanation": "must not + 動詞の原形で「〜してはいけない（禁止）」を表します。need not は「〜する必要はない」という意味です。",
+      "choices": [
+        {
+          "value": "need",
+          "display": "need"
+        },
+        {
+          "value": "have",
+          "display": "have"
+        },
+        {
+          "value": "must",
+          "display": "must"
+        }
+      ],
+      "answer": "must",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2英語教科書・must not",
+        "sourceFile": "grammar_en.json"
+      }
+    },
+    {
+      "id": "grammar_en-019",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "助動詞",
+      "prompt": "We don't ___ to bring lunch tomorrow.（私たちは明日お弁当を持ってくる必要はありません。）",
+      "meaning": null,
+      "hint": null,
+      "explanation": "don't have to + 動詞の原形で「〜する必要はない（不要）」という意味になります。",
+      "choices": [
+        {
+          "value": "have",
+          "display": "have"
+        },
+        {
+          "value": "must",
+          "display": "must"
+        },
+        {
+          "value": "should",
+          "display": "should"
+        }
+      ],
+      "answer": "have",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2英語教科書・don't have to",
+        "sourceFile": "grammar_en.json"
+      }
+    },
+    {
+      "id": "grammar_en-020",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "助動詞",
+      "prompt": "She ___ swim very fast when she was six.（彼女は6歳のとき、とても速く泳ぐことができました。）",
+      "meaning": null,
+      "hint": null,
+      "explanation": "過去の時点（when she was six）における能力「〜できた」を表すときは、can の過去形 could を使います。",
+      "choices": [
+        {
+          "value": "can",
+          "display": "can"
+        },
+        {
+          "value": "could",
+          "display": "could"
+        },
+        {
+          "value": "will",
+          "display": "will"
+        }
+      ],
+      "answer": "could",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2英語教科書・助動詞 could",
+        "sourceFile": "grammar_en.json"
+      }
+    },
+    {
+      "id": "grammar_en-021",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "助動詞",
+      "prompt": "You had better ___ outside in this storm.",
+      "meaning": null,
+      "hint": null,
+      "explanation": "had better not + 動詞の原形で「〜しないほうがよい」と忠告します。",
+      "choices": [
+        {
+          "value": "not go",
+          "display": "not go"
+        },
+        {
+          "value": "not going",
+          "display": "not going"
+        },
+        {
+          "value": "not to go",
+          "display": "not to go"
+        }
+      ],
+      "answer": "not go",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3英語教科書・had better",
+        "sourceFile": "grammar_en.json"
+      }
+    },
+    {
+      "id": "grammar_en-022",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "助動詞",
+      "prompt": "You had better ___ stay up too late tonight.（今夜はあまり遅くまで起きていないほうがよいです。）",
+      "meaning": null,
+      "hint": null,
+      "explanation": "had better の否定形は had better not + 動詞の原形の語順になり、not を better の後ろに置きます。",
+      "choices": [
+        {
+          "value": "not",
+          "display": "not"
+        },
+        {
+          "value": "don't",
+          "display": "don't"
+        },
+        {
+          "value": "no",
+          "display": "no"
+        }
+      ],
+      "answer": "not",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3英語教科書・had better not",
+        "sourceFile": "grammar_en.json"
+      }
+    },
+    {
+      "id": "grammar_en-023",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "助動詞",
+      "prompt": "He ___ to walk here, but doesn’t now.",
+      "meaning": null,
+      "hint": null,
+      "explanation": "used to + 動詞の原形で「以前は（よく）〜したものだ」という過去の習慣や状態を表します。",
+      "choices": [
+        {
+          "value": "use",
+          "display": "use"
+        },
+        {
+          "value": "used",
+          "display": "used"
+        },
+        {
+          "value": "using",
+          "display": "using"
+        }
+      ],
+      "answer": "used",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3〜高1英語・used to",
+        "sourceFile": "grammar_en.json"
+      }
+    },
+    {
+      "id": "grammar_en-024",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "助動詞",
+      "prompt": "He must ___ tired after the long trip.（彼は長い旅行のあとで疲れているに違いありません。）",
+      "meaning": null,
+      "hint": null,
+      "explanation": "助動詞 must の「〜に違いない」という推量の意味でも、後ろには動詞の原形 be を続けます。",
+      "choices": [
+        {
+          "value": "is",
+          "display": "is"
+        },
+        {
+          "value": "to be",
+          "display": "to be"
+        },
+        {
+          "value": "be",
+          "display": "be"
+        }
+      ],
+      "answer": "be",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3英語教科書・推量の must",
+        "sourceFile": "grammar_en.json"
+      }
+    },
+    {
+      "id": "grammar_en-025",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "助動詞",
+      "prompt": "There ___ be a bookstore on this corner ten years ago.（10年前、この角には本屋がありました。）",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「以前はそこに〜があった」と過去の状態を表すときは There used to be ... の形を使います。",
+      "choices": [
+        {
+          "value": "used to",
+          "display": "used to"
+        },
+        {
+          "value": "uses to",
+          "display": "uses to"
+        },
+        {
+          "value": "is used to",
+          "display": "is used to"
+        }
+      ],
+      "answer": "used to",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3〜高1英語・There used to be",
+        "sourceFile": "grammar_en.json"
+      }
+    },
+    {
+      "id": "grammar_en-026",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "助動詞",
+      "prompt": "She is here for our meeting. She ___ have forgotten.",
+      "meaning": null,
+      "hint": null,
+      "explanation": "cannot have + 過去分詞で「（過去に）〜したはずがない」という強い否定の推量を表します。",
+      "choices": [
+        {
+          "value": "must",
+          "display": "must"
+        },
+        {
+          "value": "cannot",
+          "display": "cannot"
+        },
+        {
+          "value": "should",
+          "display": "should"
+        }
+      ],
+      "answer": "cannot",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高1英語コミュニケーションI・助動詞 + have p.p.",
+        "sourceFile": "grammar_en.json"
+      }
+    },
+    {
+      "id": "grammar_en-027",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "助動詞",
+      "prompt": "The road is wet. It ___ have rained.",
+      "meaning": null,
+      "hint": null,
+      "explanation": "must have + 過去分詞で「（過去に）〜したに違いない」という根拠のある確信を表します。",
+      "choices": [
+        {
+          "value": "cannot",
+          "display": "cannot"
+        },
+        {
+          "value": "need not",
+          "display": "need not"
+        },
+        {
+          "value": "must",
+          "display": "must"
+        }
+      ],
+      "answer": "must",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高1英語コミュニケーションI・助動詞 + have p.p.",
+        "sourceFile": "grammar_en.json"
+      }
+    },
+    {
+      "id": "grammar_en-028",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "助動詞",
+      "prompt": "I ___ have studied harder before the exam.（試験の前にもっと一生懸命勉強しておくべきでした。）",
+      "meaning": null,
+      "hint": null,
+      "explanation": "should have + 過去分詞で「（実際にはしなかったが）〜すべきだったのに」という後悔や非難を表します。",
+      "choices": [
+        {
+          "value": "should",
+          "display": "should"
+        },
+        {
+          "value": "may",
+          "display": "may"
+        },
+        {
+          "value": "cannot",
+          "display": "cannot"
+        }
+      ],
+      "answer": "should",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高1英語コミュニケーションI・助動詞 + have p.p.",
+        "sourceFile": "grammar_en.json"
+      }
+    },
+    {
+      "id": "grammar_en-029",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "助動詞",
+      "prompt": "He didn't answer the phone. He ___ have been sleeping.（彼は電話に出ませんでした。寝ていたのかもしれません。）",
+      "meaning": null,
+      "hint": null,
+      "explanation": "may have + 過去分詞で「（過去に）〜したかもしれない」という推量を表します。",
+      "choices": [
+        {
+          "value": "must",
+          "display": "must"
+        },
+        {
+          "value": "may",
+          "display": "may"
+        },
+        {
+          "value": "would",
+          "display": "would"
+        }
+      ],
+      "answer": "may",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高1英語コミュニケーションI・助動詞 + have p.p.",
+        "sourceFile": "grammar_en.json"
+      }
+    },
+    {
+      "id": "grammar_en-030",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "助動詞",
+      "prompt": "You ___ not worry about the result.（あなたは結果について心配する必要はありません。）",
+      "meaning": null,
+      "hint": null,
+      "explanation": "need は否定文で助動詞として働き、need not + 動詞の原形で「〜する必要はない」という意味になります。",
+      "choices": [
+        {
+          "value": "have",
+          "display": "have"
+        },
+        {
+          "value": "ought",
+          "display": "ought"
+        },
+        {
+          "value": "need",
+          "display": "need"
+        }
+      ],
+      "answer": "need",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高1英語コミュニケーションI・助動詞 need",
+        "sourceFile": "grammar_en.json"
+      }
+    },
+    {
+      "id": "grammar_en-031",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "不定詞と動名詞",
+      "prompt": "I enjoy ___ pictures of animals.（私は動物の写真を撮るのを楽しみます。）",
+      "meaning": null,
+      "hint": null,
+      "explanation": "この文では「enjoy」のあとに別の動作を続けるため、動名詞（-ing形）を使い、to 不定詞は使いません。「enjoy」は名詞を目的語にすることもあります。",
+      "choices": [
+        {
+          "value": "taking",
+          "display": "taking"
+        },
+        {
+          "value": "to take",
+          "display": "to take"
+        },
+        {
+          "value": "take",
+          "display": "take"
+        }
+      ],
+      "answer": "taking",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2英語教科書・動名詞",
+        "sourceFile": "grammar_en.json"
+      }
+    },
+    {
+      "id": "grammar_en-032",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "不定詞と動名詞",
+      "prompt": "She wants ___ a doctor in the future.（彼女は将来医者になりたいと思っています。）",
+      "meaning": null,
+      "hint": null,
+      "explanation": "動詞 want の後ろに「〜すること」を続けるときは、to + 動詞の原形（不定詞）を使います。",
+      "choices": [
+        {
+          "value": "becoming",
+          "display": "becoming"
+        },
+        {
+          "value": "to become",
+          "display": "to become"
+        },
+        {
+          "value": "become",
+          "display": "become"
+        }
+      ],
+      "answer": "to become",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2英語教科書・不定詞の名詞的用法",
+        "sourceFile": "grammar_en.json"
+      }
+    },
+    {
+      "id": "grammar_en-033",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "不定詞と動名詞",
+      "prompt": "Please finish ___ your lunch before noon.（正午までに昼食を食べ終えてください。）",
+      "meaning": null,
+      "hint": null,
+      "explanation": "この文では「finish」のあとに食べる動作を続けるため、動名詞（-ing形）を使い、to 不定詞は使いません。「finish」は名詞を目的語にすることもあります。",
+      "choices": [
+        {
+          "value": "to eat",
+          "display": "to eat"
+        },
+        {
+          "value": "eat",
+          "display": "eat"
+        },
+        {
+          "value": "eating",
+          "display": "eating"
+        }
+      ],
+      "answer": "eating",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2英語教科書・動名詞",
+        "sourceFile": "grammar_en.json"
+      }
+    },
+    {
+      "id": "grammar_en-034",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "不定詞と動名詞",
+      "prompt": "He went to the library ___ some books.（彼は本を何冊か借りるために図書館へ行きました。）",
+      "meaning": null,
+      "hint": null,
+      "explanation": "動作の目的「〜するために」を表すときは、不定詞の副詞的用法（to + 動詞の原形）を使います。",
+      "choices": [
+        {
+          "value": "to borrow",
+          "display": "to borrow"
+        },
+        {
+          "value": "borrowing",
+          "display": "borrowing"
+        },
+        {
+          "value": "borrowed",
+          "display": "borrowed"
+        }
+      ],
+      "answer": "to borrow",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2英語教科書・不定詞の副詞的用法",
+        "sourceFile": "grammar_en.json"
+      }
+    },
+    {
+      "id": "grammar_en-035",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "不定詞と動名詞",
+      "prompt": "I have a lot of homework ___ tonight.（私には今夜やるべき宿題がたくさんあります。）",
+      "meaning": null,
+      "hint": null,
+      "explanation": "名詞 homework の後ろに to do を置いて「やるべき宿題」と修飾します（不定詞の形容詞的用法）。",
+      "choices": [
+        {
+          "value": "doing",
+          "display": "doing"
+        },
+        {
+          "value": "to do",
+          "display": "to do"
+        },
+        {
+          "value": "did",
+          "display": "did"
+        }
+      ],
+      "answer": "to do",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2英語教科書・不定詞の形容詞的用法",
+        "sourceFile": "grammar_en.json"
+      }
+    },
+    {
+      "id": "grammar_en-036",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "不定詞と動名詞",
+      "prompt": "My mother told me ___ my room.（母は私に部屋を片づけるように言いました。）",
+      "meaning": null,
+      "hint": null,
+      "explanation": "tell + 人 + to + 動詞の原形で「（人）に〜するように言う」という形になります。",
+      "choices": [
+        {
+          "value": "clean",
+          "display": "clean"
+        },
+        {
+          "value": "cleaning",
+          "display": "cleaning"
+        },
+        {
+          "value": "to clean",
+          "display": "to clean"
+        }
+      ],
+      "answer": "to clean",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3英語教科書・tell 人 to 〜",
+        "sourceFile": "grammar_en.json"
+      }
+    },
+    {
+      "id": "grammar_en-037",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "不定詞と動名詞",
+      "prompt": "Would you mind ___ the window?（窓を開けていただけますか。）",
+      "meaning": null,
+      "hint": null,
+      "explanation": "動詞 mind（気にする・いやだと思う）の目的語には動名詞（-ing形）を使います。",
+      "choices": [
+        {
+          "value": "opening",
+          "display": "opening"
+        },
+        {
+          "value": "to open",
+          "display": "to open"
+        },
+        {
+          "value": "open",
+          "display": "open"
+        }
+      ],
+      "answer": "opening",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3英語教科書・動名詞をとる動詞",
+        "sourceFile": "grammar_en.json"
+      }
+    },
+    {
+      "id": "grammar_en-038",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "不定詞と動名詞",
+      "prompt": "I don't know how ___ this machine.（私はこの機械の使い方を知りません。）",
+      "meaning": null,
+      "hint": null,
+      "explanation": "疑問詞 + to + 動詞の原形の形で、how to 〜 は「〜のしかた・方法」を表します。",
+      "choices": [
+        {
+          "value": "using",
+          "display": "using"
+        },
+        {
+          "value": "to use",
+          "display": "to use"
+        },
+        {
+          "value": "use",
+          "display": "use"
+        }
+      ],
+      "answer": "to use",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3英語教科書・疑問詞 + to 不定詞",
+        "sourceFile": "grammar_en.json"
+      }
+    },
+    {
+      "id": "grammar_en-039",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "不定詞と動名詞",
+      "prompt": "It is important ___ us to learn English.（私たちが英語を学ぶことは大切です。）",
+      "meaning": null,
+      "hint": null,
+      "explanation": "この文では、to learn English をする人（意味上の主語）を for us で示します。",
+      "choices": [
+        {
+          "value": "of",
+          "display": "of"
+        },
+        {
+          "value": "to",
+          "display": "to"
+        },
+        {
+          "value": "for",
+          "display": "for"
+        }
+      ],
+      "answer": "for",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3英語教科書・It is ... for 人 to 〜",
+        "sourceFile": "grammar_en.json"
+      }
+    },
+    {
+      "id": "grammar_en-040",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "不定詞と動名詞",
+      "prompt": "He gave up ___ soccer because of an injury.（彼はけがのためサッカーをするのをあきらめました。）",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「give up」は「あきらめる」という句動詞で、up は動詞と一体になる不変化詞です。後ろに動作を置くときは動名詞（-ing形）を使います。",
+      "choices": [
+        {
+          "value": "playing",
+          "display": "playing"
+        },
+        {
+          "value": "to play",
+          "display": "to play"
+        },
+        {
+          "value": "play",
+          "display": "play"
+        }
+      ],
+      "answer": "playing",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3英語教科書・動名詞",
+        "sourceFile": "grammar_en.json"
+      }
+    },
+    {
+      "id": "grammar_en-041",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "不定詞と動名詞",
+      "prompt": "I remember ___ her at the station last month.（私は先月駅で彼女に会ったのを覚えています。）",
+      "meaning": null,
+      "hint": null,
+      "explanation": "remember + -ing は「（過去に）〜したことを覚えている」、remember + to 原形は「（これから）〜するのを覚えている」を表します。",
+      "choices": [
+        {
+          "value": "to meet",
+          "display": "to meet"
+        },
+        {
+          "value": "meeting",
+          "display": "meeting"
+        },
+        {
+          "value": "meet",
+          "display": "meet"
+        }
+      ],
+      "answer": "meeting",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高1英語コミュニケーションI・不定詞と動名詞の使い分け",
+        "sourceFile": "grammar_en.json"
+      }
+    },
+    {
+      "id": "grammar_en-042",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "不定詞と動名詞",
+      "prompt": "Don't forget ___ the door before you go out.（出かける前にドアにかぎをかけるのを忘れないでください。）",
+      "meaning": null,
+      "hint": null,
+      "explanation": "forget + to 原形は「（これから）〜するのを忘れる」という意味になります。過去の記憶には -ing を使います。",
+      "choices": [
+        {
+          "value": "locking",
+          "display": "locking"
+        },
+        {
+          "value": "lock",
+          "display": "lock"
+        },
+        {
+          "value": "to lock",
+          "display": "to lock"
+        }
+      ],
+      "answer": "to lock",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高1英語コミュニケーションI・不定詞と動名詞の使い分け",
+        "sourceFile": "grammar_en.json"
+      }
+    },
+    {
+      "id": "grammar_en-043",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "不定詞と動名詞",
+      "prompt": "The funny movie made us ___ loudly.（そのおもしろい映画は私たちを大笑いさせました。）",
+      "meaning": null,
+      "hint": null,
+      "explanation": "使役動詞 make の能動態は make + 目的語 + 動詞の原形の形をとるため、to を付けません。",
+      "choices": [
+        {
+          "value": "laugh",
+          "display": "laugh"
+        },
+        {
+          "value": "to laugh",
+          "display": "to laugh"
+        },
+        {
+          "value": "laughing",
+          "display": "laughing"
+        }
+      ],
+      "answer": "laugh",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高1英語コミュニケーションI・使役動詞の原形不定詞",
+        "sourceFile": "grammar_en.json"
+      }
+    },
+    {
+      "id": "grammar_en-044",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "不定詞と動名詞",
+      "prompt": "We saw him ___ the building five minutes ago.（私たちは5分前に彼がその建物に入るのを見ました。）",
+      "meaning": null,
+      "hint": null,
+      "explanation": "知覚動詞 see の後ろに目的語と原形不定詞を続けるときは、to を置かずに動詞の原形をそのまま使います。",
+      "choices": [
+        {
+          "value": "to enter",
+          "display": "to enter"
+        },
+        {
+          "value": "enter",
+          "display": "enter"
+        },
+        {
+          "value": "entered",
+          "display": "entered"
+        }
+      ],
+      "answer": "enter",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高1英語コミュニケーションI・知覚動詞の原形不定詞",
+        "sourceFile": "grammar_en.json"
+      }
+    },
+    {
+      "id": "grammar_en-045",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "不定詞と動名詞",
+      "prompt": "She was tired, so she stopped ___.",
+      "meaning": null,
+      "hint": null,
+      "explanation": "stop + to 原形は「〜するために立ち止まる」、stop + -ing は「〜するのをやめる」という意味になります。",
+      "choices": [
+        {
+          "value": "working",
+          "display": "working"
+        },
+        {
+          "value": "to work",
+          "display": "to work"
+        },
+        {
+          "value": "work",
+          "display": "work"
+        }
+      ],
+      "answer": "working",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高1英語コミュニケーションI・不定詞と動名詞の使い分け",
+        "sourceFile": "grammar_en.json"
+      }
+    },
+    {
+      "id": "grammar_en-046",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "比較",
+      "prompt": "Ken is ___ than his brother.（ケンは兄より背が高いです。）",
+      "meaning": null,
+      "hint": null,
+      "explanation": "2つを比べて「〜より…」と言うときは、形容詞の比較級（-er）と than を組み合わせて使います。",
+      "choices": [
+        {
+          "value": "taller",
+          "display": "taller"
+        },
+        {
+          "value": "tall",
+          "display": "tall"
+        },
+        {
+          "value": "tallest",
+          "display": "tallest"
+        }
+      ],
+      "answer": "taller",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2英語教科書・比較級",
+        "sourceFile": "grammar_en.json"
+      }
+    },
+    {
+      "id": "grammar_en-047",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "比較",
+      "prompt": "Mt. Fuji is the ___ mountain in Japan.（富士山は日本でいちばん高い山です。）",
+      "meaning": null,
+      "hint": null,
+      "explanation": "3つ以上の中で「いちばん〜」を表すときは、the + 最上級（-est）を使います。",
+      "choices": [
+        {
+          "value": "high",
+          "display": "high"
+        },
+        {
+          "value": "highest",
+          "display": "highest"
+        },
+        {
+          "value": "higher",
+          "display": "higher"
+        }
+      ],
+      "answer": "highest",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2英語教科書・最上級",
+        "sourceFile": "grammar_en.json"
+      }
+    },
+    {
+      "id": "grammar_en-048",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "比較",
+      "prompt": "This book is as ___ as that one.（この本はあの本と同じくらいおもしろいです。）",
+      "meaning": null,
+      "hint": null,
+      "explanation": "as + 原級 + as で「〜と同じくらい…」を表すため、比較級や最上級ではなく元の形（原級）を挟みます。",
+      "choices": [
+        {
+          "value": "more interesting",
+          "display": "more interesting"
+        },
+        {
+          "value": "most interesting",
+          "display": "most interesting"
+        },
+        {
+          "value": "interesting",
+          "display": "interesting"
+        }
+      ],
+      "answer": "interesting",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2英語教科書・原級比較",
+        "sourceFile": "grammar_en.json"
+      }
+    },
+    {
+      "id": "grammar_en-049",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "比較",
+      "prompt": "Math is ___ difficult than English for me.（私にとって数学は英語より難しいです。）",
+      "meaning": null,
+      "hint": null,
+      "explanation": "difficult のような長い形容詞の比較級は、語尾に -er を付けず前に more を置きます。",
+      "choices": [
+        {
+          "value": "more",
+          "display": "more"
+        },
+        {
+          "value": "most",
+          "display": "most"
+        },
+        {
+          "value": "very",
+          "display": "very"
+        }
+      ],
+      "answer": "more",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2英語教科書・more を使う比較級",
+        "sourceFile": "grammar_en.json"
+      }
+    },
+    {
+      "id": "grammar_en-050",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "比較",
+      "prompt": "She plays tennis ___ than anyone else in her club.（彼女は部内でほかの誰よりも上手にテニスをします。）",
+      "meaning": null,
+      "hint": null,
+      "explanation": "well（上手に）の比較級は不規則に変化して better になります。than があるので比較級を選びます。",
+      "choices": [
+        {
+          "value": "good",
+          "display": "good"
+        },
+        {
+          "value": "better",
+          "display": "better"
+        },
+        {
+          "value": "best",
+          "display": "best"
+        }
+      ],
+      "answer": "better",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2英語教科書・不規則変化の比較級",
+        "sourceFile": "grammar_en.json"
+      }
+    },
+    {
+      "id": "grammar_en-051",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "比較",
+      "prompt": "Which season do you like ___, spring or autumn?（春と秋ではどちらの季節がより好きですか。）",
+      "meaning": null,
+      "hint": null,
+      "explanation": "spring と autumn の2つを比べているため比較級 better を使います。like better は「より好き」という意味です。",
+      "choices": [
+        {
+          "value": "well",
+          "display": "well"
+        },
+        {
+          "value": "gooder",
+          "display": "gooder"
+        },
+        {
+          "value": "better",
+          "display": "better"
+        }
+      ],
+      "answer": "better",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3英語教科書・疑問詞と2者比較",
+        "sourceFile": "grammar_en.json"
+      }
+    },
+    {
+      "id": "grammar_en-052",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "比較",
+      "prompt": "Kyoto is one of the most popular ___ in Japan.（京都は日本で最も人気のある都市のひとつです。）",
+      "meaning": null,
+      "hint": null,
+      "explanation": "one of the + 最上級 + 複数名詞で「最も〜な…のひとつ」を表します。後ろの名詞は複数形にします。",
+      "choices": [
+        {
+          "value": "cities",
+          "display": "cities"
+        },
+        {
+          "value": "city",
+          "display": "city"
+        },
+        {
+          "value": "city's",
+          "display": "city's"
+        }
+      ],
+      "answer": "cities",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3英語教科書・one of the 最上級 + 複数名詞",
+        "sourceFile": "grammar_en.json"
+      }
+    },
+    {
+      "id": "grammar_en-053",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "比較",
+      "prompt": "My shoes are the same size ___ yours.（私の靴はあなたの靴と同じサイズです。）",
+      "meaning": null,
+      "hint": null,
+      "explanation": "the same + 名詞 + as で「〜と同じ…」を表します。比較級の than ではなく as を使うのが正しい形です。",
+      "choices": [
+        {
+          "value": "as",
+          "display": "as"
+        },
+        {
+          "value": "than",
+          "display": "than"
+        },
+        {
+          "value": "to",
+          "display": "to"
+        }
+      ],
+      "answer": "as",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3英語教科書・the same ... as",
+        "sourceFile": "grammar_en.json"
+      }
+    },
+    {
+      "id": "grammar_en-054",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "比較",
+      "prompt": "This river is not ___ long as the Shinano River.（この川は信濃川ほど長くありません。）",
+      "meaning": null,
+      "hint": null,
+      "explanation": "否定文で「〜ほど…ではない」を表すときは not as [so] + 原級 + as の形を使います。",
+      "choices": [
+        {
+          "value": "more",
+          "display": "more"
+        },
+        {
+          "value": "very",
+          "display": "very"
+        },
+        {
+          "value": "so",
+          "display": "so"
+        }
+      ],
+      "answer": "so",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3英語教科書・not as [so] ... as",
+        "sourceFile": "grammar_en.json"
+      }
+    },
+    {
+      "id": "grammar_en-055",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "比較",
+      "prompt": "This is the oldest ___ all the buildings here.（これはここにあるすべての建物の中でいちばん古いです。）",
+      "meaning": null,
+      "hint": null,
+      "explanation": "最上級の範囲を示すとき、all the buildings のように同類の複数やまとまりが続く場合は of を使います。",
+      "choices": [
+        {
+          "value": "of",
+          "display": "of"
+        },
+        {
+          "value": "than",
+          "display": "than"
+        },
+        {
+          "value": "at",
+          "display": "at"
+        }
+      ],
+      "answer": "of",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3英語教科書・最上級と前置詞 of",
+        "sourceFile": "grammar_en.json"
+      }
+    },
+    {
+      "id": "grammar_en-056",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "比較",
+      "prompt": "This bag is ___ heavier than that one.（このかばんはあのかばんよりずっと重いです。）",
+      "meaning": null,
+      "hint": null,
+      "explanation": "比較級を「ずっと」と強調するときは much や far などを使い、very は比較級の修飾には使えません。",
+      "choices": [
+        {
+          "value": "very",
+          "display": "very"
+        },
+        {
+          "value": "much",
+          "display": "much"
+        },
+        {
+          "value": "many",
+          "display": "many"
+        }
+      ],
+      "answer": "much",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高1英語コミュニケーションI・比較級の強調",
+        "sourceFile": "grammar_en.json"
+      }
+    },
+    {
+      "id": "grammar_en-057",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "比較",
+      "prompt": "The higher we climb, the ___ the air becomes.（高く登れば登るほど、空気は薄くなります。）",
+      "meaning": null,
+      "hint": null,
+      "explanation": "the + 比較級, the + 比較級の形で「〜すればするほど、ますます…」という比例関係を表します。",
+      "choices": [
+        {
+          "value": "thin",
+          "display": "thin"
+        },
+        {
+          "value": "thinnest",
+          "display": "thinnest"
+        },
+        {
+          "value": "thinner",
+          "display": "thinner"
+        }
+      ],
+      "answer": "thinner",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高1英語コミュニケーションI・the 比較級, the 比較級",
+        "sourceFile": "grammar_en.json"
+      }
+    },
+    {
+      "id": "grammar_en-058",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "比較",
+      "prompt": "My room is twice as ___ as yours.（私の部屋はあなたの部屋の2倍の広さです。）",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「〜の何倍」という倍数表現は 倍数 + as + 原級 + as の形をとるため、間には原級を入れます。",
+      "choices": [
+        {
+          "value": "large",
+          "display": "large"
+        },
+        {
+          "value": "larger",
+          "display": "larger"
+        },
+        {
+          "value": "largest",
+          "display": "largest"
+        }
+      ],
+      "answer": "large",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高1英語コミュニケーションI・倍数表現",
+        "sourceFile": "grammar_en.json"
+      }
+    },
+    {
+      "id": "grammar_en-059",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "比較",
+      "prompt": "Tokyo has a larger population than ___ other city in Japan.（東京は日本のほかのどの都市よりも人口が多いです。）",
+      "meaning": null,
+      "hint": null,
+      "explanation": "比較級 + than any other + 単数名詞で「ほかのどの〜よりも…」と最上級相当の意味を表します。",
+      "choices": [
+        {
+          "value": "all",
+          "display": "all"
+        },
+        {
+          "value": "any",
+          "display": "any"
+        },
+        {
+          "value": "much",
+          "display": "much"
+        }
+      ],
+      "answer": "any",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高1英語コミュニケーションI・比較級による最上級表現",
+        "sourceFile": "grammar_en.json"
+      }
+    },
+    {
+      "id": "grammar_en-060",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "関係詞",
+      "prompt": "He passed the exam, ___ surprised us.（彼の合格に私たちは驚いた。）",
+      "meaning": null,
+      "hint": null,
+      "explanation": "前の節全体を受けて補足するときは、非制限用法の which を使います。",
+      "choices": [
+        {
+          "value": "which",
+          "display": "which"
+        },
+        {
+          "value": "that",
+          "display": "that"
+        },
+        {
+          "value": "what",
+          "display": "what"
+        }
+      ],
+      "answer": "which",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高1英語コミュニケーションI・前文全体を受ける which",
+        "sourceFile": "grammar_en.json"
+      }
+    },
+    {
+      "id": "grammar_en-061",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "関係詞",
+      "prompt": "The boy ___ is playing soccer over there is Ken.（あそこでサッカーをしている少年はケンです。）",
+      "meaning": null,
+      "hint": null,
+      "explanation": "先行詞が人（The boy）で後ろの動詞の主語の働きをするため、主格の関係代名詞 who を使います。",
+      "choices": [
+        {
+          "value": "who",
+          "display": "who"
+        },
+        {
+          "value": "which",
+          "display": "which"
+        },
+        {
+          "value": "whose",
+          "display": "whose"
+        }
+      ],
+      "answer": "who",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3英語教科書・関係代名詞 who（主格）",
+        "sourceFile": "grammar_en.json"
+      }
+    },
+    {
+      "id": "grammar_en-062",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "関係詞",
+      "prompt": "This is a book ___ tells us about space.（これは私たちに宇宙について教えてくれる本です。）",
+      "meaning": null,
+      "hint": null,
+      "explanation": "先行詞が物（a book）で主格の働きをするときは、関係代名詞 which（または that）を使います。",
+      "choices": [
+        {
+          "value": "who",
+          "display": "who"
+        },
+        {
+          "value": "which",
+          "display": "which"
+        },
+        {
+          "value": "whom",
+          "display": "whom"
+        }
+      ],
+      "answer": "which",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3英語教科書・関係代名詞 which（主格）",
+        "sourceFile": "grammar_en.json"
+      }
+    },
+    {
+      "id": "grammar_en-063",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "関係詞",
+      "prompt": "Look at the camera ___ is lying on the desk.（机の上に置いてあるカメラを見てください。）",
+      "meaning": null,
+      "hint": null,
+      "explanation": "先行詞が物（the camera）で主格の働きをするとき、関係代名詞 that（または which）を使います。",
+      "choices": [
+        {
+          "value": "who",
+          "display": "who"
+        },
+        {
+          "value": "what",
+          "display": "what"
+        },
+        {
+          "value": "that",
+          "display": "that"
+        }
+      ],
+      "answer": "that",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3英語教科書・関係代名詞 that（主格）",
+        "sourceFile": "grammar_en.json"
+      }
+    },
+    {
+      "id": "grammar_en-064",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "関係詞",
+      "prompt": "The cake ___ my mother made was delicious.（母が作ってくれたケーキはおいしかったです。）",
+      "meaning": null,
+      "hint": null,
+      "explanation": "先行詞が物（The cake）で、後ろの動詞 made の目的語になるため目的格の関係代名詞 which を使います。",
+      "choices": [
+        {
+          "value": "which",
+          "display": "which"
+        },
+        {
+          "value": "who",
+          "display": "who"
+        },
+        {
+          "value": "where",
+          "display": "where"
+        }
+      ],
+      "answer": "which",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3英語教科書・関係代名詞 which（目的格）",
+        "sourceFile": "grammar_en.json"
+      }
+    },
+    {
+      "id": "grammar_en-065",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "関係詞",
+      "prompt": "She is the singer ___ I met at the concert yesterday.（彼女は私が昨日コンサートで会った歌手です。）",
+      "meaning": null,
+      "hint": null,
+      "explanation": "先行詞が人（the singer）で、後ろの動詞 met の目的語になる関係代名詞として who が入ります。",
+      "choices": [
+        {
+          "value": "which",
+          "display": "which"
+        },
+        {
+          "value": "who",
+          "display": "who"
+        },
+        {
+          "value": "whose",
+          "display": "whose"
+        }
+      ],
+      "answer": "who",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3英語教科書・関係代名詞 who（目的格）",
+        "sourceFile": "grammar_en.json"
+      }
+    },
+    {
+      "id": "grammar_en-066",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "関係詞",
+      "prompt": "Everything ___ he said was true.（彼が言ったことはすべて本当でした。）",
+      "meaning": null,
+      "hint": null,
+      "explanation": "先行詞が everything などの不定代名詞のときは、関係代名詞 that を使うのが基本です。",
+      "choices": [
+        {
+          "value": "what",
+          "display": "what"
+        },
+        {
+          "value": "who",
+          "display": "who"
+        },
+        {
+          "value": "that",
+          "display": "that"
+        }
+      ],
+      "answer": "that",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3〜高1英語・that が好まれる先行詞",
+        "sourceFile": "grammar_en.json"
+      }
+    },
+    {
+      "id": "grammar_en-067",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "関係詞",
+      "prompt": "I know a girl ___ speaks three languages.（私は3つの言語を話す女の子を知っています。）",
+      "meaning": null,
+      "hint": null,
+      "explanation": "先行詞が人（a girl）で、後ろの動詞 speaks の主語になるため主格の who を選びます。",
+      "choices": [
+        {
+          "value": "who",
+          "display": "who"
+        },
+        {
+          "value": "whose",
+          "display": "whose"
+        },
+        {
+          "value": "which",
+          "display": "which"
+        }
+      ],
+      "answer": "who",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3英語教科書・関係代名詞 who（主格）",
+        "sourceFile": "grammar_en.json"
+      }
+    },
+    {
+      "id": "grammar_en-068",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "関係詞",
+      "prompt": "The movie ___ we watched last night was very exciting.（私たちが昨夜見た映画はとてもわくわくするものでした。）",
+      "meaning": null,
+      "hint": null,
+      "explanation": "先行詞が物（The movie）で、watched の目的語になるため目的格の関係代名詞 that が入ります。",
+      "choices": [
+        {
+          "value": "who",
+          "display": "who"
+        },
+        {
+          "value": "that",
+          "display": "that"
+        },
+        {
+          "value": "what",
+          "display": "what"
+        }
+      ],
+      "answer": "that",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3英語教科書・関係代名詞 that（目的格）",
+        "sourceFile": "grammar_en.json"
+      }
+    },
+    {
+      "id": "grammar_en-069",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "関係詞",
+      "prompt": "I have a friend ___ father is a pilot.（私には父親がパイロットである友人がいます。）",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「〜の（父親）」と所有の関係で後ろの名詞につなぐときは、所有格の関係代名詞 whose を使います。",
+      "choices": [
+        {
+          "value": "who",
+          "display": "who"
+        },
+        {
+          "value": "which",
+          "display": "which"
+        },
+        {
+          "value": "whose",
+          "display": "whose"
+        }
+      ],
+      "answer": "whose",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高1英語コミュニケーションI・関係代名詞 whose",
+        "sourceFile": "grammar_en.json"
+      }
+    },
+    {
+      "id": "grammar_en-070",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "関係詞",
+      "prompt": "This is the house in ___ the famous writer lived.（これはその有名な作家が住んでいた家です。）",
+      "meaning": null,
+      "hint": null,
+      "explanation": "前置詞（in）のすぐ後ろには関係代名詞 that を置けないため、先行詞が物なら which を使います。",
+      "choices": [
+        {
+          "value": "which",
+          "display": "which"
+        },
+        {
+          "value": "that",
+          "display": "that"
+        },
+        {
+          "value": "who",
+          "display": "who"
+        }
+      ],
+      "answer": "which",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高1英語コミュニケーションI・前置詞 + 関係代名詞",
+        "sourceFile": "grammar_en.json"
+      }
+    },
+    {
+      "id": "grammar_en-071",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "関係詞",
+      "prompt": "This is ___ I wanted to buy at the store.（これは私がその店で買いたかったものです。）",
+      "meaning": null,
+      "hint": null,
+      "explanation": "先行詞を自分の中に含んで「〜すること・もの」を表すときは、関係代名詞 what を使います。",
+      "choices": [
+        {
+          "value": "which",
+          "display": "which"
+        },
+        {
+          "value": "what",
+          "display": "what"
+        },
+        {
+          "value": "that",
+          "display": "that"
+        }
+      ],
+      "answer": "what",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高1英語コミュニケーションI・関係代名詞 what",
+        "sourceFile": "grammar_en.json"
+      }
+    },
+    {
+      "id": "grammar_en-072",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "関係詞",
+      "prompt": "This is the town ___ I was born.（ここは私が生まれた町です。）",
+      "meaning": null,
+      "hint": null,
+      "explanation": "先行詞が場所（the town）で、後ろに I was born という完全な文が続くときは関係副詞 where を使います。",
+      "choices": [
+        {
+          "value": "which",
+          "display": "which"
+        },
+        {
+          "value": "what",
+          "display": "what"
+        },
+        {
+          "value": "where",
+          "display": "where"
+        }
+      ],
+      "answer": "where",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高1英語コミュニケーションI・関係副詞 where",
+        "sourceFile": "grammar_en.json"
+      }
+    },
+    {
+      "id": "grammar_en-073",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "関係詞",
+      "prompt": "I still remember the day ___ we first met each other.（私は私たちが初めて会った日を今でも覚えています。）",
+      "meaning": null,
+      "hint": null,
+      "explanation": "先行詞が時（the day）で、後ろに完全な文が続くときは関係副詞 when を使います。",
+      "choices": [
+        {
+          "value": "when",
+          "display": "when"
+        },
+        {
+          "value": "which",
+          "display": "which"
+        },
+        {
+          "value": "where",
+          "display": "where"
+        }
+      ],
+      "answer": "when",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高1英語コミュニケーションI・関係副詞 when",
+        "sourceFile": "grammar_en.json"
+      }
+    },
+    {
+      "id": "grammar_en-074",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "関係詞",
+      "prompt": "My sister, ___ lives in Osaka, is a nurse.（私の姉は大阪に住んでいて、看護師をしています。）",
+      "meaning": null,
+      "hint": null,
+      "explanation": "コンマの後ろに続ける非制限用法では that を使うことができないため、先行詞が人なら who を選びます。",
+      "choices": [
+        {
+          "value": "that",
+          "display": "that"
+        },
+        {
+          "value": "who",
+          "display": "who"
+        },
+        {
+          "value": "which",
+          "display": "which"
+        }
+      ],
+      "answer": "who",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高1英語コミュニケーションI・関係代名詞の非制限用法",
+        "sourceFile": "grammar_en.json"
+      }
+    },
+    {
+      "id": "grammar_en-075",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "関係詞",
+      "prompt": "That is the reason ___ he was late for school.（それが彼が学校に遅れた理由です。）",
+      "meaning": null,
+      "hint": null,
+      "explanation": "先行詞が理由（the reason）で、後ろに完全な文が続くときは関係副詞 why を使います。",
+      "choices": [
+        {
+          "value": "which",
+          "display": "which"
+        },
+        {
+          "value": "where",
+          "display": "where"
+        },
+        {
+          "value": "why",
+          "display": "why"
+        }
+      ],
+      "answer": "why",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高1英語コミュニケーションI・関係副詞 why",
+        "sourceFile": "grammar_en.json"
+      }
+    },
+    {
+      "id": "grammar_en-076",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "前置詞",
+      "prompt": "Our school starts ___ eight thirty in the morning.（私たちの学校は午前8時30分に始まります。）",
+      "meaning": null,
+      "hint": null,
+      "explanation": "具体的な時刻の前には前置詞 at を使います。曜日や日付には on、月や季節には in を使います。",
+      "choices": [
+        {
+          "value": "at",
+          "display": "at"
+        },
+        {
+          "value": "on",
+          "display": "on"
+        },
+        {
+          "value": "in",
+          "display": "in"
+        }
+      ],
+      "answer": "at",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2英語教科書・時を表す前置詞",
+        "sourceFile": "grammar_en.json"
+      }
+    },
+    {
+      "id": "grammar_en-077",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "前置詞",
+      "prompt": "We have a soccer game ___ Sunday.（私たちは日曜日にサッカーの試合があります。）",
+      "meaning": null,
+      "hint": null,
+      "explanation": "曜日や特定の日付の前には前置詞 on を使います。",
+      "choices": [
+        {
+          "value": "at",
+          "display": "at"
+        },
+        {
+          "value": "on",
+          "display": "on"
+        },
+        {
+          "value": "in",
+          "display": "in"
+        }
+      ],
+      "answer": "on",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2英語教科書・時を表す前置詞",
+        "sourceFile": "grammar_en.json"
+      }
+    },
+    {
+      "id": "grammar_en-078",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "前置詞",
+      "prompt": "Cherry blossoms usually bloom ___ April.（桜はたいてい4月に咲きます。）",
+      "meaning": null,
+      "hint": null,
+      "explanation": "月・季節・年のように、ある程度まとまった広さのある時を表す語の前には in を使います。",
+      "choices": [
+        {
+          "value": "on",
+          "display": "on"
+        },
+        {
+          "value": "at",
+          "display": "at"
+        },
+        {
+          "value": "in",
+          "display": "in"
+        }
+      ],
+      "answer": "in",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2英語教科書・時を表す前置詞",
+        "sourceFile": "grammar_en.json"
+      }
+    },
+    {
+      "id": "grammar_en-079",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "前置詞",
+      "prompt": "I stayed in Nagoya ___ three days last month.（私は先月、名古屋に3日間滞在しました。）",
+      "meaning": null,
+      "hint": null,
+      "explanation": "three days のように時間の長さを表す語句の前には for を使います。while は後ろに文を続ける接続詞です。",
+      "choices": [
+        {
+          "value": "for",
+          "display": "for"
+        },
+        {
+          "value": "during",
+          "display": "during"
+        },
+        {
+          "value": "while",
+          "display": "while"
+        }
+      ],
+      "answer": "for",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2英語教科書・期間を表す前置詞",
+        "sourceFile": "grammar_en.json"
+      }
+    },
+    {
+      "id": "grammar_en-080",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "前置詞",
+      "prompt": "He went to the airport ___ bus.（彼はバスで空港へ行きました。）",
+      "meaning": null,
+      "hint": null,
+      "explanation": "交通手段を無冠詞で表すときは by bus のように by を使います。",
+      "choices": [
+        {
+          "value": "with",
+          "display": "with"
+        },
+        {
+          "value": "by",
+          "display": "by"
+        },
+        {
+          "value": "in",
+          "display": "in"
+        }
+      ],
+      "answer": "by",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2英語教科書・手段を表す前置詞",
+        "sourceFile": "grammar_en.json"
+      }
+    },
+    {
+      "id": "grammar_en-081",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "前置詞",
+      "prompt": "Please write your name ___ a black pen.（黒いペンであなたの名前を書いてください。）",
+      "meaning": null,
+      "hint": null,
+      "explanation": "道具を使って何かをするときは with + 道具（a black pen）の形を使います。",
+      "choices": [
+        {
+          "value": "by",
+          "display": "by"
+        },
+        {
+          "value": "at",
+          "display": "at"
+        },
+        {
+          "value": "with",
+          "display": "with"
+        }
+      ],
+      "answer": "with",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2英語教科書・道具を表す前置詞",
+        "sourceFile": "grammar_en.json"
+      }
+    },
+    {
+      "id": "grammar_en-082",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "前置詞",
+      "prompt": "She read many novels ___ the summer vacation.（彼女は夏休みの間にたくさんの小説を読みました。）",
+      "meaning": null,
+      "hint": null,
+      "explanation": "この文では while の後ろに節を続ける必要があり、特定の期間を表す名詞句（the summer vacation）を直接続けるには during を使います。",
+      "choices": [
+        {
+          "value": "during",
+          "display": "during"
+        },
+        {
+          "value": "for",
+          "display": "for"
+        },
+        {
+          "value": "while",
+          "display": "while"
+        }
+      ],
+      "answer": "during",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3英語教科書・during と while",
+        "sourceFile": "grammar_en.json"
+      }
+    },
+    {
+      "id": "grammar_en-083",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "前置詞",
+      "prompt": "You must finish this report ___ Friday.（あなたはこのレポートを金曜日までに終えなければなりません。）",
+      "meaning": null,
+      "hint": null,
+      "explanation": "動作を完了させる期限「〜までに」には by を使います。until は「〜までずっと」という状態の継続を表します。",
+      "choices": [
+        {
+          "value": "until",
+          "display": "until"
+        },
+        {
+          "value": "by",
+          "display": "by"
+        },
+        {
+          "value": "since",
+          "display": "since"
+        }
+      ],
+      "answer": "by",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3英語教科書・期限の by と継続の until",
+        "sourceFile": "grammar_en.json"
+      }
+    },
+    {
+      "id": "grammar_en-084",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "前置詞",
+      "prompt": "I waited at the station ___ five o'clock.（私は5時までずっと駅で待ちました。）",
+      "meaning": null,
+      "hint": null,
+      "explanation": "ある時点まで動作や状態が続く「〜までずっと」を表すときは until を使います。",
+      "choices": [
+        {
+          "value": "by",
+          "display": "by"
+        },
+        {
+          "value": "during",
+          "display": "during"
+        },
+        {
+          "value": "until",
+          "display": "until"
+        }
+      ],
+      "answer": "until",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3英語教科書・継続の until",
+        "sourceFile": "grammar_en.json"
+      }
+    },
+    {
+      "id": "grammar_en-085",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "前置詞",
+      "prompt": "The small cafe sits ___ the bank and the post office.（その小さなカフェは銀行と郵便局の間にあります。）",
+      "meaning": null,
+      "hint": null,
+      "explanation": "ここでは銀行と郵便局の2か所の間を表すので between を使います。",
+      "choices": [
+        {
+          "value": "between",
+          "display": "between"
+        },
+        {
+          "value": "among",
+          "display": "among"
+        },
+        {
+          "value": "through",
+          "display": "through"
+        }
+      ],
+      "answer": "between",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3英語教科書・between と among",
+        "sourceFile": "grammar_en.json"
+      }
+    },
+    {
+      "id": "grammar_en-086",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "前置詞",
+      "prompt": "He became famous ___ his classmates.（彼はクラスメートたちの間で有名になりました。）",
+      "meaning": null,
+      "hint": null,
+      "explanation": "ここでは複数のクラスメートという集団の中で有名、という意味なので among を使います。",
+      "choices": [
+        {
+          "value": "between",
+          "display": "between"
+        },
+        {
+          "value": "among",
+          "display": "among"
+        },
+        {
+          "value": "along",
+          "display": "along"
+        }
+      ],
+      "answer": "among",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3英語教科書・among の用法",
+        "sourceFile": "grammar_en.json"
+      }
+    },
+    {
+      "id": "grammar_en-087",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "前置詞",
+      "prompt": "We arrived late ___ the heavy snow.（私たちは大雪のため遅れて到着しました。）",
+      "meaning": null,
+      "hint": null,
+      "explanation": "because of は前置詞の働きをするため後ろに名詞（句）を置きます。接続詞 because の後ろには主語と動詞が必要です。",
+      "choices": [
+        {
+          "value": "because",
+          "display": "because"
+        },
+        {
+          "value": "although",
+          "display": "although"
+        },
+        {
+          "value": "because of",
+          "display": "because of"
+        }
+      ],
+      "answer": "because of",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高1英語コミュニケーションI・前置詞と接続詞の区別",
+        "sourceFile": "grammar_en.json"
+      }
+    },
+    {
+      "id": "grammar_en-088",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "前置詞",
+      "prompt": "___ the bad weather, we enjoyed the trip.（悪天候にもかかわらず、私たちはその旅行を楽しみました。）",
+      "meaning": null,
+      "hint": null,
+      "explanation": "Despite は前置詞なので後ろに名詞（the bad weather）を続けます。同じ「〜だけれども」でも Although は接続詞です。",
+      "choices": [
+        {
+          "value": "Despite",
+          "display": "Despite"
+        },
+        {
+          "value": "Although",
+          "display": "Although"
+        },
+        {
+          "value": "Because",
+          "display": "Because"
+        }
+      ],
+      "answer": "Despite",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高1英語コミュニケーションI・前置詞 despite",
+        "sourceFile": "grammar_en.json"
+      }
+    },
+    {
+      "id": "grammar_en-089",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "前置詞",
+      "prompt": "Write your name ___ ink.（インクで）",
+      "meaning": null,
+      "hint": null,
+      "explanation": "インクや鉛筆などの材料・書かれた形式を表すときは、無冠詞で in ink や in pencil のように前置詞 in を使います。",
+      "choices": [
+        {
+          "value": "with",
+          "display": "with"
+        },
+        {
+          "value": "in",
+          "display": "in"
+        },
+        {
+          "value": "by",
+          "display": "by"
+        }
+      ],
+      "answer": "in",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高1総合英語・材料や手段を表す前置詞 in",
+        "sourceFile": "grammar_en.json"
+      }
+    },
+    {
+      "id": "grammar_en-090",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "受け身",
+      "prompt": "___ the invitations sent yesterday?（招待状は昨日送られましたか。）",
+      "meaning": null,
+      "hint": null,
+      "explanation": "主語 the invitations は複数なので Were を使います。yesterday が過去を示す過去の受け身の疑問文です。Did を使う能動文では send が必要です。",
+      "choices": [
+        {
+          "value": "Were",
+          "display": "Were"
+        },
+        {
+          "value": "Did",
+          "display": "Did"
+        },
+        {
+          "value": "Are",
+          "display": "Are"
+        }
+      ],
+      "answer": "Were",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2英語教科書・過去の受動態の疑問文",
+        "sourceFile": "grammar_en.json"
+      }
+    },
+    {
+      "id": "grammar_en-091",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "受け身",
+      "prompt": "English ___ spoken in many countries.（英語は多くの国で話されています。）",
+      "meaning": null,
+      "hint": null,
+      "explanation": "受け身（受動態）は be動詞 + 過去分詞で表します。主語が English で現在の事実なので is を使います。",
+      "choices": [
+        {
+          "value": "is",
+          "display": "is"
+        },
+        {
+          "value": "does",
+          "display": "does"
+        },
+        {
+          "value": "has",
+          "display": "has"
+        }
+      ],
+      "answer": "is",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2英語教科書・受動態の基本",
+        "sourceFile": "grammar_en.json"
+      }
+    },
+    {
+      "id": "grammar_en-092",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "受け身",
+      "prompt": "This temple was ___ about 500 years ago.（このお寺は約500年前に建てられました。）",
+      "meaning": null,
+      "hint": null,
+      "explanation": "受け身では be動詞の後ろに動詞の過去分詞を置きます。build の過去分詞は built です。",
+      "choices": [
+        {
+          "value": "build",
+          "display": "build"
+        },
+        {
+          "value": "built",
+          "display": "built"
+        },
+        {
+          "value": "building",
+          "display": "building"
+        }
+      ],
+      "answer": "built",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2英語教科書・過去の受動態",
+        "sourceFile": "grammar_en.json"
+      }
+    },
+    {
+      "id": "grammar_en-093",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "受け身",
+      "prompt": "This photo was taken ___ Ken.",
+      "meaning": null,
+      "hint": null,
+      "explanation": "受け身の文で「〜によって（動作をした人）」を示すときは、前置詞 by を使います。",
+      "choices": [
+        {
+          "value": "in",
+          "display": "in"
+        },
+        {
+          "value": "at",
+          "display": "at"
+        },
+        {
+          "value": "by",
+          "display": "by"
+        }
+      ],
+      "answer": "by",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2英語教科書・受動態の動作主 by",
+        "sourceFile": "grammar_en.json"
+      }
+    },
+    {
+      "id": "grammar_en-094",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "受け身",
+      "prompt": "This room is ___ every morning.（この部屋は毎朝掃除されます。）",
+      "meaning": null,
+      "hint": null,
+      "explanation": "受け身（be動詞 + 過去分詞）の文なので、規則動詞 clean の過去分詞 cleaned が入ります。",
+      "choices": [
+        {
+          "value": "cleaned",
+          "display": "cleaned"
+        },
+        {
+          "value": "clean",
+          "display": "clean"
+        },
+        {
+          "value": "cleaning",
+          "display": "cleaning"
+        }
+      ],
+      "answer": "cleaned",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2英語教科書・現在の受動態",
+        "sourceFile": "grammar_en.json"
+      }
+    },
+    {
+      "id": "grammar_en-095",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "受け身",
+      "prompt": "That song ___ loved by everyone right now.",
+      "meaning": null,
+      "hint": null,
+      "explanation": "主語 That song は単数で、「愛されています」という現在の内容なので、be動詞は is を選びます。",
+      "choices": [
+        {
+          "value": "is",
+          "display": "is"
+        },
+        {
+          "value": "are",
+          "display": "are"
+        },
+        {
+          "value": "was",
+          "display": "was"
+        }
+      ],
+      "answer": "is",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2英語教科書・受動態の be動詞",
+        "sourceFile": "grammar_en.json"
+      }
+    },
+    {
+      "id": "grammar_en-096",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "受け身",
+      "prompt": "The school festival will be ___ next Saturday.（学園祭は来週の土曜日に開かれる予定です。）",
+      "meaning": null,
+      "hint": null,
+      "explanation": "助動詞を伴う受け身は 助動詞 + be + 過去分詞の形になります。hold（開く・催す）の過去分詞は held です。",
+      "choices": [
+        {
+          "value": "hold",
+          "display": "hold"
+        },
+        {
+          "value": "holding",
+          "display": "holding"
+        },
+        {
+          "value": "held",
+          "display": "held"
+        }
+      ],
+      "answer": "held",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3英語教科書・助動詞を含む受動態",
+        "sourceFile": "grammar_en.json"
+      }
+    },
+    {
+      "id": "grammar_en-097",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "受け身",
+      "prompt": "Can this computer ___ used by students?（このコンピュータは生徒が使ってもよいですか。）",
+      "meaning": null,
+      "hint": null,
+      "explanation": "助動詞 Can がある疑問文でも、受け身の形を保つために原形の be（+ 過去分詞）を使います。",
+      "choices": [
+        {
+          "value": "be",
+          "display": "be"
+        },
+        {
+          "value": "is",
+          "display": "is"
+        },
+        {
+          "value": "been",
+          "display": "been"
+        }
+      ],
+      "answer": "be",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3英語教科書・助動詞を含む受動態の疑問文",
+        "sourceFile": "grammar_en.json"
+      }
+    },
+    {
+      "id": "grammar_en-098",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "受け身",
+      "prompt": "This window was not ___ by Ken.（この窓はケンによって割られたのではありません。）",
+      "meaning": null,
+      "hint": null,
+      "explanation": "受け身の否定文は be動詞 + not + 過去分詞になります。break の過去分詞は broken です。",
+      "choices": [
+        {
+          "value": "broke",
+          "display": "broke"
+        },
+        {
+          "value": "broken",
+          "display": "broken"
+        },
+        {
+          "value": "breaking",
+          "display": "breaking"
+        }
+      ],
+      "answer": "broken",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3英語教科書・受動態の否定文",
+        "sourceFile": "grammar_en.json"
+      }
+    },
+    {
+      "id": "grammar_en-099",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "受け身",
+      "prompt": "This letter was ___ in English.（この手紙は英語で書かれました。）",
+      "meaning": null,
+      "hint": null,
+      "explanation": "受け身では be動詞の後ろに過去分詞を使います。write の過去分詞は written（wrote は過去形）です。",
+      "choices": [
+        {
+          "value": "wrote",
+          "display": "wrote"
+        },
+        {
+          "value": "writing",
+          "display": "writing"
+        },
+        {
+          "value": "written",
+          "display": "written"
+        }
+      ],
+      "answer": "written",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3英語教科書・不規則動詞の受動態",
+        "sourceFile": "grammar_en.json"
+      }
+    },
+    {
+      "id": "grammar_en-100",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "受け身",
+      "prompt": "When was the telephone ___?（電話はいつ発明されましたか。）",
+      "meaning": null,
+      "hint": null,
+      "explanation": "疑問詞のある受け身の疑問文でも、be動詞と組み合わせる本動詞は過去分詞（invented）にします。",
+      "choices": [
+        {
+          "value": "invented",
+          "display": "invented"
+        },
+        {
+          "value": "invent",
+          "display": "invent"
+        },
+        {
+          "value": "inventing",
+          "display": "inventing"
+        }
+      ],
+      "answer": "invented",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3英語教科書・受動態の疑問文",
+        "sourceFile": "grammar_en.json"
+      }
+    },
+    {
+      "id": "grammar_en-101",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "受け身",
+      "prompt": "The bridge is ___ repaired now.（その橋は今修理されているところです。）",
+      "meaning": null,
+      "hint": null,
+      "explanation": "進行形の受け身（〜されているところだ）は be動詞 + being + 過去分詞の形で作ります。",
+      "choices": [
+        {
+          "value": "been",
+          "display": "been"
+        },
+        {
+          "value": "being",
+          "display": "being"
+        },
+        {
+          "value": "be",
+          "display": "be"
+        }
+      ],
+      "answer": "being",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高1英語コミュニケーションI・進行形の受動態",
+        "sourceFile": "grammar_en.json"
+      }
+    },
+    {
+      "id": "grammar_en-102",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "受け身",
+      "prompt": "This library has ___ used by citizens for thirty years.（この図書館は30年間ずっと市民に利用されてきました。）",
+      "meaning": null,
+      "hint": null,
+      "explanation": "現在完了形の受け身（ずっと〜されてきた）は have / has + been + 過去分詞で表します。",
+      "choices": [
+        {
+          "value": "be",
+          "display": "be"
+        },
+        {
+          "value": "being",
+          "display": "being"
+        },
+        {
+          "value": "been",
+          "display": "been"
+        }
+      ],
+      "answer": "been",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高1英語コミュニケーションI・完了形の受動態",
+        "sourceFile": "grammar_en.json"
+      }
+    },
+    {
+      "id": "grammar_en-103",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "受け身",
+      "prompt": "I was ___ a nice watch by my uncle.（私はおじからすてきな腕時計をもらいました。）",
+      "meaning": null,
+      "hint": null,
+      "explanation": "give + 人 + 物（第4文型）の受け身では、人を主語にして be given + 物（与えられる＝もらう）と表せます。",
+      "choices": [
+        {
+          "value": "given",
+          "display": "given"
+        },
+        {
+          "value": "gave",
+          "display": "gave"
+        },
+        {
+          "value": "giving",
+          "display": "giving"
+        }
+      ],
+      "answer": "given",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高1英語コミュニケーションI・第4文型の受動態",
+        "sourceFile": "grammar_en.json"
+      }
+    },
+    {
+      "id": "grammar_en-104",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "受け身",
+      "prompt": "He was made ___ in line for an hour.（彼は1時間列に並ばされました。）",
+      "meaning": null,
+      "hint": null,
+      "explanation": "使役動詞 make + 目的語 + 原形を受け身にすると、省略されていた to が戻って be made to + 原形になります。",
+      "choices": [
+        {
+          "value": "wait",
+          "display": "wait"
+        },
+        {
+          "value": "to wait",
+          "display": "to wait"
+        },
+        {
+          "value": "waiting",
+          "display": "waiting"
+        }
+      ],
+      "answer": "to wait",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高1英語コミュニケーションI・使役動詞の受動態",
+        "sourceFile": "grammar_en.json"
+      }
+    },
+    {
+      "id": "grammar_en-105",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "受け身",
+      "prompt": "She was seen ___ the room quietly.（彼女は静かにその部屋から出て行くのを見られました。）",
+      "meaning": null,
+      "hint": null,
+      "explanation": "知覚動詞 see + 目的語 + 原形を受け身にするときも、原形不定詞の前に to を補って be seen to + 原形にします。",
+      "choices": [
+        {
+          "value": "left",
+          "display": "left"
+        },
+        {
+          "value": "leave",
+          "display": "leave"
+        },
+        {
+          "value": "to leave",
+          "display": "to leave"
+        }
+      ],
+      "answer": "to leave",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高1英語コミュニケーションI・知覚動詞の受動態",
+        "sourceFile": "grammar_en.json"
+      }
+    }
+  ]
+}

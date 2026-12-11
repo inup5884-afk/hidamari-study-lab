@@ -1,0 +1,4672 @@
+{
+  "schemaVersion": 1,
+  "pack": {
+    "id": "study.content.nyushi_rika_jikken",
+    "version": 1,
+    "title": "高校入試 理科 実験と観察",
+    "mode": "single",
+    "gradeBand": [
+      "中3"
+    ],
+    "settings": {
+      "choiceCount": 3,
+      "shuffleEachPresentation": true
+    },
+    "source": {
+      "path": "content/nyushi_rika_jikken.json",
+      "adoptionStatus": "DONE"
+    }
+  },
+  "items": [
+    {
+      "id": "nyushi_rika_jikken-001",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "器具の使い方",
+      "prompt": "水を量るメスシリンダーは、どこに置いて読む？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "容器を水平な台に立てると、正しい位置で目盛りを読めます。",
+      "choices": [
+        {
+          "value": "水平な台の上",
+          "display": "水平な台の上"
+        },
+        {
+          "value": "傾いた台の上",
+          "display": "傾いた台の上"
+        },
+        {
+          "value": "手のひらの上",
+          "display": "手のひらの上"
+        }
+      ],
+      "answer": "水平な台の上",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・理科の実験",
+        "sourceFile": "nyushi_rika_jikken.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_jikken-002",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "器具の使い方",
+      "prompt": "メスシリンダーで水量を読むとき、目線はどこに合わせる？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "水面と同じ高さから読むと、見る角度による読み取りのずれを防げます。",
+      "choices": [
+        {
+          "value": "水面より高い位置",
+          "display": "水面より高い位置"
+        },
+        {
+          "value": "水面と同じ高さ",
+          "display": "水面と同じ高さ"
+        },
+        {
+          "value": "水面より低い位置",
+          "display": "水面より低い位置"
+        }
+      ],
+      "answer": "水面と同じ高さ",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・理科の実験",
+        "sourceFile": "nyushi_rika_jikken.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_jikken-003",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "器具の使い方",
+      "prompt": "メスシリンダーの水面がへこんでいるときはどこを読む？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "水は壁の近くで盛り上がるので、中央のへこみの最下部を読みます。",
+      "choices": [
+        {
+          "value": "壁に接する最も高い所",
+          "display": "壁に接する最も高い所"
+        },
+        {
+          "value": "水面の影の端",
+          "display": "水面の影の端"
+        },
+        {
+          "value": "へこんだ面の最も低い所",
+          "display": "へこんだ面の最も低い所"
+        }
+      ],
+      "answer": "へこんだ面の最も低い所",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・理科の実験",
+        "sourceFile": "nyushi_rika_jikken.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_jikken-004",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "器具の使い方",
+      "prompt": "水を正確に20 mL量り取るのに適した器具は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "少量の液体の体積は、その量に近い容量のメスシリンダーで読み取ります。",
+      "choices": [
+        {
+          "value": "25 mLのメスシリンダー",
+          "display": "25 mLのメスシリンダー"
+        },
+        {
+          "value": "100 mLのビーカー",
+          "display": "100 mLのビーカー"
+        },
+        {
+          "value": "150 mLの三角フラスコ",
+          "display": "150 mLの三角フラスコ"
+        }
+      ],
+      "answer": "25 mLのメスシリンダー",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・理科の実験",
+        "sourceFile": "nyushi_rika_jikken.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_jikken-005",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "器具の使い方",
+      "prompt": "こまごめピペットで液を吸う前に、まずどうする？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "空気を出してから先端を液に入れ、ゴム球をゆるめて液を吸います。",
+      "choices": [
+        {
+          "value": "先端を液に入れてからゴム球を押す",
+          "display": "先端を液に入れてからゴム球を押す"
+        },
+        {
+          "value": "先端を液に入れる前にゴム球を押す",
+          "display": "先端を液に入れる前にゴム球を押す"
+        },
+        {
+          "value": "液を吸ってからゴム球を取り付ける",
+          "display": "液を吸ってからゴム球を取り付ける"
+        }
+      ],
+      "answer": "先端を液に入れる前にゴム球を押す",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・理科の実験",
+        "sourceFile": "nyushi_rika_jikken.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_jikken-006",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "器具の使い方",
+      "prompt": "液を吸ったこまごめピペットは、どう持ち運ぶ？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "先端を下に向けておくと、液がゴム球の方へ流れ込むのを防げます。",
+      "choices": [
+        {
+          "value": "先端を上に向ける",
+          "display": "先端を上に向ける"
+        },
+        {
+          "value": "横に寝かせたまま運ぶ",
+          "display": "横に寝かせたまま運ぶ"
+        },
+        {
+          "value": "先端を下に向ける",
+          "display": "先端を下に向ける"
+        }
+      ],
+      "answer": "先端を下に向ける",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・理科の実験",
+        "sourceFile": "nyushi_rika_jikken.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_jikken-007",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "器具の使い方",
+      "prompt": "上皿てんびんを使う前、両皿が空の状態で何をする？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "最初に空の皿でつり合うよう調整すると、質量のずれを防げます。",
+      "choices": [
+        {
+          "value": "水平な台でつり合いを調整する",
+          "display": "水平な台でつり合いを調整する"
+        },
+        {
+          "value": "片方の皿だけを押さえて固定する",
+          "display": "片方の皿だけを押さえて固定する"
+        },
+        {
+          "value": "調整せずに試料を載せる",
+          "display": "調整せずに試料を載せる"
+        }
+      ],
+      "answer": "水平な台でつり合いを調整する",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・理科の実験",
+        "sourceFile": "nyushi_rika_jikken.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_jikken-008",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "器具の使い方",
+      "prompt": "上皿てんびんの分銅は何でつまむ？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "分銅に手の脂や汚れが付かないよう、ピンセットを使います。",
+      "choices": [
+        {
+          "value": "ぬれた指",
+          "display": "ぬれた指"
+        },
+        {
+          "value": "ピンセット",
+          "display": "ピンセット"
+        },
+        {
+          "value": "磁石",
+          "display": "磁石"
+        }
+      ],
+      "answer": "ピンセット",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・理科の実験",
+        "sourceFile": "nyushi_rika_jikken.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_jikken-009",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "器具の使い方",
+      "prompt": "容器に入れた粉末だけの質量を、引き算で求めるには？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "全体の質量は容器と粉末の質量の和なので、容器の分を引きます。",
+      "choices": [
+        {
+          "value": "全体の質量に容器の質量を足す",
+          "display": "全体の質量に容器の質量を足す"
+        },
+        {
+          "value": "全体の質量を容器の質量で割る",
+          "display": "全体の質量を容器の質量で割る"
+        },
+        {
+          "value": "全体の質量から容器の質量を引く",
+          "display": "全体の質量から容器の質量を引く"
+        }
+      ],
+      "answer": "全体の質量から容器の質量を引く",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・理科の実験",
+        "sourceFile": "nyushi_rika_jikken.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_jikken-010",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "器具の使い方",
+      "prompt": "加熱中の湯の温度を測るとき、温度計の先はどこに置く？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "温度計の先を容器から離して湯に入れ、湯自体の温度を測ります。",
+      "choices": [
+        {
+          "value": "底にも壁にも触れない湯の中",
+          "display": "底にも壁にも触れない湯の中"
+        },
+        {
+          "value": "ビーカーの底に押し当てる",
+          "display": "ビーカーの底に押し当てる"
+        },
+        {
+          "value": "湯のすぐ上の空気中",
+          "display": "湯のすぐ上の空気中"
+        }
+      ],
+      "answer": "底にも壁にも触れない湯の中",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・理科の実験",
+        "sourceFile": "nyushi_rika_jikken.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_jikken-011",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "器具の使い方",
+      "prompt": "ろうとで液をこすとき、液は何を伝わせて入れる？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "ガラス棒を伝わせると、液がはねたり一度に流れ込んだりするのを防げます。",
+      "choices": [
+        {
+          "value": "温度計",
+          "display": "温度計"
+        },
+        {
+          "value": "ガラス棒",
+          "display": "ガラス棒"
+        },
+        {
+          "value": "薬さじ",
+          "display": "薬さじ"
+        }
+      ],
+      "answer": "ガラス棒",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・理科の実験",
+        "sourceFile": "nyushi_rika_jikken.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_jikken-012",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "器具の使い方",
+      "prompt": "ろ過の際、ろうとの足の先はどこに当てる？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "ろ液をビーカーの内壁に沿わせると、液が飛び散りにくくなります。",
+      "choices": [
+        {
+          "value": "受けるビーカーの外壁",
+          "display": "受けるビーカーの外壁"
+        },
+        {
+          "value": "ろ紙の上端",
+          "display": "ろ紙の上端"
+        },
+        {
+          "value": "受けるビーカーの内壁",
+          "display": "受けるビーカーの内壁"
+        }
+      ],
+      "answer": "受けるビーカーの内壁",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・理科の実験",
+        "sourceFile": "nyushi_rika_jikken.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_jikken-013",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "器具の使い方",
+      "prompt": "ろ紙から液があふれないよう、ろ過中の液面はどうする？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "液がろ紙の縁を越えると、固体がろ紙を通らずにろ液へ混ざります。",
+      "choices": [
+        {
+          "value": "ろ紙の縁より下に保つ",
+          "display": "ろ紙の縁より下に保つ"
+        },
+        {
+          "value": "ろ紙の縁より上に保つ",
+          "display": "ろ紙の縁より上に保つ"
+        },
+        {
+          "value": "ろうとの縁まで満たす",
+          "display": "ろうとの縁まで満たす"
+        }
+      ],
+      "answer": "ろ紙の縁より下に保つ",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・理科の実験",
+        "sourceFile": "nyushi_rika_jikken.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_jikken-014",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "器具の使い方",
+      "prompt": "砂と水の混合物をろ過した後、砂は主にどこに残る？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "水はろ紙を通りますが、水に溶けていない砂の粒はろ紙に残ります。",
+      "choices": [
+        {
+          "value": "受けるビーカーの底",
+          "display": "受けるビーカーの底"
+        },
+        {
+          "value": "ろ紙の上",
+          "display": "ろ紙の上"
+        },
+        {
+          "value": "ガラス棒の内部",
+          "display": "ガラス棒の内部"
+        }
+      ],
+      "answer": "ろ紙の上",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・理科の実験",
+        "sourceFile": "nyushi_rika_jikken.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_jikken-015",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "器具の使い方",
+      "prompt": "ろ紙をろうとに密着させるには、注ぐ前にどうする？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "少量の水で湿らせると、ろ紙がろうとの壁に密着しやすくなります。",
+      "choices": [
+        {
+          "value": "ろ紙に油を塗る",
+          "display": "ろ紙に油を塗る"
+        },
+        {
+          "value": "ろ紙に大きな穴をあける",
+          "display": "ろ紙に大きな穴をあける"
+        },
+        {
+          "value": "ろ紙を少量の水で湿らせる",
+          "display": "ろ紙を少量の水で湿らせる"
+        }
+      ],
+      "answer": "ろ紙を少量の水で湿らせる",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・理科の実験",
+        "sourceFile": "nyushi_rika_jikken.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_jikken-016",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "器具の使い方",
+      "prompt": "顕微鏡で標本を探すとき、最初に選ぶ対物レンズは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "低倍率では視野が広く、観察したい部分を見つけやすくなります。",
+      "choices": [
+        {
+          "value": "倍率が最も低いもの",
+          "display": "倍率が最も低いもの"
+        },
+        {
+          "value": "倍率が最も高いもの",
+          "display": "倍率が最も高いもの"
+        },
+        {
+          "value": "長さが最も長いもの",
+          "display": "長さが最も長いもの"
+        }
+      ],
+      "answer": "倍率が最も低いもの",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・理科の実験",
+        "sourceFile": "nyushi_rika_jikken.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_jikken-017",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "器具の使い方",
+      "prompt": "顕微鏡で対物レンズを標本に近づけるとき、どこから見る？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "真横からすき間を見て、対物レンズとプレパラートがぶつかるのを防ぎます。",
+      "choices": [
+        {
+          "value": "接眼レンズから",
+          "display": "接眼レンズから"
+        },
+        {
+          "value": "真横から",
+          "display": "真横から"
+        },
+        {
+          "value": "反射鏡の裏から",
+          "display": "反射鏡の裏から"
+        }
+      ],
+      "answer": "真横から",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・理科の実験",
+        "sourceFile": "nyushi_rika_jikken.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_jikken-018",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "器具の使い方",
+      "prompt": "顕微鏡の視野で左にある像を中央へ移すには標本をどちらへ動かす？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "顕微鏡の像は上下左右が逆なので、標本を左へ動かすと像は右へ動きます。",
+      "choices": [
+        {
+          "value": "右",
+          "display": "右"
+        },
+        {
+          "value": "手前",
+          "display": "手前"
+        },
+        {
+          "value": "左",
+          "display": "左"
+        }
+      ],
+      "answer": "左",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・理科の実験",
+        "sourceFile": "nyushi_rika_jikken.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_jikken-019",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "器具の使い方",
+      "prompt": "顕微鏡で対物レンズの倍率を上げると、見える範囲はどうなる？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "高倍率では一部分が大きく見える分、実際に見える範囲は狭くなります。",
+      "choices": [
+        {
+          "value": "狭くなる",
+          "display": "狭くなる"
+        },
+        {
+          "value": "広くなる",
+          "display": "広くなる"
+        },
+        {
+          "value": "変わらない",
+          "display": "変わらない"
+        }
+      ],
+      "answer": "狭くなる",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・理科の実験",
+        "sourceFile": "nyushi_rika_jikken.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_jikken-020",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "器具の使い方",
+      "prompt": "水滴にかけるカバーガラスに気泡を入れにくい置き方は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "片端からゆっくり倒すと、空気が反対側へ逃げやすくなります。",
+      "choices": [
+        {
+          "value": "真上から水平に落とす",
+          "display": "真上から水平に落とす"
+        },
+        {
+          "value": "片端を水滴に触れさせ、ゆっくり倒す",
+          "display": "片端を水滴に触れさせ、ゆっくり倒す"
+        },
+        {
+          "value": "水滴をかき混ぜながら押し付ける",
+          "display": "水滴をかき混ぜながら押し付ける"
+        }
+      ],
+      "answer": "片端を水滴に触れさせ、ゆっくり倒す",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・理科の実験",
+        "sourceFile": "nyushi_rika_jikken.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_jikken-021",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "器具の使い方",
+      "prompt": "双眼実体顕微鏡で両眼の視野がずれるときは、何を調整する？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "左右の鏡筒を目の間隔に合わせ、左右の視野が一つに重なるようにします。",
+      "choices": [
+        {
+          "value": "観察物の重さ",
+          "display": "観察物の重さ"
+        },
+        {
+          "value": "対物レンズの汚れ",
+          "display": "対物レンズの汚れ"
+        },
+        {
+          "value": "左右の鏡筒の間隔",
+          "display": "左右の鏡筒の間隔"
+        }
+      ],
+      "answer": "左右の鏡筒の間隔",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・理科の実験",
+        "sourceFile": "nyushi_rika_jikken.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_jikken-022",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "器具の使い方",
+      "prompt": "葉の表面を双眼実体顕微鏡で観察するとき、光はどこから当てる？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "葉の表面の形を見るには、観察する面に光を当て、反射した光を観察します。",
+      "choices": [
+        {
+          "value": "葉の表面側",
+          "display": "葉の表面側"
+        },
+        {
+          "value": "台の下だけ",
+          "display": "台の下だけ"
+        },
+        {
+          "value": "接眼レンズの上から鏡筒内へ",
+          "display": "接眼レンズの上から鏡筒内へ"
+        }
+      ],
+      "answer": "葉の表面側",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・理科の実験",
+        "sourceFile": "nyushi_rika_jikken.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_jikken-023",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "器具の使い方",
+      "prompt": "蒸留で蒸気を液体に戻す役目を持つ器具は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "冷却器で蒸気を冷やすと、蒸気が液体になります。",
+      "choices": [
+        {
+          "value": "薬包紙",
+          "display": "薬包紙"
+        },
+        {
+          "value": "冷却器",
+          "display": "冷却器"
+        },
+        {
+          "value": "メスシリンダー",
+          "display": "メスシリンダー"
+        }
+      ],
+      "answer": "冷却器",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・理科の実験",
+        "sourceFile": "nyushi_rika_jikken.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_jikken-024",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "器具の使い方",
+      "prompt": "蒸留で枝付きフラスコから出る蒸気の温度は、どこで測る？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "枝へ流れ込む蒸気の温度を測るため、温度計の感温部をその高さに合わせます。",
+      "choices": [
+        {
+          "value": "液に沈めた位置",
+          "display": "液に沈めた位置"
+        },
+        {
+          "value": "冷却器の水槽の底",
+          "display": "冷却器の水槽の底"
+        },
+        {
+          "value": "枝の付け根の高さ",
+          "display": "枝の付け根の高さ"
+        }
+      ],
+      "answer": "枝の付け根の高さ",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・理科の実験",
+        "sourceFile": "nyushi_rika_jikken.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_jikken-025",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "器具の使い方",
+      "prompt": "液体の濃度を変えずにかき混ぜるのに適した器具は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "ガラス棒を使うと、別の物を加えずに液をかき混ぜられます。",
+      "choices": [
+        {
+          "value": "ガラス棒",
+          "display": "ガラス棒"
+        },
+        {
+          "value": "ろ紙",
+          "display": "ろ紙"
+        },
+        {
+          "value": "薬包紙",
+          "display": "薬包紙"
+        }
+      ],
+      "answer": "ガラス棒",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・理科の実験",
+        "sourceFile": "nyushi_rika_jikken.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_jikken-026",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "器具の使い方",
+      "prompt": "高温から冷ます途中のビーカーを移すには、何を使う？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "ビーカーばさみで固定して持つと、直接手に触れずに移せます。",
+      "choices": [
+        {
+          "value": "薬さじ",
+          "display": "薬さじ"
+        },
+        {
+          "value": "ビーカーばさみ",
+          "display": "ビーカーばさみ"
+        },
+        {
+          "value": "ろうと",
+          "display": "ろうと"
+        }
+      ],
+      "answer": "ビーカーばさみ",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・理科の実験",
+        "sourceFile": "nyushi_rika_jikken.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_jikken-027",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "器具の使い方",
+      "prompt": "試験管の液を手で支えずに少量加熱するには？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "試験管ばさみを使えば、加熱したガラスに直接触れずに済みます。",
+      "choices": [
+        {
+          "value": "ゴム栓を手で持つ",
+          "display": "ゴム栓を手で持つ"
+        },
+        {
+          "value": "薬包紙で包んで持つ",
+          "display": "薬包紙で包んで持つ"
+        },
+        {
+          "value": "試験管ばさみで持つ",
+          "display": "試験管ばさみで持つ"
+        }
+      ],
+      "answer": "試験管ばさみで持つ",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・理科の実験",
+        "sourceFile": "nyushi_rika_jikken.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_jikken-028",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "器具の使い方",
+      "prompt": "乾いた粉末薬品を別の容器に少量移し取るには？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "粉末をすくい取るときは、清潔で乾いた薬さじを使います。",
+      "choices": [
+        {
+          "value": "薬さじ",
+          "display": "薬さじ"
+        },
+        {
+          "value": "駒込ピペット",
+          "display": "駒込ピペット"
+        },
+        {
+          "value": "メスシリンダー",
+          "display": "メスシリンダー"
+        }
+      ],
+      "answer": "薬さじ",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・理科の実験",
+        "sourceFile": "nyushi_rika_jikken.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_jikken-029",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "器具の使い方",
+      "prompt": "電流計の＋端子は、電源のどちら側につなぐ？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "電流計には電源の＋極側から＋端子へ電流が入るようにつなぎます。",
+      "choices": [
+        {
+          "value": "－極側",
+          "display": "－極側"
+        },
+        {
+          "value": "＋極側",
+          "display": "＋極側"
+        },
+        {
+          "value": "測定回路につながない",
+          "display": "測定回路につながない"
+        }
+      ],
+      "answer": "＋極側",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・理科の実験",
+        "sourceFile": "nyushi_rika_jikken.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_jikken-030",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "器具の使い方",
+      "prompt": "回路の抵抗器両端の電圧を測るとき、電圧計はどうつなぐ？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "抵抗器の両端の電位差を測るには、電圧計を両端に並列につなぎます。",
+      "choices": [
+        {
+          "value": "抵抗器と直列につなぐ",
+          "display": "抵抗器と直列につなぐ"
+        },
+        {
+          "value": "端子を両方とも抵抗器の同じ側につなぐ",
+          "display": "端子を両方とも抵抗器の同じ側につなぐ"
+        },
+        {
+          "value": "抵抗器と並列につなぐ",
+          "display": "抵抗器と並列につなぐ"
+        }
+      ],
+      "answer": "抵抗器と並列につなぐ",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・理科の実験",
+        "sourceFile": "nyushi_rika_jikken.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_jikken-031",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "試薬と色の変化",
+      "prompt": "酸性の水溶液にBTB溶液を加えると何色になる？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "BTB溶液は酸性で黄色、中性で緑色、アルカリ性で青色になります。",
+      "choices": [
+        {
+          "value": "黄色",
+          "display": "黄色"
+        },
+        {
+          "value": "緑色",
+          "display": "緑色"
+        },
+        {
+          "value": "青色",
+          "display": "青色"
+        }
+      ],
+      "answer": "黄色",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・理科の実験",
+        "sourceFile": "nyushi_rika_jikken.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_jikken-032",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "試薬と色の変化",
+      "prompt": "pHが7の水溶液は何性？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "pH7は中性を示します。",
+      "choices": [
+        {
+          "value": "酸性",
+          "display": "酸性"
+        },
+        {
+          "value": "中性",
+          "display": "中性"
+        },
+        {
+          "value": "アルカリ性",
+          "display": "アルカリ性"
+        }
+      ],
+      "answer": "中性",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・理科の実験",
+        "sourceFile": "nyushi_rika_jikken.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_jikken-033",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "試薬と色の変化",
+      "prompt": "アルカリ性の水溶液にBTB溶液を加えると何色になる？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "BTB溶液が青色を示すとき、水溶液はアルカリ性です。",
+      "choices": [
+        {
+          "value": "黄色",
+          "display": "黄色"
+        },
+        {
+          "value": "赤色",
+          "display": "赤色"
+        },
+        {
+          "value": "青色",
+          "display": "青色"
+        }
+      ],
+      "answer": "青色",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・理科の実験",
+        "sourceFile": "nyushi_rika_jikken.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_jikken-034",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "対照実験",
+      "prompt": "同じ球を使い、砂の状態を同じにして、落とす高さだけを変える。高い位置から落としたとき、できるくぼみはどうなる？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "同じ球を同じ状態の砂に落とし、高さだけを高くすると、球が砂にぶつかるときの速さが大きくなるため、くぼみも大きくなります。",
+      "choices": [
+        {
+          "value": "小さくなる",
+          "display": "小さくなる"
+        },
+        {
+          "value": "変わらない",
+          "display": "変わらない"
+        },
+        {
+          "value": "大きくなる",
+          "display": "大きくなる"
+        }
+      ],
+      "answer": "大きくなる",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・差し替え問題",
+        "sourceFile": "nyushi_rika_jikken.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_jikken-035",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "試薬と色の変化",
+      "prompt": "赤色リトマス紙を石灰水につけると何色になる？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "石灰水はアルカリ性なので、赤色リトマス紙を青色に変えます。",
+      "choices": [
+        {
+          "value": "赤色",
+          "display": "赤色"
+        },
+        {
+          "value": "青色",
+          "display": "青色"
+        },
+        {
+          "value": "黄色",
+          "display": "黄色"
+        }
+      ],
+      "answer": "青色",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・理科の実験",
+        "sourceFile": "nyushi_rika_jikken.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_jikken-036",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "試薬と色の変化",
+      "prompt": "赤と青のリトマス紙を中性の水溶液につけるとどうなる？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "中性では、赤色と青色のリトマス紙はそれぞれ元の色を保ちます。",
+      "choices": [
+        {
+          "value": "どちらも緑色になる",
+          "display": "どちらも緑色になる"
+        },
+        {
+          "value": "どちらも赤色になる",
+          "display": "どちらも赤色になる"
+        },
+        {
+          "value": "どちらも変色しない",
+          "display": "どちらも変色しない"
+        }
+      ],
+      "answer": "どちらも変色しない",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・理科の実験",
+        "sourceFile": "nyushi_rika_jikken.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_jikken-037",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "試薬と色の変化",
+      "prompt": "青色リトマス紙だけが赤に変わった液の性質は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "酸性では青色リトマス紙が赤に変わり、赤色の方はそのままです。",
+      "choices": [
+        {
+          "value": "酸性",
+          "display": "酸性"
+        },
+        {
+          "value": "中性",
+          "display": "中性"
+        },
+        {
+          "value": "アルカリ性",
+          "display": "アルカリ性"
+        }
+      ],
+      "answer": "酸性",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・理科の実験",
+        "sourceFile": "nyushi_rika_jikken.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_jikken-038",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "試薬と色の変化",
+      "prompt": "強いアルカリ性を示す水溶液のpHで適切なものは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "pHは中性の7より大きいとアルカリ性で、値が大きいほどその性質が強くなります。",
+      "choices": [
+        {
+          "value": "7",
+          "display": "7"
+        },
+        {
+          "value": "13",
+          "display": "13"
+        },
+        {
+          "value": "2",
+          "display": "2"
+        }
+      ],
+      "answer": "13",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・理科の実験",
+        "sourceFile": "nyushi_rika_jikken.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_jikken-039",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "試薬と色の変化",
+      "prompt": "中性の水を調べるとき、色見本と照合してpHを調べる試験紙は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "pH試験紙は、液をつけて現れた色を色見本と比べて読み取ります。",
+      "choices": [
+        {
+          "value": "赤色リトマス紙",
+          "display": "赤色リトマス紙"
+        },
+        {
+          "value": "塩化コバルト紙",
+          "display": "塩化コバルト紙"
+        },
+        {
+          "value": "pH試験紙",
+          "display": "pH試験紙"
+        }
+      ],
+      "answer": "pH試験紙",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・理科の実験",
+        "sourceFile": "nyushi_rika_jikken.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_jikken-040",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "試薬と色の変化",
+      "prompt": "うすい水酸化ナトリウム水溶液にフェノールフタレイン溶液を加えると？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "フェノールフタレインはアルカリ性で赤色（赤紫色）になります。",
+      "choices": [
+        {
+          "value": "赤色（赤紫色）になる",
+          "display": "赤色（赤紫色）になる"
+        },
+        {
+          "value": "黄色になる",
+          "display": "黄色になる"
+        },
+        {
+          "value": "無色のままである",
+          "display": "無色のままである"
+        }
+      ],
+      "answer": "赤色（赤紫色）になる",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・理科の実験",
+        "sourceFile": "nyushi_rika_jikken.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_jikken-041",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "試薬と色の変化",
+      "prompt": "塩酸にフェノールフタレイン溶液を加えるとどうなる？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "フェノールフタレインは酸性の水溶液中では無色です。",
+      "choices": [
+        {
+          "value": "青色になる",
+          "display": "青色になる"
+        },
+        {
+          "value": "無色のまま",
+          "display": "無色のまま"
+        },
+        {
+          "value": "赤色になる",
+          "display": "赤色になる"
+        }
+      ],
+      "answer": "無色のまま",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・理科の実験",
+        "sourceFile": "nyushi_rika_jikken.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_jikken-042",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "器具の使い方",
+      "prompt": "棒磁石のまわりの磁界のようすを調べるときに使う粉は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "鉄粉をまくと、棒磁石のまわりの磁界に沿って並び、磁界のようすが見えます。",
+      "choices": [
+        {
+          "value": "砂糖",
+          "display": "砂糖"
+        },
+        {
+          "value": "鉄粉",
+          "display": "鉄粉"
+        },
+        {
+          "value": "食塩",
+          "display": "食塩"
+        }
+      ],
+      "answer": "鉄粉",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・差し替え問題",
+        "sourceFile": "nyushi_rika_jikken.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_jikken-043",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "試薬と色の変化",
+      "prompt": "冷ました米粒をつぶし、デンプンの有無を調べる試薬は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "ヨウ素液はデンプンと反応し、青紫色を示します。",
+      "choices": [
+        {
+          "value": "ヨウ素液",
+          "display": "ヨウ素液"
+        },
+        {
+          "value": "BTB溶液",
+          "display": "BTB溶液"
+        },
+        {
+          "value": "石灰水",
+          "display": "石灰水"
+        }
+      ],
+      "answer": "ヨウ素液",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・理科の実験",
+        "sourceFile": "nyushi_rika_jikken.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_jikken-044",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "試薬と色の変化",
+      "prompt": "デンプンにヨウ素液を加えると何色を示す？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "ヨウ素液はデンプンがあると青紫色を示します。",
+      "choices": [
+        {
+          "value": "薄い桃色",
+          "display": "薄い桃色"
+        },
+        {
+          "value": "青紫色",
+          "display": "青紫色"
+        },
+        {
+          "value": "緑色",
+          "display": "緑色"
+        }
+      ],
+      "answer": "青紫色",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・理科の実験",
+        "sourceFile": "nyushi_rika_jikken.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_jikken-045",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "試薬と色の変化",
+      "prompt": "ブドウ糖水溶液にヨウ素液を加えるとどうなる？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "ブドウ糖はデンプンではないので、ヨウ素液で青紫色になりません。",
+      "choices": [
+        {
+          "value": "青紫色になる",
+          "display": "青紫色になる"
+        },
+        {
+          "value": "赤色の沈殿ができる",
+          "display": "赤色の沈殿ができる"
+        },
+        {
+          "value": "ヨウ素液の黄褐色のまま",
+          "display": "ヨウ素液の黄褐色のまま"
+        }
+      ],
+      "answer": "ヨウ素液の黄褐色のまま",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・理科の実験",
+        "sourceFile": "nyushi_rika_jikken.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_jikken-046",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "試薬と色の変化",
+      "prompt": "デンプンで青紫色になったヨウ素液を加熱すると、色はどうなる？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "加熱するとデンプンとヨウ素の結びつきが弱まり、青紫色が薄くなります。",
+      "choices": [
+        {
+          "value": "薄くなる",
+          "display": "薄くなる"
+        },
+        {
+          "value": "より濃くなる",
+          "display": "より濃くなる"
+        },
+        {
+          "value": "鮮やかな赤に変わる",
+          "display": "鮮やかな赤に変わる"
+        }
+      ],
+      "answer": "薄くなる",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・理科の実験",
+        "sourceFile": "nyushi_rika_jikken.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_jikken-047",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "試薬と色の変化",
+      "prompt": "ブドウ糖水溶液にベネジクト液を加えて加熱すると？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "ブドウ糖はベネジクト液と反応し、赤褐色の沈殿を生じます。",
+      "choices": [
+        {
+          "value": "白色の結晶ができる",
+          "display": "白色の結晶ができる"
+        },
+        {
+          "value": "赤褐色の沈殿ができる",
+          "display": "赤褐色の沈殿ができる"
+        },
+        {
+          "value": "青紫色に澄む",
+          "display": "青紫色に澄む"
+        }
+      ],
+      "answer": "赤褐色の沈殿ができる",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・理科の実験",
+        "sourceFile": "nyushi_rika_jikken.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_jikken-048",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "試薬と色の変化",
+      "prompt": "水にベネジクト液を加えて加熱しても赤褐色の沈殿が出ないのはなぜ？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "ベネジクト液はブドウ糖などの還元糖があると加熱時に沈殿を生じます。",
+      "choices": [
+        {
+          "value": "水がBTB溶液を青くするから",
+          "display": "水がBTB溶液を青くするから"
+        },
+        {
+          "value": "加熱すると糖が必ず分解するから",
+          "display": "加熱すると糖が必ず分解するから"
+        },
+        {
+          "value": "水には反応する糖が含まれないから",
+          "display": "水には反応する糖が含まれないから"
+        }
+      ],
+      "answer": "水には反応する糖が含まれないから",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・理科の実験",
+        "sourceFile": "nyushi_rika_jikken.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_jikken-049",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "試薬と色の変化",
+      "prompt": "砂糖水との区別に、加熱してベネジクト液の反応を使える溶液は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "ブドウ糖は反応しますが、加水分解していないショ糖は通常の試験では反応しません。",
+      "choices": [
+        {
+          "value": "ブドウ糖水溶液",
+          "display": "ブドウ糖水溶液"
+        },
+        {
+          "value": "食塩水",
+          "display": "食塩水"
+        },
+        {
+          "value": "精製水",
+          "display": "精製水"
+        }
+      ],
+      "answer": "ブドウ糖水溶液",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・理科の実験",
+        "sourceFile": "nyushi_rika_jikken.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_jikken-050",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "安全",
+      "prompt": "液体を加熱している試験管の口は、どこに向ける？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "加熱中に液体がはねることがあるため、試験管の口は人のいない方へ向けます。",
+      "choices": [
+        {
+          "value": "自分の方",
+          "display": "自分の方"
+        },
+        {
+          "value": "人のいない方",
+          "display": "人のいない方"
+        },
+        {
+          "value": "真上",
+          "display": "真上"
+        }
+      ],
+      "answer": "人のいない方",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2入試・実験の安全",
+        "sourceFile": "nyushi_rika_jikken.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_jikken-051",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "試薬と色の変化",
+      "prompt": "白い無水硫酸銅に水を加えると何色になる？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "無水硫酸銅は水を取り込むと青色になります。",
+      "choices": [
+        {
+          "value": "黒色",
+          "display": "黒色"
+        },
+        {
+          "value": "赤褐色",
+          "display": "赤褐色"
+        },
+        {
+          "value": "青色",
+          "display": "青色"
+        }
+      ],
+      "answer": "青色",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・理科の実験",
+        "sourceFile": "nyushi_rika_jikken.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_jikken-052",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "試薬と色の変化",
+      "prompt": "塩酸に硝酸銀水溶液を加えると、何色の沈殿ができる？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "銀イオンと塩化物イオンが結び付き、白い塩化銀ができます。",
+      "choices": [
+        {
+          "value": "白色",
+          "display": "白色"
+        },
+        {
+          "value": "赤色",
+          "display": "赤色"
+        },
+        {
+          "value": "青色",
+          "display": "青色"
+        }
+      ],
+      "answer": "白色",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・理科の実験",
+        "sourceFile": "nyushi_rika_jikken.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_jikken-053",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "試薬と色の変化",
+      "prompt": "葉のヨウ素反応を見やすくするため、葉の緑色を除く操作は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "葉緑素を除くと、ヨウ素液による青紫色が見分けやすくなります。",
+      "choices": [
+        {
+          "value": "食塩水で葉を青く染める",
+          "display": "食塩水で葉を青く染める"
+        },
+        {
+          "value": "エタノールに浸して葉緑素を取り除く",
+          "display": "エタノールに浸して葉緑素を取り除く"
+        },
+        {
+          "value": "ヨウ素液を先につけて葉緑素を増やす",
+          "display": "ヨウ素液を先につけて葉緑素を増やす"
+        }
+      ],
+      "answer": "エタノールに浸して葉緑素を取り除く",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・理科の実験",
+        "sourceFile": "nyushi_rika_jikken.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_jikken-054",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "試薬と色の変化",
+      "prompt": "葉を脱色した後、水で洗ってからヨウ素液を加えるのはなぜ？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "脱色に使ったエタノールを除いてから、ヨウ素液でデンプンを調べます。",
+      "choices": [
+        {
+          "value": "葉に新たなデンプンを加えるため",
+          "display": "葉に新たなデンプンを加えるため"
+        },
+        {
+          "value": "ヨウ素液の代わりに水で染めるため",
+          "display": "ヨウ素液の代わりに水で染めるため"
+        },
+        {
+          "value": "残ったエタノールを洗い流すため",
+          "display": "残ったエタノールを洗い流すため"
+        }
+      ],
+      "answer": "残ったエタノールを洗い流すため",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・理科の実験",
+        "sourceFile": "nyushi_rika_jikken.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_jikken-055",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "試薬と色の変化",
+      "prompt": "植物の導管の位置を赤く確認するには何を吸わせる？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "吸い上げられた色水が通った部分を観察すると、導管の位置が分かります。",
+      "choices": [
+        {
+          "value": "赤い色水",
+          "display": "赤い色水"
+        },
+        {
+          "value": "透明な精製水",
+          "display": "透明な精製水"
+        },
+        {
+          "value": "無色の食塩水",
+          "display": "無色の食塩水"
+        }
+      ],
+      "answer": "赤い色水",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・理科の実験",
+        "sourceFile": "nyushi_rika_jikken.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_jikken-056",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "試薬と色の変化",
+      "prompt": "たまねぎの表皮細胞の核を染めるのに用いる液は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "酢酸カーミン液で核を赤く染めると、細胞の中で見つけやすくなります。",
+      "choices": [
+        {
+          "value": "ヨウ素液",
+          "display": "ヨウ素液"
+        },
+        {
+          "value": "酢酸カーミン液",
+          "display": "酢酸カーミン液"
+        },
+        {
+          "value": "フェノールフタレイン溶液",
+          "display": "フェノールフタレイン溶液"
+        }
+      ],
+      "answer": "酢酸カーミン液",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・理科の実験",
+        "sourceFile": "nyushi_rika_jikken.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_jikken-057",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "試薬と色の変化",
+      "prompt": "酢酸オルセイン液で根の先の分裂中の細胞を染めると何が見やすい？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "酢酸オルセイン液で染色体が染まり、分裂の各段階を見分けやすくなります。",
+      "choices": [
+        {
+          "value": "細胞壁の厚さ",
+          "display": "細胞壁の厚さ"
+        },
+        {
+          "value": "根から出る気泡",
+          "display": "根から出る気泡"
+        },
+        {
+          "value": "染色体",
+          "display": "染色体"
+        }
+      ],
+      "answer": "染色体",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・理科の実験",
+        "sourceFile": "nyushi_rika_jikken.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_jikken-058",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "試薬と色の変化",
+      "prompt": "黄色のBTB液に水草を入れて光を当てると緑色に。なぜ？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "光合成で溶けていた二酸化炭素が減ると、液の酸性が弱まり中性に近づきます。",
+      "choices": [
+        {
+          "value": "水中の二酸化炭素が減った",
+          "display": "水中の二酸化炭素が減った"
+        },
+        {
+          "value": "水中の二酸化炭素が増えた",
+          "display": "水中の二酸化炭素が増えた"
+        },
+        {
+          "value": "水中のデンプンが減った",
+          "display": "水中のデンプンが減った"
+        }
+      ],
+      "answer": "水中の二酸化炭素が減った",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・理科の実験",
+        "sourceFile": "nyushi_rika_jikken.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_jikken-059",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "試薬と色の変化",
+      "prompt": "うすい水酸化ナトリウム水溶液にBTB溶液を入れ、塩酸で中和すると何色になる？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "中和点では液がほぼ中性になり、BTB溶液は青色から緑色になります。",
+      "choices": [
+        {
+          "value": "青色のまま",
+          "display": "青色のまま"
+        },
+        {
+          "value": "緑色",
+          "display": "緑色"
+        },
+        {
+          "value": "赤色",
+          "display": "赤色"
+        }
+      ],
+      "answer": "緑色",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・理科の実験",
+        "sourceFile": "nyushi_rika_jikken.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_jikken-060",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "試薬と色の変化",
+      "prompt": "ムラサキキャベツの抽出液にうすい食酢を加えると何色に近づく？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "ムラサキキャベツの色素は酸性では赤みを帯びます。",
+      "choices": [
+        {
+          "value": "緑色",
+          "display": "緑色"
+        },
+        {
+          "value": "青色",
+          "display": "青色"
+        },
+        {
+          "value": "赤色",
+          "display": "赤色"
+        }
+      ],
+      "answer": "赤色",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・理科の実験",
+        "sourceFile": "nyushi_rika_jikken.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_jikken-061",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "気体の集め方と鑑別",
+      "prompt": "水に溶けにくい気体を、空気が混ざりにくいように集める方法は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "水で満たした容器に気体を入れ、水を押し出して集めます。",
+      "choices": [
+        {
+          "value": "水上置換法",
+          "display": "水上置換法"
+        },
+        {
+          "value": "上方置換法",
+          "display": "上方置換法"
+        },
+        {
+          "value": "下方置換法",
+          "display": "下方置換法"
+        }
+      ],
+      "answer": "水上置換法",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・理科の実験",
+        "sourceFile": "nyushi_rika_jikken.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_jikken-062",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "気体の集め方と鑑別",
+      "prompt": "水によく溶け、同じ条件の空気より軽い気体の集め方は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "水には溶けやすいので水を使わず、容器の上側に向けて気体を入れます。",
+      "choices": [
+        {
+          "value": "下方置換法",
+          "display": "下方置換法"
+        },
+        {
+          "value": "上方置換法",
+          "display": "上方置換法"
+        },
+        {
+          "value": "水上置換法",
+          "display": "水上置換法"
+        }
+      ],
+      "answer": "上方置換法",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・理科の実験",
+        "sourceFile": "nyushi_rika_jikken.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_jikken-063",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "気体の集め方と鑑別",
+      "prompt": "水によく溶け、同じ条件の空気より重い気体の集め方は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "気体を容器の下側からため、空気を上へ押し出します。",
+      "choices": [
+        {
+          "value": "上方置換法",
+          "display": "上方置換法"
+        },
+        {
+          "value": "水上置換法",
+          "display": "水上置換法"
+        },
+        {
+          "value": "下方置換法",
+          "display": "下方置換法"
+        }
+      ],
+      "answer": "下方置換法",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・理科の実験",
+        "sourceFile": "nyushi_rika_jikken.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_jikken-064",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "器具の使い方",
+      "prompt": "気体発生装置を使う前に、気密性を確かめる目的は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "装置にすき間があると気体を正しく集められないため、発生前に漏れがないか確かめます。",
+      "choices": [
+        {
+          "value": "気体が漏れないか確かめる",
+          "display": "気体が漏れないか確かめる"
+        },
+        {
+          "value": "気体を冷やす",
+          "display": "気体を冷やす"
+        },
+        {
+          "value": "反応を速くする",
+          "display": "反応を速くする"
+        }
+      ],
+      "answer": "気体が漏れないか確かめる",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・理科の実験",
+        "sourceFile": "nyushi_rika_jikken.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_jikken-065",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "気体の集め方と鑑別",
+      "prompt": "水上置換法で集気びんの口はどこに向ける？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "口を水中で下に向け、水の中を上がる気体をびんで受けます。",
+      "choices": [
+        {
+          "value": "水面から出して上向き",
+          "display": "水面から出して上向き"
+        },
+        {
+          "value": "水中で下向き",
+          "display": "水中で下向き"
+        },
+        {
+          "value": "水面に合わせて横向き",
+          "display": "水面に合わせて横向き"
+        }
+      ],
+      "answer": "水中で下向き",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・理科の実験",
+        "sourceFile": "nyushi_rika_jikken.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_jikken-066",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "気体の集め方と鑑別",
+      "prompt": "発生し始めの気体を最初の集気びんに集めない理由は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "気体が発生すると、まず装置内にあった空気が押し出されます。",
+      "choices": [
+        {
+          "value": "最初は水が気体を軽くするから",
+          "display": "最初は水が気体を軽くするから"
+        },
+        {
+          "value": "最初の気体だけが空気より重いから",
+          "display": "最初の気体だけが空気より重いから"
+        },
+        {
+          "value": "装置内にあった空気が混ざるから",
+          "display": "装置内にあった空気が混ざるから"
+        }
+      ],
+      "answer": "装置内にあった空気が混ざるから",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・理科の実験",
+        "sourceFile": "nyushi_rika_jikken.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_jikken-067",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "器具の使い方",
+      "prompt": "薬品の気体のにおいを調べるとき、どうする？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "気体を直接吸い込まないよう、手であおいで少量のにおいを確かめます。",
+      "choices": [
+        {
+          "value": "鼻を容器に近づけて直接かぐ",
+          "display": "鼻を容器に近づけて直接かぐ"
+        },
+        {
+          "value": "手であおいで少しずつかぐ",
+          "display": "手であおいで少しずつかぐ"
+        },
+        {
+          "value": "容器を強く振ってからかぐ",
+          "display": "容器を強く振ってからかぐ"
+        }
+      ],
+      "answer": "手であおいで少しずつかぐ",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・理科の実験",
+        "sourceFile": "nyushi_rika_jikken.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_jikken-068",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "気体の集め方と鑑別",
+      "prompt": "水上置換法で得た気体には、水由来の何が混ざっている？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "気体が水に触れて集められるため、水蒸気を含みます。",
+      "choices": [
+        {
+          "value": "食塩の蒸気",
+          "display": "食塩の蒸気"
+        },
+        {
+          "value": "水蒸気",
+          "display": "水蒸気"
+        },
+        {
+          "value": "二酸化マンガンの粉",
+          "display": "二酸化マンガンの粉"
+        }
+      ],
+      "answer": "水蒸気",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・理科の実験",
+        "sourceFile": "nyushi_rika_jikken.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_jikken-069",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "気体の集め方と鑑別",
+      "prompt": "上方置換法で集気びんはどの向きにする？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "軽い気体はびんの上部にたまり、口から空気を下へ出します。",
+      "choices": [
+        {
+          "value": "口を上に向ける",
+          "display": "口を上に向ける"
+        },
+        {
+          "value": "口を完全に密閉して横向きにする",
+          "display": "口を完全に密閉して横向きにする"
+        },
+        {
+          "value": "口を下に向ける",
+          "display": "口を下に向ける"
+        }
+      ],
+      "answer": "口を下に向ける",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・理科の実験",
+        "sourceFile": "nyushi_rika_jikken.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_jikken-070",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "気体の集め方と鑑別",
+      "prompt": "下方置換法で集気びんはどの向きにする？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "重い気体をびんの下部にため、口から空気を上へ出します。",
+      "choices": [
+        {
+          "value": "口を上に向ける",
+          "display": "口を上に向ける"
+        },
+        {
+          "value": "口を下に向ける",
+          "display": "口を下に向ける"
+        },
+        {
+          "value": "口を完全に密閉して逆さにする",
+          "display": "口を完全に密閉して逆さにする"
+        }
+      ],
+      "answer": "口を上に向ける",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・理科の実験",
+        "sourceFile": "nyushi_rika_jikken.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_jikken-071",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "気体の集め方と鑑別",
+      "prompt": "酸素を空気が混ざりにくい方法で集めるには？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "酸素は水に溶けにくいため、水上置換法が適しています。",
+      "choices": [
+        {
+          "value": "上方置換法",
+          "display": "上方置換法"
+        },
+        {
+          "value": "水上置換法",
+          "display": "水上置換法"
+        },
+        {
+          "value": "ろ過",
+          "display": "ろ過"
+        }
+      ],
+      "answer": "水上置換法",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・理科の実験",
+        "sourceFile": "nyushi_rika_jikken.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_jikken-072",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "気体の集め方と鑑別",
+      "prompt": "水素を水で集められるのはどの性質による？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "水素は水に溶けにくいので、水を押し出して集められます。",
+      "choices": [
+        {
+          "value": "空気より重い",
+          "display": "空気より重い"
+        },
+        {
+          "value": "水と反応して固まる",
+          "display": "水と反応して固まる"
+        },
+        {
+          "value": "水に溶けにくい",
+          "display": "水に溶けにくい"
+        }
+      ],
+      "answer": "水に溶けにくい",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・理科の実験",
+        "sourceFile": "nyushi_rika_jikken.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_jikken-073",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "気体の集め方と鑑別",
+      "prompt": "二酸化炭素を集めるとき、空気との密度差を利用する方法は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "二酸化炭素は空気より重いため、容器に空気を下へ追い出す下方置換法で集めます。",
+      "choices": [
+        {
+          "value": "上方置換法",
+          "display": "上方置換法"
+        },
+        {
+          "value": "水上置換法",
+          "display": "水上置換法"
+        },
+        {
+          "value": "下方置換法",
+          "display": "下方置換法"
+        }
+      ],
+      "answer": "下方置換法",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・理科の実験",
+        "sourceFile": "nyushi_rika_jikken.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_jikken-074",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "気体の集め方と鑑別",
+      "prompt": "アンモニアを集めるとき、空気との密度の違いを利用する方法は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "アンモニアは同じ温度・圧力の空気より軽いため、容器の上側にたまります。",
+      "choices": [
+        {
+          "value": "下方置換法",
+          "display": "下方置換法"
+        },
+        {
+          "value": "上方置換法",
+          "display": "上方置換法"
+        },
+        {
+          "value": "水上置換法",
+          "display": "水上置換法"
+        }
+      ],
+      "answer": "上方置換法",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・理科の実験",
+        "sourceFile": "nyushi_rika_jikken.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_jikken-075",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "器具の使い方",
+      "prompt": "蒸留の冷却器に冷却水を流すとき、入口はどちら？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "冷却器の外側を水で満たすため、冷却水は下側から入れ、上側から出します。",
+      "choices": [
+        {
+          "value": "上側の口",
+          "display": "上側の口"
+        },
+        {
+          "value": "下側の口",
+          "display": "下側の口"
+        },
+        {
+          "value": "どちらの口からでも同じ",
+          "display": "どちらの口からでも同じ"
+        }
+      ],
+      "answer": "下側の口",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・理科の実験",
+        "sourceFile": "nyushi_rika_jikken.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_jikken-076",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "器具の使い方",
+      "prompt": "上皿てんびんで粉末薬品を量るとき、皿を汚さないため何を敷く？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "薬品が皿に直接付かないよう、薬包紙を敷いてから量ります。",
+      "choices": [
+        {
+          "value": "ろ紙",
+          "display": "ろ紙"
+        },
+        {
+          "value": "薬包紙",
+          "display": "薬包紙"
+        },
+        {
+          "value": "ガラス棒",
+          "display": "ガラス棒"
+        }
+      ],
+      "answer": "薬包紙",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・理科の実験",
+        "sourceFile": "nyushi_rika_jikken.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_jikken-077",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "器具の使い方",
+      "prompt": "濃い酸を水でうすめるとき、どちらに酸を加える？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "うすめるときは発熱するため、酸を水に少しずつ加えると飛び散りを防ぎやすくなります。",
+      "choices": [
+        {
+          "value": "酸に水を一度に加える",
+          "display": "酸に水を一度に加える"
+        },
+        {
+          "value": "水に少しずつ加える",
+          "display": "水に少しずつ加える"
+        },
+        {
+          "value": "水と酸を同時に注ぐ",
+          "display": "水と酸を同時に注ぐ"
+        }
+      ],
+      "answer": "水に少しずつ加える",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・理科の実験",
+        "sourceFile": "nyushi_rika_jikken.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_jikken-078",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "器具の使い方",
+      "prompt": "ガラス管をゴム栓に差し込むとき、安全な方法は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "栓と管をぬらして回しながら差すと、ガラス管が割れにくくなります。",
+      "choices": [
+        {
+          "value": "乾いたまま強く押す",
+          "display": "乾いたまま強く押す"
+        },
+        {
+          "value": "ぬらして回しながら差す",
+          "display": "ぬらして回しながら差す"
+        },
+        {
+          "value": "先端を手のひらに向けて押す",
+          "display": "先端を手のひらに向けて押す"
+        }
+      ],
+      "answer": "ぬらして回しながら差す",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・理科の実験",
+        "sourceFile": "nyushi_rika_jikken.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_jikken-079",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "気体の集め方と鑑別",
+      "prompt": "湿らせた赤色リトマス紙をアンモニアに触れさせると？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "アンモニアが水に溶けるとアルカリ性を示します。",
+      "choices": [
+        {
+          "value": "青色に変わる",
+          "display": "青色に変わる"
+        },
+        {
+          "value": "黄色に変わる",
+          "display": "黄色に変わる"
+        },
+        {
+          "value": "赤色のまま",
+          "display": "赤色のまま"
+        }
+      ],
+      "answer": "青色に変わる",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・理科の実験",
+        "sourceFile": "nyushi_rika_jikken.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_jikken-080",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "気体の集め方と鑑別",
+      "prompt": "アンモニアの確認に湿ったリトマス紙を用いる理由は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "アンモニアを紙に含ませた水に溶かすと、アルカリ性がリトマス紙に現れます。",
+      "choices": [
+        {
+          "value": "紙を水だけで青に変えるため",
+          "display": "紙を水だけで青に変えるため"
+        },
+        {
+          "value": "気体を水に溶かして液の性質を調べるため",
+          "display": "気体を水に溶かして液の性質を調べるため"
+        },
+        {
+          "value": "アンモニアを酸素に変えるため",
+          "display": "アンモニアを酸素に変えるため"
+        }
+      ],
+      "answer": "気体を水に溶かして液の性質を調べるため",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・理科の実験",
+        "sourceFile": "nyushi_rika_jikken.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_jikken-081",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "気体の集め方と鑑別",
+      "prompt": "アンモニアを水に溶かした液は何性？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "アンモニア水はアルカリ性を示します。",
+      "choices": [
+        {
+          "value": "酸性",
+          "display": "酸性"
+        },
+        {
+          "value": "中性",
+          "display": "中性"
+        },
+        {
+          "value": "アルカリ性",
+          "display": "アルカリ性"
+        }
+      ],
+      "answer": "アルカリ性",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・理科の実験",
+        "sourceFile": "nyushi_rika_jikken.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_jikken-082",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "気体の集め方と鑑別",
+      "prompt": "純水に二酸化炭素を十分に溶かすと液は何性を示す？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "二酸化炭素の一部は水と反応し、酸性を示す炭酸が生じます。",
+      "choices": [
+        {
+          "value": "酸性",
+          "display": "酸性"
+        },
+        {
+          "value": "アルカリ性",
+          "display": "アルカリ性"
+        },
+        {
+          "value": "中性",
+          "display": "中性"
+        }
+      ],
+      "answer": "酸性",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・理科の実験",
+        "sourceFile": "nyushi_rika_jikken.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_jikken-083",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "気体の集め方と鑑別",
+      "prompt": "酸素・窒素・二酸化炭素のうち、空気に最も多い気体は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "乾燥した空気の体積の約78%を窒素が占めます。",
+      "choices": [
+        {
+          "value": "酸素",
+          "display": "酸素"
+        },
+        {
+          "value": "窒素",
+          "display": "窒素"
+        },
+        {
+          "value": "二酸化炭素",
+          "display": "二酸化炭素"
+        }
+      ],
+      "answer": "窒素",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・理科の実験",
+        "sourceFile": "nyushi_rika_jikken.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_jikken-084",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "気体の集め方と鑑別",
+      "prompt": "水に溶けにくく、空気の約5分の1を占める気体は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "乾燥した空気に含まれる酸素は体積の約21%です。",
+      "choices": [
+        {
+          "value": "水素",
+          "display": "水素"
+        },
+        {
+          "value": "二酸化炭素",
+          "display": "二酸化炭素"
+        },
+        {
+          "value": "酸素",
+          "display": "酸素"
+        }
+      ],
+      "answer": "酸素",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・理科の実験",
+        "sourceFile": "nyushi_rika_jikken.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_jikken-085",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "器具の使い方",
+      "prompt": "電子てんびんで質量を測る前に、表示が0でないときは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "何も載せていないときに表示を0に合わせると、質量を正しく測れます。",
+      "choices": [
+        {
+          "value": "ゼロ点を調整する",
+          "display": "ゼロ点を調整する"
+        },
+        {
+          "value": "表示を無視する",
+          "display": "表示を無視する"
+        },
+        {
+          "value": "試料をのせてから電源を切る",
+          "display": "試料をのせてから電源を切る"
+        }
+      ],
+      "answer": "ゼロ点を調整する",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・理科の実験",
+        "sourceFile": "nyushi_rika_jikken.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_jikken-086",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "気体の集め方と鑑別",
+      "prompt": "気体の体積を目盛り付きの容器で水上置換法により調べるには？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "集めた気体の体積は、容器内に残った水との境目から読み取れます。",
+      "choices": [
+        {
+          "value": "容器の口の厚さを読む",
+          "display": "容器の口の厚さを読む"
+        },
+        {
+          "value": "集まった気体と水の境目を読む",
+          "display": "集まった気体と水の境目を読む"
+        },
+        {
+          "value": "気泡の大きさを目分量で足す",
+          "display": "気泡の大きさを目分量で足す"
+        }
+      ],
+      "answer": "集まった気体と水の境目を読む",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・理科の実験",
+        "sourceFile": "nyushi_rika_jikken.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_jikken-087",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "気体の集め方と鑑別",
+      "prompt": "水素が酸素と反応して燃えるとできる物質は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "水素の燃焼では、水素と酸素が結び付いて水ができます。",
+      "choices": [
+        {
+          "value": "二酸化炭素",
+          "display": "二酸化炭素"
+        },
+        {
+          "value": "アンモニア",
+          "display": "アンモニア"
+        },
+        {
+          "value": "水",
+          "display": "水"
+        }
+      ],
+      "answer": "水",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・理科の実験",
+        "sourceFile": "nyushi_rika_jikken.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_jikken-088",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "気体の集め方と鑑別",
+      "prompt": "空気・水素・酸素のうち、同じ体積なら最も質量が小さいのは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "同じ温度・圧力では、水素の密度は空気や酸素より小さくなります。",
+      "choices": [
+        {
+          "value": "水素",
+          "display": "水素"
+        },
+        {
+          "value": "空気",
+          "display": "空気"
+        },
+        {
+          "value": "酸素",
+          "display": "酸素"
+        }
+      ],
+      "answer": "水素",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・理科の実験",
+        "sourceFile": "nyushi_rika_jikken.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_jikken-089",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "器具の使い方",
+      "prompt": "加熱した試料の質量を測る前に、まずどうする？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "熱いままでは周囲の空気の動きなどで正しく量りにくいため、室温まで冷ましてから測ります。",
+      "choices": [
+        {
+          "value": "熱いうちにすぐ測る",
+          "display": "熱いうちにすぐ測る"
+        },
+        {
+          "value": "室温まで冷ます",
+          "display": "室温まで冷ます"
+        },
+        {
+          "value": "水で急に冷やす",
+          "display": "水で急に冷やす"
+        }
+      ],
+      "answer": "室温まで冷ます",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・理科の実験",
+        "sourceFile": "nyushi_rika_jikken.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_jikken-090",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "気体の集め方と鑑別",
+      "prompt": "石灰水に二酸化炭素を通し続けると、白いにごりが消えることがあるのはなぜ？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "過剰の二酸化炭素で炭酸カルシウムが水に溶ける炭酸水素カルシウムに変わります。",
+      "choices": [
+        {
+          "value": "沈殿が酸素に変わって出ていくから",
+          "display": "沈殿が酸素に変わって出ていくから"
+        },
+        {
+          "value": "二酸化炭素が食塩の結晶になるから",
+          "display": "二酸化炭素が食塩の結晶になるから"
+        },
+        {
+          "value": "沈殿が水に溶ける物質に変わるから",
+          "display": "沈殿が水に溶ける物質に変わるから"
+        }
+      ],
+      "answer": "沈殿が水に溶ける物質に変わるから",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・理科の実験",
+        "sourceFile": "nyushi_rika_jikken.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_jikken-091",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "安全",
+      "prompt": "ガスバーナーを使う前、ホースは何を点検する？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "外れかけやひびがあるとガスが漏れるおそれがあります。",
+      "choices": [
+        {
+          "value": "接続が確実で、ひびがないか",
+          "display": "接続が確実で、ひびがないか"
+        },
+        {
+          "value": "ホースが温かいか",
+          "display": "ホースが温かいか"
+        },
+        {
+          "value": "ホースの長さと炎の高さが同じか",
+          "display": "ホースの長さと炎の高さが同じか"
+        }
+      ],
+      "answer": "接続が確実で、ひびがないか",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・理科の実験",
+        "sourceFile": "nyushi_rika_jikken.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_jikken-092",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "安全",
+      "prompt": "ガスバーナーのねじは点火前、どの状態にしておく？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "初めに両方を閉じておくと、点火時に必要な量だけガスを出して調節できます。",
+      "choices": [
+        {
+          "value": "ガス調節ねじだけ全開にする",
+          "display": "ガス調節ねじだけ全開にする"
+        },
+        {
+          "value": "ガス調節ねじと空気調節ねじを閉じる",
+          "display": "ガス調節ねじと空気調節ねじを閉じる"
+        },
+        {
+          "value": "両方を全開にする",
+          "display": "両方を全開にする"
+        }
+      ],
+      "answer": "ガス調節ねじと空気調節ねじを閉じる",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・理科の実験",
+        "sourceFile": "nyushi_rika_jikken.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_jikken-093",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "安全",
+      "prompt": "ガスバーナーを止めるとき、二つの調節ねじはどちらから閉じる？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "学校の手順では空気調節ねじを閉じ、次にガス調節ねじを閉じます。",
+      "choices": [
+        {
+          "value": "ガス調節ねじから",
+          "display": "ガス調節ねじから"
+        },
+        {
+          "value": "どちらも閉じない",
+          "display": "どちらも閉じない"
+        },
+        {
+          "value": "空気調節ねじから",
+          "display": "空気調節ねじから"
+        }
+      ],
+      "answer": "空気調節ねじから",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・理科の実験",
+        "sourceFile": "nyushi_rika_jikken.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_jikken-094",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "安全",
+      "prompt": "ガスのにおいに気づいたら、まず何を避ける？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "ガスに火花が引火するおそれがあるため、点火せず速やかに先生に知らせます。",
+      "choices": [
+        {
+          "value": "火や電気のスイッチを使うこと",
+          "display": "火や電気のスイッチを使うこと"
+        },
+        {
+          "value": "周囲に知らせること",
+          "display": "周囲に知らせること"
+        },
+        {
+          "value": "先生に連絡すること",
+          "display": "先生に連絡すること"
+        }
+      ],
+      "answer": "火や電気のスイッチを使うこと",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・理科の実験",
+        "sourceFile": "nyushi_rika_jikken.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_jikken-095",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "安全",
+      "prompt": "髪が長い人は火を使う前にどうする？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "束ねておくと、顔を近づけたときに髪が炎に触れにくくなります。",
+      "choices": [
+        {
+          "value": "顔の前に垂らす",
+          "display": "顔の前に垂らす"
+        },
+        {
+          "value": "後ろで束ねる",
+          "display": "後ろで束ねる"
+        },
+        {
+          "value": "肩の前にまとめて垂らす",
+          "display": "肩の前にまとめて垂らす"
+        }
+      ],
+      "answer": "後ろで束ねる",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・理科の実験",
+        "sourceFile": "nyushi_rika_jikken.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_jikken-096",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "安全",
+      "prompt": "アルコールランプはどうやって消火する？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "ふたをかぶせて空気を遮ると、安全に消火できます。",
+      "choices": [
+        {
+          "value": "芯に息を吹きかける",
+          "display": "芯に息を吹きかける"
+        },
+        {
+          "value": "容器を傾けて消す",
+          "display": "容器を傾けて消す"
+        },
+        {
+          "value": "ふたをかぶせる",
+          "display": "ふたをかぶせる"
+        }
+      ],
+      "answer": "ふたをかぶせる",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・理科の実験",
+        "sourceFile": "nyushi_rika_jikken.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_jikken-097",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "安全",
+      "prompt": "加熱中の作業台の周囲に置かない方がよい物は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "紙や燃えやすい液体は、炎や熱源から離しておきます。",
+      "choices": [
+        {
+          "value": "紙や可燃性の液体",
+          "display": "紙や可燃性の液体"
+        },
+        {
+          "value": "耐熱性の実験台",
+          "display": "耐熱性の実験台"
+        },
+        {
+          "value": "消火に使う器具",
+          "display": "消火に使う器具"
+        }
+      ],
+      "answer": "紙や可燃性の液体",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・理科の実験",
+        "sourceFile": "nyushi_rika_jikken.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_jikken-098",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "安全",
+      "prompt": "エタノールを温めて葉を脱色するときの適切な方法は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "エタノールは引火しやすいため、炎から離した湯せんで温めます。",
+      "choices": [
+        {
+          "value": "試験管の底を炎で強く熱する",
+          "display": "試験管の底を炎で強く熱する"
+        },
+        {
+          "value": "直火を使わず湯せんする",
+          "display": "直火を使わず湯せんする"
+        },
+        {
+          "value": "エタノールに直接炎を近づける",
+          "display": "エタノールに直接炎を近づける"
+        }
+      ],
+      "answer": "直火を使わず湯せんする",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・理科の実験",
+        "sourceFile": "nyushi_rika_jikken.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_jikken-099",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "安全",
+      "prompt": "試験管に入れた液を加熱するとき、口はどこに向ける？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "液が急に沸いて飛び出すことがあるため、人のいない方向に向けます。",
+      "choices": [
+        {
+          "value": "自分の顔",
+          "display": "自分の顔"
+        },
+        {
+          "value": "近くの人の顔",
+          "display": "近くの人の顔"
+        },
+        {
+          "value": "人がいない方向",
+          "display": "人がいない方向"
+        }
+      ],
+      "answer": "人がいない方向",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・理科の実験",
+        "sourceFile": "nyushi_rika_jikken.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_jikken-100",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "安全",
+      "prompt": "液を入れた試験管を加熱するとき、避けるべき操作は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "密閉すると温度上昇で内部の圧力が上がり、破損するおそれがあります。",
+      "choices": [
+        {
+          "value": "口をゴム栓で閉じたまま加熱する",
+          "display": "口をゴム栓で閉じたまま加熱する"
+        },
+        {
+          "value": "加熱前にひびの有無を点検する",
+          "display": "加熱前にひびの有無を点検する"
+        },
+        {
+          "value": "少量の液で操作する",
+          "display": "少量の液で操作する"
+        }
+      ],
+      "answer": "口をゴム栓で閉じたまま加熱する",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・理科の実験",
+        "sourceFile": "nyushi_rika_jikken.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_jikken-101",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "安全",
+      "prompt": "煮沸する液に沸騰石を入れるのはいつ？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "熱い液にあとから入れると急に沸騰して飛び散るおそれがあります。",
+      "choices": [
+        {
+          "value": "液が沸騰した直後",
+          "display": "液が沸騰した直後"
+        },
+        {
+          "value": "加熱を始める前",
+          "display": "加熱を始める前"
+        },
+        {
+          "value": "加熱中に気泡が止まった瞬間",
+          "display": "加熱中に気泡が止まった瞬間"
+        }
+      ],
+      "answer": "加熱を始める前",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・理科の実験",
+        "sourceFile": "nyushi_rika_jikken.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_jikken-102",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "安全",
+      "prompt": "液を熱するときに沸騰石を入れる理由は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "沸騰石は気泡が生じるきっかけとなり、突沸を防ぎます。",
+      "choices": [
+        {
+          "value": "沸点を一定量だけ下げる",
+          "display": "沸点を一定量だけ下げる"
+        },
+        {
+          "value": "加熱前に溶液を中和する",
+          "display": "加熱前に溶液を中和する"
+        },
+        {
+          "value": "急に激しく沸騰するのを防ぐ",
+          "display": "急に激しく沸騰するのを防ぐ"
+        }
+      ],
+      "answer": "急に激しく沸騰するのを防ぐ",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・理科の実験",
+        "sourceFile": "nyushi_rika_jikken.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_jikken-103",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "安全",
+      "prompt": "水上置換で気体を集めた後、加熱を止める直前の操作は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "加熱を止めた後に装置内の圧力が下がると、水が逆流することがあります。",
+      "choices": [
+        {
+          "value": "導管の先を水から出す",
+          "display": "導管の先を水から出す"
+        },
+        {
+          "value": "導管の先をさらに深く沈める",
+          "display": "導管の先をさらに深く沈める"
+        },
+        {
+          "value": "導管の出口を指でふさぐ",
+          "display": "導管の出口を指でふさぐ"
+        }
+      ],
+      "answer": "導管の先を水から出す",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・理科の実験",
+        "sourceFile": "nyushi_rika_jikken.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_jikken-104",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "安全",
+      "prompt": "加熱したガラス器具を冷ますとき、避けるべき操作は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "急に冷やすと温度差でガラスが割れることがあります。",
+      "choices": [
+        {
+          "value": "耐熱の台に置いて自然に冷ます",
+          "display": "耐熱の台に置いて自然に冷ます"
+        },
+        {
+          "value": "熱いうちに冷水をかける",
+          "display": "熱いうちに冷水をかける"
+        },
+        {
+          "value": "冷めるまで手で触れない",
+          "display": "冷めるまで手で触れない"
+        }
+      ],
+      "answer": "熱いうちに冷水をかける",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・理科の実験",
+        "sourceFile": "nyushi_rika_jikken.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_jikken-105",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "安全",
+      "prompt": "加熱に使うビーカーにひびを見つけたらどうする？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "ひびのある器具は加熱中に割れるおそれがあります。",
+      "choices": [
+        {
+          "value": "テープで巻いてそのまま熱する",
+          "display": "テープで巻いてそのまま熱する"
+        },
+        {
+          "value": "ひびを下にしてから熱する",
+          "display": "ひびを下にしてから熱する"
+        },
+        {
+          "value": "使用をやめて先生に知らせる",
+          "display": "使用をやめて先生に知らせる"
+        }
+      ],
+      "answer": "使用をやめて先生に知らせる",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・理科の実験",
+        "sourceFile": "nyushi_rika_jikken.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_jikken-106",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "安全",
+      "prompt": "薬品が目に入ったとき、すぐに行う対応は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "薬品を水で洗い流し、速やかに周囲へ知らせます。",
+      "choices": [
+        {
+          "value": "流水で洗い、先生に知らせる",
+          "display": "流水で洗い、先生に知らせる"
+        },
+        {
+          "value": "目をこすってから様子を見る",
+          "display": "目をこすってから様子を見る"
+        },
+        {
+          "value": "別の薬品を入れて中和する",
+          "display": "別の薬品を入れて中和する"
+        }
+      ],
+      "answer": "流水で洗い、先生に知らせる",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・理科の実験",
+        "sourceFile": "nyushi_rika_jikken.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_jikken-107",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "安全",
+      "prompt": "薬品が皮膚に付いたとき、初めに取るべき対応は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "付いた薬品は速やかに流水で洗い流し、先生に知らせます。",
+      "choices": [
+        {
+          "value": "乾くまで待ってはがす",
+          "display": "乾くまで待ってはがす"
+        },
+        {
+          "value": "すぐ流水でよく洗い、先生に知らせる",
+          "display": "すぐ流水でよく洗い、先生に知らせる"
+        },
+        {
+          "value": "別の試薬を塗って反応させる",
+          "display": "別の試薬を塗って反応させる"
+        }
+      ],
+      "answer": "すぐ流水でよく洗い、先生に知らせる",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・理科の実験",
+        "sourceFile": "nyushi_rika_jikken.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_jikken-108",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "安全",
+      "prompt": "液体の薬品を混ぜる実験で保護眼鏡を着ける目的は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "薬品のしぶきが目に入るのを防ぐため、作業前に着けます。",
+      "choices": [
+        {
+          "value": "液を蒸発しにくくする",
+          "display": "液を蒸発しにくくする"
+        },
+        {
+          "value": "手に付く薬品を防ぐ",
+          "display": "手に付く薬品を防ぐ"
+        },
+        {
+          "value": "はねた液から目を守る",
+          "display": "はねた液から目を守る"
+        }
+      ],
+      "answer": "はねた液から目を守る",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・理科の実験",
+        "sourceFile": "nyushi_rika_jikken.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_jikken-109",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "安全",
+      "prompt": "薬品のにおいを確認するよう指示されたら、どうする？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "確認が許可されたときも、直接吸い込まず少量を手であおぎます。",
+      "choices": [
+        {
+          "value": "手で少しずつあおいでかぐ",
+          "display": "手で少しずつあおいでかぐ"
+        },
+        {
+          "value": "容器の口に鼻を近づけて吸う",
+          "display": "容器の口に鼻を近づけて吸う"
+        },
+        {
+          "value": "容器を強く振って鼻を近づける",
+          "display": "容器を強く振って鼻を近づける"
+        }
+      ],
+      "answer": "手で少しずつあおいでかぐ",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・理科の実験",
+        "sourceFile": "nyushi_rika_jikken.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_jikken-110",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "安全",
+      "prompt": "実験室で水と見た目が似ている液の確認方法として適切なのは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "外見だけでは区別できないため、ラベルを確認し、口や皮膚には付けません。",
+      "choices": [
+        {
+          "value": "少量をなめる",
+          "display": "少量をなめる"
+        },
+        {
+          "value": "容器のラベルを読み、先生に確認する",
+          "display": "容器のラベルを読み、先生に確認する"
+        },
+        {
+          "value": "指に付けて感触で当てる",
+          "display": "指に付けて感触で当てる"
+        }
+      ],
+      "answer": "容器のラベルを読み、先生に確認する",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・理科の実験",
+        "sourceFile": "nyushi_rika_jikken.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_jikken-111",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "安全",
+      "prompt": "薬品びんから多く取り出した薬品はどうする？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "一度取り出した薬品を戻すと、びんの中身が汚染されるおそれがあります。",
+      "choices": [
+        {
+          "value": "きれいならまずびんに戻す",
+          "display": "きれいならまずびんに戻す"
+        },
+        {
+          "value": "別の試薬びんに移して保管する",
+          "display": "別の試薬びんに移して保管する"
+        },
+        {
+          "value": "びんには戻さず指示に従って処理する",
+          "display": "びんには戻さず指示に従って処理する"
+        }
+      ],
+      "answer": "びんには戻さず指示に従って処理する",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・理科の実験",
+        "sourceFile": "nyushi_rika_jikken.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_jikken-112",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "安全",
+      "prompt": "薬品の廃液を片付けるとき、どの行動が適切？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "廃液の種類ごとに、先生の指示に従って処理します。",
+      "choices": [
+        {
+          "value": "指示された専用容器に入れる",
+          "display": "指示された専用容器に入れる"
+        },
+        {
+          "value": "種類を確かめず流しに捨てる",
+          "display": "種類を確かめず流しに捨てる"
+        },
+        {
+          "value": "種類を問わず一つのびんに混ぜる",
+          "display": "種類を問わず一つのびんに混ぜる"
+        }
+      ],
+      "answer": "指示された専用容器に入れる",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・理科の実験",
+        "sourceFile": "nyushi_rika_jikken.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_jikken-113",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "安全",
+      "prompt": "試験管が割れたとき、破片を処理する方法は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "ガラス片はけがをするので、素手で触れず指示を受けて片付けます。",
+      "choices": [
+        {
+          "value": "素手で拾ってポケットに入れる",
+          "display": "素手で拾ってポケットに入れる"
+        },
+        {
+          "value": "先生に知らせ、道具で集める",
+          "display": "先生に知らせ、道具で集める"
+        },
+        {
+          "value": "足で机の下へ寄せる",
+          "display": "足で机の下へ寄せる"
+        }
+      ],
+      "answer": "先生に知らせ、道具で集める",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・理科の実験",
+        "sourceFile": "nyushi_rika_jikken.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_jikken-114",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "安全",
+      "prompt": "ろうとをスタンドに固定した後、液を注ぐ前に何を確認する？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "作業前に固定と置き場所を確認して、転倒や液の飛散を防ぎます。",
+      "choices": [
+        {
+          "value": "ろうとがスタンドから外れるか",
+          "display": "ろうとがスタンドから外れるか"
+        },
+        {
+          "value": "スタンドが台の端に突き出ているか",
+          "display": "スタンドが台の端に突き出ているか"
+        },
+        {
+          "value": "器具と受け容器が安定しているか",
+          "display": "器具と受け容器が安定しているか"
+        }
+      ],
+      "answer": "器具と受け容器が安定しているか",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・理科の実験",
+        "sourceFile": "nyushi_rika_jikken.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_jikken-115",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "安全",
+      "prompt": "液をピペットで吸うとき、してはいけない操作は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "口で吸うと薬品を飲み込むおそれがあるので、専用の吸引器具を使います。",
+      "choices": [
+        {
+          "value": "管を口で吸う",
+          "display": "管を口で吸う"
+        },
+        {
+          "value": "適切なゴム球を使う",
+          "display": "適切なゴム球を使う"
+        },
+        {
+          "value": "先端を液に浸して吸う",
+          "display": "先端を液に浸して吸う"
+        }
+      ],
+      "answer": "管を口で吸う",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・理科の実験",
+        "sourceFile": "nyushi_rika_jikken.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_jikken-116",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "安全",
+      "prompt": "乾電池で回路を組み替える前に何をする？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "通電中に配線を変えると意図しない短絡が起こることがあります。",
+      "choices": [
+        {
+          "value": "スイッチを入れたまま両端子を接触させる",
+          "display": "スイッチを入れたまま両端子を接触させる"
+        },
+        {
+          "value": "スイッチを切って電流を止める",
+          "display": "スイッチを切って電流を止める"
+        },
+        {
+          "value": "電源の端子を導線だけでつなぐ",
+          "display": "電源の端子を導線だけでつなぐ"
+        }
+      ],
+      "answer": "スイッチを切って電流を止める",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・理科の実験",
+        "sourceFile": "nyushi_rika_jikken.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_jikken-117",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "安全",
+      "prompt": "乾電池の両極を導線一本で直接つなぐと、どんな危険がある？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "抵抗の小さな経路ができる短絡では、大きな電流が流れて発熱します。",
+      "choices": [
+        {
+          "value": "電池の重さだけが急に小さくなる",
+          "display": "電池の重さだけが急に小さくなる"
+        },
+        {
+          "value": "導線の電気抵抗が無限大になる",
+          "display": "導線の電気抵抗が無限大になる"
+        },
+        {
+          "value": "大きな電流で導線や電池が熱くなる",
+          "display": "大きな電流で導線や電池が熱くなる"
+        }
+      ],
+      "answer": "大きな電流で導線や電池が熱くなる",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・理科の実験",
+        "sourceFile": "nyushi_rika_jikken.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_jikken-118",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "安全",
+      "prompt": "回転中のモーターの羽根が外れそうなときは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "回転部に触れないようにし、電源を切って完全に停止させます。",
+      "choices": [
+        {
+          "value": "電源を切り、止まってから点検する",
+          "display": "電源を切り、止まってから点検する"
+        },
+        {
+          "value": "回転中に指で締め直す",
+          "display": "回転中に指で締め直す"
+        },
+        {
+          "value": "回転を上げて様子を見る",
+          "display": "回転を上げて様子を見る"
+        }
+      ],
+      "answer": "電源を切り、止まってから点検する",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・理科の実験",
+        "sourceFile": "nyushi_rika_jikken.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_jikken-119",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "安全",
+      "prompt": "実験の片付けが済んだ後、薬品を扱った手はどうする？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "目に見えない薬品が手に付いていることがあるため、よく手を洗います。",
+      "choices": [
+        {
+          "value": "乾いた布だけで拭く",
+          "display": "乾いた布だけで拭く"
+        },
+        {
+          "value": "石けんと水で洗う",
+          "display": "石けんと水で洗う"
+        },
+        {
+          "value": "汚れが見えなければ洗わない",
+          "display": "汚れが見えなければ洗わない"
+        }
+      ],
+      "answer": "石けんと水で洗う",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・理科の実験",
+        "sourceFile": "nyushi_rika_jikken.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_jikken-120",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "安全",
+      "prompt": "酸を水でうすめるとき、液を加える順序として適切なのは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "酸の希釈では発熱することがあるため、先生の指示のもとで水に酸を加えます。",
+      "choices": [
+        {
+          "value": "酸に水を一気に加える",
+          "display": "酸に水を一気に加える"
+        },
+        {
+          "value": "空の容器に酸と水を同時に勢いよく注ぐ",
+          "display": "空の容器に酸と水を同時に勢いよく注ぐ"
+        },
+        {
+          "value": "水に酸を少しずつ加える",
+          "display": "水に酸を少しずつ加える"
+        }
+      ],
+      "answer": "水に酸を少しずつ加える",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・理科の実験",
+        "sourceFile": "nyushi_rika_jikken.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_jikken-121",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "対照実験",
+      "prompt": "発芽に水が必要かを調べる。二群の種子で変える条件は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "水の影響を調べるので、水以外は同じ条件にします。",
+      "choices": [
+        {
+          "value": "水を与えるかどうか",
+          "display": "水を与えるかどうか"
+        },
+        {
+          "value": "種子の種類",
+          "display": "種子の種類"
+        },
+        {
+          "value": "置き場所の温度",
+          "display": "置き場所の温度"
+        }
+      ],
+      "answer": "水を与えるかどうか",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・理科の実験",
+        "sourceFile": "nyushi_rika_jikken.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_jikken-122",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "対照実験",
+      "prompt": "発芽への温度の影響を調べる。二群で同じにしておく条件は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "温度だけの影響を比較するには、種子の種類や水の量をそろえます。",
+      "choices": [
+        {
+          "value": "置く場所の温度",
+          "display": "置く場所の温度"
+        },
+        {
+          "value": "種子の種類と水の量",
+          "display": "種子の種類と水の量"
+        },
+        {
+          "value": "種子の種類を一方だけ変えること",
+          "display": "種子の種類を一方だけ変えること"
+        }
+      ],
+      "answer": "種子の種類と水の量",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・理科の実験",
+        "sourceFile": "nyushi_rika_jikken.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_jikken-123",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "対照実験",
+      "prompt": "発芽率を比べるとき、各群に種子を一粒でなく複数使う理由は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "複数の種子を使うと、たまたま発芽しない一粒などに結果が左右されにくくなります。",
+      "choices": [
+        {
+          "value": "発芽に必要な水をなくすため",
+          "display": "発芽に必要な水をなくすため"
+        },
+        {
+          "value": "発芽までの日数を必ず短くするため",
+          "display": "発芽までの日数を必ず短くするため"
+        },
+        {
+          "value": "種子ごとの個体差の影響を小さくするため",
+          "display": "種子ごとの個体差の影響を小さくするため"
+        }
+      ],
+      "answer": "種子ごとの個体差の影響を小さくするため",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・理科の実験",
+        "sourceFile": "nyushi_rika_jikken.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_jikken-124",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "対照実験",
+      "prompt": "植物の成長に光が必要か調べる。一方を明所に置くと、もう一方は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "光の有無だけを変え、温度や水などをそろえて比較します。",
+      "choices": [
+        {
+          "value": "同じ温度で暗所に置く",
+          "display": "同じ温度で暗所に置く"
+        },
+        {
+          "value": "暗所に置いて水も与えない",
+          "display": "暗所に置いて水も与えない"
+        },
+        {
+          "value": "明所に置いて肥料だけを増やす",
+          "display": "明所に置いて肥料だけを増やす"
+        }
+      ],
+      "answer": "同じ温度で暗所に置く",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・理科の実験",
+        "sourceFile": "nyushi_rika_jikken.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_jikken-125",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "対照実験",
+      "prompt": "葉の一部を光の通らない紙で覆って光合成を調べる。同じ葉の何と比べる？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "同じ葉の覆っていない部分を比べると、光を受けたかどうかの違いを見やすくなります。",
+      "choices": [
+        {
+          "value": "切り取って水を与えなかった別の葉",
+          "display": "切り取って水を与えなかった別の葉"
+        },
+        {
+          "value": "覆わず同じ時間光に当てた部分",
+          "display": "覆わず同じ時間光に当てた部分"
+        },
+        {
+          "value": "光を当てた葉のない鉢の土",
+          "display": "光を当てた葉のない鉢の土"
+        }
+      ],
+      "answer": "覆わず同じ時間光に当てた部分",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・理科の実験",
+        "sourceFile": "nyushi_rika_jikken.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_jikken-126",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "対照実験",
+      "prompt": "光合成の試験前に植物を暗所に置く理由は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "暗所では光合成でデンプンが作られず、蓄えられていた分が消費されます。",
+      "choices": [
+        {
+          "value": "葉に日光を蓄えるため",
+          "display": "葉に日光を蓄えるため"
+        },
+        {
+          "value": "葉緑素を新たにすべて取り除くため",
+          "display": "葉緑素を新たにすべて取り除くため"
+        },
+        {
+          "value": "葉に元からあったデンプンを減らすため",
+          "display": "葉に元からあったデンプンを減らすため"
+        }
+      ],
+      "answer": "葉に元からあったデンプンを減らすため",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・理科の実験",
+        "sourceFile": "nyushi_rika_jikken.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_jikken-127",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "対照実験",
+      "prompt": "ふ入りの葉の光合成を調べる。緑の部分と白い部分でそろえる条件は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "葉の緑色の有無で比べるため、光を受ける時間などは同じにします。",
+      "choices": [
+        {
+          "value": "光に当てる時間",
+          "display": "光に当てる時間"
+        },
+        {
+          "value": "葉緑素の量",
+          "display": "葉緑素の量"
+        },
+        {
+          "value": "ふの模様の色",
+          "display": "ふの模様の色"
+        }
+      ],
+      "answer": "光に当てる時間",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・理科の実験",
+        "sourceFile": "nyushi_rika_jikken.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_jikken-128",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "対照実験",
+      "prompt": "水草が明所で水中の二酸化炭素を減らしたか調べる。対照の容器は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "水草の有無だけを変えれば、水草がない場合の変化を比較できます。",
+      "choices": [
+        {
+          "value": "同じ水と水草で、温度だけを下げたもの",
+          "display": "同じ水と水草で、温度だけを下げたもの"
+        },
+        {
+          "value": "同じ水と光で、水草だけを入れないもの",
+          "display": "同じ水と光で、水草だけを入れないもの"
+        },
+        {
+          "value": "別の水を入れて暗所に置くもの",
+          "display": "別の水を入れて暗所に置くもの"
+        }
+      ],
+      "answer": "同じ水と光で、水草だけを入れないもの",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・理科の実験",
+        "sourceFile": "nyushi_rika_jikken.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_jikken-129",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "対照実験",
+      "prompt": "同じ種類の植物で葉の数と蒸散量の関係を調べる。変える条件は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "蒸散量に対する葉の数の影響を見るので、風や時間はそろえます。",
+      "choices": [
+        {
+          "value": "当てる風の強さ",
+          "display": "当てる風の強さ"
+        },
+        {
+          "value": "実験を続ける時間",
+          "display": "実験を続ける時間"
+        },
+        {
+          "value": "残す葉の数",
+          "display": "残す葉の数"
+        }
+      ],
+      "answer": "残す葉の数",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・理科の実験",
+        "sourceFile": "nyushi_rika_jikken.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_jikken-130",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "対照実験",
+      "prompt": "葉からの蒸散を水の減り方で調べる。水面からの蒸発だけを調べる対照は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "植物を入れない容器の水の減り方から、水面の蒸発による減少を見積もれます。",
+      "choices": [
+        {
+          "value": "同じ容器で植物だけを入れないもの",
+          "display": "同じ容器で植物だけを入れないもの"
+        },
+        {
+          "value": "植物の入った容器を日陰に置いたもの",
+          "display": "植物の入った容器を日陰に置いたもの"
+        },
+        {
+          "value": "植物を入れ、初めの水量を半分にしたもの",
+          "display": "植物を入れ、初めの水量を半分にしたもの"
+        }
+      ],
+      "answer": "同じ容器で植物だけを入れないもの",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・理科の実験",
+        "sourceFile": "nyushi_rika_jikken.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_jikken-131",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "対照実験",
+      "prompt": "だ液がデンプンを分解するか調べる。対照ではだ液の代わりに何を入れる？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "だ液を加えない場合と比較するため、代わりに同量の水を加えます。",
+      "choices": [
+        {
+          "value": "同量のデンプン液",
+          "display": "同量のデンプン液"
+        },
+        {
+          "value": "同量の水",
+          "display": "同量の水"
+        },
+        {
+          "value": "同量のヨウ素液",
+          "display": "同量のヨウ素液"
+        }
+      ],
+      "answer": "同量の水",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・理科の実験",
+        "sourceFile": "nyushi_rika_jikken.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_jikken-132",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "対照実験",
+      "prompt": "だ液の働きへの温度の影響を比べる。温度以外でそろえる条件は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "温度だけ変えるには、混合液の量や反応時間を同じにします。",
+      "choices": [
+        {
+          "value": "湯せんの温度",
+          "display": "湯せんの温度"
+        },
+        {
+          "value": "一方だけの加熱時間を倍にすること",
+          "display": "一方だけの加熱時間を倍にすること"
+        },
+        {
+          "value": "だ液とデンプン液の量",
+          "display": "だ液とデンプン液の量"
+        }
+      ],
+      "answer": "だ液とデンプン液の量",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・理科の実験",
+        "sourceFile": "nyushi_rika_jikken.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_jikken-133",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "対照実験",
+      "prompt": "だ液でデンプンが減ったかヨウ素液で比較する。加えるヨウ素液の量は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "試薬の量を同じにして、色の差が試薬量の違いで生じないようにします。",
+      "choices": [
+        {
+          "value": "両方で同じにする",
+          "display": "両方で同じにする"
+        },
+        {
+          "value": "だ液を入れた方だけ多くする",
+          "display": "だ液を入れた方だけ多くする"
+        },
+        {
+          "value": "対照にだけ加える",
+          "display": "対照にだけ加える"
+        }
+      ],
+      "answer": "両方で同じにする",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・理科の実験",
+        "sourceFile": "nyushi_rika_jikken.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_jikken-134",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "対照実験",
+      "prompt": "パン生地の気泡が酵母の働きでできるか調べる。対照は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "酵母の有無だけを変えて比較すれば、酵母の影響を判定できます。",
+      "choices": [
+        {
+          "value": "酵母を入れ、砂糖を倍にした生地",
+          "display": "酵母を入れ、砂糖を倍にした生地"
+        },
+        {
+          "value": "同じ材料と温度で酵母だけを加えない生地",
+          "display": "同じ材料と温度で酵母だけを加えない生地"
+        },
+        {
+          "value": "酵母を入れ、別の温度で発酵させた生地",
+          "display": "酵母を入れ、別の温度で発酵させた生地"
+        }
+      ],
+      "answer": "同じ材料と温度で酵母だけを加えない生地",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・理科の実験",
+        "sourceFile": "nyushi_rika_jikken.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_jikken-135",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "対照実験",
+      "prompt": "酵母が出す気体の量への砂糖の影響を調べる。変える条件は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "砂糖の量以外をそろえ、気体の発生量を比べます。",
+      "choices": [
+        {
+          "value": "酵母の量",
+          "display": "酵母の量"
+        },
+        {
+          "value": "調べる時間",
+          "display": "調べる時間"
+        },
+        {
+          "value": "砂糖の量",
+          "display": "砂糖の量"
+        }
+      ],
+      "answer": "砂糖の量",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・理科の実験",
+        "sourceFile": "nyushi_rika_jikken.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_jikken-136",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "対照実験",
+      "prompt": "水温と食塩の溶ける速さを比べる。水温以外にそろえる条件は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "粒の大きさも溶ける速さに影響するため、水温を比べるときはそろえます。",
+      "choices": [
+        {
+          "value": "食塩の粒の大きさ",
+          "display": "食塩の粒の大きさ"
+        },
+        {
+          "value": "水の温度",
+          "display": "水の温度"
+        },
+        {
+          "value": "一方だけを強くかき混ぜること",
+          "display": "一方だけを強くかき混ぜること"
+        }
+      ],
+      "answer": "食塩の粒の大きさ",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・理科の実験",
+        "sourceFile": "nyushi_rika_jikken.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_jikken-137",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "対照実験",
+      "prompt": "かき混ぜ方が食塩の溶ける速さに与える影響を調べる。変える条件は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "かき混ぜ方だけを変え、食塩の質量や水温などを同じにします。",
+      "choices": [
+        {
+          "value": "食塩の質量",
+          "display": "食塩の質量"
+        },
+        {
+          "value": "かき混ぜ方",
+          "display": "かき混ぜ方"
+        },
+        {
+          "value": "最初の水温",
+          "display": "最初の水温"
+        }
+      ],
+      "answer": "かき混ぜ方",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・理科の実験",
+        "sourceFile": "nyushi_rika_jikken.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_jikken-138",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "対照実験",
+      "prompt": "食塩水が乾く速さと水面の広さの関係を調べる。どの組を比べる？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "液の種類や量をそろえて水面の広さを変え、乾く速さを比べます。",
+      "choices": [
+        {
+          "value": "広い容器には食塩水、狭い容器には油を入れる",
+          "display": "広い容器には食塩水、狭い容器には油を入れる"
+        },
+        {
+          "value": "同じ広さの容器で食塩の濃度だけを変える",
+          "display": "同じ広さの容器で食塩の濃度だけを変える"
+        },
+        {
+          "value": "同じ量の食塩水を、口の広さだけ異なる容器に入れる",
+          "display": "同じ量の食塩水を、口の広さだけ異なる容器に入れる"
+        }
+      ],
+      "answer": "同じ量の食塩水を、口の広さだけ異なる容器に入れる",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・理科の実験",
+        "sourceFile": "nyushi_rika_jikken.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_jikken-139",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "対照実験",
+      "prompt": "風が水の蒸発を速めるかを調べる。二つの容器はどこに置く？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "風以外に温度も変えると、水の減り方の差の原因を特定できません。",
+      "choices": [
+        {
+          "value": "温度は同じで風の有無だけが違う場所",
+          "display": "温度は同じで風の有無だけが違う場所"
+        },
+        {
+          "value": "風も温度も全く同じ場所",
+          "display": "風も温度も全く同じ場所"
+        },
+        {
+          "value": "風のある屋外と、より暖かい無風の室内",
+          "display": "風のある屋外と、より暖かい無風の室内"
+        }
+      ],
+      "answer": "温度は同じで風の有無だけが違う場所",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・理科の実験",
+        "sourceFile": "nyushi_rika_jikken.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_jikken-140",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "対照実験",
+      "prompt": "水の蒸発に対する温度の影響を調べる。何をそろえる？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "表面積や水の量で結果が変わらないようにして、温度だけを比べます。",
+      "choices": [
+        {
+          "value": "置く場所の温度",
+          "display": "置く場所の温度"
+        },
+        {
+          "value": "容器の形と初めの水の量",
+          "display": "容器の形と初めの水の量"
+        },
+        {
+          "value": "一方だけに当たる風の強さ",
+          "display": "一方だけに当たる風の強さ"
+        }
+      ],
+      "answer": "容器の形と初めの水の量",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・理科の実験",
+        "sourceFile": "nyushi_rika_jikken.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_jikken-141",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "対照実験",
+      "prompt": "鉄のさび方に対する水の影響を調べる。何をそろえるべき？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "鉄くぎの材質や大きさが違うと、水だけの影響かどうか判断できません。",
+      "choices": [
+        {
+          "value": "鉄くぎに触れる水の有無",
+          "display": "鉄くぎに触れる水の有無"
+        },
+        {
+          "value": "片方にだけ塗る油の量",
+          "display": "片方にだけ塗る油の量"
+        },
+        {
+          "value": "鉄くぎの材質と大きさ",
+          "display": "鉄くぎの材質と大きさ"
+        }
+      ],
+      "answer": "鉄くぎの材質と大きさ",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・理科の実験",
+        "sourceFile": "nyushi_rika_jikken.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_jikken-142",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "対照実験",
+      "prompt": "鉄のさび方への食塩の影響を見る。食塩水のくぎと何を比較する？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "鉄くぎや水の量をそろえ、食塩が水に溶けているかだけを変えます。",
+      "choices": [
+        {
+          "value": "同じ量の真水に入れた同じ種類のくぎ",
+          "display": "同じ量の真水に入れた同じ種類のくぎ"
+        },
+        {
+          "value": "食塩水に入れた銅くぎ",
+          "display": "食塩水に入れた銅くぎ"
+        },
+        {
+          "value": "水に入れず油を塗ったくぎ",
+          "display": "水に入れず油を塗ったくぎ"
+        }
+      ],
+      "answer": "同じ量の真水に入れた同じ種類のくぎ",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・理科の実験",
+        "sourceFile": "nyushi_rika_jikken.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_jikken-143",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "対照実験",
+      "prompt": "断熱材の違いで湯の冷め方を比べる。何をそろえる？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "温度の変化を材料の違いに絞るため、湯の初期条件をそろえます。",
+      "choices": [
+        {
+          "value": "二つの断熱材の種類",
+          "display": "二つの断熱材の種類"
+        },
+        {
+          "value": "初めの湯の温度と量",
+          "display": "初めの湯の温度と量"
+        },
+        {
+          "value": "一方にだけ注ぎ足す湯の量",
+          "display": "一方にだけ注ぎ足す湯の量"
+        }
+      ],
+      "answer": "初めの湯の温度と量",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・理科の実験",
+        "sourceFile": "nyushi_rika_jikken.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_jikken-144",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "対照実験",
+      "prompt": "黒と白の面が光を吸収する違いを見る。塗った面以外でそろえる条件は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "同じ距離と時間で光を当て、面の色の違いによる温度変化を調べます。",
+      "choices": [
+        {
+          "value": "観察する面の色",
+          "display": "観察する面の色"
+        },
+        {
+          "value": "片方だけ光を当てる時間",
+          "display": "片方だけ光を当てる時間"
+        },
+        {
+          "value": "光源からの距離",
+          "display": "光源からの距離"
+        }
+      ],
+      "answer": "光源からの距離",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・理科の実験",
+        "sourceFile": "nyushi_rika_jikken.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_jikken-145",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "対照実験",
+      "prompt": "容器にふたをすると湯が冷めにくいか調べる。何を変える？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "容器と湯の条件はそろえ、ふたの有無だけを変えて比較します。",
+      "choices": [
+        {
+          "value": "ふたをするかどうか",
+          "display": "ふたをするかどうか"
+        },
+        {
+          "value": "湯を入れる容器の材質",
+          "display": "湯を入れる容器の材質"
+        },
+        {
+          "value": "湯を入れた量",
+          "display": "湯を入れた量"
+        }
+      ],
+      "answer": "ふたをするかどうか",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・理科の実験",
+        "sourceFile": "nyushi_rika_jikken.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_jikken-146",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "対照実験",
+      "prompt": "巻き数だけを変えて電磁石の強さを比べる。ほかの条件は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "巻き数の影響だけを見るには、電流や鉄心などほかの条件を同じにします。",
+      "choices": [
+        {
+          "value": "巻き数も同じにする",
+          "display": "巻き数も同じにする"
+        },
+        {
+          "value": "電流や鉄心などを同じにする",
+          "display": "電流や鉄心などを同じにする"
+        },
+        {
+          "value": "毎回変える",
+          "display": "毎回変える"
+        }
+      ],
+      "answer": "電流や鉄心などを同じにする",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・理科の実験",
+        "sourceFile": "nyushi_rika_jikken.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_jikken-147",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "対照実験",
+      "prompt": "電磁石の強さと電流の関係を調べる。何を変える？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "電流の大きさだけを変え、コイルや鉄心は同じにします。",
+      "choices": [
+        {
+          "value": "コイルの巻き数",
+          "display": "コイルの巻き数"
+        },
+        {
+          "value": "鉄心の材質",
+          "display": "鉄心の材質"
+        },
+        {
+          "value": "電流の大きさ",
+          "display": "電流の大きさ"
+        }
+      ],
+      "answer": "電流の大きさ",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・理科の実験",
+        "sourceFile": "nyushi_rika_jikken.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_jikken-148",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "対照実験",
+      "prompt": "フィルターが水中の粒を取り除くか調べる。対照の水は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "もとの水をそろえ、フィルターを通したかどうかだけを比べます。",
+      "choices": [
+        {
+          "value": "同じよく混ぜた水から取り、フィルターを通さない水",
+          "display": "同じよく混ぜた水から取り、フィルターを通さない水"
+        },
+        {
+          "value": "別の水道から取った透明な水",
+          "display": "別の水道から取った透明な水"
+        },
+        {
+          "value": "粒の量を倍にして同じフィルターを通した水",
+          "display": "粒の量を倍にして同じフィルターを通した水"
+        }
+      ],
+      "answer": "同じよく混ぜた水から取り、フィルターを通さない水",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・理科の実験",
+        "sourceFile": "nyushi_rika_jikken.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_jikken-149",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "対照実験",
+      "prompt": "実験結果のばらつきを把握するには、どう記録するとよい？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "条件をそろえた測定を複数残すと、結果の散らばりを比べられます。",
+      "choices": [
+        {
+          "value": "毎回別の条件にして最後の値だけを書く",
+          "display": "毎回別の条件にして最後の値だけを書く"
+        },
+        {
+          "value": "同じ条件で繰り返し、各回の値を記録する",
+          "display": "同じ条件で繰り返し、各回の値を記録する"
+        },
+        {
+          "value": "予想に近い結果だけを残す",
+          "display": "予想に近い結果だけを残す"
+        }
+      ],
+      "answer": "同じ条件で繰り返し、各回の値を記録する",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・理科の実験",
+        "sourceFile": "nyushi_rika_jikken.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_jikken-150",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "対照実験",
+      "prompt": "対照実験で、調べたい条件以外をそろえる主な理由は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "一つの条件だけを変えると、結果の違いをその条件と結び付けやすくなります。",
+      "choices": [
+        {
+          "value": "二つの結果を必ず同じにするため",
+          "display": "二つの結果を必ず同じにするため"
+        },
+        {
+          "value": "測定器を使わずに済ませるため",
+          "display": "測定器を使わずに済ませるため"
+        },
+        {
+          "value": "結果の差がどの条件によるか判断するため",
+          "display": "結果の差がどの条件によるか判断するため"
+        }
+      ],
+      "answer": "結果の差がどの条件によるか判断するため",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・理科の実験",
+        "sourceFile": "nyushi_rika_jikken.json"
+      }
+    }
+  ]
+}

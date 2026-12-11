@@ -1,0 +1,4672 @@
+{
+  "schemaVersion": 1,
+  "pack": {
+    "id": "study.content.nyushi_sugaku_soji",
+    "version": 1,
+    "title": "高校入試 相似と三平方",
+    "mode": "single",
+    "gradeBand": [
+      "中3"
+    ],
+    "settings": {
+      "choiceCount": 3,
+      "shuffleEachPresentation": true
+    },
+    "source": {
+      "path": "content/nyushi_sugaku_soji.json",
+      "adoptionStatus": "DONE"
+    }
+  },
+  "items": [
+    {
+      "id": "nyushi_sugaku_soji-001",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "面積比",
+      "prompt": "相似図形の辺の比2:5の面積比は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "面積比は辺の比の2乗で、2²:5²＝4:25 です。",
+      "choices": [
+        {
+          "value": "4:25",
+          "display": "4:25"
+        },
+        {
+          "value": "2:5",
+          "display": "2:5"
+        },
+        {
+          "value": "8:125",
+          "display": "8:125"
+        }
+      ],
+      "answer": "4:25",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・相似",
+        "sourceFile": "nyushi_sugaku_soji.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_soji-002",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "面積比",
+      "prompt": "相似図形の辺の比4:6の面積比は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "面積比は辺の比の2乗で、4²:6²＝4:9 です。",
+      "choices": [
+        {
+          "value": "4:9",
+          "display": "4:9"
+        },
+        {
+          "value": "2:3",
+          "display": "2:3"
+        },
+        {
+          "value": "16:81",
+          "display": "16:81"
+        }
+      ],
+      "answer": "4:9",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・相似",
+        "sourceFile": "nyushi_sugaku_soji.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_soji-003",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "面積比",
+      "prompt": "相似図形の辺の比2:7の面積比は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "面積比は辺の比の2乗で、2²:7²＝4:49 です。",
+      "choices": [
+        {
+          "value": "4:49",
+          "display": "4:49"
+        },
+        {
+          "value": "2:7",
+          "display": "2:7"
+        },
+        {
+          "value": "7:2",
+          "display": "7:2"
+        }
+      ],
+      "answer": "4:49",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・相似",
+        "sourceFile": "nyushi_sugaku_soji.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_soji-004",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "面積比",
+      "prompt": "相似図形の辺の比3:7の面積比は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "面積比は辺の比の2乗で、3²:7²＝9:49 です。",
+      "choices": [
+        {
+          "value": "9:49",
+          "display": "9:49"
+        },
+        {
+          "value": "3:7",
+          "display": "3:7"
+        },
+        {
+          "value": "27:343",
+          "display": "27:343"
+        }
+      ],
+      "answer": "9:49",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・相似",
+        "sourceFile": "nyushi_sugaku_soji.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_soji-005",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "面積比",
+      "prompt": "相似図形の辺の比4:7の面積比は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "面積比は辺の比の2乗で、4²:7²＝16:49 です。",
+      "choices": [
+        {
+          "value": "16:49",
+          "display": "16:49"
+        },
+        {
+          "value": "4:7",
+          "display": "4:7"
+        },
+        {
+          "value": "256:2401",
+          "display": "256:2401"
+        }
+      ],
+      "answer": "16:49",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・相似",
+        "sourceFile": "nyushi_sugaku_soji.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_soji-006",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "面積比",
+      "prompt": "相似図形の辺の比5:7の面積比は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "面積比は辺の比の2乗で、5²:7²＝25:49 です。",
+      "choices": [
+        {
+          "value": "25:49",
+          "display": "25:49"
+        },
+        {
+          "value": "5:7",
+          "display": "5:7"
+        },
+        {
+          "value": "7:5",
+          "display": "7:5"
+        }
+      ],
+      "answer": "25:49",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・相似",
+        "sourceFile": "nyushi_sugaku_soji.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_soji-007",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "面積比",
+      "prompt": "相似図形の辺の比2:9の面積比は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "面積比は辺の比の2乗で、2²:9²＝4:81 です。",
+      "choices": [
+        {
+          "value": "4:81",
+          "display": "4:81"
+        },
+        {
+          "value": "2:9",
+          "display": "2:9"
+        },
+        {
+          "value": "8:729",
+          "display": "8:729"
+        }
+      ],
+      "answer": "4:81",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・相似",
+        "sourceFile": "nyushi_sugaku_soji.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_soji-008",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "面積比",
+      "prompt": "相似図形の辺の比4:9の面積比は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "面積比は辺の比の2乗で、4²:9²＝16:81 です。",
+      "choices": [
+        {
+          "value": "16:81",
+          "display": "16:81"
+        },
+        {
+          "value": "4:9",
+          "display": "4:9"
+        },
+        {
+          "value": "256:6561",
+          "display": "256:6561"
+        }
+      ],
+      "answer": "16:81",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・相似",
+        "sourceFile": "nyushi_sugaku_soji.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_soji-009",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "面積比",
+      "prompt": "相似図形の辺の比5:9の面積比は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "面積比は辺の比の2乗で、5²:9²＝25:81 です。",
+      "choices": [
+        {
+          "value": "25:81",
+          "display": "25:81"
+        },
+        {
+          "value": "5:9",
+          "display": "5:9"
+        },
+        {
+          "value": "9:5",
+          "display": "9:5"
+        }
+      ],
+      "answer": "25:81",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・相似",
+        "sourceFile": "nyushi_sugaku_soji.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_soji-010",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "面積比",
+      "prompt": "相似図形の辺の比3:8の面積比は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "面積比は辺の比の2乗で、3²:8²＝9:64 です。",
+      "choices": [
+        {
+          "value": "9:64",
+          "display": "9:64"
+        },
+        {
+          "value": "3:8",
+          "display": "3:8"
+        },
+        {
+          "value": "27:512",
+          "display": "27:512"
+        }
+      ],
+      "answer": "9:64",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・相似",
+        "sourceFile": "nyushi_sugaku_soji.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_soji-011",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "面積比",
+      "prompt": "相似図形の辺の比5:8の面積比は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "面積比は辺の比の2乗で、5²:8²＝25:64 です。",
+      "choices": [
+        {
+          "value": "25:64",
+          "display": "25:64"
+        },
+        {
+          "value": "5:8",
+          "display": "5:8"
+        },
+        {
+          "value": "625:4096",
+          "display": "625:4096"
+        }
+      ],
+      "answer": "25:64",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・相似",
+        "sourceFile": "nyushi_sugaku_soji.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_soji-012",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "面積比",
+      "prompt": "相似図形の辺の比7:10の面積比は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "面積比は辺の比の2乗で、7²:10²＝49:100 です。",
+      "choices": [
+        {
+          "value": "49:100",
+          "display": "49:100"
+        },
+        {
+          "value": "7:10",
+          "display": "7:10"
+        },
+        {
+          "value": "10:7",
+          "display": "10:7"
+        }
+      ],
+      "answer": "49:100",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・相似",
+        "sourceFile": "nyushi_sugaku_soji.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_soji-013",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "面積比",
+      "prompt": "相似図形の辺の比3:10の面積比は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "面積比は辺の比の2乗で、3²:10²＝9:100 です。",
+      "choices": [
+        {
+          "value": "9:100",
+          "display": "9:100"
+        },
+        {
+          "value": "3:10",
+          "display": "3:10"
+        },
+        {
+          "value": "27:1000",
+          "display": "27:1000"
+        }
+      ],
+      "answer": "9:100",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・相似",
+        "sourceFile": "nyushi_sugaku_soji.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_soji-014",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "面積比",
+      "prompt": "相似図形の辺の比7:12の面積比は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "面積比は辺の比の2乗で、7²:12²＝49:144 です。",
+      "choices": [
+        {
+          "value": "49:144",
+          "display": "49:144"
+        },
+        {
+          "value": "7:12",
+          "display": "7:12"
+        },
+        {
+          "value": "2401:20736",
+          "display": "2401:20736"
+        }
+      ],
+      "answer": "49:144",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・相似",
+        "sourceFile": "nyushi_sugaku_soji.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_soji-015",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "面積比",
+      "prompt": "相似図形の辺の比5:12の面積比は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "面積比は辺の比の2乗で、5²:12²＝25:144 です。",
+      "choices": [
+        {
+          "value": "25:144",
+          "display": "25:144"
+        },
+        {
+          "value": "5:12",
+          "display": "5:12"
+        },
+        {
+          "value": "12:5",
+          "display": "12:5"
+        }
+      ],
+      "answer": "25:144",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・相似",
+        "sourceFile": "nyushi_sugaku_soji.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_soji-016",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "面積比",
+      "prompt": "相似図形の辺の比2:11の面積比は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "面積比は辺の比の2乗で、2²:11²＝4:121 です。",
+      "choices": [
+        {
+          "value": "4:121",
+          "display": "4:121"
+        },
+        {
+          "value": "2:11",
+          "display": "2:11"
+        },
+        {
+          "value": "8:1331",
+          "display": "8:1331"
+        }
+      ],
+      "answer": "4:121",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・相似",
+        "sourceFile": "nyushi_sugaku_soji.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_soji-017",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "面積比",
+      "prompt": "相似図形の辺の比4:11の面積比は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "面積比は辺の比の2乗で、4²:11²＝16:121 です。",
+      "choices": [
+        {
+          "value": "16:121",
+          "display": "16:121"
+        },
+        {
+          "value": "4:11",
+          "display": "4:11"
+        },
+        {
+          "value": "256:14641",
+          "display": "256:14641"
+        }
+      ],
+      "answer": "16:121",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・相似",
+        "sourceFile": "nyushi_sugaku_soji.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_soji-018",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "面積比",
+      "prompt": "相似図形の辺の比6:11の面積比は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "面積比は辺の比の2乗で、6²:11²＝36:121 です。",
+      "choices": [
+        {
+          "value": "36:121",
+          "display": "36:121"
+        },
+        {
+          "value": "6:11",
+          "display": "6:11"
+        },
+        {
+          "value": "11:6",
+          "display": "11:6"
+        }
+      ],
+      "answer": "36:121",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・相似",
+        "sourceFile": "nyushi_sugaku_soji.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_soji-019",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "面積比",
+      "prompt": "相似図形の辺の比3:11の面積比は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "面積比は辺の比の2乗で、3²:11²＝9:121 です。",
+      "choices": [
+        {
+          "value": "9:121",
+          "display": "9:121"
+        },
+        {
+          "value": "3:11",
+          "display": "3:11"
+        },
+        {
+          "value": "27:1331",
+          "display": "27:1331"
+        }
+      ],
+      "answer": "9:121",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・相似",
+        "sourceFile": "nyushi_sugaku_soji.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_soji-020",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "面積比",
+      "prompt": "相似図形の辺の比5:11の面積比は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "面積比は辺の比の2乗で、5²:11²＝25:121 です。",
+      "choices": [
+        {
+          "value": "25:121",
+          "display": "25:121"
+        },
+        {
+          "value": "5:11",
+          "display": "5:11"
+        },
+        {
+          "value": "625:14641",
+          "display": "625:14641"
+        }
+      ],
+      "answer": "25:121",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・相似",
+        "sourceFile": "nyushi_sugaku_soji.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_soji-021",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "体積比",
+      "prompt": "相似立体の辺の比2:3の体積比は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "体積比は辺の比の3乗で、2³:3³＝8:27 です。",
+      "choices": [
+        {
+          "value": "8:27",
+          "display": "8:27"
+        },
+        {
+          "value": "4:9",
+          "display": "4:9"
+        },
+        {
+          "value": "2:3",
+          "display": "2:3"
+        }
+      ],
+      "answer": "8:27",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・相似",
+        "sourceFile": "nyushi_sugaku_soji.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_soji-022",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "体積比",
+      "prompt": "相似立体の辺の比5:10の体積比は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "体積比は辺の比の3乗で、5³:10³＝1:8 です。",
+      "choices": [
+        {
+          "value": "1:8",
+          "display": "1:8"
+        },
+        {
+          "value": "1:2",
+          "display": "1:2"
+        },
+        {
+          "value": "1:16",
+          "display": "1:16"
+        }
+      ],
+      "answer": "1:8",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・相似",
+        "sourceFile": "nyushi_sugaku_soji.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_soji-023",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "体積比",
+      "prompt": "相似立体の辺の比3:5の体積比は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "体積比は辺の比の3乗で、3³:5³＝27:125 です。",
+      "choices": [
+        {
+          "value": "27:125",
+          "display": "27:125"
+        },
+        {
+          "value": "3:5",
+          "display": "3:5"
+        },
+        {
+          "value": "243:3125",
+          "display": "243:3125"
+        }
+      ],
+      "answer": "27:125",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・相似",
+        "sourceFile": "nyushi_sugaku_soji.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_soji-024",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "体積比",
+      "prompt": "相似立体の辺の比2:7の体積比は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "体積比は辺の比の3乗で、2³:7³＝8:343 です。",
+      "choices": [
+        {
+          "value": "8:343",
+          "display": "8:343"
+        },
+        {
+          "value": "4:49",
+          "display": "4:49"
+        },
+        {
+          "value": "2:7",
+          "display": "2:7"
+        }
+      ],
+      "answer": "8:343",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・相似",
+        "sourceFile": "nyushi_sugaku_soji.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_soji-025",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "体積比",
+      "prompt": "相似立体の辺の比3:7の体積比は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "体積比は辺の比の3乗で、3³:7³＝27:343 です。",
+      "choices": [
+        {
+          "value": "27:343",
+          "display": "27:343"
+        },
+        {
+          "value": "3:7",
+          "display": "3:7"
+        },
+        {
+          "value": "81:2401",
+          "display": "81:2401"
+        }
+      ],
+      "answer": "27:343",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・相似",
+        "sourceFile": "nyushi_sugaku_soji.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_soji-026",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "体積比",
+      "prompt": "相似立体の辺の比4:5の体積比は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "体積比は辺の比の3乗で、4³:5³＝64:125 です。",
+      "choices": [
+        {
+          "value": "64:125",
+          "display": "64:125"
+        },
+        {
+          "value": "4:5",
+          "display": "4:5"
+        },
+        {
+          "value": "1024:3125",
+          "display": "1024:3125"
+        }
+      ],
+      "answer": "64:125",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・相似",
+        "sourceFile": "nyushi_sugaku_soji.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_soji-027",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "体積比",
+      "prompt": "相似立体の辺の比5:6の体積比は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "体積比は辺の比の3乗で、5³:6³＝125:216 です。",
+      "choices": [
+        {
+          "value": "125:216",
+          "display": "125:216"
+        },
+        {
+          "value": "25:36",
+          "display": "25:36"
+        },
+        {
+          "value": "5:6",
+          "display": "5:6"
+        }
+      ],
+      "answer": "125:216",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・相似",
+        "sourceFile": "nyushi_sugaku_soji.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_soji-028",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "体積比",
+      "prompt": "相似立体の辺の比2:9の体積比は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "体積比は辺の比の3乗で、2³:9³＝8:729 です。",
+      "choices": [
+        {
+          "value": "8:729",
+          "display": "8:729"
+        },
+        {
+          "value": "2:9",
+          "display": "2:9"
+        },
+        {
+          "value": "16:6561",
+          "display": "16:6561"
+        }
+      ],
+      "answer": "8:729",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・相似",
+        "sourceFile": "nyushi_sugaku_soji.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_soji-029",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "体積比",
+      "prompt": "相似立体の辺の比3:4の体積比は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "体積比は辺の比の3乗で、3³:4³＝27:64 です。",
+      "choices": [
+        {
+          "value": "27:64",
+          "display": "27:64"
+        },
+        {
+          "value": "3:4",
+          "display": "3:4"
+        },
+        {
+          "value": "243:1024",
+          "display": "243:1024"
+        }
+      ],
+      "answer": "27:64",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・相似",
+        "sourceFile": "nyushi_sugaku_soji.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_soji-030",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "体積比",
+      "prompt": "相似立体の辺の比4:7の体積比は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "体積比は辺の比の3乗で、4³:7³＝64:343 です。",
+      "choices": [
+        {
+          "value": "64:343",
+          "display": "64:343"
+        },
+        {
+          "value": "16:49",
+          "display": "16:49"
+        },
+        {
+          "value": "4:7",
+          "display": "4:7"
+        }
+      ],
+      "answer": "64:343",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・相似",
+        "sourceFile": "nyushi_sugaku_soji.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_soji-031",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "体積比",
+      "prompt": "相似立体の辺の比5:7の体積比は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "体積比は辺の比の3乗で、5³:7³＝125:343 です。",
+      "choices": [
+        {
+          "value": "125:343",
+          "display": "125:343"
+        },
+        {
+          "value": "5:7",
+          "display": "5:7"
+        },
+        {
+          "value": "625:2401",
+          "display": "625:2401"
+        }
+      ],
+      "answer": "125:343",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・相似",
+        "sourceFile": "nyushi_sugaku_soji.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_soji-032",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "体積比",
+      "prompt": "相似立体の辺の比2:11の体積比は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "体積比は辺の比の3乗で、2³:11³＝8:1331 です。",
+      "choices": [
+        {
+          "value": "8:1331",
+          "display": "8:1331"
+        },
+        {
+          "value": "2:11",
+          "display": "2:11"
+        },
+        {
+          "value": "32:161051",
+          "display": "32:161051"
+        }
+      ],
+      "answer": "8:1331",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・相似",
+        "sourceFile": "nyushi_sugaku_soji.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_soji-033",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "体積比",
+      "prompt": "相似立体の辺の比3:11の体積比は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "体積比は辺の比の3乗で、3³:11³＝27:1331 です。",
+      "choices": [
+        {
+          "value": "27:1331",
+          "display": "27:1331"
+        },
+        {
+          "value": "9:121",
+          "display": "9:121"
+        },
+        {
+          "value": "3:11",
+          "display": "3:11"
+        }
+      ],
+      "answer": "27:1331",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・相似",
+        "sourceFile": "nyushi_sugaku_soji.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_soji-034",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "体積比",
+      "prompt": "相似立体の辺の比4:9の体積比は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "体積比は辺の比の3乗で、4³:9³＝64:729 です。",
+      "choices": [
+        {
+          "value": "64:729",
+          "display": "64:729"
+        },
+        {
+          "value": "4:9",
+          "display": "4:9"
+        },
+        {
+          "value": "256:6561",
+          "display": "256:6561"
+        }
+      ],
+      "answer": "64:729",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・相似",
+        "sourceFile": "nyushi_sugaku_soji.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_soji-035",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "体積比",
+      "prompt": "相似立体の辺の比5:9の体積比は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "体積比は辺の比の3乗で、5³:9³＝125:729 です。",
+      "choices": [
+        {
+          "value": "125:729",
+          "display": "125:729"
+        },
+        {
+          "value": "5:9",
+          "display": "5:9"
+        },
+        {
+          "value": "3125:59049",
+          "display": "3125:59049"
+        }
+      ],
+      "answer": "125:729",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・相似",
+        "sourceFile": "nyushi_sugaku_soji.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_soji-036",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "体積比",
+      "prompt": "相似立体の辺の比6:7の体積比は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "体積比は辺の比の3乗で、6³:7³＝216:343 です。",
+      "choices": [
+        {
+          "value": "216:343",
+          "display": "216:343"
+        },
+        {
+          "value": "36:49",
+          "display": "36:49"
+        },
+        {
+          "value": "6:7",
+          "display": "6:7"
+        }
+      ],
+      "answer": "216:343",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・相似",
+        "sourceFile": "nyushi_sugaku_soji.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_soji-037",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "体積比",
+      "prompt": "相似立体の辺の比3:8の体積比は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "体積比は辺の比の3乗で、3³:8³＝27:512 です。",
+      "choices": [
+        {
+          "value": "27:512",
+          "display": "27:512"
+        },
+        {
+          "value": "3:8",
+          "display": "3:8"
+        },
+        {
+          "value": "81:4096",
+          "display": "81:4096"
+        }
+      ],
+      "answer": "27:512",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・相似",
+        "sourceFile": "nyushi_sugaku_soji.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_soji-038",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "体積比",
+      "prompt": "相似立体の辺の比5:8の体積比は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "体積比は辺の比の3乗で、5³:8³＝125:512 です。",
+      "choices": [
+        {
+          "value": "125:512",
+          "display": "125:512"
+        },
+        {
+          "value": "5:8",
+          "display": "5:8"
+        },
+        {
+          "value": "3125:32768",
+          "display": "3125:32768"
+        }
+      ],
+      "answer": "125:512",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・相似",
+        "sourceFile": "nyushi_sugaku_soji.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_soji-039",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "体積比",
+      "prompt": "相似立体の辺の比7:8の体積比は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "体積比は辺の比の3乗で、7³:8³＝343:512 です。",
+      "choices": [
+        {
+          "value": "343:512",
+          "display": "343:512"
+        },
+        {
+          "value": "49:64",
+          "display": "49:64"
+        },
+        {
+          "value": "7:8",
+          "display": "7:8"
+        }
+      ],
+      "answer": "343:512",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・相似",
+        "sourceFile": "nyushi_sugaku_soji.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_soji-040",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "体積比",
+      "prompt": "相似立体の辺の比4:11の体積比は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "体積比は辺の比の3乗で、4³:11³＝64:1331 です。",
+      "choices": [
+        {
+          "value": "64:1331",
+          "display": "64:1331"
+        },
+        {
+          "value": "4:11",
+          "display": "4:11"
+        },
+        {
+          "value": "256:14641",
+          "display": "256:14641"
+        }
+      ],
+      "answer": "64:1331",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・相似",
+        "sourceFile": "nyushi_sugaku_soji.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_soji-041",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "平行線と比",
+      "prompt": "△ABCで辺AB上にD、辺AC上にE、DE∥BC。AD3、DB6、AE4cmならECは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "AD:DB＝AE:EC より 3:6＝4:EC、EC＝8cm です。",
+      "choices": [
+        {
+          "value": "8cm",
+          "display": "8cm"
+        },
+        {
+          "value": "12cm",
+          "display": "12cm"
+        },
+        {
+          "value": "10cm",
+          "display": "10cm"
+        }
+      ],
+      "answer": "8cm",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・相似",
+        "sourceFile": "nyushi_sugaku_soji.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_soji-042",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "平行線と比",
+      "prompt": "△ABCで辺AB上にD、辺AC上にE、DE∥BC。AD4、DB6、AE6cmならECは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "AD:DB＝AE:EC より 4:6＝6:EC、EC＝9cm です。",
+      "choices": [
+        {
+          "value": "9cm",
+          "display": "9cm"
+        },
+        {
+          "value": "4cm",
+          "display": "4cm"
+        },
+        {
+          "value": "15cm",
+          "display": "15cm"
+        }
+      ],
+      "answer": "9cm",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・相似",
+        "sourceFile": "nyushi_sugaku_soji.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_soji-043",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "平行線と比",
+      "prompt": "△ABCで辺AB上にD、辺AC上にE、DE∥BC。AD2、DB8、AE3cmならECは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "AD:DB＝AE:EC より 2:8＝3:EC、EC＝12cm です。",
+      "choices": [
+        {
+          "value": "12cm",
+          "display": "12cm"
+        },
+        {
+          "value": "0.75cm",
+          "display": "0.75cm"
+        },
+        {
+          "value": "11cm",
+          "display": "11cm"
+        }
+      ],
+      "answer": "12cm",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・相似",
+        "sourceFile": "nyushi_sugaku_soji.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_soji-044",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "平行線と比",
+      "prompt": "△ABCで辺AB上にD、辺AC上にE、DE∥BC。AD5、DB10、AE4cmならECは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "AD:DB＝AE:EC より 5:10＝4:EC、EC＝8cm です。",
+      "choices": [
+        {
+          "value": "8cm",
+          "display": "8cm"
+        },
+        {
+          "value": "12cm",
+          "display": "12cm"
+        },
+        {
+          "value": "15cm",
+          "display": "15cm"
+        }
+      ],
+      "answer": "8cm",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・相似",
+        "sourceFile": "nyushi_sugaku_soji.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_soji-045",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "平行線と比",
+      "prompt": "△ABCで辺AB上にD、辺AC上にE、DE∥BC。AD3、DB9、AE5cmならECは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "AD:DB＝AE:EC より 3:9＝5:EC、EC＝15cm です。",
+      "choices": [
+        {
+          "value": "15cm",
+          "display": "15cm"
+        },
+        {
+          "value": "20cm",
+          "display": "20cm"
+        },
+        {
+          "value": "17cm",
+          "display": "17cm"
+        }
+      ],
+      "answer": "15cm",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・相似",
+        "sourceFile": "nyushi_sugaku_soji.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_soji-046",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "平行線と比",
+      "prompt": "△ABCで辺AB上にD、辺AC上にE、DE∥BC。AD4、DB8、AE7cmならECは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "AD:DB＝AE:EC より 4:8＝7:EC、EC＝14cm です。",
+      "choices": [
+        {
+          "value": "14cm",
+          "display": "14cm"
+        },
+        {
+          "value": "3.5cm",
+          "display": "3.5cm"
+        },
+        {
+          "value": "12cm",
+          "display": "12cm"
+        }
+      ],
+      "answer": "14cm",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・相似",
+        "sourceFile": "nyushi_sugaku_soji.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_soji-047",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "平行線と比",
+      "prompt": "△ABCで辺AB上にD、辺AC上にE、DE∥BC。AD6、DB9、AE8cmならECは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "AD:DB＝AE:EC より 6:9＝8:EC、EC＝12cm です。",
+      "choices": [
+        {
+          "value": "12cm",
+          "display": "12cm"
+        },
+        {
+          "value": "17cm",
+          "display": "17cm"
+        },
+        {
+          "value": "15cm",
+          "display": "15cm"
+        }
+      ],
+      "answer": "12cm",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・相似",
+        "sourceFile": "nyushi_sugaku_soji.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_soji-048",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "平行線と比",
+      "prompt": "△ABCで辺AB上にD、辺AC上にE、DE∥BC。AD5、DB15、AE6cmならECは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "AD:DB＝AE:EC より 5:15＝6:EC、EC＝18cm です。",
+      "choices": [
+        {
+          "value": "18cm",
+          "display": "18cm"
+        },
+        {
+          "value": "2cm",
+          "display": "2cm"
+        },
+        {
+          "value": "20cm",
+          "display": "20cm"
+        }
+      ],
+      "answer": "18cm",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・相似",
+        "sourceFile": "nyushi_sugaku_soji.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_soji-049",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "平行線と比",
+      "prompt": "△ABCで辺AB上にD、辺AC上にE、DE∥BC。AD7、DB14、AE8cmならECは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "AD:DB＝AE:EC より 7:14＝8:EC、EC＝16cm です。",
+      "choices": [
+        {
+          "value": "16cm",
+          "display": "16cm"
+        },
+        {
+          "value": "4cm",
+          "display": "4cm"
+        },
+        {
+          "value": "8.8cm",
+          "display": "8.8cm"
+        }
+      ],
+      "answer": "16cm",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・相似",
+        "sourceFile": "nyushi_sugaku_soji.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_soji-050",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "平行線と比",
+      "prompt": "△ABCで辺AB上にD、辺AC上にE、DE∥BC。AD4、DB10、AE8cmならECは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "AD:DB＝AE:EC より 4:10＝8:EC、EC＝20cm です。",
+      "choices": [
+        {
+          "value": "20cm",
+          "display": "20cm"
+        },
+        {
+          "value": "3.2cm",
+          "display": "3.2cm"
+        },
+        {
+          "value": "28cm",
+          "display": "28cm"
+        }
+      ],
+      "answer": "20cm",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・相似",
+        "sourceFile": "nyushi_sugaku_soji.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_soji-051",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "平行線と比",
+      "prompt": "△ABCで辺AB上にD、辺AC上にE、DE∥BC。AD3、DB12、AE5cmならECは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "AD:DB＝AE:EC より 3:12＝5:EC、EC＝20cm です。",
+      "choices": [
+        {
+          "value": "20cm",
+          "display": "20cm"
+        },
+        {
+          "value": "1.25cm",
+          "display": "1.25cm"
+        },
+        {
+          "value": "25cm",
+          "display": "25cm"
+        }
+      ],
+      "answer": "20cm",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・相似",
+        "sourceFile": "nyushi_sugaku_soji.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_soji-052",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "平行線と比",
+      "prompt": "△ABCで辺AB上にD、辺AC上にE、DE∥BC。AD8、DB12、AE6cmならECは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "AD:DB＝AE:EC より 8:12＝6:EC、EC＝9cm です。",
+      "choices": [
+        {
+          "value": "9cm",
+          "display": "9cm"
+        },
+        {
+          "value": "4cm",
+          "display": "4cm"
+        },
+        {
+          "value": "6.75cm",
+          "display": "6.75cm"
+        }
+      ],
+      "answer": "9cm",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・相似",
+        "sourceFile": "nyushi_sugaku_soji.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_soji-053",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "平行線と比",
+      "prompt": "△ABCで辺AB上にD、辺AC上にE、DE∥BC。AD5、DB20、AE4cmならECは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "AD:DB＝AE:EC より 5:20＝4:EC、EC＝16cm です。",
+      "choices": [
+        {
+          "value": "16cm",
+          "display": "16cm"
+        },
+        {
+          "value": "20cm",
+          "display": "20cm"
+        },
+        {
+          "value": "25cm",
+          "display": "25cm"
+        }
+      ],
+      "answer": "16cm",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・相似",
+        "sourceFile": "nyushi_sugaku_soji.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_soji-054",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "平行線と比",
+      "prompt": "△ABCで辺AB上にD、辺AC上にE、DE∥BC。AD6、DB8、AE6cmならECは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "AD:DB＝AE:EC より 6:8＝6:EC、EC＝8cm です。",
+      "choices": [
+        {
+          "value": "8cm",
+          "display": "8cm"
+        },
+        {
+          "value": "4.5cm",
+          "display": "4.5cm"
+        },
+        {
+          "value": "14cm",
+          "display": "14cm"
+        }
+      ],
+      "answer": "8cm",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・相似",
+        "sourceFile": "nyushi_sugaku_soji.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_soji-055",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "平行線と比",
+      "prompt": "△ABCで辺AB上にD、辺AC上にE、DE∥BC。AD9、DB12、AE12cmならECは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "AD:DB＝AE:EC より 9:12＝12:EC、EC＝16cm です。",
+      "choices": [
+        {
+          "value": "16cm",
+          "display": "16cm"
+        },
+        {
+          "value": "9cm",
+          "display": "9cm"
+        },
+        {
+          "value": "8.8cm",
+          "display": "8.8cm"
+        }
+      ],
+      "answer": "16cm",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・相似",
+        "sourceFile": "nyushi_sugaku_soji.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_soji-056",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "平行線と比",
+      "prompt": "△ABCで辺AB上にD、辺AC上にE、DE∥BC。AD4、DB12、AE8cmならECは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "AD:DB＝AE:EC より 4:12＝8:EC、EC＝24cm です。",
+      "choices": [
+        {
+          "value": "24cm",
+          "display": "24cm"
+        },
+        {
+          "value": "2.66667cm",
+          "display": "2.66667cm"
+        },
+        {
+          "value": "32cm",
+          "display": "32cm"
+        }
+      ],
+      "answer": "24cm",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・相似",
+        "sourceFile": "nyushi_sugaku_soji.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_soji-057",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "平行線と比",
+      "prompt": "△ABCで辺AB上にD、辺AC上にE、DE∥BC。AD7、DB21、AE6cmならECは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "AD:DB＝AE:EC より 7:21＝6:EC、EC＝18cm です。",
+      "choices": [
+        {
+          "value": "18cm",
+          "display": "18cm"
+        },
+        {
+          "value": "24cm",
+          "display": "24cm"
+        },
+        {
+          "value": "27cm",
+          "display": "27cm"
+        }
+      ],
+      "answer": "18cm",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・相似",
+        "sourceFile": "nyushi_sugaku_soji.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_soji-058",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "平行線と比",
+      "prompt": "△ABCで辺AB上にD、辺AC上にE、DE∥BC。AD5、DB25、AE8cmならECは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "AD:DB＝AE:EC より 5:25＝8:EC、EC＝40cm です。",
+      "choices": [
+        {
+          "value": "40cm",
+          "display": "40cm"
+        },
+        {
+          "value": "33cm",
+          "display": "33cm"
+        },
+        {
+          "value": "30cm",
+          "display": "30cm"
+        }
+      ],
+      "answer": "40cm",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・相似",
+        "sourceFile": "nyushi_sugaku_soji.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_soji-059",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "平行線と比",
+      "prompt": "△ABCで辺AB上にD、辺AC上にE、DE∥BC。AD6、DB15、AE10cmならECは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "AD:DB＝AE:EC より 6:15＝10:EC、EC＝25cm です。",
+      "choices": [
+        {
+          "value": "25cm",
+          "display": "25cm"
+        },
+        {
+          "value": "35cm",
+          "display": "35cm"
+        },
+        {
+          "value": "31cm",
+          "display": "31cm"
+        }
+      ],
+      "answer": "25cm",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・相似",
+        "sourceFile": "nyushi_sugaku_soji.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_soji-060",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "平行線と比",
+      "prompt": "△ABCで辺AB上にD、辺AC上にE、DE∥BC。AD8、DB16、AE9cmならECは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "AD:DB＝AE:EC より 8:16＝9:EC、EC＝18cm です。",
+      "choices": [
+        {
+          "value": "18cm",
+          "display": "18cm"
+        },
+        {
+          "value": "4.5cm",
+          "display": "4.5cm"
+        },
+        {
+          "value": "27cm",
+          "display": "27cm"
+        }
+      ],
+      "answer": "18cm",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・相似",
+        "sourceFile": "nyushi_sugaku_soji.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_soji-061",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "平行線と比",
+      "prompt": "△ABCで辺AB上にD、辺AC上にE、DE∥BC。AD6、DB9、AE14cmならECは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "AD:DB＝AE:EC より 6:9＝14:EC、EC＝21cm です。",
+      "choices": [
+        {
+          "value": "21cm",
+          "display": "21cm"
+        },
+        {
+          "value": "9.33333cm",
+          "display": "9.33333cm"
+        },
+        {
+          "value": "15cm",
+          "display": "15cm"
+        }
+      ],
+      "answer": "21cm",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・相似",
+        "sourceFile": "nyushi_sugaku_soji.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_soji-062",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "平行線と比",
+      "prompt": "△ABCで辺AB上にD、辺AC上にE、DE∥BC。AD10、DB15、AE12cmならECは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "AD:DB＝AE:EC より 10:15＝12:EC、EC＝18cm です。",
+      "choices": [
+        {
+          "value": "18cm",
+          "display": "18cm"
+        },
+        {
+          "value": "30cm",
+          "display": "30cm"
+        },
+        {
+          "value": "25cm",
+          "display": "25cm"
+        }
+      ],
+      "answer": "18cm",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・相似",
+        "sourceFile": "nyushi_sugaku_soji.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_soji-063",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "中点連結",
+      "prompt": "△ABCでAB=8cm。ACとBCの中点を結ぶ線分は何cm？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "中点連結線は向かいの辺の半分で、8÷2＝4cm です。",
+      "choices": [
+        {
+          "value": "2cm",
+          "display": "2cm"
+        },
+        {
+          "value": "2.66667cm",
+          "display": "2.66667cm"
+        },
+        {
+          "value": "4cm",
+          "display": "4cm"
+        }
+      ],
+      "answer": "4cm",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・相似",
+        "sourceFile": "nyushi_sugaku_soji.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_soji-064",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "中点連結",
+      "prompt": "△ABCでAB=10cm。ACとBCの中点を結ぶ線分は何cm？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "中点連結線は向かいの辺の半分で、10÷2＝5cm です。",
+      "choices": [
+        {
+          "value": "5cm",
+          "display": "5cm"
+        },
+        {
+          "value": "10cm",
+          "display": "10cm"
+        },
+        {
+          "value": "2.5cm",
+          "display": "2.5cm"
+        }
+      ],
+      "answer": "5cm",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・相似",
+        "sourceFile": "nyushi_sugaku_soji.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_soji-065",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "中点連結",
+      "prompt": "△ABCでAB=12cm。ACとBCの中点を結ぶ線分は何cm？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "中点連結線は向かいの辺の半分で、12÷2＝6cm です。",
+      "choices": [
+        {
+          "value": "12cm",
+          "display": "12cm"
+        },
+        {
+          "value": "6cm",
+          "display": "6cm"
+        },
+        {
+          "value": "24cm",
+          "display": "24cm"
+        }
+      ],
+      "answer": "6cm",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・相似",
+        "sourceFile": "nyushi_sugaku_soji.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_soji-066",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "中点連結",
+      "prompt": "△ABCでAB=14cm。ACとBCの中点を結ぶ線分は何cm？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "中点連結線は向かいの辺の半分で、14÷2＝7cm です。",
+      "choices": [
+        {
+          "value": "7cm",
+          "display": "7cm"
+        },
+        {
+          "value": "3.5cm",
+          "display": "3.5cm"
+        },
+        {
+          "value": "4.66667cm",
+          "display": "4.66667cm"
+        }
+      ],
+      "answer": "7cm",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・相似",
+        "sourceFile": "nyushi_sugaku_soji.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_soji-067",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "中点連結",
+      "prompt": "△ABCでAB=16cm。ACとBCの中点を結ぶ線分は何cm？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "中点連結線は向かいの辺の半分で、16÷2＝8cm です。",
+      "choices": [
+        {
+          "value": "8cm",
+          "display": "8cm"
+        },
+        {
+          "value": "32cm",
+          "display": "32cm"
+        },
+        {
+          "value": "4cm",
+          "display": "4cm"
+        }
+      ],
+      "answer": "8cm",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・相似",
+        "sourceFile": "nyushi_sugaku_soji.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_soji-068",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "中点連結",
+      "prompt": "△ABCでAB=18cm。ACとBCの中点を結ぶ線分は何cm？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "中点連結線は向かいの辺の半分で、18÷2＝9cm です。",
+      "choices": [
+        {
+          "value": "9cm",
+          "display": "9cm"
+        },
+        {
+          "value": "4.5cm",
+          "display": "4.5cm"
+        },
+        {
+          "value": "6cm",
+          "display": "6cm"
+        }
+      ],
+      "answer": "9cm",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・相似",
+        "sourceFile": "nyushi_sugaku_soji.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_soji-069",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "中点連結",
+      "prompt": "△ABCでAB=20cm。ACとBCの中点を結ぶ線分は何cm？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "中点連結線は向かいの辺の半分で、20÷2＝10cm です。",
+      "choices": [
+        {
+          "value": "10cm",
+          "display": "10cm"
+        },
+        {
+          "value": "40cm",
+          "display": "40cm"
+        },
+        {
+          "value": "30cm",
+          "display": "30cm"
+        }
+      ],
+      "answer": "10cm",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・相似",
+        "sourceFile": "nyushi_sugaku_soji.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_soji-070",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "中点連結",
+      "prompt": "△ABCでAB=24cm。ACとBCの中点を結ぶ線分は何cm？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "中点連結線は向かいの辺の半分で、24÷2＝12cm です。",
+      "choices": [
+        {
+          "value": "6cm",
+          "display": "6cm"
+        },
+        {
+          "value": "12cm",
+          "display": "12cm"
+        },
+        {
+          "value": "8cm",
+          "display": "8cm"
+        }
+      ],
+      "answer": "12cm",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・相似",
+        "sourceFile": "nyushi_sugaku_soji.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_soji-071",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "中点連結",
+      "prompt": "△ABCでAB=30cm。ACとBCの中点を結ぶ線分は何cm？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "中点連結線は向かいの辺の半分で、30÷2＝15cm です。",
+      "choices": [
+        {
+          "value": "15cm",
+          "display": "15cm"
+        },
+        {
+          "value": "30cm",
+          "display": "30cm"
+        },
+        {
+          "value": "60cm",
+          "display": "60cm"
+        }
+      ],
+      "answer": "15cm",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・相似",
+        "sourceFile": "nyushi_sugaku_soji.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_soji-072",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "中点連結",
+      "prompt": "△ABCでAB=22cm。ACとBCの中点を結ぶ線分は何cm？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "中点連結線は向かいの辺の半分で、22÷2＝11cm です。",
+      "choices": [
+        {
+          "value": "11cm",
+          "display": "11cm"
+        },
+        {
+          "value": "5.5cm",
+          "display": "5.5cm"
+        },
+        {
+          "value": "7.33333cm",
+          "display": "7.33333cm"
+        }
+      ],
+      "answer": "11cm",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・相似",
+        "sourceFile": "nyushi_sugaku_soji.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_soji-073",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "中点連結",
+      "prompt": "△ABCでAB=26cm。ACとBCの中点を結ぶ線分は何cm？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "中点連結線は向かいの辺の半分で、26÷2＝13cm です。",
+      "choices": [
+        {
+          "value": "13cm",
+          "display": "13cm"
+        },
+        {
+          "value": "26cm",
+          "display": "26cm"
+        },
+        {
+          "value": "6.5cm",
+          "display": "6.5cm"
+        }
+      ],
+      "answer": "13cm",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・相似",
+        "sourceFile": "nyushi_sugaku_soji.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_soji-074",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "中点連結",
+      "prompt": "△ABCでAB=28cm。ACとBCの中点を結ぶ線分は何cm？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "中点連結線は向かいの辺の半分で、28÷2＝14cm です。",
+      "choices": [
+        {
+          "value": "14cm",
+          "display": "14cm"
+        },
+        {
+          "value": "28cm",
+          "display": "28cm"
+        },
+        {
+          "value": "56cm",
+          "display": "56cm"
+        }
+      ],
+      "answer": "14cm",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・相似",
+        "sourceFile": "nyushi_sugaku_soji.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_soji-075",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "中点連結",
+      "prompt": "△ABCでAB=32cm。ACとBCの中点を結ぶ線分は何cm？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "中点連結線は向かいの辺の半分で、32÷2＝16cm です。",
+      "choices": [
+        {
+          "value": "32cm",
+          "display": "32cm"
+        },
+        {
+          "value": "48cm",
+          "display": "48cm"
+        },
+        {
+          "value": "16cm",
+          "display": "16cm"
+        }
+      ],
+      "answer": "16cm",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・相似",
+        "sourceFile": "nyushi_sugaku_soji.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_soji-076",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "中点連結",
+      "prompt": "△ABCでAB=36cm。ACとBCの中点を結ぶ線分は何cm？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "中点連結線は向かいの辺の半分で、36÷2＝18cm です。",
+      "choices": [
+        {
+          "value": "18cm",
+          "display": "18cm"
+        },
+        {
+          "value": "72cm",
+          "display": "72cm"
+        },
+        {
+          "value": "9cm",
+          "display": "9cm"
+        }
+      ],
+      "answer": "18cm",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・相似",
+        "sourceFile": "nyushi_sugaku_soji.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_soji-077",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "中点連結",
+      "prompt": "△ABCでAB=40cm。ACとBCの中点を結ぶ線分は何cm？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "中点連結線は向かいの辺の半分で、40÷2＝20cm です。",
+      "choices": [
+        {
+          "value": "20cm",
+          "display": "20cm"
+        },
+        {
+          "value": "40cm",
+          "display": "40cm"
+        },
+        {
+          "value": "80cm",
+          "display": "80cm"
+        }
+      ],
+      "answer": "20cm",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・相似",
+        "sourceFile": "nyushi_sugaku_soji.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_soji-078",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "中点連結",
+      "prompt": "△ABCでAB=34cm。ACとBCの中点を結ぶ線分は何cm？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "中点連結線は向かいの辺の半分で、34÷2＝17cm です。",
+      "choices": [
+        {
+          "value": "17cm",
+          "display": "17cm"
+        },
+        {
+          "value": "68cm",
+          "display": "68cm"
+        },
+        {
+          "value": "51cm",
+          "display": "51cm"
+        }
+      ],
+      "answer": "17cm",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・相似",
+        "sourceFile": "nyushi_sugaku_soji.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_soji-079",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "中点連結",
+      "prompt": "△ABCでAB=38cm。ACとBCの中点を結ぶ線分は何cm？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "中点連結線は向かいの辺の半分で、38÷2＝19cm です。",
+      "choices": [
+        {
+          "value": "19cm",
+          "display": "19cm"
+        },
+        {
+          "value": "9.5cm",
+          "display": "9.5cm"
+        },
+        {
+          "value": "57cm",
+          "display": "57cm"
+        }
+      ],
+      "answer": "19cm",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・相似",
+        "sourceFile": "nyushi_sugaku_soji.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_soji-080",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "中点連結",
+      "prompt": "△ABCでAB=42cm。ACとBCの中点を結ぶ線分は何cm？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "中点連結線は向かいの辺の半分で、42÷2＝21cm です。",
+      "choices": [
+        {
+          "value": "21cm",
+          "display": "21cm"
+        },
+        {
+          "value": "42cm",
+          "display": "42cm"
+        },
+        {
+          "value": "84cm",
+          "display": "84cm"
+        }
+      ],
+      "answer": "21cm",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・相似",
+        "sourceFile": "nyushi_sugaku_soji.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_soji-081",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "中点連結",
+      "prompt": "△ABCでAB=44cm。ACとBCの中点を結ぶ線分は何cm？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "中点連結線は向かいの辺の半分で、44÷2＝22cm です。",
+      "choices": [
+        {
+          "value": "44cm",
+          "display": "44cm"
+        },
+        {
+          "value": "22cm",
+          "display": "22cm"
+        },
+        {
+          "value": "88cm",
+          "display": "88cm"
+        }
+      ],
+      "answer": "22cm",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・相似",
+        "sourceFile": "nyushi_sugaku_soji.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_soji-082",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "中点連結",
+      "prompt": "△ABCでAB=48cm。ACとBCの中点を結ぶ線分は何cm？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "中点連結線は向かいの辺の半分で、48÷2＝24cm です。",
+      "choices": [
+        {
+          "value": "24cm",
+          "display": "24cm"
+        },
+        {
+          "value": "48cm",
+          "display": "48cm"
+        },
+        {
+          "value": "12cm",
+          "display": "12cm"
+        }
+      ],
+      "answer": "24cm",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・相似",
+        "sourceFile": "nyushi_sugaku_soji.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_soji-083",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "三平方の定理",
+      "prompt": "∠C=90°、CA11cm、CB60cmならABは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "AB＝√(11²＋60²)＝√3721＝61cm です。",
+      "choices": [
+        {
+          "value": "61cm",
+          "display": "61cm"
+        },
+        {
+          "value": "60cm",
+          "display": "60cm"
+        },
+        {
+          "value": "49cm",
+          "display": "49cm"
+        }
+      ],
+      "answer": "61cm",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・三平方",
+        "sourceFile": "nyushi_sugaku_soji.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_soji-084",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "三平方の定理",
+      "prompt": "∠C=90°、CA9cm、CB40cmならABは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "AB＝√(9²＋40²)＝√1681＝41cm です。",
+      "choices": [
+        {
+          "value": "41cm",
+          "display": "41cm"
+        },
+        {
+          "value": "40cm",
+          "display": "40cm"
+        },
+        {
+          "value": "31cm",
+          "display": "31cm"
+        }
+      ],
+      "answer": "41cm",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・三平方",
+        "sourceFile": "nyushi_sugaku_soji.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_soji-085",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "三平方の定理",
+      "prompt": "∠C=90°、CA8cm、CB15cmならABは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "AB＝√(8²＋15²)＝√289＝17cm です。",
+      "choices": [
+        {
+          "value": "17cm",
+          "display": "17cm"
+        },
+        {
+          "value": "15cm",
+          "display": "15cm"
+        },
+        {
+          "value": "12cm",
+          "display": "12cm"
+        }
+      ],
+      "answer": "17cm",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・三平方",
+        "sourceFile": "nyushi_sugaku_soji.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_soji-086",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "三平方の定理",
+      "prompt": "∠C=90°、CA7cm、CB24cmならABは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "AB＝√(7²＋24²)＝√625＝25cm です。",
+      "choices": [
+        {
+          "value": "25cm",
+          "display": "25cm"
+        },
+        {
+          "value": "24cm",
+          "display": "24cm"
+        },
+        {
+          "value": "17cm",
+          "display": "17cm"
+        }
+      ],
+      "answer": "25cm",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・三平方",
+        "sourceFile": "nyushi_sugaku_soji.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_soji-087",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "三平方の定理",
+      "prompt": "∠C=90°、CA5cm、CB12cmならABは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "AB＝√(5²＋12²)＝√169＝13cm です。",
+      "choices": [
+        {
+          "value": "13cm",
+          "display": "13cm"
+        },
+        {
+          "value": "17cm",
+          "display": "17cm"
+        },
+        {
+          "value": "6cm",
+          "display": "6cm"
+        }
+      ],
+      "answer": "13cm",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・三平方",
+        "sourceFile": "nyushi_sugaku_soji.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_soji-088",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "三平方の定理",
+      "prompt": "∠C=90°、CA18cm、CB24cmならABは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "AB＝√(18²＋24²)＝√900＝30cm です。",
+      "choices": [
+        {
+          "value": "30cm",
+          "display": "30cm"
+        },
+        {
+          "value": "42cm",
+          "display": "42cm"
+        },
+        {
+          "value": "900cm",
+          "display": "900cm"
+        }
+      ],
+      "answer": "30cm",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・三平方",
+        "sourceFile": "nyushi_sugaku_soji.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_soji-089",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "三平方の定理",
+      "prompt": "∠C=90°、CA20cm、CB48cmならABは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "AB＝√(20²＋48²)＝√2704＝52cm です。",
+      "choices": [
+        {
+          "value": "52cm",
+          "display": "52cm"
+        },
+        {
+          "value": "2704cm",
+          "display": "2704cm"
+        },
+        {
+          "value": "96cm",
+          "display": "96cm"
+        }
+      ],
+      "answer": "52cm",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・三平方",
+        "sourceFile": "nyushi_sugaku_soji.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_soji-090",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "三平方の定理",
+      "prompt": "∠C=90°、CA27cm、CB36cmならABは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "AB＝√(27²＋36²)＝√2025＝45cm です。",
+      "choices": [
+        {
+          "value": "45cm",
+          "display": "45cm"
+        },
+        {
+          "value": "36cm",
+          "display": "36cm"
+        },
+        {
+          "value": "97.2cm",
+          "display": "97.2cm"
+        }
+      ],
+      "answer": "45cm",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・三平方",
+        "sourceFile": "nyushi_sugaku_soji.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_soji-091",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "三平方の定理",
+      "prompt": "∠C=90°、CA21cm、CB28cmならABは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "AB＝√(21²＋28²)＝√1225＝35cm です。",
+      "choices": [
+        {
+          "value": "35cm",
+          "display": "35cm"
+        },
+        {
+          "value": "49cm",
+          "display": "49cm"
+        },
+        {
+          "value": "1225cm",
+          "display": "1225cm"
+        }
+      ],
+      "answer": "35cm",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・三平方",
+        "sourceFile": "nyushi_sugaku_soji.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_soji-092",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "三平方の定理",
+      "prompt": "∠C=90°、CA40cm、CB42cmならABは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "AB＝√(40²＋42²)＝√3364＝58cm です。",
+      "choices": [
+        {
+          "value": "58cm",
+          "display": "58cm"
+        },
+        {
+          "value": "82cm",
+          "display": "82cm"
+        },
+        {
+          "value": "3364cm",
+          "display": "3364cm"
+        }
+      ],
+      "answer": "58cm",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・三平方",
+        "sourceFile": "nyushi_sugaku_soji.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_soji-093",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "三平方の定理",
+      "prompt": "∠C=90°、CA33cm、CB56cmならABは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "AB＝√(33²＋56²)＝√4225＝65cm です。",
+      "choices": [
+        {
+          "value": "65cm",
+          "display": "65cm"
+        },
+        {
+          "value": "89cm",
+          "display": "89cm"
+        },
+        {
+          "value": "56cm",
+          "display": "56cm"
+        }
+      ],
+      "answer": "65cm",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・三平方",
+        "sourceFile": "nyushi_sugaku_soji.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_soji-094",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "三平方の定理",
+      "prompt": "∠C=90°、CA32cm、CB60cmならABは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "AB＝√(32²＋60²)＝√4624＝68cm です。",
+      "choices": [
+        {
+          "value": "68cm",
+          "display": "68cm"
+        },
+        {
+          "value": "92cm",
+          "display": "92cm"
+        },
+        {
+          "value": "4624cm",
+          "display": "4624cm"
+        }
+      ],
+      "answer": "68cm",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・三平方",
+        "sourceFile": "nyushi_sugaku_soji.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_soji-095",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "三平方の定理",
+      "prompt": "∠C=90°、CA48cm、CB55cmならABは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "AB＝√(48²＋55²)＝√5329＝73cm です。",
+      "choices": [
+        {
+          "value": "73cm",
+          "display": "73cm"
+        },
+        {
+          "value": "103cm",
+          "display": "103cm"
+        },
+        {
+          "value": "264cm",
+          "display": "264cm"
+        }
+      ],
+      "answer": "73cm",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・三平方",
+        "sourceFile": "nyushi_sugaku_soji.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_soji-096",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "三平方の定理",
+      "prompt": "∠C=90°、CA39cm、CB80cmならABは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "AB＝√(39²＋80²)＝√7921＝89cm です。",
+      "choices": [
+        {
+          "value": "89cm",
+          "display": "89cm"
+        },
+        {
+          "value": "7921cm",
+          "display": "7921cm"
+        },
+        {
+          "value": "80cm",
+          "display": "80cm"
+        }
+      ],
+      "answer": "89cm",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・三平方",
+        "sourceFile": "nyushi_sugaku_soji.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_soji-097",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "三平方の定理",
+      "prompt": "∠C=90°、CA20cm、CB99cmならABは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "AB＝√(20²＋99²)＝√10201＝101cm です。",
+      "choices": [
+        {
+          "value": "101cm",
+          "display": "101cm"
+        },
+        {
+          "value": "119cm",
+          "display": "119cm"
+        },
+        {
+          "value": "10201cm",
+          "display": "10201cm"
+        }
+      ],
+      "answer": "101cm",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・三平方",
+        "sourceFile": "nyushi_sugaku_soji.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_soji-098",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "三平方の定理",
+      "prompt": "∠C=90°、CA24cm、CB70cmならABは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "AB＝√(24²＋70²)＝√5476＝74cm です。",
+      "choices": [
+        {
+          "value": "74cm",
+          "display": "74cm"
+        },
+        {
+          "value": "5476cm",
+          "display": "5476cm"
+        },
+        {
+          "value": "168cm",
+          "display": "168cm"
+        }
+      ],
+      "answer": "74cm",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・三平方",
+        "sourceFile": "nyushi_sugaku_soji.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_soji-099",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "三平方の定理",
+      "prompt": "∠C=90°、CA35cm、CB84cmならABは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "AB＝√(35²＋84²)＝√8281＝91cm です。",
+      "choices": [
+        {
+          "value": "91cm",
+          "display": "91cm"
+        },
+        {
+          "value": "84cm",
+          "display": "84cm"
+        },
+        {
+          "value": "294cm",
+          "display": "294cm"
+        }
+      ],
+      "answer": "91cm",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・三平方",
+        "sourceFile": "nyushi_sugaku_soji.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_soji-100",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "三平方の定理",
+      "prompt": "∠C=90°、CA57cm、CB76cmならABは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "AB＝√(57²＋76²)＝√9025＝95cm です。",
+      "choices": [
+        {
+          "value": "95cm",
+          "display": "95cm"
+        },
+        {
+          "value": "133cm",
+          "display": "133cm"
+        },
+        {
+          "value": "9025cm",
+          "display": "9025cm"
+        }
+      ],
+      "answer": "95cm",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・三平方",
+        "sourceFile": "nyushi_sugaku_soji.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_soji-101",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "三平方の定理",
+      "prompt": "∠C=90°、CA60cm、CB80cmならABは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "AB＝√(60²＋80²)＝√10000＝100cm です。",
+      "choices": [
+        {
+          "value": "100cm",
+          "display": "100cm"
+        },
+        {
+          "value": "140cm",
+          "display": "140cm"
+        },
+        {
+          "value": "10000cm",
+          "display": "10000cm"
+        }
+      ],
+      "answer": "100cm",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・三平方",
+        "sourceFile": "nyushi_sugaku_soji.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_soji-102",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "三平方の定理",
+      "prompt": "∠C=90°、CA30cm、CB40cmならABは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "AB＝√(30²＋40²)＝√2500＝50cm です。",
+      "choices": [
+        {
+          "value": "50cm",
+          "display": "50cm"
+        },
+        {
+          "value": "70cm",
+          "display": "70cm"
+        },
+        {
+          "value": "40cm",
+          "display": "40cm"
+        }
+      ],
+      "answer": "50cm",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・三平方",
+        "sourceFile": "nyushi_sugaku_soji.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_soji-103",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "三平方の定理",
+      "prompt": "直角三角形で斜辺37cm、一辺12cmなら残りの辺は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "残りの辺は√(37²−12²)＝√1225＝35cm です。",
+      "choices": [
+        {
+          "value": "35cm",
+          "display": "35cm"
+        },
+        {
+          "value": "25cm",
+          "display": "25cm"
+        },
+        {
+          "value": "12cm",
+          "display": "12cm"
+        }
+      ],
+      "answer": "35cm",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・三平方",
+        "sourceFile": "nyushi_sugaku_soji.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_soji-104",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "三平方の定理",
+      "prompt": "直角三角形で斜辺41cm、一辺9cmなら残りの辺は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "残りの辺は√(41²−9²)＝√1600＝40cm です。",
+      "choices": [
+        {
+          "value": "40cm",
+          "display": "40cm"
+        },
+        {
+          "value": "1600cm",
+          "display": "1600cm"
+        },
+        {
+          "value": "50cm",
+          "display": "50cm"
+        }
+      ],
+      "answer": "40cm",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・三平方",
+        "sourceFile": "nyushi_sugaku_soji.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_soji-105",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "三平方の定理",
+      "prompt": "直角三角形で斜辺50cm、一辺14cmなら残りの辺は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "残りの辺は√(50²−14²)＝√2304＝48cm です。",
+      "choices": [
+        {
+          "value": "48cm",
+          "display": "48cm"
+        },
+        {
+          "value": "64cm",
+          "display": "64cm"
+        },
+        {
+          "value": "14cm",
+          "display": "14cm"
+        }
+      ],
+      "answer": "48cm",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・三平方",
+        "sourceFile": "nyushi_sugaku_soji.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_soji-106",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "三平方の定理",
+      "prompt": "直角三角形で斜辺52cm、一辺20cmなら残りの辺は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "残りの辺は√(52²−20²)＝√2304＝48cm です。",
+      "choices": [
+        {
+          "value": "48cm",
+          "display": "48cm"
+        },
+        {
+          "value": "32cm",
+          "display": "32cm"
+        },
+        {
+          "value": "20cm",
+          "display": "20cm"
+        }
+      ],
+      "answer": "48cm",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・三平方",
+        "sourceFile": "nyushi_sugaku_soji.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_soji-107",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "三平方の定理",
+      "prompt": "直角三角形で斜辺65cm、一辺16cmなら残りの辺は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "残りの辺は√(65²−16²)＝√3969＝63cm です。",
+      "choices": [
+        {
+          "value": "63cm",
+          "display": "63cm"
+        },
+        {
+          "value": "3969cm",
+          "display": "3969cm"
+        },
+        {
+          "value": "81cm",
+          "display": "81cm"
+        }
+      ],
+      "answer": "63cm",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・三平方",
+        "sourceFile": "nyushi_sugaku_soji.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_soji-108",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "三平方の定理",
+      "prompt": "直角三角形で斜辺61cm、一辺11cmなら残りの辺は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "残りの辺は√(61²−11²)＝√3600＝60cm です。",
+      "choices": [
+        {
+          "value": "60cm",
+          "display": "60cm"
+        },
+        {
+          "value": "50cm",
+          "display": "50cm"
+        },
+        {
+          "value": "3600cm",
+          "display": "3600cm"
+        }
+      ],
+      "answer": "60cm",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・三平方",
+        "sourceFile": "nyushi_sugaku_soji.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_soji-109",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "三平方の定理",
+      "prompt": "直角三角形で斜辺85cm、一辺13cmなら残りの辺は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "残りの辺は√(85²−13²)＝√7056＝84cm です。",
+      "choices": [
+        {
+          "value": "84cm",
+          "display": "84cm"
+        },
+        {
+          "value": "72cm",
+          "display": "72cm"
+        },
+        {
+          "value": "13cm",
+          "display": "13cm"
+        }
+      ],
+      "answer": "84cm",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・三平方",
+        "sourceFile": "nyushi_sugaku_soji.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_soji-110",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "三平方の定理",
+      "prompt": "直角三角形で斜辺100cm、一辺28cmなら残りの辺は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "残りの辺は√(100²−28²)＝√9216＝96cm です。",
+      "choices": [
+        {
+          "value": "96cm",
+          "display": "96cm"
+        },
+        {
+          "value": "9216cm",
+          "display": "9216cm"
+        },
+        {
+          "value": "128cm",
+          "display": "128cm"
+        }
+      ],
+      "answer": "96cm",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・三平方",
+        "sourceFile": "nyushi_sugaku_soji.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_soji-111",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "三平方の定理",
+      "prompt": "直角三角形で斜辺13cm、一辺5cmなら残りの辺は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "残りの辺は√(13²−5²)＝√144＝12cm です。",
+      "choices": [
+        {
+          "value": "12cm",
+          "display": "12cm"
+        },
+        {
+          "value": "18cm",
+          "display": "18cm"
+        },
+        {
+          "value": "8cm",
+          "display": "8cm"
+        }
+      ],
+      "answer": "12cm",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・三平方",
+        "sourceFile": "nyushi_sugaku_soji.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_soji-112",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "三平方の定理",
+      "prompt": "直角三角形で斜辺125cm、一辺35cmなら残りの辺は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "残りの辺は√(125²−35²)＝√14400＝120cm です。",
+      "choices": [
+        {
+          "value": "120cm",
+          "display": "120cm"
+        },
+        {
+          "value": "90cm",
+          "display": "90cm"
+        },
+        {
+          "value": "35cm",
+          "display": "35cm"
+        }
+      ],
+      "answer": "120cm",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・三平方",
+        "sourceFile": "nyushi_sugaku_soji.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_soji-113",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "特別な直角三角形",
+      "prompt": "30°・60°・90°の直角三角形の3辺の比（短い順）は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "30°の向かい:60°の向かい:斜辺＝1:√3:2 です。",
+      "choices": [
+        {
+          "value": "1:1:√2",
+          "display": "1:1:√2"
+        },
+        {
+          "value": "1:√3:2",
+          "display": "1:√3:2"
+        },
+        {
+          "value": "3:4:5",
+          "display": "3:4:5"
+        }
+      ],
+      "answer": "1:√3:2",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・三平方",
+        "sourceFile": "nyushi_sugaku_soji.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_soji-114",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "特別な直角三角形",
+      "prompt": "45°・45°・90°の直角三角形の3辺の比は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "直角二等辺三角形の辺の比は1:1:√2 です。",
+      "choices": [
+        {
+          "value": "1:1:2",
+          "display": "1:1:2"
+        },
+        {
+          "value": "1:√2:2",
+          "display": "1:√2:2"
+        },
+        {
+          "value": "1:1:√2",
+          "display": "1:1:√2"
+        }
+      ],
+      "answer": "1:1:√2",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・三平方",
+        "sourceFile": "nyushi_sugaku_soji.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_soji-115",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "特別な直角三角形",
+      "prompt": "最小のピタゴラス数の辺の比は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "3²＋4²＝9＋16＝25＝5² なので、辺の比は3:4:5です。",
+      "choices": [
+        {
+          "value": "3:4:5",
+          "display": "3:4:5"
+        },
+        {
+          "value": "3:4:7",
+          "display": "3:4:7"
+        },
+        {
+          "value": "3:4:6",
+          "display": "3:4:6"
+        }
+      ],
+      "answer": "3:4:5",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・三平方",
+        "sourceFile": "nyushi_sugaku_soji.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_soji-116",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "特別な直角三角形",
+      "prompt": "斜辺13のピタゴラス数の比は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "5²＋12²＝25＋144＝169＝13² なので5:12:13です。",
+      "choices": [
+        {
+          "value": "5:12:17",
+          "display": "5:12:17"
+        },
+        {
+          "value": "5:12:13",
+          "display": "5:12:13"
+        },
+        {
+          "value": "1:√3:2",
+          "display": "1:√3:2"
+        }
+      ],
+      "answer": "5:12:13",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・三平方",
+        "sourceFile": "nyushi_sugaku_soji.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_soji-117",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "特別な直角三角形",
+      "prompt": "斜辺17のピタゴラス数の比は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "8²＋15²＝64＋225＝289＝17² なので8:15:17です。",
+      "choices": [
+        {
+          "value": "8:15:16",
+          "display": "8:15:16"
+        },
+        {
+          "value": "8:15:23",
+          "display": "8:15:23"
+        },
+        {
+          "value": "8:15:17",
+          "display": "8:15:17"
+        }
+      ],
+      "answer": "8:15:17",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・三平方",
+        "sourceFile": "nyushi_sugaku_soji.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_soji-118",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "特別な直角三角形",
+      "prompt": "30°・60°・90°の直角三角形で斜辺が8cmのとき最も短い辺は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "30°の向かいは斜辺の半分で、8÷2＝4cm です。",
+      "choices": [
+        {
+          "value": "4cm",
+          "display": "4cm"
+        },
+        {
+          "value": "16cm",
+          "display": "16cm"
+        },
+        {
+          "value": "8cm",
+          "display": "8cm"
+        }
+      ],
+      "answer": "4cm",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・三平方",
+        "sourceFile": "nyushi_sugaku_soji.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_soji-119",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "特別な直角三角形",
+      "prompt": "1辺が5cmの正方形の対角線の長さは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "対角線は1辺×√2で、5×√2＝5√2cm です。",
+      "choices": [
+        {
+          "value": "5√2cm",
+          "display": "5√2cm"
+        },
+        {
+          "value": "10cm",
+          "display": "10cm"
+        },
+        {
+          "value": "5cm",
+          "display": "5cm"
+        }
+      ],
+      "answer": "5√2cm",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・三平方",
+        "sourceFile": "nyushi_sugaku_soji.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_soji-120",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "特別な直角三角形",
+      "prompt": "1辺が6cmの正三角形の高さは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "高さは1辺×√3÷2で、6×√3÷2＝3√3cm です。",
+      "choices": [
+        {
+          "value": "3√3cm",
+          "display": "3√3cm"
+        },
+        {
+          "value": "6cm",
+          "display": "6cm"
+        },
+        {
+          "value": "3cm",
+          "display": "3cm"
+        }
+      ],
+      "answer": "3√3cm",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・三平方",
+        "sourceFile": "nyushi_sugaku_soji.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_soji-121",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "特別な直角三角形",
+      "prompt": "対角線が6√2cmの正方形の1辺の長さは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "1辺は対角線÷√2で、6√2÷√2＝6cm です。",
+      "choices": [
+        {
+          "value": "6cm",
+          "display": "6cm"
+        },
+        {
+          "value": "4.24264cm",
+          "display": "4.24264cm"
+        },
+        {
+          "value": "3cm",
+          "display": "3cm"
+        }
+      ],
+      "answer": "6cm",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・三平方",
+        "sourceFile": "nyushi_sugaku_soji.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_soji-122",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "特別な直角三角形",
+      "prompt": "1辺が4cmの正三角形の面積は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "面積は1辺²×√3÷4で、4²×√3÷4＝4√3cm² です。",
+      "choices": [
+        {
+          "value": "4√3cm²",
+          "display": "4√3cm²"
+        },
+        {
+          "value": "8cm²",
+          "display": "8cm²"
+        },
+        {
+          "value": "16cm²",
+          "display": "16cm²"
+        }
+      ],
+      "answer": "4√3cm²",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・三平方",
+        "sourceFile": "nyushi_sugaku_soji.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_soji-123",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "特別な直角三角形",
+      "prompt": "斜辺が10cmの直角二等辺三角形の面積は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "面積は斜辺²÷4で、10²÷4＝25cm² です。",
+      "choices": [
+        {
+          "value": "25cm²",
+          "display": "25cm²"
+        },
+        {
+          "value": "100cm²",
+          "display": "100cm²"
+        },
+        {
+          "value": "10cm²",
+          "display": "10cm²"
+        }
+      ],
+      "answer": "25cm²",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・三平方",
+        "sourceFile": "nyushi_sugaku_soji.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_soji-124",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "特別な直角三角形",
+      "prompt": "30°・60°・90°の直角三角形で最も短い辺が5cmのとき斜辺は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "斜辺は最短辺の2倍で、5×2＝10cm です。",
+      "choices": [
+        {
+          "value": "10cm",
+          "display": "10cm"
+        },
+        {
+          "value": "2.5cm",
+          "display": "2.5cm"
+        },
+        {
+          "value": "8.66025cm",
+          "display": "8.66025cm"
+        }
+      ],
+      "answer": "10cm",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・三平方",
+        "sourceFile": "nyushi_sugaku_soji.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_soji-125",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "特別な直角三角形",
+      "prompt": "30°・60°・90°の直角三角形で斜辺12cmのとき2番目に長い辺は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "長辺は斜辺×√3÷2で、12×√3÷2＝6√3cm です。",
+      "choices": [
+        {
+          "value": "6√3cm",
+          "display": "6√3cm"
+        },
+        {
+          "value": "12cm",
+          "display": "12cm"
+        },
+        {
+          "value": "6cm",
+          "display": "6cm"
+        }
+      ],
+      "answer": "6√3cm",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・三平方",
+        "sourceFile": "nyushi_sugaku_soji.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_soji-126",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "特別な直角三角形",
+      "prompt": "直角をはさむ2辺がともに8cmの直角三角形の面積は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "面積は底辺×高さ÷2で、8×8÷2＝32cm² です。",
+      "choices": [
+        {
+          "value": "32cm²",
+          "display": "32cm²"
+        },
+        {
+          "value": "16cm²",
+          "display": "16cm²"
+        },
+        {
+          "value": "48cm²",
+          "display": "48cm²"
+        }
+      ],
+      "answer": "32cm²",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・三平方",
+        "sourceFile": "nyushi_sugaku_soji.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_soji-127",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "三平方の定理",
+      "prompt": "直角をはさむ2辺が2cmと3cmの直角三角形の斜辺は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "斜辺は√(2²＋3²)＝√13cm です。",
+      "choices": [
+        {
+          "value": "√13cm",
+          "display": "√13cm"
+        },
+        {
+          "value": "5cm",
+          "display": "5cm"
+        },
+        {
+          "value": "6cm",
+          "display": "6cm"
+        }
+      ],
+      "answer": "√13cm",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・三平方",
+        "sourceFile": "nyushi_sugaku_soji.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_soji-128",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "座標の距離",
+      "prompt": "1目盛り1cmの座標平面で点(39,52)と原点の距離は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "距離は√(39²＋52²)＝√4225＝65cm です。",
+      "choices": [
+        {
+          "value": "65cm",
+          "display": "65cm"
+        },
+        {
+          "value": "91cm",
+          "display": "91cm"
+        },
+        {
+          "value": "4225cm",
+          "display": "4225cm"
+        }
+      ],
+      "answer": "65cm",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・三平方",
+        "sourceFile": "nyushi_sugaku_soji.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_soji-129",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "座標の距離",
+      "prompt": "1目盛り1cmの座標平面で点(51,68)と原点の距離は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "距離は√(51²＋68²)＝√7225＝85cm です。",
+      "choices": [
+        {
+          "value": "85cm",
+          "display": "85cm"
+        },
+        {
+          "value": "119cm",
+          "display": "119cm"
+        },
+        {
+          "value": "17cm",
+          "display": "17cm"
+        }
+      ],
+      "answer": "85cm",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・三平方",
+        "sourceFile": "nyushi_sugaku_soji.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_soji-130",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "座標の距離",
+      "prompt": "1目盛り1cmの座標平面で点(40,75)と原点の距離は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "距離は√(40²＋75²)＝√7225＝85cm です。",
+      "choices": [
+        {
+          "value": "85cm",
+          "display": "85cm"
+        },
+        {
+          "value": "35cm",
+          "display": "35cm"
+        },
+        {
+          "value": "75cm",
+          "display": "75cm"
+        }
+      ],
+      "answer": "85cm",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・三平方",
+        "sourceFile": "nyushi_sugaku_soji.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_soji-131",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "面積比",
+      "prompt": "相似な図形で辺の比7:9の面積比は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "面積比は辺の比の2乗で、7²:9²＝49:81 です。",
+      "choices": [
+        {
+          "value": "49:81",
+          "display": "49:81"
+        },
+        {
+          "value": "7:9",
+          "display": "7:9"
+        },
+        {
+          "value": "64:81",
+          "display": "64:81"
+        }
+      ],
+      "answer": "49:81",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "監督承認代替・相似",
+        "sourceFile": "nyushi_sugaku_soji.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_soji-132",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "座標の距離",
+      "prompt": "1目盛り1cmの座標平面で点(15,20)と原点の距離は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "距離は√(15²＋20²)＝√625＝25cm です。",
+      "choices": [
+        {
+          "value": "25cm",
+          "display": "25cm"
+        },
+        {
+          "value": "35cm",
+          "display": "35cm"
+        },
+        {
+          "value": "625cm",
+          "display": "625cm"
+        }
+      ],
+      "answer": "25cm",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・三平方",
+        "sourceFile": "nyushi_sugaku_soji.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_soji-133",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "座標の距離",
+      "prompt": "1目盛り1cmの座標平面で点(48,90)と原点の距離は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "距離は√(48²＋90²)＝√10404＝102cm です。",
+      "choices": [
+        {
+          "value": "102cm",
+          "display": "102cm"
+        },
+        {
+          "value": "138cm",
+          "display": "138cm"
+        },
+        {
+          "value": "90cm",
+          "display": "90cm"
+        }
+      ],
+      "answer": "102cm",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・三平方",
+        "sourceFile": "nyushi_sugaku_soji.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_soji-134",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "座標の距離",
+      "prompt": "1目盛り1cmの座標平面で点(63,84)と原点の距離は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "距離は√(63²＋84²)＝√11025＝105cm です。",
+      "choices": [
+        {
+          "value": "105cm",
+          "display": "105cm"
+        },
+        {
+          "value": "21cm",
+          "display": "21cm"
+        },
+        {
+          "value": "84cm",
+          "display": "84cm"
+        }
+      ],
+      "answer": "105cm",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・三平方",
+        "sourceFile": "nyushi_sugaku_soji.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_soji-135",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "面積比",
+      "prompt": "相似な図形で辺の比8:9の面積比は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "面積比は辺の比の2乗で、8²:9²＝64:81 です。",
+      "choices": [
+        {
+          "value": "64:81",
+          "display": "64:81"
+        },
+        {
+          "value": "8:9",
+          "display": "8:9"
+        },
+        {
+          "value": "81:100",
+          "display": "81:100"
+        }
+      ],
+      "answer": "64:81",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "監督承認代替・相似",
+        "sourceFile": "nyushi_sugaku_soji.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_soji-136",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "座標の距離",
+      "prompt": "1目盛り1cmの座標平面で点(69,92)と原点の距離は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "距離は√(69²＋92²)＝√13225＝115cm です。",
+      "choices": [
+        {
+          "value": "115cm",
+          "display": "115cm"
+        },
+        {
+          "value": "161cm",
+          "display": "161cm"
+        },
+        {
+          "value": "13225cm",
+          "display": "13225cm"
+        }
+      ],
+      "answer": "115cm",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・三平方",
+        "sourceFile": "nyushi_sugaku_soji.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_soji-137",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "座標の距離",
+      "prompt": "1目盛り1cmの座標平面で点(45,108)と原点の距離は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "距離は√(45²＋108²)＝√13689＝117cm です。",
+      "choices": [
+        {
+          "value": "117cm",
+          "display": "117cm"
+        },
+        {
+          "value": "63cm",
+          "display": "63cm"
+        },
+        {
+          "value": "13689cm",
+          "display": "13689cm"
+        }
+      ],
+      "answer": "117cm",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・三平方",
+        "sourceFile": "nyushi_sugaku_soji.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_soji-138",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "座標の距離",
+      "prompt": "1目盛り1cmの座標平面で点(75,100)と原点の距離は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "距離は√(75²＋100²)＝√15625＝125cm です。",
+      "choices": [
+        {
+          "value": "125cm",
+          "display": "125cm"
+        },
+        {
+          "value": "25cm",
+          "display": "25cm"
+        },
+        {
+          "value": "100cm",
+          "display": "100cm"
+        }
+      ],
+      "answer": "125cm",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・三平方",
+        "sourceFile": "nyushi_sugaku_soji.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_soji-139",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "座標の距離",
+      "prompt": "1目盛り1cmの座標平面で点(30,72)と原点の距離は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "距離は√(30²＋72²)＝√6084＝78cm です。",
+      "choices": [
+        {
+          "value": "78cm",
+          "display": "78cm"
+        },
+        {
+          "value": "102cm",
+          "display": "102cm"
+        },
+        {
+          "value": "6084cm",
+          "display": "6084cm"
+        }
+      ],
+      "answer": "78cm",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・三平方",
+        "sourceFile": "nyushi_sugaku_soji.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_soji-140",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "座標の距離",
+      "prompt": "1目盛り1cmの座標平面で点(12,16)と原点の距離は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "距離は√(12²＋16²)＝√400＝20cm です。",
+      "choices": [
+        {
+          "value": "20cm",
+          "display": "20cm"
+        },
+        {
+          "value": "400cm",
+          "display": "400cm"
+        },
+        {
+          "value": "16cm",
+          "display": "16cm"
+        }
+      ],
+      "answer": "20cm",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・三平方",
+        "sourceFile": "nyushi_sugaku_soji.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_soji-141",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "長方形の対角線",
+      "prompt": "縦48cm横64cmの長方形の対角線は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "対角線は√(48²＋64²)＝√6400＝80cm です。",
+      "choices": [
+        {
+          "value": "80cm",
+          "display": "80cm"
+        },
+        {
+          "value": "112cm",
+          "display": "112cm"
+        },
+        {
+          "value": "6400cm",
+          "display": "6400cm"
+        }
+      ],
+      "answer": "80cm",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・三平方",
+        "sourceFile": "nyushi_sugaku_soji.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_soji-142",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "長方形の対角線",
+      "prompt": "縦42cm横56cmの長方形の対角線は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "対角線は√(42²＋56²)＝√4900＝70cm です。",
+      "choices": [
+        {
+          "value": "70cm",
+          "display": "70cm"
+        },
+        {
+          "value": "98cm",
+          "display": "98cm"
+        },
+        {
+          "value": "14cm",
+          "display": "14cm"
+        }
+      ],
+      "answer": "70cm",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・三平方",
+        "sourceFile": "nyushi_sugaku_soji.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_soji-143",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "長方形の対角線",
+      "prompt": "縦40cm横96cmの長方形の対角線は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "対角線は√(40²＋96²)＝√10816＝104cm です。",
+      "choices": [
+        {
+          "value": "104cm",
+          "display": "104cm"
+        },
+        {
+          "value": "56cm",
+          "display": "56cm"
+        },
+        {
+          "value": "96cm",
+          "display": "96cm"
+        }
+      ],
+      "answer": "104cm",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・三平方",
+        "sourceFile": "nyushi_sugaku_soji.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_soji-144",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "面積比",
+      "prompt": "相似な図形で辺の比9:11の面積比は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "面積比は辺の比の2乗で、9²:11²＝81:121 です。",
+      "choices": [
+        {
+          "value": "81:121",
+          "display": "81:121"
+        },
+        {
+          "value": "9:11",
+          "display": "9:11"
+        },
+        {
+          "value": "100:121",
+          "display": "100:121"
+        }
+      ],
+      "answer": "81:121",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "監督承認代替・相似",
+        "sourceFile": "nyushi_sugaku_soji.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_soji-145",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "長方形の対角線",
+      "prompt": "縦66cm横88cmの長方形の対角線は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "対角線は√(66²＋88²)＝√12100＝110cm です。",
+      "choices": [
+        {
+          "value": "110cm",
+          "display": "110cm"
+        },
+        {
+          "value": "154cm",
+          "display": "154cm"
+        },
+        {
+          "value": "12100cm",
+          "display": "12100cm"
+        }
+      ],
+      "answer": "110cm",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・三平方",
+        "sourceFile": "nyushi_sugaku_soji.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_soji-146",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "面積比",
+      "prompt": "相似な図形で辺の比10:11の面積比は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "面積比は辺の比の2乗で、10²:11²＝100:121 です。",
+      "choices": [
+        {
+          "value": "100:121",
+          "display": "100:121"
+        },
+        {
+          "value": "10:11",
+          "display": "10:11"
+        },
+        {
+          "value": "121:144",
+          "display": "121:144"
+        }
+      ],
+      "answer": "100:121",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "監督承認代替・相似",
+        "sourceFile": "nyushi_sugaku_soji.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_soji-147",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "相似比",
+      "prompt": "相似な三角形で対応辺が6cmと13cmのとき、小:大の比は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "対応する辺の比は小:大＝6:13 です。",
+      "choices": [
+        {
+          "value": "6:13",
+          "display": "6:13"
+        },
+        {
+          "value": "13:6",
+          "display": "13:6"
+        },
+        {
+          "value": "6:11",
+          "display": "6:11"
+        }
+      ],
+      "answer": "6:13",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "監督承認代替・相似",
+        "sourceFile": "nyushi_sugaku_soji.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_soji-148",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "長方形の対角線",
+      "prompt": "縦56cm横105cmの長方形の対角線は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "対角線は√(56²＋105²)＝√14161＝119cm です。",
+      "choices": [
+        {
+          "value": "119cm",
+          "display": "119cm"
+        },
+        {
+          "value": "161cm",
+          "display": "161cm"
+        },
+        {
+          "value": "105cm",
+          "display": "105cm"
+        }
+      ],
+      "answer": "119cm",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・三平方",
+        "sourceFile": "nyushi_sugaku_soji.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_soji-149",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "長方形の対角線",
+      "prompt": "縦72cm横96cmの長方形の対角線は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "対角線は√(72²＋96²)＝√14400＝120cm です。",
+      "choices": [
+        {
+          "value": "120cm",
+          "display": "120cm"
+        },
+        {
+          "value": "24cm",
+          "display": "24cm"
+        },
+        {
+          "value": "96cm",
+          "display": "96cm"
+        }
+      ],
+      "answer": "120cm",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・三平方",
+        "sourceFile": "nyushi_sugaku_soji.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_soji-150",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "相似比",
+      "prompt": "相似な三角形で対応辺が8cmと13cmのとき、小:大の比は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "対応する辺の比は小:大＝8:13 です。",
+      "choices": [
+        {
+          "value": "8:13",
+          "display": "8:13"
+        },
+        {
+          "value": "13:8",
+          "display": "13:8"
+        },
+        {
+          "value": "8:11",
+          "display": "8:11"
+        }
+      ],
+      "answer": "8:13",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "監督承認代替・相似",
+        "sourceFile": "nyushi_sugaku_soji.json"
+      }
+    }
+  ]
+}

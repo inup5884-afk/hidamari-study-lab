@@ -1,0 +1,2769 @@
+{
+  "schemaVersion": 1,
+  "pack": {
+    "id": "study.science.elements",
+    "version": 1,
+    "title": "元素記号・化学式",
+    "mode": "single",
+    "gradeBand": [
+      "中2",
+      "中3",
+      "高1"
+    ],
+    "settings": {
+      "choiceCount": 3,
+      "shuffleEachPresentation": true
+    },
+    "source": {
+      "path": "content/elements.json",
+      "sourcePack": "elements",
+      "sourceVersion": 1,
+      "adoptionStatus": "DONE",
+      "review": "docs/auto/out/STC4b_r1_review.md"
+    }
+  },
+  "items": [
+    {
+      "id": "elements-001",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "元素記号",
+      "prompt": "「水素」の元素記号",
+      "meaning": "水素（Hydrogen）の元素記号は H です。原子番号1番の最も軽い元素として最初に出てきます。",
+      "hint": null,
+      "explanation": "水素（Hydrogen）の元素記号は H です。原子番号1番の最も軽い元素として最初に出てきます。",
+      "choices": [
+        {
+          "value": "H",
+          "display": "H"
+        },
+        {
+          "value": "He",
+          "display": "He"
+        },
+        {
+          "value": "S",
+          "display": "S"
+        }
+      ],
+      "answer": "H",
+      "source": {
+        "sourceId": "elements-001",
+        "sourceNote": "中2理科教科書・化学変化と原子・分子",
+        "gradeRaw": "中2",
+        "difficultyRaw": null,
+        "rawPack": "elements",
+        "rawVersion": 1
+      }
+    },
+    {
+      "id": "elements-002",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "元素記号",
+      "prompt": "「炭素」の元素記号",
+      "meaning": "炭素（Carbon）の元素記号は C です。二酸化炭素（CO₂）や有機物の中心になる大切な元素です。",
+      "hint": null,
+      "explanation": "炭素（Carbon）の元素記号は C です。二酸化炭素（CO₂）や有機物の中心になる大切な元素です。",
+      "choices": [
+        {
+          "value": "Ca",
+          "display": "Ca"
+        },
+        {
+          "value": "C",
+          "display": "C"
+        },
+        {
+          "value": "Co",
+          "display": "Co"
+        }
+      ],
+      "answer": "C",
+      "source": {
+        "sourceId": "elements-002",
+        "sourceNote": "中2理科教科書・化学変化と原子・分子",
+        "gradeRaw": "中2",
+        "difficultyRaw": null,
+        "rawPack": "elements",
+        "rawVersion": 1
+      }
+    },
+    {
+      "id": "elements-003",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "元素記号",
+      "prompt": "「窒素」の元素記号",
+      "meaning": "窒素（Nitrogen）の元素記号は N です。ナトリウム（Na）と最初が同じ N なので、1文字の N が窒素と区別して覚えましょう。",
+      "hint": null,
+      "explanation": "窒素（Nitrogen）の元素記号は N です。ナトリウム（Na）と最初が同じ N なので、1文字の N が窒素と区別して覚えましょう。",
+      "choices": [
+        {
+          "value": "Na",
+          "display": "Na"
+        },
+        {
+          "value": "Ni",
+          "display": "Ni"
+        },
+        {
+          "value": "N",
+          "display": "N"
+        }
+      ],
+      "answer": "N",
+      "source": {
+        "sourceId": "elements-003",
+        "sourceNote": "中2理科教科書・化学変化と原子・分子",
+        "gradeRaw": "中2",
+        "difficultyRaw": null,
+        "rawPack": "elements",
+        "rawVersion": 1
+      }
+    },
+    {
+      "id": "elements-004",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "元素記号",
+      "prompt": "「酸素」の元素記号",
+      "meaning": "酸素（Oxygen）の元素記号は O です。空気の約21％を占め、ものが燃えるときにも関わります。",
+      "hint": null,
+      "explanation": "酸素（Oxygen）の元素記号は O です。空気の約21％を占め、ものが燃えるときにも関わります。",
+      "choices": [
+        {
+          "value": "O",
+          "display": "O"
+        },
+        {
+          "value": "S",
+          "display": "S"
+        },
+        {
+          "value": "Os",
+          "display": "Os"
+        }
+      ],
+      "answer": "O",
+      "source": {
+        "sourceId": "elements-004",
+        "sourceNote": "中2理科教科書・化学変化と原子・分子",
+        "gradeRaw": "中2",
+        "difficultyRaw": null,
+        "rawPack": "elements",
+        "rawVersion": 1
+      }
+    },
+    {
+      "id": "elements-005",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "元素記号",
+      "prompt": "「ナトリウム」の元素記号",
+      "meaning": "ナトリウムの元素記号はラテン語の Natrium に由来する Na です。英語名の Sodium から So としないよう気をつけましょう。",
+      "hint": null,
+      "explanation": "ナトリウムの元素記号はラテン語の Natrium に由来する Na です。英語名の Sodium から So としないよう気をつけましょう。",
+      "choices": [
+        {
+          "value": "N",
+          "display": "N"
+        },
+        {
+          "value": "Na",
+          "display": "Na"
+        },
+        {
+          "value": "So",
+          "display": "So"
+        }
+      ],
+      "answer": "Na",
+      "source": {
+        "sourceId": "elements-005",
+        "sourceNote": "中2理科教科書・よく出る元素記号",
+        "gradeRaw": "中2",
+        "difficultyRaw": null,
+        "rawPack": "elements",
+        "rawVersion": 1
+      }
+    },
+    {
+      "id": "elements-006",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "元素記号",
+      "prompt": "「塩素」の元素記号",
+      "meaning": "塩素（Chlorine）の元素記号は Cl です。2文字目は小文字のエル（l）で、炭素の C やクロムの Cr と見分けます。",
+      "hint": null,
+      "explanation": "塩素（Chlorine）の元素記号は Cl です。2文字目は小文字のエル（l）で、炭素の C やクロムの Cr と見分けます。",
+      "choices": [
+        {
+          "value": "C",
+          "display": "C"
+        },
+        {
+          "value": "Cr",
+          "display": "Cr"
+        },
+        {
+          "value": "Cl",
+          "display": "Cl"
+        }
+      ],
+      "answer": "Cl",
+      "source": {
+        "sourceId": "elements-006",
+        "sourceNote": "中2理科教科書・化学変化と原子・分子",
+        "gradeRaw": "中2",
+        "difficultyRaw": null,
+        "rawPack": "elements",
+        "rawVersion": 1
+      }
+    },
+    {
+      "id": "elements-007",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "元素記号",
+      "prompt": "「鉄」の元素記号",
+      "meaning": "鉄の元素記号はラテン語の Ferrum に由来する Fe です。読み方の「てつ」から Te と間違えやすいので要注意です。",
+      "hint": null,
+      "explanation": "鉄の元素記号はラテン語の Ferrum に由来する Fe です。読み方の「てつ」から Te と間違えやすいので要注意です。",
+      "choices": [
+        {
+          "value": "Fe",
+          "display": "Fe"
+        },
+        {
+          "value": "Te",
+          "display": "Te"
+        },
+        {
+          "value": "F",
+          "display": "F"
+        }
+      ],
+      "answer": "Fe",
+      "source": {
+        "sourceId": "elements-007",
+        "sourceNote": "中2理科教科書・金属の元素記号",
+        "gradeRaw": "中2",
+        "difficultyRaw": null,
+        "rawPack": "elements",
+        "rawVersion": 1
+      }
+    },
+    {
+      "id": "elements-008",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "元素記号",
+      "prompt": "「銅」の元素記号",
+      "meaning": "銅の元素記号はラテン語の Cuprum に由来する Cu です。コバルトの Co や「どう」の Do と区別して覚えましょう。",
+      "hint": null,
+      "explanation": "銅の元素記号はラテン語の Cuprum に由来する Cu です。コバルトの Co や「どう」の Do と区別して覚えましょう。",
+      "choices": [
+        {
+          "value": "Co",
+          "display": "Co"
+        },
+        {
+          "value": "Cu",
+          "display": "Cu"
+        },
+        {
+          "value": "Do",
+          "display": "Do"
+        }
+      ],
+      "answer": "Cu",
+      "source": {
+        "sourceId": "elements-008",
+        "sourceNote": "中2理科教科書・金属の元素記号",
+        "gradeRaw": "中2",
+        "difficultyRaw": null,
+        "rawPack": "elements",
+        "rawVersion": 1
+      }
+    },
+    {
+      "id": "elements-009",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "元素記号",
+      "prompt": "「銀」の元素記号",
+      "meaning": "銀の元素記号はラテン語の Argentum に由来する Ag です。金の Au とよく似ているので、ぎんの「ぎ（g）」で Ag と覚えると便利です。",
+      "hint": null,
+      "explanation": "銀の元素記号はラテン語の Argentum に由来する Ag です。金の Au とよく似ているので、ぎんの「ぎ（g）」で Ag と覚えると便利です。",
+      "choices": [
+        {
+          "value": "Au",
+          "display": "Au"
+        },
+        {
+          "value": "Si",
+          "display": "Si"
+        },
+        {
+          "value": "Ag",
+          "display": "Ag"
+        }
+      ],
+      "answer": "Ag",
+      "source": {
+        "sourceId": "elements-009",
+        "sourceNote": "中2理科教科書・金属の元素記号",
+        "gradeRaw": "中2",
+        "difficultyRaw": null,
+        "rawPack": "elements",
+        "rawVersion": 1
+      }
+    },
+    {
+      "id": "elements-010",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "記号から名前",
+      "prompt": "元素記号「Mg」の元素名",
+      "meaning": "Mg はマグネシウム（Magnesium）です。マンガンの Mn や水銀の Hg と字面が似ているので見分けましょう。",
+      "hint": null,
+      "explanation": "Mg はマグネシウム（Magnesium）です。マンガンの Mn や水銀の Hg と字面が似ているので見分けましょう。",
+      "choices": [
+        {
+          "value": "マグネシウム",
+          "display": "マグネシウム"
+        },
+        {
+          "value": "マンガン",
+          "display": "マンガン"
+        },
+        {
+          "value": "水銀",
+          "display": "水銀"
+        }
+      ],
+      "answer": "マグネシウム",
+      "source": {
+        "sourceId": "elements-010",
+        "sourceNote": "中2理科教科書・燃焼実験でよく出る元素",
+        "gradeRaw": "中2",
+        "difficultyRaw": null,
+        "rawPack": "elements",
+        "rawVersion": 1
+      }
+    },
+    {
+      "id": "elements-011",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "記号から名前",
+      "prompt": "元素記号「Al」の元素名",
+      "meaning": "Al はアルミニウム（Aluminium）です。アルゴンは Ar、銀は Ag なので2文字目をよく見るのがコツです。",
+      "hint": null,
+      "explanation": "Al はアルミニウム（Aluminium）です。アルゴンは Ar、銀は Ag なので2文字目をよく見るのがコツです。",
+      "choices": [
+        {
+          "value": "アルゴン",
+          "display": "アルゴン"
+        },
+        {
+          "value": "アルミニウム",
+          "display": "アルミニウム"
+        },
+        {
+          "value": "銀",
+          "display": "銀"
+        }
+      ],
+      "answer": "アルミニウム",
+      "source": {
+        "sourceId": "elements-011",
+        "sourceNote": "中2理科教科書・金属の元素記号",
+        "gradeRaw": "中2",
+        "difficultyRaw": null,
+        "rawPack": "elements",
+        "rawVersion": 1
+      }
+    },
+    {
+      "id": "elements-012",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "記号から名前",
+      "prompt": "元素記号「S」の元素名",
+      "meaning": "S は硫黄（Sulfur）の元素記号です。水素（H）やケイ素（Si）と頭文字のイメージが重なりやすいのでセットで整理しましょう。",
+      "hint": null,
+      "explanation": "S は硫黄（Sulfur）の元素記号です。水素（H）やケイ素（Si）と頭文字のイメージが重なりやすいのでセットで整理しましょう。",
+      "choices": [
+        {
+          "value": "水素",
+          "display": "水素"
+        },
+        {
+          "value": "ケイ素",
+          "display": "ケイ素"
+        },
+        {
+          "value": "硫黄",
+          "display": "硫黄"
+        }
+      ],
+      "answer": "硫黄",
+      "source": {
+        "sourceId": "elements-012",
+        "sourceNote": "中2理科教科書・硫化鉄の実験",
+        "gradeRaw": "中2",
+        "difficultyRaw": null,
+        "rawPack": "elements",
+        "rawVersion": 1
+      }
+    },
+    {
+      "id": "elements-013",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "記号から名前",
+      "prompt": "元素記号「K」の元素名",
+      "meaning": "K はカリウム（Kalium）です。カルシウム（Ca）と混同しやすいですが、K 1文字がカリウムと覚えましょう。",
+      "hint": null,
+      "explanation": "K はカリウム（Kalium）です。カルシウム（Ca）と混同しやすいですが、K 1文字がカリウムと覚えましょう。",
+      "choices": [
+        {
+          "value": "カリウム",
+          "display": "カリウム"
+        },
+        {
+          "value": "カルシウム",
+          "display": "カルシウム"
+        },
+        {
+          "value": "ケイ素",
+          "display": "ケイ素"
+        }
+      ],
+      "answer": "カリウム",
+      "source": {
+        "sourceId": "elements-013",
+        "sourceNote": "中2理科教科書・よく出る元素記号",
+        "gradeRaw": "中2",
+        "difficultyRaw": null,
+        "rawPack": "elements",
+        "rawVersion": 1
+      }
+    },
+    {
+      "id": "elements-014",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "記号から名前",
+      "prompt": "元素記号「Ca」の元素名",
+      "meaning": "Ca はカルシウム（Calcium）です。カリウムは K、炭素は C なので、Ca の2文字でカルシウムとつながります。",
+      "hint": null,
+      "explanation": "Ca はカルシウム（Calcium）です。カリウムは K、炭素は C なので、Ca の2文字でカルシウムとつながります。",
+      "choices": [
+        {
+          "value": "カリウム",
+          "display": "カリウム"
+        },
+        {
+          "value": "カルシウム",
+          "display": "カルシウム"
+        },
+        {
+          "value": "炭素",
+          "display": "炭素"
+        }
+      ],
+      "answer": "カルシウム",
+      "source": {
+        "sourceId": "elements-014",
+        "sourceNote": "中2理科教科書・よく出る元素記号",
+        "gradeRaw": "中2",
+        "difficultyRaw": null,
+        "rawPack": "elements",
+        "rawVersion": 1
+      }
+    },
+    {
+      "id": "elements-015",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "記号から名前",
+      "prompt": "元素記号「Zn」の元素名",
+      "meaning": "Zn は亜鉛（Zinc）の元素記号です。漢字の読みからは連想しにくいため、英語名の Zinc（ジンク）と結びつけると覚えやすいです。",
+      "hint": null,
+      "explanation": "Zn は亜鉛（Zinc）の元素記号です。漢字の読みからは連想しにくいため、英語名の Zinc（ジンク）と結びつけると覚えやすいです。",
+      "choices": [
+        {
+          "value": "スズ",
+          "display": "スズ"
+        },
+        {
+          "value": "鉛",
+          "display": "鉛"
+        },
+        {
+          "value": "亜鉛",
+          "display": "亜鉛"
+        }
+      ],
+      "answer": "亜鉛",
+      "source": {
+        "sourceId": "elements-015",
+        "sourceNote": "中2〜中3理科教科書・気体発生や電池",
+        "gradeRaw": "中2",
+        "difficultyRaw": null,
+        "rawPack": "elements",
+        "rawVersion": 1
+      }
+    },
+    {
+      "id": "elements-016",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "記号から名前",
+      "prompt": "元素記号「Au」の元素名",
+      "meaning": "Au はラテン語の Aurum（光り輝くもの）に由来する金の元素記号です。銀は Ag、銅は Cu で、この3つを並べて覚えると確実です。",
+      "hint": null,
+      "explanation": "Au はラテン語の Aurum（光り輝くもの）に由来する金の元素記号です。銀は Ag、銅は Cu で、この3つを並べて覚えると確実です。",
+      "choices": [
+        {
+          "value": "金",
+          "display": "金"
+        },
+        {
+          "value": "銀",
+          "display": "銀"
+        },
+        {
+          "value": "銅",
+          "display": "銅"
+        }
+      ],
+      "answer": "金",
+      "source": {
+        "sourceId": "elements-016",
+        "sourceNote": "中2理科教科書・金属の元素記号",
+        "gradeRaw": "中2",
+        "difficultyRaw": null,
+        "rawPack": "elements",
+        "rawVersion": 1
+      }
+    },
+    {
+      "id": "elements-017",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "記号から名前",
+      "prompt": "元素記号「Ba」の元素名",
+      "meaning": "Ba はバリウム（Barium）です。中2の実験や中3のイオンで出る硫酸バリウム（BaSO₄）にも登場します。",
+      "hint": null,
+      "explanation": "Ba はバリウム（Barium）です。中2の実験や中3のイオンで出る硫酸バリウム（BaSO₄）にも登場します。",
+      "choices": [
+        {
+          "value": "バナジウム",
+          "display": "バナジウム"
+        },
+        {
+          "value": "バリウム",
+          "display": "バリウム"
+        },
+        {
+          "value": "ベリリウム",
+          "display": "ベリリウム"
+        }
+      ],
+      "answer": "バリウム",
+      "source": {
+        "sourceId": "elements-017",
+        "sourceNote": "中2〜中3理科教科書・水酸化バリウムなど",
+        "gradeRaw": "中2",
+        "difficultyRaw": null,
+        "rawPack": "elements",
+        "rawVersion": 1
+      }
+    },
+    {
+      "id": "elements-018",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "化学式",
+      "prompt": "「水」の化学式",
+      "meaning": "水は水素原子2個と酸素原子1個が結びついた H₂O です。H₂O₂ は過酸化水素（オキシドールの成分）なので数字の位置に注意しましょう。",
+      "hint": null,
+      "explanation": "水は水素原子2個と酸素原子1個が結びついた H₂O です。H₂O₂ は過酸化水素（オキシドールの成分）なので数字の位置に注意しましょう。",
+      "choices": [
+        {
+          "value": "HO2",
+          "display": "HO₂"
+        },
+        {
+          "value": "H2O2",
+          "display": "H₂O₂"
+        },
+        {
+          "value": "H2O",
+          "display": "H₂O"
+        }
+      ],
+      "answer": "H2O",
+      "source": {
+        "sourceId": "elements-018",
+        "sourceNote": "中2理科教科書・基本の化学式",
+        "gradeRaw": "中2",
+        "difficultyRaw": null,
+        "rawPack": "elements",
+        "rawVersion": 1
+      },
+      "answerDisplay": "H₂O",
+      "choiceDisplays": [
+        "HO₂",
+        "H₂O₂",
+        "H₂O"
+      ],
+      "bookRef": "elements-018",
+      "bookPath": "study_science_elements/book/ZWxlbWVudHMtMDE4.json"
+    },
+    {
+      "id": "elements-019",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "化学式",
+      "prompt": "「二酸化炭素」の化学式",
+      "meaning": "二酸化炭素は炭素原子1個に酸素原子2個がついた CO₂ です。「二」酸化が酸素2個を表すので、数字の 2 は O の後ろにつきます。",
+      "hint": null,
+      "explanation": "二酸化炭素は炭素原子1個に酸素原子2個がついた CO₂ です。「二」酸化が酸素2個を表すので、数字の 2 は O の後ろにつきます。",
+      "choices": [
+        {
+          "value": "CO2",
+          "display": "CO₂"
+        },
+        {
+          "value": "C2O",
+          "display": "C₂O"
+        },
+        {
+          "value": "CO",
+          "display": "CO"
+        }
+      ],
+      "answer": "CO2",
+      "source": {
+        "sourceId": "elements-019",
+        "sourceNote": "中2理科教科書・基本の化学式",
+        "gradeRaw": "中2",
+        "difficultyRaw": null,
+        "rawPack": "elements",
+        "rawVersion": 1
+      },
+      "answerDisplay": "CO₂",
+      "choiceDisplays": [
+        "CO₂",
+        "C₂O",
+        "CO"
+      ],
+      "bookRef": "elements-019",
+      "bookPath": "study_science_elements/book/ZWxlbWVudHMtMDE5.json"
+    },
+    {
+      "id": "elements-020",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "化学式",
+      "prompt": "「酸素（気体の分子）」の化学式",
+      "meaning": "空気中にある酸素の気体は、酸素原子2個が結びついた分子 O₂ として存在します。O だけでは原子1個、O₃ はオゾンを表します。",
+      "hint": null,
+      "explanation": "空気中にある酸素の気体は、酸素原子2個が結びついた分子 O₂ として存在します。O だけでは原子1個、O₃ はオゾンを表します。",
+      "choices": [
+        {
+          "value": "O",
+          "display": "O"
+        },
+        {
+          "value": "O2",
+          "display": "O₂"
+        },
+        {
+          "value": "O3",
+          "display": "O₃"
+        }
+      ],
+      "answer": "O2",
+      "source": {
+        "sourceId": "elements-020",
+        "sourceNote": "中2理科教科書・単体の分子",
+        "gradeRaw": "中2",
+        "difficultyRaw": null,
+        "rawPack": "elements",
+        "rawVersion": 1
+      },
+      "answerDisplay": "O₂",
+      "choiceDisplays": [
+        "O",
+        "O₂",
+        "O₃"
+      ],
+      "bookRef": "elements-020",
+      "bookPath": "study_science_elements/book/ZWxlbWVudHMtMDIw.json"
+    },
+    {
+      "id": "elements-021",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "化学式",
+      "prompt": "「水素（気体の分子）」の化学式",
+      "meaning": "気体の水素は、水素原子2個がペアになった分子 H₂ です。水の電気分解や化学反応式でもよく登場します。",
+      "hint": null,
+      "explanation": "気体の水素は、水素原子2個がペアになった分子 H₂ です。水の電気分解や化学反応式でもよく登場します。",
+      "choices": [
+        {
+          "value": "H",
+          "display": "H"
+        },
+        {
+          "value": "He",
+          "display": "He"
+        },
+        {
+          "value": "H2",
+          "display": "H₂"
+        }
+      ],
+      "answer": "H2",
+      "source": {
+        "sourceId": "elements-021",
+        "sourceNote": "中2理科教科書・単体の分子",
+        "gradeRaw": "中2",
+        "difficultyRaw": null,
+        "rawPack": "elements",
+        "rawVersion": 1
+      },
+      "answerDisplay": "H₂",
+      "choiceDisplays": [
+        "H",
+        "He",
+        "H₂"
+      ],
+      "bookRef": "elements-021",
+      "bookPath": "study_science_elements/book/ZWxlbWVudHMtMDIx.json"
+    },
+    {
+      "id": "elements-022",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "化学式",
+      "prompt": "「塩化ナトリウム」の化学式",
+      "meaning": "塩化ナトリウム（食塩の主成分）は NaCl です。化学式では日本語の「〇〇化△△」と逆向きに、陽イオンになる Na を先に書きます。",
+      "hint": null,
+      "explanation": "塩化ナトリウム（食塩の主成分）は NaCl です。化学式では日本語の「〇〇化△△」と逆向きに、陽イオンになる Na を先に書きます。",
+      "choices": [
+        {
+          "value": "NaCl",
+          "display": "NaCl"
+        },
+        {
+          "value": "NaBr",
+          "display": "NaBr"
+        },
+        {
+          "value": "Na2Cl",
+          "display": "Na₂Cl"
+        }
+      ],
+      "answer": "NaCl",
+      "source": {
+        "sourceId": "elements-022",
+        "sourceNote": "中2理科教科書・基本の化学式",
+        "gradeRaw": "中2",
+        "difficultyRaw": null,
+        "rawPack": "elements",
+        "rawVersion": 1
+      },
+      "answerDisplay": "NaCl",
+      "choiceDisplays": [
+        "NaCl",
+        "NaBr",
+        "Na₂Cl"
+      ]
+    },
+    {
+      "id": "elements-023",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "化学式",
+      "prompt": "「酸化銅(II)（黒色の粉末）」の化学式",
+      "meaning": "銅を空気中で加熱してできる黒色の酸化銅(II)は CuO です。銅原子と酸素原子が 1：1 の割合で結びついています。",
+      "hint": null,
+      "explanation": "銅を空気中で加熱してできる黒色の酸化銅(II)は CuO です。銅原子と酸素原子が 1：1 の割合で結びついています。",
+      "choices": [
+        {
+          "value": "Cu2O",
+          "display": "Cu₂O"
+        },
+        {
+          "value": "CuO",
+          "display": "CuO"
+        },
+        {
+          "value": "CuO2",
+          "display": "CuO₂"
+        }
+      ],
+      "answer": "CuO",
+      "source": {
+        "sourceId": "elements-023",
+        "sourceNote": "中2理科教科書・銅の酸化実験",
+        "gradeRaw": "中2",
+        "difficultyRaw": null,
+        "rawPack": "elements",
+        "rawVersion": 1
+      },
+      "answerDisplay": "CuO",
+      "choiceDisplays": [
+        "Cu₂O",
+        "CuO",
+        "CuO₂"
+      ]
+    },
+    {
+      "id": "elements-024",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "化学式",
+      "prompt": "「酸化銀(I)（熱分解の実験で用いる酸化銀）」の化学式",
+      "meaning": "酸化銀(I)は銀原子2個と酸素原子1個の割合でできた Ag₂O です。加熱すると銀と酸素に分解する実験でよく出ます。",
+      "hint": null,
+      "explanation": "酸化銀(I)は銀原子2個と酸素原子1個の割合でできた Ag₂O です。加熱すると銀と酸素に分解する実験でよく出ます。",
+      "choices": [
+        {
+          "value": "AgO",
+          "display": "AgO"
+        },
+        {
+          "value": "AgO2",
+          "display": "AgO₂"
+        },
+        {
+          "value": "Ag2O",
+          "display": "Ag₂O"
+        }
+      ],
+      "answer": "Ag2O",
+      "source": {
+        "sourceId": "elements-024",
+        "sourceNote": "中2理科教科書・酸化銀の熱分解",
+        "gradeRaw": "中2",
+        "difficultyRaw": null,
+        "rawPack": "elements",
+        "rawVersion": 1
+      },
+      "answerDisplay": "Ag₂O",
+      "choiceDisplays": [
+        "AgO",
+        "AgO₂",
+        "Ag₂O"
+      ],
+      "bookRef": "elements-024",
+      "bookPath": "study_science_elements/book/ZWxlbWVudHMtMDI0.json"
+    },
+    {
+      "id": "elements-025",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "化学式",
+      "prompt": "「炭酸水素ナトリウム」の化学式",
+      "meaning": "炭酸水素ナトリウム（重曹）は NaHCO₃ で、ベーキングパウダーのガス発生成分として使われます。水素（H）が入るぶん、Na₂CO₃（炭酸ナトリウム）と区別できます。",
+      "hint": null,
+      "explanation": "炭酸水素ナトリウム（重曹）は NaHCO₃ で、ベーキングパウダーのガス発生成分として使われます。水素（H）が入るぶん、Na₂CO₃（炭酸ナトリウム）と区別できます。",
+      "choices": [
+        {
+          "value": "NaHCO3",
+          "display": "NaHCO₃"
+        },
+        {
+          "value": "Na2CO3",
+          "display": "Na₂CO₃"
+        },
+        {
+          "value": "NaCO3",
+          "display": "NaCO₃"
+        }
+      ],
+      "answer": "NaHCO3",
+      "source": {
+        "sourceId": "elements-025",
+        "sourceNote": "中2理科教科書・熱分解の定番",
+        "gradeRaw": "中2",
+        "difficultyRaw": null,
+        "rawPack": "elements",
+        "rawVersion": 1
+      },
+      "answerDisplay": "NaHCO₃",
+      "choiceDisplays": [
+        "NaHCO₃",
+        "Na₂CO₃",
+        "NaCO₃"
+      ],
+      "bookRef": "elements-025",
+      "bookPath": "study_science_elements/book/ZWxlbWVudHMtMDI1.json"
+    },
+    {
+      "id": "elements-026",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "元素記号",
+      "prompt": "「ヘリウム」の元素記号",
+      "meaning": "ヘリウム（Helium）の元素記号は He です。原子番号2番の希ガスで、水素の H と同じ頭文字なので2文字目の e をつけます。",
+      "hint": null,
+      "explanation": "ヘリウム（Helium）の元素記号は He です。原子番号2番の希ガスで、水素の H と同じ頭文字なので2文字目の e をつけます。",
+      "choices": [
+        {
+          "value": "H",
+          "display": "H"
+        },
+        {
+          "value": "He",
+          "display": "He"
+        },
+        {
+          "value": "Hg",
+          "display": "Hg"
+        }
+      ],
+      "answer": "He",
+      "source": {
+        "sourceId": "elements-026",
+        "sourceNote": "中3理科・周期表の基本（1〜20番）",
+        "gradeRaw": "中3",
+        "difficultyRaw": null,
+        "rawPack": "elements",
+        "rawVersion": 1
+      }
+    },
+    {
+      "id": "elements-027",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "元素記号",
+      "prompt": "「リチウム」の元素記号",
+      "meaning": "リチウム（Lithium）の元素記号は Li です。スマートフォンなどのリチウムイオン電池にも使われる軽い金属元素です。",
+      "hint": null,
+      "explanation": "リチウム（Lithium）の元素記号は Li です。スマートフォンなどのリチウムイオン電池にも使われる軽い金属元素です。",
+      "choices": [
+        {
+          "value": "Ri",
+          "display": "Ri"
+        },
+        {
+          "value": "Lt",
+          "display": "Lt"
+        },
+        {
+          "value": "Li",
+          "display": "Li"
+        }
+      ],
+      "answer": "Li",
+      "source": {
+        "sourceId": "elements-027",
+        "sourceNote": "中3理科・周期表の基本（1〜20番）",
+        "gradeRaw": "中3",
+        "difficultyRaw": null,
+        "rawPack": "elements",
+        "rawVersion": 1
+      }
+    },
+    {
+      "id": "elements-028",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "元素記号",
+      "prompt": "「フッ素」の元素記号",
+      "meaning": "フッ素（Fluorine）の元素記号は F です。Fe は鉄なので、1文字の F がフッ素であることをはっきり区別しましょう。",
+      "hint": null,
+      "explanation": "フッ素（Fluorine）の元素記号は F です。Fe は鉄なので、1文字の F がフッ素であることをはっきり区別しましょう。",
+      "choices": [
+        {
+          "value": "F",
+          "display": "F"
+        },
+        {
+          "value": "Fe",
+          "display": "Fe"
+        },
+        {
+          "value": "Fu",
+          "display": "Fu"
+        }
+      ],
+      "answer": "F",
+      "source": {
+        "sourceId": "elements-028",
+        "sourceNote": "中3理科・周期表の基本（1〜20番）",
+        "gradeRaw": "中3",
+        "difficultyRaw": null,
+        "rawPack": "elements",
+        "rawVersion": 1
+      }
+    },
+    {
+      "id": "elements-029",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "元素記号",
+      "prompt": "「ケイ素」の元素記号",
+      "meaning": "ケイ素の元素記号は英語名 Silicon（シリコン）に由来する Si です。硫黄の S やカリウムの K と混同しないように覚えましょう。",
+      "hint": null,
+      "explanation": "ケイ素の元素記号は英語名 Silicon（シリコン）に由来する Si です。硫黄の S やカリウムの K と混同しないように覚えましょう。",
+      "choices": [
+        {
+          "value": "Ke",
+          "display": "Ke"
+        },
+        {
+          "value": "Si",
+          "display": "Si"
+        },
+        {
+          "value": "S",
+          "display": "S"
+        }
+      ],
+      "answer": "Si",
+      "source": {
+        "sourceId": "elements-029",
+        "sourceNote": "中3理科・周期表の基本（1〜20番）",
+        "gradeRaw": "中3",
+        "difficultyRaw": null,
+        "rawPack": "elements",
+        "rawVersion": 1
+      }
+    },
+    {
+      "id": "elements-030",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "元素記号",
+      "prompt": "「リン」の元素記号",
+      "meaning": "リン（Phosphorus）の元素記号は P です。マッチの側面や生物のDNA・骨にも含まれる重要な非金属元素です。",
+      "hint": null,
+      "explanation": "リン（Phosphorus）の元素記号は P です。マッチの側面や生物のDNA・骨にも含まれる重要な非金属元素です。",
+      "choices": [
+        {
+          "value": "Li",
+          "display": "Li"
+        },
+        {
+          "value": "Pb",
+          "display": "Pb"
+        },
+        {
+          "value": "P",
+          "display": "P"
+        }
+      ],
+      "answer": "P",
+      "source": {
+        "sourceId": "elements-030",
+        "sourceNote": "中3理科・周期表の基本（1〜20番）",
+        "gradeRaw": "中3",
+        "difficultyRaw": null,
+        "rawPack": "elements",
+        "rawVersion": 1
+      }
+    },
+    {
+      "id": "elements-031",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "元素記号",
+      "prompt": "「ネオン」の元素記号",
+      "meaning": "ネオン（Neon）の元素記号は Ne です。N は窒素、No はノーベリウムという別の元素なので、最初の2文字 Ne をそのまま使います。",
+      "hint": null,
+      "explanation": "ネオン（Neon）の元素記号は Ne です。N は窒素、No はノーベリウムという別の元素なので、最初の2文字 Ne をそのまま使います。",
+      "choices": [
+        {
+          "value": "Ne",
+          "display": "Ne"
+        },
+        {
+          "value": "N",
+          "display": "N"
+        },
+        {
+          "value": "No",
+          "display": "No"
+        }
+      ],
+      "answer": "Ne",
+      "source": {
+        "sourceId": "elements-031",
+        "sourceNote": "中3理科・周期表の基本（1〜20番）",
+        "gradeRaw": "中3",
+        "difficultyRaw": null,
+        "rawPack": "elements",
+        "rawVersion": 1
+      }
+    },
+    {
+      "id": "elements-032",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "元素記号",
+      "prompt": "「ヨウ素」の元素記号",
+      "meaning": "ヨウ素（Iodine）の元素記号は I です。デンプンに反応するヨウ素液でもなじみ深く、英語の頭文字 I からきています。",
+      "hint": null,
+      "explanation": "ヨウ素（Iodine）の元素記号は I です。デンプンに反応するヨウ素液でもなじみ深く、英語の頭文字 I からきています。",
+      "choices": [
+        {
+          "value": "Yo",
+          "display": "Yo"
+        },
+        {
+          "value": "I",
+          "display": "I"
+        },
+        {
+          "value": "Y",
+          "display": "Y"
+        }
+      ],
+      "answer": "I",
+      "source": {
+        "sourceId": "elements-032",
+        "sourceNote": "中3理科・高校入試頻出元素",
+        "gradeRaw": "中3",
+        "difficultyRaw": null,
+        "rawPack": "elements",
+        "rawVersion": 1
+      }
+    },
+    {
+      "id": "elements-033",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "元素記号",
+      "prompt": "「白金（プラチナ）」の元素記号",
+      "meaning": "白金（Platinum）の元素記号は Pt です。Pl と迷いやすいですが、Platinum の P と t を目印に覚えましょう。",
+      "hint": null,
+      "explanation": "白金（Platinum）の元素記号は Pt です。Pl と迷いやすいですが、Platinum の P と t を目印に覚えましょう。",
+      "choices": [
+        {
+          "value": "Pl",
+          "display": "Pl"
+        },
+        {
+          "value": "P",
+          "display": "P"
+        },
+        {
+          "value": "Pt",
+          "display": "Pt"
+        }
+      ],
+      "answer": "Pt",
+      "source": {
+        "sourceId": "elements-033",
+        "sourceNote": "中3理科・電極材料など",
+        "gradeRaw": "中3",
+        "difficultyRaw": null,
+        "rawPack": "elements",
+        "rawVersion": 1
+      }
+    },
+    {
+      "id": "elements-034",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "記号から名前",
+      "prompt": "元素記号「Hg」の元素名",
+      "meaning": "Hg は常温で液体の金属である水銀（Hydrargyrum）です。H と g を含むので「液体（水）の銀」と連想すると覚えやすいです。",
+      "hint": null,
+      "explanation": "Hg は常温で液体の金属である水銀（Hydrargyrum）です。H と g を含むので「液体（水）の銀」と連想すると覚えやすいです。",
+      "choices": [
+        {
+          "value": "水銀",
+          "display": "水銀"
+        },
+        {
+          "value": "水素",
+          "display": "水素"
+        },
+        {
+          "value": "銀",
+          "display": "銀"
+        }
+      ],
+      "answer": "水銀",
+      "source": {
+        "sourceId": "elements-034",
+        "sourceNote": "中2〜中3理科教科書・金属の元素記号",
+        "gradeRaw": "中3",
+        "difficultyRaw": null,
+        "rawPack": "elements",
+        "rawVersion": 1
+      }
+    },
+    {
+      "id": "elements-035",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "記号から名前",
+      "prompt": "元素記号「Pb」の元素名",
+      "meaning": "Pb はラテン語の Plumbum に由来する鉛（なまり）です。亜鉛（Zn）や白金（Pt）と読みや記号が紛らわしいので注意しましょう。",
+      "hint": null,
+      "explanation": "Pb はラテン語の Plumbum に由来する鉛（なまり）です。亜鉛（Zn）や白金（Pt）と読みや記号が紛らわしいので注意しましょう。",
+      "choices": [
+        {
+          "value": "亜鉛",
+          "display": "亜鉛"
+        },
+        {
+          "value": "鉛",
+          "display": "鉛"
+        },
+        {
+          "value": "リン",
+          "display": "リン"
+        }
+      ],
+      "answer": "鉛",
+      "source": {
+        "sourceId": "elements-035",
+        "sourceNote": "中3理科・高校入試基礎",
+        "gradeRaw": "中3",
+        "difficultyRaw": null,
+        "rawPack": "elements",
+        "rawVersion": 1
+      }
+    },
+    {
+      "id": "elements-036",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "記号から名前",
+      "prompt": "元素記号「Ar」の元素名",
+      "meaning": "Ar は空気中に約0.9％含まれるアルゴン（Argon）です。Al がアルミニウム、Ag が銀なので2文字目まで確認するのがポイントです。",
+      "hint": null,
+      "explanation": "Ar は空気中に約0.9％含まれるアルゴン（Argon）です。Al がアルミニウム、Ag が銀なので2文字目まで確認するのがポイントです。",
+      "choices": [
+        {
+          "value": "アルミニウム",
+          "display": "アルミニウム"
+        },
+        {
+          "value": "銀",
+          "display": "銀"
+        },
+        {
+          "value": "アルゴン",
+          "display": "アルゴン"
+        }
+      ],
+      "answer": "アルゴン",
+      "source": {
+        "sourceId": "elements-036",
+        "sourceNote": "中3理科・周期表の基本（1〜20番）",
+        "gradeRaw": "中3",
+        "difficultyRaw": null,
+        "rawPack": "elements",
+        "rawVersion": 1
+      }
+    },
+    {
+      "id": "elements-037",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "記号から名前",
+      "prompt": "元素記号「B」の元素名",
+      "meaning": "B は原子番号5番のホウ素（Boron）です。Be（ベリリウム）や Ba（バリウム）ではなく、1文字の B がホウ素です。",
+      "hint": null,
+      "explanation": "B は原子番号5番のホウ素（Boron）です。Be（ベリリウム）や Ba（バリウム）ではなく、1文字の B がホウ素です。",
+      "choices": [
+        {
+          "value": "ホウ素",
+          "display": "ホウ素"
+        },
+        {
+          "value": "ベリリウム",
+          "display": "ベリリウム"
+        },
+        {
+          "value": "バリウム",
+          "display": "バリウム"
+        }
+      ],
+      "answer": "ホウ素",
+      "source": {
+        "sourceId": "elements-037",
+        "sourceNote": "中3理科・周期表の基本（1〜20番）",
+        "gradeRaw": "中3",
+        "difficultyRaw": null,
+        "rawPack": "elements",
+        "rawVersion": 1
+      }
+    },
+    {
+      "id": "elements-038",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "記号から名前",
+      "prompt": "元素記号「Be」の元素名",
+      "meaning": "Be は原子番号4番のベリリウム（Beryllium）です。ホウ素（B）やバリウム（Ba）と区別して覚えましょう。",
+      "hint": null,
+      "explanation": "Be は原子番号4番のベリリウム（Beryllium）です。ホウ素（B）やバリウム（Ba）と区別して覚えましょう。",
+      "choices": [
+        {
+          "value": "ホウ素",
+          "display": "ホウ素"
+        },
+        {
+          "value": "ベリリウム",
+          "display": "ベリリウム"
+        },
+        {
+          "value": "バリウム",
+          "display": "バリウム"
+        }
+      ],
+      "answer": "ベリリウム",
+      "source": {
+        "sourceId": "elements-038",
+        "sourceNote": "中3理科・周期表の基本（1〜20番）",
+        "gradeRaw": "中3",
+        "difficultyRaw": null,
+        "rawPack": "elements",
+        "rawVersion": 1
+      }
+    },
+    {
+      "id": "elements-039",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "記号から名前",
+      "prompt": "元素記号「Mn」の元素名",
+      "meaning": "Mn はマンガン（Manganese）の元素記号です。マグネシウム（Mg）と同じ M 始まりなので、Mn＝マンガンと音でつなげましょう。",
+      "hint": null,
+      "explanation": "Mn はマンガン（Manganese）の元素記号です。マグネシウム（Mg）と同じ M 始まりなので、Mn＝マンガンと音でつなげましょう。",
+      "choices": [
+        {
+          "value": "マグネシウム",
+          "display": "マグネシウム"
+        },
+        {
+          "value": "モリブデン",
+          "display": "モリブデン"
+        },
+        {
+          "value": "マンガン",
+          "display": "マンガン"
+        }
+      ],
+      "answer": "マンガン",
+      "source": {
+        "sourceId": "elements-039",
+        "sourceNote": "中3理科・乾電池や触媒",
+        "gradeRaw": "中3",
+        "difficultyRaw": null,
+        "rawPack": "elements",
+        "rawVersion": 1
+      }
+    },
+    {
+      "id": "elements-040",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "記号から名前",
+      "prompt": "元素記号「Ni」の元素名",
+      "meaning": "Ni は金属のニッケルです。N は窒素、Na はナトリウムを表します。",
+      "hint": null,
+      "explanation": "Ni は金属のニッケルです。N は窒素、Na はナトリウムを表します。",
+      "choices": [
+        {
+          "value": "ニッケル",
+          "display": "ニッケル"
+        },
+        {
+          "value": "窒素",
+          "display": "窒素"
+        },
+        {
+          "value": "ナトリウム",
+          "display": "ナトリウム"
+        }
+      ],
+      "answer": "ニッケル",
+      "source": {
+        "sourceId": "elements-040",
+        "sourceNote": "中3理科・身近な金属元素",
+        "gradeRaw": "中3",
+        "difficultyRaw": null,
+        "rawPack": "elements",
+        "rawVersion": 1
+      }
+    },
+    {
+      "id": "elements-041",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "記号から名前",
+      "prompt": "元素記号「Cr」の元素名",
+      "meaning": "Cr はステンレス鋼などにも使われるクロム（Chromium）です。塩素は Cl、クリプトンは Kr なので区別できます。",
+      "hint": null,
+      "explanation": "Cr はステンレス鋼などにも使われるクロム（Chromium）です。塩素は Cl、クリプトンは Kr なので区別できます。",
+      "choices": [
+        {
+          "value": "塩素",
+          "display": "塩素"
+        },
+        {
+          "value": "クロム",
+          "display": "クロム"
+        },
+        {
+          "value": "クリプトン",
+          "display": "クリプトン"
+        }
+      ],
+      "answer": "クロム",
+      "source": {
+        "sourceId": "elements-041",
+        "sourceNote": "中3理科〜高1化学基礎・金属元素",
+        "gradeRaw": "中3",
+        "difficultyRaw": null,
+        "rawPack": "elements",
+        "rawVersion": 1
+      }
+    },
+    {
+      "id": "elements-042",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "化学式",
+      "prompt": "「塩化水素（塩酸の溶質）」の化学式",
+      "meaning": "塩化水素は水素原子1個と塩素原子1個が結びついた HCl です。水に溶かすと酸性を示す「塩酸」になります。",
+      "hint": null,
+      "explanation": "塩化水素は水素原子1個と塩素原子1個が結びついた HCl です。水に溶かすと酸性を示す「塩酸」になります。",
+      "choices": [
+        {
+          "value": "H2Cl",
+          "display": "H₂Cl"
+        },
+        {
+          "value": "HClO",
+          "display": "HClO"
+        },
+        {
+          "value": "HCl",
+          "display": "HCl"
+        }
+      ],
+      "answer": "HCl",
+      "source": {
+        "sourceId": "elements-042",
+        "sourceNote": "中3理科教科書・酸とアルカリ",
+        "gradeRaw": "中3",
+        "difficultyRaw": null,
+        "rawPack": "elements",
+        "rawVersion": 1
+      },
+      "answerDisplay": "HCl",
+      "choiceDisplays": [
+        "H₂Cl",
+        "HClO",
+        "HCl"
+      ]
+    },
+    {
+      "id": "elements-043",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "化学式",
+      "prompt": "「アンモニア」の化学式",
+      "meaning": "アンモニアは窒素原子1個と水素原子3個からなる NH₃ です。NH₄⁺ はアンモニウムイオンなので、数字 3 と 4 をしっかり分けましょう。",
+      "hint": null,
+      "explanation": "アンモニアは窒素原子1個と水素原子3個からなる NH₃ です。NH₄⁺ はアンモニウムイオンなので、数字 3 と 4 をしっかり分けましょう。",
+      "choices": [
+        {
+          "value": "NH3",
+          "display": "NH₃"
+        },
+        {
+          "value": "NH4",
+          "display": "NH₄"
+        },
+        {
+          "value": "N3H",
+          "display": "N₃H"
+        }
+      ],
+      "answer": "NH3",
+      "source": {
+        "sourceId": "elements-043",
+        "sourceNote": "中2〜中3理科教科書・重要な気体",
+        "gradeRaw": "中3",
+        "difficultyRaw": null,
+        "rawPack": "elements",
+        "rawVersion": 1
+      },
+      "answerDisplay": "NH₃",
+      "choiceDisplays": [
+        "NH₃",
+        "NH₄",
+        "N₃H"
+      ],
+      "bookRef": "elements-043",
+      "bookPath": "study_science_elements/book/ZWxlbWVudHMtMDQz.json"
+    },
+    {
+      "id": "elements-044",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "化学式",
+      "prompt": "「水酸化ナトリウム」の化学式",
+      "meaning": "水酸化ナトリウムは Na⁺ と水酸化物イオン（OH⁻）が 1：1 で結びついた NaOH です。OH は1組だけなのでかっこは不要で、KOH は水酸化カリウムです。",
+      "hint": null,
+      "explanation": "水酸化ナトリウムは Na⁺ と水酸化物イオン（OH⁻）が 1：1 で結びついた NaOH です。OH は1組だけなのでかっこは不要で、KOH は水酸化カリウムです。",
+      "choices": [
+        {
+          "value": "Na(OH)2",
+          "display": "Na(OH)₂"
+        },
+        {
+          "value": "NaOH",
+          "display": "NaOH"
+        },
+        {
+          "value": "KOH",
+          "display": "KOH"
+        }
+      ],
+      "answer": "NaOH",
+      "source": {
+        "sourceId": "elements-044",
+        "sourceNote": "中3理科教科書・代表的なアルカリ",
+        "gradeRaw": "中3",
+        "difficultyRaw": null,
+        "rawPack": "elements",
+        "rawVersion": 1
+      },
+      "answerDisplay": "NaOH",
+      "choiceDisplays": [
+        "Na(OH)₂",
+        "NaOH",
+        "KOH"
+      ]
+    },
+    {
+      "id": "elements-045",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "化学式",
+      "prompt": "「水酸化カルシウム」の化学式",
+      "meaning": "石灰水の溶質でもある水酸化カルシウムは Ca(OH)₂ です。OH のまとまりが2個あることを示すため、かっこをつけて 2 を書きます。",
+      "hint": null,
+      "explanation": "石灰水の溶質でもある水酸化カルシウムは Ca(OH)₂ です。OH のまとまりが2個あることを示すため、かっこをつけて 2 を書きます。",
+      "choices": [
+        {
+          "value": "CaOH2",
+          "display": "CaOH₂"
+        },
+        {
+          "value": "Ca2OH",
+          "display": "Ca₂OH"
+        },
+        {
+          "value": "Ca(OH)2",
+          "display": "Ca(OH)₂"
+        }
+      ],
+      "answer": "Ca(OH)2",
+      "source": {
+        "sourceId": "elements-045",
+        "sourceNote": "中3理科教科書・中和とアルカリ",
+        "gradeRaw": "中3",
+        "difficultyRaw": null,
+        "rawPack": "elements",
+        "rawVersion": 1
+      },
+      "answerDisplay": "Ca(OH)₂",
+      "choiceDisplays": [
+        "CaOH₂",
+        "Ca₂OH",
+        "Ca(OH)₂"
+      ],
+      "bookRef": "elements-045",
+      "bookPath": "study_science_elements/book/ZWxlbWVudHMtMDQ1.json"
+    },
+    {
+      "id": "elements-046",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "化学式",
+      "prompt": "「硫酸」の化学式",
+      "meaning": "硫酸は H₂SO₄ です。1分子あたり水素イオン（H⁺）を最大2個出せる2価の酸で、中3の中和反応でも頻出の化学式です。",
+      "hint": null,
+      "explanation": "硫酸は H₂SO₄ です。1分子あたり水素イオン（H⁺）を最大2個出せる2価の酸で、中3の中和反応でも頻出の化学式です。",
+      "choices": [
+        {
+          "value": "H2SO4",
+          "display": "H₂SO₄"
+        },
+        {
+          "value": "HSO4",
+          "display": "HSO₄"
+        },
+        {
+          "value": "H2SO3",
+          "display": "H₂SO₃"
+        }
+      ],
+      "answer": "H2SO4",
+      "source": {
+        "sourceId": "elements-046",
+        "sourceNote": "中3理科教科書・代表的な酸",
+        "gradeRaw": "中3",
+        "difficultyRaw": null,
+        "rawPack": "elements",
+        "rawVersion": 1
+      },
+      "answerDisplay": "H₂SO₄",
+      "choiceDisplays": [
+        "H₂SO₄",
+        "HSO₄",
+        "H₂SO₃"
+      ],
+      "bookRef": "elements-046",
+      "bookPath": "study_science_elements/book/ZWxlbWVudHMtMDQ2.json"
+    },
+    {
+      "id": "elements-047",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "化学式",
+      "prompt": "「硝酸」の化学式",
+      "meaning": "硝酸は HNO₃ です。水に溶けるとほぼ完全に電離し、水素イオンと硝酸イオンを生じます。",
+      "hint": null,
+      "explanation": "硝酸は HNO₃ です。水に溶けるとほぼ完全に電離し、水素イオンと硝酸イオンを生じます。",
+      "choices": [
+        {
+          "value": "HNO2",
+          "display": "HNO₂"
+        },
+        {
+          "value": "HNO3",
+          "display": "HNO₃"
+        },
+        {
+          "value": "H2NO3",
+          "display": "H₂NO₃"
+        }
+      ],
+      "answer": "HNO3",
+      "source": {
+        "sourceId": "elements-047",
+        "sourceNote": "中3理科教科書・代表的な酸",
+        "gradeRaw": "中3",
+        "difficultyRaw": null,
+        "rawPack": "elements",
+        "rawVersion": 1
+      },
+      "answerDisplay": "HNO₃",
+      "choiceDisplays": [
+        "HNO₂",
+        "HNO₃",
+        "H₂NO₃"
+      ],
+      "bookRef": "elements-047",
+      "bookPath": "study_science_elements/book/ZWxlbWVudHMtMDQ3.json"
+    },
+    {
+      "id": "elements-048",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "化学式",
+      "prompt": "「硫酸バリウム」の化学式",
+      "meaning": "硫酸バリウムは Ba²⁺ と SO₄²⁻ が 1：1 で結びついた BaSO₄ です。水に溶けにくい白色の沈殿として中和実験によく出ます。",
+      "hint": null,
+      "explanation": "硫酸バリウムは Ba²⁺ と SO₄²⁻ が 1：1 で結びついた BaSO₄ です。水に溶けにくい白色の沈殿として中和実験によく出ます。",
+      "choices": [
+        {
+          "value": "Ba2SO4",
+          "display": "Ba₂SO₄"
+        },
+        {
+          "value": "Ba(SO4)2",
+          "display": "Ba(SO₄)₂"
+        },
+        {
+          "value": "BaSO4",
+          "display": "BaSO₄"
+        }
+      ],
+      "answer": "BaSO4",
+      "source": {
+        "sourceId": "elements-048",
+        "sourceNote": "中3理科教科書・中和と塩",
+        "gradeRaw": "中3",
+        "difficultyRaw": null,
+        "rawPack": "elements",
+        "rawVersion": 1
+      },
+      "answerDisplay": "BaSO₄",
+      "choiceDisplays": [
+        "Ba₂SO₄",
+        "Ba(SO₄)₂",
+        "BaSO₄"
+      ],
+      "bookRef": "elements-048",
+      "bookPath": "study_science_elements/book/ZWxlbWVudHMtMDQ4.json"
+    },
+    {
+      "id": "elements-049",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "化学式",
+      "prompt": "「塩化銅(II)」の化学式",
+      "meaning": "塩化銅(II)は銅イオン Cu²⁺ と塩化物イオン Cl⁻ 2個が結びついた CuCl₂ です。電気分解の実験でよく扱われます。",
+      "hint": null,
+      "explanation": "塩化銅(II)は銅イオン Cu²⁺ と塩化物イオン Cl⁻ 2個が結びついた CuCl₂ です。電気分解の実験でよく扱われます。",
+      "choices": [
+        {
+          "value": "CuCl2",
+          "display": "CuCl₂"
+        },
+        {
+          "value": "CuCl",
+          "display": "CuCl"
+        },
+        {
+          "value": "Cu2Cl",
+          "display": "Cu₂Cl"
+        }
+      ],
+      "answer": "CuCl2",
+      "source": {
+        "sourceId": "elements-049",
+        "sourceNote": "中3理科教科書・電気分解の定番",
+        "gradeRaw": "中3",
+        "difficultyRaw": null,
+        "rawPack": "elements",
+        "rawVersion": 1
+      },
+      "answerDisplay": "CuCl₂",
+      "choiceDisplays": [
+        "CuCl₂",
+        "CuCl",
+        "Cu₂Cl"
+      ],
+      "bookRef": "elements-049",
+      "bookPath": "study_science_elements/book/ZWxlbWVudHMtMDQ5.json"
+    },
+    {
+      "id": "elements-050",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "化学式",
+      "prompt": "「過酸化水素」の化学式",
+      "meaning": "過酸化水素は H₂O₂ で、薄い水溶液はオキシドールとして知られています。水（H₂O）より酸素が1個多い形です。",
+      "hint": null,
+      "explanation": "過酸化水素は H₂O₂ で、薄い水溶液はオキシドールとして知られています。水（H₂O）より酸素が1個多い形です。",
+      "choices": [
+        {
+          "value": "H2O",
+          "display": "H₂O"
+        },
+        {
+          "value": "H2O2",
+          "display": "H₂O₂"
+        },
+        {
+          "value": "HO2",
+          "display": "HO₂"
+        }
+      ],
+      "answer": "H2O2",
+      "source": {
+        "sourceId": "elements-050",
+        "sourceNote": "中3理科〜高1化学基礎・酸素発生",
+        "gradeRaw": "中3",
+        "difficultyRaw": null,
+        "rawPack": "elements",
+        "rawVersion": 1
+      },
+      "answerDisplay": "H₂O₂",
+      "choiceDisplays": [
+        "H₂O",
+        "H₂O₂",
+        "HO₂"
+      ],
+      "bookRef": "elements-050",
+      "bookPath": "study_science_elements/book/ZWxlbWVudHMtMDUw.json"
+    },
+    {
+      "id": "elements-051",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "元素記号",
+      "prompt": "「スカンジウム」の元素記号",
+      "meaning": "スカンジウム（Scandium）の元素記号は Sc です。原子番号21番で、カルシウム（20番）の次に登場する遷移元素です。",
+      "hint": null,
+      "explanation": "スカンジウム（Scandium）の元素記号は Sc です。原子番号21番で、カルシウム（20番）の次に登場する遷移元素です。",
+      "choices": [
+        {
+          "value": "Sk",
+          "display": "Sk"
+        },
+        {
+          "value": "S",
+          "display": "S"
+        },
+        {
+          "value": "Sc",
+          "display": "Sc"
+        }
+      ],
+      "answer": "Sc",
+      "source": {
+        "sourceId": "elements-051",
+        "sourceNote": "高1化学基礎・原子番号1〜30",
+        "gradeRaw": "高1",
+        "difficultyRaw": null,
+        "rawPack": "elements",
+        "rawVersion": 1
+      }
+    },
+    {
+      "id": "elements-052",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "元素記号",
+      "prompt": "「チタン」の元素記号",
+      "meaning": "チタン（Titanium）の元素記号は Ti です。軽くてさびにくい金属で、原子番号は22番です。",
+      "hint": null,
+      "explanation": "チタン（Titanium）の元素記号は Ti です。軽くてさびにくい金属で、原子番号は22番です。",
+      "choices": [
+        {
+          "value": "Ti",
+          "display": "Ti"
+        },
+        {
+          "value": "Tt",
+          "display": "Tt"
+        },
+        {
+          "value": "Te",
+          "display": "Te"
+        }
+      ],
+      "answer": "Ti",
+      "source": {
+        "sourceId": "elements-052",
+        "sourceNote": "高1化学基礎・原子番号1〜30",
+        "gradeRaw": "高1",
+        "difficultyRaw": null,
+        "rawPack": "elements",
+        "rawVersion": 1
+      }
+    },
+    {
+      "id": "elements-053",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "元素記号",
+      "prompt": "「バナジウム」の元素記号",
+      "meaning": "バナジウム（Vanadium）の元素記号は1文字の V です。バリウムの Ba と読みが近いので綴りと一緒に確認しましょう。",
+      "hint": null,
+      "explanation": "バナジウム（Vanadium）の元素記号は1文字の V です。バリウムの Ba と読みが近いので綴りと一緒に確認しましょう。",
+      "choices": [
+        {
+          "value": "Va",
+          "display": "Va"
+        },
+        {
+          "value": "V",
+          "display": "V"
+        },
+        {
+          "value": "Ba",
+          "display": "Ba"
+        }
+      ],
+      "answer": "V",
+      "source": {
+        "sourceId": "elements-053",
+        "sourceNote": "高1化学基礎・原子番号1〜30",
+        "gradeRaw": "高1",
+        "difficultyRaw": null,
+        "rawPack": "elements",
+        "rawVersion": 1
+      }
+    },
+    {
+      "id": "elements-054",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "元素記号",
+      "prompt": "「コバルト」の元素記号",
+      "meaning": "コバルト（Cobalt）の元素記号は Co です。銅（Cu）とよく似ていますが、2文字目が o なのがコバルトです。",
+      "hint": null,
+      "explanation": "コバルト（Cobalt）の元素記号は Co です。銅（Cu）とよく似ていますが、2文字目が o なのがコバルトです。",
+      "choices": [
+        {
+          "value": "Cu",
+          "display": "Cu"
+        },
+        {
+          "value": "Cb",
+          "display": "Cb"
+        },
+        {
+          "value": "Co",
+          "display": "Co"
+        }
+      ],
+      "answer": "Co",
+      "source": {
+        "sourceId": "elements-054",
+        "sourceNote": "高1化学基礎・原子番号1〜30",
+        "gradeRaw": "高1",
+        "difficultyRaw": null,
+        "rawPack": "elements",
+        "rawVersion": 1
+      }
+    },
+    {
+      "id": "elements-055",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "元素記号",
+      "prompt": "「臭素」の元素記号",
+      "meaning": "臭素（Bromine）の元素記号は Br です。塩素やヨウ素と同じハロゲンの仲間で、常温で赤褐色の液体です。",
+      "hint": null,
+      "explanation": "臭素（Bromine）の元素記号は Br です。塩素やヨウ素と同じハロゲンの仲間で、常温で赤褐色の液体です。",
+      "choices": [
+        {
+          "value": "Br",
+          "display": "Br"
+        },
+        {
+          "value": "B",
+          "display": "B"
+        },
+        {
+          "value": "Be",
+          "display": "Be"
+        }
+      ],
+      "answer": "Br",
+      "source": {
+        "sourceId": "elements-055",
+        "sourceNote": "高1化学基礎・ハロゲン元素",
+        "gradeRaw": "高1",
+        "difficultyRaw": null,
+        "rawPack": "elements",
+        "rawVersion": 1
+      }
+    },
+    {
+      "id": "elements-056",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "元素記号",
+      "prompt": "「スズ」の元素記号",
+      "meaning": "スズの元素記号はラテン語の Stannum に由来する Sn です。鉛（Pb）とともに金属の歴史が古い元素です。",
+      "hint": null,
+      "explanation": "スズの元素記号はラテン語の Stannum に由来する Sn です。鉛（Pb）とともに金属の歴史が古い元素です。",
+      "choices": [
+        {
+          "value": "Su",
+          "display": "Su"
+        },
+        {
+          "value": "Sn",
+          "display": "Sn"
+        },
+        {
+          "value": "Sb",
+          "display": "Sb"
+        }
+      ],
+      "answer": "Sn",
+      "source": {
+        "sourceId": "elements-056",
+        "sourceNote": "高1化学基礎・主な典型金属元素",
+        "gradeRaw": "高1",
+        "difficultyRaw": null,
+        "rawPack": "elements",
+        "rawVersion": 1
+      }
+    },
+    {
+      "id": "elements-057",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "元素記号",
+      "prompt": "「クリプトン」の元素記号",
+      "meaning": "クリプトン（Krypton）の元素記号は Kr です。クロム（Cr）やカリウム（K）と混同しないように覚えましょう。",
+      "hint": null,
+      "explanation": "クリプトン（Krypton）の元素記号は Kr です。クロム（Cr）やカリウム（K）と混同しないように覚えましょう。",
+      "choices": [
+        {
+          "value": "Cr",
+          "display": "Cr"
+        },
+        {
+          "value": "K",
+          "display": "K"
+        },
+        {
+          "value": "Kr",
+          "display": "Kr"
+        }
+      ],
+      "answer": "Kr",
+      "source": {
+        "sourceId": "elements-057",
+        "sourceNote": "高1化学基礎・18族（希ガス）",
+        "gradeRaw": "高1",
+        "difficultyRaw": null,
+        "rawPack": "elements",
+        "rawVersion": 1
+      }
+    },
+    {
+      "id": "elements-058",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "元素記号",
+      "prompt": "「ストロンチウム」の元素記号",
+      "meaning": "ストロンチウム（Strontium）の元素記号は Sr です。炎色反応で赤色（深紅色）を示すアルカリ土類金属としてよく出ます。",
+      "hint": null,
+      "explanation": "ストロンチウム（Strontium）の元素記号は Sr です。炎色反応で赤色（深紅色）を示すアルカリ土類金属としてよく出ます。",
+      "choices": [
+        {
+          "value": "Sr",
+          "display": "Sr"
+        },
+        {
+          "value": "St",
+          "display": "St"
+        },
+        {
+          "value": "S",
+          "display": "S"
+        }
+      ],
+      "answer": "Sr",
+      "source": {
+        "sourceId": "elements-058",
+        "sourceNote": "高1化学基礎・炎色反応の重要元素",
+        "gradeRaw": "高1",
+        "difficultyRaw": null,
+        "rawPack": "elements",
+        "rawVersion": 1
+      }
+    },
+    {
+      "id": "elements-059",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "記号から名前",
+      "prompt": "元素記号「Ti」の元素名",
+      "meaning": "Ti は原子番号22番のチタン（Titanium）です。軽くて丈夫なため航空機や眼鏡のフレームなどにも使われます。",
+      "hint": null,
+      "explanation": "Ti は原子番号22番のチタン（Titanium）です。軽くて丈夫なため航空機や眼鏡のフレームなどにも使われます。",
+      "choices": [
+        {
+          "value": "テルル",
+          "display": "テルル"
+        },
+        {
+          "value": "チタン",
+          "display": "チタン"
+        },
+        {
+          "value": "タングステン",
+          "display": "タングステン"
+        }
+      ],
+      "answer": "チタン",
+      "source": {
+        "sourceId": "elements-059",
+        "sourceNote": "高1化学基礎・原子番号1〜30",
+        "gradeRaw": "高1",
+        "difficultyRaw": null,
+        "rawPack": "elements",
+        "rawVersion": 1
+      }
+    },
+    {
+      "id": "elements-060",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "記号から名前",
+      "prompt": "元素記号「V」の元素名",
+      "meaning": "V は原子番号23番のバナジウム（Vanadium）です。バリウム（Ba）と区別して、V 1文字＝バナジウムと覚えましょう。",
+      "hint": null,
+      "explanation": "V は原子番号23番のバナジウム（Vanadium）です。バリウム（Ba）と区別して、V 1文字＝バナジウムと覚えましょう。",
+      "choices": [
+        {
+          "value": "バリウム",
+          "display": "バリウム"
+        },
+        {
+          "value": "ビスマス",
+          "display": "ビスマス"
+        },
+        {
+          "value": "バナジウム",
+          "display": "バナジウム"
+        }
+      ],
+      "answer": "バナジウム",
+      "source": {
+        "sourceId": "elements-060",
+        "sourceNote": "高1化学基礎・原子番号1〜30",
+        "gradeRaw": "高1",
+        "difficultyRaw": null,
+        "rawPack": "elements",
+        "rawVersion": 1
+      }
+    },
+    {
+      "id": "elements-061",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "記号から名前",
+      "prompt": "元素記号「Co」の元素名",
+      "meaning": "Co は原子番号27番のコバルト（Cobalt）です。塩化コバルト紙の実験でも名前が出るほか、リチウムイオン電池にも使われます。",
+      "hint": null,
+      "explanation": "Co は原子番号27番のコバルト（Cobalt）です。塩化コバルト紙の実験でも名前が出るほか、リチウムイオン電池にも使われます。",
+      "choices": [
+        {
+          "value": "コバルト",
+          "display": "コバルト"
+        },
+        {
+          "value": "銅",
+          "display": "銅"
+        },
+        {
+          "value": "炭素",
+          "display": "炭素"
+        }
+      ],
+      "answer": "コバルト",
+      "source": {
+        "sourceId": "elements-061",
+        "sourceNote": "高1化学基礎・原子番号1〜30",
+        "gradeRaw": "高1",
+        "difficultyRaw": null,
+        "rawPack": "elements",
+        "rawVersion": 1
+      }
+    },
+    {
+      "id": "elements-062",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "記号から名前",
+      "prompt": "元素記号「Br」の元素名",
+      "meaning": "Br は臭素（Bromine）です。B がホウ素、Ba がバリウムなので、Br は「臭素」と3つ並べて整理すると迷いません。",
+      "hint": null,
+      "explanation": "Br は臭素（Bromine）です。B がホウ素、Ba がバリウムなので、Br は「臭素」と3つ並べて整理すると迷いません。",
+      "choices": [
+        {
+          "value": "ホウ素",
+          "display": "ホウ素"
+        },
+        {
+          "value": "臭素",
+          "display": "臭素"
+        },
+        {
+          "value": "バリウム",
+          "display": "バリウム"
+        }
+      ],
+      "answer": "臭素",
+      "source": {
+        "sourceId": "elements-062",
+        "sourceNote": "高1化学基礎・ハロゲン元素",
+        "gradeRaw": "高1",
+        "difficultyRaw": null,
+        "rawPack": "elements",
+        "rawVersion": 1
+      }
+    },
+    {
+      "id": "elements-063",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "記号から名前",
+      "prompt": "元素記号「Sn」の元素名",
+      "meaning": "Sn はスズ（Stannum）です。ケイ素は Si、硫黄は S なので、n がつく Sn がスズと押さえましょう。",
+      "hint": null,
+      "explanation": "Sn はスズ（Stannum）です。ケイ素は Si、硫黄は S なので、n がつく Sn がスズと押さえましょう。",
+      "choices": [
+        {
+          "value": "ケイ素",
+          "display": "ケイ素"
+        },
+        {
+          "value": "硫黄",
+          "display": "硫黄"
+        },
+        {
+          "value": "スズ",
+          "display": "スズ"
+        }
+      ],
+      "answer": "スズ",
+      "source": {
+        "sourceId": "elements-063",
+        "sourceNote": "高1化学基礎・主な金属元素",
+        "gradeRaw": "高1",
+        "difficultyRaw": null,
+        "rawPack": "elements",
+        "rawVersion": 1
+      }
+    },
+    {
+      "id": "elements-064",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "記号から名前",
+      "prompt": "元素記号「Si」の元素名",
+      "meaning": "Si は原子番号14番のケイ素（Silicon）です。半導体やガラスの原料として現代の技術に欠かせない元素です。",
+      "hint": null,
+      "explanation": "Si は原子番号14番のケイ素（Silicon）です。半導体やガラスの原料として現代の技術に欠かせない元素です。",
+      "choices": [
+        {
+          "value": "ケイ素",
+          "display": "ケイ素"
+        },
+        {
+          "value": "銀",
+          "display": "銀"
+        },
+        {
+          "value": "スズ",
+          "display": "スズ"
+        }
+      ],
+      "answer": "ケイ素",
+      "source": {
+        "sourceId": "elements-064",
+        "sourceNote": "高1化学基礎・原子番号1〜20",
+        "gradeRaw": "高1",
+        "difficultyRaw": null,
+        "rawPack": "elements",
+        "rawVersion": 1
+      }
+    },
+    {
+      "id": "elements-065",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "記号から名前",
+      "prompt": "元素記号「P」の元素名",
+      "meaning": "P は原子番号15番のリン（Phosphorus）です。白金は Pt、鉛は Pb なので、1文字の P がリンになります。",
+      "hint": null,
+      "explanation": "P は原子番号15番のリン（Phosphorus）です。白金は Pt、鉛は Pb なので、1文字の P がリンになります。",
+      "choices": [
+        {
+          "value": "白金",
+          "display": "白金"
+        },
+        {
+          "value": "リン",
+          "display": "リン"
+        },
+        {
+          "value": "鉛",
+          "display": "鉛"
+        }
+      ],
+      "answer": "リン",
+      "source": {
+        "sourceId": "elements-065",
+        "sourceNote": "高1化学基礎・原子番号1〜20",
+        "gradeRaw": "高1",
+        "difficultyRaw": null,
+        "rawPack": "elements",
+        "rawVersion": 1
+      }
+    },
+    {
+      "id": "elements-066",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "記号から名前",
+      "prompt": "元素記号「Xe」の元素名",
+      "meaning": "Xe は希ガス（18族）のひとつであるキセノン（Xenon）です。ライトやイオンエンジンなどにも使われます。",
+      "hint": null,
+      "explanation": "Xe は希ガス（18族）のひとつであるキセノン（Xenon）です。ライトやイオンエンジンなどにも使われます。",
+      "choices": [
+        {
+          "value": "クリプトン",
+          "display": "クリプトン"
+        },
+        {
+          "value": "ネオン",
+          "display": "ネオン"
+        },
+        {
+          "value": "キセノン",
+          "display": "キセノン"
+        }
+      ],
+      "answer": "キセノン",
+      "source": {
+        "sourceId": "elements-066",
+        "sourceNote": "高1化学基礎・18族（希ガス）",
+        "gradeRaw": "高1",
+        "difficultyRaw": null,
+        "rawPack": "elements",
+        "rawVersion": 1
+      }
+    },
+    {
+      "id": "elements-067",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "記号から名前",
+      "prompt": "元素記号「W」の元素名",
+      "meaning": "W はドイツ語名 Wolfram に由来するタングステンです。金属の中で最も融点が高く、電球のフィラメントなどに使われました。",
+      "hint": null,
+      "explanation": "W はドイツ語名 Wolfram に由来するタングステンです。金属の中で最も融点が高く、電球のフィラメントなどに使われました。",
+      "choices": [
+        {
+          "value": "タングステン",
+          "display": "タングステン"
+        },
+        {
+          "value": "水銀",
+          "display": "水銀"
+        },
+        {
+          "value": "鉛",
+          "display": "鉛"
+        }
+      ],
+      "answer": "タングステン",
+      "source": {
+        "sourceId": "elements-067",
+        "sourceNote": "高1化学基礎・よく問われる由来が異なる記号",
+        "gradeRaw": "高1",
+        "difficultyRaw": null,
+        "rawPack": "elements",
+        "rawVersion": 1
+      }
+    },
+    {
+      "id": "elements-068",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "化学式",
+      "prompt": "「炭酸カルシウム」の化学式",
+      "meaning": "石灰石や貝殻の主成分である炭酸カルシウムは CaCO₃ です。Ca²⁺ と CO₃²⁻ の価数が同じなので 1：1 で結びつきます。",
+      "hint": null,
+      "explanation": "石灰石や貝殻の主成分である炭酸カルシウムは CaCO₃ です。Ca²⁺ と CO₃²⁻ の価数が同じなので 1：1 で結びつきます。",
+      "choices": [
+        {
+          "value": "Ca2CO3",
+          "display": "Ca₂CO₃"
+        },
+        {
+          "value": "CaCO3",
+          "display": "CaCO₃"
+        },
+        {
+          "value": "Ca(CO3)2",
+          "display": "Ca(CO₃)₂"
+        }
+      ],
+      "answer": "CaCO3",
+      "source": {
+        "sourceId": "elements-068",
+        "sourceNote": "高1化学基礎・組成式と塩",
+        "gradeRaw": "高1",
+        "difficultyRaw": null,
+        "rawPack": "elements",
+        "rawVersion": 1
+      },
+      "answerDisplay": "CaCO₃",
+      "choiceDisplays": [
+        "Ca₂CO₃",
+        "CaCO₃",
+        "Ca(CO₃)₂"
+      ],
+      "bookRef": "elements-068",
+      "bookPath": "study_science_elements/book/ZWxlbWVudHMtMDY4.json"
+    },
+    {
+      "id": "elements-069",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "化学式",
+      "prompt": "「水酸化バリウム」の化学式",
+      "meaning": "水酸化バリウムは Ba²⁺ と OH⁻ 2個からなる Ba(OH)₂ です。強い塩基で、中和滴定の問題にもよく登場します。",
+      "hint": null,
+      "explanation": "水酸化バリウムは Ba²⁺ と OH⁻ 2個からなる Ba(OH)₂ です。強い塩基で、中和滴定の問題にもよく登場します。",
+      "choices": [
+        {
+          "value": "BaOH",
+          "display": "BaOH"
+        },
+        {
+          "value": "BaOH2",
+          "display": "BaOH₂"
+        },
+        {
+          "value": "Ba(OH)2",
+          "display": "Ba(OH)₂"
+        }
+      ],
+      "answer": "Ba(OH)2",
+      "source": {
+        "sourceId": "elements-069",
+        "sourceNote": "高1化学基礎・代表的な塩基",
+        "gradeRaw": "高1",
+        "difficultyRaw": null,
+        "rawPack": "elements",
+        "rawVersion": 1
+      },
+      "answerDisplay": "Ba(OH)₂",
+      "choiceDisplays": [
+        "BaOH",
+        "BaOH₂",
+        "Ba(OH)₂"
+      ],
+      "bookRef": "elements-069",
+      "bookPath": "study_science_elements/book/ZWxlbWVudHMtMDY5.json"
+    },
+    {
+      "id": "elements-070",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "化学式",
+      "prompt": "「硝酸銀」の化学式",
+      "meaning": "硝酸銀は銀イオン Ag⁺ と硝酸イオン NO₃⁻ が 1：1 で結びついた AgNO₃ です。塩化物イオンの検出実験で使われます。",
+      "hint": null,
+      "explanation": "硝酸銀は銀イオン Ag⁺ と硝酸イオン NO₃⁻ が 1：1 で結びついた AgNO₃ です。塩化物イオンの検出実験で使われます。",
+      "choices": [
+        {
+          "value": "AgNO3",
+          "display": "AgNO₃"
+        },
+        {
+          "value": "Ag(NO3)2",
+          "display": "Ag(NO₃)₂"
+        },
+        {
+          "value": "Ag2NO3",
+          "display": "Ag₂NO₃"
+        }
+      ],
+      "answer": "AgNO3",
+      "source": {
+        "sourceId": "elements-070",
+        "sourceNote": "高1化学基礎・組成式とイオン",
+        "gradeRaw": "高1",
+        "difficultyRaw": null,
+        "rawPack": "elements",
+        "rawVersion": 1
+      },
+      "answerDisplay": "AgNO₃",
+      "choiceDisplays": [
+        "AgNO₃",
+        "Ag(NO₃)₂",
+        "Ag₂NO₃"
+      ],
+      "bookRef": "elements-070",
+      "bookPath": "study_science_elements/book/ZWxlbWVudHMtMDcw.json"
+    },
+    {
+      "id": "elements-071",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "化学式",
+      "prompt": "「酢酸（示性式）」の化学式",
+      "meaning": "お酢の酸味の成分である酢酸は CH₃COOH です。末尾の -COOH が酸性の性質のもとになるカルボキシ基を表しています。",
+      "hint": null,
+      "explanation": "お酢の酸味の成分である酢酸は CH₃COOH です。末尾の -COOH が酸性の性質のもとになるカルボキシ基を表しています。",
+      "choices": [
+        {
+          "value": "CH3OH",
+          "display": "CH₃OH"
+        },
+        {
+          "value": "CH3COOH",
+          "display": "CH₃COOH"
+        },
+        {
+          "value": "C2H5COOH",
+          "display": "C₂H₅COOH"
+        }
+      ],
+      "answer": "CH3COOH",
+      "source": {
+        "sourceId": "elements-071",
+        "sourceNote": "高1化学基礎・代表的な弱酸",
+        "gradeRaw": "高1",
+        "difficultyRaw": null,
+        "rawPack": "elements",
+        "rawVersion": 1
+      },
+      "answerDisplay": "CH₃COOH",
+      "choiceDisplays": [
+        "CH₃OH",
+        "CH₃COOH",
+        "C₂H₅COOH"
+      ],
+      "bookRef": "elements-071",
+      "bookPath": "study_science_elements/book/ZWxlbWVudHMtMDcx.json"
+    },
+    {
+      "id": "elements-072",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "化学式",
+      "prompt": "「酸化アルミニウム」の化学式",
+      "meaning": "酸化アルミニウムは Al³⁺ 2個と O²⁻ 3個で電気的につり合う Al₂O₃ です。価数の「たすき掛け」で 2 と 3 が決まります。",
+      "hint": null,
+      "explanation": "酸化アルミニウムは Al³⁺ 2個と O²⁻ 3個で電気的につり合う Al₂O₃ です。価数の「たすき掛け」で 2 と 3 が決まります。",
+      "choices": [
+        {
+          "value": "AlO",
+          "display": "AlO"
+        },
+        {
+          "value": "Al3O2",
+          "display": "Al₃O₂"
+        },
+        {
+          "value": "Al2O3",
+          "display": "Al₂O₃"
+        }
+      ],
+      "answer": "Al2O3",
+      "source": {
+        "sourceId": "elements-072",
+        "sourceNote": "高1化学基礎・イオン結晶の組成式",
+        "gradeRaw": "高1",
+        "difficultyRaw": null,
+        "rawPack": "elements",
+        "rawVersion": 1
+      },
+      "answerDisplay": "Al₂O₃",
+      "choiceDisplays": [
+        "AlO",
+        "Al₃O₂",
+        "Al₂O₃"
+      ],
+      "bookRef": "elements-072",
+      "bookPath": "study_science_elements/book/ZWxlbWVudHMtMDcy.json"
+    },
+    {
+      "id": "elements-073",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "化学式",
+      "prompt": "「酸化鉄(III)」の化学式",
+      "meaning": "酸化鉄(III)は 3価の鉄イオン Fe³⁺ と酸化物イオン O²⁻ からなる Fe₂O₃ です。赤さびには水和した酸化鉄(III)やオキシ水酸化鉄が含まれます。",
+      "hint": null,
+      "explanation": "酸化鉄(III)は 3価の鉄イオン Fe³⁺ と酸化物イオン O²⁻ からなる Fe₂O₃ です。赤さびには水和した酸化鉄(III)やオキシ水酸化鉄が含まれます。",
+      "choices": [
+        {
+          "value": "Fe2O3",
+          "display": "Fe₂O₃"
+        },
+        {
+          "value": "FeO",
+          "display": "FeO"
+        },
+        {
+          "value": "Fe3O2",
+          "display": "Fe₃O₂"
+        }
+      ],
+      "answer": "Fe2O3",
+      "source": {
+        "sourceId": "elements-073",
+        "sourceNote": "高1化学基礎・イオン結晶の組成式",
+        "gradeRaw": "高1",
+        "difficultyRaw": null,
+        "rawPack": "elements",
+        "rawVersion": 1
+      },
+      "answerDisplay": "Fe₂O₃",
+      "choiceDisplays": [
+        "Fe₂O₃",
+        "FeO",
+        "Fe₃O₂"
+      ],
+      "bookRef": "elements-073",
+      "bookPath": "study_science_elements/book/ZWxlbWVudHMtMDcz.json"
+    },
+    {
+      "id": "elements-074",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "化学式",
+      "prompt": "「過マンガン酸カリウム」の化学式",
+      "meaning": "過マンガン酸カリウムは K⁺ と過マンガン酸イオン MnO₄⁻ からなる KMnO₄ です。濃い赤紫色をしており、酸化還元反応で頻出です。",
+      "hint": null,
+      "explanation": "過マンガン酸カリウムは K⁺ と過マンガン酸イオン MnO₄⁻ からなる KMnO₄ です。濃い赤紫色をしており、酸化還元反応で頻出です。",
+      "choices": [
+        {
+          "value": "K2MnO4",
+          "display": "K₂MnO₄"
+        },
+        {
+          "value": "KMnO4",
+          "display": "KMnO₄"
+        },
+        {
+          "value": "KMnO3",
+          "display": "KMnO₃"
+        }
+      ],
+      "answer": "KMnO4",
+      "source": {
+        "sourceId": "elements-074",
+        "sourceNote": "高1化学基礎・酸化還元反応の代表物質",
+        "gradeRaw": "高1",
+        "difficultyRaw": null,
+        "rawPack": "elements",
+        "rawVersion": 1
+      },
+      "answerDisplay": "KMnO₄",
+      "choiceDisplays": [
+        "K₂MnO₄",
+        "KMnO₄",
+        "KMnO₃"
+      ],
+      "bookRef": "elements-074",
+      "bookPath": "study_science_elements/book/ZWxlbWVudHMtMDc0.json"
+    },
+    {
+      "id": "elements-075",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "化学式",
+      "prompt": "「リン酸」の化学式",
+      "meaning": "リン酸は3価の酸で、化学式は H₃PO₄ です。リン酸イオン PO₄³⁻ に水素イオン H⁺ が3個結びついた形をしています。",
+      "hint": null,
+      "explanation": "リン酸は3価の酸で、化学式は H₃PO₄ です。リン酸イオン PO₄³⁻ に水素イオン H⁺ が3個結びついた形をしています。",
+      "choices": [
+        {
+          "value": "H2PO4",
+          "display": "H₂PO₄"
+        },
+        {
+          "value": "HPO4",
+          "display": "HPO₄"
+        },
+        {
+          "value": "H3PO4",
+          "display": "H₃PO₄"
+        }
+      ],
+      "answer": "H3PO4",
+      "source": {
+        "sourceId": "elements-075",
+        "sourceNote": "高1化学基礎・3価の酸",
+        "gradeRaw": "高1",
+        "difficultyRaw": null,
+        "rawPack": "elements",
+        "rawVersion": 1
+      },
+      "answerDisplay": "H₃PO₄",
+      "choiceDisplays": [
+        "H₂PO₄",
+        "HPO₄",
+        "H₃PO₄"
+      ],
+      "bookRef": "elements-075",
+      "bookPath": "study_science_elements/book/ZWxlbWVudHMtMDc1.json"
+    }
+  ]
+}

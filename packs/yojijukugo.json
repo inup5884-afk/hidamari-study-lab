@@ -1,0 +1,3124 @@
+{
+  "schemaVersion": 1,
+  "pack": {
+    "id": "study.content.yojijukugo",
+    "version": 1,
+    "title": "四字熟語",
+    "mode": "single",
+    "gradeBand": [
+      "中2",
+      "中3",
+      "高1"
+    ],
+    "settings": {
+      "choiceCount": 3,
+      "shuffleEachPresentation": true
+    },
+    "source": {
+      "path": "content/yojijukugo.json",
+      "adoptionStatus": "DONE"
+    }
+  },
+  "items": [
+    {
+      "id": "yojijukugo-001",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "数字を含む",
+      "prompt": "一石＿＿（一つの行いで二つの得）",
+      "meaning": null,
+      "hint": null,
+      "explanation": "一つの石を投げて二羽の鳥を落とすことから、一度に二つの利益を得ることを指します。「二羽」ではなく「二鳥」と書きます。",
+      "choices": [
+        {
+          "value": "二鳥",
+          "display": "二鳥"
+        },
+        {
+          "value": "二羽",
+          "display": "二羽"
+        },
+        {
+          "value": "三鳥",
+          "display": "三鳥"
+        }
+      ],
+      "answer": "二鳥",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2国語・漢検4級定番",
+        "sourceFile": "yojijukugo.json"
+      }
+    },
+    {
+      "id": "yojijukugo-002",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "数字を含む",
+      "prompt": "一挙＿＿（一つの行動で二つの利益）",
+      "meaning": null,
+      "hint": null,
+      "explanation": "一度の行動（一挙）で二つの利益（両得）を得るという意味です。「徳」ではなく利益を表す「得」を使います。",
+      "choices": [
+        {
+          "value": "両徳",
+          "display": "両徳"
+        },
+        {
+          "value": "両得",
+          "display": "両得"
+        },
+        {
+          "value": "二得",
+          "display": "二得"
+        }
+      ],
+      "answer": "両得",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2国語・漢検4級定番",
+        "sourceFile": "yojijukugo.json"
+      }
+    },
+    {
+      "id": "yojijukugo-003",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "数字を含む",
+      "prompt": "一長＿＿（良い点と悪い点があること）",
+      "meaning": null,
+      "hint": null,
+      "explanation": "長所（一長）もあれば短所（一短）もあるという意味です。「一端」は全体のうちのわずかな一部を指す別の語なので注意しましょう。",
+      "choices": [
+        {
+          "value": "一端",
+          "display": "一端"
+        },
+        {
+          "value": "一断",
+          "display": "一断"
+        },
+        {
+          "value": "一短",
+          "display": "一短"
+        }
+      ],
+      "answer": "一短",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2国語・漢検4級定番",
+        "sourceFile": "yojijukugo.json"
+      }
+    },
+    {
+      "id": "yojijukugo-004",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "数字を含む",
+      "prompt": "一心＿＿（一つのことに心を集中させること）",
+      "meaning": null,
+      "hint": null,
+      "explanation": "心を一つにして他に乱されないことから、「不乱」と書きます。わき目もふらず打ち込む様子を表すときに使います。",
+      "choices": [
+        {
+          "value": "不乱",
+          "display": "不乱"
+        },
+        {
+          "value": "不覧",
+          "display": "不覧"
+        },
+        {
+          "value": "無乱",
+          "display": "無乱"
+        }
+      ],
+      "answer": "不乱",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2国語・漢検4級定番",
+        "sourceFile": "yojijukugo.json"
+      }
+    },
+    {
+      "id": "yojijukugo-005",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "数字を含む",
+      "prompt": "十人＿＿（人によって好みや考えが違うこと）",
+      "meaning": null,
+      "hint": null,
+      "explanation": "十人の人がいれば十通りの色（好みや個性）があるという意味です。「千色」や「十彩」と書き間違えないようにしましょう。",
+      "choices": [
+        {
+          "value": "十彩",
+          "display": "十彩"
+        },
+        {
+          "value": "十色",
+          "display": "十色"
+        },
+        {
+          "value": "千色",
+          "display": "千色"
+        }
+      ],
+      "answer": "十色",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2国語・漢検4級定番",
+        "sourceFile": "yojijukugo.json"
+      }
+    },
+    {
+      "id": "yojijukugo-006",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "数字を含む",
+      "prompt": "三日＿＿（飽きっぽくて長続きしないこと）",
+      "meaning": null,
+      "hint": null,
+      "explanation": "お坊さんになっても三日でやめてしまうというたとえから「坊主」と書きます。飽きっぽい人やその様子を表す熟語です。",
+      "choices": [
+        {
+          "value": "法主",
+          "display": "法主"
+        },
+        {
+          "value": "防主",
+          "display": "防主"
+        },
+        {
+          "value": "坊主",
+          "display": "坊主"
+        }
+      ],
+      "answer": "坊主",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2国語・日常で頻出",
+        "sourceFile": "yojijukugo.json"
+      }
+    },
+    {
+      "id": "yojijukugo-007",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "数字を含む",
+      "prompt": "七転＿＿（何度失敗しても立ち上がること）",
+      "meaning": null,
+      "hint": null,
+      "explanation": "七回転んでも八回起き上がるという意味で「八起」と書きます。「七転八倒」は苦しみ転げ回ることを指す別の熟語です。",
+      "choices": [
+        {
+          "value": "八起",
+          "display": "八起"
+        },
+        {
+          "value": "八記",
+          "display": "八記"
+        },
+        {
+          "value": "八倒",
+          "display": "八倒"
+        }
+      ],
+      "answer": "八起",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2国語・漢検4級定番",
+        "sourceFile": "yojijukugo.json"
+      }
+    },
+    {
+      "id": "yojijukugo-008",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "数字を含む",
+      "prompt": "百発＿＿（狙ったことがすべて当たること）",
+      "meaning": null,
+      "hint": null,
+      "explanation": "百発撃って百発とも命中することから「百中」と書きます。予想や計画がことごとく当たる様子を表すときにも使います。",
+      "choices": [
+        {
+          "value": "百忠",
+          "display": "百忠"
+        },
+        {
+          "value": "百中",
+          "display": "百中"
+        },
+        {
+          "value": "万中",
+          "display": "万中"
+        }
+      ],
+      "answer": "百中",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2国語・漢検4級定番",
+        "sourceFile": "yojijukugo.json"
+      }
+    },
+    {
+      "id": "yojijukugo-009",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "数字を含む",
+      "prompt": "千差＿＿（種類や違いがいろいろあること）",
+      "meaning": null,
+      "hint": null,
+      "explanation": "千の差と万の区別があるほど、物事が多様であることを表します。「千変万化」と混ざって「万変」にしないよう気をつけましょう。",
+      "choices": [
+        {
+          "value": "万変",
+          "display": "万変"
+        },
+        {
+          "value": "千別",
+          "display": "千別"
+        },
+        {
+          "value": "万別",
+          "display": "万別"
+        }
+      ],
+      "answer": "万別",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2国語・漢検4級定番",
+        "sourceFile": "yojijukugo.json"
+      }
+    },
+    {
+      "id": "yojijukugo-010",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "数字を含む",
+      "prompt": "八方＿＿（誰に対しても愛想よく振る舞う人）",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「八方美人」は、誰に対しても愛想よく振る舞い、相手に合わせる人を指します。文脈によっては、自分の考えを示さず誰にでも調子を合わせるという否定的な意味で使われます。",
+      "choices": [
+        {
+          "value": "美人",
+          "display": "美人"
+        },
+        {
+          "value": "美心",
+          "display": "美心"
+        },
+        {
+          "value": "備人",
+          "display": "備人"
+        }
+      ],
+      "answer": "美人",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2国語・日常で頻出",
+        "sourceFile": "yojijukugo.json"
+      }
+    },
+    {
+      "id": "yojijukugo-011",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "人の様子",
+      "prompt": "有言＿＿（言ったことを必ずやり遂げること）",
+      "meaning": null,
+      "hint": null,
+      "explanation": "口に出して言った（有言）とおりに、実際に行う（実行）という意味です。「実効」は実際の効果を指す言葉なので区別しましょう。",
+      "choices": [
+        {
+          "value": "実効",
+          "display": "実効"
+        },
+        {
+          "value": "実行",
+          "display": "実行"
+        },
+        {
+          "value": "実考",
+          "display": "実考"
+        }
+      ],
+      "answer": "実行",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2国語・基本の四字熟語",
+        "sourceFile": "yojijukugo.json"
+      }
+    },
+    {
+      "id": "yojijukugo-012",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "人の様子",
+      "prompt": "不言＿＿（黙って行動に移しやり遂げること）",
+      "meaning": null,
+      "hint": null,
+      "explanation": "あれこれ口に出さず（不言）に、黙って行動する（実行）ことを表します。「有言実行」と対になる組み合わせとして覚えやすい熟語です。",
+      "choices": [
+        {
+          "value": "実効",
+          "display": "実効"
+        },
+        {
+          "value": "実光",
+          "display": "実光"
+        },
+        {
+          "value": "実行",
+          "display": "実行"
+        }
+      ],
+      "answer": "実行",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2国語・基本の四字熟語",
+        "sourceFile": "yojijukugo.json"
+      }
+    },
+    {
+      "id": "yojijukugo-013",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "人の様子",
+      "prompt": "誠心＿＿（嘘のない真心を持って接すること）",
+      "meaning": null,
+      "hint": null,
+      "explanation": "偽りのない心（誠心）と、まごころのある気持ち（誠意）を重ねた表現です。同じ「誠」の字が二つ続くのが特徴です。",
+      "choices": [
+        {
+          "value": "誠意",
+          "display": "誠意"
+        },
+        {
+          "value": "清意",
+          "display": "清意"
+        },
+        {
+          "value": "正意",
+          "display": "正意"
+        }
+      ],
+      "answer": "誠意",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2国語・漢検4級定番",
+        "sourceFile": "yojijukugo.json"
+      }
+    },
+    {
+      "id": "yojijukugo-014",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "人の様子",
+      "prompt": "右往＿＿（慌ててあちこち動き回る様子）",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「往」は行くという意味で、右に行ったり左に行ったりして混乱する様子を表します。前後の「往」を揃えて書きます。",
+      "choices": [
+        {
+          "value": "左王",
+          "display": "左王"
+        },
+        {
+          "value": "左往",
+          "display": "左往"
+        },
+        {
+          "value": "左応",
+          "display": "左応"
+        }
+      ],
+      "answer": "左往",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2国語・漢検4級定番",
+        "sourceFile": "yojijukugo.json"
+      }
+    },
+    {
+      "id": "yojijukugo-015",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "人の様子",
+      "prompt": "悪戦＿＿（不利な状況で必死に戦うこと）",
+      "meaning": null,
+      "hint": null,
+      "explanation": "苦しい戦い（悪戦）と、苦労して立ち向かうこと（苦闘）を合わせた言葉です。困難な課題に必死で取り組む場面にも使います。",
+      "choices": [
+        {
+          "value": "苦倒",
+          "display": "苦倒"
+        },
+        {
+          "value": "苦討",
+          "display": "苦討"
+        },
+        {
+          "value": "苦闘",
+          "display": "苦闘"
+        }
+      ],
+      "answer": "苦闘",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2国語・漢検4級定番",
+        "sourceFile": "yojijukugo.json"
+      }
+    },
+    {
+      "id": "yojijukugo-016",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "人の様子",
+      "prompt": "異口＿＿（多くの人が同じ意見を言うこと）",
+      "meaning": null,
+      "hint": null,
+      "explanation": "異なる口から同じ音（言葉）が出ることから「同音」と書きます。「同声」はよくある書き間違いなので注意しましょう。",
+      "choices": [
+        {
+          "value": "同音",
+          "display": "同音"
+        },
+        {
+          "value": "同声",
+          "display": "同声"
+        },
+        {
+          "value": "同言",
+          "display": "同言"
+        }
+      ],
+      "answer": "同音",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2国語・漢検4級定番",
+        "sourceFile": "yojijukugo.json"
+      }
+    },
+    {
+      "id": "yojijukugo-017",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "人の様子",
+      "prompt": "老若＿＿（年寄りも若者もあらゆる人々）",
+      "meaning": null,
+      "hint": null,
+      "explanation": "お年寄り（老）と若者（若）、男性と女性を合わせて「すべての人」を表す熟語です。「ろうにゃくなんにょ」と読みます。",
+      "choices": [
+        {
+          "value": "男余",
+          "display": "男余"
+        },
+        {
+          "value": "男女",
+          "display": "男女"
+        },
+        {
+          "value": "南女",
+          "display": "南女"
+        }
+      ],
+      "answer": "男女",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2国語・漢検4級定番",
+        "sourceFile": "yojijukugo.json"
+      }
+    },
+    {
+      "id": "yojijukugo-018",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "人の様子",
+      "prompt": "自画＿＿（自分で自分の行いを褒めること）",
+      "meaning": null,
+      "hint": null,
+      "explanation": "自分で描いた絵（自画）に自分で褒め言葉を添える（自賛）ことから来ています。褒めたたえる意味の「賛」を使います。",
+      "choices": [
+        {
+          "value": "自参",
+          "display": "自参"
+        },
+        {
+          "value": "自産",
+          "display": "自産"
+        },
+        {
+          "value": "自賛",
+          "display": "自賛"
+        }
+      ],
+      "answer": "自賛",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2国語・漢検4級定番",
+        "sourceFile": "yojijukugo.json"
+      }
+    },
+    {
+      "id": "yojijukugo-019",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "物事の様子",
+      "prompt": "油断＿＿（気を抜くと大きな失敗を招くこと）",
+      "meaning": null,
+      "hint": null,
+      "explanation": "ちょっとした気の緩み（油断）が、いちばん手ごわい相手（大敵）になるという戒めです。「太」や「適」と混同しないようにしましょう。",
+      "choices": [
+        {
+          "value": "大敵",
+          "display": "大敵"
+        },
+        {
+          "value": "大適",
+          "display": "大適"
+        },
+        {
+          "value": "太敵",
+          "display": "太敵"
+        }
+      ],
+      "answer": "大敵",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2国語・基本の四字熟語",
+        "sourceFile": "yojijukugo.json"
+      }
+    },
+    {
+      "id": "yojijukugo-020",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "物事の様子",
+      "prompt": "自業＿＿（自分の行いの報いを自分で受けること）",
+      "meaning": null,
+      "hint": null,
+      "explanation": "自分の行い（自業）の結果を自分で受け取る（自得）という意味の仏教語に由来します。主に良くない結果が返ってきたときに使います。",
+      "choices": [
+        {
+          "value": "自徳",
+          "display": "自徳"
+        },
+        {
+          "value": "自得",
+          "display": "自得"
+        },
+        {
+          "value": "自特",
+          "display": "自特"
+        }
+      ],
+      "answer": "自得",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2国語・漢検4級定番",
+        "sourceFile": "yojijukugo.json"
+      }
+    },
+    {
+      "id": "yojijukugo-021",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "物事の様子",
+      "prompt": "弱肉＿＿（弱いものが強いものの犠牲になること）",
+      "meaning": null,
+      "hint": null,
+      "explanation": "弱い動物の肉（弱肉）を強い動物が食べる（強食）ことから、強い者が弱い者を圧倒して栄える厳しい世界を表します。",
+      "choices": [
+        {
+          "value": "共食",
+          "display": "共食"
+        },
+        {
+          "value": "狂食",
+          "display": "狂食"
+        },
+        {
+          "value": "強食",
+          "display": "強食"
+        }
+      ],
+      "answer": "強食",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2国語・漢検4級定番",
+        "sourceFile": "yojijukugo.json"
+      }
+    },
+    {
+      "id": "yojijukugo-022",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "物事の様子",
+      "prompt": "完全＿＿（欠点や不足がひとつもないこと）",
+      "meaning": null,
+      "hint": null,
+      "explanation": "欠けるところがまったくない（無欠）状態を指します。「欠点」の「欠」を使うと覚えておくと迷いません。",
+      "choices": [
+        {
+          "value": "無欠",
+          "display": "無欠"
+        },
+        {
+          "value": "無決",
+          "display": "無決"
+        },
+        {
+          "value": "無結",
+          "display": "無結"
+        }
+      ],
+      "answer": "無欠",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2国語・漢検4級定番",
+        "sourceFile": "yojijukugo.json"
+      }
+    },
+    {
+      "id": "yojijukugo-023",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "物事の様子",
+      "prompt": "花鳥＿＿（自然の美しい風景や風情のこと）",
+      "meaning": null,
+      "hint": null,
+      "explanation": "美しい花や鳥、爽やかな風や澄んだ月という自然の代表的な景物を並べた熟語です。「風雪」や「風景」ではなく「風月」です。",
+      "choices": [
+        {
+          "value": "風雪",
+          "display": "風雪"
+        },
+        {
+          "value": "風月",
+          "display": "風月"
+        },
+        {
+          "value": "風景",
+          "display": "風景"
+        }
+      ],
+      "answer": "風月",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2国語・漢検4級定番",
+        "sourceFile": "yojijukugo.json"
+      }
+    },
+    {
+      "id": "yojijukugo-024",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "物事の様子",
+      "prompt": "津々＿＿（全国あちこちの隅々まで）",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「津」は港、「浦」は入り江や海辺を意味し、各地の隅々まで行き渡る様子を表します。「裏々」は当て字の誤りです。",
+      "choices": [
+        {
+          "value": "裏々",
+          "display": "裏々"
+        },
+        {
+          "value": "占々",
+          "display": "占々"
+        },
+        {
+          "value": "浦々",
+          "display": "浦々"
+        }
+      ],
+      "answer": "浦々",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2国語・漢検4級定番",
+        "sourceFile": "yojijukugo.json"
+      }
+    },
+    {
+      "id": "yojijukugo-025",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "物事の様子",
+      "prompt": "適材＿＿（能力に最も合った仕事に就けること）",
+      "meaning": null,
+      "hint": null,
+      "explanation": "ふさわしい人材（適材）を、ふさわしい場所（適所）に配置するという意味です。「適」の字を前後で繰り返します。",
+      "choices": [
+        {
+          "value": "適所",
+          "display": "適所"
+        },
+        {
+          "value": "摘所",
+          "display": "摘所"
+        },
+        {
+          "value": "的所",
+          "display": "的所"
+        }
+      ],
+      "answer": "適所",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2国語・漢検4級定番",
+        "sourceFile": "yojijukugo.json"
+      }
+    },
+    {
+      "id": "yojijukugo-026",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "物事の様子",
+      "prompt": "正々＿＿（行動や態度が公明正大で、隠し立てがない様子）",
+      "meaning": null,
+      "hint": null,
+      "explanation": "態度ややり方が立派で後ろめたいところがない様子です。「堂々」と胸を張るイメージと結びつけて覚えましょう。",
+      "choices": [
+        {
+          "value": "道々",
+          "display": "道々"
+        },
+        {
+          "value": "堂々",
+          "display": "堂々"
+        },
+        {
+          "value": "同々",
+          "display": "同々"
+        }
+      ],
+      "answer": "堂々",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2国語・漢検4級定番",
+        "sourceFile": "yojijukugo.json"
+      }
+    },
+    {
+      "id": "yojijukugo-027",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "その他",
+      "prompt": "以心＿＿（言葉にしなくても心と心で通じること）",
+      "meaning": null,
+      "hint": null,
+      "explanation": "心をもって（以心）心に伝える（伝心）という意味です。禅の教えから生まれ、思いが黙っていても通じ合うことを表します。",
+      "choices": [
+        {
+          "value": "転心",
+          "display": "転心"
+        },
+        {
+          "value": "電心",
+          "display": "電心"
+        },
+        {
+          "value": "伝心",
+          "display": "伝心"
+        }
+      ],
+      "answer": "伝心",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2国語・漢検4級定番",
+        "sourceFile": "yojijukugo.json"
+      }
+    },
+    {
+      "id": "yojijukugo-028",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "その他",
+      "prompt": "温故＿＿（昔のことを学び新しい知識を得ること）",
+      "meaning": null,
+      "hint": null,
+      "explanation": "『論語』の言葉に由来し、古きを温（たず）ねて新しきを知る、すなわち「知新」と書きます。歴史や先人の知恵から学ぶ姿勢を示します。",
+      "choices": [
+        {
+          "value": "知新",
+          "display": "知新"
+        },
+        {
+          "value": "知心",
+          "display": "知心"
+        },
+        {
+          "value": "智新",
+          "display": "智新"
+        }
+      ],
+      "answer": "知新",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2国語・教科書・故事成語",
+        "sourceFile": "yojijukugo.json"
+      }
+    },
+    {
+      "id": "yojijukugo-029",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "その他",
+      "prompt": "因果＿＿（行いに見合った結果が現れること）",
+      "meaning": null,
+      "hint": null,
+      "explanation": "原因（因）と結果（果）に応じて、それにふさわしい報い（応報）が返ってくるという意味です。「応法」と書かないよう注意しましょう。",
+      "choices": [
+        {
+          "value": "王報",
+          "display": "王報"
+        },
+        {
+          "value": "応報",
+          "display": "応報"
+        },
+        {
+          "value": "応法",
+          "display": "応法"
+        }
+      ],
+      "answer": "応報",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2国語・漢検4級定番",
+        "sourceFile": "yojijukugo.json"
+      }
+    },
+    {
+      "id": "yojijukugo-030",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "その他",
+      "prompt": "自給＿＿（必要なものを自分の力だけでまかなうこと）",
+      "meaning": null,
+      "hint": null,
+      "explanation": "自分で供給し（自給）、自分で足りるようにする（自足）という意味です。食料や資源などを自前で確保できる状態を指します。",
+      "choices": [
+        {
+          "value": "自続",
+          "display": "自続"
+        },
+        {
+          "value": "自属",
+          "display": "自属"
+        },
+        {
+          "value": "自足",
+          "display": "自足"
+        }
+      ],
+      "answer": "自足",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2社会・国語横断",
+        "sourceFile": "yojijukugo.json"
+      }
+    },
+    {
+      "id": "yojijukugo-031",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "その他",
+      "prompt": "古今＿＿（あらゆる時代とあらゆる場所）",
+      "meaning": null,
+      "hint": null,
+      "explanation": "昔（古）と今（今）のすべての時代、東と西のすべての地域を合わせた言葉です。「あらゆる場所・時代」を表すときによく使われます。",
+      "choices": [
+        {
+          "value": "東西",
+          "display": "東西"
+        },
+        {
+          "value": "東再",
+          "display": "東再"
+        },
+        {
+          "value": "当西",
+          "display": "当西"
+        }
+      ],
+      "answer": "東西",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2国語・漢検4級定番",
+        "sourceFile": "yojijukugo.json"
+      }
+    },
+    {
+      "id": "yojijukugo-032",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "その他",
+      "prompt": "試行＿＿（試しながら失敗を直し良い方法を探すこと）",
+      "meaning": null,
+      "hint": null,
+      "explanation": "試みること（試行）と、うまくいかずに間違うこと（錯誤）を繰り返して正解に近づく過程を指します。「錯誤」は「間違い」の意味です。",
+      "choices": [
+        {
+          "value": "作誤",
+          "display": "作誤"
+        },
+        {
+          "value": "錯誤",
+          "display": "錯誤"
+        },
+        {
+          "value": "錯語",
+          "display": "錯語"
+        }
+      ],
+      "answer": "錯誤",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2国語・理科・高校入試基礎",
+        "sourceFile": "yojijukugo.json"
+      }
+    },
+    {
+      "id": "yojijukugo-033",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "その他",
+      "prompt": "取捨＿＿（必要なものを選び不要なものを捨てること）",
+      "meaning": null,
+      "hint": null,
+      "explanation": "取り入れる（取）か捨てる（捨）かを決めて選び取る（選択）という意味です。情報や材料を整理する場面でよく使われます。",
+      "choices": [
+        {
+          "value": "先択",
+          "display": "先択"
+        },
+        {
+          "value": "宣択",
+          "display": "宣択"
+        },
+        {
+          "value": "選択",
+          "display": "選択"
+        }
+      ],
+      "answer": "選択",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2国語・漢検4級定番",
+        "sourceFile": "yojijukugo.json"
+      }
+    },
+    {
+      "id": "yojijukugo-034",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "その他",
+      "prompt": "日進＿＿（日ごと月ごとに絶えず進歩すること）",
+      "meaning": null,
+      "hint": null,
+      "explanation": "日に進み（日進）、月に歩む（月歩）という意味で、科学技術などが休むことなく発達していく様子を表します。「月報」は毎月の報告です。",
+      "choices": [
+        {
+          "value": "月歩",
+          "display": "月歩"
+        },
+        {
+          "value": "月報",
+          "display": "月報"
+        },
+        {
+          "value": "月譜",
+          "display": "月譜"
+        }
+      ],
+      "answer": "月歩",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2国語・漢検4級定番",
+        "sourceFile": "yojijukugo.json"
+      }
+    },
+    {
+      "id": "yojijukugo-035",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "数字を含む",
+      "prompt": "一喜＿＿（喜んだり心配したり気持ちが変わること）",
+      "meaning": null,
+      "hint": null,
+      "explanation": "一つのことで喜び（一喜）、一つのことで憂う（一憂）という意味です。結果のたびに気持ちが上下する様子を表します。",
+      "choices": [
+        {
+          "value": "一優",
+          "display": "一優"
+        },
+        {
+          "value": "一憂",
+          "display": "一憂"
+        },
+        {
+          "value": "一有",
+          "display": "一有"
+        }
+      ],
+      "answer": "一憂",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3国語・漢検3級定番",
+        "sourceFile": "yojijukugo.json"
+      }
+    },
+    {
+      "id": "yojijukugo-036",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "数字を含む",
+      "prompt": "一進＿＿（進んだり退いたりして定まらないこと）",
+      "meaning": null,
+      "hint": null,
+      "explanation": "一歩進んでは一歩退くという意味で、物事がなかなか決着せず行ったり来たりする状態を表します。「進」の反対の「退」を書きます。",
+      "choices": [
+        {
+          "value": "一帯",
+          "display": "一帯"
+        },
+        {
+          "value": "一体",
+          "display": "一体"
+        },
+        {
+          "value": "一退",
+          "display": "一退"
+        }
+      ],
+      "answer": "一退",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3国語・漢検3級定番",
+        "sourceFile": "yojijukugo.json"
+      }
+    },
+    {
+      "id": "yojijukugo-037",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "数字を含む",
+      "prompt": "一朝＿＿（ほんのわずかな時間や短い期間）",
+      "meaning": null,
+      "hint": null,
+      "explanation": "ひと朝（一朝）とひと晩（一夕）という意味から、ごく短い期間を指します。「一朝一夕には身につかない」のように使います。",
+      "choices": [
+        {
+          "value": "一夕",
+          "display": "一夕"
+        },
+        {
+          "value": "一石",
+          "display": "一石"
+        },
+        {
+          "value": "一昔",
+          "display": "一昔"
+        }
+      ],
+      "answer": "一夕",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3国語・高校入試頻出",
+        "sourceFile": "yojijukugo.json"
+      }
+    },
+    {
+      "id": "yojijukugo-038",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "数字を含む",
+      "prompt": "一期＿＿（一生に一度だけの大切な出会い）",
+      "meaning": null,
+      "hint": null,
+      "explanation": "茶道に由来し、一生（一期）に一度の出会い（一会）という意味です。人との出会いを大切にすべきだという教えを表します。",
+      "choices": [
+        {
+          "value": "一絵",
+          "display": "一絵"
+        },
+        {
+          "value": "一会",
+          "display": "一会"
+        },
+        {
+          "value": "一恵",
+          "display": "一恵"
+        }
+      ],
+      "answer": "一会",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3国語・漢検3級定番",
+        "sourceFile": "yojijukugo.json"
+      }
+    },
+    {
+      "id": "yojijukugo-039",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "数字を含む",
+      "prompt": "一念＿＿（固く決心して新しく行動を起こすこと）",
+      "meaning": null,
+      "hint": null,
+      "explanation": "一つの強い思い（一念）によって気持ちを奮い立たせて行動を起こす（発起）ことです。「気」ではなく立ち上がる「起」を書きます。",
+      "choices": [
+        {
+          "value": "発気",
+          "display": "発気"
+        },
+        {
+          "value": "発機",
+          "display": "発機"
+        },
+        {
+          "value": "発起",
+          "display": "発起"
+        }
+      ],
+      "answer": "発起",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3国語・漢検3級定番",
+        "sourceFile": "yojijukugo.json"
+      }
+    },
+    {
+      "id": "yojijukugo-040",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "数字を含む",
+      "prompt": "二束＿＿（数は多くても値段がとても安いこと）",
+      "meaning": null,
+      "hint": null,
+      "explanation": "わらじ二足（二束）でわずか三文という昔の安価な取引から「三文」と書きます。品物がとても安く売られるたとえです。",
+      "choices": [
+        {
+          "value": "三文",
+          "display": "三文"
+        },
+        {
+          "value": "三分",
+          "display": "三分"
+        },
+        {
+          "value": "四文",
+          "display": "四文"
+        }
+      ],
+      "answer": "三文",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3国語・高校入試頻出",
+        "sourceFile": "yojijukugo.json"
+      }
+    },
+    {
+      "id": "yojijukugo-041",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "数字を含む",
+      "prompt": "四苦＿＿（あらゆる苦労をしてひどく苦しむこと）",
+      "meaning": null,
+      "hint": null,
+      "explanation": "仏教で説かれる四つの苦しみと、さらに四つを加えた八つの苦しみを合わせた言葉です。「四」の倍の「八苦」を覚えておきましょう。",
+      "choices": [
+        {
+          "value": "六苦",
+          "display": "六苦"
+        },
+        {
+          "value": "八苦",
+          "display": "八苦"
+        },
+        {
+          "value": "九苦",
+          "display": "九苦"
+        }
+      ],
+      "answer": "八苦",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3国語・漢検3級定番",
+        "sourceFile": "yojijukugo.json"
+      }
+    },
+    {
+      "id": "yojijukugo-042",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "数字を含む",
+      "prompt": "十中＿＿（ほぼ間違いなくそうなること）",
+      "meaning": null,
+      "hint": null,
+      "explanation": "十回のうち八回か九回まではそうなる、つまり「ほぼ確実」という意味です。「じっちゅうはっく」と読みます。",
+      "choices": [
+        {
+          "value": "七八",
+          "display": "七八"
+        },
+        {
+          "value": "八十",
+          "display": "八十"
+        },
+        {
+          "value": "八九",
+          "display": "八九"
+        }
+      ],
+      "answer": "八九",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3国語・漢検3級定番",
+        "sourceFile": "yojijukugo.json"
+      }
+    },
+    {
+      "id": "yojijukugo-043",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "数字を含む",
+      "prompt": "千変＿＿（物事がいろいろに限りなく変化すること）",
+      "meaning": null,
+      "hint": null,
+      "explanation": "千回変わり（千変）、万通りに変化する（万化）という意味です。「万華鏡」の「華」ではなく、変化を表す「化」を書きます。",
+      "choices": [
+        {
+          "value": "万化",
+          "display": "万化"
+        },
+        {
+          "value": "万科",
+          "display": "万科"
+        },
+        {
+          "value": "万華",
+          "display": "万華"
+        }
+      ],
+      "answer": "万化",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3国語・漢検3級定番",
+        "sourceFile": "yojijukugo.json"
+      }
+    },
+    {
+      "id": "yojijukugo-044",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "数字を含む",
+      "prompt": "危機＿＿（あとわずかで危険に陥りそうな瀬戸際）",
+      "meaning": null,
+      "hint": null,
+      "explanation": "髪の毛一本（一髪）のわずかな差で危険が迫っているという意味です。「一発」と書き間違えやすいので特に注意しましょう。",
+      "choices": [
+        {
+          "value": "一発",
+          "display": "一発"
+        },
+        {
+          "value": "一髪",
+          "display": "一髪"
+        },
+        {
+          "value": "一抜",
+          "display": "一抜"
+        }
+      ],
+      "answer": "一髪",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3国語・高校入試超頻出",
+        "sourceFile": "yojijukugo.json"
+      }
+    },
+    {
+      "id": "yojijukugo-045",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "人の様子",
+      "prompt": "疑心＿＿（疑う心から何でも恐ろしく思えること）",
+      "meaning": null,
+      "hint": null,
+      "explanation": "疑う心（疑心）があると、暗闇の中に鬼（暗鬼）が見えてくるように、何でもないことまで恐ろしく不安に思えるという意味です。",
+      "choices": [
+        {
+          "value": "安気",
+          "display": "安気"
+        },
+        {
+          "value": "案鬼",
+          "display": "案鬼"
+        },
+        {
+          "value": "暗鬼",
+          "display": "暗鬼"
+        }
+      ],
+      "answer": "暗鬼",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3国語・漢検3級定番",
+        "sourceFile": "yojijukugo.json"
+      }
+    },
+    {
+      "id": "yojijukugo-046",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "人の様子",
+      "prompt": "大器＿＿（大きな才能は時間をかけて遅れて実ること）",
+      "meaning": null,
+      "hint": null,
+      "explanation": "大きな器（大器）は作るのに時間がかかり、遅くなって完成する（晩成）ことから来ています。「晩生（おくて）」と混同しないようにしましょう。",
+      "choices": [
+        {
+          "value": "晩成",
+          "display": "晩成"
+        },
+        {
+          "value": "晩生",
+          "display": "晩生"
+        },
+        {
+          "value": "万成",
+          "display": "万成"
+        }
+      ],
+      "answer": "晩成",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3国語・高校入試頻出",
+        "sourceFile": "yojijukugo.json"
+      }
+    },
+    {
+      "id": "yojijukugo-047",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "人の様子",
+      "prompt": "単刀＿＿（前置きを省いてすぐ核心に入ること）",
+      "meaning": null,
+      "hint": null,
+      "explanation": "一本の刀だけでまっすぐ敵陣に切り込む（直入）ことから、回りくどい前置きをせず本題に入ることを指します。「直立」や「直進」は誤りです。",
+      "choices": [
+        {
+          "value": "直立",
+          "display": "直立"
+        },
+        {
+          "value": "直入",
+          "display": "直入"
+        },
+        {
+          "value": "直進",
+          "display": "直進"
+        }
+      ],
+      "answer": "直入",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3国語・漢検3級定番",
+        "sourceFile": "yojijukugo.json"
+      }
+    },
+    {
+      "id": "yojijukugo-048",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "人の様子",
+      "prompt": "付和＿＿（自分の考えがなく他人の意見に流されること）",
+      "meaning": null,
+      "hint": null,
+      "explanation": "雷が鳴ると万物がそれに応じて響くように、他人の意見に軽々しく賛成することから「雷同」と書きます。",
+      "choices": [
+        {
+          "value": "来同",
+          "display": "来同"
+        },
+        {
+          "value": "類同",
+          "display": "類同"
+        },
+        {
+          "value": "雷同",
+          "display": "雷同"
+        }
+      ],
+      "answer": "雷同",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3国語・漢検3級・入試定番",
+        "sourceFile": "yojijukugo.json"
+      }
+    },
+    {
+      "id": "yojijukugo-049",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "人の様子",
+      "prompt": "孤立＿＿（助けがなくひとりぼっちの状態）",
+      "meaning": null,
+      "hint": null,
+      "explanation": "孤立していて周囲からの援助（援）がない状態なので「無援」と書きます。「無縁」はつながりや関係がない意味の別語です。",
+      "choices": [
+        {
+          "value": "無援",
+          "display": "無援"
+        },
+        {
+          "value": "無縁",
+          "display": "無縁"
+        },
+        {
+          "value": "無園",
+          "display": "無園"
+        }
+      ],
+      "answer": "無援",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3国語・高校入試頻出",
+        "sourceFile": "yojijukugo.json"
+      }
+    },
+    {
+      "id": "yojijukugo-050",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "人の様子",
+      "prompt": "臨機＿＿（その場の状況に合わせて適切に動くこと）",
+      "meaning": null,
+      "hint": null,
+      "explanation": "その場の機会に臨んで（臨機）、変化に応じて対応する（応変）という意味です。決まったやり方に縛られず柔軟に対応する力を指します。",
+      "choices": [
+        {
+          "value": "応返",
+          "display": "応返"
+        },
+        {
+          "value": "応変",
+          "display": "応変"
+        },
+        {
+          "value": "王変",
+          "display": "王変"
+        }
+      ],
+      "answer": "応変",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3国語・漢検3級定番",
+        "sourceFile": "yojijukugo.json"
+      }
+    },
+    {
+      "id": "yojijukugo-051",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "人の様子",
+      "prompt": "自由＿＿（自分の思いどおりに振る舞えること）",
+      "meaning": null,
+      "hint": null,
+      "explanation": "自分の心のままに（自由）どこにでもいられる・思い通りにできる（自在）という意味です。「財」や「材」ではなく「在」を使います。",
+      "choices": [
+        {
+          "value": "自財",
+          "display": "自財"
+        },
+        {
+          "value": "自材",
+          "display": "自材"
+        },
+        {
+          "value": "自在",
+          "display": "自在"
+        }
+      ],
+      "answer": "自在",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3国語・漢検3級定番",
+        "sourceFile": "yojijukugo.json"
+      }
+    },
+    {
+      "id": "yojijukugo-052",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "人の様子",
+      "prompt": "意気＿＿（気持ちがぴったり合って打ち解けること）",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「意気投合」は、互いの気持ちや考えがぴったり合うことを表します。「意気」は気持ちや意欲、「投合」はぴったり一致することです。",
+      "choices": [
+        {
+          "value": "投合",
+          "display": "投合"
+        },
+        {
+          "value": "統合",
+          "display": "統合"
+        },
+        {
+          "value": "当合",
+          "display": "当合"
+        }
+      ],
+      "answer": "投合",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3国語・漢検3級・入試定番",
+        "sourceFile": "yojijukugo.json"
+      }
+    },
+    {
+      "id": "yojijukugo-053",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "人の様子",
+      "prompt": "喜怒＿＿（喜びや怒りなど人のさまざまな感情）",
+      "meaning": null,
+      "hint": null,
+      "explanation": "喜び・怒り・哀しみ・楽しみの四つの感情を並べた熟語です。「愛」ではなく哀しみを表す「哀」を使います。",
+      "choices": [
+        {
+          "value": "愛楽",
+          "display": "愛楽"
+        },
+        {
+          "value": "哀楽",
+          "display": "哀楽"
+        },
+        {
+          "value": "相楽",
+          "display": "相楽"
+        }
+      ],
+      "answer": "哀楽",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3国語・漢検3級定番",
+        "sourceFile": "yojijukugo.json"
+      }
+    },
+    {
+      "id": "yojijukugo-054",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "物事の様子",
+      "prompt": "絶体＿＿（逃れられないほど危険で追い詰められた状態）",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「絶体絶命」は、逃げ場がなく、命も危ういような追い詰められた状態を表します。「絶体」と「絶命」を正しく書き分けましょう。",
+      "choices": [
+        {
+          "value": "全命",
+          "display": "全命"
+        },
+        {
+          "value": "絶滅",
+          "display": "絶滅"
+        },
+        {
+          "value": "絶命",
+          "display": "絶命"
+        }
+      ],
+      "answer": "絶命",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3国語・高校入試頻出",
+        "sourceFile": "yojijukugo.json"
+      }
+    },
+    {
+      "id": "yojijukugo-055",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "物事の様子",
+      "prompt": "順風＿＿（物事がすべて思い通りに順調に進むこと）",
+      "meaning": null,
+      "hint": null,
+      "explanation": "船の帆（ほ）いっぱいに追い風を受けて進む様子から「満帆」と書きます。「万帆」や「満船」と書かないよう注意しましょう。",
+      "choices": [
+        {
+          "value": "満帆",
+          "display": "満帆"
+        },
+        {
+          "value": "万帆",
+          "display": "万帆"
+        },
+        {
+          "value": "満船",
+          "display": "満船"
+        }
+      ],
+      "answer": "満帆",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3国語・高校入試頻出",
+        "sourceFile": "yojijukugo.json"
+      }
+    },
+    {
+      "id": "yojijukugo-056",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "物事の様子",
+      "prompt": "起死＿＿（絶望的な状態から勢いを盛り返すこと）",
+      "meaning": null,
+      "hint": null,
+      "explanation": "死にかけたものを起こして（起死）生き返らせる（回生）という意味です。「快」や「開」ではなく「回」を使います。",
+      "choices": [
+        {
+          "value": "快生",
+          "display": "快生"
+        },
+        {
+          "value": "回生",
+          "display": "回生"
+        },
+        {
+          "value": "開生",
+          "display": "開生"
+        }
+      ],
+      "answer": "回生",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3国語・漢検3級定番",
+        "sourceFile": "yojijukugo.json"
+      }
+    },
+    {
+      "id": "yojijukugo-057",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "物事の様子",
+      "prompt": "本末＿＿（大切な根本と些細なことが逆になること）",
+      "meaning": null,
+      "hint": null,
+      "explanation": "根本（本）と枝葉（末）がひっくり返って逆さまになる（転倒）という意味です。目的と手段を取り違えたときによく使われます。",
+      "choices": [
+        {
+          "value": "伝倒",
+          "display": "伝倒"
+        },
+        {
+          "value": "点倒",
+          "display": "点倒"
+        },
+        {
+          "value": "転倒",
+          "display": "転倒"
+        }
+      ],
+      "answer": "転倒",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3国語・高校入試頻出",
+        "sourceFile": "yojijukugo.json"
+      }
+    },
+    {
+      "id": "yojijukugo-058",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "物事の様子",
+      "prompt": "針小＿＿（小さなことを大げさに誇張して言うこと）",
+      "meaning": null,
+      "hint": null,
+      "explanation": "針のように小さなものを、棒のように大きく言い立てるという意味です。「膨大」と音が似ていますが「棒」の字を使います。",
+      "choices": [
+        {
+          "value": "棒大",
+          "display": "棒大"
+        },
+        {
+          "value": "膨大",
+          "display": "膨大"
+        },
+        {
+          "value": "暴大",
+          "display": "暴大"
+        }
+      ],
+      "answer": "棒大",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3国語・漢検3級定番",
+        "sourceFile": "yojijukugo.json"
+      }
+    },
+    {
+      "id": "yojijukugo-059",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "物事の様子",
+      "prompt": "支離＿＿（話や考えがばらばらで筋が通らない様子）",
+      "meaning": null,
+      "hint": null,
+      "explanation": "ばらばらに散らばり（支離）、筋道が裂けて壊れている（滅裂）様子を表します。「列」ではなく引き裂く「裂」を書きます。",
+      "choices": [
+        {
+          "value": "滅列",
+          "display": "滅列"
+        },
+        {
+          "value": "滅裂",
+          "display": "滅裂"
+        },
+        {
+          "value": "減裂",
+          "display": "減裂"
+        }
+      ],
+      "answer": "滅裂",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3国語・漢検3級定番",
+        "sourceFile": "yojijukugo.json"
+      }
+    },
+    {
+      "id": "yojijukugo-060",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "物事の様子",
+      "prompt": "電光＿＿（動きや変化が非常に素早いことのたとえ）",
+      "meaning": null,
+      "hint": null,
+      "explanation": "稲妻の光（電光）や、火打ち石を打った瞬間の火花（石火）のように一瞬で非常に速いことを表します。",
+      "choices": [
+        {
+          "value": "赤火",
+          "display": "赤火"
+        },
+        {
+          "value": "閃火",
+          "display": "閃火"
+        },
+        {
+          "value": "石火",
+          "display": "石火"
+        }
+      ],
+      "answer": "石火",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3国語・漢検3級定番",
+        "sourceFile": "yojijukugo.json"
+      }
+    },
+    {
+      "id": "yojijukugo-061",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "物事の様子",
+      "prompt": "大同＿＿（大筋は同じで細かい部分にだけ違いがあること）",
+      "meaning": null,
+      "hint": null,
+      "explanation": "大きな点では同じ（大同）で、小さな点では異なる（小異）という意味です。「大」に対する「小」と「異」の組み合わせを覚えましょう。",
+      "choices": [
+        {
+          "value": "小異",
+          "display": "小異"
+        },
+        {
+          "value": "少異",
+          "display": "少異"
+        },
+        {
+          "value": "小意",
+          "display": "小意"
+        }
+      ],
+      "answer": "小異",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3国語・高校入試頻出",
+        "sourceFile": "yojijukugo.json"
+      }
+    },
+    {
+      "id": "yojijukugo-062",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "物事の様子",
+      "prompt": "前代＿＿（これまでに一度も聞いたことがないほど珍しいこと）",
+      "meaning": null,
+      "hint": null,
+      "explanation": "前の時代（前代）にまだ聞いたことがない（未聞）という意味です。「質問」の「問」ではなく聞く「聞」を使います。",
+      "choices": [
+        {
+          "value": "未問",
+          "display": "未問"
+        },
+        {
+          "value": "未聞",
+          "display": "未聞"
+        },
+        {
+          "value": "美聞",
+          "display": "美聞"
+        }
+      ],
+      "answer": "未聞",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3国語・漢検3級定番",
+        "sourceFile": "yojijukugo.json"
+      }
+    },
+    {
+      "id": "yojijukugo-063",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "その他",
+      "prompt": "優勝＿＿（優れたものが勝ち劣ったものが負けること）",
+      "meaning": null,
+      "hint": null,
+      "explanation": "優れた者が勝ち（優勝）、劣った者が敗れる（劣敗）という競争の原理を表す言葉です。理科や歴史の学習でもよく登場します。",
+      "choices": [
+        {
+          "value": "列敗",
+          "display": "列敗"
+        },
+        {
+          "value": "劣配",
+          "display": "劣配"
+        },
+        {
+          "value": "劣敗",
+          "display": "劣敗"
+        }
+      ],
+      "answer": "劣敗",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3国語・社会横断",
+        "sourceFile": "yojijukugo.json"
+      }
+    },
+    {
+      "id": "yojijukugo-064",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "その他",
+      "prompt": "適者＿＿（環境によく合ったものだけが生き残ること）",
+      "meaning": null,
+      "hint": null,
+      "explanation": "環境に適合したもの（適者）が生き残る（生存）という自然界の仕組みを表します。進化や生態系の話でよく出てくる熟語です。",
+      "choices": [
+        {
+          "value": "生存",
+          "display": "生存"
+        },
+        {
+          "value": "生損",
+          "display": "生損"
+        },
+        {
+          "value": "成存",
+          "display": "成存"
+        }
+      ],
+      "answer": "生存",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3理科・国語横断",
+        "sourceFile": "yojijukugo.json"
+      }
+    },
+    {
+      "id": "yojijukugo-065",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "その他",
+      "prompt": "天変＿＿（地震や嵐など自然界に起こる大きな異変）",
+      "meaning": null,
+      "hint": null,
+      "explanation": "空の異変（天変）と大地の異変（地異）を合わせた言葉です。「違い」の「違」ではなく「異変」の「異」を書きます。",
+      "choices": [
+        {
+          "value": "地違",
+          "display": "地違"
+        },
+        {
+          "value": "地異",
+          "display": "地異"
+        },
+        {
+          "value": "治異",
+          "display": "治異"
+        }
+      ],
+      "answer": "地異",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3国語・漢検3級定番",
+        "sourceFile": "yojijukugo.json"
+      }
+    },
+    {
+      "id": "yojijukugo-066",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "その他",
+      "prompt": "大義＿＿（人として行うべき正しい道と正当な理由）",
+      "meaning": null,
+      "hint": null,
+      "explanation": "大きな道義（大義）にかなった立派な名目・立場（名分）という意味です。「文章」の「明文」と書き間違えやすいので注意しましょう。",
+      "choices": [
+        {
+          "value": "明文",
+          "display": "明文"
+        },
+        {
+          "value": "命分",
+          "display": "命分"
+        },
+        {
+          "value": "名分",
+          "display": "名分"
+        }
+      ],
+      "answer": "名分",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3国語・歴史頻出",
+        "sourceFile": "yojijukugo.json"
+      }
+    },
+    {
+      "id": "yojijukugo-067",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "その他",
+      "prompt": "起承＿＿（文章や物語を組み立てる四つの流れ）",
+      "meaning": null,
+      "hint": null,
+      "explanation": "話を起こし（起）、受け継ぎ（承）、場面を転換させ（転）、締めくくる（結）という漢詩や文章の構成順序を指します。",
+      "choices": [
+        {
+          "value": "転結",
+          "display": "転結"
+        },
+        {
+          "value": "点結",
+          "display": "点結"
+        },
+        {
+          "value": "展結",
+          "display": "展結"
+        }
+      ],
+      "answer": "転結",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3国語・教科書定番",
+        "sourceFile": "yojijukugo.json"
+      }
+    },
+    {
+      "id": "yojijukugo-068",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "数字を含む",
+      "prompt": "一網＿＿（悪人や獲物などを一度にすべて捕らえること）",
+      "meaning": null,
+      "hint": null,
+      "explanation": "ひとつの網（一網）を打って魚を残らず尽くす（打尽）ことから来ています。組織や仲間をまとめて一度に捕まえるときに使います。",
+      "choices": [
+        {
+          "value": "打陣",
+          "display": "打陣"
+        },
+        {
+          "value": "打尽",
+          "display": "打尽"
+        },
+        {
+          "value": "大尽",
+          "display": "大尽"
+        }
+      ],
+      "answer": "打尽",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高1国語・漢検3級上位",
+        "sourceFile": "yojijukugo.json"
+      }
+    },
+    {
+      "id": "yojijukugo-069",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "数字を含む",
+      "prompt": "一触＿＿（少し触れただけで大きな事件が起きそうな様子）",
+      "meaning": null,
+      "hint": null,
+      "explanation": "ちょっと触れると即座に爆発する、非常に緊迫した危うい状態をいいます。「速」ではなく「即座」の「即」を書きます。",
+      "choices": [
+        {
+          "value": "速発",
+          "display": "速発"
+        },
+        {
+          "value": "促発",
+          "display": "促発"
+        },
+        {
+          "value": "即発",
+          "display": "即発"
+        }
+      ],
+      "answer": "即発",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高1現代文・入試発展",
+        "sourceFile": "yojijukugo.json"
+      }
+    },
+    {
+      "id": "yojijukugo-070",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "数字を含む",
+      "prompt": "一視＿＿（誰に対しても差別せず平等に接すること）",
+      "meaning": null,
+      "hint": null,
+      "explanation": "すべての人を同じように見て（一視）、等しく思いやりをかける（同仁）という意味です。「いっしどうじん」と読みます。",
+      "choices": [
+        {
+          "value": "同仁",
+          "display": "同仁"
+        },
+        {
+          "value": "同人",
+          "display": "同人"
+        },
+        {
+          "value": "同任",
+          "display": "同任"
+        }
+      ],
+      "answer": "同仁",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高1現代文・故事成語",
+        "sourceFile": "yojijukugo.json"
+      }
+    },
+    {
+      "id": "yojijukugo-071",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "数字を含む",
+      "prompt": "二者＿＿（二つのうちどちらか一方だけを選ぶこと）",
+      "meaning": null,
+      "hint": null,
+      "explanation": "二つのもの（二者）から一つを選び取る（択一）という意味です。「選択」の「択」を使うので、同じ手偏の「拓」と混同しないようにしましょう。",
+      "choices": [
+        {
+          "value": "宅一",
+          "display": "宅一"
+        },
+        {
+          "value": "択一",
+          "display": "択一"
+        },
+        {
+          "value": "拓一",
+          "display": "拓一"
+        }
+      ],
+      "answer": "択一",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高1現代文・入試発展",
+        "sourceFile": "yojijukugo.json"
+      }
+    },
+    {
+      "id": "yojijukugo-072",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "数字を含む",
+      "prompt": "三寒＿＿（冬から春に寒い日と暖かい日が交互に来ること）",
+      "meaning": null,
+      "hint": null,
+      "explanation": "三日ほど寒い日が続いたあと、四日ほど温暖な日が続くという冬の終わりから春先の気候を表す言葉です。「暖」ではなく「温」を書きます。",
+      "choices": [
+        {
+          "value": "四暖",
+          "display": "四暖"
+        },
+        {
+          "value": "五温",
+          "display": "五温"
+        },
+        {
+          "value": "四温",
+          "display": "四温"
+        }
+      ],
+      "answer": "四温",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高1国語・季節の語彙",
+        "sourceFile": "yojijukugo.json"
+      }
+    },
+    {
+      "id": "yojijukugo-073",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "数字を含む",
+      "prompt": "九死＿＿（助かりそうにない危機をようやく生き延びること）",
+      "meaning": null,
+      "hint": null,
+      "explanation": "十のうち九は死ぬような危険な目に遭いながら、わずかな一だけ生き残る（一生）という意味です。「九死に一生を得る」と使います。",
+      "choices": [
+        {
+          "value": "一生",
+          "display": "一生"
+        },
+        {
+          "value": "一正",
+          "display": "一正"
+        },
+        {
+          "value": "一勝",
+          "display": "一勝"
+        }
+      ],
+      "answer": "一生",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高1国語・漢検3級上位",
+        "sourceFile": "yojijukugo.json"
+      }
+    },
+    {
+      "id": "yojijukugo-074",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "数字を含む",
+      "prompt": "千載＿＿（千年に一度しかないような非常にまれな機会）",
+      "meaning": null,
+      "hint": null,
+      "explanation": "千年（千載）に一度めぐり会う（一遇）という意味です。「偶」ではなく「境遇・待遇」と同じ「遇」の字を使います。",
+      "choices": [
+        {
+          "value": "一偶",
+          "display": "一偶"
+        },
+        {
+          "value": "一遇",
+          "display": "一遇"
+        },
+        {
+          "value": "一宮",
+          "display": "一宮"
+        }
+      ],
+      "answer": "一遇",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高1現代文・漢検3級上位",
+        "sourceFile": "yojijukugo.json"
+      }
+    },
+    {
+      "id": "yojijukugo-075",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "数字を含む",
+      "prompt": "五里＿＿（見当がつかず進む方向や方法に迷うこと）",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「五里霧中」は、深い霧の中で方向がわからないように、物事の見通しが立たず、どうすればよいか迷う状態を表します。「夢中」と混同しないようにしましょう。",
+      "choices": [
+        {
+          "value": "夢中",
+          "display": "夢中"
+        },
+        {
+          "value": "無中",
+          "display": "無中"
+        },
+        {
+          "value": "霧中",
+          "display": "霧中"
+        }
+      ],
+      "answer": "霧中",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高1国語・入試定番",
+        "sourceFile": "yojijukugo.json"
+      }
+    },
+    {
+      "id": "yojijukugo-076",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "数字を含む",
+      "prompt": "百戦＿＿（多くの経験や試練を積んで鍛え上げられること）",
+      "meaning": null,
+      "hint": null,
+      "explanation": "百回の戦いや経験をくぐり抜け、金属を鍛えて玉を磨くように腕を研ぎ澄ます（錬磨）ことを表します。",
+      "choices": [
+        {
+          "value": "錬磨",
+          "display": "錬磨"
+        },
+        {
+          "value": "連磨",
+          "display": "連磨"
+        },
+        {
+          "value": "錬魔",
+          "display": "錬魔"
+        }
+      ],
+      "answer": "錬磨",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高1現代文・漢検3級上位",
+        "sourceFile": "yojijukugo.json"
+      }
+    },
+    {
+      "id": "yojijukugo-077",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "数字を含む",
+      "prompt": "朝三＿＿（目先の差に気を取られ結果が同じと気づかないこと）",
+      "meaning": null,
+      "hint": null,
+      "explanation": "猿に「朝は三つ、暮れは四つ」と言うと怒り、「朝は四つ、暮れは三つ」と言い直すと喜んだ故事に由来します。どちらも合計は七つです。夕暮れの意味の「暮」を書きます。",
+      "choices": [
+        {
+          "value": "慕四",
+          "display": "慕四"
+        },
+        {
+          "value": "暮四",
+          "display": "暮四"
+        },
+        {
+          "value": "募四",
+          "display": "募四"
+        }
+      ],
+      "answer": "暮四",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高1漢文・故事成語",
+        "sourceFile": "yojijukugo.json"
+      }
+    },
+    {
+      "id": "yojijukugo-078",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "人の様子",
+      "prompt": "粉骨＿＿（骨が砕けるほど力の限りを尽くして努力すること）",
+      "meaning": null,
+      "hint": null,
+      "explanation": "骨を粉にし、身が砕けるほど一生懸命に働くことを表します。「細」ではなく砕けるの意味の「砕」を使います。",
+      "choices": [
+        {
+          "value": "細身",
+          "display": "細身"
+        },
+        {
+          "value": "採身",
+          "display": "採身"
+        },
+        {
+          "value": "砕身",
+          "display": "砕身"
+        }
+      ],
+      "answer": "砕身",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高1現代文・漢検3級上位",
+        "sourceFile": "yojijukugo.json"
+      }
+    },
+    {
+      "id": "yojijukugo-079",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "人の様子",
+      "prompt": "晴耕＿＿（晴れた日は耕し雨の日は読書する穏やかな暮らし）",
+      "meaning": null,
+      "hint": null,
+      "explanation": "晴れた日には田畑を耕し（晴耕）、雨の日には家で本を読む（雨読）という、世俗を離れて自分のペースで暮らす様子を表します。",
+      "choices": [
+        {
+          "value": "雨読",
+          "display": "雨読"
+        },
+        {
+          "value": "雨独",
+          "display": "雨独"
+        },
+        {
+          "value": "雲読",
+          "display": "雲読"
+        }
+      ],
+      "answer": "雨読",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高1国語・教養語彙",
+        "sourceFile": "yojijukugo.json"
+      }
+    },
+    {
+      "id": "yojijukugo-080",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "人の様子",
+      "prompt": "明鏡＿＿（雑念がなく澄みきって落ち着いた心境）",
+      "meaning": null,
+      "hint": null,
+      "explanation": "曇りのない澄んだ鏡（明鏡）と、波立たず静かに止まった水（止水）に、一点の乱れもない穏やかな心をたとえた言葉です。",
+      "choices": [
+        {
+          "value": "死水",
+          "display": "死水"
+        },
+        {
+          "value": "止水",
+          "display": "止水"
+        },
+        {
+          "value": "紫水",
+          "display": "紫水"
+        }
+      ],
+      "answer": "止水",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高1現代文・漢検3級上位",
+        "sourceFile": "yojijukugo.json"
+      }
+    },
+    {
+      "id": "yojijukugo-081",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "人の様子",
+      "prompt": "自縄＿＿（自分の言動がもとでかえって自分が苦しむこと）",
+      "meaning": null,
+      "hint": null,
+      "explanation": "自分で作った縄（自縄）で自分の身を縛る（自縛）という意味です。「自爆」と混同して書かないように注意しましょう。",
+      "choices": [
+        {
+          "value": "自爆",
+          "display": "自爆"
+        },
+        {
+          "value": "自迫",
+          "display": "自迫"
+        },
+        {
+          "value": "自縛",
+          "display": "自縛"
+        }
+      ],
+      "answer": "自縛",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高1現代文・入試発展",
+        "sourceFile": "yojijukugo.json"
+      }
+    },
+    {
+      "id": "yojijukugo-082",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "人の様子",
+      "prompt": "唯我＿＿（自分だけが優れていると思い上がること）",
+      "meaning": null,
+      "hint": null,
+      "explanation": "この世でただ自分だけ（唯我）が尊い（独尊）と思うことから、現在では他を顧みず思い上がる意味で使われます。",
+      "choices": [
+        {
+          "value": "独尊",
+          "display": "独尊"
+        },
+        {
+          "value": "独存",
+          "display": "独存"
+        },
+        {
+          "value": "毒尊",
+          "display": "毒尊"
+        }
+      ],
+      "answer": "独尊",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高1現代文・漢検3級上位",
+        "sourceFile": "yojijukugo.json"
+      }
+    },
+    {
+      "id": "yojijukugo-083",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "人の様子",
+      "prompt": "傍若＿＿（周囲の目を気にせず好き勝手な振る舞いをすること）",
+      "meaning": null,
+      "hint": null,
+      "explanation": "傍らに人がいないかのように（傍若無人）振る舞うことから来ています。「ぼうじゃくぶじん」と読むので読み方も合わせて覚えましょう。",
+      "choices": [
+        {
+          "value": "無任",
+          "display": "無任"
+        },
+        {
+          "value": "無人",
+          "display": "無人"
+        },
+        {
+          "value": "無仁",
+          "display": "無仁"
+        }
+      ],
+      "answer": "無人",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高1漢文・現代文頻出",
+        "sourceFile": "yojijukugo.json"
+      }
+    },
+    {
+      "id": "yojijukugo-084",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "人の様子",
+      "prompt": "厚顔＿＿（図々しくて恥ずかしさが少しもないこと）",
+      "meaning": null,
+      "hint": null,
+      "explanation": "面の皮が厚く（厚顔）、恥を知らない（無恥）という意味です。「無知（知識がない）」と間違えやすいので意味と漢字をセットで覚えましょう。",
+      "choices": [
+        {
+          "value": "無知",
+          "display": "無知"
+        },
+        {
+          "value": "無痴",
+          "display": "無痴"
+        },
+        {
+          "value": "無恥",
+          "display": "無恥"
+        }
+      ],
+      "answer": "無恥",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高1現代文・入試発展",
+        "sourceFile": "yojijukugo.json"
+      }
+    },
+    {
+      "id": "yojijukugo-085",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "人の様子",
+      "prompt": "泰然＿＿（落ち着いていて物事に少しも動じない様子）",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「泰然」も「自若」もゆったりと落ち着き払っている様子を表します。「自弱」ではなく「自若」と書き、「たいぜんじじゃく」と読みます。",
+      "choices": [
+        {
+          "value": "自若",
+          "display": "自若"
+        },
+        {
+          "value": "自弱",
+          "display": "自弱"
+        },
+        {
+          "value": "示若",
+          "display": "示若"
+        }
+      ],
+      "answer": "自若",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高1現代文・漢検3級上位",
+        "sourceFile": "yojijukugo.json"
+      }
+    },
+    {
+      "id": "yojijukugo-086",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "物事の様子",
+      "prompt": "空前＿＿（これまでにもなくこれからもなさそうなまれなこと）",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「空前」はこれまでに例がなく、「絶後」はこれから先にも例がないほどまれなことを表します。「空前絶後」は、前にも後にも例がないという意味です。",
+      "choices": [
+        {
+          "value": "絶語",
+          "display": "絶語"
+        },
+        {
+          "value": "絶後",
+          "display": "絶後"
+        },
+        {
+          "value": "前語",
+          "display": "前語"
+        }
+      ],
+      "answer": "絶後",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高1現代文・漢検3級上位",
+        "sourceFile": "yojijukugo.json"
+      }
+    },
+    {
+      "id": "yojijukugo-087",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "物事の様子",
+      "prompt": "言語＿＿（あまりにひどくて言葉で言い表せないほどのこと）",
+      "meaning": null,
+      "hint": null,
+      "explanation": "言葉で言い表す道が絶たれるという意味で「道断」と書きます。「ごんごどうだん」と読み、常識外れな言動を強く非難するときに使います。",
+      "choices": [
+        {
+          "value": "同断",
+          "display": "同断"
+        },
+        {
+          "value": "動断",
+          "display": "動断"
+        },
+        {
+          "value": "道断",
+          "display": "道断"
+        }
+      ],
+      "answer": "道断",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高1現代文・入試発展",
+        "sourceFile": "yojijukugo.json"
+      }
+    },
+    {
+      "id": "yojijukugo-088",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "物事の様子",
+      "prompt": "疾風＿＿（動きや変化が非常に速く激しい様子）",
+      "meaning": null,
+      "hint": null,
+      "explanation": "激しい風（疾風）と素早い雷（迅雷）を合わせた言葉です。「迅速」の「迅」と「雷」の組み合わせを覚えておきましょう。",
+      "choices": [
+        {
+          "value": "迅雷",
+          "display": "迅雷"
+        },
+        {
+          "value": "神雷",
+          "display": "神雷"
+        },
+        {
+          "value": "進雷",
+          "display": "進雷"
+        }
+      ],
+      "answer": "迅雷",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高1現代文・漢検3級上位",
+        "sourceFile": "yojijukugo.json"
+      }
+    },
+    {
+      "id": "yojijukugo-089",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "物事の様子",
+      "prompt": "縦横＿＿（あらゆる方向に制限なく思いのままに動く様子）",
+      "meaning": null,
+      "hint": null,
+      "explanation": "縦にも横にも尽きることなく（無尽）自由に力を発揮できるという意味です。「無尽蔵」の「無尽」と同じ漢字を使います。",
+      "choices": [
+        {
+          "value": "無陣",
+          "display": "無陣"
+        },
+        {
+          "value": "無尽",
+          "display": "無尽"
+        },
+        {
+          "value": "無神",
+          "display": "無神"
+        }
+      ],
+      "answer": "無尽",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高1現代文・漢検3級上位",
+        "sourceFile": "yojijukugo.json"
+      }
+    },
+    {
+      "id": "yojijukugo-090",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "物事の様子",
+      "prompt": "山紫＿＿（山が紫に見え、川の水が澄んで美しい景色）",
+      "meaning": null,
+      "hint": null,
+      "explanation": "日の光で山が紫がかり（山紫）、川の水が澄みきって明るく輝く（水明）という自然美を表す言葉です。「名」ではなく「明」を書きます。",
+      "choices": [
+        {
+          "value": "水名",
+          "display": "水名"
+        },
+        {
+          "value": "水迷",
+          "display": "水迷"
+        },
+        {
+          "value": "水明",
+          "display": "水明"
+        }
+      ],
+      "answer": "水明",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高1国語・教養語彙",
+        "sourceFile": "yojijukugo.json"
+      }
+    },
+    {
+      "id": "yojijukugo-091",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "物事の様子",
+      "prompt": "朝令＿＿（方針がすぐ変わりあてにならないこと）",
+      "meaning": null,
+      "hint": null,
+      "explanation": "朝に出した命令（朝令）を、夕方（暮）にはもう改めて変えてしまう（暮改）という意味です。日が暮れるの「暮」を使います。",
+      "choices": [
+        {
+          "value": "暮改",
+          "display": "暮改"
+        },
+        {
+          "value": "募改",
+          "display": "募改"
+        },
+        {
+          "value": "慕改",
+          "display": "慕改"
+        }
+      ],
+      "answer": "暮改",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高1現代文・公民横断",
+        "sourceFile": "yojijukugo.json"
+      }
+    },
+    {
+      "id": "yojijukugo-092",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "物事の様子",
+      "prompt": "玉石＿＿（良いものと悪いものが入り混じること）",
+      "meaning": null,
+      "hint": null,
+      "explanation": "美しい玉とただの石が入り混じることを「混交」といいます。「玉石混同」と誤用されやすいため、正しい「混交」を押さえておきましょう。",
+      "choices": [
+        {
+          "value": "混同",
+          "display": "混同"
+        },
+        {
+          "value": "混交",
+          "display": "混交"
+        },
+        {
+          "value": "混在",
+          "display": "混在"
+        }
+      ],
+      "answer": "混交",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高1現代文・入試頻出",
+        "sourceFile": "yojijukugo.json"
+      }
+    },
+    {
+      "id": "yojijukugo-093",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "物事の様子",
+      "prompt": "栄枯＿＿（栄えることと衰えることが移り変わること）",
+      "meaning": null,
+      "hint": null,
+      "explanation": "草木が茂って栄えたり枯れたりする（栄枯）ように、人や国が盛んになったり衰えたりする（盛衰）ことを表します。",
+      "choices": [
+        {
+          "value": "成衰",
+          "display": "成衰"
+        },
+        {
+          "value": "制衰",
+          "display": "制衰"
+        },
+        {
+          "value": "盛衰",
+          "display": "盛衰"
+        }
+      ],
+      "answer": "盛衰",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高1古典・現代文定番",
+        "sourceFile": "yojijukugo.json"
+      }
+    },
+    {
+      "id": "yojijukugo-094",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "その他",
+      "prompt": "呉越＿＿（仲の悪い同士が同じ場所に居合わせること）",
+      "meaning": null,
+      "hint": null,
+      "explanation": "昔、仲が悪かった呉と越の国の人が、嵐の海で同じ舟（同舟）に乗り合わせて助け合ったという故事に由来します。",
+      "choices": [
+        {
+          "value": "同舟",
+          "display": "同舟"
+        },
+        {
+          "value": "同周",
+          "display": "同周"
+        },
+        {
+          "value": "同州",
+          "display": "同州"
+        }
+      ],
+      "answer": "同舟",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高1漢文・故事成語",
+        "sourceFile": "yojijukugo.json"
+      }
+    },
+    {
+      "id": "yojijukugo-095",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "その他",
+      "prompt": "諸行＿＿（この世のすべてのものは絶えず移り変わること）",
+      "meaning": null,
+      "hint": null,
+      "explanation": "あらゆる現象（諸行）は移り変わり、常に同じではあり得ない（無常）という仏教の考えです。「無情（思いやりがない）」とは別語です。",
+      "choices": [
+        {
+          "value": "無情",
+          "display": "無情"
+        },
+        {
+          "value": "無常",
+          "display": "無常"
+        },
+        {
+          "value": "無状",
+          "display": "無状"
+        }
+      ],
+      "answer": "無常",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高1古典・平家物語",
+        "sourceFile": "yojijukugo.json"
+      }
+    },
+    {
+      "id": "yojijukugo-096",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "その他",
+      "prompt": "新陳＿＿（古いものが去り新しいものと入れ替わること）",
+      "meaning": null,
+      "hint": null,
+      "explanation": "新しいもの（新）と古いもの（陳）が代わり合って入れ替わる（代謝）という意味です。生物の体のはたらきや社会の動きに使います。",
+      "choices": [
+        {
+          "value": "大社",
+          "display": "大社"
+        },
+        {
+          "value": "代写",
+          "display": "代写"
+        },
+        {
+          "value": "代謝",
+          "display": "代謝"
+        }
+      ],
+      "answer": "代謝",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高1生物・現代文横断",
+        "sourceFile": "yojijukugo.json"
+      }
+    },
+    {
+      "id": "yojijukugo-097",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "その他",
+      "prompt": "公序＿＿（社会全体が守るべき秩序と良い風俗）",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「公序良俗」は、社会の秩序と、社会一般のよい風俗を指す法律上の言葉です。「公序良俗に反する」のように使います。",
+      "choices": [
+        {
+          "value": "良俗",
+          "display": "良俗"
+        },
+        {
+          "value": "良族",
+          "display": "良族"
+        },
+        {
+          "value": "良続",
+          "display": "良続"
+        }
+      ],
+      "answer": "良俗",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高1公民・現代文頻出",
+        "sourceFile": "yojijukugo.json"
+      }
+    },
+    {
+      "id": "yojijukugo-098",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "その他",
+      "prompt": "内憂＿＿（国内の心配事と国外からの災いが同時に迫ること）",
+      "meaning": null,
+      "hint": null,
+      "explanation": "国内の憂い（内憂）と外国からの災難（外患）を合わせた熟語です。歴史や政治の分野で危機的な状況を表すときに使われます。",
+      "choices": [
+        {
+          "value": "外感",
+          "display": "外感"
+        },
+        {
+          "value": "外患",
+          "display": "外患"
+        },
+        {
+          "value": "外関",
+          "display": "外関"
+        }
+      ],
+      "answer": "外患",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高1歴史・現代文頻出",
+        "sourceFile": "yojijukugo.json"
+      }
+    },
+    {
+      "id": "yojijukugo-099",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "その他",
+      "prompt": "荒唐＿＿（話に根拠がなくでたらめなこと）",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「荒唐」は大げさでまとまりがないこと、「無稽」は考え合わせる根拠がないことを意味します。「無形」や「無計」と書かないよう注意しましょう。",
+      "choices": [
+        {
+          "value": "無形",
+          "display": "無形"
+        },
+        {
+          "value": "無計",
+          "display": "無計"
+        },
+        {
+          "value": "無稽",
+          "display": "無稽"
+        }
+      ],
+      "answer": "無稽",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高1現代文・入試発展",
+        "sourceFile": "yojijukugo.json"
+      }
+    },
+    {
+      "id": "yojijukugo-100",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "その他",
+      "prompt": "論功＿＿（手柄の大小を調べそれに応じた褒美を与えること）",
+      "meaning": null,
+      "hint": null,
+      "explanation": "功績を調べ（論功）、それに応じて褒美を与える（行賞）ことを表します。歴史上の論功行賞や、努力への評価を説明するときに使われます。",
+      "choices": [
+        {
+          "value": "行賞",
+          "display": "行賞"
+        },
+        {
+          "value": "公賞",
+          "display": "公賞"
+        },
+        {
+          "value": "功賞",
+          "display": "功賞"
+        }
+      ],
+      "answer": "行賞",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高1歴史・現代文頻出",
+        "sourceFile": "yojijukugo.json"
+      }
+    }
+  ]
+}

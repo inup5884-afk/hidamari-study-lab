@@ -1,0 +1,4672 @@
+{
+  "schemaVersion": 1,
+  "pack": {
+    "id": "study.content.nyushi_kanbun",
+    "version": 1,
+    "title": "高校入試 漢文の基礎",
+    "mode": "single",
+    "gradeBand": [
+      "中3"
+    ],
+    "settings": {
+      "choiceCount": 3,
+      "shuffleEachPresentation": true
+    },
+    "source": {
+      "path": "content/nyushi_kanbun.json",
+      "adoptionStatus": "DONE"
+    }
+  },
+  "items": [
+    {
+      "id": "nyushi_kanbun-001",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "書き下し",
+      "prompt": "「習レ礼」の書き下しは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「礼」を先に読み、「礼を習ふ」と書き下します。",
+      "choices": [
+        {
+          "value": "礼を習ふ",
+          "display": "礼を習ふ"
+        },
+        {
+          "value": "礼に習ふ",
+          "display": "礼に習ふ"
+        },
+        {
+          "value": "習ひを礼す",
+          "display": "習ひを礼す"
+        }
+      ],
+      "answer": "礼を習ふ",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・漢文の基礎",
+        "sourceFile": "nyushi_kanbun.json"
+      }
+    },
+    {
+      "id": "nyushi_kanbun-002",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "書き下し",
+      "prompt": "「居レ室」の書き下しは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "場所の「室に」を先に読みます。",
+      "choices": [
+        {
+          "value": "室を居り",
+          "display": "室を居り"
+        },
+        {
+          "value": "室に居り",
+          "display": "室に居り"
+        },
+        {
+          "value": "室を出づ",
+          "display": "室を出づ"
+        }
+      ],
+      "answer": "室に居り",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・漢文の基礎",
+        "sourceFile": "nyushi_kanbun.json"
+      }
+    },
+    {
+      "id": "nyushi_kanbun-003",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "書き下し",
+      "prompt": "「飲レ茶」を書き下すと？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "目的語「茶を」を補います。",
+      "choices": [
+        {
+          "value": "茶に飲む",
+          "display": "茶に飲む"
+        },
+        {
+          "value": "茶を飲まず",
+          "display": "茶を飲まず"
+        },
+        {
+          "value": "茶を飲む",
+          "display": "茶を飲む"
+        }
+      ],
+      "answer": "茶を飲む",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・漢文の基礎",
+        "sourceFile": "nyushi_kanbun.json"
+      }
+    },
+    {
+      "id": "nyushi_kanbun-004",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "書き下し",
+      "prompt": "「望レ遠」の書き下しは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「遠」を「遠き」とし、「遠きを望む」と読み下します。",
+      "choices": [
+        {
+          "value": "遠きを望む",
+          "display": "遠きを望む"
+        },
+        {
+          "value": "遠きが望む",
+          "display": "遠きが望む"
+        },
+        {
+          "value": "望む遠き",
+          "display": "望む遠き"
+        }
+      ],
+      "answer": "遠きを望む",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・漢文の基礎",
+        "sourceFile": "nyushi_kanbun.json"
+      }
+    },
+    {
+      "id": "nyushi_kanbun-005",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "書き下し",
+      "prompt": "「遊二園林一」の書き下しは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "場所の「園林に」を先に読みます。",
+      "choices": [
+        {
+          "value": "園林が遊ぶ",
+          "display": "園林が遊ぶ"
+        },
+        {
+          "value": "園林に遊ぶ",
+          "display": "園林に遊ぶ"
+        },
+        {
+          "value": "遊ぶ園林",
+          "display": "遊ぶ園林"
+        }
+      ],
+      "answer": "園林に遊ぶ",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・漢文の基礎",
+        "sourceFile": "nyushi_kanbun.json"
+      }
+    },
+    {
+      "id": "nyushi_kanbun-006",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "書き下し",
+      "prompt": "「入レ門」の書き下しは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "移動先は「門に」です。",
+      "choices": [
+        {
+          "value": "門が入る",
+          "display": "門が入る"
+        },
+        {
+          "value": "入る門",
+          "display": "入る門"
+        },
+        {
+          "value": "門に入る",
+          "display": "門に入る"
+        }
+      ],
+      "answer": "門に入る",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・漢文の基礎",
+        "sourceFile": "nyushi_kanbun.json"
+      }
+    },
+    {
+      "id": "nyushi_kanbun-007",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "書き下し",
+      "prompt": "「読レ書」の書き下しは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「読レ書」は「書」を先に読み、「書を読む」とします。",
+      "choices": [
+        {
+          "value": "書を読む",
+          "display": "書を読む"
+        },
+        {
+          "value": "書に読む",
+          "display": "書に読む"
+        },
+        {
+          "value": "読む書",
+          "display": "読む書"
+        }
+      ],
+      "answer": "書を読む",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・漢文の基礎",
+        "sourceFile": "nyushi_kanbun.json"
+      }
+    },
+    {
+      "id": "nyushi_kanbun-008",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "書き下し",
+      "prompt": "「怠レ業」の書き下しは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「業を」が続きます。",
+      "choices": [
+        {
+          "value": "業が怠る",
+          "display": "業が怠る"
+        },
+        {
+          "value": "業を怠る",
+          "display": "業を怠る"
+        },
+        {
+          "value": "怠る業",
+          "display": "怠る業"
+        }
+      ],
+      "answer": "業を怠る",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・漢文の基礎",
+        "sourceFile": "nyushi_kanbun.json"
+      }
+    },
+    {
+      "id": "nyushi_kanbun-009",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "書き下し",
+      "prompt": "「問レ人」の書き下しは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "相手は「人に」です。",
+      "choices": [
+        {
+          "value": "人を問ふ",
+          "display": "人を問ふ"
+        },
+        {
+          "value": "問ふ人",
+          "display": "問ふ人"
+        },
+        {
+          "value": "人に問ふ",
+          "display": "人に問ふ"
+        }
+      ],
+      "answer": "人に問ふ",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・漢文の基礎",
+        "sourceFile": "nyushi_kanbun.json"
+      }
+    },
+    {
+      "id": "nyushi_kanbun-010",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "書き下し",
+      "prompt": "「待レ君」の書き下しは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「君を」を先に読みます。",
+      "choices": [
+        {
+          "value": "君を待つ",
+          "display": "君を待つ"
+        },
+        {
+          "value": "君が待つ",
+          "display": "君が待つ"
+        },
+        {
+          "value": "待つ君",
+          "display": "待つ君"
+        }
+      ],
+      "answer": "君を待つ",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・漢文の基礎",
+        "sourceFile": "nyushi_kanbun.json"
+      }
+    },
+    {
+      "id": "nyushi_kanbun-011",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "書き下し",
+      "prompt": "「送二使者一」の書き下しは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「送二使者一」は「使者」を先に読みます。",
+      "choices": [
+        {
+          "value": "使者に送る",
+          "display": "使者に送る"
+        },
+        {
+          "value": "使者を送る",
+          "display": "使者を送る"
+        },
+        {
+          "value": "送る使者",
+          "display": "送る使者"
+        }
+      ],
+      "answer": "使者を送る",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・漢文の基礎",
+        "sourceFile": "nyushi_kanbun.json"
+      }
+    },
+    {
+      "id": "nyushi_kanbun-012",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "書き下し",
+      "prompt": "「愛二名利一」の書き下しは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "目的語は「名利を」です。",
+      "choices": [
+        {
+          "value": "名利が愛す",
+          "display": "名利が愛す"
+        },
+        {
+          "value": "愛す名利",
+          "display": "愛す名利"
+        },
+        {
+          "value": "名利を愛す",
+          "display": "名利を愛す"
+        }
+      ],
+      "answer": "名利を愛す",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・漢文の基礎",
+        "sourceFile": "nyushi_kanbun.json"
+      }
+    },
+    {
+      "id": "nyushi_kanbun-013",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "書き下し",
+      "prompt": "「畏二天命一」の書き下しは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「天命を」を先に読みます。",
+      "choices": [
+        {
+          "value": "天命を畏る",
+          "display": "天命を畏る"
+        },
+        {
+          "value": "天命が畏る",
+          "display": "天命が畏る"
+        },
+        {
+          "value": "畏るる天命",
+          "display": "畏るる天命"
+        }
+      ],
+      "answer": "天命を畏る",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・漢文の基礎",
+        "sourceFile": "nyushi_kanbun.json"
+      }
+    },
+    {
+      "id": "nyushi_kanbun-014",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "書き下し",
+      "prompt": "「聞二鶴鳴一」の書き下しは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「鶴鳴」を「鶴の鳴く」と読み下します。",
+      "choices": [
+        {
+          "value": "鶴を鳴くを聞く",
+          "display": "鶴を鳴くを聞く"
+        },
+        {
+          "value": "鶴の鳴くを聞く",
+          "display": "鶴の鳴くを聞く"
+        },
+        {
+          "value": "鶴鳴に聞く",
+          "display": "鶴鳴に聞く"
+        }
+      ],
+      "answer": "鶴の鳴くを聞く",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・漢文の基礎",
+        "sourceFile": "nyushi_kanbun.json"
+      }
+    },
+    {
+      "id": "nyushi_kanbun-015",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "書き下し",
+      "prompt": "「眺二遠山一」の書き下しは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "見る対象は「遠山を」です。",
+      "choices": [
+        {
+          "value": "遠山が眺む",
+          "display": "遠山が眺む"
+        },
+        {
+          "value": "遠山に眺む",
+          "display": "遠山に眺む"
+        },
+        {
+          "value": "遠山を眺む",
+          "display": "遠山を眺む"
+        }
+      ],
+      "answer": "遠山を眺む",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・漢文の基礎",
+        "sourceFile": "nyushi_kanbun.json"
+      }
+    },
+    {
+      "id": "nyushi_kanbun-016",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "虚字",
+      "prompt": "「雖レ然」の「然」は現代語で？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "然はそういう意で「そうである」に当たります。",
+      "choices": [
+        {
+          "value": "そうである",
+          "display": "そうである"
+        },
+        {
+          "value": "しかし",
+          "display": "しかし"
+        },
+        {
+          "value": "であるから",
+          "display": "であるから"
+        }
+      ],
+      "answer": "そうである",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・漢文の基礎",
+        "sourceFile": "nyushi_kanbun.json"
+      }
+    },
+    {
+      "id": "nyushi_kanbun-017",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "虚字",
+      "prompt": "「莫二之能禦一」の「莫」は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「莫」は「…するものはない」という否定を表します。",
+      "choices": [
+        {
+          "value": "必ず",
+          "display": "必ず"
+        },
+        {
+          "value": "…ない",
+          "display": "…ない"
+        },
+        {
+          "value": "いつも",
+          "display": "いつも"
+        }
+      ],
+      "answer": "…ない",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・漢文の基礎",
+        "sourceFile": "nyushi_kanbun.json"
+      }
+    },
+    {
+      "id": "nyushi_kanbun-018",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "虚字",
+      "prompt": "「苟モ富貴」の「苟」は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "苟は仮定を表す「もし」です。",
+      "choices": [
+        {
+          "value": "しかし",
+          "display": "しかし"
+        },
+        {
+          "value": "また",
+          "display": "また"
+        },
+        {
+          "value": "もし",
+          "display": "もし"
+        }
+      ],
+      "answer": "もし",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・漢文の基礎",
+        "sourceFile": "nyushi_kanbun.json"
+      }
+    },
+    {
+      "id": "nyushi_kanbun-019",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "漢文の語句",
+      "prompt": "「奈何」の意味は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「奈何」は「どうしようか」と、方法を問う語です。",
+      "choices": [
+        {
+          "value": "どうしようか",
+          "display": "どうしようか"
+        },
+        {
+          "value": "もちろん",
+          "display": "もちろん"
+        },
+        {
+          "value": "それゆえ",
+          "display": "それゆえ"
+        }
+      ],
+      "answer": "どうしようか",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・漢文の基礎",
+        "sourceFile": "nyushi_kanbun.json"
+      }
+    },
+    {
+      "id": "nyushi_kanbun-020",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "漢文の語句",
+      "prompt": "「汝当二勉学一」の「汝」は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "汝は二人称の「あなた」です。",
+      "choices": [
+        {
+          "value": "私",
+          "display": "私"
+        },
+        {
+          "value": "あなた",
+          "display": "あなた"
+        },
+        {
+          "value": "彼",
+          "display": "彼"
+        }
+      ],
+      "answer": "あなた",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・漢文の基礎",
+        "sourceFile": "nyushi_kanbun.json"
+      }
+    },
+    {
+      "id": "nyushi_kanbun-021",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "漢文の語句",
+      "prompt": "「吾日三省吾身」の「吾」は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "吾は一人称の「私」です。",
+      "choices": [
+        {
+          "value": "あなた",
+          "display": "あなた"
+        },
+        {
+          "value": "彼ら",
+          "display": "彼ら"
+        },
+        {
+          "value": "私",
+          "display": "私"
+        }
+      ],
+      "answer": "私",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・漢文の基礎",
+        "sourceFile": "nyushi_kanbun.json"
+      }
+    },
+    {
+      "id": "nyushi_kanbun-022",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "虚字",
+      "prompt": "「勿レ〜」の「勿」は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "勿レ〜は禁止の「…するな」です。",
+      "choices": [
+        {
+          "value": "…するな",
+          "display": "…するな"
+        },
+        {
+          "value": "…しよう",
+          "display": "…しよう"
+        },
+        {
+          "value": "…した",
+          "display": "…した"
+        }
+      ],
+      "answer": "…するな",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・漢文の基礎",
+        "sourceFile": "nyushi_kanbun.json"
+      }
+    },
+    {
+      "id": "nyushi_kanbun-023",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "虚字",
+      "prompt": "「曾不レ知二肉味一」の「曾」は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "曾〜ずは「かつて〜ない」という強い否定です。",
+      "choices": [
+        {
+          "value": "まさか",
+          "display": "まさか"
+        },
+        {
+          "value": "かつて",
+          "display": "かつて"
+        },
+        {
+          "value": "まもなく",
+          "display": "まもなく"
+        }
+      ],
+      "answer": "かつて",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・漢文の基礎",
+        "sourceFile": "nyushi_kanbun.json"
+      }
+    },
+    {
+      "id": "nyushi_kanbun-024",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "虚字",
+      "prompt": "「夫れ君子」の文頭の「夫」は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "話題を切り出す「さて・そもそも」の意です。",
+      "choices": [
+        {
+          "value": "しかし",
+          "display": "しかし"
+        },
+        {
+          "value": "ですから",
+          "display": "ですから"
+        },
+        {
+          "value": "さて",
+          "display": "さて"
+        }
+      ],
+      "answer": "さて",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・漢文の基礎",
+        "sourceFile": "nyushi_kanbun.json"
+      }
+    },
+    {
+      "id": "nyushi_kanbun-025",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "虚字",
+      "prompt": "「蓋有レ之矣」の「蓋」は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "蓋は推量の「おそらく」です。",
+      "choices": [
+        {
+          "value": "おそらく",
+          "display": "おそらく"
+        },
+        {
+          "value": "しかし",
+          "display": "しかし"
+        },
+        {
+          "value": "すなわち",
+          "display": "すなわち"
+        }
+      ],
+      "answer": "おそらく",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・漢文の基礎",
+        "sourceFile": "nyushi_kanbun.json"
+      }
+    },
+    {
+      "id": "nyushi_kanbun-026",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "虚字",
+      "prompt": "「只在此山中」の「只」は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「只」は「ただ…だけ」という限定を表します。",
+      "choices": [
+        {
+          "value": "ほんの少し",
+          "display": "ほんの少し"
+        },
+        {
+          "value": "ただ",
+          "display": "ただ"
+        },
+        {
+          "value": "むしろ",
+          "display": "むしろ"
+        }
+      ],
+      "answer": "ただ",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・漢文の基礎",
+        "sourceFile": "nyushi_kanbun.json"
+      }
+    },
+    {
+      "id": "nyushi_kanbun-027",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "虚字",
+      "prompt": "「須ク誠意ヲ以テ」の「須」は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "須〜は「…する必要がある」です。",
+      "choices": [
+        {
+          "value": "…できる",
+          "display": "…できる"
+        },
+        {
+          "value": "…するつもりだ",
+          "display": "…するつもりだ"
+        },
+        {
+          "value": "…しなければならない",
+          "display": "…しなければならない"
+        }
+      ],
+      "answer": "…しなければならない",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・漢文の基礎",
+        "sourceFile": "nyushi_kanbun.json"
+      }
+    },
+    {
+      "id": "nyushi_kanbun-028",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "虚字",
+      "prompt": "「於レ是ニ事ヲ決ス」の「於」は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "於〜は場所・時の「…に」です。",
+      "choices": [
+        {
+          "value": "…において",
+          "display": "…において"
+        },
+        {
+          "value": "…について",
+          "display": "…について"
+        },
+        {
+          "value": "…から",
+          "display": "…から"
+        }
+      ],
+      "answer": "…において",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・漢文の基礎",
+        "sourceFile": "nyushi_kanbun.json"
+      }
+    },
+    {
+      "id": "nyushi_kanbun-029",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "虚字",
+      "prompt": "「以二忠信一伝フ」の「以」は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "以テは手段の「…をもって」です。",
+      "choices": [
+        {
+          "value": "…のために",
+          "display": "…のために"
+        },
+        {
+          "value": "…をもって",
+          "display": "…をもって"
+        },
+        {
+          "value": "…だから",
+          "display": "…だから"
+        }
+      ],
+      "answer": "…をもって",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・漢文の基礎",
+        "sourceFile": "nyushi_kanbun.json"
+      }
+    },
+    {
+      "id": "nyushi_kanbun-030",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "虚字",
+      "prompt": "「誠ニ大ナリ」の「誠」は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "誠には「まことに・本当に」です。",
+      "choices": [
+        {
+          "value": "しかし",
+          "display": "しかし"
+        },
+        {
+          "value": "たぶん",
+          "display": "たぶん"
+        },
+        {
+          "value": "まことに",
+          "display": "まことに"
+        }
+      ],
+      "answer": "まことに",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・漢文の基礎",
+        "sourceFile": "nyushi_kanbun.json"
+      }
+    },
+    {
+      "id": "nyushi_kanbun-031",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "虚字",
+      "prompt": "「尚モ勉メヨ」の「尚」は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "尚も勉めよは「なお努めよ」という意味です。",
+      "choices": [
+        {
+          "value": "なお",
+          "display": "なお"
+        },
+        {
+          "value": "すでに",
+          "display": "すでに"
+        },
+        {
+          "value": "決して",
+          "display": "決して"
+        }
+      ],
+      "answer": "なお",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・漢文の基礎",
+        "sourceFile": "nyushi_kanbun.json"
+      }
+    },
+    {
+      "id": "nyushi_kanbun-032",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "漢詩の形式",
+      "prompt": "五言絶句の総字数は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "五言は1句5字×4句で20字です。",
+      "choices": [
+        {
+          "value": "28字",
+          "display": "28字"
+        },
+        {
+          "value": "20字",
+          "display": "20字"
+        },
+        {
+          "value": "40字",
+          "display": "40字"
+        }
+      ],
+      "answer": "20字",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・漢文の基礎",
+        "sourceFile": "nyushi_kanbun.json"
+      }
+    },
+    {
+      "id": "nyushi_kanbun-033",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "漢詩の形式",
+      "prompt": "七言絶句の総字数は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "七言は1句7字×4句で28字です。",
+      "choices": [
+        {
+          "value": "20字",
+          "display": "20字"
+        },
+        {
+          "value": "56字",
+          "display": "56字"
+        },
+        {
+          "value": "28字",
+          "display": "28字"
+        }
+      ],
+      "answer": "28字",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・漢文の基礎",
+        "sourceFile": "nyushi_kanbun.json"
+      }
+    },
+    {
+      "id": "nyushi_kanbun-034",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "漢詩の形式",
+      "prompt": "五言律詩の総字数は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "律詩は8句で五言なら40字です。",
+      "choices": [
+        {
+          "value": "40字",
+          "display": "40字"
+        },
+        {
+          "value": "20字",
+          "display": "20字"
+        },
+        {
+          "value": "28字",
+          "display": "28字"
+        }
+      ],
+      "answer": "40字",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・漢文の基礎",
+        "sourceFile": "nyushi_kanbun.json"
+      }
+    },
+    {
+      "id": "nyushi_kanbun-035",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "漢詩の形式",
+      "prompt": "七言律詩の総字数は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "七言律詩は8句×7字で56字です。",
+      "choices": [
+        {
+          "value": "28字",
+          "display": "28字"
+        },
+        {
+          "value": "56字",
+          "display": "56字"
+        },
+        {
+          "value": "40字",
+          "display": "40字"
+        }
+      ],
+      "answer": "56字",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・漢文の基礎",
+        "sourceFile": "nyushi_kanbun.json"
+      }
+    },
+    {
+      "id": "nyushi_kanbun-036",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "漢詩の形式",
+      "prompt": "絶句の句数は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "絶句は起承転結の4句です。",
+      "choices": [
+        {
+          "value": "8句",
+          "display": "8句"
+        },
+        {
+          "value": "2句",
+          "display": "2句"
+        },
+        {
+          "value": "4句",
+          "display": "4句"
+        }
+      ],
+      "answer": "4句",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・漢文の基礎",
+        "sourceFile": "nyushi_kanbun.json"
+      }
+    },
+    {
+      "id": "nyushi_kanbun-037",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "漢詩の形式",
+      "prompt": "律詩の頸聯は何句の対句？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "第5・6句の対句を頸聯（頚聯）といいます。",
+      "choices": [
+        {
+          "value": "第5・6句",
+          "display": "第5・6句"
+        },
+        {
+          "value": "第1・2句",
+          "display": "第1・2句"
+        },
+        {
+          "value": "第7・8句",
+          "display": "第7・8句"
+        }
+      ],
+      "answer": "第5・6句",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・漢文の基礎",
+        "sourceFile": "nyushi_kanbun.json"
+      }
+    },
+    {
+      "id": "nyushi_kanbun-038",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "漢詩の形式",
+      "prompt": "絶句で情景を述べる最初の句を？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "最初の句は起句です。",
+      "choices": [
+        {
+          "value": "結句",
+          "display": "結句"
+        },
+        {
+          "value": "起句",
+          "display": "起句"
+        },
+        {
+          "value": "頚聯",
+          "display": "頚聯"
+        }
+      ],
+      "answer": "起句",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・漢文の基礎",
+        "sourceFile": "nyushi_kanbun.json"
+      }
+    },
+    {
+      "id": "nyushi_kanbun-039",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "漢詩の形式",
+      "prompt": "絶句の最後の句を何という？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "4句目を結句といいます。",
+      "choices": [
+        {
+          "value": "起句",
+          "display": "起句"
+        },
+        {
+          "value": "腹聯",
+          "display": "腹聯"
+        },
+        {
+          "value": "結句",
+          "display": "結句"
+        }
+      ],
+      "answer": "結句",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・漢文の基礎",
+        "sourceFile": "nyushi_kanbun.json"
+      }
+    },
+    {
+      "id": "nyushi_kanbun-040",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "漢詩の形式",
+      "prompt": "「感時花濺涙」の対句として適するのは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "名詞・動詞が対応する「恨別鳥驚心」です。",
+      "choices": [
+        {
+          "value": "恨別鳥驚心",
+          "display": "恨別鳥驚心"
+        },
+        {
+          "value": "国破山河在",
+          "display": "国破山河在"
+        },
+        {
+          "value": "烽火連三月",
+          "display": "烽火連三月"
+        }
+      ],
+      "answer": "恨別鳥驚心",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・漢文の基礎",
+        "sourceFile": "nyushi_kanbun.json"
+      }
+    },
+    {
+      "id": "nyushi_kanbun-041",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "漢詩の形式",
+      "prompt": "「江碧鳥逾白」と対になる句は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "江と山、碧と青、鳥と花が対応し、品詞の並びがそろう句です。",
+      "choices": [
+        {
+          "value": "今春看又過",
+          "display": "今春看又過"
+        },
+        {
+          "value": "山青花欲然",
+          "display": "山青花欲然"
+        },
+        {
+          "value": "何日是帰年",
+          "display": "何日是帰年"
+        }
+      ],
+      "answer": "山青花欲然",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・漢文の基礎",
+        "sourceFile": "nyushi_kanbun.json"
+      }
+    },
+    {
+      "id": "nyushi_kanbun-042",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "論語と漢文",
+      "prompt": "「学而不思則罔」の意味は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "学習と思考の両方が必要という意味です。",
+      "choices": [
+        {
+          "value": "思うだけでは学べない",
+          "display": "思うだけでは学べない"
+        },
+        {
+          "value": "学べば必ず成功する",
+          "display": "学べば必ず成功する"
+        },
+        {
+          "value": "学んで考えなければ迷う",
+          "display": "学んで考えなければ迷う"
+        }
+      ],
+      "answer": "学んで考えなければ迷う",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・漢文の基礎",
+        "sourceFile": "nyushi_kanbun.json"
+      }
+    },
+    {
+      "id": "nyushi_kanbun-043",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "論語と漢文",
+      "prompt": "「三人行必有我師」の教えは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "どんな人からも学ぶべきという教えです。",
+      "choices": [
+        {
+          "value": "誰からも学べ",
+          "display": "誰からも学べ"
+        },
+        {
+          "value": "三人で歩け",
+          "display": "三人で歩け"
+        },
+        {
+          "value": "師は三人必要",
+          "display": "師は三人必要"
+        }
+      ],
+      "answer": "誰からも学べ",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・漢文の基礎",
+        "sourceFile": "nyushi_kanbun.json"
+      }
+    },
+    {
+      "id": "nyushi_kanbun-044",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "論語と漢文",
+      "prompt": "「温故而知新」の意味は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「故きを温ねて新しきを知る」から、学び直して新しい理解を得る意味です。",
+      "choices": [
+        {
+          "value": "新しいことだけを学ぶこと",
+          "display": "新しいことだけを学ぶこと"
+        },
+        {
+          "value": "昔のことを学び直し、新しい理解を得ること",
+          "display": "昔のことを学び直し、新しい理解を得ること"
+        },
+        {
+          "value": "古い知識をすべて捨てること",
+          "display": "古い知識をすべて捨てること"
+        }
+      ],
+      "answer": "昔のことを学び直し、新しい理解を得ること",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・漢文の基礎",
+        "sourceFile": "nyushi_kanbun.json"
+      }
+    },
+    {
+      "id": "nyushi_kanbun-045",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "論語と漢文",
+      "prompt": "「己所不欲勿施於人」の教えは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "自分が嫌がることを他人にしないということです。",
+      "choices": [
+        {
+          "value": "欲しいものを人にあげよ",
+          "display": "欲しいものを人にあげよ"
+        },
+        {
+          "value": "人のことを先に考えよ",
+          "display": "人のことを先に考えよ"
+        },
+        {
+          "value": "自分が嫌なことは人にするな",
+          "display": "自分が嫌なことは人にするな"
+        }
+      ],
+      "answer": "自分が嫌なことは人にするな",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・漢文の基礎",
+        "sourceFile": "nyushi_kanbun.json"
+      }
+    },
+    {
+      "id": "nyushi_kanbun-046",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "論語と漢文",
+      "prompt": "「学而時習之」の文脈で「習」の意味は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "学んだことを時々復習する意です。",
+      "choices": [
+        {
+          "value": "学んだことを繰り返す",
+          "display": "学んだことを繰り返す"
+        },
+        {
+          "value": "他人のまねをする",
+          "display": "他人のまねをする"
+        },
+        {
+          "value": "その場で初めて学ぶ",
+          "display": "その場で初めて学ぶ"
+        }
+      ],
+      "answer": "学んだことを繰り返す",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・漢文の基礎",
+        "sourceFile": "nyushi_kanbun.json"
+      }
+    },
+    {
+      "id": "nyushi_kanbun-047",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "論語と漢文",
+      "prompt": "孟子「魚、我所欲也」の主張は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "命より義を取る場合があると説きます。",
+      "choices": [
+        {
+          "value": "魚より肉を好む",
+          "display": "魚より肉を好む"
+        },
+        {
+          "value": "義を取るべき場合がある",
+          "display": "義を取るべき場合がある"
+        },
+        {
+          "value": "欲は捨てられない",
+          "display": "欲は捨てられない"
+        }
+      ],
+      "answer": "義を取るべき場合がある",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・漢文の基礎",
+        "sourceFile": "nyushi_kanbun.json"
+      }
+    },
+    {
+      "id": "nyushi_kanbun-048",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "論語と漢文",
+      "prompt": "「守株待兎」の教訓は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "偶然の幸運に頼るのは誤りという寓意です。",
+      "choices": [
+        {
+          "value": "うさぎを必ず捕まえよ",
+          "display": "うさぎを必ず捕まえよ"
+        },
+        {
+          "value": "木の根元で待て",
+          "display": "木の根元で待て"
+        },
+        {
+          "value": "偶然任せにしてはいけない",
+          "display": "偶然任せにしてはいけない"
+        }
+      ],
+      "answer": "偶然任せにしてはいけない",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・漢文の基礎",
+        "sourceFile": "nyushi_kanbun.json"
+      }
+    },
+    {
+      "id": "nyushi_kanbun-049",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "論語と漢文",
+      "prompt": "「桃李不言下自成蹊」の意味は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "徳があれば人は自然に集まるということです。",
+      "choices": [
+        {
+          "value": "徳があれば人は自然に集まる",
+          "display": "徳があれば人は自然に集まる"
+        },
+        {
+          "value": "桃は必ず花を咲かせる",
+          "display": "桃は必ず花を咲かせる"
+        },
+        {
+          "value": "下に道を作れ",
+          "display": "下に道を作れ"
+        }
+      ],
+      "answer": "徳があれば人は自然に集まる",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・漢文の基礎",
+        "sourceFile": "nyushi_kanbun.json"
+      }
+    },
+    {
+      "id": "nyushi_kanbun-050",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "論語と漢文",
+      "prompt": "漢詩「国破山河在」の心情は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "都は破れても山河は残るという感慨です。",
+      "choices": [
+        {
+          "value": "山河の美しさを喜ぶ",
+          "display": "山河の美しさを喜ぶ"
+        },
+        {
+          "value": "故国を思う哀しみ",
+          "display": "故国を思う哀しみ"
+        },
+        {
+          "value": "戦に勝利した歓び",
+          "display": "戦に勝利した歓び"
+        }
+      ],
+      "answer": "故国を思う哀しみ",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・漢文の基礎",
+        "sourceFile": "nyushi_kanbun.json"
+      }
+    },
+    {
+      "id": "nyushi_kanbun-051",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "論語と漢文",
+      "prompt": "「臥龍・鳳雛」の故事で二人は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "諸葛亮と龐統を指す三国時代の故事です。",
+      "choices": [
+        {
+          "value": "春秋の賢人",
+          "display": "春秋の賢人"
+        },
+        {
+          "value": "唐の詩人",
+          "display": "唐の詩人"
+        },
+        {
+          "value": "三国時代の賢才",
+          "display": "三国時代の賢才"
+        }
+      ],
+      "answer": "三国時代の賢才",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・漢文の基礎",
+        "sourceFile": "nyushi_kanbun.json"
+      }
+    },
+    {
+      "id": "nyushi_kanbun-052",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "故事の内容",
+      "prompt": "「画蛇添足」で男が足を描くと？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "余計な足を描いて失敗した故事です。",
+      "choices": [
+        {
+          "value": "酒をもらえなかった",
+          "display": "酒をもらえなかった"
+        },
+        {
+          "value": "蛇が生き返った",
+          "display": "蛇が生き返った"
+        },
+        {
+          "value": "王に褒められた",
+          "display": "王に褒められた"
+        }
+      ],
+      "answer": "酒をもらえなかった",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・漢文の基礎",
+        "sourceFile": "nyushi_kanbun.json"
+      }
+    },
+    {
+      "id": "nyushi_kanbun-053",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "故事の内容",
+      "prompt": "「孟母三遷」で最後に移ったのは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "学問の場の近くに住まわせました。",
+      "choices": [
+        {
+          "value": "市場のそば",
+          "display": "市場のそば"
+        },
+        {
+          "value": "学宮のそば",
+          "display": "学宮のそば"
+        },
+        {
+          "value": "墓場のそば",
+          "display": "墓場のそば"
+        }
+      ],
+      "answer": "学宮のそば",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・漢文の基礎",
+        "sourceFile": "nyushi_kanbun.json"
+      }
+    },
+    {
+      "id": "nyushi_kanbun-054",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "故事の内容",
+      "prompt": "「白頭如新、傾蓋如故」が表すのは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "交わりの深さは、知り合った時間だけでは決まりません。",
+      "choices": [
+        {
+          "value": "早く白髪になること",
+          "display": "早く白髪になること"
+        },
+        {
+          "value": "初対面は必ず仲良くなる",
+          "display": "初対面は必ず仲良くなる"
+        },
+        {
+          "value": "時間より心の通い合い",
+          "display": "時間より心の通い合い"
+        }
+      ],
+      "answer": "時間より心の通い合い",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・漢文の基礎",
+        "sourceFile": "nyushi_kanbun.json"
+      }
+    },
+    {
+      "id": "nyushi_kanbun-055",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "故事の内容",
+      "prompt": "「杯弓蛇影」の原因は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "杯の中の弓の影を蛇と思った故事です。",
+      "choices": [
+        {
+          "value": "弓の影を蛇と誤る",
+          "display": "弓の影を蛇と誤る"
+        },
+        {
+          "value": "毒入りの酒",
+          "display": "毒入りの酒"
+        },
+        {
+          "value": "本当に蛇がいた",
+          "display": "本当に蛇がいた"
+        }
+      ],
+      "answer": "弓の影を蛇と誤る",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・漢文の基礎",
+        "sourceFile": "nyushi_kanbun.json"
+      }
+    },
+    {
+      "id": "nyushi_kanbun-056",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "故事の内容",
+      "prompt": "「邯鄲の夢」で盧生が見たのは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "枕の上で栄華を極める一生を夢見る故事です。",
+      "choices": [
+        {
+          "value": "戦の勝利",
+          "display": "戦の勝利"
+        },
+        {
+          "value": "栄華の一生",
+          "display": "栄華の一生"
+        },
+        {
+          "value": "試験合格",
+          "display": "試験合格"
+        }
+      ],
+      "answer": "栄華の一生",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・漢文の基礎",
+        "sourceFile": "nyushi_kanbun.json"
+      }
+    },
+    {
+      "id": "nyushi_kanbun-057",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "故事の内容",
+      "prompt": "「渭水の竿」は誰の故事を表す？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "呂尚（太公望）が渭水で釣りをしながら時機を待った故事です。",
+      "choices": [
+        {
+          "value": "孔子",
+          "display": "孔子"
+        },
+        {
+          "value": "屈原",
+          "display": "屈原"
+        },
+        {
+          "value": "太公望",
+          "display": "太公望"
+        }
+      ],
+      "answer": "太公望",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・漢文の基礎",
+        "sourceFile": "nyushi_kanbun.json"
+      }
+    },
+    {
+      "id": "nyushi_kanbun-058",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "故事の内容",
+      "prompt": "「曲突徙薪」が勧めるのは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "災害の芽を先に除くことの故事です。",
+      "choices": [
+        {
+          "value": "火の元を防ぐ",
+          "display": "火の元を防ぐ"
+        },
+        {
+          "value": "薪を売る",
+          "display": "薪を売る"
+        },
+        {
+          "value": "蛇の影を恐れる",
+          "display": "蛇の影を恐れる"
+        }
+      ],
+      "answer": "火の元を防ぐ",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・漢文の基礎",
+        "sourceFile": "nyushi_kanbun.json"
+      }
+    },
+    {
+      "id": "nyushi_kanbun-059",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "故事の内容",
+      "prompt": "「図窮匕見」の場面は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "地図を広げ尽くしたとき、匕首が現れた故事です。",
+      "choices": [
+        {
+          "value": "項羽の自刃",
+          "display": "項羽の自刃"
+        },
+        {
+          "value": "荊軻の暗殺未遂",
+          "display": "荊軻の暗殺未遂"
+        },
+        {
+          "value": "孔明の出陣",
+          "display": "孔明の出陣"
+        }
+      ],
+      "answer": "荊軻の暗殺未遂",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・漢文の基礎",
+        "sourceFile": "nyushi_kanbun.json"
+      }
+    },
+    {
+      "id": "nyushi_kanbun-060",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "故事の内容",
+      "prompt": "「臥薪嘗胆」の故事に関わる二人は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "呉王夫差は臥薪し、越王句践は嘗胆したとされます。",
+      "choices": [
+        {
+          "value": "織田信長と豊臣秀吉",
+          "display": "織田信長と豊臣秀吉"
+        },
+        {
+          "value": "劉備と諸葛亮",
+          "display": "劉備と諸葛亮"
+        },
+        {
+          "value": "呉王夫差と越王句践",
+          "display": "呉王夫差と越王句践"
+        }
+      ],
+      "answer": "呉王夫差と越王句践",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・漢文の基礎",
+        "sourceFile": "nyushi_kanbun.json"
+      }
+    },
+    {
+      "id": "nyushi_kanbun-061",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "故事の内容",
+      "prompt": "「紙上の談兵」の主人公は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "理論だけの趙括が敗れた故事です。",
+      "choices": [
+        {
+          "value": "趙括",
+          "display": "趙括"
+        },
+        {
+          "value": "孫武",
+          "display": "孫武"
+        },
+        {
+          "value": "諸葛亮",
+          "display": "諸葛亮"
+        }
+      ],
+      "answer": "趙括",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・漢文の基礎",
+        "sourceFile": "nyushi_kanbun.json"
+      }
+    },
+    {
+      "id": "nyushi_kanbun-062",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "返り点",
+      "prompt": "縦に「Kレ L M」。読む順は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "この問はL→K→Mの順に読みます。",
+      "choices": [
+        {
+          "value": "K→L→M",
+          "display": "K→L→M"
+        },
+        {
+          "value": "L→K→M",
+          "display": "L→K→M"
+        },
+        {
+          "value": "M→K→L",
+          "display": "M→K→L"
+        }
+      ],
+      "answer": "L→K→M",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・漢文の基礎",
+        "sourceFile": "nyushi_kanbun.json"
+      }
+    },
+    {
+      "id": "nyushi_kanbun-063",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "返り点",
+      "prompt": "縦に「Pレ Q R」。読む順は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "この問はQ→P→Rの順に読みます。",
+      "choices": [
+        {
+          "value": "P→Q→R",
+          "display": "P→Q→R"
+        },
+        {
+          "value": "R→Q→P",
+          "display": "R→Q→P"
+        },
+        {
+          "value": "Q→P→R",
+          "display": "Q→P→R"
+        }
+      ],
+      "answer": "Q→P→R",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・漢文の基礎",
+        "sourceFile": "nyushi_kanbun.json"
+      }
+    },
+    {
+      "id": "nyushi_kanbun-064",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "返り点",
+      "prompt": "縦に「Kレ L M N」。読む順は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "この問はL→K→M→Nの順に読みます。",
+      "choices": [
+        {
+          "value": "L→K→M→N",
+          "display": "L→K→M→N"
+        },
+        {
+          "value": "K→L→M→N",
+          "display": "K→L→M→N"
+        },
+        {
+          "value": "N→M→L→K",
+          "display": "N→M→L→K"
+        }
+      ],
+      "answer": "L→K→M→N",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・漢文の基礎",
+        "sourceFile": "nyushi_kanbun.json"
+      }
+    },
+    {
+      "id": "nyushi_kanbun-065",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "返り点",
+      "prompt": "縦に「P Qレ R S」。読む順は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "この問はP→R→Q→Sの順に読みます。",
+      "choices": [
+        {
+          "value": "P→Q→R→S",
+          "display": "P→Q→R→S"
+        },
+        {
+          "value": "P→R→Q→S",
+          "display": "P→R→Q→S"
+        },
+        {
+          "value": "R→Q→P→S",
+          "display": "R→Q→P→S"
+        }
+      ],
+      "answer": "P→R→Q→S",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・漢文の基礎",
+        "sourceFile": "nyushi_kanbun.json"
+      }
+    },
+    {
+      "id": "nyushi_kanbun-066",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "返り点",
+      "prompt": "縦に「K Lレ M」。読む順は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "この問はK→M→Lの順に読みます。",
+      "choices": [
+        {
+          "value": "K→L→M",
+          "display": "K→L→M"
+        },
+        {
+          "value": "M→K→L",
+          "display": "M→K→L"
+        },
+        {
+          "value": "K→M→L",
+          "display": "K→M→L"
+        }
+      ],
+      "answer": "K→M→L",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・漢文の基礎",
+        "sourceFile": "nyushi_kanbun.json"
+      }
+    },
+    {
+      "id": "nyushi_kanbun-067",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "返り点",
+      "prompt": "縦に「P Qレ R」。読む順は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "この問はP→R→Qの順に読みます。",
+      "choices": [
+        {
+          "value": "P→R→Q",
+          "display": "P→R→Q"
+        },
+        {
+          "value": "P→Q→R",
+          "display": "P→Q→R"
+        },
+        {
+          "value": "R→P→Q",
+          "display": "R→P→Q"
+        }
+      ],
+      "answer": "P→R→Q",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・漢文の基礎",
+        "sourceFile": "nyushi_kanbun.json"
+      }
+    },
+    {
+      "id": "nyushi_kanbun-068",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "返り点",
+      "prompt": "上から「K、Lレ、M」。読む順は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "まずKを読み、Lのレ点でMを先に読んでからLに戻ります。",
+      "choices": [
+        {
+          "value": "K→L→M",
+          "display": "K→L→M"
+        },
+        {
+          "value": "K→M→L",
+          "display": "K→M→L"
+        },
+        {
+          "value": "M→L→K",
+          "display": "M→L→K"
+        }
+      ],
+      "answer": "K→M→L",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・漢文の基礎",
+        "sourceFile": "nyushi_kanbun.json"
+      }
+    },
+    {
+      "id": "nyushi_kanbun-069",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "返り点",
+      "prompt": "上から「Lレ M N」。順序は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "この問はM→L→Nの順に読みます。",
+      "choices": [
+        {
+          "value": "L→M→N",
+          "display": "L→M→N"
+        },
+        {
+          "value": "N→M→L",
+          "display": "N→M→L"
+        },
+        {
+          "value": "M→L→N",
+          "display": "M→L→N"
+        }
+      ],
+      "answer": "M→L→N",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・漢文の基礎",
+        "sourceFile": "nyushi_kanbun.json"
+      }
+    },
+    {
+      "id": "nyushi_kanbun-070",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "返り点",
+      "prompt": "上から「Mレ N O」。順序は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "この問はN→M→Oの順に読みます。",
+      "choices": [
+        {
+          "value": "N→M→O",
+          "display": "N→M→O"
+        },
+        {
+          "value": "M→N→O",
+          "display": "M→N→O"
+        },
+        {
+          "value": "O→N→M",
+          "display": "O→N→M"
+        }
+      ],
+      "answer": "N→M→O",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・漢文の基礎",
+        "sourceFile": "nyushi_kanbun.json"
+      }
+    },
+    {
+      "id": "nyushi_kanbun-071",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "返り点",
+      "prompt": "上から「Nレ O P」。順序は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "この問はO→N→Pの順に読みます。",
+      "choices": [
+        {
+          "value": "N→O→P",
+          "display": "N→O→P"
+        },
+        {
+          "value": "O→N→P",
+          "display": "O→N→P"
+        },
+        {
+          "value": "P→O→N",
+          "display": "P→O→N"
+        }
+      ],
+      "answer": "O→N→P",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・漢文の基礎",
+        "sourceFile": "nyushi_kanbun.json"
+      }
+    },
+    {
+      "id": "nyushi_kanbun-072",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "返り点",
+      "prompt": "上から「Oレ P Q」。順序は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "この問はP→O→Qの順に読みます。",
+      "choices": [
+        {
+          "value": "O→P→Q",
+          "display": "O→P→Q"
+        },
+        {
+          "value": "Q→P→O",
+          "display": "Q→P→O"
+        },
+        {
+          "value": "P→O→Q",
+          "display": "P→O→Q"
+        }
+      ],
+      "answer": "P→O→Q",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・漢文の基礎",
+        "sourceFile": "nyushi_kanbun.json"
+      }
+    },
+    {
+      "id": "nyushi_kanbun-073",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "返り点",
+      "prompt": "返り点が示すものは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "返り点は、漢文を日本語の語順で読む順序を示します。",
+      "choices": [
+        {
+          "value": "日本語の語順で読む順序",
+          "display": "日本語の語順で読む順序"
+        },
+        {
+          "value": "漢字の音読み",
+          "display": "漢字の音読み"
+        },
+        {
+          "value": "文の切れ目",
+          "display": "文の切れ目"
+        }
+      ],
+      "answer": "日本語の語順で読む順序",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・漢文の基礎",
+        "sourceFile": "nyushi_kanbun.json"
+      }
+    },
+    {
+      "id": "nyushi_kanbun-074",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "返り点",
+      "prompt": "上から「Qレ R K」。順序は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "この問はR→Q→Kの順に読みます。",
+      "choices": [
+        {
+          "value": "Q→R→K",
+          "display": "Q→R→K"
+        },
+        {
+          "value": "R→Q→K",
+          "display": "R→Q→K"
+        },
+        {
+          "value": "K→R→Q",
+          "display": "K→R→Q"
+        }
+      ],
+      "answer": "R→Q→K",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・漢文の基礎",
+        "sourceFile": "nyushi_kanbun.json"
+      }
+    },
+    {
+      "id": "nyushi_kanbun-075",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "返り点",
+      "prompt": "上から「Rレ K L」。順序は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "この問はK→R→Lの順に読みます。",
+      "choices": [
+        {
+          "value": "R→K→L",
+          "display": "R→K→L"
+        },
+        {
+          "value": "L→K→R",
+          "display": "L→K→R"
+        },
+        {
+          "value": "K→R→L",
+          "display": "K→R→L"
+        }
+      ],
+      "answer": "K→R→L",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・漢文の基礎",
+        "sourceFile": "nyushi_kanbun.json"
+      }
+    },
+    {
+      "id": "nyushi_kanbun-076",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "返り点",
+      "prompt": "「Kレ L M N」で最後に読む字は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "レ点で一字戻ったあと、順に読み進めると最後はNです。",
+      "choices": [
+        {
+          "value": "N",
+          "display": "N"
+        },
+        {
+          "value": "M",
+          "display": "M"
+        },
+        {
+          "value": "L",
+          "display": "L"
+        }
+      ],
+      "answer": "N",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・漢文の基礎",
+        "sourceFile": "nyushi_kanbun.json"
+      }
+    },
+    {
+      "id": "nyushi_kanbun-077",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "返り点",
+      "prompt": "「Lレ M N O」で最後に読む字は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "レ点で一字戻ったあと、順に読み進めると最後はOです。",
+      "choices": [
+        {
+          "value": "N",
+          "display": "N"
+        },
+        {
+          "value": "O",
+          "display": "O"
+        },
+        {
+          "value": "M",
+          "display": "M"
+        }
+      ],
+      "answer": "O",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・漢文の基礎",
+        "sourceFile": "nyushi_kanbun.json"
+      }
+    },
+    {
+      "id": "nyushi_kanbun-078",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "返り点",
+      "prompt": "「Mレ N O P」で最後に読む字は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "レ点で一字戻ったあと、順に読み進めると最後はPです。",
+      "choices": [
+        {
+          "value": "O",
+          "display": "O"
+        },
+        {
+          "value": "N",
+          "display": "N"
+        },
+        {
+          "value": "P",
+          "display": "P"
+        }
+      ],
+      "answer": "P",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・漢文の基礎",
+        "sourceFile": "nyushi_kanbun.json"
+      }
+    },
+    {
+      "id": "nyushi_kanbun-079",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "返り点",
+      "prompt": "「Nレ O P K」で最後に読む字は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "レ点で一字戻ったあと、順に読み進めると最後はKです。",
+      "choices": [
+        {
+          "value": "K",
+          "display": "K"
+        },
+        {
+          "value": "P",
+          "display": "P"
+        },
+        {
+          "value": "O",
+          "display": "O"
+        }
+      ],
+      "answer": "K",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・漢文の基礎",
+        "sourceFile": "nyushi_kanbun.json"
+      }
+    },
+    {
+      "id": "nyushi_kanbun-080",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "返り点",
+      "prompt": "「Oレ P K L」で最後に読む字は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "レ点で一字戻ったあと、順に読み進めると最後はLです。",
+      "choices": [
+        {
+          "value": "K",
+          "display": "K"
+        },
+        {
+          "value": "L",
+          "display": "L"
+        },
+        {
+          "value": "P",
+          "display": "P"
+        }
+      ],
+      "answer": "L",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・漢文の基礎",
+        "sourceFile": "nyushi_kanbun.json"
+      }
+    },
+    {
+      "id": "nyushi_kanbun-081",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "返り点",
+      "prompt": "「Pレ K L M」で最後に読む字は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "レ点で一字戻ったあと、順に読み進めると最後はMです。",
+      "choices": [
+        {
+          "value": "L",
+          "display": "L"
+        },
+        {
+          "value": "K",
+          "display": "K"
+        },
+        {
+          "value": "M",
+          "display": "M"
+        }
+      ],
+      "answer": "M",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・漢文の基礎",
+        "sourceFile": "nyushi_kanbun.json"
+      }
+    },
+    {
+      "id": "nyushi_kanbun-082",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "一二点",
+      "prompt": "上から「K二 L M一」。読み順は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "この問はL→M→Kの順に読みます。",
+      "choices": [
+        {
+          "value": "L→M→K",
+          "display": "L→M→K"
+        },
+        {
+          "value": "K→L→M",
+          "display": "K→L→M"
+        },
+        {
+          "value": "M→L→K",
+          "display": "M→L→K"
+        }
+      ],
+      "answer": "L→M→K",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・漢文の基礎",
+        "sourceFile": "nyushi_kanbun.json"
+      }
+    },
+    {
+      "id": "nyushi_kanbun-083",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "一二点",
+      "prompt": "上から「P、Q二、R、S一」。読み順は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "二点は一の字まで読み進めてから、二の字へ戻ります。",
+      "choices": [
+        {
+          "value": "P→Q→R→S",
+          "display": "P→Q→R→S"
+        },
+        {
+          "value": "P→R→S→Q",
+          "display": "P→R→S→Q"
+        },
+        {
+          "value": "R→S→Q→P",
+          "display": "R→S→Q→P"
+        }
+      ],
+      "answer": "P→R→S→Q",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・漢文の基礎",
+        "sourceFile": "nyushi_kanbun.json"
+      }
+    },
+    {
+      "id": "nyushi_kanbun-084",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "一二点",
+      "prompt": "上から「K二 P Q一」。読み順は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "この問はP→Q→Kの順に読みます。",
+      "choices": [
+        {
+          "value": "K→P→Q",
+          "display": "K→P→Q"
+        },
+        {
+          "value": "Q→P→K",
+          "display": "Q→P→K"
+        },
+        {
+          "value": "P→Q→K",
+          "display": "P→Q→K"
+        }
+      ],
+      "answer": "P→Q→K",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・漢文の基礎",
+        "sourceFile": "nyushi_kanbun.json"
+      }
+    },
+    {
+      "id": "nyushi_kanbun-085",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "一二点",
+      "prompt": "上から「M、N二、O、P一」。読み順は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "一のPまで読んでから、二のNへ戻る順です。",
+      "choices": [
+        {
+          "value": "M→O→P→N",
+          "display": "M→O→P→N"
+        },
+        {
+          "value": "M→N→O→P",
+          "display": "M→N→O→P"
+        },
+        {
+          "value": "O→P→M→N",
+          "display": "O→P→M→N"
+        }
+      ],
+      "answer": "M→O→P→N",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・漢文の基礎",
+        "sourceFile": "nyushi_kanbun.json"
+      }
+    },
+    {
+      "id": "nyushi_kanbun-086",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "一二点",
+      "prompt": "上から「K L二 M N一」。読み順は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "この問はK→M→N→Lの順に読みます。",
+      "choices": [
+        {
+          "value": "K→L→M→N",
+          "display": "K→L→M→N"
+        },
+        {
+          "value": "K→M→N→L",
+          "display": "K→M→N→L"
+        },
+        {
+          "value": "L→M→N→K",
+          "display": "L→M→N→K"
+        }
+      ],
+      "answer": "K→M→N→L",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・漢文の基礎",
+        "sourceFile": "nyushi_kanbun.json"
+      }
+    },
+    {
+      "id": "nyushi_kanbun-087",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "一二点",
+      "prompt": "「K二 L M一 N」の読み順は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "この問はL→M→K→Nの順に読みます。",
+      "choices": [
+        {
+          "value": "K→L→M→N",
+          "display": "K→L→M→N"
+        },
+        {
+          "value": "L→K→M→N",
+          "display": "L→K→M→N"
+        },
+        {
+          "value": "L→M→K→N",
+          "display": "L→M→K→N"
+        }
+      ],
+      "answer": "L→M→K→N",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・漢文の基礎",
+        "sourceFile": "nyushi_kanbun.json"
+      }
+    },
+    {
+      "id": "nyushi_kanbun-088",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "一二点",
+      "prompt": "「L二 M N一 O」の読み順は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "この問はM→N→L→Oの順に読みます。",
+      "choices": [
+        {
+          "value": "M→N→L→O",
+          "display": "M→N→L→O"
+        },
+        {
+          "value": "L→M→N→O",
+          "display": "L→M→N→O"
+        },
+        {
+          "value": "M→L→N→O",
+          "display": "M→L→N→O"
+        }
+      ],
+      "answer": "M→N→L→O",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・漢文の基礎",
+        "sourceFile": "nyushi_kanbun.json"
+      }
+    },
+    {
+      "id": "nyushi_kanbun-089",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "一二点",
+      "prompt": "「M二 N O一 K」の読み順は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "この問はN→O→M→Kの順に読みます。",
+      "choices": [
+        {
+          "value": "M→N→O→K",
+          "display": "M→N→O→K"
+        },
+        {
+          "value": "N→O→M→K",
+          "display": "N→O→M→K"
+        },
+        {
+          "value": "N→M→O→K",
+          "display": "N→M→O→K"
+        }
+      ],
+      "answer": "N→O→M→K",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・漢文の基礎",
+        "sourceFile": "nyushi_kanbun.json"
+      }
+    },
+    {
+      "id": "nyushi_kanbun-090",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "一二点",
+      "prompt": "「N二 O K一 L」の読み順は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "この問はO→K→N→Lの順に読みます。",
+      "choices": [
+        {
+          "value": "N→O→K→L",
+          "display": "N→O→K→L"
+        },
+        {
+          "value": "O→N→K→L",
+          "display": "O→N→K→L"
+        },
+        {
+          "value": "O→K→N→L",
+          "display": "O→K→N→L"
+        }
+      ],
+      "answer": "O→K→N→L",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・漢文の基礎",
+        "sourceFile": "nyushi_kanbun.json"
+      }
+    },
+    {
+      "id": "nyushi_kanbun-091",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "一二点",
+      "prompt": "「O二 K L一 M」の読み順は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "この問はK→L→O→Mの順に読みます。",
+      "choices": [
+        {
+          "value": "K→L→O→M",
+          "display": "K→L→O→M"
+        },
+        {
+          "value": "O→K→L→M",
+          "display": "O→K→L→M"
+        },
+        {
+          "value": "K→O→L→M",
+          "display": "K→O→L→M"
+        }
+      ],
+      "answer": "K→L→O→M",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・漢文の基礎",
+        "sourceFile": "nyushi_kanbun.json"
+      }
+    },
+    {
+      "id": "nyushi_kanbun-092",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "書き下し",
+      "prompt": "「鞭二良馬一」の書き下しは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "二点に従い、「良馬を」を先に読みます。",
+      "choices": [
+        {
+          "value": "良馬に鞭うつ",
+          "display": "良馬に鞭うつ"
+        },
+        {
+          "value": "良馬を鞭うつ",
+          "display": "良馬を鞭うつ"
+        },
+        {
+          "value": "鞭うつ良馬",
+          "display": "鞭うつ良馬"
+        }
+      ],
+      "answer": "良馬を鞭うつ",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・漢文の基礎",
+        "sourceFile": "nyushi_kanbun.json"
+      }
+    },
+    {
+      "id": "nyushi_kanbun-093",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "書き下し",
+      "prompt": "「折二柳枝一」の書き下しは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "目的語「柳枝を」を補います。",
+      "choices": [
+        {
+          "value": "柳枝が折る",
+          "display": "柳枝が折る"
+        },
+        {
+          "value": "折る柳枝",
+          "display": "折る柳枝"
+        },
+        {
+          "value": "柳枝を折る",
+          "display": "柳枝を折る"
+        }
+      ],
+      "answer": "柳枝を折る",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・漢文の基礎",
+        "sourceFile": "nyushi_kanbun.json"
+      }
+    },
+    {
+      "id": "nyushi_kanbun-094",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "書き下し",
+      "prompt": "「採二菊華一」の書き下しは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「菊華を」が先です。",
+      "choices": [
+        {
+          "value": "菊華を採る",
+          "display": "菊華を採る"
+        },
+        {
+          "value": "菊華が採る",
+          "display": "菊華が採る"
+        },
+        {
+          "value": "採る菊華",
+          "display": "採る菊華"
+        }
+      ],
+      "answer": "菊華を採る",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・漢文の基礎",
+        "sourceFile": "nyushi_kanbun.json"
+      }
+    },
+    {
+      "id": "nyushi_kanbun-095",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "書き下し",
+      "prompt": "「賞二明月一」の書き下しは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「明月を」を先に読みます。",
+      "choices": [
+        {
+          "value": "明月が賞す",
+          "display": "明月が賞す"
+        },
+        {
+          "value": "明月を賞す",
+          "display": "明月を賞す"
+        },
+        {
+          "value": "明月に賞す",
+          "display": "明月に賞す"
+        }
+      ],
+      "answer": "明月を賞す",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・漢文の基礎",
+        "sourceFile": "nyushi_kanbun.json"
+      }
+    },
+    {
+      "id": "nyushi_kanbun-096",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "書き下し",
+      "prompt": "「別二故郷一」の書き下しは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「別る」は「故郷に別る」と読み下します。",
+      "choices": [
+        {
+          "value": "故郷が別る",
+          "display": "故郷が別る"
+        },
+        {
+          "value": "別るる故郷",
+          "display": "別るる故郷"
+        },
+        {
+          "value": "故郷に別る",
+          "display": "故郷に別る"
+        }
+      ],
+      "answer": "故郷に別る",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・漢文の基礎",
+        "sourceFile": "nyushi_kanbun.json"
+      }
+    },
+    {
+      "id": "nyushi_kanbun-097",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "書き下し",
+      "prompt": "「懐二旧友一」の書き下しは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「旧友を」を先に読みます。",
+      "choices": [
+        {
+          "value": "旧友を懐ふ",
+          "display": "旧友を懐ふ"
+        },
+        {
+          "value": "旧友が懐ふ",
+          "display": "旧友が懐ふ"
+        },
+        {
+          "value": "懐ふ旧友",
+          "display": "懐ふ旧友"
+        }
+      ],
+      "answer": "旧友を懐ふ",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・漢文の基礎",
+        "sourceFile": "nyushi_kanbun.json"
+      }
+    },
+    {
+      "id": "nyushi_kanbun-098",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "書き下し",
+      "prompt": "「尋二幽谷一」の書き下しは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "対象は「幽谷を」です。",
+      "choices": [
+        {
+          "value": "幽谷に尋ぬ",
+          "display": "幽谷に尋ぬ"
+        },
+        {
+          "value": "幽谷を尋ぬ",
+          "display": "幽谷を尋ぬ"
+        },
+        {
+          "value": "尋ぬる幽谷",
+          "display": "尋ぬる幽谷"
+        }
+      ],
+      "answer": "幽谷を尋ぬ",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・漢文の基礎",
+        "sourceFile": "nyushi_kanbun.json"
+      }
+    },
+    {
+      "id": "nyushi_kanbun-099",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "書き下し",
+      "prompt": "「恋二伊人一」の書き下しは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「伊人を」を先に読みます。",
+      "choices": [
+        {
+          "value": "伊人が恋ふ",
+          "display": "伊人が恋ふ"
+        },
+        {
+          "value": "恋ふる伊人",
+          "display": "恋ふる伊人"
+        },
+        {
+          "value": "伊人を恋ふ",
+          "display": "伊人を恋ふ"
+        }
+      ],
+      "answer": "伊人を恋ふ",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・漢文の基礎",
+        "sourceFile": "nyushi_kanbun.json"
+      }
+    },
+    {
+      "id": "nyushi_kanbun-100",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "書き下し",
+      "prompt": "「慕二山林一」の書き下しは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「山林を」が先です。",
+      "choices": [
+        {
+          "value": "山林を慕ふ",
+          "display": "山林を慕ふ"
+        },
+        {
+          "value": "山林が慕ふ",
+          "display": "山林が慕ふ"
+        },
+        {
+          "value": "慕ふ山林",
+          "display": "慕ふ山林"
+        }
+      ],
+      "answer": "山林を慕ふ",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・漢文の基礎",
+        "sourceFile": "nyushi_kanbun.json"
+      }
+    },
+    {
+      "id": "nyushi_kanbun-101",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "書き下し",
+      "prompt": "「傷二離別一」の書き下しは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「離別を」を補います。",
+      "choices": [
+        {
+          "value": "離別が傷む",
+          "display": "離別が傷む"
+        },
+        {
+          "value": "離別を傷む",
+          "display": "離別を傷む"
+        },
+        {
+          "value": "傷む離別",
+          "display": "傷む離別"
+        }
+      ],
+      "answer": "離別を傷む",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・漢文の基礎",
+        "sourceFile": "nyushi_kanbun.json"
+      }
+    },
+    {
+      "id": "nyushi_kanbun-102",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "書き下し",
+      "prompt": "「惜二落花一」の書き下しは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「落花を」を先に読みます。",
+      "choices": [
+        {
+          "value": "落花が惜しむ",
+          "display": "落花が惜しむ"
+        },
+        {
+          "value": "惜しむ落花",
+          "display": "惜しむ落花"
+        },
+        {
+          "value": "落花を惜しむ",
+          "display": "落花を惜しむ"
+        }
+      ],
+      "answer": "落花を惜しむ",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・漢文の基礎",
+        "sourceFile": "nyushi_kanbun.json"
+      }
+    },
+    {
+      "id": "nyushi_kanbun-103",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "書き下し",
+      "prompt": "「拾二落英一」の書き下しは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "目的語「落英を」です。",
+      "choices": [
+        {
+          "value": "落英を拾ふ",
+          "display": "落英を拾ふ"
+        },
+        {
+          "value": "落英が拾ふ",
+          "display": "落英が拾ふ"
+        },
+        {
+          "value": "拾ふ落英",
+          "display": "拾ふ落英"
+        }
+      ],
+      "answer": "落英を拾ふ",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・漢文の基礎",
+        "sourceFile": "nyushi_kanbun.json"
+      }
+    },
+    {
+      "id": "nyushi_kanbun-104",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "書き下し",
+      "prompt": "「踏二残雪一」の書き下しは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「残雪を」を補います。",
+      "choices": [
+        {
+          "value": "残雪が踏む",
+          "display": "残雪が踏む"
+        },
+        {
+          "value": "残雪を踏む",
+          "display": "残雪を踏む"
+        },
+        {
+          "value": "踏む残雪",
+          "display": "踏む残雪"
+        }
+      ],
+      "answer": "残雪を踏む",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・漢文の基礎",
+        "sourceFile": "nyushi_kanbun.json"
+      }
+    },
+    {
+      "id": "nyushi_kanbun-105",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "書き下し",
+      "prompt": "「臥二松陰一」の書き下しは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "場所は「松陰に」です。",
+      "choices": [
+        {
+          "value": "松陰を臥す",
+          "display": "松陰を臥す"
+        },
+        {
+          "value": "臥す松陰",
+          "display": "臥す松陰"
+        },
+        {
+          "value": "松陰に臥す",
+          "display": "松陰に臥す"
+        }
+      ],
+      "answer": "松陰に臥す",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・漢文の基礎",
+        "sourceFile": "nyushi_kanbun.json"
+      }
+    },
+    {
+      "id": "nyushi_kanbun-106",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "書き下し",
+      "prompt": "「立二庭前一」の書き下しは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「庭前に」を先に読みます。",
+      "choices": [
+        {
+          "value": "庭前に立つ",
+          "display": "庭前に立つ"
+        },
+        {
+          "value": "庭前を立つ",
+          "display": "庭前を立つ"
+        },
+        {
+          "value": "立つ庭前",
+          "display": "立つ庭前"
+        }
+      ],
+      "answer": "庭前に立つ",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・漢文の基礎",
+        "sourceFile": "nyushi_kanbun.json"
+      }
+    },
+    {
+      "id": "nyushi_kanbun-107",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "漢詩の形式",
+      "prompt": "律詩の第3・4句の対句を何という？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "第3・4句の対句は頷聯です。",
+      "choices": [
+        {
+          "value": "首聯",
+          "display": "首聯"
+        },
+        {
+          "value": "頷聯",
+          "display": "頷聯"
+        },
+        {
+          "value": "頸聯",
+          "display": "頸聯"
+        }
+      ],
+      "answer": "頷聯",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・漢文の基礎",
+        "sourceFile": "nyushi_kanbun.json"
+      }
+    },
+    {
+      "id": "nyushi_kanbun-108",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "漢詩の形式",
+      "prompt": "語の品詞をそろえて対にする修辞は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "同じ語数で品詞を対応させる句を対句といいます。",
+      "choices": [
+        {
+          "value": "興句",
+          "display": "興句"
+        },
+        {
+          "value": "押韻",
+          "display": "押韻"
+        },
+        {
+          "value": "対句",
+          "display": "対句"
+        }
+      ],
+      "answer": "対句",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・漢文の基礎",
+        "sourceFile": "nyushi_kanbun.json"
+      }
+    },
+    {
+      "id": "nyushi_kanbun-109",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "漢詩の形式",
+      "prompt": "七字の句が4句ある漢詩は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "7字×4句の絶句です。",
+      "choices": [
+        {
+          "value": "七言絶句",
+          "display": "七言絶句"
+        },
+        {
+          "value": "五言絶句",
+          "display": "五言絶句"
+        },
+        {
+          "value": "七言律詩",
+          "display": "七言律詩"
+        }
+      ],
+      "answer": "七言絶句",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・漢文の基礎",
+        "sourceFile": "nyushi_kanbun.json"
+      }
+    },
+    {
+      "id": "nyushi_kanbun-110",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "漢詩の形式",
+      "prompt": "五字の句が4句ある漢詩は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "5字×4句の絶句です。",
+      "choices": [
+        {
+          "value": "七言絶句",
+          "display": "七言絶句"
+        },
+        {
+          "value": "五言絶句",
+          "display": "五言絶句"
+        },
+        {
+          "value": "五言律詩",
+          "display": "五言律詩"
+        }
+      ],
+      "answer": "五言絶句",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・漢文の基礎",
+        "sourceFile": "nyushi_kanbun.json"
+      }
+    },
+    {
+      "id": "nyushi_kanbun-111",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "漢詩の形式",
+      "prompt": "律詩の第1・2句を何という？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "第1・2句のまとまりは首聯です。",
+      "choices": [
+        {
+          "value": "頷聯",
+          "display": "頷聯"
+        },
+        {
+          "value": "尾聯",
+          "display": "尾聯"
+        },
+        {
+          "value": "首聯",
+          "display": "首聯"
+        }
+      ],
+      "answer": "首聯",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・漢文の基礎",
+        "sourceFile": "nyushi_kanbun.json"
+      }
+    },
+    {
+      "id": "nyushi_kanbun-112",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "漢詩の形式",
+      "prompt": "「烽火連三月」の役割は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "戦乱が続く様子を示します。",
+      "choices": [
+        {
+          "value": "時間の経過",
+          "display": "時間の経過"
+        },
+        {
+          "value": "場所の描写",
+          "display": "場所の描写"
+        },
+        {
+          "value": "結びの心情",
+          "display": "結びの心情"
+        }
+      ],
+      "answer": "時間の経過",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・漢文の基礎",
+        "sourceFile": "nyushi_kanbun.json"
+      }
+    },
+    {
+      "id": "nyushi_kanbun-113",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "漢詩の形式",
+      "prompt": "絶句で転を担うのは主に？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "第3句で意味を転じます。",
+      "choices": [
+        {
+          "value": "第1句",
+          "display": "第1句"
+        },
+        {
+          "value": "第3句",
+          "display": "第3句"
+        },
+        {
+          "value": "第4句",
+          "display": "第4句"
+        }
+      ],
+      "answer": "第3句",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・漢文の基礎",
+        "sourceFile": "nyushi_kanbun.json"
+      }
+    },
+    {
+      "id": "nyushi_kanbun-114",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "漢詩の形式",
+      "prompt": "「海内存知己」の次句は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "有名な対句の組み合わせです。",
+      "choices": [
+        {
+          "value": "落花人独立",
+          "display": "落花人独立"
+        },
+        {
+          "value": "国破山河在",
+          "display": "国破山河在"
+        },
+        {
+          "value": "天涯若比隣",
+          "display": "天涯若比隣"
+        }
+      ],
+      "answer": "天涯若比隣",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・漢文の基礎",
+        "sourceFile": "nyushi_kanbun.json"
+      }
+    },
+    {
+      "id": "nyushi_kanbun-115",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "漢詩の形式",
+      "prompt": "近体詩で韻を踏むのは主に？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "第二・四・六・八句など偶数句末です。",
+      "choices": [
+        {
+          "value": "偶数句の末",
+          "display": "偶数句の末"
+        },
+        {
+          "value": "奇数句の末",
+          "display": "奇数句の末"
+        },
+        {
+          "value": "全ての句",
+          "display": "全ての句"
+        }
+      ],
+      "answer": "偶数句の末",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・漢文の基礎",
+        "sourceFile": "nyushi_kanbun.json"
+      }
+    },
+    {
+      "id": "nyushi_kanbun-116",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "漢詩の形式",
+      "prompt": "「対句」の条件として正しいのは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "名詞・動詞などが対応します。",
+      "choices": [
+        {
+          "value": "対句では品詞をそろえない",
+          "display": "対句では品詞をそろえない"
+        },
+        {
+          "value": "品詞が対応する",
+          "display": "品詞が対応する"
+        },
+        {
+          "value": "音が同じになる",
+          "display": "音が同じになる"
+        }
+      ],
+      "answer": "品詞が対応する",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・漢文の基礎",
+        "sourceFile": "nyushi_kanbun.json"
+      }
+    },
+    {
+      "id": "nyushi_kanbun-117",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "論語と漢文",
+      "prompt": "「不知為不知」の教えは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "知らないことを正直に認める態度です。",
+      "choices": [
+        {
+          "value": "全て知ったふりをする",
+          "display": "全て知ったふりをする"
+        },
+        {
+          "value": "知識は不要",
+          "display": "知識は不要"
+        },
+        {
+          "value": "知らないことは知らないと言う",
+          "display": "知らないことは知らないと言う"
+        }
+      ],
+      "answer": "知らないことは知らないと言う",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・漢文の基礎",
+        "sourceFile": "nyushi_kanbun.json"
+      }
+    },
+    {
+      "id": "nyushi_kanbun-118",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "論語と漢文",
+      "prompt": "「君子和而不同」の意味は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "徳ある者は調和しつつ盲従しないことです。",
+      "choices": [
+        {
+          "value": "調和するが同調しない",
+          "display": "調和するが同調しない"
+        },
+        {
+          "value": "必ず意見を合わせる",
+          "display": "必ず意見を合わせる"
+        },
+        {
+          "value": "仲間と争え",
+          "display": "仲間と争え"
+        }
+      ],
+      "answer": "調和するが同調しない",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・漢文の基礎",
+        "sourceFile": "nyushi_kanbun.json"
+      }
+    },
+    {
+      "id": "nyushi_kanbun-119",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "論語と漢文",
+      "prompt": "「歳月不待人」の教えは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "時間を大切にせよという漢文の教えです。",
+      "choices": [
+        {
+          "value": "昔のことだけを大切にせよ",
+          "display": "昔のことだけを大切にせよ"
+        },
+        {
+          "value": "時は待ってくれないので今を大切にせよ",
+          "display": "時は待ってくれないので今を大切にせよ"
+        },
+        {
+          "value": "急げば何でも成功する",
+          "display": "急げば何でも成功する"
+        }
+      ],
+      "answer": "時は待ってくれないので今を大切にせよ",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・漢文の基礎",
+        "sourceFile": "nyushi_kanbun.json"
+      }
+    },
+    {
+      "id": "nyushi_kanbun-120",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "論語と漢文",
+      "prompt": "「満招損」の意味は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「満」は自分に満足しておごることです。おごりは損を招き、謙虚さは利益を受けるという戒めです。",
+      "choices": [
+        {
+          "value": "努力は成功を招く",
+          "display": "努力は成功を招く"
+        },
+        {
+          "value": "おごりは損を招く",
+          "display": "おごりは損を招く"
+        },
+        {
+          "value": "謙虚さは損を招く",
+          "display": "謙虚さは損を招く"
+        }
+      ],
+      "answer": "おごりは損を招く",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・漢文の基礎",
+        "sourceFile": "nyushi_kanbun.json"
+      }
+    },
+    {
+      "id": "nyushi_kanbun-121",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "論語と漢文",
+      "prompt": "「有備無患」の教えは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "準備が災いを防ぐという故事です。",
+      "choices": [
+        {
+          "value": "日頃から備えれば災いを防げる",
+          "display": "日頃から備えれば災いを防げる"
+        },
+        {
+          "value": "準備は必要ない",
+          "display": "準備は必要ない"
+        },
+        {
+          "value": "災いは備えても防げない",
+          "display": "災いは備えても防げない"
+        }
+      ],
+      "answer": "日頃から備えれば災いを防げる",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・漢文の基礎",
+        "sourceFile": "nyushi_kanbun.json"
+      }
+    },
+    {
+      "id": "nyushi_kanbun-122",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "虚字",
+      "prompt": "「夜猶ほ浅し」の「猶」は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "猶は副詞で「なお」です。",
+      "choices": [
+        {
+          "value": "決して",
+          "display": "決して"
+        },
+        {
+          "value": "なお",
+          "display": "なお"
+        },
+        {
+          "value": "まだ先",
+          "display": "まだ先"
+        }
+      ],
+      "answer": "なお",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・漢文の基礎",
+        "sourceFile": "nyushi_kanbun.json"
+      }
+    },
+    {
+      "id": "nyushi_kanbun-123",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "虚字",
+      "prompt": "「甲は即ち乙なり」の「即」は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「甲は乙なり」と同じものだと示す文なので、「即ち」は「すなわち」と読みます。",
+      "choices": [
+        {
+          "value": "すぐに",
+          "display": "すぐに"
+        },
+        {
+          "value": "すなわち",
+          "display": "すなわち"
+        },
+        {
+          "value": "たちまち",
+          "display": "たちまち"
+        }
+      ],
+      "answer": "すなわち",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・漢文の基礎",
+        "sourceFile": "nyushi_kanbun.json"
+      }
+    },
+    {
+      "id": "nyushi_kanbun-124",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "虚字",
+      "prompt": "「方ニ家ニ帰ラントス」の「方」は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "方ニは副詞の「まさに」です。",
+      "choices": [
+        {
+          "value": "まさに",
+          "display": "まさに"
+        },
+        {
+          "value": "方法",
+          "display": "方法"
+        },
+        {
+          "value": "場所",
+          "display": "場所"
+        }
+      ],
+      "answer": "まさに",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・漢文の基礎",
+        "sourceFile": "nyushi_kanbun.json"
+      }
+    },
+    {
+      "id": "nyushi_kanbun-125",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "虚字",
+      "prompt": "「遂ニ成功ス」の「遂」は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "遂には「ついに・とうとう」です。",
+      "choices": [
+        {
+          "value": "もし",
+          "display": "もし"
+        },
+        {
+          "value": "ついに",
+          "display": "ついに"
+        },
+        {
+          "value": "ただちに",
+          "display": "ただちに"
+        }
+      ],
+      "answer": "ついに",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・漢文の基礎",
+        "sourceFile": "nyushi_kanbun.json"
+      }
+    },
+    {
+      "id": "nyushi_kanbun-126",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "返り点",
+      "prompt": "縦「Fレ G H I」で2番目に読む字は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "レ点の下のGのあとFに返るので2番目はFです。",
+      "choices": [
+        {
+          "value": "G",
+          "display": "G"
+        },
+        {
+          "value": "H",
+          "display": "H"
+        },
+        {
+          "value": "F",
+          "display": "F"
+        }
+      ],
+      "answer": "F",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・漢文の基礎",
+        "sourceFile": "nyushi_kanbun.json"
+      }
+    },
+    {
+      "id": "nyushi_kanbun-127",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "返り点",
+      "prompt": "「J Kレ L」の最初に読む字は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "先頭のJから始めます。",
+      "choices": [
+        {
+          "value": "J",
+          "display": "J"
+        },
+        {
+          "value": "K",
+          "display": "K"
+        },
+        {
+          "value": "L",
+          "display": "L"
+        }
+      ],
+      "answer": "J",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・漢文の基礎",
+        "sourceFile": "nyushi_kanbun.json"
+      }
+    },
+    {
+      "id": "nyushi_kanbun-128",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "返り点",
+      "prompt": "「Mレ N O P」でレ点はどの字？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "Mに付いたレ点を見つけます。",
+      "choices": [
+        {
+          "value": "N",
+          "display": "N"
+        },
+        {
+          "value": "M",
+          "display": "M"
+        },
+        {
+          "value": "O",
+          "display": "O"
+        }
+      ],
+      "answer": "M",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・漢文の基礎",
+        "sourceFile": "nyushi_kanbun.json"
+      }
+    },
+    {
+      "id": "nyushi_kanbun-129",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "一二点",
+      "prompt": "「U二 V W一」で一点の字は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "数が小さい一点はWです。",
+      "choices": [
+        {
+          "value": "V",
+          "display": "V"
+        },
+        {
+          "value": "U",
+          "display": "U"
+        },
+        {
+          "value": "W",
+          "display": "W"
+        }
+      ],
+      "answer": "W",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・漢文の基礎",
+        "sourceFile": "nyushi_kanbun.json"
+      }
+    },
+    {
+      "id": "nyushi_kanbun-130",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "一二点",
+      "prompt": "「X二 Y Z一 T」で最後に読む字は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "二点XはZのあとに読みます。",
+      "choices": [
+        {
+          "value": "T",
+          "display": "T"
+        },
+        {
+          "value": "Z",
+          "display": "Z"
+        },
+        {
+          "value": "X",
+          "display": "X"
+        }
+      ],
+      "answer": "T",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・漢文の基礎",
+        "sourceFile": "nyushi_kanbun.json"
+      }
+    },
+    {
+      "id": "nyushi_kanbun-131",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "一二点",
+      "prompt": "「A二 B C一 D」で二点の字を読むのは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "一点の字まで読んでから二に返ります。",
+      "choices": [
+        {
+          "value": "Bの直後",
+          "display": "Bの直後"
+        },
+        {
+          "value": "Cの直後",
+          "display": "Cの直後"
+        },
+        {
+          "value": "Dの直後",
+          "display": "Dの直後"
+        }
+      ],
+      "answer": "Cの直後",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・漢文の基礎",
+        "sourceFile": "nyushi_kanbun.json"
+      }
+    },
+    {
+      "id": "nyushi_kanbun-132",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "一二点",
+      "prompt": "「E二 F G一 H」で3番目に読む字は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "F→G→E→Hの順です。",
+      "choices": [
+        {
+          "value": "F",
+          "display": "F"
+        },
+        {
+          "value": "G",
+          "display": "G"
+        },
+        {
+          "value": "E",
+          "display": "E"
+        }
+      ],
+      "answer": "E",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・漢文の基礎",
+        "sourceFile": "nyushi_kanbun.json"
+      }
+    },
+    {
+      "id": "nyushi_kanbun-133",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "一二点",
+      "prompt": "「I二 J K一 L」で読み順は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "二点を飛ばして一点へ進みます。",
+      "choices": [
+        {
+          "value": "J→K→I→L",
+          "display": "J→K→I→L"
+        },
+        {
+          "value": "I→J→K→L",
+          "display": "I→J→K→L"
+        },
+        {
+          "value": "K→J→I→L",
+          "display": "K→J→I→L"
+        }
+      ],
+      "answer": "J→K→I→L",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・漢文の基礎",
+        "sourceFile": "nyushi_kanbun.json"
+      }
+    },
+    {
+      "id": "nyushi_kanbun-134",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "一二点",
+      "prompt": "「C二 D E一 F」で2番目の字は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "D→E→C→Fの順で2番目はEです。",
+      "choices": [
+        {
+          "value": "D",
+          "display": "D"
+        },
+        {
+          "value": "E",
+          "display": "E"
+        },
+        {
+          "value": "C",
+          "display": "C"
+        }
+      ],
+      "answer": "E",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・漢文の基礎",
+        "sourceFile": "nyushi_kanbun.json"
+      }
+    },
+    {
+      "id": "nyushi_kanbun-135",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "一二点",
+      "prompt": "縦に「G二 H I一 J」。一点はどこ？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "返り先のIに付く点を選びます。",
+      "choices": [
+        {
+          "value": "Hの左下",
+          "display": "Hの左下"
+        },
+        {
+          "value": "Gの左下",
+          "display": "Gの左下"
+        },
+        {
+          "value": "Iの左下",
+          "display": "Iの左下"
+        }
+      ],
+      "answer": "Iの左下",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・漢文の基礎",
+        "sourceFile": "nyushi_kanbun.json"
+      }
+    },
+    {
+      "id": "nyushi_kanbun-136",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "一二点",
+      "prompt": "「K二 L M一 N」で4番目に読む字は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "L→M→K→Nです。",
+      "choices": [
+        {
+          "value": "N",
+          "display": "N"
+        },
+        {
+          "value": "M",
+          "display": "M"
+        },
+        {
+          "value": "L",
+          "display": "L"
+        }
+      ],
+      "answer": "N",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・漢文の基礎",
+        "sourceFile": "nyushi_kanbun.json"
+      }
+    },
+    {
+      "id": "nyushi_kanbun-137",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "一二点",
+      "prompt": "「O二 P Q一 R」で二点の字は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "二点は数が大きいOです。",
+      "choices": [
+        {
+          "value": "P",
+          "display": "P"
+        },
+        {
+          "value": "O",
+          "display": "O"
+        },
+        {
+          "value": "Q",
+          "display": "Q"
+        }
+      ],
+      "answer": "O",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・漢文の基礎",
+        "sourceFile": "nyushi_kanbun.json"
+      }
+    },
+    {
+      "id": "nyushi_kanbun-138",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "返り点",
+      "prompt": "四字「Kレ M O P」の3番目に読む字は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "レ点で一字戻ってから続けて読むと、三番目はOです。",
+      "choices": [
+        {
+          "value": "M",
+          "display": "M"
+        },
+        {
+          "value": "P",
+          "display": "P"
+        },
+        {
+          "value": "O",
+          "display": "O"
+        }
+      ],
+      "answer": "O",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・漢文の基礎",
+        "sourceFile": "nyushi_kanbun.json"
+      }
+    },
+    {
+      "id": "nyushi_kanbun-139",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "一二点",
+      "prompt": "「K二 L M一」で二点の字はいつ読む？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "一点のMを読んだあと、二点のKに戻ります。",
+      "choices": [
+        {
+          "value": "Mの直後",
+          "display": "Mの直後"
+        },
+        {
+          "value": "Lの直後",
+          "display": "Lの直後"
+        },
+        {
+          "value": "Kの直後",
+          "display": "Kの直後"
+        }
+      ],
+      "answer": "Mの直後",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・漢文の基礎",
+        "sourceFile": "nyushi_kanbun.json"
+      }
+    },
+    {
+      "id": "nyushi_kanbun-140",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "返り点",
+      "prompt": "四字「Lレ N P Q」の3番目に読む字は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "レ点で一字戻ってから続けて読むと、三番目はPです。",
+      "choices": [
+        {
+          "value": "N",
+          "display": "N"
+        },
+        {
+          "value": "P",
+          "display": "P"
+        },
+        {
+          "value": "Q",
+          "display": "Q"
+        }
+      ],
+      "answer": "P",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・漢文の基礎",
+        "sourceFile": "nyushi_kanbun.json"
+      }
+    },
+    {
+      "id": "nyushi_kanbun-141",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "一二点",
+      "prompt": "「L二 M N一」で二点の字はいつ読む？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "一点のNを読んだあと、二点のLに戻ります。",
+      "choices": [
+        {
+          "value": "Mの直後",
+          "display": "Mの直後"
+        },
+        {
+          "value": "Lの直後",
+          "display": "Lの直後"
+        },
+        {
+          "value": "Nの直後",
+          "display": "Nの直後"
+        }
+      ],
+      "answer": "Nの直後",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・漢文の基礎",
+        "sourceFile": "nyushi_kanbun.json"
+      }
+    },
+    {
+      "id": "nyushi_kanbun-142",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "返り点",
+      "prompt": "四字「Mレ O Q K」の3番目に読む字は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "レ点で一字戻ってから続けて読むと、三番目はQです。",
+      "choices": [
+        {
+          "value": "Q",
+          "display": "Q"
+        },
+        {
+          "value": "O",
+          "display": "O"
+        },
+        {
+          "value": "K",
+          "display": "K"
+        }
+      ],
+      "answer": "Q",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・漢文の基礎",
+        "sourceFile": "nyushi_kanbun.json"
+      }
+    },
+    {
+      "id": "nyushi_kanbun-143",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "一二点",
+      "prompt": "「M二 N O一」で二点の字はいつ読む？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "一点のOを読んだあと、二点のMに戻ります。",
+      "choices": [
+        {
+          "value": "Nの直後",
+          "display": "Nの直後"
+        },
+        {
+          "value": "Oの直後",
+          "display": "Oの直後"
+        },
+        {
+          "value": "Mの直後",
+          "display": "Mの直後"
+        }
+      ],
+      "answer": "Oの直後",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・漢文の基礎",
+        "sourceFile": "nyushi_kanbun.json"
+      }
+    },
+    {
+      "id": "nyushi_kanbun-144",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "返り点",
+      "prompt": "四字「Nレ P K L」の3番目に読む字は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "レ点で一字戻ってから続けて読むと、三番目はKです。",
+      "choices": [
+        {
+          "value": "P",
+          "display": "P"
+        },
+        {
+          "value": "L",
+          "display": "L"
+        },
+        {
+          "value": "K",
+          "display": "K"
+        }
+      ],
+      "answer": "K",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・漢文の基礎",
+        "sourceFile": "nyushi_kanbun.json"
+      }
+    },
+    {
+      "id": "nyushi_kanbun-145",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "一二点",
+      "prompt": "「N二 O P一」で二点の字はいつ読む？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "一点のPを読んだあと、二点のNに戻ります。",
+      "choices": [
+        {
+          "value": "Pの直後",
+          "display": "Pの直後"
+        },
+        {
+          "value": "Oの直後",
+          "display": "Oの直後"
+        },
+        {
+          "value": "Nの直後",
+          "display": "Nの直後"
+        }
+      ],
+      "answer": "Pの直後",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・漢文の基礎",
+        "sourceFile": "nyushi_kanbun.json"
+      }
+    },
+    {
+      "id": "nyushi_kanbun-146",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "返り点",
+      "prompt": "四字「Oレ Q L M」の3番目に読む字は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "レ点で一字戻ってから続けて読むと、三番目はLです。",
+      "choices": [
+        {
+          "value": "Q",
+          "display": "Q"
+        },
+        {
+          "value": "L",
+          "display": "L"
+        },
+        {
+          "value": "M",
+          "display": "M"
+        }
+      ],
+      "answer": "L",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・漢文の基礎",
+        "sourceFile": "nyushi_kanbun.json"
+      }
+    },
+    {
+      "id": "nyushi_kanbun-147",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "一二点",
+      "prompt": "「O二 P K一」で二点の字はいつ読む？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "一点のKを読んだあと、二点のOに戻ります。",
+      "choices": [
+        {
+          "value": "Pの直後",
+          "display": "Pの直後"
+        },
+        {
+          "value": "Oの直後",
+          "display": "Oの直後"
+        },
+        {
+          "value": "Kの直後",
+          "display": "Kの直後"
+        }
+      ],
+      "answer": "Kの直後",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・漢文の基礎",
+        "sourceFile": "nyushi_kanbun.json"
+      }
+    },
+    {
+      "id": "nyushi_kanbun-148",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "返り点",
+      "prompt": "四字「Pレ K M N」の3番目に読む字は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "レ点で一字戻ってから続けて読むと、三番目はMです。",
+      "choices": [
+        {
+          "value": "M",
+          "display": "M"
+        },
+        {
+          "value": "K",
+          "display": "K"
+        },
+        {
+          "value": "N",
+          "display": "N"
+        }
+      ],
+      "answer": "M",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・漢文の基礎",
+        "sourceFile": "nyushi_kanbun.json"
+      }
+    },
+    {
+      "id": "nyushi_kanbun-149",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "一二点",
+      "prompt": "「P二 K L一」で二点の字はいつ読む？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "一点のLを読んだあと、二点のPに戻ります。",
+      "choices": [
+        {
+          "value": "Kの直後",
+          "display": "Kの直後"
+        },
+        {
+          "value": "Lの直後",
+          "display": "Lの直後"
+        },
+        {
+          "value": "Pの直後",
+          "display": "Pの直後"
+        }
+      ],
+      "answer": "Lの直後",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・漢文の基礎",
+        "sourceFile": "nyushi_kanbun.json"
+      }
+    },
+    {
+      "id": "nyushi_kanbun-150",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "返り点",
+      "prompt": "四字「Qレ L N O」の3番目に読む字は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "レ点で一字戻ってから続けて読むと、三番目はNです。",
+      "choices": [
+        {
+          "value": "L",
+          "display": "L"
+        },
+        {
+          "value": "O",
+          "display": "O"
+        },
+        {
+          "value": "N",
+          "display": "N"
+        }
+      ],
+      "answer": "N",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・漢文の基礎",
+        "sourceFile": "nyushi_kanbun.json"
+      }
+    }
+  ]
+}

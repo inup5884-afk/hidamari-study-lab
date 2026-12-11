@@ -1,0 +1,4672 @@
+{
+  "schemaVersion": 1,
+  "pack": {
+    "id": "study.content.kiso_sugaku_mojishiki",
+    "version": 1,
+    "title": "中1 文字と式",
+    "mode": "single",
+    "gradeBand": [
+      "中1"
+    ],
+    "settings": {
+      "choiceCount": 3,
+      "shuffleEachPresentation": true
+    },
+    "source": {
+      "path": "content/kiso_sugaku_mojishiki.json",
+      "adoptionStatus": "DONE"
+    }
+  },
+  "items": [
+    {
+      "id": "kiso_sugaku_mojishiki-001",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "文字式の表し方",
+      "prompt": "aの3倍を表す式は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "3×a＝3aです。",
+      "choices": [
+        {
+          "value": "3a",
+          "display": "3a"
+        },
+        {
+          "value": "2a",
+          "display": "2a"
+        },
+        {
+          "value": "4a",
+          "display": "4a"
+        }
+      ],
+      "answer": "3a",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1教科書・文字と式",
+        "sourceFile": "kiso_sugaku_mojishiki.json"
+      }
+    },
+    {
+      "id": "kiso_sugaku_mojishiki-002",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "文字式の表し方",
+      "prompt": "xの5倍を表す式は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "5×x＝5xです。",
+      "choices": [
+        {
+          "value": "4x",
+          "display": "4x"
+        },
+        {
+          "value": "5x",
+          "display": "5x"
+        },
+        {
+          "value": "6x",
+          "display": "6x"
+        }
+      ],
+      "answer": "5x",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1教科書・文字と式",
+        "sourceFile": "kiso_sugaku_mojishiki.json"
+      }
+    },
+    {
+      "id": "kiso_sugaku_mojishiki-003",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "文字式の表し方",
+      "prompt": "yの2倍を表す式は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "2×y＝2yです。",
+      "choices": [
+        {
+          "value": "y",
+          "display": "y"
+        },
+        {
+          "value": "3y",
+          "display": "3y"
+        },
+        {
+          "value": "2y",
+          "display": "2y"
+        }
+      ],
+      "answer": "2y",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1教科書・文字と式",
+        "sourceFile": "kiso_sugaku_mojishiki.json"
+      }
+    },
+    {
+      "id": "kiso_sugaku_mojishiki-004",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "文字式の表し方",
+      "prompt": "aの7倍を表す式は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "7×a＝7aです。",
+      "choices": [
+        {
+          "value": "7a",
+          "display": "7a"
+        },
+        {
+          "value": "6a",
+          "display": "6a"
+        },
+        {
+          "value": "8a",
+          "display": "8a"
+        }
+      ],
+      "answer": "7a",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1教科書・文字と式",
+        "sourceFile": "kiso_sugaku_mojishiki.json"
+      }
+    },
+    {
+      "id": "kiso_sugaku_mojishiki-005",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "文字式の表し方",
+      "prompt": "xに4を足した数は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "式にすると x+4（x＋4 です）です。",
+      "choices": [
+        {
+          "value": "x+3",
+          "display": "x+3"
+        },
+        {
+          "value": "x+4",
+          "display": "x+4"
+        },
+        {
+          "value": "x+5",
+          "display": "x+5"
+        }
+      ],
+      "answer": "x+4",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1教科書・文字と式",
+        "sourceFile": "kiso_sugaku_mojishiki.json"
+      }
+    },
+    {
+      "id": "kiso_sugaku_mojishiki-006",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "文字式の表し方",
+      "prompt": "yに6を足した数は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "式にすると y+6（y＋6 です）です。",
+      "choices": [
+        {
+          "value": "y+5",
+          "display": "y+5"
+        },
+        {
+          "value": "y+7",
+          "display": "y+7"
+        },
+        {
+          "value": "y+6",
+          "display": "y+6"
+        }
+      ],
+      "answer": "y+6",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1教科書・文字と式",
+        "sourceFile": "kiso_sugaku_mojishiki.json"
+      }
+    },
+    {
+      "id": "kiso_sugaku_mojishiki-007",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "文字式の表し方",
+      "prompt": "aから3を引いた数は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "3を引くので a−3 です。",
+      "choices": [
+        {
+          "value": "a−3",
+          "display": "a−3"
+        },
+        {
+          "value": "a+3",
+          "display": "a+3"
+        },
+        {
+          "value": "3a",
+          "display": "3a"
+        }
+      ],
+      "answer": "a−3",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1教科書・文字と式",
+        "sourceFile": "kiso_sugaku_mojishiki.json"
+      }
+    },
+    {
+      "id": "kiso_sugaku_mojishiki-008",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "文字式の表し方",
+      "prompt": "xから8を引いた数は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "xから8を引くので x−8 です。",
+      "choices": [
+        {
+          "value": "8x",
+          "display": "8x"
+        },
+        {
+          "value": "x−8",
+          "display": "x−8"
+        },
+        {
+          "value": "x+8",
+          "display": "x+8"
+        }
+      ],
+      "answer": "x−8",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1教科書・文字と式",
+        "sourceFile": "kiso_sugaku_mojishiki.json"
+      }
+    },
+    {
+      "id": "kiso_sugaku_mojishiki-009",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "文字式の表し方",
+      "prompt": "x÷2を表す式は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "÷は分数の形で書き、x÷2 は x/2 です。",
+      "choices": [
+        {
+          "value": "x/3",
+          "display": "x/3"
+        },
+        {
+          "value": "x/4",
+          "display": "x/4"
+        },
+        {
+          "value": "x/2",
+          "display": "x/2"
+        }
+      ],
+      "answer": "x/2",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1教科書・文字と式",
+        "sourceFile": "kiso_sugaku_mojishiki.json"
+      }
+    },
+    {
+      "id": "kiso_sugaku_mojishiki-010",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "文字式の表し方",
+      "prompt": "a÷5を表す式は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "a を5で割った式は a/5 です。",
+      "choices": [
+        {
+          "value": "a/5",
+          "display": "a/5"
+        },
+        {
+          "value": "a/6",
+          "display": "a/6"
+        },
+        {
+          "value": "a/7",
+          "display": "a/7"
+        }
+      ],
+      "answer": "a/5",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1教科書・文字と式",
+        "sourceFile": "kiso_sugaku_mojishiki.json"
+      }
+    },
+    {
+      "id": "kiso_sugaku_mojishiki-011",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "文字式の表し方",
+      "prompt": "y÷3を表す式は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "y を3で割った式は y/3 です。",
+      "choices": [
+        {
+          "value": "y/4",
+          "display": "y/4"
+        },
+        {
+          "value": "y/3",
+          "display": "y/3"
+        },
+        {
+          "value": "y/5",
+          "display": "y/5"
+        }
+      ],
+      "answer": "y/3",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1教科書・文字と式",
+        "sourceFile": "kiso_sugaku_mojishiki.json"
+      }
+    },
+    {
+      "id": "kiso_sugaku_mojishiki-012",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "文字式の表し方",
+      "prompt": "aとaの和を表す式は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "aとaをたすと 2a です。",
+      "choices": [
+        {
+          "value": "a",
+          "display": "a"
+        },
+        {
+          "value": "3a",
+          "display": "3a"
+        },
+        {
+          "value": "2a",
+          "display": "2a"
+        }
+      ],
+      "answer": "2a",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1教科書・文字と式",
+        "sourceFile": "kiso_sugaku_mojishiki.json"
+      }
+    },
+    {
+      "id": "kiso_sugaku_mojishiki-013",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "文字式の表し方",
+      "prompt": "xから1を引いた数を表す式は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "1を引いた数は x−1 です。",
+      "choices": [
+        {
+          "value": "x−1",
+          "display": "x−1"
+        },
+        {
+          "value": "x+1",
+          "display": "x+1"
+        },
+        {
+          "value": "2x",
+          "display": "2x"
+        }
+      ],
+      "answer": "x−1",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1教科書・文字と式",
+        "sourceFile": "kiso_sugaku_mojishiki.json"
+      }
+    },
+    {
+      "id": "kiso_sugaku_mojishiki-014",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "文字式の表し方",
+      "prompt": "xを3増やした数は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "式にすると x+3（x＋3 です）です。",
+      "choices": [
+        {
+          "value": "x+2",
+          "display": "x+2"
+        },
+        {
+          "value": "x+3",
+          "display": "x+3"
+        },
+        {
+          "value": "x+4",
+          "display": "x+4"
+        }
+      ],
+      "answer": "x+3",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1教科書・文字と式",
+        "sourceFile": "kiso_sugaku_mojishiki.json"
+      }
+    },
+    {
+      "id": "kiso_sugaku_mojishiki-015",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "文字式の表し方",
+      "prompt": "xを5減らした数は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "5減らすので x−5 です。",
+      "choices": [
+        {
+          "value": "5−x",
+          "display": "5−x"
+        },
+        {
+          "value": "x+5",
+          "display": "x+5"
+        },
+        {
+          "value": "x−5",
+          "display": "x−5"
+        }
+      ],
+      "answer": "x−5",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1教科書・文字と式",
+        "sourceFile": "kiso_sugaku_mojishiki.json"
+      }
+    },
+    {
+      "id": "kiso_sugaku_mojishiki-016",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "文字式の表し方",
+      "prompt": "aに2を加えた数は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "式にすると a+2（a＋2 です）です。",
+      "choices": [
+        {
+          "value": "a+2",
+          "display": "a+2"
+        },
+        {
+          "value": "a+1",
+          "display": "a+1"
+        },
+        {
+          "value": "a+3",
+          "display": "a+3"
+        }
+      ],
+      "answer": "a+2",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1教科書・文字と式",
+        "sourceFile": "kiso_sugaku_mojishiki.json"
+      }
+    },
+    {
+      "id": "kiso_sugaku_mojishiki-017",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "文字式の表し方",
+      "prompt": "yから4を引いた数は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "4を引くので y−4 です。",
+      "choices": [
+        {
+          "value": "4y",
+          "display": "4y"
+        },
+        {
+          "value": "y−4",
+          "display": "y−4"
+        },
+        {
+          "value": "4−y",
+          "display": "4−y"
+        }
+      ],
+      "answer": "y−4",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1教科書・文字と式",
+        "sourceFile": "kiso_sugaku_mojishiki.json"
+      }
+    },
+    {
+      "id": "kiso_sugaku_mojishiki-018",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "文字式の表し方",
+      "prompt": "5とbの積を表す式は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "5とbの積は 5b です。",
+      "choices": [
+        {
+          "value": "4b",
+          "display": "4b"
+        },
+        {
+          "value": "6b",
+          "display": "6b"
+        },
+        {
+          "value": "5b",
+          "display": "5b"
+        }
+      ],
+      "answer": "5b",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1教科書・文字と式",
+        "sourceFile": "kiso_sugaku_mojishiki.json"
+      }
+    },
+    {
+      "id": "kiso_sugaku_mojishiki-019",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "文字式の表し方",
+      "prompt": "4とxの積を表す式は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "4とxの積は 4x です。",
+      "choices": [
+        {
+          "value": "4x",
+          "display": "4x"
+        },
+        {
+          "value": "3x",
+          "display": "3x"
+        },
+        {
+          "value": "5x",
+          "display": "5x"
+        }
+      ],
+      "answer": "4x",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1教科書・文字と式",
+        "sourceFile": "kiso_sugaku_mojishiki.json"
+      }
+    },
+    {
+      "id": "kiso_sugaku_mojishiki-020",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "文字式の表し方",
+      "prompt": "6とyの積を表す式は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "6とyの積は 6y です。",
+      "choices": [
+        {
+          "value": "5y",
+          "display": "5y"
+        },
+        {
+          "value": "6y",
+          "display": "6y"
+        },
+        {
+          "value": "7y",
+          "display": "7y"
+        }
+      ],
+      "answer": "6y",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1教科書・文字と式",
+        "sourceFile": "kiso_sugaku_mojishiki.json"
+      }
+    },
+    {
+      "id": "kiso_sugaku_mojishiki-021",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "文字式の表し方",
+      "prompt": "xの2倍と3の和を表す式は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "式にすると 2x+3（2x＋3 です）です。",
+      "choices": [
+        {
+          "value": "2x+2",
+          "display": "2x+2"
+        },
+        {
+          "value": "2x+4",
+          "display": "2x+4"
+        },
+        {
+          "value": "2x+3",
+          "display": "2x+3"
+        }
+      ],
+      "answer": "2x+3",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1教科書・文字と式",
+        "sourceFile": "kiso_sugaku_mojishiki.json"
+      }
+    },
+    {
+      "id": "kiso_sugaku_mojishiki-022",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "文字式の表し方",
+      "prompt": "aの3倍と5の和を表す式は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "式にすると 3a+5（3a＋5 です）です。",
+      "choices": [
+        {
+          "value": "3a+5",
+          "display": "3a+5"
+        },
+        {
+          "value": "3a+4",
+          "display": "3a+4"
+        },
+        {
+          "value": "3a+6",
+          "display": "3a+6"
+        }
+      ],
+      "answer": "3a+5",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1教科書・文字と式",
+        "sourceFile": "kiso_sugaku_mojishiki.json"
+      }
+    },
+    {
+      "id": "kiso_sugaku_mojishiki-023",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "文字式の表し方",
+      "prompt": "yの4倍から1を引いた数は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "yの4倍から1を引くので 4y−1 です。",
+      "choices": [
+        {
+          "value": "y−4",
+          "display": "y−4"
+        },
+        {
+          "value": "4y−1",
+          "display": "4y−1"
+        },
+        {
+          "value": "4−y",
+          "display": "4−y"
+        }
+      ],
+      "answer": "4y−1",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1教科書・文字と式",
+        "sourceFile": "kiso_sugaku_mojishiki.json"
+      }
+    },
+    {
+      "id": "kiso_sugaku_mojishiki-024",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "文字式の表し方",
+      "prompt": "xとxの2倍の和を表す式は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "xと2xの和で 3x です。",
+      "choices": [
+        {
+          "value": "2x",
+          "display": "2x"
+        },
+        {
+          "value": "4x",
+          "display": "4x"
+        },
+        {
+          "value": "3x",
+          "display": "3x"
+        }
+      ],
+      "answer": "3x",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1教科書・文字と式",
+        "sourceFile": "kiso_sugaku_mojishiki.json"
+      }
+    },
+    {
+      "id": "kiso_sugaku_mojishiki-025",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "文字式の表し方",
+      "prompt": "aとaの3倍の和を表す式は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "整理すると 4a です。",
+      "choices": [
+        {
+          "value": "4a",
+          "display": "4a"
+        },
+        {
+          "value": "3a",
+          "display": "3a"
+        },
+        {
+          "value": "5a",
+          "display": "5a"
+        }
+      ],
+      "answer": "4a",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1教科書・文字と式",
+        "sourceFile": "kiso_sugaku_mojishiki.json"
+      }
+    },
+    {
+      "id": "kiso_sugaku_mojishiki-026",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "文字式の表し方",
+      "prompt": "xの5倍からxを引いた数は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "整理すると 4x です。",
+      "choices": [
+        {
+          "value": "3x",
+          "display": "3x"
+        },
+        {
+          "value": "4x",
+          "display": "4x"
+        },
+        {
+          "value": "5x",
+          "display": "5x"
+        }
+      ],
+      "answer": "4x",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1教科書・文字と式",
+        "sourceFile": "kiso_sugaku_mojishiki.json"
+      }
+    },
+    {
+      "id": "kiso_sugaku_mojishiki-027",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "文字式の表し方",
+      "prompt": "yの2倍とyの和を表す式は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "2yとyをたして 3y です。",
+      "choices": [
+        {
+          "value": "2y",
+          "display": "2y"
+        },
+        {
+          "value": "4y",
+          "display": "4y"
+        },
+        {
+          "value": "3y",
+          "display": "3y"
+        }
+      ],
+      "answer": "3y",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1教科書・文字と式",
+        "sourceFile": "kiso_sugaku_mojishiki.json"
+      }
+    },
+    {
+      "id": "kiso_sugaku_mojishiki-028",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "文字式の表し方",
+      "prompt": "aの半分を表す式は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "半分は2で割るので a/2 です。",
+      "choices": [
+        {
+          "value": "a/2",
+          "display": "a/2"
+        },
+        {
+          "value": "a/3",
+          "display": "a/3"
+        },
+        {
+          "value": "a/4",
+          "display": "a/4"
+        }
+      ],
+      "answer": "a/2",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1教科書・文字と式",
+        "sourceFile": "kiso_sugaku_mojishiki.json"
+      }
+    },
+    {
+      "id": "kiso_sugaku_mojishiki-029",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "文字式の表し方",
+      "prompt": "xの3分の1を表す式は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "3分の1は3で割るので x/3 です。",
+      "choices": [
+        {
+          "value": "x/4",
+          "display": "x/4"
+        },
+        {
+          "value": "x/3",
+          "display": "x/3"
+        },
+        {
+          "value": "x/5",
+          "display": "x/5"
+        }
+      ],
+      "answer": "x/3",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1教科書・文字と式",
+        "sourceFile": "kiso_sugaku_mojishiki.json"
+      }
+    },
+    {
+      "id": "kiso_sugaku_mojishiki-030",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "文字式の表し方",
+      "prompt": "2とxの和を表す式は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "式にすると x+2（x＋2 です）です。",
+      "choices": [
+        {
+          "value": "x+1",
+          "display": "x+1"
+        },
+        {
+          "value": "x+3",
+          "display": "x+3"
+        },
+        {
+          "value": "x+2",
+          "display": "x+2"
+        }
+      ],
+      "answer": "x+2",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1教科書・文字と式",
+        "sourceFile": "kiso_sugaku_mojishiki.json"
+      }
+    },
+    {
+      "id": "kiso_sugaku_mojishiki-031",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "文字式の表し方",
+      "prompt": "7からaを引いた数を表す式は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "7からaを引くので 7−a です。",
+      "choices": [
+        {
+          "value": "7−a",
+          "display": "7−a"
+        },
+        {
+          "value": "7a",
+          "display": "7a"
+        },
+        {
+          "value": "a+7",
+          "display": "a+7"
+        }
+      ],
+      "answer": "7−a",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1教科書・文字と式",
+        "sourceFile": "kiso_sugaku_mojishiki.json"
+      }
+    },
+    {
+      "id": "kiso_sugaku_mojishiki-032",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "文字式の表し方",
+      "prompt": "xから10を引いた数を表す式は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "10を引くので x−10 です。",
+      "choices": [
+        {
+          "value": "10x",
+          "display": "10x"
+        },
+        {
+          "value": "x−10",
+          "display": "x−10"
+        },
+        {
+          "value": "x+10",
+          "display": "x+10"
+        }
+      ],
+      "answer": "x−10",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1教科書・文字と式",
+        "sourceFile": "kiso_sugaku_mojishiki.json"
+      }
+    },
+    {
+      "id": "kiso_sugaku_mojishiki-033",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "文字式の表し方",
+      "prompt": "aの4倍とbの2倍の和を表す式は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "式にすると 4a+2b（4a＋2b です）です。",
+      "choices": [
+        {
+          "value": "6ab",
+          "display": "6ab"
+        },
+        {
+          "value": "4a−2b",
+          "display": "4a−2b"
+        },
+        {
+          "value": "4a+2b",
+          "display": "4a+2b"
+        }
+      ],
+      "answer": "4a+2b",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1教科書・文字と式",
+        "sourceFile": "kiso_sugaku_mojishiki.json"
+      }
+    },
+    {
+      "id": "kiso_sugaku_mojishiki-034",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "文字式の表し方",
+      "prompt": "a×5の表し方は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "×は書かず、数を文字の前に書くので 5a です。",
+      "choices": [
+        {
+          "value": "5a",
+          "display": "5a"
+        },
+        {
+          "value": "4a",
+          "display": "4a"
+        },
+        {
+          "value": "6a",
+          "display": "6a"
+        }
+      ],
+      "answer": "5a",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1教科書・文字と式",
+        "sourceFile": "kiso_sugaku_mojishiki.json"
+      }
+    },
+    {
+      "id": "kiso_sugaku_mojishiki-035",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "文字式の表し方",
+      "prompt": "cの9倍を表す式は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "9×c＝9cです。",
+      "choices": [
+        {
+          "value": "8c",
+          "display": "8c"
+        },
+        {
+          "value": "9c",
+          "display": "9c"
+        },
+        {
+          "value": "10c",
+          "display": "10c"
+        }
+      ],
+      "answer": "9c",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1教科書・文字と式",
+        "sourceFile": "kiso_sugaku_mojishiki.json"
+      }
+    },
+    {
+      "id": "kiso_sugaku_mojishiki-036",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "式の値",
+      "prompt": "x=3のとき2x+1は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "2×3＋1＝7です。",
+      "choices": [
+        {
+          "value": "11",
+          "display": "11"
+        },
+        {
+          "value": "8",
+          "display": "8"
+        },
+        {
+          "value": "7",
+          "display": "7"
+        }
+      ],
+      "answer": "7",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1教科書・文字と式",
+        "sourceFile": "kiso_sugaku_mojishiki.json"
+      }
+    },
+    {
+      "id": "kiso_sugaku_mojishiki-037",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "式の値",
+      "prompt": "x=4のとき3x−2は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "3×4−2＝10です。",
+      "choices": [
+        {
+          "value": "10",
+          "display": "10"
+        },
+        {
+          "value": "11",
+          "display": "11"
+        },
+        {
+          "value": "12",
+          "display": "12"
+        }
+      ],
+      "answer": "10",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1教科書・文字と式",
+        "sourceFile": "kiso_sugaku_mojishiki.json"
+      }
+    },
+    {
+      "id": "kiso_sugaku_mojishiki-038",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "式の値",
+      "prompt": "x=2のときx+5は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "2＋5＝7です。",
+      "choices": [
+        {
+          "value": "9",
+          "display": "9"
+        },
+        {
+          "value": "7",
+          "display": "7"
+        },
+        {
+          "value": "6",
+          "display": "6"
+        }
+      ],
+      "answer": "7",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1教科書・文字と式",
+        "sourceFile": "kiso_sugaku_mojishiki.json"
+      }
+    },
+    {
+      "id": "kiso_sugaku_mojishiki-039",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "式の値",
+      "prompt": "x=2のとき4x−3は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "4×2−3＝5です。",
+      "choices": [
+        {
+          "value": "4",
+          "display": "4"
+        },
+        {
+          "value": "8",
+          "display": "8"
+        },
+        {
+          "value": "5",
+          "display": "5"
+        }
+      ],
+      "answer": "5",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1教科書・文字と式",
+        "sourceFile": "kiso_sugaku_mojishiki.json"
+      }
+    },
+    {
+      "id": "kiso_sugaku_mojishiki-040",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "式の値",
+      "prompt": "x=1のとき5x+2は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "5×1＋2＝7です。",
+      "choices": [
+        {
+          "value": "7",
+          "display": "7"
+        },
+        {
+          "value": "10",
+          "display": "10"
+        },
+        {
+          "value": "5",
+          "display": "5"
+        }
+      ],
+      "answer": "7",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1教科書・文字と式",
+        "sourceFile": "kiso_sugaku_mojishiki.json"
+      }
+    },
+    {
+      "id": "kiso_sugaku_mojishiki-041",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "式の値",
+      "prompt": "x=3のとき−x+6は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "−3＋6＝3です。",
+      "choices": [
+        {
+          "value": "1",
+          "display": "1"
+        },
+        {
+          "value": "3",
+          "display": "3"
+        },
+        {
+          "value": "7",
+          "display": "7"
+        }
+      ],
+      "answer": "3",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1教科書・文字と式",
+        "sourceFile": "kiso_sugaku_mojishiki.json"
+      }
+    },
+    {
+      "id": "kiso_sugaku_mojishiki-042",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "式の値",
+      "prompt": "x=5のとき2x−7は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "2×5−7＝3です。",
+      "choices": [
+        {
+          "value": "7",
+          "display": "7"
+        },
+        {
+          "value": "4",
+          "display": "4"
+        },
+        {
+          "value": "3",
+          "display": "3"
+        }
+      ],
+      "answer": "3",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1教科書・文字と式",
+        "sourceFile": "kiso_sugaku_mojishiki.json"
+      }
+    },
+    {
+      "id": "kiso_sugaku_mojishiki-043",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "式の値",
+      "prompt": "x=2のとき3x+4は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "3×2＋4＝10です。",
+      "choices": [
+        {
+          "value": "10",
+          "display": "10"
+        },
+        {
+          "value": "11",
+          "display": "11"
+        },
+        {
+          "value": "12",
+          "display": "12"
+        }
+      ],
+      "answer": "10",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1教科書・文字と式",
+        "sourceFile": "kiso_sugaku_mojishiki.json"
+      }
+    },
+    {
+      "id": "kiso_sugaku_mojishiki-044",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "式の値",
+      "prompt": "x=7のときx−4は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "7−4＝3です。",
+      "choices": [
+        {
+          "value": "5",
+          "display": "5"
+        },
+        {
+          "value": "3",
+          "display": "3"
+        },
+        {
+          "value": "2",
+          "display": "2"
+        }
+      ],
+      "answer": "3",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1教科書・文字と式",
+        "sourceFile": "kiso_sugaku_mojishiki.json"
+      }
+    },
+    {
+      "id": "kiso_sugaku_mojishiki-045",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "式の値",
+      "prompt": "x=3のとき4x+1は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "4×3＋1＝13です。",
+      "choices": [
+        {
+          "value": "12",
+          "display": "12"
+        },
+        {
+          "value": "16",
+          "display": "16"
+        },
+        {
+          "value": "13",
+          "display": "13"
+        }
+      ],
+      "answer": "13",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1教科書・文字と式",
+        "sourceFile": "kiso_sugaku_mojishiki.json"
+      }
+    },
+    {
+      "id": "kiso_sugaku_mojishiki-046",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "式の値",
+      "prompt": "x=2のとき6x−5は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "6×2−5＝7です。",
+      "choices": [
+        {
+          "value": "7",
+          "display": "7"
+        },
+        {
+          "value": "10",
+          "display": "10"
+        },
+        {
+          "value": "5",
+          "display": "5"
+        }
+      ],
+      "answer": "7",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1教科書・文字と式",
+        "sourceFile": "kiso_sugaku_mojishiki.json"
+      }
+    },
+    {
+      "id": "kiso_sugaku_mojishiki-047",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "式の値",
+      "prompt": "x=2のとき−2x+9は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "−2×2＋9＝5です。",
+      "choices": [
+        {
+          "value": "3",
+          "display": "3"
+        },
+        {
+          "value": "5",
+          "display": "5"
+        },
+        {
+          "value": "9",
+          "display": "9"
+        }
+      ],
+      "answer": "5",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1教科書・文字と式",
+        "sourceFile": "kiso_sugaku_mojishiki.json"
+      }
+    },
+    {
+      "id": "kiso_sugaku_mojishiki-048",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "式の値",
+      "prompt": "x=5のときx+8は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "5＋8＝13です。",
+      "choices": [
+        {
+          "value": "17",
+          "display": "17"
+        },
+        {
+          "value": "14",
+          "display": "14"
+        },
+        {
+          "value": "13",
+          "display": "13"
+        }
+      ],
+      "answer": "13",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1教科書・文字と式",
+        "sourceFile": "kiso_sugaku_mojishiki.json"
+      }
+    },
+    {
+      "id": "kiso_sugaku_mojishiki-049",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "式の値",
+      "prompt": "x=6のとき3x−1は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "3×6−1＝17です。",
+      "choices": [
+        {
+          "value": "17",
+          "display": "17"
+        },
+        {
+          "value": "18",
+          "display": "18"
+        },
+        {
+          "value": "19",
+          "display": "19"
+        }
+      ],
+      "answer": "17",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1教科書・文字と式",
+        "sourceFile": "kiso_sugaku_mojishiki.json"
+      }
+    },
+    {
+      "id": "kiso_sugaku_mojishiki-050",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "式の値",
+      "prompt": "x=3のとき5x−4は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "5×3−4＝11です。",
+      "choices": [
+        {
+          "value": "13",
+          "display": "13"
+        },
+        {
+          "value": "11",
+          "display": "11"
+        },
+        {
+          "value": "10",
+          "display": "10"
+        }
+      ],
+      "answer": "11",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1教科書・文字と式",
+        "sourceFile": "kiso_sugaku_mojishiki.json"
+      }
+    },
+    {
+      "id": "kiso_sugaku_mojishiki-051",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "式の値",
+      "prompt": "x=4のとき2x+7は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "2×4＋7＝15です。",
+      "choices": [
+        {
+          "value": "14",
+          "display": "14"
+        },
+        {
+          "value": "18",
+          "display": "18"
+        },
+        {
+          "value": "15",
+          "display": "15"
+        }
+      ],
+      "answer": "15",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1教科書・文字と式",
+        "sourceFile": "kiso_sugaku_mojishiki.json"
+      }
+    },
+    {
+      "id": "kiso_sugaku_mojishiki-052",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "式の値",
+      "prompt": "x=5のとき−x−3は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "−5−3＝−8です。",
+      "choices": [
+        {
+          "value": "−8",
+          "display": "−8"
+        },
+        {
+          "value": "−5",
+          "display": "−5"
+        },
+        {
+          "value": "−10",
+          "display": "−10"
+        }
+      ],
+      "answer": "−8",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1教科書・文字と式",
+        "sourceFile": "kiso_sugaku_mojishiki.json"
+      }
+    },
+    {
+      "id": "kiso_sugaku_mojishiki-053",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "式の値",
+      "prompt": "x=2のとき4x−6は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "4×2−6＝2です。",
+      "choices": [
+        {
+          "value": "0",
+          "display": "0"
+        },
+        {
+          "value": "2",
+          "display": "2"
+        },
+        {
+          "value": "6",
+          "display": "6"
+        }
+      ],
+      "answer": "2",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1教科書・文字と式",
+        "sourceFile": "kiso_sugaku_mojishiki.json"
+      }
+    },
+    {
+      "id": "kiso_sugaku_mojishiki-054",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "式の値",
+      "prompt": "x=9のときx+2は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "9＋2＝11です。",
+      "choices": [
+        {
+          "value": "15",
+          "display": "15"
+        },
+        {
+          "value": "12",
+          "display": "12"
+        },
+        {
+          "value": "11",
+          "display": "11"
+        }
+      ],
+      "answer": "11",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1教科書・文字と式",
+        "sourceFile": "kiso_sugaku_mojishiki.json"
+      }
+    },
+    {
+      "id": "kiso_sugaku_mojishiki-055",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "式の値",
+      "prompt": "x=3のとき7x−2は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "7×3−2＝19です。",
+      "choices": [
+        {
+          "value": "19",
+          "display": "19"
+        },
+        {
+          "value": "20",
+          "display": "20"
+        },
+        {
+          "value": "21",
+          "display": "21"
+        }
+      ],
+      "answer": "19",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1教科書・文字と式",
+        "sourceFile": "kiso_sugaku_mojishiki.json"
+      }
+    },
+    {
+      "id": "kiso_sugaku_mojishiki-056",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "式の値",
+      "prompt": "x=6のとき2x−3は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "2×6−3＝9です。",
+      "choices": [
+        {
+          "value": "11",
+          "display": "11"
+        },
+        {
+          "value": "9",
+          "display": "9"
+        },
+        {
+          "value": "8",
+          "display": "8"
+        }
+      ],
+      "answer": "9",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1教科書・文字と式",
+        "sourceFile": "kiso_sugaku_mojishiki.json"
+      }
+    },
+    {
+      "id": "kiso_sugaku_mojishiki-057",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "式の値",
+      "prompt": "x=8のときx+1は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "8＋1＝9です。",
+      "choices": [
+        {
+          "value": "8",
+          "display": "8"
+        },
+        {
+          "value": "12",
+          "display": "12"
+        },
+        {
+          "value": "9",
+          "display": "9"
+        }
+      ],
+      "answer": "9",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1教科書・文字と式",
+        "sourceFile": "kiso_sugaku_mojishiki.json"
+      }
+    },
+    {
+      "id": "kiso_sugaku_mojishiki-058",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "式の値",
+      "prompt": "x=5のとき3x+2は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "3×5＋2＝17です。",
+      "choices": [
+        {
+          "value": "17",
+          "display": "17"
+        },
+        {
+          "value": "20",
+          "display": "20"
+        },
+        {
+          "value": "15",
+          "display": "15"
+        }
+      ],
+      "answer": "17",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1教科書・文字と式",
+        "sourceFile": "kiso_sugaku_mojishiki.json"
+      }
+    },
+    {
+      "id": "kiso_sugaku_mojishiki-059",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "式の値",
+      "prompt": "x=4のとき4x−1は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "4×4−1＝15です。",
+      "choices": [
+        {
+          "value": "13",
+          "display": "13"
+        },
+        {
+          "value": "15",
+          "display": "15"
+        },
+        {
+          "value": "19",
+          "display": "19"
+        }
+      ],
+      "answer": "15",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1教科書・文字と式",
+        "sourceFile": "kiso_sugaku_mojishiki.json"
+      }
+    },
+    {
+      "id": "kiso_sugaku_mojishiki-060",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "式の値",
+      "prompt": "x=2のとき−3x+10は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "−3×2＋10＝4です。",
+      "choices": [
+        {
+          "value": "8",
+          "display": "8"
+        },
+        {
+          "value": "5",
+          "display": "5"
+        },
+        {
+          "value": "4",
+          "display": "4"
+        }
+      ],
+      "answer": "4",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1教科書・文字と式",
+        "sourceFile": "kiso_sugaku_mojishiki.json"
+      }
+    },
+    {
+      "id": "kiso_sugaku_mojishiki-061",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "式の値",
+      "prompt": "x=10のときx−6は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "10−6＝4です。",
+      "choices": [
+        {
+          "value": "4",
+          "display": "4"
+        },
+        {
+          "value": "5",
+          "display": "5"
+        },
+        {
+          "value": "6",
+          "display": "6"
+        }
+      ],
+      "answer": "4",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1教科書・文字と式",
+        "sourceFile": "kiso_sugaku_mojishiki.json"
+      }
+    },
+    {
+      "id": "kiso_sugaku_mojishiki-062",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "数量を文字式で表す",
+      "prompt": "100円のノートをx冊買うとき、代金を式で表すと？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "1冊100円をx冊分なので 100x円です。",
+      "choices": [
+        {
+          "value": "200x円",
+          "display": "200x円"
+        },
+        {
+          "value": "100x円",
+          "display": "100x円"
+        },
+        {
+          "value": "50x円",
+          "display": "50x円"
+        }
+      ],
+      "answer": "100x円",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1教科書・文字と式",
+        "sourceFile": "kiso_sugaku_mojishiki.json"
+      }
+    },
+    {
+      "id": "kiso_sugaku_mojishiki-063",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "式の値",
+      "prompt": "x=6のとき2x+5は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "2×6＋5＝17です。",
+      "choices": [
+        {
+          "value": "16",
+          "display": "16"
+        },
+        {
+          "value": "20",
+          "display": "20"
+        },
+        {
+          "value": "17",
+          "display": "17"
+        }
+      ],
+      "answer": "17",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1教科書・文字と式",
+        "sourceFile": "kiso_sugaku_mojishiki.json"
+      }
+    },
+    {
+      "id": "kiso_sugaku_mojishiki-064",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "式の値",
+      "prompt": "x=3のとき6x−4は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "6×3−4＝14です。",
+      "choices": [
+        {
+          "value": "14",
+          "display": "14"
+        },
+        {
+          "value": "17",
+          "display": "17"
+        },
+        {
+          "value": "12",
+          "display": "12"
+        }
+      ],
+      "answer": "14",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1教科書・文字と式",
+        "sourceFile": "kiso_sugaku_mojishiki.json"
+      }
+    },
+    {
+      "id": "kiso_sugaku_mojishiki-065",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "式の値",
+      "prompt": "x=4のときx+12は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "4＋12＝16です。",
+      "choices": [
+        {
+          "value": "14",
+          "display": "14"
+        },
+        {
+          "value": "16",
+          "display": "16"
+        },
+        {
+          "value": "20",
+          "display": "20"
+        }
+      ],
+      "answer": "16",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1教科書・文字と式",
+        "sourceFile": "kiso_sugaku_mojishiki.json"
+      }
+    },
+    {
+      "id": "kiso_sugaku_mojishiki-066",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "式の値",
+      "prompt": "x=7のとき−x+4は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "−7＋4＝−3です。",
+      "choices": [
+        {
+          "value": "1",
+          "display": "1"
+        },
+        {
+          "value": "−2",
+          "display": "−2"
+        },
+        {
+          "value": "−3",
+          "display": "−3"
+        }
+      ],
+      "answer": "−3",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1教科書・文字と式",
+        "sourceFile": "kiso_sugaku_mojishiki.json"
+      }
+    },
+    {
+      "id": "kiso_sugaku_mojishiki-067",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "式の値",
+      "prompt": "x=5のとき3x−8は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "3×5−8＝7です。",
+      "choices": [
+        {
+          "value": "7",
+          "display": "7"
+        },
+        {
+          "value": "8",
+          "display": "8"
+        },
+        {
+          "value": "9",
+          "display": "9"
+        }
+      ],
+      "answer": "7",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1教科書・文字と式",
+        "sourceFile": "kiso_sugaku_mojishiki.json"
+      }
+    },
+    {
+      "id": "kiso_sugaku_mojishiki-068",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "式の値",
+      "prompt": "x=1のとき4x+9は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "4×1＋9＝13です。",
+      "choices": [
+        {
+          "value": "15",
+          "display": "15"
+        },
+        {
+          "value": "13",
+          "display": "13"
+        },
+        {
+          "value": "12",
+          "display": "12"
+        }
+      ],
+      "answer": "13",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1教科書・文字と式",
+        "sourceFile": "kiso_sugaku_mojishiki.json"
+      }
+    },
+    {
+      "id": "kiso_sugaku_mojishiki-069",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "式の値",
+      "prompt": "x=6のとき2x−11は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "2×6−11＝1です。",
+      "choices": [
+        {
+          "value": "0",
+          "display": "0"
+        },
+        {
+          "value": "4",
+          "display": "4"
+        },
+        {
+          "value": "1",
+          "display": "1"
+        }
+      ],
+      "answer": "1",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1教科書・文字と式",
+        "sourceFile": "kiso_sugaku_mojishiki.json"
+      }
+    },
+    {
+      "id": "kiso_sugaku_mojishiki-070",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "式の値",
+      "prompt": "x=2のとき7x+1は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "7×2＋1＝15です。",
+      "choices": [
+        {
+          "value": "15",
+          "display": "15"
+        },
+        {
+          "value": "18",
+          "display": "18"
+        },
+        {
+          "value": "13",
+          "display": "13"
+        }
+      ],
+      "answer": "15",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1教科書・文字と式",
+        "sourceFile": "kiso_sugaku_mojishiki.json"
+      }
+    },
+    {
+      "id": "kiso_sugaku_mojishiki-071",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "1次式の加減",
+      "prompt": "3aと2aをたすと？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "3＋2＝5 なので 5aです。",
+      "choices": [
+        {
+          "value": "4a",
+          "display": "4a"
+        },
+        {
+          "value": "5a",
+          "display": "5a"
+        },
+        {
+          "value": "6a",
+          "display": "6a"
+        }
+      ],
+      "answer": "5a",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1教科書・文字と式",
+        "sourceFile": "kiso_sugaku_mojishiki.json"
+      }
+    },
+    {
+      "id": "kiso_sugaku_mojishiki-072",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "1次式の加減",
+      "prompt": "4xとxをたすと？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "4＋1＝5 なので 5xです。",
+      "choices": [
+        {
+          "value": "4x",
+          "display": "4x"
+        },
+        {
+          "value": "6x",
+          "display": "6x"
+        },
+        {
+          "value": "5x",
+          "display": "5x"
+        }
+      ],
+      "answer": "5x",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1教科書・文字と式",
+        "sourceFile": "kiso_sugaku_mojishiki.json"
+      }
+    },
+    {
+      "id": "kiso_sugaku_mojishiki-073",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "1次式の加減",
+      "prompt": "5yと−2yをたすと？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "5＋(−2)＝3 なので 3yです。",
+      "choices": [
+        {
+          "value": "3y",
+          "display": "3y"
+        },
+        {
+          "value": "2y",
+          "display": "2y"
+        },
+        {
+          "value": "4y",
+          "display": "4y"
+        }
+      ],
+      "answer": "3y",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1教科書・文字と式",
+        "sourceFile": "kiso_sugaku_mojishiki.json"
+      }
+    },
+    {
+      "id": "kiso_sugaku_mojishiki-074",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "1次式の加減",
+      "prompt": "−3aと4aをたすと？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "−3＋4＝1 なので aです。",
+      "choices": [
+        {
+          "value": "0a",
+          "display": "0a"
+        },
+        {
+          "value": "a",
+          "display": "a"
+        },
+        {
+          "value": "2a",
+          "display": "2a"
+        }
+      ],
+      "answer": "a",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1教科書・文字と式",
+        "sourceFile": "kiso_sugaku_mojishiki.json"
+      }
+    },
+    {
+      "id": "kiso_sugaku_mojishiki-075",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "1次式の加減",
+      "prompt": "2xと−5xをたすと？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "2＋(−5)＝−3 なので −3xです。",
+      "choices": [
+        {
+          "value": "x",
+          "display": "x"
+        },
+        {
+          "value": "−6x",
+          "display": "−6x"
+        },
+        {
+          "value": "−3x",
+          "display": "−3x"
+        }
+      ],
+      "answer": "−3x",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1教科書・文字と式",
+        "sourceFile": "kiso_sugaku_mojishiki.json"
+      }
+    },
+    {
+      "id": "kiso_sugaku_mojishiki-076",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "1次式の加減",
+      "prompt": "6aと−aをたすと？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "6＋(−1)＝5 なので 5aです。",
+      "choices": [
+        {
+          "value": "5a",
+          "display": "5a"
+        },
+        {
+          "value": "4a",
+          "display": "4a"
+        },
+        {
+          "value": "6a",
+          "display": "6a"
+        }
+      ],
+      "answer": "5a",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1教科書・文字と式",
+        "sourceFile": "kiso_sugaku_mojishiki.json"
+      }
+    },
+    {
+      "id": "kiso_sugaku_mojishiki-077",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "1次式の加減",
+      "prompt": "xと3xをたすと？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "1＋3＝4 なので 4xです。",
+      "choices": [
+        {
+          "value": "3x",
+          "display": "3x"
+        },
+        {
+          "value": "4x",
+          "display": "4x"
+        },
+        {
+          "value": "5x",
+          "display": "5x"
+        }
+      ],
+      "answer": "4x",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1教科書・文字と式",
+        "sourceFile": "kiso_sugaku_mojishiki.json"
+      }
+    },
+    {
+      "id": "kiso_sugaku_mojishiki-078",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "1次式の加減",
+      "prompt": "−2yと−3yをたすと？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "−2＋(−3)＝−5 なので −5yです。",
+      "choices": [
+        {
+          "value": "−4y",
+          "display": "−4y"
+        },
+        {
+          "value": "−3y",
+          "display": "−3y"
+        },
+        {
+          "value": "−5y",
+          "display": "−5y"
+        }
+      ],
+      "answer": "−5y",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1教科書・文字と式",
+        "sourceFile": "kiso_sugaku_mojishiki.json"
+      }
+    },
+    {
+      "id": "kiso_sugaku_mojishiki-079",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "1次式の加減",
+      "prompt": "7aと−2aをたすと？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "7＋(−2)＝5 なので 5aです。",
+      "choices": [
+        {
+          "value": "5a",
+          "display": "5a"
+        },
+        {
+          "value": "4a",
+          "display": "4a"
+        },
+        {
+          "value": "6a",
+          "display": "6a"
+        }
+      ],
+      "answer": "5a",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1教科書・文字と式",
+        "sourceFile": "kiso_sugaku_mojishiki.json"
+      }
+    },
+    {
+      "id": "kiso_sugaku_mojishiki-080",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "1次式の加減",
+      "prompt": "4xと−6xをたすと？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "4＋(−6)＝−2 なので −2xです。",
+      "choices": [
+        {
+          "value": "x",
+          "display": "x"
+        },
+        {
+          "value": "−2x",
+          "display": "−2x"
+        },
+        {
+          "value": "−4x",
+          "display": "−4x"
+        }
+      ],
+      "answer": "−2x",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1教科書・文字と式",
+        "sourceFile": "kiso_sugaku_mojishiki.json"
+      }
+    },
+    {
+      "id": "kiso_sugaku_mojishiki-081",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "1次式の加減",
+      "prompt": "5aと3aをたすと？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "5＋3＝8 なので 8aです。",
+      "choices": [
+        {
+          "value": "7a",
+          "display": "7a"
+        },
+        {
+          "value": "9a",
+          "display": "9a"
+        },
+        {
+          "value": "8a",
+          "display": "8a"
+        }
+      ],
+      "answer": "8a",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1教科書・文字と式",
+        "sourceFile": "kiso_sugaku_mojishiki.json"
+      }
+    },
+    {
+      "id": "kiso_sugaku_mojishiki-082",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "1次式の加減",
+      "prompt": "8xと−3xをたすと？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "8＋(−3)＝5 なので 5xです。",
+      "choices": [
+        {
+          "value": "5x",
+          "display": "5x"
+        },
+        {
+          "value": "4x",
+          "display": "4x"
+        },
+        {
+          "value": "6x",
+          "display": "6x"
+        }
+      ],
+      "answer": "5x",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1教科書・文字と式",
+        "sourceFile": "kiso_sugaku_mojishiki.json"
+      }
+    },
+    {
+      "id": "kiso_sugaku_mojishiki-083",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "1次式の加減",
+      "prompt": "2aとaをたすと？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "2＋1＝3 なので 3aです。",
+      "choices": [
+        {
+          "value": "2a",
+          "display": "2a"
+        },
+        {
+          "value": "3a",
+          "display": "3a"
+        },
+        {
+          "value": "4a",
+          "display": "4a"
+        }
+      ],
+      "answer": "3a",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1教科書・文字と式",
+        "sourceFile": "kiso_sugaku_mojishiki.json"
+      }
+    },
+    {
+      "id": "kiso_sugaku_mojishiki-084",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "1次式の加減",
+      "prompt": "9yと−4yをたすと？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "9＋(−4)＝5 なので 5yです。",
+      "choices": [
+        {
+          "value": "4y",
+          "display": "4y"
+        },
+        {
+          "value": "6y",
+          "display": "6y"
+        },
+        {
+          "value": "5y",
+          "display": "5y"
+        }
+      ],
+      "answer": "5y",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1教科書・文字と式",
+        "sourceFile": "kiso_sugaku_mojishiki.json"
+      }
+    },
+    {
+      "id": "kiso_sugaku_mojishiki-085",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "1次式の加減",
+      "prompt": "−xと6xをたすと？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "−1＋6＝5 なので 5xです。",
+      "choices": [
+        {
+          "value": "5x",
+          "display": "5x"
+        },
+        {
+          "value": "4x",
+          "display": "4x"
+        },
+        {
+          "value": "6x",
+          "display": "6x"
+        }
+      ],
+      "answer": "5x",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1教科書・文字と式",
+        "sourceFile": "kiso_sugaku_mojishiki.json"
+      }
+    },
+    {
+      "id": "kiso_sugaku_mojishiki-086",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "1次式の加減",
+      "prompt": "3xと−7xをたすと？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "3＋(−7)＝−4 なので −4xです。",
+      "choices": [
+        {
+          "value": "−2x",
+          "display": "−2x"
+        },
+        {
+          "value": "−4x",
+          "display": "−4x"
+        },
+        {
+          "value": "−5x",
+          "display": "−5x"
+        }
+      ],
+      "answer": "−4x",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1教科書・文字と式",
+        "sourceFile": "kiso_sugaku_mojishiki.json"
+      }
+    },
+    {
+      "id": "kiso_sugaku_mojishiki-087",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "1次式の加減",
+      "prompt": "aと4aをたすと？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "1＋4＝5 なので 5aです。",
+      "choices": [
+        {
+          "value": "4a",
+          "display": "4a"
+        },
+        {
+          "value": "6a",
+          "display": "6a"
+        },
+        {
+          "value": "5a",
+          "display": "5a"
+        }
+      ],
+      "answer": "5a",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1教科書・文字と式",
+        "sourceFile": "kiso_sugaku_mojishiki.json"
+      }
+    },
+    {
+      "id": "kiso_sugaku_mojishiki-088",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "1次式の加減",
+      "prompt": "5xと2xをたすと？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "5＋2＝7 なので 7xです。",
+      "choices": [
+        {
+          "value": "7x",
+          "display": "7x"
+        },
+        {
+          "value": "6x",
+          "display": "6x"
+        },
+        {
+          "value": "8x",
+          "display": "8x"
+        }
+      ],
+      "answer": "7x",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1教科書・文字と式",
+        "sourceFile": "kiso_sugaku_mojishiki.json"
+      }
+    },
+    {
+      "id": "kiso_sugaku_mojishiki-089",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "1次式の加減",
+      "prompt": "−4aとaをたすと？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "−4＋1＝−3 なので −3aです。",
+      "choices": [
+        {
+          "value": "a",
+          "display": "a"
+        },
+        {
+          "value": "−3a",
+          "display": "−3a"
+        },
+        {
+          "value": "−6a",
+          "display": "−6a"
+        }
+      ],
+      "answer": "−3a",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1教科書・文字と式",
+        "sourceFile": "kiso_sugaku_mojishiki.json"
+      }
+    },
+    {
+      "id": "kiso_sugaku_mojishiki-090",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "1次式の加減",
+      "prompt": "6yと3yをたすと？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "6＋3＝9 なので 9yです。",
+      "choices": [
+        {
+          "value": "8y",
+          "display": "8y"
+        },
+        {
+          "value": "10y",
+          "display": "10y"
+        },
+        {
+          "value": "9y",
+          "display": "9y"
+        }
+      ],
+      "answer": "9y",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1教科書・文字と式",
+        "sourceFile": "kiso_sugaku_mojishiki.json"
+      }
+    },
+    {
+      "id": "kiso_sugaku_mojishiki-091",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "1次式の加減",
+      "prompt": "−9xと4xをたすと？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "−9＋4＝−5 なので −5xです。",
+      "choices": [
+        {
+          "value": "−5x",
+          "display": "−5x"
+        },
+        {
+          "value": "−8x",
+          "display": "−8x"
+        },
+        {
+          "value": "−4x",
+          "display": "−4x"
+        }
+      ],
+      "answer": "−5x",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1教科書・文字と式",
+        "sourceFile": "kiso_sugaku_mojishiki.json"
+      }
+    },
+    {
+      "id": "kiso_sugaku_mojishiki-092",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "1次式の加減",
+      "prompt": "7aとaをたすと？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "7＋1＝8 なので 8aです。",
+      "choices": [
+        {
+          "value": "7a",
+          "display": "7a"
+        },
+        {
+          "value": "8a",
+          "display": "8a"
+        },
+        {
+          "value": "9a",
+          "display": "9a"
+        }
+      ],
+      "answer": "8a",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1教科書・文字と式",
+        "sourceFile": "kiso_sugaku_mojishiki.json"
+      }
+    },
+    {
+      "id": "kiso_sugaku_mojishiki-093",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "1次式の加減",
+      "prompt": "4yと−yをたすと？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "4＋(−1)＝3 なので 3yです。",
+      "choices": [
+        {
+          "value": "2y",
+          "display": "2y"
+        },
+        {
+          "value": "4y",
+          "display": "4y"
+        },
+        {
+          "value": "3y",
+          "display": "3y"
+        }
+      ],
+      "answer": "3y",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1教科書・文字と式",
+        "sourceFile": "kiso_sugaku_mojishiki.json"
+      }
+    },
+    {
+      "id": "kiso_sugaku_mojishiki-094",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "1次式の加減",
+      "prompt": "2xと4xをたすと？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "2＋4＝6 なので 6xです。",
+      "choices": [
+        {
+          "value": "6x",
+          "display": "6x"
+        },
+        {
+          "value": "5x",
+          "display": "5x"
+        },
+        {
+          "value": "7x",
+          "display": "7x"
+        }
+      ],
+      "answer": "6x",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1教科書・文字と式",
+        "sourceFile": "kiso_sugaku_mojishiki.json"
+      }
+    },
+    {
+      "id": "kiso_sugaku_mojishiki-095",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "1次式の加減",
+      "prompt": "−7aと4aをたすと？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "−7＋4＝−3 なので −3aです。",
+      "choices": [
+        {
+          "value": "−5a",
+          "display": "−5a"
+        },
+        {
+          "value": "−3a",
+          "display": "−3a"
+        },
+        {
+          "value": "a",
+          "display": "a"
+        }
+      ],
+      "answer": "−3a",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1教科書・文字と式",
+        "sourceFile": "kiso_sugaku_mojishiki.json"
+      }
+    },
+    {
+      "id": "kiso_sugaku_mojishiki-096",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "1次式の加減",
+      "prompt": "3xと5xをたすと？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "3＋5＝8 なので 8xです。",
+      "choices": [
+        {
+          "value": "7x",
+          "display": "7x"
+        },
+        {
+          "value": "9x",
+          "display": "9x"
+        },
+        {
+          "value": "8x",
+          "display": "8x"
+        }
+      ],
+      "answer": "8x",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1教科書・文字と式",
+        "sourceFile": "kiso_sugaku_mojishiki.json"
+      }
+    },
+    {
+      "id": "kiso_sugaku_mojishiki-097",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "1次式の加減",
+      "prompt": "−2aと−aをたすと？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "−2＋(−1)＝−3 なので −3aです。",
+      "choices": [
+        {
+          "value": "−3a",
+          "display": "−3a"
+        },
+        {
+          "value": "−6a",
+          "display": "−6a"
+        },
+        {
+          "value": "2a",
+          "display": "2a"
+        }
+      ],
+      "answer": "−3a",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1教科書・文字と式",
+        "sourceFile": "kiso_sugaku_mojishiki.json"
+      }
+    },
+    {
+      "id": "kiso_sugaku_mojishiki-098",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "1次式の加減",
+      "prompt": "10yと−yをたすと？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "10＋(−1)＝9 なので 9yです。",
+      "choices": [
+        {
+          "value": "8y",
+          "display": "8y"
+        },
+        {
+          "value": "9y",
+          "display": "9y"
+        },
+        {
+          "value": "10y",
+          "display": "10y"
+        }
+      ],
+      "answer": "9y",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1教科書・文字と式",
+        "sourceFile": "kiso_sugaku_mojishiki.json"
+      }
+    },
+    {
+      "id": "kiso_sugaku_mojishiki-099",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "1次式の加減",
+      "prompt": "xと−4xをたすと？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "1＋(−4)＝−3 なので −3xです。",
+      "choices": [
+        {
+          "value": "−2x",
+          "display": "−2x"
+        },
+        {
+          "value": "−x",
+          "display": "−x"
+        },
+        {
+          "value": "−3x",
+          "display": "−3x"
+        }
+      ],
+      "answer": "−3x",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1教科書・文字と式",
+        "sourceFile": "kiso_sugaku_mojishiki.json"
+      }
+    },
+    {
+      "id": "kiso_sugaku_mojishiki-100",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "1次式の加減",
+      "prompt": "8aと−5aをたすと？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "8＋(−5)＝3 なので 3aです。",
+      "choices": [
+        {
+          "value": "3a",
+          "display": "3a"
+        },
+        {
+          "value": "2a",
+          "display": "2a"
+        },
+        {
+          "value": "4a",
+          "display": "4a"
+        }
+      ],
+      "answer": "3a",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1教科書・文字と式",
+        "sourceFile": "kiso_sugaku_mojishiki.json"
+      }
+    },
+    {
+      "id": "kiso_sugaku_mojishiki-101",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "1次式の加減",
+      "prompt": "6xと−2xをたすと？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "6＋(−2)＝4 なので 4xです。",
+      "choices": [
+        {
+          "value": "3x",
+          "display": "3x"
+        },
+        {
+          "value": "4x",
+          "display": "4x"
+        },
+        {
+          "value": "5x",
+          "display": "5x"
+        }
+      ],
+      "answer": "4x",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1教科書・文字と式",
+        "sourceFile": "kiso_sugaku_mojishiki.json"
+      }
+    },
+    {
+      "id": "kiso_sugaku_mojishiki-102",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "1次式の加減",
+      "prompt": "−3yと6yをたすと？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "−3＋6＝3 なので 3yです。",
+      "choices": [
+        {
+          "value": "2y",
+          "display": "2y"
+        },
+        {
+          "value": "4y",
+          "display": "4y"
+        },
+        {
+          "value": "3y",
+          "display": "3y"
+        }
+      ],
+      "answer": "3y",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1教科書・文字と式",
+        "sourceFile": "kiso_sugaku_mojishiki.json"
+      }
+    },
+    {
+      "id": "kiso_sugaku_mojishiki-103",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "1次式の加減",
+      "prompt": "5aと−7aをたすと？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "5＋(−7)＝−2 なので −2aです。",
+      "choices": [
+        {
+          "value": "−2a",
+          "display": "−2a"
+        },
+        {
+          "value": "2a",
+          "display": "2a"
+        },
+        {
+          "value": "−5a",
+          "display": "−5a"
+        }
+      ],
+      "answer": "−2a",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1教科書・文字と式",
+        "sourceFile": "kiso_sugaku_mojishiki.json"
+      }
+    },
+    {
+      "id": "kiso_sugaku_mojishiki-104",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "1次式の加減",
+      "prompt": "2xと7xをたすと？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "2＋7＝9 なので 9xです。",
+      "choices": [
+        {
+          "value": "8x",
+          "display": "8x"
+        },
+        {
+          "value": "9x",
+          "display": "9x"
+        },
+        {
+          "value": "10x",
+          "display": "10x"
+        }
+      ],
+      "answer": "9x",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1教科書・文字と式",
+        "sourceFile": "kiso_sugaku_mojishiki.json"
+      }
+    },
+    {
+      "id": "kiso_sugaku_mojishiki-105",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "1次式の加減",
+      "prompt": "4aと3aをたすと？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "4＋3＝7 なので 7aです。",
+      "choices": [
+        {
+          "value": "6a",
+          "display": "6a"
+        },
+        {
+          "value": "8a",
+          "display": "8a"
+        },
+        {
+          "value": "7a",
+          "display": "7a"
+        }
+      ],
+      "answer": "7a",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1教科書・文字と式",
+        "sourceFile": "kiso_sugaku_mojishiki.json"
+      }
+    },
+    {
+      "id": "kiso_sugaku_mojishiki-106",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "数との乗除",
+      "prompt": "2aの3倍は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "2×3＝6 なので 6aです。",
+      "choices": [
+        {
+          "value": "6a",
+          "display": "6a"
+        },
+        {
+          "value": "5a",
+          "display": "5a"
+        },
+        {
+          "value": "7a",
+          "display": "7a"
+        }
+      ],
+      "answer": "6a",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1教科書・文字と式",
+        "sourceFile": "kiso_sugaku_mojishiki.json"
+      }
+    },
+    {
+      "id": "kiso_sugaku_mojishiki-107",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "数との乗除",
+      "prompt": "4xの−2倍は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "4×−2＝−8 なので −8xです。",
+      "choices": [
+        {
+          "value": "−9x",
+          "display": "−9x"
+        },
+        {
+          "value": "−8x",
+          "display": "−8x"
+        },
+        {
+          "value": "−5x",
+          "display": "−5x"
+        }
+      ],
+      "answer": "−8x",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1教科書・文字と式",
+        "sourceFile": "kiso_sugaku_mojishiki.json"
+      }
+    },
+    {
+      "id": "kiso_sugaku_mojishiki-108",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "数との乗除",
+      "prompt": "−3yの5倍は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "−3×5＝−15 なので −15yです。",
+      "choices": [
+        {
+          "value": "−12y",
+          "display": "−12y"
+        },
+        {
+          "value": "−17y",
+          "display": "−17y"
+        },
+        {
+          "value": "−15y",
+          "display": "−15y"
+        }
+      ],
+      "answer": "−15y",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1教科書・文字と式",
+        "sourceFile": "kiso_sugaku_mojishiki.json"
+      }
+    },
+    {
+      "id": "kiso_sugaku_mojishiki-109",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "数との乗除",
+      "prompt": "−2aの−4倍は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "−2×−4＝8 なので 8aです。",
+      "choices": [
+        {
+          "value": "8a",
+          "display": "8a"
+        },
+        {
+          "value": "7a",
+          "display": "7a"
+        },
+        {
+          "value": "9a",
+          "display": "9a"
+        }
+      ],
+      "answer": "8a",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1教科書・文字と式",
+        "sourceFile": "kiso_sugaku_mojishiki.json"
+      }
+    },
+    {
+      "id": "kiso_sugaku_mojishiki-110",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "数との乗除",
+      "prompt": "xの6倍は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "6倍なので 6x です。",
+      "choices": [
+        {
+          "value": "5x",
+          "display": "5x"
+        },
+        {
+          "value": "6x",
+          "display": "6x"
+        },
+        {
+          "value": "7x",
+          "display": "7x"
+        }
+      ],
+      "answer": "6x",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1教科書・文字と式",
+        "sourceFile": "kiso_sugaku_mojishiki.json"
+      }
+    },
+    {
+      "id": "kiso_sugaku_mojishiki-111",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "数との乗除",
+      "prompt": "5xの−3倍は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "5×−3＝−15 なので −15xです。",
+      "choices": [
+        {
+          "value": "−18x",
+          "display": "−18x"
+        },
+        {
+          "value": "−10x",
+          "display": "−10x"
+        },
+        {
+          "value": "−15x",
+          "display": "−15x"
+        }
+      ],
+      "answer": "−15x",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1教科書・文字と式",
+        "sourceFile": "kiso_sugaku_mojishiki.json"
+      }
+    },
+    {
+      "id": "kiso_sugaku_mojishiki-112",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "数との乗除",
+      "prompt": "−7yの2倍は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "−7×2＝−14 なので −14yです。",
+      "choices": [
+        {
+          "value": "−14y",
+          "display": "−14y"
+        },
+        {
+          "value": "−9y",
+          "display": "−9y"
+        },
+        {
+          "value": "−13y",
+          "display": "−13y"
+        }
+      ],
+      "answer": "−14y",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1教科書・文字と式",
+        "sourceFile": "kiso_sugaku_mojishiki.json"
+      }
+    },
+    {
+      "id": "kiso_sugaku_mojishiki-113",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "数との乗除",
+      "prompt": "2xの−5倍は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "2×−5＝−10 なので −10xです。",
+      "choices": [
+        {
+          "value": "−9x",
+          "display": "−9x"
+        },
+        {
+          "value": "−10x",
+          "display": "−10x"
+        },
+        {
+          "value": "−8x",
+          "display": "−8x"
+        }
+      ],
+      "answer": "−10x",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1教科書・文字と式",
+        "sourceFile": "kiso_sugaku_mojishiki.json"
+      }
+    },
+    {
+      "id": "kiso_sugaku_mojishiki-114",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "数との乗除",
+      "prompt": "3aの4倍は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "3×4＝12 なので 12aです。",
+      "choices": [
+        {
+          "value": "11a",
+          "display": "11a"
+        },
+        {
+          "value": "13a",
+          "display": "13a"
+        },
+        {
+          "value": "12a",
+          "display": "12a"
+        }
+      ],
+      "answer": "12a",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1教科書・文字と式",
+        "sourceFile": "kiso_sugaku_mojishiki.json"
+      }
+    },
+    {
+      "id": "kiso_sugaku_mojishiki-115",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "数との乗除",
+      "prompt": "xの−6倍は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "-6倍なので −6x です。",
+      "choices": [
+        {
+          "value": "−6x",
+          "display": "−6x"
+        },
+        {
+          "value": "−7x",
+          "display": "−7x"
+        },
+        {
+          "value": "−3x",
+          "display": "−3x"
+        }
+      ],
+      "answer": "−6x",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1教科書・文字と式",
+        "sourceFile": "kiso_sugaku_mojishiki.json"
+      }
+    },
+    {
+      "id": "kiso_sugaku_mojishiki-116",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "数との乗除",
+      "prompt": "aの−8倍は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "-8倍なので −8a です。",
+      "choices": [
+        {
+          "value": "−5a",
+          "display": "−5a"
+        },
+        {
+          "value": "−8a",
+          "display": "−8a"
+        },
+        {
+          "value": "−10a",
+          "display": "−10a"
+        }
+      ],
+      "answer": "−8a",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1教科書・文字と式",
+        "sourceFile": "kiso_sugaku_mojishiki.json"
+      }
+    },
+    {
+      "id": "kiso_sugaku_mojishiki-117",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "数との乗除",
+      "prompt": "9xの−2倍は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "9×−2＝−18 なので −18xです。",
+      "choices": [
+        {
+          "value": "−20x",
+          "display": "−20x"
+        },
+        {
+          "value": "−14x",
+          "display": "−14x"
+        },
+        {
+          "value": "−18x",
+          "display": "−18x"
+        }
+      ],
+      "answer": "−18x",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1教科書・文字と式",
+        "sourceFile": "kiso_sugaku_mojishiki.json"
+      }
+    },
+    {
+      "id": "kiso_sugaku_mojishiki-118",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "数との乗除",
+      "prompt": "yの9倍は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "9倍なので 9y です。",
+      "choices": [
+        {
+          "value": "9y",
+          "display": "9y"
+        },
+        {
+          "value": "8y",
+          "display": "8y"
+        },
+        {
+          "value": "10y",
+          "display": "10y"
+        }
+      ],
+      "answer": "9y",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1教科書・文字と式",
+        "sourceFile": "kiso_sugaku_mojishiki.json"
+      }
+    },
+    {
+      "id": "kiso_sugaku_mojishiki-119",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "数との乗除",
+      "prompt": "3aの−7倍は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "3×−7＝−21 なので −21aです。",
+      "choices": [
+        {
+          "value": "−24a",
+          "display": "−24a"
+        },
+        {
+          "value": "−21a",
+          "display": "−21a"
+        },
+        {
+          "value": "−16a",
+          "display": "−16a"
+        }
+      ],
+      "answer": "−21a",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1教科書・文字と式",
+        "sourceFile": "kiso_sugaku_mojishiki.json"
+      }
+    },
+    {
+      "id": "kiso_sugaku_mojishiki-120",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "数との乗除",
+      "prompt": "4xの5倍は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "4×5＝20 なので 20xです。",
+      "choices": [
+        {
+          "value": "19x",
+          "display": "19x"
+        },
+        {
+          "value": "21x",
+          "display": "21x"
+        },
+        {
+          "value": "20x",
+          "display": "20x"
+        }
+      ],
+      "answer": "20x",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1教科書・文字と式",
+        "sourceFile": "kiso_sugaku_mojishiki.json"
+      }
+    },
+    {
+      "id": "kiso_sugaku_mojishiki-121",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "数との乗除",
+      "prompt": "6aを2で割ると？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "係数6÷2 なので 3aです。",
+      "choices": [
+        {
+          "value": "3a",
+          "display": "3a"
+        },
+        {
+          "value": "2a",
+          "display": "2a"
+        },
+        {
+          "value": "4a",
+          "display": "4a"
+        }
+      ],
+      "answer": "3a",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1教科書・文字と式",
+        "sourceFile": "kiso_sugaku_mojishiki.json"
+      }
+    },
+    {
+      "id": "kiso_sugaku_mojishiki-122",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "数との乗除",
+      "prompt": "8xを4で割ると？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "係数8÷4 なので 2xです。",
+      "choices": [
+        {
+          "value": "x",
+          "display": "x"
+        },
+        {
+          "value": "2x",
+          "display": "2x"
+        },
+        {
+          "value": "3x",
+          "display": "3x"
+        }
+      ],
+      "answer": "2x",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1教科書・文字と式",
+        "sourceFile": "kiso_sugaku_mojishiki.json"
+      }
+    },
+    {
+      "id": "kiso_sugaku_mojishiki-123",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "数との乗除",
+      "prompt": "−10yを5で割ると？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "係数-10÷5 なので −2yです。",
+      "choices": [
+        {
+          "value": "−4y",
+          "display": "−4y"
+        },
+        {
+          "value": "2y",
+          "display": "2y"
+        },
+        {
+          "value": "−2y",
+          "display": "−2y"
+        }
+      ],
+      "answer": "−2y",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1教科書・文字と式",
+        "sourceFile": "kiso_sugaku_mojishiki.json"
+      }
+    },
+    {
+      "id": "kiso_sugaku_mojishiki-124",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "数との乗除",
+      "prompt": "−12aを3で割ると？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "係数-12÷3 なので −4aです。",
+      "choices": [
+        {
+          "value": "−4a",
+          "display": "−4a"
+        },
+        {
+          "value": "−6a",
+          "display": "−6a"
+        },
+        {
+          "value": "−7a",
+          "display": "−7a"
+        }
+      ],
+      "answer": "−4a",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1教科書・文字と式",
+        "sourceFile": "kiso_sugaku_mojishiki.json"
+      }
+    },
+    {
+      "id": "kiso_sugaku_mojishiki-125",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "数との乗除",
+      "prompt": "15xを3で割ると？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "係数15÷3 なので 5xです。",
+      "choices": [
+        {
+          "value": "4x",
+          "display": "4x"
+        },
+        {
+          "value": "5x",
+          "display": "5x"
+        },
+        {
+          "value": "6x",
+          "display": "6x"
+        }
+      ],
+      "answer": "5x",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1教科書・文字と式",
+        "sourceFile": "kiso_sugaku_mojishiki.json"
+      }
+    },
+    {
+      "id": "kiso_sugaku_mojishiki-126",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "数との乗除",
+      "prompt": "−20yを4で割ると？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "係数-20÷4 なので −5yです。",
+      "choices": [
+        {
+          "value": "−8y",
+          "display": "−8y"
+        },
+        {
+          "value": "−4y",
+          "display": "−4y"
+        },
+        {
+          "value": "−5y",
+          "display": "−5y"
+        }
+      ],
+      "answer": "−5y",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1教科書・文字と式",
+        "sourceFile": "kiso_sugaku_mojishiki.json"
+      }
+    },
+    {
+      "id": "kiso_sugaku_mojishiki-127",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "数との乗除",
+      "prompt": "18aを6で割ると？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "係数18÷6 なので 3aです。",
+      "choices": [
+        {
+          "value": "3a",
+          "display": "3a"
+        },
+        {
+          "value": "2a",
+          "display": "2a"
+        },
+        {
+          "value": "4a",
+          "display": "4a"
+        }
+      ],
+      "answer": "3a",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1教科書・文字と式",
+        "sourceFile": "kiso_sugaku_mojishiki.json"
+      }
+    },
+    {
+      "id": "kiso_sugaku_mojishiki-128",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "数との乗除",
+      "prompt": "−14xを7で割ると？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "係数-14÷7 なので −2xです。",
+      "choices": [
+        {
+          "value": "−3x",
+          "display": "−3x"
+        },
+        {
+          "value": "−2x",
+          "display": "−2x"
+        },
+        {
+          "value": "x",
+          "display": "x"
+        }
+      ],
+      "answer": "−2x",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1教科書・文字と式",
+        "sourceFile": "kiso_sugaku_mojishiki.json"
+      }
+    },
+    {
+      "id": "kiso_sugaku_mojishiki-129",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "数との乗除",
+      "prompt": "9yを3で割ると？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "係数9÷3 なので 3yです。",
+      "choices": [
+        {
+          "value": "2y",
+          "display": "2y"
+        },
+        {
+          "value": "4y",
+          "display": "4y"
+        },
+        {
+          "value": "3y",
+          "display": "3y"
+        }
+      ],
+      "answer": "3y",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1教科書・文字と式",
+        "sourceFile": "kiso_sugaku_mojishiki.json"
+      }
+    },
+    {
+      "id": "kiso_sugaku_mojishiki-130",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "数との乗除",
+      "prompt": "−16aを8で割ると？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "係数-16÷8 なので −2aです。",
+      "choices": [
+        {
+          "value": "−2a",
+          "display": "−2a"
+        },
+        {
+          "value": "−4a",
+          "display": "−4a"
+        },
+        {
+          "value": "2a",
+          "display": "2a"
+        }
+      ],
+      "answer": "−2a",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1教科書・文字と式",
+        "sourceFile": "kiso_sugaku_mojishiki.json"
+      }
+    },
+    {
+      "id": "kiso_sugaku_mojishiki-131",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "数量を文字式で表す",
+      "prompt": "1個a円の飴を4個買う代金は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "a円を4個分なので 4a です。",
+      "choices": [
+        {
+          "value": "3a",
+          "display": "3a"
+        },
+        {
+          "value": "4a",
+          "display": "4a"
+        },
+        {
+          "value": "5a",
+          "display": "5a"
+        }
+      ],
+      "answer": "4a",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1教科書・文字と式",
+        "sourceFile": "kiso_sugaku_mojishiki.json"
+      }
+    },
+    {
+      "id": "kiso_sugaku_mojishiki-132",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "数量を文字式で表す",
+      "prompt": "1班x人の班が3班あるときの人数は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "x人が3班なので 3x です。",
+      "choices": [
+        {
+          "value": "2x",
+          "display": "2x"
+        },
+        {
+          "value": "4x",
+          "display": "4x"
+        },
+        {
+          "value": "3x",
+          "display": "3x"
+        }
+      ],
+      "answer": "3x",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1教科書・文字と式",
+        "sourceFile": "kiso_sugaku_mojishiki.json"
+      }
+    },
+    {
+      "id": "kiso_sugaku_mojishiki-133",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "数量を文字式で表す",
+      "prompt": "1本b円の鉛筆を5本買う金額は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "b円を5本分なので 5b です。",
+      "choices": [
+        {
+          "value": "5b",
+          "display": "5b"
+        },
+        {
+          "value": "4b",
+          "display": "4b"
+        },
+        {
+          "value": "6b",
+          "display": "6b"
+        }
+      ],
+      "answer": "5b",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1教科書・文字と式",
+        "sourceFile": "kiso_sugaku_mojishiki.json"
+      }
+    },
+    {
+      "id": "kiso_sugaku_mojishiki-134",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "数量を文字式で表す",
+      "prompt": "1辺xcmの正方形の周の長さは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "1辺xcmの4倍で 4x です。",
+      "choices": [
+        {
+          "value": "3x",
+          "display": "3x"
+        },
+        {
+          "value": "4x",
+          "display": "4x"
+        },
+        {
+          "value": "5x",
+          "display": "5x"
+        }
+      ],
+      "answer": "4x",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1教科書・文字と式",
+        "sourceFile": "kiso_sugaku_mojishiki.json"
+      }
+    },
+    {
+      "id": "kiso_sugaku_mojishiki-135",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "数量を文字式で表す",
+      "prompt": "時速a kmの3時間の道のりは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "1時間a kmの3倍で 3a です。",
+      "choices": [
+        {
+          "value": "2a",
+          "display": "2a"
+        },
+        {
+          "value": "4a",
+          "display": "4a"
+        },
+        {
+          "value": "3a",
+          "display": "3a"
+        }
+      ],
+      "answer": "3a",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1教科書・文字と式",
+        "sourceFile": "kiso_sugaku_mojishiki.json"
+      }
+    },
+    {
+      "id": "kiso_sugaku_mojishiki-136",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "数量を文字式で表す",
+      "prompt": "1個50円のx個の値段は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "50円をx個分なので 50x です。",
+      "choices": [
+        {
+          "value": "50x",
+          "display": "50x"
+        },
+        {
+          "value": "49x",
+          "display": "49x"
+        },
+        {
+          "value": "51x",
+          "display": "51x"
+        }
+      ],
+      "answer": "50x",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1教科書・文字と式",
+        "sourceFile": "kiso_sugaku_mojishiki.json"
+      }
+    },
+    {
+      "id": "kiso_sugaku_mojishiki-137",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "数量を文字式で表す",
+      "prompt": "縦xcm横3cmの面積は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "x×3 なので 3x です。",
+      "choices": [
+        {
+          "value": "2x",
+          "display": "2x"
+        },
+        {
+          "value": "3x",
+          "display": "3x"
+        },
+        {
+          "value": "4x",
+          "display": "4x"
+        }
+      ],
+      "answer": "3x",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1教科書・文字と式",
+        "sourceFile": "kiso_sugaku_mojishiki.json"
+      }
+    },
+    {
+      "id": "kiso_sugaku_mojishiki-138",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "数量を文字式で表す",
+      "prompt": "a個ずつ5回取った個数は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "a個が5回で 5a です。",
+      "choices": [
+        {
+          "value": "4a",
+          "display": "4a"
+        },
+        {
+          "value": "6a",
+          "display": "6a"
+        },
+        {
+          "value": "5a",
+          "display": "5a"
+        }
+      ],
+      "answer": "5a",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1教科書・文字と式",
+        "sourceFile": "kiso_sugaku_mojishiki.json"
+      }
+    },
+    {
+      "id": "kiso_sugaku_mojishiki-139",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "数量を文字式で表す",
+      "prompt": "1周x mの道を4周する距離は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "x mを4周なので 4x です。",
+      "choices": [
+        {
+          "value": "4x",
+          "display": "4x"
+        },
+        {
+          "value": "3x",
+          "display": "3x"
+        },
+        {
+          "value": "5x",
+          "display": "5x"
+        }
+      ],
+      "answer": "4x",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1教科書・文字と式",
+        "sourceFile": "kiso_sugaku_mojishiki.json"
+      }
+    },
+    {
+      "id": "kiso_sugaku_mojishiki-140",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "数量を文字式で表す",
+      "prompt": "1箱y個の箱が6箱ある個数は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "y個が6箱なので 6y です。",
+      "choices": [
+        {
+          "value": "5y",
+          "display": "5y"
+        },
+        {
+          "value": "6y",
+          "display": "6y"
+        },
+        {
+          "value": "7y",
+          "display": "7y"
+        }
+      ],
+      "answer": "6y",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1教科書・文字と式",
+        "sourceFile": "kiso_sugaku_mojishiki.json"
+      }
+    },
+    {
+      "id": "kiso_sugaku_mojishiki-141",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "数量を文字式で表す",
+      "prompt": "年齢がa歳の3年後は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "aに3を足して a+3 です。",
+      "choices": [
+        {
+          "value": "a+2",
+          "display": "a+2"
+        },
+        {
+          "value": "a+4",
+          "display": "a+4"
+        },
+        {
+          "value": "a+3",
+          "display": "a+3"
+        }
+      ],
+      "answer": "a+3",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1教科書・文字と式",
+        "sourceFile": "kiso_sugaku_mojishiki.json"
+      }
+    },
+    {
+      "id": "kiso_sugaku_mojishiki-142",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "数量を文字式で表す",
+      "prompt": "1ページx行の10ページの行数は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "x行が10ページで 10x です。",
+      "choices": [
+        {
+          "value": "10x",
+          "display": "10x"
+        },
+        {
+          "value": "9x",
+          "display": "9x"
+        },
+        {
+          "value": "11x",
+          "display": "11x"
+        }
+      ],
+      "answer": "10x",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1教科書・文字と式",
+        "sourceFile": "kiso_sugaku_mojishiki.json"
+      }
+    },
+    {
+      "id": "kiso_sugaku_mojishiki-143",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "数量を文字式で表す",
+      "prompt": "1分a mの7分間の進む道は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "a mが7分で 7a です。",
+      "choices": [
+        {
+          "value": "6a",
+          "display": "6a"
+        },
+        {
+          "value": "7a",
+          "display": "7a"
+        },
+        {
+          "value": "8a",
+          "display": "8a"
+        }
+      ],
+      "answer": "7a",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1教科書・文字と式",
+        "sourceFile": "kiso_sugaku_mojishiki.json"
+      }
+    },
+    {
+      "id": "kiso_sugaku_mojishiki-144",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "数量を文字式で表す",
+      "prompt": "平行四辺形で底辺x cm高さ5 cmの面積は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "底×高さで 5x です。",
+      "choices": [
+        {
+          "value": "4x",
+          "display": "4x"
+        },
+        {
+          "value": "6x",
+          "display": "6x"
+        },
+        {
+          "value": "5x",
+          "display": "5x"
+        }
+      ],
+      "answer": "5x",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1教科書・文字と式",
+        "sourceFile": "kiso_sugaku_mojishiki.json"
+      }
+    },
+    {
+      "id": "kiso_sugaku_mojishiki-145",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "数量を文字式で表す",
+      "prompt": "時給b円の8時間の給料は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "b円×8時間で 8b です。",
+      "choices": [
+        {
+          "value": "8b",
+          "display": "8b"
+        },
+        {
+          "value": "7b",
+          "display": "7b"
+        },
+        {
+          "value": "9b",
+          "display": "9b"
+        }
+      ],
+      "answer": "8b",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1教科書・文字と式",
+        "sourceFile": "kiso_sugaku_mojishiki.json"
+      }
+    },
+    {
+      "id": "kiso_sugaku_mojishiki-146",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "数量を文字式で表す",
+      "prompt": "1個x円の商品を2個買う代金は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "x円を2個で 2x です。",
+      "choices": [
+        {
+          "value": "x",
+          "display": "x"
+        },
+        {
+          "value": "2x",
+          "display": "2x"
+        },
+        {
+          "value": "3x",
+          "display": "3x"
+        }
+      ],
+      "answer": "2x",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1教科書・文字と式",
+        "sourceFile": "kiso_sugaku_mojishiki.json"
+      }
+    },
+    {
+      "id": "kiso_sugaku_mojishiki-147",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "数量を文字式で表す",
+      "prompt": "幅a cmの3本分の長さは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "a cmを3倍して 3a です。",
+      "choices": [
+        {
+          "value": "2a",
+          "display": "2a"
+        },
+        {
+          "value": "4a",
+          "display": "4a"
+        },
+        {
+          "value": "3a",
+          "display": "3a"
+        }
+      ],
+      "answer": "3a",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1教科書・文字と式",
+        "sourceFile": "kiso_sugaku_mojishiki.json"
+      }
+    },
+    {
+      "id": "kiso_sugaku_mojishiki-148",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "数量を文字式で表す",
+      "prompt": "1袋x個が4袋の個数は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "x個が4袋で 4x です。",
+      "choices": [
+        {
+          "value": "4x",
+          "display": "4x"
+        },
+        {
+          "value": "3x",
+          "display": "3x"
+        },
+        {
+          "value": "5x",
+          "display": "5x"
+        }
+      ],
+      "answer": "4x",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1教科書・文字と式",
+        "sourceFile": "kiso_sugaku_mojishiki.json"
+      }
+    },
+    {
+      "id": "kiso_sugaku_mojishiki-149",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "数量を文字式で表す",
+      "prompt": "一辺y cmの正三角形の周は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "y cmを3辺分で 3y です。",
+      "choices": [
+        {
+          "value": "2y",
+          "display": "2y"
+        },
+        {
+          "value": "3y",
+          "display": "3y"
+        },
+        {
+          "value": "4y",
+          "display": "4y"
+        }
+      ],
+      "answer": "3y",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1教科書・文字と式",
+        "sourceFile": "kiso_sugaku_mojishiki.json"
+      }
+    },
+    {
+      "id": "kiso_sugaku_mojishiki-150",
+      "kind": "fixed",
+      "grade": "中1",
+      "difficulty": null,
+      "category": "数量を文字式で表す",
+      "prompt": "毎日aページの5日分は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "aページが5日で 5a です。",
+      "choices": [
+        {
+          "value": "4a",
+          "display": "4a"
+        },
+        {
+          "value": "6a",
+          "display": "6a"
+        },
+        {
+          "value": "5a",
+          "display": "5a"
+        }
+      ],
+      "answer": "5a",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1教科書・文字と式",
+        "sourceFile": "kiso_sugaku_mojishiki.json"
+      }
+    }
+  ]
+}

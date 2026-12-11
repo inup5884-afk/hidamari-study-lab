@@ -1,0 +1,3000 @@
+{
+  "schemaVersion": 1,
+  "pack": {
+    "id": "study.content.map_reading",
+    "version": 1,
+    "title": "地図記号と地形図",
+    "mode": "single",
+    "gradeBand": [
+      "中2",
+      "中3",
+      "高1"
+    ],
+    "settings": {
+      "choiceCount": 3,
+      "shuffleEachPresentation": true
+    },
+    "source": {
+      "path": "content/map_reading.json",
+      "adoptionStatus": "DONE"
+    }
+  },
+  "items": [
+    {
+      "id": "map_reading-001",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "地図記号",
+      "prompt": "「卍」の地図記号が表す施設は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "仏教の印である卍（まんじ）を図案化した記号は寺院を表します。神社は鳥居の形、城跡は城郭をかたどった記号で表されます。",
+      "choices": [
+        {
+          "value": "寺院",
+          "display": "寺院"
+        },
+        {
+          "value": "神社",
+          "display": "神社"
+        },
+        {
+          "value": "城跡",
+          "display": "城跡"
+        }
+      ],
+      "answer": "寺院",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "国土地理院 地図記号一覧",
+        "sourceFile": "map_reading.json"
+      }
+    },
+    {
+      "id": "map_reading-002",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "地図記号",
+      "prompt": "「〒」を丸で囲んだ地図記号が表す施設は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "郵便記号の「〒」を丸で囲んだ記号は郵便局を表します。銀行には専用の地図記号がなく、図書館は開いた本の形で表されます。",
+      "choices": [
+        {
+          "value": "銀行",
+          "display": "銀行"
+        },
+        {
+          "value": "郵便局",
+          "display": "郵便局"
+        },
+        {
+          "value": "図書館",
+          "display": "図書館"
+        }
+      ],
+      "answer": "郵便局",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "国土地理院 地図記号一覧",
+        "sourceFile": "map_reading.json"
+      }
+    },
+    {
+      "id": "map_reading-003",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "地図記号",
+      "prompt": "漢字の「文」をかたどった地図記号が表す学校は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "漢字の「文」の記号は小学校・中学校（小中一貫校を含む）を表します。高等学校は「文」を丸で囲んだ記号で表されます。",
+      "choices": [
+        {
+          "value": "幼稚園",
+          "display": "幼稚園"
+        },
+        {
+          "value": "高等学校",
+          "display": "高等学校"
+        },
+        {
+          "value": "小・中学校",
+          "display": "小・中学校"
+        }
+      ],
+      "answer": "小・中学校",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "国土地理院 地図記号一覧",
+        "sourceFile": "map_reading.json"
+      }
+    },
+    {
+      "id": "map_reading-004",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "地図記号",
+      "prompt": "「文」の字を丸（○）で囲んだ地図記号が表す学校は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「文」を丸で囲んだ記号は高等学校（中高一貫校などを含む）を表します。小・中学校は丸囲みのない「文」の記号で表されます。",
+      "choices": [
+        {
+          "value": "高等学校",
+          "display": "高等学校"
+        },
+        {
+          "value": "小・中学校",
+          "display": "小・中学校"
+        },
+        {
+          "value": "特別支援学校",
+          "display": "特別支援学校"
+        }
+      ],
+      "answer": "高等学校",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "国土地理院 地図記号一覧",
+        "sourceFile": "map_reading.json"
+      }
+    },
+    {
+      "id": "map_reading-005",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "地図記号",
+      "prompt": "二重丸（◎）の地図記号が表す行政機関は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "二重丸（◎）の記号は市役所（東京23区の区役所を含む）を表します。町村役場や政令指定都市の区役所は一重の丸（〇）で表されます。",
+      "choices": [
+        {
+          "value": "町村役場",
+          "display": "町村役場"
+        },
+        {
+          "value": "市役所",
+          "display": "市役所"
+        },
+        {
+          "value": "消防署",
+          "display": "消防署"
+        }
+      ],
+      "answer": "市役所",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "国土地理院 地図記号一覧",
+        "sourceFile": "map_reading.json"
+      }
+    },
+    {
+      "id": "map_reading-006",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "地図記号",
+      "prompt": "一重の丸（〇）の地図記号が表す行政機関は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "一重の丸（〇）の記号は町村役場（政令指定都市の区役所を含む）を表します。市役所や東京23区の区役所は二重丸（◎）で表されます。",
+      "choices": [
+        {
+          "value": "市役所",
+          "display": "市役所"
+        },
+        {
+          "value": "警察署",
+          "display": "警察署"
+        },
+        {
+          "value": "町村役場",
+          "display": "町村役場"
+        }
+      ],
+      "answer": "町村役場",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "国土地理院 地図記号一覧",
+        "sourceFile": "map_reading.json"
+      }
+    },
+    {
+      "id": "map_reading-007",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "地図記号",
+      "prompt": "入口に立つ鳥居の形を図案化した地図記号が表すものは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "神社の参道入口などに立つ鳥居の形を図案化した記号は神社を表します。寺院は「卍」、博物館は建物を横から見た記号で表されます。",
+      "choices": [
+        {
+          "value": "神社",
+          "display": "神社"
+        },
+        {
+          "value": "寺院",
+          "display": "寺院"
+        },
+        {
+          "value": "博物館",
+          "display": "博物館"
+        }
+      ],
+      "answer": "神社",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "国土地理院 地図記号一覧",
+        "sourceFile": "map_reading.json"
+      }
+    },
+    {
+      "id": "map_reading-008",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "地図記号",
+      "prompt": "湯つぼから3本の湯気が立つ様子を図案化した地図記号は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "湯つぼと立ち上る3本の湯気を図案化した記号は温泉（鉱泉を含む）を表します。灯台は光を放つ塔の形、噴火口は特別な地形記号で表されます。",
+      "choices": [
+        {
+          "value": "噴火口",
+          "display": "噴火口"
+        },
+        {
+          "value": "温泉",
+          "display": "温泉"
+        },
+        {
+          "value": "灯台",
+          "display": "灯台"
+        }
+      ],
+      "answer": "温泉",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "国土地理院 地図記号一覧",
+        "sourceFile": "map_reading.json"
+      }
+    },
+    {
+      "id": "map_reading-009",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "地図記号",
+      "prompt": "交差させた警棒（×）を丸で囲まずに表す地図記号の施設は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "警棒を交差させた「×」を丸で囲まない記号は交番（駐在所を含む）を表します。警棒の記号を丸で囲んだものは警察署を表します。",
+      "choices": [
+        {
+          "value": "警察署",
+          "display": "警察署"
+        },
+        {
+          "value": "消防署",
+          "display": "消防署"
+        },
+        {
+          "value": "交番",
+          "display": "交番"
+        }
+      ],
+      "answer": "交番",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "国土地理院 地図記号一覧",
+        "sourceFile": "map_reading.json"
+      }
+    },
+    {
+      "id": "map_reading-010",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "地図記号",
+      "prompt": "交差させた警棒（×）を丸（○）で囲んだ地図記号が表す施設は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "交差させた警棒を丸で囲んだ記号は警察署を表します。丸で囲まない「×」は交番、高札をかたどった記号は裁判所を表します。",
+      "choices": [
+        {
+          "value": "警察署",
+          "display": "警察署"
+        },
+        {
+          "value": "交番",
+          "display": "交番"
+        },
+        {
+          "value": "裁判所",
+          "display": "裁判所"
+        }
+      ],
+      "answer": "警察署",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "国土地理院 地図記号一覧",
+        "sourceFile": "map_reading.json"
+      }
+    },
+    {
+      "id": "map_reading-011",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "地図記号",
+      "prompt": "江戸時代の火消しの道具「さすまた」を図案化した「Y」に似た形の地図記号は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "延焼を防ぐために建物を倒すのに使われた「さすまた」を図案化した記号は消防署を表します。警察署は交差した警棒、保健所は丸い輪の中に十字を含む記号です。",
+      "choices": [
+        {
+          "value": "警察署",
+          "display": "警察署"
+        },
+        {
+          "value": "消防署",
+          "display": "消防署"
+        },
+        {
+          "value": "保健所",
+          "display": "保健所"
+        }
+      ],
+      "answer": "消防署",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "国土地理院 地図記号一覧",
+        "sourceFile": "map_reading.json"
+      }
+    },
+    {
+      "id": "map_reading-012",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "地図記号",
+      "prompt": "丸い小さな点が3つ三角に並ぶ地図記号が表す土地は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "お茶の実の断面を図案化した3つの小さい点の記号は茶畑を表します。果樹園は果実の形、畑は二葉の芽の形を図案化しています。",
+      "choices": [
+        {
+          "value": "果樹園",
+          "display": "果樹園"
+        },
+        {
+          "value": "畑",
+          "display": "畑"
+        },
+        {
+          "value": "茶畑",
+          "display": "茶畑"
+        }
+      ],
+      "answer": "茶畑",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "国土地理院 地図記号一覧",
+        "sourceFile": "map_reading.json"
+      }
+    },
+    {
+      "id": "map_reading-013",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "地図記号",
+      "prompt": "木に実る果実を横から見た形を図案化した地図記号が表す土地は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "りんごやみかんなどの果実をかたどった記号は果樹園を表します。茶畑は3つの小さい点、広葉樹林は丸みのある木の形を図案化した記号です。",
+      "choices": [
+        {
+          "value": "果樹園",
+          "display": "果樹園"
+        },
+        {
+          "value": "茶畑",
+          "display": "茶畑"
+        },
+        {
+          "value": "広葉樹林",
+          "display": "広葉樹林"
+        }
+      ],
+      "answer": "果樹園",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "国土地理院 地図記号一覧",
+        "sourceFile": "map_reading.json"
+      }
+    },
+    {
+      "id": "map_reading-014",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "地図記号",
+      "prompt": "地面から発芽した葉の形を図案化した「v」字形の記号が並ぶ地図記号は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "発芽した葉のかたちを図案化した記号が並ぶ場所は畑（野菜や麦などを栽培する土地）を表します。田は稲を刈り取ったあとの形、荒地は雑草が生えた様子を表す記号です。",
+      "choices": [
+        {
+          "value": "田",
+          "display": "田"
+        },
+        {
+          "value": "畑",
+          "display": "畑"
+        },
+        {
+          "value": "荒地",
+          "display": "荒地"
+        }
+      ],
+      "answer": "畑",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "国土地理院 地図記号一覧",
+        "sourceFile": "map_reading.json"
+      }
+    },
+    {
+      "id": "map_reading-015",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "地図記号",
+      "prompt": "稲を刈り取ったあとの切り株（2本の短い縦線）をかたどった地図記号が表す土地は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "稲を刈り取ったあとの様子を図案化した記号は田（水田）を表します。畑は発芽した葉の形、竹林は竹とその影を図案化した記号で表されます。",
+      "choices": [
+        {
+          "value": "畑",
+          "display": "畑"
+        },
+        {
+          "value": "竹林",
+          "display": "竹林"
+        },
+        {
+          "value": "田",
+          "display": "田"
+        }
+      ],
+      "answer": "田",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "国土地理院 地図記号一覧",
+        "sourceFile": "map_reading.json"
+      }
+    },
+    {
+      "id": "map_reading-016",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "地図記号",
+      "prompt": "五角形の枠の中に十字が入り、旧陸軍の衛生隊の印をもとにした地図記号は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "旧陸軍衛生隊の印をもとにした五角形と十字の記号は病院（救急病院や救急診療所）を表します。図書館は開いた本、老人ホームは家と杖を組み合わせた記号です。",
+      "choices": [
+        {
+          "value": "病院",
+          "display": "病院"
+        },
+        {
+          "value": "図書館",
+          "display": "図書館"
+        },
+        {
+          "value": "老人ホーム",
+          "display": "老人ホーム"
+        }
+      ],
+      "answer": "病院",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "国土地理院 地図記号一覧",
+        "sourceFile": "map_reading.json"
+      }
+    },
+    {
+      "id": "map_reading-017",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "地図記号",
+      "prompt": "「そろばんの玉」と軸を図案化した地図記号が表す国の機関は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "税金の計算に使われたそろばんの玉を図案化した記号は税務署を表します。裁判所は高札の形、市役所は二重丸（◎）で表されます。",
+      "choices": [
+        {
+          "value": "裁判所",
+          "display": "裁判所"
+        },
+        {
+          "value": "税務署",
+          "display": "税務署"
+        },
+        {
+          "value": "市役所",
+          "display": "市役所"
+        }
+      ],
+      "answer": "税務署",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "国土地理院 地図記号一覧",
+        "sourceFile": "map_reading.json"
+      }
+    },
+    {
+      "id": "map_reading-018",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "地図記号",
+      "prompt": "法令や判決を知らせる昔の「高札（こうさつ）」を図案化した地図記号が表す機関は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "昔の掲示板である高札の形を図案化した記号は裁判所を表します。税務署はそろばんの玉、警察署は丸で囲んだ交差警棒の記号です。",
+      "choices": [
+        {
+          "value": "税務署",
+          "display": "税務署"
+        },
+        {
+          "value": "警察署",
+          "display": "警察署"
+        },
+        {
+          "value": "裁判所",
+          "display": "裁判所"
+        }
+      ],
+      "answer": "裁判所",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "国土地理院 地図記号一覧",
+        "sourceFile": "map_reading.json"
+      }
+    },
+    {
+      "id": "map_reading-019",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "地図記号",
+      "prompt": "平成14年（2002年）に追加された、開いた本の形をかたどった地図記号が表す施設は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "少し傾けて開いた本の形を図案化した記号は図書館（公立図書館）を表します。博物館は東京国立博物館を横から見た形、小・中学校は「文」の記号です。",
+      "choices": [
+        {
+          "value": "図書館",
+          "display": "図書館"
+        },
+        {
+          "value": "博物館",
+          "display": "博物館"
+        },
+        {
+          "value": "小・中学校",
+          "display": "小・中学校"
+        }
+      ],
+      "answer": "図書館",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "国土地理院 地図記号一覧（2002年追加）",
+        "sourceFile": "map_reading.json"
+      }
+    },
+    {
+      "id": "map_reading-020",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "地図記号",
+      "prompt": "平成14年に追加された地図記号で、建物を横から見た形をもとにした文化施設は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "建物の外観を横から見た形をもとに作られた記号は博物館（美術館を含む）を表します。図書館は開いた本の形、城跡は城郭の記号で表されます。",
+      "choices": [
+        {
+          "value": "図書館",
+          "display": "図書館"
+        },
+        {
+          "value": "博物館",
+          "display": "博物館"
+        },
+        {
+          "value": "城跡",
+          "display": "城跡"
+        }
+      ],
+      "answer": "博物館",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "国土地理院 地図記号一覧（2002年追加）",
+        "sourceFile": "map_reading.json"
+      }
+    },
+    {
+      "id": "map_reading-021",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "地図記号",
+      "prompt": "平成18年（2006年）に小中学生の公募で選ばれ、家の中に杖を組み合わせた地図記号は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "家のかたちと杖を組み合わせた記号は、2006年に公募で採用された老人ホームの地図記号です。病院は五角形に十字、保健所は円の中に十字を含む記号で表されます。",
+      "choices": [
+        {
+          "value": "病院",
+          "display": "病院"
+        },
+        {
+          "value": "保健所",
+          "display": "保健所"
+        },
+        {
+          "value": "老人ホーム",
+          "display": "老人ホーム"
+        }
+      ],
+      "answer": "老人ホーム",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "国土地理院 地図記号一覧（2006年追加）",
+        "sourceFile": "map_reading.json"
+      }
+    },
+    {
+      "id": "map_reading-022",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "地図記号",
+      "prompt": "平成18年に公募で選ばれた、風の力を利用する設備を表す地図記号は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「風車」は、発電を目的に設置され、特に高くそびえて目標となる風車を表します。水力・火力・原子力などの発電所や変電所は、歯車と回路を表す「発電所等」の記号で表示されます。",
+      "choices": [
+        {
+          "value": "風車",
+          "display": "風車"
+        },
+        {
+          "value": "発電所等",
+          "display": "発電所等"
+        },
+        {
+          "value": "灯台",
+          "display": "灯台"
+        }
+      ],
+      "answer": "風車",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "国土地理院 地図記号一覧（2006年追加）",
+        "sourceFile": "map_reading.json"
+      }
+    },
+    {
+      "id": "map_reading-023",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "地図記号",
+      "prompt": "津波や洪水の教訓を後世に伝える石ぶみを表す、2019年新設の地図記号は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "津波や洪水などの教訓を伝える石碑等を示すため、2019年に「自然災害伝承碑」の記号が制定されました。記念碑の記号に碑文を表す縦線を加えたデザインになっています。",
+      "choices": [
+        {
+          "value": "史跡・名勝・天然記念物",
+          "display": "史跡・名勝・天然記念物"
+        },
+        {
+          "value": "自然災害伝承碑",
+          "display": "自然災害伝承碑"
+        },
+        {
+          "value": "城跡",
+          "display": "城跡"
+        }
+      ],
+      "answer": "自然災害伝承碑",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "国土地理院 2万5千分1地形図図式（2019年改正）",
+        "sourceFile": "map_reading.json"
+      }
+    },
+    {
+      "id": "map_reading-024",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "地図記号",
+      "prompt": "三角形の中に点がある地図記号で、山頂などに置かれ位置と標高の基準となるものは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "三角形の中に点がある記号は三角点で、見晴らしのよい山頂などに設置されます。四角形の中に点がある記号は、主に道路沿いに置かれる水準点です。",
+      "choices": [
+        {
+          "value": "水準点",
+          "display": "水準点"
+        },
+        {
+          "value": "電子基準点",
+          "display": "電子基準点"
+        },
+        {
+          "value": "三角点",
+          "display": "三角点"
+        }
+      ],
+      "answer": "三角点",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "国土地理院 地図記号一覧",
+        "sourceFile": "map_reading.json"
+      }
+    },
+    {
+      "id": "map_reading-025",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "縮尺と等高線",
+      "prompt": "縮尺2万5千分の1の地形図で、地図上の1cmは実際の距離で何mか？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "1cmの2万5千倍は25,000cmです。1mは100cmなので100で割ると250mになります。",
+      "choices": [
+        {
+          "value": "250m",
+          "display": "250m"
+        },
+        {
+          "value": "25m",
+          "display": "25m"
+        },
+        {
+          "value": "2500m",
+          "display": "2500m"
+        }
+      ],
+      "answer": "250m",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学地理教科書・2万5千分1地形図",
+        "sourceFile": "map_reading.json"
+      }
+    },
+    {
+      "id": "map_reading-026",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "縮尺と等高線",
+      "prompt": "縮尺5万分の1の地形図で、地図上の1cmは実際の距離で何mか？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "1cmの5万倍は50,000cmです。1mは100cmなので100で割ると500mになります。",
+      "choices": [
+        {
+          "value": "50m",
+          "display": "50m"
+        },
+        {
+          "value": "500m",
+          "display": "500m"
+        },
+        {
+          "value": "5000m",
+          "display": "5000m"
+        }
+      ],
+      "answer": "500m",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学地理教科書・5万分1地形図",
+        "sourceFile": "map_reading.json"
+      }
+    },
+    {
+      "id": "map_reading-027",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "縮尺と等高線",
+      "prompt": "縮尺2万5千分の1の地形図で、地図上の4cmは実際の距離で何kmか？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "2万5千分の1の地図では1cmが実際の250mにあたるため、4cmは250m×4＝1000m＝1kmになります。",
+      "choices": [
+        {
+          "value": "2km",
+          "display": "2km"
+        },
+        {
+          "value": "10km",
+          "display": "10km"
+        },
+        {
+          "value": "1km",
+          "display": "1km"
+        }
+      ],
+      "answer": "1km",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学地理教科書・2万5千分1地形図",
+        "sourceFile": "map_reading.json"
+      }
+    },
+    {
+      "id": "map_reading-028",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "縮尺と等高線",
+      "prompt": "縮尺5万分の1の地形図で、地図上の4cmは実際の距離で何kmか？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "5万分の1の地図では1cmが実際の500mにあたるため、4cmは500m×4＝2000m＝2kmになります。",
+      "choices": [
+        {
+          "value": "2km",
+          "display": "2km"
+        },
+        {
+          "value": "1km",
+          "display": "1km"
+        },
+        {
+          "value": "4km",
+          "display": "4km"
+        }
+      ],
+      "answer": "2km",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学地理教科書・5万分1地形図",
+        "sourceFile": "map_reading.json"
+      }
+    },
+    {
+      "id": "map_reading-029",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "縮尺と等高線",
+      "prompt": "等高線の間隔がせまい場所ほど、斜面の傾きはどうなっているか？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "等高線は同じ高さの地点を結んだ線です。短い水平距離のあいだに何本も線が集まっている場所は、それだけ急な斜面であることを表します。",
+      "choices": [
+        {
+          "value": "ゆるやかである",
+          "display": "ゆるやかである"
+        },
+        {
+          "value": "急である",
+          "display": "急である"
+        },
+        {
+          "value": "平らである",
+          "display": "平らである"
+        }
+      ],
+      "answer": "急である",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学地理教科書・地図帳",
+        "sourceFile": "map_reading.json"
+      }
+    },
+    {
+      "id": "map_reading-030",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "縮尺と等高線",
+      "prompt": "等高線の間隔が広い場所ほど、斜面の傾きはどうなっているか？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "同じ高さだけ上り下りするのに長い水平距離がかかる場所は、等高線の間隔が広がります。そのため間隔が広いほどゆるやかな斜面と判断できます。",
+      "choices": [
+        {
+          "value": "急である",
+          "display": "急である"
+        },
+        {
+          "value": "垂直である",
+          "display": "垂直である"
+        },
+        {
+          "value": "ゆるやかである",
+          "display": "ゆるやかである"
+        }
+      ],
+      "answer": "ゆるやかである",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学地理教科書・地図帳",
+        "sourceFile": "map_reading.json"
+      }
+    },
+    {
+      "id": "map_reading-031",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "縮尺と等高線",
+      "prompt": "2万5千分の1の地形図で、細い実線で描かれる「主曲線」は何mごとの高さを表すか？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "2万5千分の1地形図では、基本となる細い実線の「主曲線」が10mごとに描かれます。太い実線の計曲線は50mごとに描かれます。",
+      "choices": [
+        {
+          "value": "10m",
+          "display": "10m"
+        },
+        {
+          "value": "5m",
+          "display": "5m"
+        },
+        {
+          "value": "50m",
+          "display": "50m"
+        }
+      ],
+      "answer": "10m",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "国土地理院 2万5千分1地形図図式",
+        "sourceFile": "map_reading.json"
+      }
+    },
+    {
+      "id": "map_reading-032",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "縮尺と等高線",
+      "prompt": "2万5千分の1の地形図で、太い実線で描かれる「計曲線」は何mごとの高さを表すか？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "2万5千分の1地形図では、主曲線（10mごと）の5本ごとに1本、太い実線の「計曲線」が50mごとに描かれます。高さを数えやすくするための目印です。",
+      "choices": [
+        {
+          "value": "10m",
+          "display": "10m"
+        },
+        {
+          "value": "50m",
+          "display": "50m"
+        },
+        {
+          "value": "100m",
+          "display": "100m"
+        }
+      ],
+      "answer": "50m",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "国土地理院 2万5千分1地形図図式",
+        "sourceFile": "map_reading.json"
+      }
+    },
+    {
+      "id": "map_reading-033",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "縮尺と等高線",
+      "prompt": "5万分の1の地形図で、細い実線で描かれる「主曲線」は何mごとの高さを表すか？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "5万分の1地形図の主曲線は20mごとに描かれます。2万5千分の1地形図の主曲線（10mごと）と比べると、間隔の数値が2倍になります。",
+      "choices": [
+        {
+          "value": "10m",
+          "display": "10m"
+        },
+        {
+          "value": "100m",
+          "display": "100m"
+        },
+        {
+          "value": "20m",
+          "display": "20m"
+        }
+      ],
+      "answer": "20m",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "国土地理院 5万分1地形図図式",
+        "sourceFile": "map_reading.json"
+      }
+    },
+    {
+      "id": "map_reading-034",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "縮尺と等高線",
+      "prompt": "5万分の1の地形図で、太い実線で描かれる「計曲線」は何mごとの高さを表すか？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "5万分の1地形図の計曲線は、主曲線（20mごと）の5本にあたる100mごとに太い実線で描かれます。2万5千分の1地形図の計曲線は50mごとです。",
+      "choices": [
+        {
+          "value": "100m",
+          "display": "100m"
+        },
+        {
+          "value": "50m",
+          "display": "50m"
+        },
+        {
+          "value": "200m",
+          "display": "200m"
+        }
+      ],
+      "answer": "100m",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "国土地理院 5万分1地形図図式",
+        "sourceFile": "map_reading.json"
+      }
+    },
+    {
+      "id": "map_reading-035",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "縮尺と等高線",
+      "prompt": "地形図で5本ごとに太い実線で描かれ、標高の数字が入る等高線は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "等高線の高さを読み取りやすくするため、主曲線5本ごとに太い実線で描く線を計曲線と呼びます。主曲線は基本となる細い実線、補助曲線は破線です。",
+      "choices": [
+        {
+          "value": "主曲線",
+          "display": "主曲線"
+        },
+        {
+          "value": "計曲線",
+          "display": "計曲線"
+        },
+        {
+          "value": "補助曲線",
+          "display": "補助曲線"
+        }
+      ],
+      "answer": "計曲線",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "国土地理院 2万5千分1地形図図式",
+        "sourceFile": "map_reading.json"
+      }
+    },
+    {
+      "id": "map_reading-036",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "縮尺と等高線",
+      "prompt": "平坦な土地のわずかな起伏を表すため、主曲線と主曲線の間に破線で描かれる等高線は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "ゆるやかな地形の細かな高低差を示すために破線で加えられる線を補助曲線と呼びます。主曲線は細い実線、計曲線は太い実線で表されます。",
+      "choices": [
+        {
+          "value": "主曲線",
+          "display": "主曲線"
+        },
+        {
+          "value": "計曲線",
+          "display": "計曲線"
+        },
+        {
+          "value": "補助曲線",
+          "display": "補助曲線"
+        }
+      ],
+      "answer": "補助曲線",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "国土地理院 2万5千分1地形図図式",
+        "sourceFile": "map_reading.json"
+      }
+    },
+    {
+      "id": "map_reading-037",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "縮尺と等高線",
+      "prompt": "縮尺2万5千分の1の地形図で、実際の距離2.5kmは地図上で何cmになるか？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "2万5千分の1の地図では地図上の1cmが実際の250m（0.25km）にあたります。2.5km÷0.25km＝10となり、地図上では10cmになります。",
+      "choices": [
+        {
+          "value": "10cm",
+          "display": "10cm"
+        },
+        {
+          "value": "5cm",
+          "display": "5cm"
+        },
+        {
+          "value": "1cm",
+          "display": "1cm"
+        }
+      ],
+      "answer": "10cm",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学地理教科書・2万5千分1地形図",
+        "sourceFile": "map_reading.json"
+      }
+    },
+    {
+      "id": "map_reading-038",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "縮尺と等高線",
+      "prompt": "縮尺5万分の1の地形図で、実際の距離3kmは地図上で何cmになるか？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "5万分の1の地図では地図上の1cmが実際の500m（0.5km）にあたります。3km÷0.5km＝6となり、地図上では6cmになります。",
+      "choices": [
+        {
+          "value": "3cm",
+          "display": "3cm"
+        },
+        {
+          "value": "6cm",
+          "display": "6cm"
+        },
+        {
+          "value": "15cm",
+          "display": "15cm"
+        }
+      ],
+      "answer": "6cm",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学地理教科書・5万分1地形図",
+        "sourceFile": "map_reading.json"
+      }
+    },
+    {
+      "id": "map_reading-039",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "縮尺と等高線",
+      "prompt": "同じ大きさの紙に描くとき、2万5千分の1と5万分の1の地形図で、より広い範囲が写るのは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "5万分の1の地形図は1cmあたり500mを表せるため、同じ大きさの紙には2万5千分の1より広い範囲が入ります。一方、2万5千分の1は狭い範囲をくわしく表せます。",
+      "choices": [
+        {
+          "value": "2万5千分の1の地形図",
+          "display": "2万5千分の1の地形図"
+        },
+        {
+          "value": "どちらも同じ範囲",
+          "display": "どちらも同じ範囲"
+        },
+        {
+          "value": "5万分の1の地形図",
+          "display": "5万分の1の地形図"
+        }
+      ],
+      "answer": "5万分の1の地形図",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学地理教科書・地図帳",
+        "sourceFile": "map_reading.json"
+      }
+    },
+    {
+      "id": "map_reading-040",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "縮尺と等高線",
+      "prompt": "同じ紙サイズで、建物や道をくわしく表せる地形図は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "2万5千分の1の地形図は5万分の1より縮尺が大きいため、建物や道路などが大きくくわしく描かれます。5万分の1の地形図はより広い範囲を一覧するのに向いています。",
+      "choices": [
+        {
+          "value": "2万5千分の1",
+          "display": "2万5千分の1"
+        },
+        {
+          "value": "5万分の1",
+          "display": "5万分の1"
+        },
+        {
+          "value": "どちらも同じ縮尺",
+          "display": "どちらも同じ縮尺"
+        }
+      ],
+      "answer": "2万5千分の1",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学地理教科書・地図帳",
+        "sourceFile": "map_reading.json"
+      }
+    },
+    {
+      "id": "map_reading-041",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "縮尺と等高線",
+      "prompt": "1万分の1や2万5千分の1のように、分母が小さく狭い範囲をくわしく表す地図を何と呼ぶか？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "縮尺の分数（1/25000など）が大きい地図を大縮尺図と呼び、狭い範囲をくわしく表せます。逆に分母が大きい100万分の1などの地図は小縮尺図と呼ばれます。",
+      "choices": [
+        {
+          "value": "小縮尺図",
+          "display": "小縮尺図"
+        },
+        {
+          "value": "大縮尺図",
+          "display": "大縮尺図"
+        },
+        {
+          "value": "世界図",
+          "display": "世界図"
+        }
+      ],
+      "answer": "大縮尺図",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校地理総合教科書・地図帳",
+        "sourceFile": "map_reading.json"
+      }
+    },
+    {
+      "id": "map_reading-042",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "縮尺と等高線",
+      "prompt": "100万分の1や1000万分の1のように、分母が大きく広い範囲を大まかに表す地図を何と呼ぶか？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "分数の値としては小さくなる地図を小縮尺図と呼び、日本全体や世界全体など広い範囲を表すのに使われます。狭い地域をくわしく表す地図は大縮尺図です。",
+      "choices": [
+        {
+          "value": "大縮尺図",
+          "display": "大縮尺図"
+        },
+        {
+          "value": "住宅地図",
+          "display": "住宅地図"
+        },
+        {
+          "value": "小縮尺図",
+          "display": "小縮尺図"
+        }
+      ],
+      "answer": "小縮尺図",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校地理総合教科書・地図帳",
+        "sourceFile": "map_reading.json"
+      }
+    },
+    {
+      "id": "map_reading-043",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "縮尺と等高線",
+      "prompt": "同じ実際の正方形の土地を表したとき、2万5千分の1の地図上の面積は5万分の1の何倍になるか？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "2万5千分の1では地図上の1辺の長さが5万分の1の2倍になります。面積は縦×横で計算するため、2×2＝4倍になります。",
+      "choices": [
+        {
+          "value": "4倍",
+          "display": "4倍"
+        },
+        {
+          "value": "2倍",
+          "display": "2倍"
+        },
+        {
+          "value": "8倍",
+          "display": "8倍"
+        }
+      ],
+      "answer": "4倍",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校地理総合教科書・地図帳",
+        "sourceFile": "map_reading.json"
+      }
+    },
+    {
+      "id": "map_reading-044",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "縮尺と等高線",
+      "prompt": "2万5千分の1の地形図で、主曲線（10m）の半分の間隔で描かれる補助曲線は何mごとか？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "2万5千分の1地形図の主曲線は10mごとなので、その半分の間隔の補助曲線は5mごとに描かれます。さらに細かな起伏が必要な場所では4分の1の2.5m間隔が使われることもあります。",
+      "choices": [
+        {
+          "value": "2.5m",
+          "display": "2.5m"
+        },
+        {
+          "value": "5m",
+          "display": "5m"
+        },
+        {
+          "value": "10m",
+          "display": "10m"
+        }
+      ],
+      "answer": "5m",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "国土地理院 2万5千分1地形図図式",
+        "sourceFile": "map_reading.json"
+      }
+    },
+    {
+      "id": "map_reading-045",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "縮尺と等高線",
+      "prompt": "主な道路沿いなどに置かれ、精密に測られた標高の基準を示す、四角形の中に点がある地図記号は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "四角形の中に点がある記号は水準点で、海面からの高さ（標高）を精密に決める基準点です。三角点は三角形の中に点がある記号、標高点は黒点と数字で表されます。",
+      "choices": [
+        {
+          "value": "三角点",
+          "display": "三角点"
+        },
+        {
+          "value": "標高点",
+          "display": "標高点"
+        },
+        {
+          "value": "水準点",
+          "display": "水準点"
+        }
+      ],
+      "answer": "水準点",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "国土地理院 地図記号一覧",
+        "sourceFile": "map_reading.json"
+      }
+    },
+    {
+      "id": "map_reading-046",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "縮尺と等高線",
+      "prompt": "山頂や道路の交差点などの標高を黒点「・」と数字（メートル単位）で示した地点を何と呼ぶか？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "黒点と標高の数値で表される点は標高点と呼ばれ、等高線だけでは読み取りにくい地点の高さを示します。三角点は三角形、水準点は四角形の記号で表されます。",
+      "choices": [
+        {
+          "value": "標高点",
+          "display": "標高点"
+        },
+        {
+          "value": "水準点",
+          "display": "水準点"
+        },
+        {
+          "value": "三角点",
+          "display": "三角点"
+        }
+      ],
+      "answer": "標高点",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "国土地理院 地図記号一覧",
+        "sourceFile": "map_reading.json"
+      }
+    },
+    {
+      "id": "map_reading-047",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "縮尺と等高線",
+      "prompt": "実際の水平距離500mで標高差が50mのとき、傾きは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "2万5千分の1の地図で2cmは実際の距離で500mにあたります。標高差50mを水平距離500mで割ると50÷500＝10分の1の傾きになります。",
+      "choices": [
+        {
+          "value": "5分の1",
+          "display": "5分の1"
+        },
+        {
+          "value": "10分の1",
+          "display": "10分の1"
+        },
+        {
+          "value": "25分の1",
+          "display": "25分の1"
+        }
+      ],
+      "answer": "10分の1",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校地理総合教科書・地形図読図",
+        "sourceFile": "map_reading.json"
+      }
+    },
+    {
+      "id": "map_reading-048",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "縮尺と等高線",
+      "prompt": "海や湖の底の同じ深さを結んだ線（等深線）が海岸線近くで密集しているとき、海底の傾きはどうか？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "等深線は水底の同じ深さを結ぶ線で、陸上の等高線と同じように間隔がせまいほど傾きが急であることを表します。間隔が広い場所は遠浅などのゆるやかな海底です。",
+      "choices": [
+        {
+          "value": "平らである",
+          "display": "平らである"
+        },
+        {
+          "value": "ゆるやかである",
+          "display": "ゆるやかである"
+        },
+        {
+          "value": "急である",
+          "display": "急である"
+        }
+      ],
+      "answer": "急である",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "国土地理院 2万5千分1地形図図式・地図帳",
+        "sourceFile": "map_reading.json"
+      }
+    },
+    {
+      "id": "map_reading-049",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "方位",
+      "prompt": "国土地理院の地形図で、特に方位記号が書かれていないとき、図の上側は何の方角か？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "国土地理院の地形図は、原則として図の上を北、右を東、下を南、左を西として描かれています。特別な向きで描かれた地図には方位記号が示されます。",
+      "choices": [
+        {
+          "value": "北",
+          "display": "北"
+        },
+        {
+          "value": "東",
+          "display": "東"
+        },
+        {
+          "value": "南",
+          "display": "南"
+        }
+      ],
+      "answer": "北",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学地理教科書・地図帳",
+        "sourceFile": "map_reading.json"
+      }
+    },
+    {
+      "id": "map_reading-050",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "方位",
+      "prompt": "北を向いて立ったとき、自分の右手側にあたる方角は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "北を正面に向いて立つと、右手側が東、左手側が西、背中側が南になります。地形図の上（北）を前にしたときの左右と同じ関係です。",
+      "choices": [
+        {
+          "value": "西",
+          "display": "西"
+        },
+        {
+          "value": "東",
+          "display": "東"
+        },
+        {
+          "value": "南",
+          "display": "南"
+        }
+      ],
+      "answer": "東",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学地理教科書・方位の基本",
+        "sourceFile": "map_reading.json"
+      }
+    },
+    {
+      "id": "map_reading-051",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "方位",
+      "prompt": "東を向いて立ったとき、自分の左手側にあたる方角は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "東を正面に向いて立つと、左手側が北、右手側が南、背中側が西になります。方位を確かめるときは北・東・南・西が時計回りに並ぶ順番を思い出すと便利です。",
+      "choices": [
+        {
+          "value": "南",
+          "display": "南"
+        },
+        {
+          "value": "西",
+          "display": "西"
+        },
+        {
+          "value": "北",
+          "display": "北"
+        }
+      ],
+      "answer": "北",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学地理教科書・方位の基本",
+        "sourceFile": "map_reading.json"
+      }
+    },
+    {
+      "id": "map_reading-052",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "方位",
+      "prompt": "北・東・南・西の4方位をさらに半分ずつに分けた、合計8つの方位を何と呼ぶか？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "東西南北の4方位に北東・南東・南西・北西を加えたものが8方位です。さらに細かく半分ずつに分けると16方位になります。",
+      "choices": [
+        {
+          "value": "8方位",
+          "display": "8方位"
+        },
+        {
+          "value": "4方位",
+          "display": "4方位"
+        },
+        {
+          "value": "16方位",
+          "display": "16方位"
+        }
+      ],
+      "answer": "8方位",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学地理教科書・方位の基本",
+        "sourceFile": "map_reading.json"
+      }
+    },
+    {
+      "id": "map_reading-053",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "方位",
+      "prompt": "南と西のちょうど間（南から45度西）の方角は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "南と西の中間にあたる方角は南西です。8方位では「北・南」を先に、「東・西」を後ろに付けて呼びます。",
+      "choices": [
+        {
+          "value": "南東",
+          "display": "南東"
+        },
+        {
+          "value": "南西",
+          "display": "南西"
+        },
+        {
+          "value": "北西",
+          "display": "北西"
+        }
+      ],
+      "answer": "南西",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学地理教科書・方位の基本",
+        "sourceFile": "map_reading.json"
+      }
+    },
+    {
+      "id": "map_reading-054",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "方位",
+      "prompt": "北と東のちょうど間（北から45度東）の方角は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "北と東の中間にあたる方角は北東です。8方位では北または南を先にして、北東・南東・南西・北西と表します。",
+      "choices": [
+        {
+          "value": "北西",
+          "display": "北西"
+        },
+        {
+          "value": "南東",
+          "display": "南東"
+        },
+        {
+          "value": "北東",
+          "display": "北東"
+        }
+      ],
+      "answer": "北東",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学地理教科書・方位の基本",
+        "sourceFile": "map_reading.json"
+      }
+    },
+    {
+      "id": "map_reading-055",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "方位",
+      "prompt": "上を北とする地形図で、地図の左下から右上へ向かう方向は何の方角か？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "上を北とする地形図では、上が北・右が東なので、左下から右上へ向かう方向は北東になります。右下から左上へ向かう方向は北西です。",
+      "choices": [
+        {
+          "value": "北東",
+          "display": "北東"
+        },
+        {
+          "value": "北西",
+          "display": "北西"
+        },
+        {
+          "value": "南東",
+          "display": "南東"
+        }
+      ],
+      "answer": "北東",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学地理教科書・地形図読図",
+        "sourceFile": "map_reading.json"
+      }
+    },
+    {
+      "id": "map_reading-056",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "方位",
+      "prompt": "上を北とする地形図で、地図の右上から左下へ向かう方向は何の方角か？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "上を北とする地形図では、下が南・左が西なので、右上から左下へ向かう方向は南西になります。左上から右下へ向かう方向は南東です。",
+      "choices": [
+        {
+          "value": "南東",
+          "display": "南東"
+        },
+        {
+          "value": "南西",
+          "display": "南西"
+        },
+        {
+          "value": "北西",
+          "display": "北西"
+        }
+      ],
+      "answer": "南西",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学地理教科書・地形図読図",
+        "sourceFile": "map_reading.json"
+      }
+    },
+    {
+      "id": "map_reading-057",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "方位",
+      "prompt": "北と北東のちょうど間（16方位のひとつ）を表す方角の名前は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "16方位では「北」と「北東」の間を北北東と呼びます。4方位の名前（北）を先に、8方位の名前（北東）を後ろにつなげて表します。",
+      "choices": [
+        {
+          "value": "東北東",
+          "display": "東北東"
+        },
+        {
+          "value": "北北西",
+          "display": "北北西"
+        },
+        {
+          "value": "北北東",
+          "display": "北北東"
+        }
+      ],
+      "answer": "北北東",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学地理教科書・方位",
+        "sourceFile": "map_reading.json"
+      }
+    },
+    {
+      "id": "map_reading-058",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "方位",
+      "prompt": "東と南東のちょうど間（16方位のひとつ）を表す方角の名前は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「東」と「南東」のちょうど間の方角は東南東です。南と南東の間は南南東、東と北東の間は東北東と呼びます。",
+      "choices": [
+        {
+          "value": "東南東",
+          "display": "東南東"
+        },
+        {
+          "value": "南南東",
+          "display": "南南東"
+        },
+        {
+          "value": "東北東",
+          "display": "東北東"
+        }
+      ],
+      "answer": "東南東",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学地理教科書・方位",
+        "sourceFile": "map_reading.json"
+      }
+    },
+    {
+      "id": "map_reading-059",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "方位",
+      "prompt": "西と南西のちょうど間（16方位のひとつ）を表す方角の名前は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「西」と「南西」のちょうど間の方角は西南西です。南と南西の間は南南西、西と北西の間は西北西と呼びます。",
+      "choices": [
+        {
+          "value": "南南西",
+          "display": "南南西"
+        },
+        {
+          "value": "西南西",
+          "display": "西南西"
+        },
+        {
+          "value": "西北西",
+          "display": "西北西"
+        }
+      ],
+      "answer": "西南西",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学地理教科書・方位",
+        "sourceFile": "map_reading.json"
+      }
+    },
+    {
+      "id": "map_reading-060",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "方位",
+      "prompt": "A地点から見てB地点が「北東」にあるとき、B地点から見たA地点の方角は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "見る地点を逆にすると、方角は180度反対になります。北の反対が南、東の反対が西なので、北東の反対は南西になります。",
+      "choices": [
+        {
+          "value": "南東",
+          "display": "南東"
+        },
+        {
+          "value": "北西",
+          "display": "北西"
+        },
+        {
+          "value": "南西",
+          "display": "南西"
+        }
+      ],
+      "answer": "南西",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学地理教科書・地形図読図",
+        "sourceFile": "map_reading.json"
+      }
+    },
+    {
+      "id": "map_reading-061",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "方位",
+      "prompt": "A地点から見てB地点が「西北西」にあるとき、B地点から見たA地点の方角は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "16方位で反対の方角を求めるには、西を東に、北を南に入れ替えます。そのため西北西の反対は東南東になります。",
+      "choices": [
+        {
+          "value": "東南東",
+          "display": "東南東"
+        },
+        {
+          "value": "東北東",
+          "display": "東北東"
+        },
+        {
+          "value": "南南東",
+          "display": "南南東"
+        }
+      ],
+      "answer": "東南東",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学地理教科書・地形図読図",
+        "sourceFile": "map_reading.json"
+      }
+    },
+    {
+      "id": "map_reading-062",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "方位",
+      "prompt": "上を北とする地形図で、川が右から左へ流れているとき、川はどちらの方角へ流れているか？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "上を北とする地形図では右が東、左が西にあたるため、右から左へ流れる川は西に向かって流れています。流向は等高線の標高の高い方から低い方を見て判断します。",
+      "choices": [
+        {
+          "value": "東",
+          "display": "東"
+        },
+        {
+          "value": "西",
+          "display": "西"
+        },
+        {
+          "value": "北",
+          "display": "北"
+        }
+      ],
+      "answer": "西",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学地理教科書・地形図読図",
+        "sourceFile": "map_reading.json"
+      }
+    },
+    {
+      "id": "map_reading-063",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "方位",
+      "prompt": "地球儀や多くの地図で、南北方向（北極と南極を結ぶ方向）に沿って引かれる線は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "北極と南極を結び南北方向に引かれる線は経線（子午線）で、経度を表します。赤道と平行に東西方向に引かれる線は緯線です。",
+      "choices": [
+        {
+          "value": "緯線",
+          "display": "緯線"
+        },
+        {
+          "value": "等高線",
+          "display": "等高線"
+        },
+        {
+          "value": "経線",
+          "display": "経線"
+        }
+      ],
+      "answer": "経線",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学地理教科書・地図帳",
+        "sourceFile": "map_reading.json"
+      }
+    },
+    {
+      "id": "map_reading-064",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "方位",
+      "prompt": "地球儀や多くの地図で、東西方向に沿って赤道と平行に引かれる線は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "赤道と平行に東西方向に引かれる線は緯線で、緯度を表します。経線は北極と南極を結び、そのうち経度0度の基準になる線は本初子午線と呼ばれます。",
+      "choices": [
+        {
+          "value": "緯線",
+          "display": "緯線"
+        },
+        {
+          "value": "経線",
+          "display": "経線"
+        },
+        {
+          "value": "本初子午線",
+          "display": "本初子午線"
+        }
+      ],
+      "answer": "緯線",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学地理教科書・地図帳",
+        "sourceFile": "map_reading.json"
+      }
+    },
+    {
+      "id": "map_reading-065",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "方位",
+      "prompt": "真北を0度として時計回りに測ったとき、東の方位角は何度か？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "方位角は真北を0度として時計回りに0度〜360度で表します。真東は90度、真南は180度、真西は270度にあたります。",
+      "choices": [
+        {
+          "value": "180度",
+          "display": "180度"
+        },
+        {
+          "value": "90度",
+          "display": "90度"
+        },
+        {
+          "value": "270度",
+          "display": "270度"
+        }
+      ],
+      "answer": "90度",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校地理総合教科書・測量と方位",
+        "sourceFile": "map_reading.json"
+      }
+    },
+    {
+      "id": "map_reading-066",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "方位",
+      "prompt": "真北を0度として時計回りに測ったとき、南西の方位角は何度か？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "真南が180度、真西が270度なので、その中間の南西は180度＋45度＝225度になります。135度は南東、315度は北西の方位角です。",
+      "choices": [
+        {
+          "value": "135度",
+          "display": "135度"
+        },
+        {
+          "value": "315度",
+          "display": "315度"
+        },
+        {
+          "value": "225度",
+          "display": "225度"
+        }
+      ],
+      "answer": "225度",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校地理総合教科書・測量と方位",
+        "sourceFile": "map_reading.json"
+      }
+    },
+    {
+      "id": "map_reading-067",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "方位",
+      "prompt": "真北を0度として時計回りに測ったとき、北西の方位角は何度か？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "真西が270度で真北（360度）とのちょうど中間にある北西は、270度＋45度＝315度になります。135度は南東、225度は南西です。",
+      "choices": [
+        {
+          "value": "315度",
+          "display": "315度"
+        },
+        {
+          "value": "135度",
+          "display": "135度"
+        },
+        {
+          "value": "225度",
+          "display": "225度"
+        }
+      ],
+      "answer": "315度",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校地理総合教科書・測量と方位",
+        "sourceFile": "map_reading.json"
+      }
+    },
+    {
+      "id": "map_reading-068",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "方位",
+      "prompt": "方位磁針のN極が指す「磁北」と、北極点へ向かう「真北」との間の角度のずれを何と呼ぶか？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "地磁気の北（磁北）と地理上の真北との角度のずれを偏角と呼びます。地形図の欄外にはその地域の偏角（磁北線との角度）が記されています。",
+      "choices": [
+        {
+          "value": "仰角",
+          "display": "仰角"
+        },
+        {
+          "value": "偏角",
+          "display": "偏角"
+        },
+        {
+          "value": "俯角",
+          "display": "俯角"
+        }
+      ],
+      "answer": "偏角",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "国土地理院 磁気図・2万5千分1地形図",
+        "sourceFile": "map_reading.json"
+      }
+    },
+    {
+      "id": "map_reading-069",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "方位",
+      "prompt": "日本の本土付近の地形図で、方位磁針が指す「磁北」は「真北」に対してどちら側へ数度傾いているか？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "日本付近では磁北が真北より西側にずれる傾向があります。ずれの角度（偏角）は場所と時期によって異なるため、地形図を使うときは図の欄外に示された値を確認します。",
+      "choices": [
+        {
+          "value": "東側",
+          "display": "東側"
+        },
+        {
+          "value": "西側",
+          "display": "西側"
+        },
+        {
+          "value": "南側",
+          "display": "南側"
+        }
+      ],
+      "answer": "西側",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "国土地理院 地磁気・磁気図",
+        "sourceFile": "map_reading.json"
+      }
+    },
+    {
+      "id": "map_reading-070",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "方位",
+      "prompt": "地図の中心から各地点までの距離と方位が正しく表され、中心からの最短経路を直線で示せる図法は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "正距方位図法では、地図の中心から各地点までの距離と方位が正しく表され、中心からその地点への最短経路は地図上で直線になります。メルカトル図法は角度を保ち、モルワイデ図法は面積を保つ図法です。",
+      "choices": [
+        {
+          "value": "メルカトル図法",
+          "display": "メルカトル図法"
+        },
+        {
+          "value": "モルワイデ図法",
+          "display": "モルワイデ図法"
+        },
+        {
+          "value": "正距方位図法",
+          "display": "正距方位図法"
+        }
+      ],
+      "answer": "正距方位図法",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校地理総合教科書・地図帳",
+        "sourceFile": "map_reading.json"
+      }
+    },
+    {
+      "id": "map_reading-071",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "方位",
+      "prompt": "経線と緯線が直角に交わり、地図上のどの場所でも角度の関係が正しく保たれるため海図などに使われる図法は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "メルカトル図法では任意の2点間を一定の角度（等角航路）で進めるため航海図に利用されてきました。ただし高緯度ほど面積が実際より大きく描かれます。",
+      "choices": [
+        {
+          "value": "メルカトル図法",
+          "display": "メルカトル図法"
+        },
+        {
+          "value": "正距方位図法",
+          "display": "正距方位図法"
+        },
+        {
+          "value": "サンソン図法",
+          "display": "サンソン図法"
+        }
+      ],
+      "answer": "メルカトル図法",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校地理総合教科書・地図帳",
+        "sourceFile": "map_reading.json"
+      }
+    },
+    {
+      "id": "map_reading-072",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "方位",
+      "prompt": "国土地理院の2万5千分の1地形図の枠（図郭）は、上下・左右がほぼ何に沿って区切られているか？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "2万5千分の1地形図の図郭は、基本的に緯度差5分・経度差7分30秒ごとの緯線と経線で区切られています。そのため図の左右の縁が真北の方向とほぼ一致します。",
+      "choices": [
+        {
+          "value": "市町村の境界",
+          "display": "市町村の境界"
+        },
+        {
+          "value": "緯線と経線",
+          "display": "緯線と経線"
+        },
+        {
+          "value": "磁北の方向",
+          "display": "磁北の方向"
+        }
+      ],
+      "answer": "緯線と経線",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "国土地理院 2万5千分1地形図図式",
+        "sourceFile": "map_reading.json"
+      }
+    },
+    {
+      "id": "map_reading-073",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "地形",
+      "prompt": "地形図で、等高線が標高の低い方へ張り出している（突き出している）地形は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "山の高い方から低い方に向かって等高線が張り出している部分は尾根（山の背）です。反対に低い方から高い方へ入り込んでいる部分は谷になります。",
+      "choices": [
+        {
+          "value": "谷",
+          "display": "谷"
+        },
+        {
+          "value": "盆地",
+          "display": "盆地"
+        },
+        {
+          "value": "尾根",
+          "display": "尾根"
+        }
+      ],
+      "answer": "尾根",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学地理教科書・地図帳",
+        "sourceFile": "map_reading.json"
+      }
+    },
+    {
+      "id": "map_reading-074",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "地形",
+      "prompt": "地形図で、等高線が標高の高い方へ入り込んでいる（くぼんでいる）地形は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "等高線が標高の高い側へ向かってV字やU字に入り込んでいる部分は谷です。水が流れ集まる場所であり、地形図では谷線に沿って川が描かれることがよくあります。",
+      "choices": [
+        {
+          "value": "谷",
+          "display": "谷"
+        },
+        {
+          "value": "尾根",
+          "display": "尾根"
+        },
+        {
+          "value": "山頂",
+          "display": "山頂"
+        }
+      ],
+      "answer": "谷",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学地理教科書・地図帳",
+        "sourceFile": "map_reading.json"
+      }
+    },
+    {
+      "id": "map_reading-075",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "地形",
+      "prompt": "海面（東京湾の平均海面など）を基準0mとした高さを表す言葉を何と呼ぶか？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "海面からの高さは標高（海抜）と呼ばれます。2地点の高さの差を表すときは比高、水面から水底までの深さを表すときは水深を使います。",
+      "choices": [
+        {
+          "value": "比高",
+          "display": "比高"
+        },
+        {
+          "value": "標高",
+          "display": "標高"
+        },
+        {
+          "value": "水深",
+          "display": "水深"
+        }
+      ],
+      "answer": "標高",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "国土地理院・中学地理教科書",
+        "sourceFile": "map_reading.json"
+      }
+    },
+    {
+      "id": "map_reading-076",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "地形",
+      "prompt": "等高線が輪のように閉じて重なり、内側ほど標高が高くなっている場所が表す地形は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "閉じた等高線の内側ほど数字が大きくなっている場所は山頂です。逆に内側ほど低くなって周囲を山に囲まれている場合はくぼ地や盆地になります。",
+      "choices": [
+        {
+          "value": "盆地",
+          "display": "盆地"
+        },
+        {
+          "value": "平野",
+          "display": "平野"
+        },
+        {
+          "value": "山頂",
+          "display": "山頂"
+        }
+      ],
+      "answer": "山頂",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学地理教科書・地形図読図",
+        "sourceFile": "map_reading.json"
+      }
+    },
+    {
+      "id": "map_reading-077",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "地形",
+      "prompt": "地形図で半円状の等高線が見られ、果樹園が多い地形は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "山地の出口から扇を広げたように土砂が積もってできた地形が扇状地です。水はけがよいため、地形図上では果樹園や畑などの地図記号が多く見られます。",
+      "choices": [
+        {
+          "value": "扇状地",
+          "display": "扇状地"
+        },
+        {
+          "value": "三角州",
+          "display": "三角州"
+        },
+        {
+          "value": "リアス海岸",
+          "display": "リアス海岸"
+        }
+      ],
+      "answer": "扇状地",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学地理教科書・地形図読図",
+        "sourceFile": "map_reading.json"
+      }
+    },
+    {
+      "id": "map_reading-078",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "地形",
+      "prompt": "川の河口付近に細かい泥や砂がたまってでき、平坦な低地や水田が多く見られる地形は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "河口付近に細かい土砂がたまってできる低平な地形を三角州（デルタ）と呼びます。川がいくつかに枝分かれし、水田や市街地として利用される地域が多くあります。",
+      "choices": [
+        {
+          "value": "扇状地",
+          "display": "扇状地"
+        },
+        {
+          "value": "三角州",
+          "display": "三角州"
+        },
+        {
+          "value": "河岸段丘",
+          "display": "河岸段丘"
+        }
+      ],
+      "answer": "三角州",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学地理教科書・地形図読図",
+        "sourceFile": "map_reading.json"
+      }
+    },
+    {
+      "id": "map_reading-079",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "地形",
+      "prompt": "山あいの川の侵食によって削られてでき、断面が「V」の字の形をしている深い谷を何と呼ぶか？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "流れの速い川が谷底を深く削ってできる谷はV字谷と呼ばれます。一方、氷河によって幅広く削られて底が平らになった谷はU字谷と呼ばれます。",
+      "choices": [
+        {
+          "value": "U字谷",
+          "display": "U字谷"
+        },
+        {
+          "value": "カルデラ",
+          "display": "カルデラ"
+        },
+        {
+          "value": "V字谷",
+          "display": "V字谷"
+        }
+      ],
+      "answer": "V字谷",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学地理教科書・地図帳",
+        "sourceFile": "map_reading.json"
+      }
+    },
+    {
+      "id": "map_reading-080",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "地形",
+      "prompt": "周りを山地や丘陵に囲まれ、中央が平らになった地形を何と呼ぶか？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "周囲を山地に囲まれた平らな土地は盆地と呼ばれ、甲府盆地や京都盆地などが知られています。周囲より一段高くて上部の平らな地形は台地です。",
+      "choices": [
+        {
+          "value": "盆地",
+          "display": "盆地"
+        },
+        {
+          "value": "台地",
+          "display": "台地"
+        },
+        {
+          "value": "扇状地",
+          "display": "扇状地"
+        }
+      ],
+      "answer": "盆地",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学地理教科書・地図帳",
+        "sourceFile": "map_reading.json"
+      }
+    },
+    {
+      "id": "map_reading-081",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "地形",
+      "prompt": "山地や谷が海に沈んででき、地形図上で複雑に入り組んだ海岸線や多くの岬・湾が見られる海岸地形は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "川が削った谷に海水が入り込んでできた入り組んだ海岸をリアス海岸と呼びます。三陸海岸や若狭湾沿岸などで見られ、波が穏やかな湾では養殖業がさかんです。",
+      "choices": [
+        {
+          "value": "砂浜海岸",
+          "display": "砂浜海岸"
+        },
+        {
+          "value": "リアス海岸",
+          "display": "リアス海岸"
+        },
+        {
+          "value": "海食崖",
+          "display": "海食崖"
+        }
+      ],
+      "answer": "リアス海岸",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学地理教科書・地図帳",
+        "sourceFile": "map_reading.json"
+      }
+    },
+    {
+      "id": "map_reading-082",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "地形",
+      "prompt": "周囲の低地より一段高く、上は平らで周囲を急な崖で囲まれていることが多い地形は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "台地は平坦な面が周囲より一段高い位置にあり、縁の部分で等高線が密集したり崖記号が見られたりします。水はけがよく畑や住宅地に利用されやすい地形です。",
+      "choices": [
+        {
+          "value": "低地",
+          "display": "低地"
+        },
+        {
+          "value": "盆地",
+          "display": "盆地"
+        },
+        {
+          "value": "台地",
+          "display": "台地"
+        }
+      ],
+      "answer": "台地",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学地理教科書・地形図読図",
+        "sourceFile": "map_reading.json"
+      }
+    },
+    {
+      "id": "map_reading-083",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "地形",
+      "prompt": "川の流路に沿って、平坦な面（段丘面）と急な崖（段丘崖）が階段状に並んでいる地形は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "隆起や川の下刻によって、川沿いに平坦な段丘面と急な段丘崖が階段のようにくり返し現れる地形を河岸段丘と呼びます。段丘崖の部分では崖記号や密集した等高線が見られます。",
+      "choices": [
+        {
+          "value": "河岸段丘",
+          "display": "河岸段丘"
+        },
+        {
+          "value": "扇状地",
+          "display": "扇状地"
+        },
+        {
+          "value": "三角州",
+          "display": "三角州"
+        }
+      ],
+      "answer": "河岸段丘",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学地理・高校地理総合教科書",
+        "sourceFile": "map_reading.json"
+      }
+    },
+    {
+      "id": "map_reading-084",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "地形",
+      "prompt": "かつて蛇行して流れていた川が、流路の切り替えによって取り残されてできた細長い湖は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "蛇行した川の曲がり角が洪水などで短絡し、元の流路が切り離されて残った湖を三日月湖（河跡湖）と呼びます。石狩川流域などの平らな平野でよく見られます。",
+      "choices": [
+        {
+          "value": "堰止め湖",
+          "display": "堰止め湖"
+        },
+        {
+          "value": "三日月湖",
+          "display": "三日月湖"
+        },
+        {
+          "value": "カルデラ湖",
+          "display": "カルデラ湖"
+        }
+      ],
+      "answer": "三日月湖",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学地理・高校地理総合教科書",
+        "sourceFile": "map_reading.json"
+      }
+    },
+    {
+      "id": "map_reading-085",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "地形",
+      "prompt": "洪水のたびに川岸に砂などが積み重なってできた、周囲の低地よりわずかに高い微高地は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "川が氾濫するときに、川岸のすぐ近くに粗い砂がたまってできた少し高い土地が自然堤防です。水害を受けにくく水はけもよいため、古くから集落や畑に利用されてきました。",
+      "choices": [
+        {
+          "value": "後背湿地",
+          "display": "後背湿地"
+        },
+        {
+          "value": "三角州",
+          "display": "三角州"
+        },
+        {
+          "value": "自然堤防",
+          "display": "自然堤防"
+        }
+      ],
+      "answer": "自然堤防",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校地理総合教科書・地形図読図",
+        "sourceFile": "map_reading.json"
+      }
+    },
+    {
+      "id": "map_reading-086",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "地形",
+      "prompt": "自然堤防の背後に広がり、水はけが悪く水田などとして利用されることが多い低い土地は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "自然堤防の外側（川から離れた側）に広がる低湿地を後背湿地と呼びます。水がたまりやすいため、地形図では水田や湿地の記号が多く見られます。",
+      "choices": [
+        {
+          "value": "後背湿地",
+          "display": "後背湿地"
+        },
+        {
+          "value": "自然堤防",
+          "display": "自然堤防"
+        },
+        {
+          "value": "扇頂",
+          "display": "扇頂"
+        }
+      ],
+      "answer": "後背湿地",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校地理総合教科書・地形図読図",
+        "sourceFile": "map_reading.json"
+      }
+    },
+    {
+      "id": "map_reading-087",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "地形",
+      "prompt": "地形図で土崖（どがい）を表すとき、崖の縁の実線から出ている短い線（ケバ）はどちら向きに描かれるか？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "国土地理院の地形図では、土崖の上側の縁を実線で描き、そこから低い側（崖下）に向かって短い線（ケバ）を垂らすように描きます。そのためケバの向きからどちらが高いかを見分けられます。",
+      "choices": [
+        {
+          "value": "低い側から高い側",
+          "display": "低い側から高い側"
+        },
+        {
+          "value": "高い側から低い側",
+          "display": "高い側から低い側"
+        },
+        {
+          "value": "北から南",
+          "display": "北から南"
+        }
+      ],
+      "answer": "高い側から低い側",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "国土地理院 2万5千分1地形図図式",
+        "sourceFile": "map_reading.json"
+      }
+    },
+    {
+      "id": "map_reading-088",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "地形",
+      "prompt": "地形図で、2つの山頂の間にあり、乗馬のくらのように少し低くなった場所を何と呼ぶか？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "2つの峰の間がくぼんで峠道などが通りやすくなっている場所を鞍部（あんぶ／コル）と呼びます。尾根は高く張り出した筋、扇端は扇状地の末端の部分です。",
+      "choices": [
+        {
+          "value": "尾根",
+          "display": "尾根"
+        },
+        {
+          "value": "扇端",
+          "display": "扇端"
+        },
+        {
+          "value": "鞍部",
+          "display": "鞍部"
+        }
+      ],
+      "answer": "鞍部",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校地理総合教科書・地形図読図",
+        "sourceFile": "map_reading.json"
+      }
+    },
+    {
+      "id": "map_reading-089",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "地形",
+      "prompt": "扇状地の中で最も標高が高い山の出口付近にあたり、川が平地へ流れ出す部分を何と呼ぶか？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "川が谷口から平地に出る扇状地の頂点付近を扇頂と呼びます。扇の中央部は扇央、扇のふちにあたる末端部分は扇端と呼ばれます。",
+      "choices": [
+        {
+          "value": "扇頂",
+          "display": "扇頂"
+        },
+        {
+          "value": "扇央",
+          "display": "扇央"
+        },
+        {
+          "value": "扇端",
+          "display": "扇端"
+        }
+      ],
+      "answer": "扇頂",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校地理総合教科書・地形図読図",
+        "sourceFile": "map_reading.json"
+      }
+    },
+    {
+      "id": "map_reading-090",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "地形",
+      "prompt": "扇状地の中央部で、川の水が地下にしみこんで水無川になりやすく、果樹園などに利用されやすい部分は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "砂やれきが厚く積もった扇状地の中央部を扇央と呼びます。水が地下にもぐりやすいため地表の水が乏しくなりやすく、果樹園や畑などの利用が多く見られます。",
+      "choices": [
+        {
+          "value": "扇頂",
+          "display": "扇頂"
+        },
+        {
+          "value": "扇央",
+          "display": "扇央"
+        },
+        {
+          "value": "扇端",
+          "display": "扇端"
+        }
+      ],
+      "answer": "扇央",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校地理総合教科書・地形図読図",
+        "sourceFile": "map_reading.json"
+      }
+    },
+    {
+      "id": "map_reading-091",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "地形",
+      "prompt": "扇状地のふちの部分で、地下を通ってきた水が地表にわき出し（湧水）、集落や水田が発達しやすい部分は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "扇状地の末端にあたる扇端では、地下を流れてきた水が湧水となって地表に現れやすくなります。生活用水や農業用水が得やすいため、古くからの集落や水田が並ぶ様子が地形図で見られます。",
+      "choices": [
+        {
+          "value": "扇頂",
+          "display": "扇頂"
+        },
+        {
+          "value": "扇央",
+          "display": "扇央"
+        },
+        {
+          "value": "扇端",
+          "display": "扇端"
+        }
+      ],
+      "answer": "扇端",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校地理総合教科書・地形図読図",
+        "sourceFile": "map_reading.json"
+      }
+    },
+    {
+      "id": "map_reading-092",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "地形",
+      "prompt": "沿岸流によって運ばれた砂が、岬の先から海中へ細長く突き出してできた地形は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "海流や沿岸流が運んだ砂や小石が岬の先などに細長く積もって突き出した地形を砂嘴（さし）と呼びます。さらに湾の対岸まで伸びて湾口をふさぐようになると砂州と呼ばれます。",
+      "choices": [
+        {
+          "value": "砂嘴",
+          "display": "砂嘴"
+        },
+        {
+          "value": "海食台",
+          "display": "海食台"
+        },
+        {
+          "value": "リアス海岸",
+          "display": "リアス海岸"
+        }
+      ],
+      "answer": "砂嘴",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校地理総合教科書・地図帳",
+        "sourceFile": "map_reading.json"
+      }
+    },
+    {
+      "id": "map_reading-093",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "地形",
+      "prompt": "砂州で本土とつながった島を何と呼ぶ？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "砂州の成長によって本土と陸続きになった島を陸繋島（りくけいとう）と呼び、神奈川県の江の島や北海道の函館山などが例として知られています。",
+      "choices": [
+        {
+          "value": "サンゴ礁",
+          "display": "サンゴ礁"
+        },
+        {
+          "value": "陸繋島（りくけいとう）",
+          "display": "陸繋島（りくけいとう）"
+        },
+        {
+          "value": "火山島",
+          "display": "火山島"
+        }
+      ],
+      "answer": "陸繋島（りくけいとう）",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校地理総合教科書・地図帳",
+        "sourceFile": "map_reading.json"
+      }
+    },
+    {
+      "id": "map_reading-094",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "地形",
+      "prompt": "地形図で外輪山に囲まれた広いくぼ地に湖がある火山地形は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "巨大な噴火のあとにマグマだまりの上部が陥没するなどしてできた大きな鍋状のくぼ地をカルデラと呼びます。熊本県の阿蘇山などで典型的な地形が見られます。",
+      "choices": [
+        {
+          "value": "カルデラ",
+          "display": "カルデラ"
+        },
+        {
+          "value": "溶岩台地",
+          "display": "溶岩台地"
+        },
+        {
+          "value": "扇状地",
+          "display": "扇状地"
+        }
+      ],
+      "answer": "カルデラ",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校地理総合教科書・地図帳",
+        "sourceFile": "map_reading.json"
+      }
+    },
+    {
+      "id": "map_reading-095",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "地形",
+      "prompt": "石灰岩が雨水に溶けてできる、すり鉢状のくぼ地を何という？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "カルスト台地に見られるすり鉢状のくぼ地がドリーネです。地形図では内側にケバや矢印を付けて表します。",
+      "choices": [
+        {
+          "value": "カルデラ",
+          "display": "カルデラ"
+        },
+        {
+          "value": "三日月湖",
+          "display": "三日月湖"
+        },
+        {
+          "value": "ドリーネ",
+          "display": "ドリーネ"
+        }
+      ],
+      "answer": "ドリーネ",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校地理総合教科書・国土地理院 2万5千分1地形図図式",
+        "sourceFile": "map_reading.json"
+      }
+    },
+    {
+      "id": "map_reading-096",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "地形",
+      "prompt": "ある地点と別の地点との間の「標高の差」を表す地理用語は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "2つの地点の標高を比べたときの高さの差を比高と呼びます。標高は海面からの高さ、縮尺は地図上の長さと実際の長さの割合を表します。",
+      "choices": [
+        {
+          "value": "標高",
+          "display": "標高"
+        },
+        {
+          "value": "比高",
+          "display": "比高"
+        },
+        {
+          "value": "縮尺",
+          "display": "縮尺"
+        }
+      ],
+      "answer": "比高",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校地理総合教科書・地形図読図",
+        "sourceFile": "map_reading.json"
+      }
+    }
+  ]
+}

@@ -1,0 +1,4672 @@
+{
+  "schemaVersion": 1,
+  "pack": {
+    "id": "study.content.nyushi_eigo_gojun",
+    "version": 1,
+    "title": "高校入試 語順",
+    "mode": "single",
+    "gradeBand": [
+      "中3"
+    ],
+    "settings": {
+      "choiceCount": 3,
+      "shuffleEachPresentation": true
+    },
+    "source": {
+      "path": "content/nyushi_eigo_gojun.json",
+      "adoptionStatus": "DONE"
+    }
+  },
+  "items": [
+    {
+      "id": "nyushi_eigo_gojun-001",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "間接疑問",
+      "prompt": "意味:彼がどこに住んでいるか知っている。",
+      "meaning": null,
+      "hint": null,
+      "explanation": "間接疑問は主節の後ろを疑問詞＋主述の語順にする。",
+      "choices": [
+        {
+          "value": "I know where he lives.",
+          "display": "I know where he lives."
+        },
+        {
+          "value": "I know he where lives.",
+          "display": "I know he where lives."
+        },
+        {
+          "value": "Where I know he lives.",
+          "display": "Where I know he lives."
+        }
+      ],
+      "answer": "I know where he lives.",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・間接疑問",
+        "sourceFile": "nyushi_eigo_gojun.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo_gojun-002",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "間接疑問",
+      "prompt": "意味:彼女がいつ来るかわからない。",
+      "meaning": null,
+      "hint": null,
+      "explanation": "間接疑問では倒置しない。",
+      "choices": [
+        {
+          "value": "I do not know when will she come.",
+          "display": "I do not know when will she come."
+        },
+        {
+          "value": "I do not know when she will come.",
+          "display": "I do not know when she will come."
+        },
+        {
+          "value": "When I do not know she will come.",
+          "display": "When I do not know she will come."
+        }
+      ],
+      "answer": "I do not know when she will come.",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・間接疑問",
+        "sourceFile": "nyushi_eigo_gojun.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo_gojun-003",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "間接疑問",
+      "prompt": "意味:彼の名前を教えてください。",
+      "meaning": null,
+      "hint": null,
+      "explanation": "be動詞は主語の後。",
+      "choices": [
+        {
+          "value": "Please tell me what is his name.",
+          "display": "Please tell me what is his name."
+        },
+        {
+          "value": "What please tell me his name is.",
+          "display": "What please tell me his name is."
+        },
+        {
+          "value": "Please tell me what his name is.",
+          "display": "Please tell me what his name is."
+        }
+      ],
+      "answer": "Please tell me what his name is.",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・間接疑問",
+        "sourceFile": "nyushi_eigo_gojun.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo_gojun-004",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "間接疑問",
+      "prompt": "意味:会議がどこで開かれるか聞いた。",
+      "meaning": null,
+      "hint": null,
+      "explanation": "where節は倒置しない。",
+      "choices": [
+        {
+          "value": "I heard where the meeting will be held.",
+          "display": "I heard where the meeting will be held."
+        },
+        {
+          "value": "I heard where will the meeting be held.",
+          "display": "I heard where will the meeting be held."
+        },
+        {
+          "value": "Where I heard the meeting will be held.",
+          "display": "Where I heard the meeting will be held."
+        }
+      ],
+      "answer": "I heard where the meeting will be held.",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・間接疑問",
+        "sourceFile": "nyushi_eigo_gojun.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo_gojun-005",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "間接疑問",
+      "prompt": "意味:彼が何を食べたいか尋ねた。",
+      "meaning": null,
+      "hint": null,
+      "explanation": "間接疑問はwhatの後を平叙文の語順にする。",
+      "choices": [
+        {
+          "value": "She asked what wanted he to eat.",
+          "display": "She asked what wanted he to eat."
+        },
+        {
+          "value": "She asked what he wanted to eat.",
+          "display": "She asked what he wanted to eat."
+        },
+        {
+          "value": "What she asked he wanted to eat.",
+          "display": "What she asked he wanted to eat."
+        }
+      ],
+      "answer": "She asked what he wanted to eat.",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・間接疑問",
+        "sourceFile": "nyushi_eigo_gojun.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo_gojun-006",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "間接疑問",
+      "prompt": "意味:バスが何時に出るか知りたい。",
+      "meaning": null,
+      "hint": null,
+      "explanation": "間接疑問は平叙文の語順。",
+      "choices": [
+        {
+          "value": "I want to know what time leaves the bus.",
+          "display": "I want to know what time leaves the bus."
+        },
+        {
+          "value": "What time I want to know the bus leaves.",
+          "display": "What time I want to know the bus leaves."
+        },
+        {
+          "value": "I want to know what time the bus leaves.",
+          "display": "I want to know what time the bus leaves."
+        }
+      ],
+      "answer": "I want to know what time the bus leaves.",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・間接疑問",
+        "sourceFile": "nyushi_eigo_gojun.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo_gojun-007",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "間接疑問",
+      "prompt": "意味:彼が来るかどうかまだわからない。",
+      "meaning": null,
+      "hint": null,
+      "explanation": "whetherはifと同様扱う。",
+      "choices": [
+        {
+          "value": "I am not sure whether he will come.",
+          "display": "I am not sure whether he will come."
+        },
+        {
+          "value": "I am not sure whether will he come.",
+          "display": "I am not sure whether will he come."
+        },
+        {
+          "value": "Whether I am not sure he will come.",
+          "display": "Whether I am not sure he will come."
+        }
+      ],
+      "answer": "I am not sure whether he will come.",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・間接疑問",
+        "sourceFile": "nyushi_eigo_gojun.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo_gojun-008",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "間接疑問",
+      "prompt": "意味:この単語がどういう意味か説明して。",
+      "meaning": null,
+      "hint": null,
+      "explanation": "意味を尋ねるwhat節。",
+      "choices": [
+        {
+          "value": "Explain what this means word.",
+          "display": "Explain what this means word."
+        },
+        {
+          "value": "Explain what this word means.",
+          "display": "Explain what this word means."
+        },
+        {
+          "value": "What explain this word means.",
+          "display": "What explain this word means."
+        }
+      ],
+      "answer": "Explain what this word means.",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・間接疑問",
+        "sourceFile": "nyushi_eigo_gojun.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo_gojun-009",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "間接疑問",
+      "prompt": "意味:彼が誰と話しているか見えた。",
+      "meaning": null,
+      "hint": null,
+      "explanation": "who節も倒置しない。",
+      "choices": [
+        {
+          "value": "I could see who was he talking to.",
+          "display": "I could see who was he talking to."
+        },
+        {
+          "value": "Who I could see he was talking to.",
+          "display": "Who I could see he was talking to."
+        },
+        {
+          "value": "I could see who he was talking to.",
+          "display": "I could see who he was talking to."
+        }
+      ],
+      "answer": "I could see who he was talking to.",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・間接疑問",
+        "sourceFile": "nyushi_eigo_gojun.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo_gojun-010",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "間接疑問",
+      "prompt": "意味:駅がどちらの方向か教えてくれ。",
+      "meaning": null,
+      "hint": null,
+      "explanation": "which way＋主語＋be。",
+      "choices": [
+        {
+          "value": "Tell me which way the station is.",
+          "display": "Tell me which way the station is."
+        },
+        {
+          "value": "Tell me which way is the station.",
+          "display": "Tell me which way is the station."
+        },
+        {
+          "value": "Which way tell me the station is.",
+          "display": "Which way tell me the station is."
+        }
+      ],
+      "answer": "Tell me which way the station is.",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・間接疑問",
+        "sourceFile": "nyushi_eigo_gojun.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo_gojun-011",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "間接疑問",
+      "prompt": "意味:なぜ彼が怒っているのか理解できない。",
+      "meaning": null,
+      "hint": null,
+      "explanation": "why節の語順。",
+      "choices": [
+        {
+          "value": "I cannot understand why is he angry.",
+          "display": "I cannot understand why is he angry."
+        },
+        {
+          "value": "I cannot understand why he is angry.",
+          "display": "I cannot understand why he is angry."
+        },
+        {
+          "value": "Why I cannot understand he is angry.",
+          "display": "Why I cannot understand he is angry."
+        }
+      ],
+      "answer": "I cannot understand why he is angry.",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・間接疑問",
+        "sourceFile": "nyushi_eigo_gojun.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo_gojun-012",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "間接疑問",
+      "prompt": "意味:彼女がどれを選ぶか気になる。",
+      "meaning": null,
+      "hint": null,
+      "explanation": "which＋名詞の後は主述。",
+      "choices": [
+        {
+          "value": "I wonder which one will she choose.",
+          "display": "I wonder which one will she choose."
+        },
+        {
+          "value": "Which one I wonder she will choose.",
+          "display": "Which one I wonder she will choose."
+        },
+        {
+          "value": "I wonder which one she will choose.",
+          "display": "I wonder which one she will choose."
+        }
+      ],
+      "answer": "I wonder which one she will choose.",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・間接疑問",
+        "sourceFile": "nyushi_eigo_gojun.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo_gojun-013",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "間接疑問",
+      "prompt": "意味:先生が何と言ったか聞き逃した。",
+      "meaning": null,
+      "hint": null,
+      "explanation": "what＋主述。",
+      "choices": [
+        {
+          "value": "I missed what the teacher said.",
+          "display": "I missed what the teacher said."
+        },
+        {
+          "value": "I missed what said the teacher.",
+          "display": "I missed what said the teacher."
+        },
+        {
+          "value": "What I missed the teacher said.",
+          "display": "What I missed the teacher said."
+        }
+      ],
+      "answer": "I missed what the teacher said.",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・間接疑問",
+        "sourceFile": "nyushi_eigo_gojun.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo_gojun-014",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "間接疑問",
+      "prompt": "意味:彼がどこで私に会ったか思い出せない。",
+      "meaning": null,
+      "hint": null,
+      "explanation": "rememberの後の間接疑問。",
+      "choices": [
+        {
+          "value": "I cannot remember where met he me.",
+          "display": "I cannot remember where met he me."
+        },
+        {
+          "value": "I cannot remember where he met me.",
+          "display": "I cannot remember where he met me."
+        },
+        {
+          "value": "Where I cannot remember he met me.",
+          "display": "Where I cannot remember he met me."
+        }
+      ],
+      "answer": "I cannot remember where he met me.",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・間接疑問",
+        "sourceFile": "nyushi_eigo_gojun.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo_gojun-015",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "間接疑問",
+      "prompt": "意味:その店がいつ開くか調べた。",
+      "meaning": null,
+      "hint": null,
+      "explanation": "when節は平叙文。",
+      "choices": [
+        {
+          "value": "She checked when opens the shop.",
+          "display": "She checked when opens the shop."
+        },
+        {
+          "value": "When she checked the shop opens.",
+          "display": "When she checked the shop opens."
+        },
+        {
+          "value": "She checked when the shop opens.",
+          "display": "She checked when the shop opens."
+        }
+      ],
+      "answer": "She checked when the shop opens.",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・間接疑問",
+        "sourceFile": "nyushi_eigo_gojun.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo_gojun-016",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "間接疑問",
+      "prompt": "意味:彼が本当に行くかどうか確認したい。",
+      "meaning": null,
+      "hint": null,
+      "explanation": "if節も倒置なし。",
+      "choices": [
+        {
+          "value": "I want to check if he will really go.",
+          "display": "I want to check if he will really go."
+        },
+        {
+          "value": "I want to check if will he really go.",
+          "display": "I want to check if will he really go."
+        },
+        {
+          "value": "If I want to check he will really go.",
+          "display": "If I want to check he will really go."
+        }
+      ],
+      "answer": "I want to check if he will really go.",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・間接疑問",
+        "sourceFile": "nyushi_eigo_gojun.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo_gojun-017",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "間接疑問",
+      "prompt": "意味:彼女がどうやってここへ来たか知っている。",
+      "meaning": null,
+      "hint": null,
+      "explanation": "how節は疑問詞＋主述の語順。",
+      "choices": [
+        {
+          "value": "I know how came she here.",
+          "display": "I know how came she here."
+        },
+        {
+          "value": "I know how she came here.",
+          "display": "I know how she came here."
+        },
+        {
+          "value": "How I know she came here.",
+          "display": "How I know she came here."
+        }
+      ],
+      "answer": "I know how she came here.",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・間接疑問",
+        "sourceFile": "nyushi_eigo_gojun.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo_gojun-018",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "間接疑問",
+      "prompt": "意味:会場がどこにあるか地図で示した。",
+      "meaning": null,
+      "hint": null,
+      "explanation": "where＋主語＋beの位置。",
+      "choices": [
+        {
+          "value": "He showed where is the hall on the map.",
+          "display": "He showed where is the hall on the map."
+        },
+        {
+          "value": "Where he showed the hall is on the map.",
+          "display": "Where he showed the hall is on the map."
+        },
+        {
+          "value": "He showed where the hall is on the map.",
+          "display": "He showed where the hall is on the map."
+        }
+      ],
+      "answer": "He showed where the hall is on the map.",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・間接疑問",
+        "sourceFile": "nyushi_eigo_gojun.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo_gojun-019",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "間接疑問",
+      "prompt": "意味:何が起きたのかまだ誰も知らない。",
+      "meaning": null,
+      "hint": null,
+      "explanation": "what happenedの語順。",
+      "choices": [
+        {
+          "value": "No one knows yet what happened.",
+          "display": "No one knows yet what happened."
+        },
+        {
+          "value": "No one knows yet happened what.",
+          "display": "No one knows yet happened what."
+        },
+        {
+          "value": "What no one knows yet happened.",
+          "display": "What no one knows yet happened."
+        }
+      ],
+      "answer": "No one knows yet what happened.",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・間接疑問",
+        "sourceFile": "nyushi_eigo_gojun.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo_gojun-020",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "間接疑問",
+      "prompt": "意味:彼が何年生か聞いてみよう。",
+      "meaning": null,
+      "hint": null,
+      "explanation": "gradeの後に主語。",
+      "choices": [
+        {
+          "value": "Let's ask what grade is he in.",
+          "display": "Let's ask what grade is he in."
+        },
+        {
+          "value": "Let's ask what grade he is in.",
+          "display": "Let's ask what grade he is in."
+        },
+        {
+          "value": "What grade let's ask he is in.",
+          "display": "What grade let's ask he is in."
+        }
+      ],
+      "answer": "Let's ask what grade he is in.",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・間接疑問",
+        "sourceFile": "nyushi_eigo_gojun.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo_gojun-021",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "間接疑問",
+      "prompt": "意味:トイレがどこにあるかわかりません。",
+      "meaning": null,
+      "hint": null,
+      "explanation": "where節でbeは主語の後。",
+      "choices": [
+        {
+          "value": "I do not know where is the restroom.",
+          "display": "I do not know where is the restroom."
+        },
+        {
+          "value": "Where I do not know the restroom is.",
+          "display": "Where I do not know the restroom is."
+        },
+        {
+          "value": "I do not know where the restroom is.",
+          "display": "I do not know where the restroom is."
+        }
+      ],
+      "answer": "I do not know where the restroom is.",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・間接疑問",
+        "sourceFile": "nyushi_eigo_gojun.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo_gojun-022",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "間接疑問",
+      "prompt": "意味:彼がどれくらい英語が話せるか驚いた。",
+      "meaning": null,
+      "hint": null,
+      "explanation": "how＋副詞の語順。",
+      "choices": [
+        {
+          "value": "I was surprised how well he speaks English.",
+          "display": "I was surprised how well he speaks English."
+        },
+        {
+          "value": "I was surprised how well speaks he English.",
+          "display": "I was surprised how well speaks he English."
+        },
+        {
+          "value": "How well I was surprised he speaks English.",
+          "display": "How well I was surprised he speaks English."
+        }
+      ],
+      "answer": "I was surprised how well he speaks English.",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・間接疑問",
+        "sourceFile": "nyushi_eigo_gojun.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo_gojun-023",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "間接疑問",
+      "prompt": "意味:彼女が本当にそう思うか疑問だ。",
+      "meaning": null,
+      "hint": null,
+      "explanation": "doubt whetherの後は平叙文。",
+      "choices": [
+        {
+          "value": "I doubt whether really she thinks so.",
+          "display": "I doubt whether really she thinks so."
+        },
+        {
+          "value": "I doubt whether she really thinks so.",
+          "display": "I doubt whether she really thinks so."
+        },
+        {
+          "value": "Whether I doubt she really thinks so.",
+          "display": "Whether I doubt she really thinks so."
+        }
+      ],
+      "answer": "I doubt whether she really thinks so.",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・間接疑問",
+        "sourceFile": "nyushi_eigo_gojun.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo_gojun-024",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "間接疑問",
+      "prompt": "意味:次の電車がいつ来るかについてアナウンスがあった。",
+      "meaning": null,
+      "hint": null,
+      "explanation": "about whenの後は間接疑問の語順。",
+      "choices": [
+        {
+          "value": "There was an announcement about when would the next train come.",
+          "display": "There was an announcement about when would the next train come."
+        },
+        {
+          "value": "When there was an announcement about the next train would come.",
+          "display": "When there was an announcement about the next train would come."
+        },
+        {
+          "value": "There was an announcement about when the next train would come.",
+          "display": "There was an announcement about when the next train would come."
+        }
+      ],
+      "answer": "There was an announcement about when the next train would come.",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・間接疑問",
+        "sourceFile": "nyushi_eigo_gojun.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo_gojun-025",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "間接疑問",
+      "prompt": "意味:彼がなぜ遅れたのか説明してくれた。",
+      "meaning": null,
+      "hint": null,
+      "explanation": "why＋主述の順。",
+      "choices": [
+        {
+          "value": "He explained why he was late.",
+          "display": "He explained why he was late."
+        },
+        {
+          "value": "He explained why was he late.",
+          "display": "He explained why was he late."
+        },
+        {
+          "value": "Why he explained he was late.",
+          "display": "Why he explained he was late."
+        }
+      ],
+      "answer": "He explained why he was late.",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・間接疑問",
+        "sourceFile": "nyushi_eigo_gojun.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo_gojun-026",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "関係代名詞",
+      "prompt": "意味:私を助けてくれた男の子は親切だ。",
+      "meaning": null,
+      "hint": null,
+      "explanation": "whoは主語になる。",
+      "choices": [
+        {
+          "value": "The boy helped who me is kind.",
+          "display": "The boy helped who me is kind."
+        },
+        {
+          "value": "The boy who helped me is kind.",
+          "display": "The boy who helped me is kind."
+        },
+        {
+          "value": "The who boy helped me is kind.",
+          "display": "The who boy helped me is kind."
+        }
+      ],
+      "answer": "The boy who helped me is kind.",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・関係代名詞",
+        "sourceFile": "nyushi_eigo_gojun.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo_gojun-027",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "関係代名詞",
+      "prompt": "意味:彼女が買った本は面白い。",
+      "meaning": null,
+      "hint": null,
+      "explanation": "thatは目的語として省略可だが語順は守る。",
+      "choices": [
+        {
+          "value": "The book she bought that is interesting.",
+          "display": "The book she bought that is interesting."
+        },
+        {
+          "value": "The that book she bought is interesting.",
+          "display": "The that book she bought is interesting."
+        },
+        {
+          "value": "The book that she bought is interesting.",
+          "display": "The book that she bought is interesting."
+        }
+      ],
+      "answer": "The book that she bought is interesting.",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・関係代名詞",
+        "sourceFile": "nyushi_eigo_gojun.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo_gojun-028",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "関係代名詞",
+      "prompt": "意味:ここで撮った写真を見せて。",
+      "meaning": null,
+      "hint": null,
+      "explanation": "that＋受動の語順。",
+      "choices": [
+        {
+          "value": "Show me the pictures that were taken here.",
+          "display": "Show me the pictures that were taken here."
+        },
+        {
+          "value": "Show me the pictures that here were taken.",
+          "display": "Show me the pictures that here were taken."
+        },
+        {
+          "value": "Show me that the pictures were taken here.",
+          "display": "Show me that the pictures were taken here."
+        }
+      ],
+      "answer": "Show me the pictures that were taken here.",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・関係代名詞",
+        "sourceFile": "nyushi_eigo_gojun.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo_gojun-029",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "関係代名詞",
+      "prompt": "意味:英語を教えてくれる先生が好きだ。",
+      "meaning": null,
+      "hint": null,
+      "explanation": "whoの後に動詞。",
+      "choices": [
+        {
+          "value": "I like the teacher teaches who us English.",
+          "display": "I like the teacher teaches who us English."
+        },
+        {
+          "value": "I like the teacher who teaches us English.",
+          "display": "I like the teacher who teaches us English."
+        },
+        {
+          "value": "I like who the teacher teaches us English.",
+          "display": "I like who the teacher teaches us English."
+        }
+      ],
+      "answer": "I like the teacher who teaches us English.",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・関係代名詞",
+        "sourceFile": "nyushi_eigo_gojun.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo_gojun-030",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "関係代名詞",
+      "prompt": "意味:昨日会った女の子は優しかった。",
+      "meaning": null,
+      "hint": null,
+      "explanation": "whomは目的語の位置。",
+      "choices": [
+        {
+          "value": "The girl I met whom yesterday was kind.",
+          "display": "The girl I met whom yesterday was kind."
+        },
+        {
+          "value": "The whom girl I met yesterday was kind.",
+          "display": "The whom girl I met yesterday was kind."
+        },
+        {
+          "value": "The girl whom I met yesterday was kind.",
+          "display": "The girl whom I met yesterday was kind."
+        }
+      ],
+      "answer": "The girl whom I met yesterday was kind.",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・関係代名詞",
+        "sourceFile": "nyushi_eigo_gojun.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo_gojun-031",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "関係代名詞",
+      "prompt": "意味:多くの人が訪れる町です。",
+      "meaning": null,
+      "hint": null,
+      "explanation": "whichは目的語。",
+      "choices": [
+        {
+          "value": "This is a town which many people visit.",
+          "display": "This is a town which many people visit."
+        },
+        {
+          "value": "This is a town many people which visit.",
+          "display": "This is a town many people which visit."
+        },
+        {
+          "value": "This is which a town many people visit.",
+          "display": "This is which a town many people visit."
+        }
+      ],
+      "answer": "This is a town which many people visit.",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・関係代名詞",
+        "sourceFile": "nyushi_eigo_gojun.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo_gojun-032",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "関係代名詞",
+      "prompt": "意味:彼が書いた手紙は長かった。",
+      "meaning": null,
+      "hint": null,
+      "explanation": "that節の語順。",
+      "choices": [
+        {
+          "value": "The letter he wrote that was long.",
+          "display": "The letter he wrote that was long."
+        },
+        {
+          "value": "The letter that he wrote was long.",
+          "display": "The letter that he wrote was long."
+        },
+        {
+          "value": "The that letter he wrote was long.",
+          "display": "The that letter he wrote was long."
+        }
+      ],
+      "answer": "The letter that he wrote was long.",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・関係代名詞",
+        "sourceFile": "nyushi_eigo_gojun.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo_gojun-033",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "関係代名詞",
+      "prompt": "意味:ピアノが弾ける友達がいる。",
+      "meaning": null,
+      "hint": null,
+      "explanation": "whoの直後に助動詞。",
+      "choices": [
+        {
+          "value": "I have a friend can play who the piano.",
+          "display": "I have a friend can play who the piano."
+        },
+        {
+          "value": "I have who a friend can play the piano.",
+          "display": "I have who a friend can play the piano."
+        },
+        {
+          "value": "I have a friend who can play the piano.",
+          "display": "I have a friend who can play the piano."
+        }
+      ],
+      "answer": "I have a friend who can play the piano.",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・関係代名詞",
+        "sourceFile": "nyushi_eigo_gojun.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo_gojun-034",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "関係代名詞",
+      "prompt": "意味:昨日借りた本を返した。",
+      "meaning": null,
+      "hint": null,
+      "explanation": "目的語の関係代名詞節。",
+      "choices": [
+        {
+          "value": "I returned the book that I borrowed yesterday.",
+          "display": "I returned the book that I borrowed yesterday."
+        },
+        {
+          "value": "I returned the book I borrowed that yesterday.",
+          "display": "I returned the book I borrowed that yesterday."
+        },
+        {
+          "value": "I returned that the book I borrowed yesterday.",
+          "display": "I returned that the book I borrowed yesterday."
+        }
+      ],
+      "answer": "I returned the book that I borrowed yesterday.",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・関係代名詞",
+        "sourceFile": "nyushi_eigo_gojun.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo_gojun-035",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "関係代名詞",
+      "prompt": "意味:ここで育った木は大きい。",
+      "meaning": null,
+      "hint": null,
+      "explanation": "that＋過去形の語順。",
+      "choices": [
+        {
+          "value": "The tree grew that here is very big.",
+          "display": "The tree grew that here is very big."
+        },
+        {
+          "value": "The tree that grew here is very big.",
+          "display": "The tree that grew here is very big."
+        },
+        {
+          "value": "The that tree grew here is very big.",
+          "display": "The that tree grew here is very big."
+        }
+      ],
+      "answer": "The tree that grew here is very big.",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・関係代名詞",
+        "sourceFile": "nyushi_eigo_gojun.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo_gojun-036",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "関係代名詞",
+      "prompt": "意味:私たちを案内してくれた人は親切だった。",
+      "meaning": null,
+      "hint": null,
+      "explanation": "who＋動詞＋目的語。",
+      "choices": [
+        {
+          "value": "The person guided who us was helpful.",
+          "display": "The person guided who us was helpful."
+        },
+        {
+          "value": "The who person guided us was helpful.",
+          "display": "The who person guided us was helpful."
+        },
+        {
+          "value": "The person who guided us was helpful.",
+          "display": "The person who guided us was helpful."
+        }
+      ],
+      "answer": "The person who guided us was helpful.",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・関係代名詞",
+        "sourceFile": "nyushi_eigo_gojun.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo_gojun-037",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "関係代名詞",
+      "prompt": "意味:彼が選んだ曲が流れた。",
+      "meaning": null,
+      "hint": null,
+      "explanation": "thatは目的語。",
+      "choices": [
+        {
+          "value": "The song that he chose was played.",
+          "display": "The song that he chose was played."
+        },
+        {
+          "value": "The song he chose that was played.",
+          "display": "The song he chose that was played."
+        },
+        {
+          "value": "The that song he chose was played.",
+          "display": "The that song he chose was played."
+        }
+      ],
+      "answer": "The song that he chose was played.",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・関係代名詞",
+        "sourceFile": "nyushi_eigo_gojun.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo_gojun-038",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "関係代名詞",
+      "prompt": "意味:窓から見える山は美しい。",
+      "meaning": null,
+      "hint": null,
+      "explanation": "whichの位置。",
+      "choices": [
+        {
+          "value": "The mountain we can see which from the window is beautiful.",
+          "display": "The mountain we can see which from the window is beautiful."
+        },
+        {
+          "value": "The mountain which we can see from the window is beautiful.",
+          "display": "The mountain which we can see from the window is beautiful."
+        },
+        {
+          "value": "The which mountain we can see from the window is beautiful.",
+          "display": "The which mountain we can see from the window is beautiful."
+        }
+      ],
+      "answer": "The mountain which we can see from the window is beautiful.",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・関係代名詞",
+        "sourceFile": "nyushi_eigo_gojun.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo_gojun-039",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "関係代名詞",
+      "prompt": "意味:昨日送ったメールに返事が来た。",
+      "meaning": null,
+      "hint": null,
+      "explanation": "emailを修飾するthat節。",
+      "choices": [
+        {
+          "value": "I got a reply to the email I sent that yesterday.",
+          "display": "I got a reply to the email I sent that yesterday."
+        },
+        {
+          "value": "I got a reply to that the email I sent yesterday.",
+          "display": "I got a reply to that the email I sent yesterday."
+        },
+        {
+          "value": "I got a reply to the email that I sent yesterday.",
+          "display": "I got a reply to the email that I sent yesterday."
+        }
+      ],
+      "answer": "I got a reply to the email that I sent yesterday.",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・関係代名詞",
+        "sourceFile": "nyushi_eigo_gojun.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo_gojun-040",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "関係代名詞",
+      "prompt": "意味:サッカーが好きな少年たちは元気だ。",
+      "meaning": null,
+      "hint": null,
+      "explanation": "who＋動詞。",
+      "choices": [
+        {
+          "value": "The boys who like soccer are energetic.",
+          "display": "The boys who like soccer are energetic."
+        },
+        {
+          "value": "The boys like who soccer are energetic.",
+          "display": "The boys like who soccer are energetic."
+        },
+        {
+          "value": "The who boys like soccer are energetic.",
+          "display": "The who boys like soccer are energetic."
+        }
+      ],
+      "answer": "The boys who like soccer are energetic.",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・関係代名詞",
+        "sourceFile": "nyushi_eigo_gojun.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo_gojun-041",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "関係代名詞",
+      "prompt": "意味:母が作ってくれたケーキは甘かった。",
+      "meaning": null,
+      "hint": null,
+      "explanation": "関係代名詞節の語順。",
+      "choices": [
+        {
+          "value": "The cake my mother made that was sweet.",
+          "display": "The cake my mother made that was sweet."
+        },
+        {
+          "value": "The cake that my mother made was sweet.",
+          "display": "The cake that my mother made was sweet."
+        },
+        {
+          "value": "The that cake my mother made was sweet.",
+          "display": "The that cake my mother made was sweet."
+        }
+      ],
+      "answer": "The cake that my mother made was sweet.",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・関係代名詞",
+        "sourceFile": "nyushi_eigo_gojun.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo_gojun-042",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "関係代名詞",
+      "prompt": "意味:先生が褒めてくれた作文は私のだった。",
+      "meaning": null,
+      "hint": null,
+      "explanation": "whichを目的語に。",
+      "choices": [
+        {
+          "value": "The essay the teacher praised which was mine.",
+          "display": "The essay the teacher praised which was mine."
+        },
+        {
+          "value": "The which essay the teacher praised was mine.",
+          "display": "The which essay the teacher praised was mine."
+        },
+        {
+          "value": "The essay which the teacher praised was mine.",
+          "display": "The essay which the teacher praised was mine."
+        }
+      ],
+      "answer": "The essay which the teacher praised was mine.",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・関係代名詞",
+        "sourceFile": "nyushi_eigo_gojun.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo_gojun-043",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "関係代名詞",
+      "prompt": "意味:ここに住んでいる人は親切だ。",
+      "meaning": null,
+      "hint": null,
+      "explanation": "whoの後に動詞。",
+      "choices": [
+        {
+          "value": "The people who live here are kind.",
+          "display": "The people who live here are kind."
+        },
+        {
+          "value": "The people live who here are kind.",
+          "display": "The people live who here are kind."
+        },
+        {
+          "value": "The who people live here are kind.",
+          "display": "The who people live here are kind."
+        }
+      ],
+      "answer": "The people who live here are kind.",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・関係代名詞",
+        "sourceFile": "nyushi_eigo_gojun.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo_gojun-044",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "関係代名詞",
+      "prompt": "意味:彼女が描いた絵が壁に掛かっている。",
+      "meaning": null,
+      "hint": null,
+      "explanation": "that節修飾。",
+      "choices": [
+        {
+          "value": "The picture she painted that hangs on the wall.",
+          "display": "The picture she painted that hangs on the wall."
+        },
+        {
+          "value": "The picture that she painted hangs on the wall.",
+          "display": "The picture that she painted hangs on the wall."
+        },
+        {
+          "value": "The that picture she painted hangs on the wall.",
+          "display": "The that picture she painted hangs on the wall."
+        }
+      ],
+      "answer": "The picture that she painted hangs on the wall.",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・関係代名詞",
+        "sourceFile": "nyushi_eigo_gojun.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo_gojun-045",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "関係代名詞",
+      "prompt": "意味:私が信頼している友人が助けてくれた。",
+      "meaning": null,
+      "hint": null,
+      "explanation": "whomの位置。",
+      "choices": [
+        {
+          "value": "The friend I trust whom helped me.",
+          "display": "The friend I trust whom helped me."
+        },
+        {
+          "value": "The whom friend I trust helped me.",
+          "display": "The whom friend I trust helped me."
+        },
+        {
+          "value": "The friend whom I trust helped me.",
+          "display": "The friend whom I trust helped me."
+        }
+      ],
+      "answer": "The friend whom I trust helped me.",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・関係代名詞",
+        "sourceFile": "nyushi_eigo_gojun.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo_gojun-046",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "関係代名詞",
+      "prompt": "意味:去年建てられた橋は長い。",
+      "meaning": null,
+      "hint": null,
+      "explanation": "which＋受動。",
+      "choices": [
+        {
+          "value": "The bridge which was built last year is long.",
+          "display": "The bridge which was built last year is long."
+        },
+        {
+          "value": "The bridge was built which last year is long.",
+          "display": "The bridge was built which last year is long."
+        },
+        {
+          "value": "The which bridge was built last year is long.",
+          "display": "The which bridge was built last year is long."
+        }
+      ],
+      "answer": "The bridge which was built last year is long.",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・関係代名詞",
+        "sourceFile": "nyushi_eigo_gojun.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo_gojun-047",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "関係代名詞",
+      "prompt": "意味:ケンが飼っている犬は小さい。",
+      "meaning": null,
+      "hint": null,
+      "explanation": "thatは目的語。",
+      "choices": [
+        {
+          "value": "The dog Ken keeps that is small.",
+          "display": "The dog Ken keeps that is small."
+        },
+        {
+          "value": "The dog that Ken keeps is small.",
+          "display": "The dog that Ken keeps is small."
+        },
+        {
+          "value": "The that dog Ken keeps is small.",
+          "display": "The that dog Ken keeps is small."
+        }
+      ],
+      "answer": "The dog that Ken keeps is small.",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・関係代名詞",
+        "sourceFile": "nyushi_eigo_gojun.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo_gojun-048",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "関係代名詞",
+      "prompt": "意味:この店で売っているパンは安い。",
+      "meaning": null,
+      "hint": null,
+      "explanation": "thatの後に主述。",
+      "choices": [
+        {
+          "value": "The bread this shop sells that is cheap.",
+          "display": "The bread this shop sells that is cheap."
+        },
+        {
+          "value": "The that bread this shop sells is cheap.",
+          "display": "The that bread this shop sells is cheap."
+        },
+        {
+          "value": "The bread that this shop sells is cheap.",
+          "display": "The bread that this shop sells is cheap."
+        }
+      ],
+      "answer": "The bread that this shop sells is cheap.",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・関係代名詞",
+        "sourceFile": "nyushi_eigo_gojun.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo_gojun-049",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "関係代名詞",
+      "prompt": "意味:彼女が歌う歌は有名だ。",
+      "meaning": null,
+      "hint": null,
+      "explanation": "whichの語順。",
+      "choices": [
+        {
+          "value": "The song which she sings is famous.",
+          "display": "The song which she sings is famous."
+        },
+        {
+          "value": "The song she sings which is famous.",
+          "display": "The song she sings which is famous."
+        },
+        {
+          "value": "The which song she sings is famous.",
+          "display": "The which song she sings is famous."
+        }
+      ],
+      "answer": "The song which she sings is famous.",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・関係代名詞",
+        "sourceFile": "nyushi_eigo_gojun.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo_gojun-050",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "関係代名詞",
+      "prompt": "意味:昨日見た映画は感動的だった。",
+      "meaning": null,
+      "hint": null,
+      "explanation": "関係代名詞の定位置。",
+      "choices": [
+        {
+          "value": "The movie we saw that yesterday was moving.",
+          "display": "The movie we saw that yesterday was moving."
+        },
+        {
+          "value": "The movie that we saw yesterday was moving.",
+          "display": "The movie that we saw yesterday was moving."
+        },
+        {
+          "value": "The that movie we saw yesterday was moving.",
+          "display": "The that movie we saw yesterday was moving."
+        }
+      ],
+      "answer": "The movie that we saw yesterday was moving.",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・関係代名詞",
+        "sourceFile": "nyushi_eigo_gojun.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo_gojun-051",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "不定詞",
+      "prompt": "意味:彼はパイロットになりたい。",
+      "meaning": null,
+      "hint": null,
+      "explanation": "want to の後は動詞の原形。",
+      "choices": [
+        {
+          "value": "He wants be to a pilot.",
+          "display": "He wants be to a pilot."
+        },
+        {
+          "value": "To wants he be a pilot.",
+          "display": "To wants he be a pilot."
+        },
+        {
+          "value": "He wants to be a pilot.",
+          "display": "He wants to be a pilot."
+        }
+      ],
+      "answer": "He wants to be a pilot.",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・不定詞",
+        "sourceFile": "nyushi_eigo_gojun.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo_gojun-052",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "不定詞",
+      "prompt": "意味:泳ぎに川へ行った。",
+      "meaning": null,
+      "hint": null,
+      "explanation": "目的のto不定詞は末尾。",
+      "choices": [
+        {
+          "value": "We went to the river to swim.",
+          "display": "We went to the river to swim."
+        },
+        {
+          "value": "We went to swim the river to.",
+          "display": "We went to swim the river to."
+        },
+        {
+          "value": "We to the river went swim to.",
+          "display": "We to the river went swim to."
+        }
+      ],
+      "answer": "We went to the river to swim.",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・不定詞",
+        "sourceFile": "nyushi_eigo_gojun.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo_gojun-053",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "不定詞",
+      "prompt": "意味:彼女はピアノを弾くのが好きだ。",
+      "meaning": null,
+      "hint": null,
+      "explanation": "like to doの語順。",
+      "choices": [
+        {
+          "value": "She likes play to the piano.",
+          "display": "She likes play to the piano."
+        },
+        {
+          "value": "She likes to play the piano.",
+          "display": "She likes to play the piano."
+        },
+        {
+          "value": "To she likes play the piano.",
+          "display": "To she likes play the piano."
+        }
+      ],
+      "answer": "She likes to play the piano.",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・不定詞",
+        "sourceFile": "nyushi_eigo_gojun.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo_gojun-054",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "不定詞",
+      "prompt": "意味:英語を勉強するのは大切だ。",
+      "meaning": null,
+      "hint": null,
+      "explanation": "It is～toの構文。",
+      "choices": [
+        {
+          "value": "It is important study to English.",
+          "display": "It is important study to English."
+        },
+        {
+          "value": "To it is important study English.",
+          "display": "To it is important study English."
+        },
+        {
+          "value": "It is important to study English.",
+          "display": "It is important to study English."
+        }
+      ],
+      "answer": "It is important to study English.",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・不定詞",
+        "sourceFile": "nyushi_eigo_gojun.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo_gojun-055",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "不定詞",
+      "prompt": "意味:彼は早く帰ることに決めた。",
+      "meaning": null,
+      "hint": null,
+      "explanation": "decide to do。",
+      "choices": [
+        {
+          "value": "He decided to go home early.",
+          "display": "He decided to go home early."
+        },
+        {
+          "value": "He decided go to home early.",
+          "display": "He decided go to home early."
+        },
+        {
+          "value": "To he decided go home early.",
+          "display": "To he decided go home early."
+        }
+      ],
+      "answer": "He decided to go home early.",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・不定詞",
+        "sourceFile": "nyushi_eigo_gojun.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo_gojun-056",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "不定詞",
+      "prompt": "意味:彼は今夜宿題を終えると約束した。",
+      "meaning": null,
+      "hint": null,
+      "explanation": "promise to doの語順（過去）。",
+      "choices": [
+        {
+          "value": "He promised finish to his homework tonight.",
+          "display": "He promised finish to his homework tonight."
+        },
+        {
+          "value": "He promised to finish his homework tonight.",
+          "display": "He promised to finish his homework tonight."
+        },
+        {
+          "value": "To he promised finish his homework tonight.",
+          "display": "To he promised finish his homework tonight."
+        }
+      ],
+      "answer": "He promised to finish his homework tonight.",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・不定詞",
+        "sourceFile": "nyushi_eigo_gojun.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo_gojun-057",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "不定詞",
+      "prompt": "意味:この問題を解くのは簡単だ。",
+      "meaning": null,
+      "hint": null,
+      "explanation": "形容詞＋to不定詞。",
+      "choices": [
+        {
+          "value": "This problem is easy solve to.",
+          "display": "This problem is easy solve to."
+        },
+        {
+          "value": "To this problem is easy solve.",
+          "display": "To this problem is easy solve."
+        },
+        {
+          "value": "This problem is easy to solve.",
+          "display": "This problem is easy to solve."
+        }
+      ],
+      "answer": "This problem is easy to solve.",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・不定詞",
+        "sourceFile": "nyushi_eigo_gojun.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo_gojun-058",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "不定詞",
+      "prompt": "意味:彼はカナダへ留学するつもりだ。",
+      "meaning": null,
+      "hint": null,
+      "explanation": "plan to do。",
+      "choices": [
+        {
+          "value": "He plans to study abroad in Canada.",
+          "display": "He plans to study abroad in Canada."
+        },
+        {
+          "value": "He plans study to abroad in Canada.",
+          "display": "He plans study to abroad in Canada."
+        },
+        {
+          "value": "To he plans study abroad in Canada.",
+          "display": "To he plans study abroad in Canada."
+        }
+      ],
+      "answer": "He plans to study abroad in Canada.",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・不定詞",
+        "sourceFile": "nyushi_eigo_gojun.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo_gojun-059",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "不定詞",
+      "prompt": "意味:窓を閉めるのを忘れないで。",
+      "meaning": null,
+      "hint": null,
+      "explanation": "forget to do。",
+      "choices": [
+        {
+          "value": "Do not forget close to the window.",
+          "display": "Do not forget close to the window."
+        },
+        {
+          "value": "Do not forget to close the window.",
+          "display": "Do not forget to close the window."
+        },
+        {
+          "value": "To do not forget close the window.",
+          "display": "To do not forget close the window."
+        }
+      ],
+      "answer": "Do not forget to close the window.",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・不定詞",
+        "sourceFile": "nyushi_eigo_gojun.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo_gojun-060",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "不定詞",
+      "prompt": "意味:彼女は教師になることにした。",
+      "meaning": null,
+      "hint": null,
+      "explanation": "decide to＋動詞の原形で「～することにする」。",
+      "choices": [
+        {
+          "value": "She decided become to a teacher.",
+          "display": "She decided become to a teacher."
+        },
+        {
+          "value": "To she decided become a teacher.",
+          "display": "To she decided become a teacher."
+        },
+        {
+          "value": "She decided to become a teacher.",
+          "display": "She decided to become a teacher."
+        }
+      ],
+      "answer": "She decided to become a teacher.",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・不定詞",
+        "sourceFile": "nyushi_eigo_gojun.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo_gojun-061",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "不定詞",
+      "prompt": "意味:私たちは公園を散歩しに行った。",
+      "meaning": null,
+      "hint": null,
+      "explanation": "目的の不定詞。",
+      "choices": [
+        {
+          "value": "We went to the park to take a walk.",
+          "display": "We went to the park to take a walk."
+        },
+        {
+          "value": "We went to take a walk the park to.",
+          "display": "We went to take a walk the park to."
+        },
+        {
+          "value": "We went the park to to take a walk.",
+          "display": "We went the park to to take a walk."
+        }
+      ],
+      "answer": "We went to the park to take a walk.",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・不定詞",
+        "sourceFile": "nyushi_eigo_gojun.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo_gojun-062",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "不定詞",
+      "prompt": "意味:彼は真実を話す必要がある。",
+      "meaning": null,
+      "hint": null,
+      "explanation": "need to do。",
+      "choices": [
+        {
+          "value": "He needs tell to the truth.",
+          "display": "He needs tell to the truth."
+        },
+        {
+          "value": "He needs to tell the truth.",
+          "display": "He needs to tell the truth."
+        },
+        {
+          "value": "To he needs tell the truth.",
+          "display": "To he needs tell the truth."
+        }
+      ],
+      "answer": "He needs to tell the truth.",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・不定詞",
+        "sourceFile": "nyushi_eigo_gojun.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo_gojun-063",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "不定詞",
+      "prompt": "意味:彼女はピアノを習い始めた。",
+      "meaning": null,
+      "hint": null,
+      "explanation": "begin to doの語順。",
+      "choices": [
+        {
+          "value": "She began learn to the piano.",
+          "display": "She began learn to the piano."
+        },
+        {
+          "value": "To learn she began the piano.",
+          "display": "To learn she began the piano."
+        },
+        {
+          "value": "She began to learn the piano.",
+          "display": "She began to learn the piano."
+        }
+      ],
+      "answer": "She began to learn the piano.",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・不定詞",
+        "sourceFile": "nyushi_eigo_gojun.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo_gojun-064",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "不定詞",
+      "prompt": "意味:彼に手伝ってもらうつもりだ。",
+      "meaning": null,
+      "hint": null,
+      "explanation": "ask＋人＋to不定詞。",
+      "choices": [
+        {
+          "value": "I am going to ask him to help me.",
+          "display": "I am going to ask him to help me."
+        },
+        {
+          "value": "I am going to ask to help him me.",
+          "display": "I am going to ask to help him me."
+        },
+        {
+          "value": "To ask him I am going to help me.",
+          "display": "To ask him I am going to help me."
+        }
+      ],
+      "answer": "I am going to ask him to help me.",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・不定詞",
+        "sourceFile": "nyushi_eigo_gojun.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo_gojun-065",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "不定詞",
+      "prompt": "意味:私たちは正午に会うことに同意した。",
+      "meaning": null,
+      "hint": null,
+      "explanation": "agree to doの語順。",
+      "choices": [
+        {
+          "value": "We agreed meet to at noon.",
+          "display": "We agreed meet to at noon."
+        },
+        {
+          "value": "We agreed to meet at noon.",
+          "display": "We agreed to meet at noon."
+        },
+        {
+          "value": "To we agreed meet at noon.",
+          "display": "To we agreed meet at noon."
+        }
+      ],
+      "answer": "We agreed to meet at noon.",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・不定詞",
+        "sourceFile": "nyushi_eigo_gojun.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo_gojun-066",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "不定詞",
+      "prompt": "意味:明日ここへ来るのは難しい。",
+      "meaning": null,
+      "hint": null,
+      "explanation": "It is hard to。",
+      "choices": [
+        {
+          "value": "It is hard come to here tomorrow.",
+          "display": "It is hard come to here tomorrow."
+        },
+        {
+          "value": "To it is hard come here tomorrow.",
+          "display": "To it is hard come here tomorrow."
+        },
+        {
+          "value": "It is hard to come here tomorrow.",
+          "display": "It is hard to come here tomorrow."
+        }
+      ],
+      "answer": "It is hard to come here tomorrow.",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・不定詞",
+        "sourceFile": "nyushi_eigo_gojun.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo_gojun-067",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "不定詞",
+      "prompt": "意味:彼はもっと上手に泳ぎたい。",
+      "meaning": null,
+      "hint": null,
+      "explanation": "want to doの語順。",
+      "choices": [
+        {
+          "value": "He wants to swim better.",
+          "display": "He wants to swim better."
+        },
+        {
+          "value": "He wants swim to better.",
+          "display": "He wants swim to better."
+        },
+        {
+          "value": "To he wants swim better.",
+          "display": "To he wants swim better."
+        }
+      ],
+      "answer": "He wants to swim better.",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・不定詞",
+        "sourceFile": "nyushi_eigo_gojun.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo_gojun-068",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "不定詞",
+      "prompt": "意味:彼女は留学することを選んだ。",
+      "meaning": null,
+      "hint": null,
+      "explanation": "choose to do。",
+      "choices": [
+        {
+          "value": "She chose study to abroad.",
+          "display": "She chose study to abroad."
+        },
+        {
+          "value": "She chose to study abroad.",
+          "display": "She chose to study abroad."
+        },
+        {
+          "value": "To she chose study abroad.",
+          "display": "To she chose study abroad."
+        }
+      ],
+      "answer": "She chose to study abroad.",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・不定詞",
+        "sourceFile": "nyushi_eigo_gojun.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo_gojun-069",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "不定詞",
+      "prompt": "意味:彼女はテニス部に入ることにした。",
+      "meaning": null,
+      "hint": null,
+      "explanation": "decide to doの語順。",
+      "choices": [
+        {
+          "value": "She decided join to the tennis club.",
+          "display": "She decided join to the tennis club."
+        },
+        {
+          "value": "To she decided join the tennis club.",
+          "display": "To she decided join the tennis club."
+        },
+        {
+          "value": "She decided to join the tennis club.",
+          "display": "She decided to join the tennis club."
+        }
+      ],
+      "answer": "She decided to join the tennis club.",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・不定詞",
+        "sourceFile": "nyushi_eigo_gojun.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo_gojun-070",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "不定詞",
+      "prompt": "意味:若い時に海外へ行きたい。",
+      "meaning": null,
+      "hint": null,
+      "explanation": "would like to do。",
+      "choices": [
+        {
+          "value": "I would like to go abroad while young.",
+          "display": "I would like to go abroad while young."
+        },
+        {
+          "value": "I would like go to abroad while young.",
+          "display": "I would like go to abroad while young."
+        },
+        {
+          "value": "To I would like go abroad while young.",
+          "display": "To I would like go abroad while young."
+        }
+      ],
+      "answer": "I would like to go abroad while young.",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・不定詞",
+        "sourceFile": "nyushi_eigo_gojun.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo_gojun-071",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "不定詞",
+      "prompt": "意味:彼は来年の夏に海外旅行したい。",
+      "meaning": null,
+      "hint": null,
+      "explanation": "hope to doの語順。",
+      "choices": [
+        {
+          "value": "He hopes travel to abroad next summer.",
+          "display": "He hopes travel to abroad next summer."
+        },
+        {
+          "value": "He hopes to travel abroad next summer.",
+          "display": "He hopes to travel abroad next summer."
+        },
+        {
+          "value": "To he hopes travel abroad next summer.",
+          "display": "To he hopes travel abroad next summer."
+        }
+      ],
+      "answer": "He hopes to travel abroad next summer.",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・不定詞",
+        "sourceFile": "nyushi_eigo_gojun.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo_gojun-072",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "不定詞",
+      "prompt": "意味:彼は約束を守るために早く起きた。",
+      "meaning": null,
+      "hint": null,
+      "explanation": "目的のto不定詞。",
+      "choices": [
+        {
+          "value": "He got up early keep to his promise.",
+          "display": "He got up early keep to his promise."
+        },
+        {
+          "value": "To he got up early keep his promise.",
+          "display": "To he got up early keep his promise."
+        },
+        {
+          "value": "He got up early to keep his promise.",
+          "display": "He got up early to keep his promise."
+        }
+      ],
+      "answer": "He got up early to keep his promise.",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・不定詞",
+        "sourceFile": "nyushi_eigo_gojun.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo_gojun-073",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "不定詞",
+      "prompt": "意味:私は何か食べる物が欲しい。",
+      "meaning": null,
+      "hint": null,
+      "explanation": "不定詞の後置修飾 something to eat。",
+      "choices": [
+        {
+          "value": "I want something to eat.",
+          "display": "I want something to eat."
+        },
+        {
+          "value": "Want I something to eat.",
+          "display": "Want I something to eat."
+        },
+        {
+          "value": "I want eat to something.",
+          "display": "I want eat to something."
+        }
+      ],
+      "answer": "I want something to eat.",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・不定詞",
+        "sourceFile": "nyushi_eigo_gojun.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo_gojun-074",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "不定詞",
+      "prompt": "意味:彼女は友達に会いに駅へ行った。",
+      "meaning": null,
+      "hint": null,
+      "explanation": "to meetが目的。",
+      "choices": [
+        {
+          "value": "She went to meet her friend the station to.",
+          "display": "She went to meet her friend the station to."
+        },
+        {
+          "value": "She went to the station to meet her friend.",
+          "display": "She went to the station to meet her friend."
+        },
+        {
+          "value": "She to the station went to meet her friend.",
+          "display": "She to the station went to meet her friend."
+        }
+      ],
+      "answer": "She went to the station to meet her friend.",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・不定詞",
+        "sourceFile": "nyushi_eigo_gojun.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo_gojun-075",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "不定詞",
+      "prompt": "意味:彼は英語が話せるようになりたい。",
+      "meaning": null,
+      "hint": null,
+      "explanation": "be able toの語順。",
+      "choices": [
+        {
+          "value": "He wants to speak able to be English.",
+          "display": "He wants to speak able to be English."
+        },
+        {
+          "value": "To be able to speak English he wants.",
+          "display": "To be able to speak English he wants."
+        },
+        {
+          "value": "He wants to be able to speak English.",
+          "display": "He wants to be able to speak English."
+        }
+      ],
+      "answer": "He wants to be able to speak English.",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・不定詞",
+        "sourceFile": "nyushi_eigo_gojun.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo_gojun-076",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "分詞の後置修飾",
+      "prompt": "意味:あそこで走っている少年はトムだ。",
+      "meaning": null,
+      "hint": null,
+      "explanation": "現在分詞は名詞の直後で修飾。",
+      "choices": [
+        {
+          "value": "The boy running over there is Tom.",
+          "display": "The boy running over there is Tom."
+        },
+        {
+          "value": "The boy running there over is Tom.",
+          "display": "The boy running there over is Tom."
+        },
+        {
+          "value": "The boy is Tom running over there.",
+          "display": "The boy is Tom running over there."
+        }
+      ],
+      "answer": "The boy running over there is Tom.",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・分詞の後置修飾",
+        "sourceFile": "nyushi_eigo_gojun.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo_gojun-077",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "分詞の後置修飾",
+      "prompt": "意味:机の上に置いてある本は私のだ。",
+      "meaning": null,
+      "hint": null,
+      "explanation": "過去分詞の後置修飾。",
+      "choices": [
+        {
+          "value": "The book placed the desk on is mine.",
+          "display": "The book placed the desk on is mine."
+        },
+        {
+          "value": "The book placed on the desk is mine.",
+          "display": "The book placed on the desk is mine."
+        },
+        {
+          "value": "The book is mine placed on the desk.",
+          "display": "The book is mine placed on the desk."
+        }
+      ],
+      "answer": "The book placed on the desk is mine.",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・分詞の後置修飾",
+        "sourceFile": "nyushi_eigo_gojun.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo_gojun-078",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "分詞の後置修飾",
+      "prompt": "意味:窓の外で歌っている鳥が聞こえた。",
+      "meaning": null,
+      "hint": null,
+      "explanation": "知覚動詞＋目的語＋現在分詞。",
+      "choices": [
+        {
+          "value": "I heard a bird singing the window outside.",
+          "display": "I heard a bird singing the window outside."
+        },
+        {
+          "value": "I heard singing a bird outside the window.",
+          "display": "I heard singing a bird outside the window."
+        },
+        {
+          "value": "I heard a bird singing outside the window.",
+          "display": "I heard a bird singing outside the window."
+        }
+      ],
+      "answer": "I heard a bird singing outside the window.",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・分詞の後置修飾",
+        "sourceFile": "nyushi_eigo_gojun.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo_gojun-079",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "分詞の後置修飾",
+      "prompt": "意味:昨日修理された自転車は新しい。",
+      "meaning": null,
+      "hint": null,
+      "explanation": "過去分詞が名詞を修飾。",
+      "choices": [
+        {
+          "value": "The bike repaired yesterday is new.",
+          "display": "The bike repaired yesterday is new."
+        },
+        {
+          "value": "The bike repaired yesterday new is.",
+          "display": "The bike repaired yesterday new is."
+        },
+        {
+          "value": "The bike is new repaired yesterday.",
+          "display": "The bike is new repaired yesterday."
+        }
+      ],
+      "answer": "The bike repaired yesterday is new.",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・分詞の後置修飾",
+        "sourceFile": "nyushi_eigo_gojun.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo_gojun-080",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "分詞の後置修飾",
+      "prompt": "意味:川で泳いでいる子供たちは幸せだ。",
+      "meaning": null,
+      "hint": null,
+      "explanation": "現在分詞の後置修飾。",
+      "choices": [
+        {
+          "value": "The children swimming the river in are happy.",
+          "display": "The children swimming the river in are happy."
+        },
+        {
+          "value": "The children swimming in the river are happy.",
+          "display": "The children swimming in the river are happy."
+        },
+        {
+          "value": "The children swimming in river the are happy.",
+          "display": "The children swimming in river the are happy."
+        }
+      ],
+      "answer": "The children swimming in the river are happy.",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・分詞の後置修飾",
+        "sourceFile": "nyushi_eigo_gojun.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo_gojun-081",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "分詞の後置修飾",
+      "prompt": "意味:彼女によって書かれた手紙は長い。",
+      "meaning": null,
+      "hint": null,
+      "explanation": "by＋行為者の語順。",
+      "choices": [
+        {
+          "value": "The letter written her by is long.",
+          "display": "The letter written her by is long."
+        },
+        {
+          "value": "The letter is long written by her.",
+          "display": "The letter is long written by her."
+        },
+        {
+          "value": "The letter written by her is long.",
+          "display": "The letter written by her is long."
+        }
+      ],
+      "answer": "The letter written by her is long.",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・分詞の後置修飾",
+        "sourceFile": "nyushi_eigo_gojun.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo_gojun-082",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "分詞の後置修飾",
+      "prompt": "意味:木の下で読書している女の子は妹だ。",
+      "meaning": null,
+      "hint": null,
+      "explanation": "分詞句の語順。",
+      "choices": [
+        {
+          "value": "The girl reading under the tree is my sister.",
+          "display": "The girl reading under the tree is my sister."
+        },
+        {
+          "value": "The girl reading the tree under is my sister.",
+          "display": "The girl reading the tree under is my sister."
+        },
+        {
+          "value": "The girl reading under tree the is my sister.",
+          "display": "The girl reading under tree the is my sister."
+        }
+      ],
+      "answer": "The girl reading under the tree is my sister.",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・分詞の後置修飾",
+        "sourceFile": "nyushi_eigo_gojun.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo_gojun-083",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "分詞の後置修飾",
+      "prompt": "意味:世界中で話されている英語は役に立つ。",
+      "meaning": null,
+      "hint": null,
+      "explanation": "spokenが後置修飾。",
+      "choices": [
+        {
+          "value": "English spoken the world around is useful.",
+          "display": "English spoken the world around is useful."
+        },
+        {
+          "value": "English spoken around the world is useful.",
+          "display": "English spoken around the world is useful."
+        },
+        {
+          "value": "English spoken around world the is useful.",
+          "display": "English spoken around world the is useful."
+        }
+      ],
+      "answer": "English spoken around the world is useful.",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・分詞の後置修飾",
+        "sourceFile": "nyushi_eigo_gojun.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo_gojun-084",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "分詞の後置修飾",
+      "prompt": "意味:公園を散歩している老夫婦を見た。",
+      "meaning": null,
+      "hint": null,
+      "explanation": "see＋目的語＋doing。",
+      "choices": [
+        {
+          "value": "I saw an old couple walking the park in.",
+          "display": "I saw an old couple walking the park in."
+        },
+        {
+          "value": "I saw walking an old couple in the park.",
+          "display": "I saw walking an old couple in the park."
+        },
+        {
+          "value": "I saw an old couple walking in the park.",
+          "display": "I saw an old couple walking in the park."
+        }
+      ],
+      "answer": "I saw an old couple walking in the park.",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・分詞の後置修飾",
+        "sourceFile": "nyushi_eigo_gojun.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo_gojun-085",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "分詞の後置修飾",
+      "prompt": "意味:昨夜届いた荷物は重い。",
+      "meaning": null,
+      "hint": null,
+      "explanation": "deliveredの位置。",
+      "choices": [
+        {
+          "value": "The package delivered last night is heavy.",
+          "display": "The package delivered last night is heavy."
+        },
+        {
+          "value": "The package delivered last night heavy is.",
+          "display": "The package delivered last night heavy is."
+        },
+        {
+          "value": "The package is heavy delivered last night.",
+          "display": "The package is heavy delivered last night."
+        }
+      ],
+      "answer": "The package delivered last night is heavy.",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・分詞の後置修飾",
+        "sourceFile": "nyushi_eigo_gojun.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo_gojun-086",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "分詞の後置修飾",
+      "prompt": "意味:角で立っている男の人は叔父だ。",
+      "meaning": null,
+      "hint": null,
+      "explanation": "standingの後置修飾。",
+      "choices": [
+        {
+          "value": "The man standing the corner at is my uncle.",
+          "display": "The man standing the corner at is my uncle."
+        },
+        {
+          "value": "The man standing at the corner is my uncle.",
+          "display": "The man standing at the corner is my uncle."
+        },
+        {
+          "value": "The man standing at corner the is my uncle.",
+          "display": "The man standing at corner the is my uncle."
+        }
+      ],
+      "answer": "The man standing at the corner is my uncle.",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・分詞の後置修飾",
+        "sourceFile": "nyushi_eigo_gojun.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo_gojun-087",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "分詞の後置修飾",
+      "prompt": "意味:母に作られた弁当はおいしかった。",
+      "meaning": null,
+      "hint": null,
+      "explanation": "made byの語順。",
+      "choices": [
+        {
+          "value": "The lunch made my mother by was delicious.",
+          "display": "The lunch made my mother by was delicious."
+        },
+        {
+          "value": "The lunch was delicious made by my mother.",
+          "display": "The lunch was delicious made by my mother."
+        },
+        {
+          "value": "The lunch made by my mother was delicious.",
+          "display": "The lunch made by my mother was delicious."
+        }
+      ],
+      "answer": "The lunch made by my mother was delicious.",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・分詞の後置修飾",
+        "sourceFile": "nyushi_eigo_gojun.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo_gojun-088",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "分詞の後置修飾",
+      "prompt": "意味:駅の前で待っているタクシーを呼んだ。",
+      "meaning": null,
+      "hint": null,
+      "explanation": "現在分詞が名詞の直後で修飾。",
+      "choices": [
+        {
+          "value": "I called a taxi waiting in front of the station.",
+          "display": "I called a taxi waiting in front of the station."
+        },
+        {
+          "value": "I called a taxi waiting the station in front of.",
+          "display": "I called a taxi waiting the station in front of."
+        },
+        {
+          "value": "I called waiting a taxi in front of the station.",
+          "display": "I called waiting a taxi in front of the station."
+        }
+      ],
+      "answer": "I called a taxi waiting in front of the station.",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・分詞の後置修飾",
+        "sourceFile": "nyushi_eigo_gojun.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo_gojun-089",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "分詞の後置修飾",
+      "prompt": "意味:妹が焼いたクッキーはとてもいい香りがする。",
+      "meaning": null,
+      "hint": null,
+      "explanation": "過去分詞句 baked by my sister が cookies を後ろから修飾する。",
+      "choices": [
+        {
+          "value": "The cookies baked my sister by smell delicious.",
+          "display": "The cookies baked my sister by smell delicious."
+        },
+        {
+          "value": "The cookies by baked my sister smell delicious.",
+          "display": "The cookies by baked my sister smell delicious."
+        },
+        {
+          "value": "The cookies baked by my sister smell delicious.",
+          "display": "The cookies baked by my sister smell delicious."
+        }
+      ],
+      "answer": "The cookies baked by my sister smell delicious.",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・分詞の後置修飾",
+        "sourceFile": "nyushi_eigo_gojun.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo_gojun-090",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "分詞の後置修飾",
+      "prompt": "意味:道を渡っている人々は気をつけるべきだ。",
+      "meaning": null,
+      "hint": null,
+      "explanation": "crossingの後置。",
+      "choices": [
+        {
+          "value": "People crossing the street careful should be.",
+          "display": "People crossing the street careful should be."
+        },
+        {
+          "value": "People careful crossing the street should be.",
+          "display": "People careful crossing the street should be."
+        },
+        {
+          "value": "People crossing the street should be careful.",
+          "display": "People crossing the street should be careful."
+        }
+      ],
+      "answer": "People crossing the street should be careful.",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・分詞の後置修飾",
+        "sourceFile": "nyushi_eigo_gojun.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo_gojun-091",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "分詞の後置修飾",
+      "prompt": "意味:先週発表された結果は驚きだった。",
+      "meaning": null,
+      "hint": null,
+      "explanation": "announcedの位置。",
+      "choices": [
+        {
+          "value": "The results announced last week were surprising.",
+          "display": "The results announced last week were surprising."
+        },
+        {
+          "value": "The results announced last week surprising were.",
+          "display": "The results announced last week surprising were."
+        },
+        {
+          "value": "The results were surprising announced last week.",
+          "display": "The results were surprising announced last week."
+        }
+      ],
+      "answer": "The results announced last week were surprising.",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・分詞の後置修飾",
+        "sourceFile": "nyushi_eigo_gojun.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo_gojun-092",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "分詞の後置修飾",
+      "prompt": "意味:テーブルで話している学生は上級生だ。",
+      "meaning": null,
+      "hint": null,
+      "explanation": "talkingの後置修飾。",
+      "choices": [
+        {
+          "value": "The students talking the table at are seniors.",
+          "display": "The students talking the table at are seniors."
+        },
+        {
+          "value": "The students talking at the table are seniors.",
+          "display": "The students talking at the table are seniors."
+        },
+        {
+          "value": "The students talking at table the are seniors.",
+          "display": "The students talking at table the are seniors."
+        }
+      ],
+      "answer": "The students talking at the table are seniors.",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・分詞の後置修飾",
+        "sourceFile": "nyushi_eigo_gojun.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo_gojun-093",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "分詞の後置修飾",
+      "prompt": "意味:風で倒された木はなくなった。",
+      "meaning": null,
+      "hint": null,
+      "explanation": "blown down byの語順。",
+      "choices": [
+        {
+          "value": "The tree blown down the wind by is gone.",
+          "display": "The tree blown down the wind by is gone."
+        },
+        {
+          "value": "The tree is gone blown down by the wind.",
+          "display": "The tree is gone blown down by the wind."
+        },
+        {
+          "value": "The tree blown down by the wind is gone.",
+          "display": "The tree blown down by the wind is gone."
+        }
+      ],
+      "answer": "The tree blown down by the wind is gone.",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・分詞の後置修飾",
+        "sourceFile": "nyushi_eigo_gojun.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo_gojun-094",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "分詞の後置修飾",
+      "prompt": "意味:海でサーフィンをしている少年が手を振った。",
+      "meaning": null,
+      "hint": null,
+      "explanation": "surfingの後置。",
+      "choices": [
+        {
+          "value": "A boy surfing in the sea waved to us.",
+          "display": "A boy surfing in the sea waved to us."
+        },
+        {
+          "value": "A boy surfing the sea in waved to us.",
+          "display": "A boy surfing the sea in waved to us."
+        },
+        {
+          "value": "A boy surfing in sea the waved to us.",
+          "display": "A boy surfing in sea the waved to us."
+        }
+      ],
+      "answer": "A boy surfing in the sea waved to us.",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・分詞の後置修飾",
+        "sourceFile": "nyushi_eigo_gojun.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo_gojun-095",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "分詞の後置修飾",
+      "prompt": "意味:昨日買われたシャツはよく合う。",
+      "meaning": null,
+      "hint": null,
+      "explanation": "bought yesterdayの語順。",
+      "choices": [
+        {
+          "value": "The shirt bought yesterday me fits well.",
+          "display": "The shirt bought yesterday me fits well."
+        },
+        {
+          "value": "The shirt bought yesterday fits me well.",
+          "display": "The shirt bought yesterday fits me well."
+        },
+        {
+          "value": "The shirt fits me well bought yesterday.",
+          "display": "The shirt fits me well bought yesterday."
+        }
+      ],
+      "answer": "The shirt bought yesterday fits me well.",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・分詞の後置修飾",
+        "sourceFile": "nyushi_eigo_gojun.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo_gojun-096",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "分詞の後置修飾",
+      "prompt": "意味:ベンチに座っている猫はかわいい。",
+      "meaning": null,
+      "hint": null,
+      "explanation": "sittingの後置。",
+      "choices": [
+        {
+          "value": "The cat sitting the bench on is cute.",
+          "display": "The cat sitting the bench on is cute."
+        },
+        {
+          "value": "The cat sitting on bench the is cute.",
+          "display": "The cat sitting on bench the is cute."
+        },
+        {
+          "value": "The cat sitting on the bench is cute.",
+          "display": "The cat sitting on the bench is cute."
+        }
+      ],
+      "answer": "The cat sitting on the bench is cute.",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・分詞の後置修飾",
+        "sourceFile": "nyushi_eigo_gojun.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo_gojun-097",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "分詞の後置修飾",
+      "prompt": "意味:先生に褒められた作文は賞を取った。",
+      "meaning": null,
+      "hint": null,
+      "explanation": "praised byの語順。",
+      "choices": [
+        {
+          "value": "The essay praised by the teacher won a prize.",
+          "display": "The essay praised by the teacher won a prize."
+        },
+        {
+          "value": "The essay praised the teacher by won a prize.",
+          "display": "The essay praised the teacher by won a prize."
+        },
+        {
+          "value": "The essay won a prize praised by the teacher.",
+          "display": "The essay won a prize praised by the teacher."
+        }
+      ],
+      "answer": "The essay praised by the teacher won a prize.",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・分詞の後置修飾",
+        "sourceFile": "nyushi_eigo_gojun.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo_gojun-098",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "分詞の後置修飾",
+      "prompt": "意味:道端で花を売っている女性が笑った。",
+      "meaning": null,
+      "hint": null,
+      "explanation": "sellingの位置。",
+      "choices": [
+        {
+          "value": "A woman selling flowers the street on smiled.",
+          "display": "A woman selling flowers the street on smiled."
+        },
+        {
+          "value": "A woman selling flowers on the street smiled.",
+          "display": "A woman selling flowers on the street smiled."
+        },
+        {
+          "value": "A woman selling flowers on street the smiled.",
+          "display": "A woman selling flowers on street the smiled."
+        }
+      ],
+      "answer": "A woman selling flowers on the street smiled.",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・分詞の後置修飾",
+        "sourceFile": "nyushi_eigo_gojun.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo_gojun-099",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "分詞の後置修飾",
+      "prompt": "意味:昨日撮影された写真は美しい。",
+      "meaning": null,
+      "hint": null,
+      "explanation": "takenの後置修飾。",
+      "choices": [
+        {
+          "value": "The photos taken yesterday beautiful are.",
+          "display": "The photos taken yesterday beautiful are."
+        },
+        {
+          "value": "The photos are beautiful taken yesterday.",
+          "display": "The photos are beautiful taken yesterday."
+        },
+        {
+          "value": "The photos taken yesterday are beautiful.",
+          "display": "The photos taken yesterday are beautiful."
+        }
+      ],
+      "answer": "The photos taken yesterday are beautiful.",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・分詞の後置修飾",
+        "sourceFile": "nyushi_eigo_gojun.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo_gojun-100",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "分詞の後置修飾",
+      "prompt": "意味:プールで泳いでいる子供が見える。",
+      "meaning": null,
+      "hint": null,
+      "explanation": "see＋目的語＋swimming。",
+      "choices": [
+        {
+          "value": "I can see a child swimming in the pool.",
+          "display": "I can see a child swimming in the pool."
+        },
+        {
+          "value": "I can see a child swimming the pool in.",
+          "display": "I can see a child swimming the pool in."
+        },
+        {
+          "value": "I can see swimming a child in the pool.",
+          "display": "I can see swimming a child in the pool."
+        }
+      ],
+      "answer": "I can see a child swimming in the pool.",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・分詞の後置修飾",
+        "sourceFile": "nyushi_eigo_gojun.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo_gojun-101",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "比較",
+      "prompt": "意味:彼は私より背が高い。",
+      "meaning": null,
+      "hint": null,
+      "explanation": "比較級＋thanの語順。",
+      "choices": [
+        {
+          "value": "He is than taller I am.",
+          "display": "He is than taller I am."
+        },
+        {
+          "value": "He is taller than I am.",
+          "display": "He is taller than I am."
+        },
+        {
+          "value": "Taller he is than I am.",
+          "display": "Taller he is than I am."
+        }
+      ],
+      "answer": "He is taller than I am.",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・比較",
+        "sourceFile": "nyushi_eigo_gojun.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo_gojun-102",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "比較",
+      "prompt": "意味:今日は昨日より暑い。",
+      "meaning": null,
+      "hint": null,
+      "explanation": "hotter thanの位置。",
+      "choices": [
+        {
+          "value": "Today is than hotter yesterday.",
+          "display": "Today is than hotter yesterday."
+        },
+        {
+          "value": "Hotter today is than yesterday.",
+          "display": "Hotter today is than yesterday."
+        },
+        {
+          "value": "Today is hotter than yesterday.",
+          "display": "Today is hotter than yesterday."
+        }
+      ],
+      "answer": "Today is hotter than yesterday.",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・比較",
+        "sourceFile": "nyushi_eigo_gojun.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo_gojun-103",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "比較",
+      "prompt": "意味:私の部屋はあなたの部屋と同じくらい明るい。",
+      "meaning": null,
+      "hint": null,
+      "explanation": "as＋形容詞の原形＋as で同じ程度を表す。",
+      "choices": [
+        {
+          "value": "My room is as bright yours as.",
+          "display": "My room is as bright yours as."
+        },
+        {
+          "value": "As bright my room is as yours.",
+          "display": "As bright my room is as yours."
+        },
+        {
+          "value": "My room is as bright as yours.",
+          "display": "My room is as bright as yours."
+        }
+      ],
+      "answer": "My room is as bright as yours.",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・比較",
+        "sourceFile": "nyushi_eigo_gojun.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo_gojun-104",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "比較",
+      "prompt": "意味:彼女はクラスで一番歌が上手だ。",
+      "meaning": null,
+      "hint": null,
+      "explanation": "最上級の語順。",
+      "choices": [
+        {
+          "value": "She sings best the in the class.",
+          "display": "She sings best the in the class."
+        },
+        {
+          "value": "She sings the best in the class.",
+          "display": "She sings the best in the class."
+        },
+        {
+          "value": "The best she sings in the class.",
+          "display": "The best she sings in the class."
+        }
+      ],
+      "answer": "She sings the best in the class.",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・比較",
+        "sourceFile": "nyushi_eigo_gojun.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo_gojun-105",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "比較",
+      "prompt": "意味:バスはタクシーより安い。",
+      "meaning": null,
+      "hint": null,
+      "explanation": "cheaper than。",
+      "choices": [
+        {
+          "value": "The bus is than cheaper a taxi.",
+          "display": "The bus is than cheaper a taxi."
+        },
+        {
+          "value": "Cheaper the bus is than a taxi.",
+          "display": "Cheaper the bus is than a taxi."
+        },
+        {
+          "value": "The bus is cheaper than a taxi.",
+          "display": "The bus is cheaper than a taxi."
+        }
+      ],
+      "answer": "The bus is cheaper than a taxi.",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・比較",
+        "sourceFile": "nyushi_eigo_gojun.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo_gojun-106",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "比較",
+      "prompt": "意味:彼は以前より英語が話せる。",
+      "meaning": null,
+      "hint": null,
+      "explanation": "副詞比較級の位置。",
+      "choices": [
+        {
+          "value": "He can speak English better than before.",
+          "display": "He can speak English better than before."
+        },
+        {
+          "value": "He can speak English than better before.",
+          "display": "He can speak English than better before."
+        },
+        {
+          "value": "Better he can speak English than before.",
+          "display": "Better he can speak English than before."
+        }
+      ],
+      "answer": "He can speak English better than before.",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・比較",
+        "sourceFile": "nyushi_eigo_gojun.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo_gojun-107",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "比較",
+      "prompt": "意味:私たちの学校には町で最も大きな図書館がある。",
+      "meaning": null,
+      "hint": null,
+      "explanation": "最上級は the＋最上級＋名詞の語順。",
+      "choices": [
+        {
+          "value": "Our school has the library largest in town.",
+          "display": "Our school has the library largest in town."
+        },
+        {
+          "value": "The largest library has our school in town.",
+          "display": "The largest library has our school in town."
+        },
+        {
+          "value": "Our school has the largest library in town.",
+          "display": "Our school has the largest library in town."
+        }
+      ],
+      "answer": "Our school has the largest library in town.",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・比較",
+        "sourceFile": "nyushi_eigo_gojun.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo_gojun-108",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "比較",
+      "prompt": "意味:彼女は兄より早く到着した。",
+      "meaning": null,
+      "hint": null,
+      "explanation": "副詞 earlier の後に than＋比較対象を置く。",
+      "choices": [
+        {
+          "value": "She arrived earlier her brother than.",
+          "display": "She arrived earlier her brother than."
+        },
+        {
+          "value": "Earlier she arrived than her brother.",
+          "display": "Earlier she arrived than her brother."
+        },
+        {
+          "value": "She arrived earlier than her brother.",
+          "display": "She arrived earlier than her brother."
+        }
+      ],
+      "answer": "She arrived earlier than her brother.",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・比較",
+        "sourceFile": "nyushi_eigo_gojun.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo_gojun-109",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "比較",
+      "prompt": "意味:彼女は妹より三歳年上だ。",
+      "meaning": null,
+      "hint": null,
+      "explanation": "数＋years older than。",
+      "choices": [
+        {
+          "value": "She is three years older than her sister.",
+          "display": "She is three years older than her sister."
+        },
+        {
+          "value": "She is three older years than her sister.",
+          "display": "She is three older years than her sister."
+        },
+        {
+          "value": "Three years older she is than her sister.",
+          "display": "Three years older she is than her sister."
+        }
+      ],
+      "answer": "She is three years older than her sister.",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・比較",
+        "sourceFile": "nyushi_eigo_gojun.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo_gojun-110",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "比較",
+      "prompt": "意味:この問題はあれほど難しくない。",
+      "meaning": null,
+      "hint": null,
+      "explanation": "not as～as。",
+      "choices": [
+        {
+          "value": "This problem is not as hard that one as.",
+          "display": "This problem is not as hard that one as."
+        },
+        {
+          "value": "This problem is not as hard as that one.",
+          "display": "This problem is not as hard as that one."
+        },
+        {
+          "value": "Not as hard this problem is as that one.",
+          "display": "Not as hard this problem is as that one."
+        }
+      ],
+      "answer": "This problem is not as hard as that one.",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・比較",
+        "sourceFile": "nyushi_eigo_gojun.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo_gojun-111",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "比較",
+      "prompt": "意味:彼はチームで一番速く走る。",
+      "meaning": null,
+      "hint": null,
+      "explanation": "the fastestの語順。",
+      "choices": [
+        {
+          "value": "He runs fastest the on the team.",
+          "display": "He runs fastest the on the team."
+        },
+        {
+          "value": "The fastest he runs on the team.",
+          "display": "The fastest he runs on the team."
+        },
+        {
+          "value": "He runs the fastest on the team.",
+          "display": "He runs the fastest on the team."
+        }
+      ],
+      "answer": "He runs the fastest on the team.",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・比較",
+        "sourceFile": "nyushi_eigo_gojun.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo_gojun-112",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "比較",
+      "prompt": "意味:冬は夏より長い。",
+      "meaning": null,
+      "hint": null,
+      "explanation": "longer than。",
+      "choices": [
+        {
+          "value": "Winter is longer than summer.",
+          "display": "Winter is longer than summer."
+        },
+        {
+          "value": "Winter is than longer summer.",
+          "display": "Winter is than longer summer."
+        },
+        {
+          "value": "Longer winter is than summer.",
+          "display": "Longer winter is than summer."
+        }
+      ],
+      "answer": "Winter is longer than summer.",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・比較",
+        "sourceFile": "nyushi_eigo_gojun.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo_gojun-113",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "比較",
+      "prompt": "意味:この部屋はあの部屋より明るい。",
+      "meaning": null,
+      "hint": null,
+      "explanation": "bright比較級。",
+      "choices": [
+        {
+          "value": "This room is than brighter that room.",
+          "display": "This room is than brighter that room."
+        },
+        {
+          "value": "This room is brighter than that room.",
+          "display": "This room is brighter than that room."
+        },
+        {
+          "value": "Brighter this room is than that room.",
+          "display": "Brighter this room is than that room."
+        }
+      ],
+      "answer": "This room is brighter than that room.",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・比較",
+        "sourceFile": "nyushi_eigo_gojun.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo_gojun-114",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "比較",
+      "prompt": "意味:彼女は誰よりもよく働く。",
+      "meaning": null,
+      "hint": null,
+      "explanation": "harder than anyone。",
+      "choices": [
+        {
+          "value": "She works than harder anyone else.",
+          "display": "She works than harder anyone else."
+        },
+        {
+          "value": "Harder she works than anyone else.",
+          "display": "Harder she works than anyone else."
+        },
+        {
+          "value": "She works harder than anyone else.",
+          "display": "She works harder than anyone else."
+        }
+      ],
+      "answer": "She works harder than anyone else.",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・比較",
+        "sourceFile": "nyushi_eigo_gojun.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo_gojun-115",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "比較",
+      "prompt": "意味:東京は大阪より人口が多い。",
+      "meaning": null,
+      "hint": null,
+      "explanation": "larger population than。",
+      "choices": [
+        {
+          "value": "Tokyo has a larger population than Osaka.",
+          "display": "Tokyo has a larger population than Osaka."
+        },
+        {
+          "value": "Tokyo has than a larger population Osaka.",
+          "display": "Tokyo has than a larger population Osaka."
+        },
+        {
+          "value": "Larger population than Tokyo has Osaka.",
+          "display": "Larger population than Tokyo has Osaka."
+        }
+      ],
+      "answer": "Tokyo has a larger population than Osaka.",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・比較",
+        "sourceFile": "nyushi_eigo_gojun.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo_gojun-116",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "比較",
+      "prompt": "意味:このかばんはあのかばんと同じくらい重い。",
+      "meaning": null,
+      "hint": null,
+      "explanation": "as＋形容詞の原形＋as で同じ程度を表す。",
+      "choices": [
+        {
+          "value": "This bag is as heavy that one as.",
+          "display": "This bag is as heavy that one as."
+        },
+        {
+          "value": "As heavy this bag is as that one.",
+          "display": "As heavy this bag is as that one."
+        },
+        {
+          "value": "This bag is as heavy as that one.",
+          "display": "This bag is as heavy as that one."
+        }
+      ],
+      "answer": "This bag is as heavy as that one.",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・比較",
+        "sourceFile": "nyushi_eigo_gojun.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo_gojun-117",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "比較",
+      "prompt": "意味:この川は日本で三番目に長い。",
+      "meaning": null,
+      "hint": null,
+      "explanation": "the third longest。",
+      "choices": [
+        {
+          "value": "This river is the longest third in Japan.",
+          "display": "This river is the longest third in Japan."
+        },
+        {
+          "value": "The third longest this river is in Japan.",
+          "display": "The third longest this river is in Japan."
+        },
+        {
+          "value": "This river is the third longest in Japan.",
+          "display": "This river is the third longest in Japan."
+        }
+      ],
+      "answer": "This river is the third longest in Japan.",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・比較",
+        "sourceFile": "nyushi_eigo_gojun.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo_gojun-118",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "比較",
+      "prompt": "意味:今日はいつもより寒い。",
+      "meaning": null,
+      "hint": null,
+      "explanation": "colder than usual。",
+      "choices": [
+        {
+          "value": "It is colder than usual today.",
+          "display": "It is colder than usual today."
+        },
+        {
+          "value": "It is than colder usual today.",
+          "display": "It is than colder usual today."
+        },
+        {
+          "value": "Colder it is than usual today.",
+          "display": "Colder it is than usual today."
+        }
+      ],
+      "answer": "It is colder than usual today.",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・比較",
+        "sourceFile": "nyushi_eigo_gojun.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo_gojun-119",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "比較",
+      "prompt": "意味:彼女の声は彼より大きい。",
+      "meaning": null,
+      "hint": null,
+      "explanation": "louder than。",
+      "choices": [
+        {
+          "value": "Her voice is than louder his.",
+          "display": "Her voice is than louder his."
+        },
+        {
+          "value": "Her voice is louder than his.",
+          "display": "Her voice is louder than his."
+        },
+        {
+          "value": "Louder her voice is than his.",
+          "display": "Louder her voice is than his."
+        }
+      ],
+      "answer": "Her voice is louder than his.",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・比較",
+        "sourceFile": "nyushi_eigo_gojun.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo_gojun-120",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "比較",
+      "prompt": "意味:英語は数学ほど難しくない。",
+      "meaning": null,
+      "hint": null,
+      "explanation": "not as difficult as。",
+      "choices": [
+        {
+          "value": "English is not as difficult math as.",
+          "display": "English is not as difficult math as."
+        },
+        {
+          "value": "Not as difficult English is as math.",
+          "display": "Not as difficult English is as math."
+        },
+        {
+          "value": "English is not as difficult as math.",
+          "display": "English is not as difficult as math."
+        }
+      ],
+      "answer": "English is not as difficult as math.",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・比較",
+        "sourceFile": "nyushi_eigo_gojun.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo_gojun-121",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "比較",
+      "prompt": "意味:彼はクラスメートより上手に弾く。",
+      "meaning": null,
+      "hint": null,
+      "explanation": "better thanの副詞用法。",
+      "choices": [
+        {
+          "value": "He plays better than his classmates.",
+          "display": "He plays better than his classmates."
+        },
+        {
+          "value": "He plays than better his classmates.",
+          "display": "He plays than better his classmates."
+        },
+        {
+          "value": "Better he plays than his classmates.",
+          "display": "Better he plays than his classmates."
+        }
+      ],
+      "answer": "He plays better than his classmates.",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・比較",
+        "sourceFile": "nyushi_eigo_gojun.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo_gojun-122",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "比較",
+      "prompt": "意味:この荷物はあの荷物の二倍の重さだ。",
+      "meaning": null,
+      "hint": null,
+      "explanation": "twice as～as。",
+      "choices": [
+        {
+          "value": "This bag is twice as heavy that one as.",
+          "display": "This bag is twice as heavy that one as."
+        },
+        {
+          "value": "This bag is twice as heavy as that one.",
+          "display": "This bag is twice as heavy as that one."
+        },
+        {
+          "value": "Twice as heavy this bag is as that one.",
+          "display": "Twice as heavy this bag is as that one."
+        }
+      ],
+      "answer": "This bag is twice as heavy as that one.",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・比較",
+        "sourceFile": "nyushi_eigo_gojun.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo_gojun-123",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "比較",
+      "prompt": "意味:彼女は私より早く着いた。",
+      "meaning": null,
+      "hint": null,
+      "explanation": "earlier thanの語順。",
+      "choices": [
+        {
+          "value": "She arrived than earlier I did.",
+          "display": "She arrived than earlier I did."
+        },
+        {
+          "value": "Earlier she arrived than I did.",
+          "display": "Earlier she arrived than I did."
+        },
+        {
+          "value": "She arrived earlier than I did.",
+          "display": "She arrived earlier than I did."
+        }
+      ],
+      "answer": "She arrived earlier than I did.",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・比較",
+        "sourceFile": "nyushi_eigo_gojun.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo_gojun-124",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "比較",
+      "prompt": "意味:春は秋より暖かい。",
+      "meaning": null,
+      "hint": null,
+      "explanation": "warmer than。",
+      "choices": [
+        {
+          "value": "Spring is warmer than autumn.",
+          "display": "Spring is warmer than autumn."
+        },
+        {
+          "value": "Spring is than warmer autumn.",
+          "display": "Spring is than warmer autumn."
+        },
+        {
+          "value": "Warmer spring is than autumn.",
+          "display": "Warmer spring is than autumn."
+        }
+      ],
+      "answer": "Spring is warmer than autumn.",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・比較",
+        "sourceFile": "nyushi_eigo_gojun.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo_gojun-125",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "比較",
+      "prompt": "意味:彼は二人のうちでより若い。",
+      "meaning": null,
+      "hint": null,
+      "explanation": "the younger of the two。",
+      "choices": [
+        {
+          "value": "He is the of younger the two.",
+          "display": "He is the of younger the two."
+        },
+        {
+          "value": "He is the younger of the two.",
+          "display": "He is the younger of the two."
+        },
+        {
+          "value": "The younger he is of the two.",
+          "display": "The younger he is of the two."
+        }
+      ],
+      "answer": "He is the younger of the two.",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・比較",
+        "sourceFile": "nyushi_eigo_gojun.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo_gojun-126",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "SVOC",
+      "prompt": "意味:私たちは彼をクラス会長に選んだ。",
+      "meaning": null,
+      "hint": null,
+      "explanation": "elect＋O＋Cの語順。",
+      "choices": [
+        {
+          "value": "We elected class president him.",
+          "display": "We elected class president him."
+        },
+        {
+          "value": "We him elected class president.",
+          "display": "We him elected class president."
+        },
+        {
+          "value": "We elected him class president.",
+          "display": "We elected him class president."
+        }
+      ],
+      "answer": "We elected him class president.",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・SVOC",
+        "sourceFile": "nyushi_eigo_gojun.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo_gojun-127",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "SVOC",
+      "prompt": "意味:母は私に部屋を片付けさせた。",
+      "meaning": null,
+      "hint": null,
+      "explanation": "make＋O＋原形。",
+      "choices": [
+        {
+          "value": "My mother made me clean my room.",
+          "display": "My mother made me clean my room."
+        },
+        {
+          "value": "My mother made clean me my room.",
+          "display": "My mother made clean me my room."
+        },
+        {
+          "value": "My mother me made clean my room.",
+          "display": "My mother me made clean my room."
+        }
+      ],
+      "answer": "My mother made me clean my room.",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・SVOC",
+        "sourceFile": "nyushi_eigo_gojun.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo_gojun-128",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "SVOC",
+      "prompt": "意味:彼女は犬を幸せにしている。",
+      "meaning": null,
+      "hint": null,
+      "explanation": "keep＋O＋C。",
+      "choices": [
+        {
+          "value": "She keeps happy her dog.",
+          "display": "She keeps happy her dog."
+        },
+        {
+          "value": "She keeps her dog happy.",
+          "display": "She keeps her dog happy."
+        },
+        {
+          "value": "She her dog keeps happy.",
+          "display": "She her dog keeps happy."
+        }
+      ],
+      "answer": "She keeps her dog happy.",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・SVOC",
+        "sourceFile": "nyushi_eigo_gojun.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo_gojun-129",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "SVOC",
+      "prompt": "意味:私は彼を正直だと思う。",
+      "meaning": null,
+      "hint": null,
+      "explanation": "consider＋O＋C。",
+      "choices": [
+        {
+          "value": "I consider honest him.",
+          "display": "I consider honest him."
+        },
+        {
+          "value": "I him consider honest.",
+          "display": "I him consider honest."
+        },
+        {
+          "value": "I consider him honest.",
+          "display": "I consider him honest."
+        }
+      ],
+      "answer": "I consider him honest.",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・SVOC",
+        "sourceFile": "nyushi_eigo_gojun.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo_gojun-130",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "SVOC",
+      "prompt": "意味:先生は生徒たちを静かな状態に保った。",
+      "meaning": null,
+      "hint": null,
+      "explanation": "keep＋O＋形容詞。",
+      "choices": [
+        {
+          "value": "The teacher kept the students quiet.",
+          "display": "The teacher kept the students quiet."
+        },
+        {
+          "value": "The teacher kept quiet the students.",
+          "display": "The teacher kept quiet the students."
+        },
+        {
+          "value": "The teacher the students kept quiet.",
+          "display": "The teacher the students kept quiet."
+        }
+      ],
+      "answer": "The teacher kept the students quiet.",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・SVOC",
+        "sourceFile": "nyushi_eigo_gojun.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo_gojun-131",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "SVOC",
+      "prompt": "意味:彼らは家をきれいに保った。",
+      "meaning": null,
+      "hint": null,
+      "explanation": "keep＋O＋clean。",
+      "choices": [
+        {
+          "value": "They kept clean their house.",
+          "display": "They kept clean their house."
+        },
+        {
+          "value": "They kept their house clean.",
+          "display": "They kept their house clean."
+        },
+        {
+          "value": "They their house kept clean.",
+          "display": "They their house kept clean."
+        }
+      ],
+      "answer": "They kept their house clean.",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・SVOC",
+        "sourceFile": "nyushi_eigo_gojun.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo_gojun-132",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "SVOC",
+      "prompt": "意味:私は彼女を妹だと呼ぶ。",
+      "meaning": null,
+      "hint": null,
+      "explanation": "call＋O＋名詞。",
+      "choices": [
+        {
+          "value": "I call my sister her.",
+          "display": "I call my sister her."
+        },
+        {
+          "value": "I her call my sister.",
+          "display": "I her call my sister."
+        },
+        {
+          "value": "I call her my sister.",
+          "display": "I call her my sister."
+        }
+      ],
+      "answer": "I call her my sister.",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・SVOC",
+        "sourceFile": "nyushi_eigo_gojun.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo_gojun-133",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "SVOC",
+      "prompt": "意味:医者は彼を健康だと判断した。",
+      "meaning": null,
+      "hint": null,
+      "explanation": "find＋O＋C。",
+      "choices": [
+        {
+          "value": "The doctor found him healthy.",
+          "display": "The doctor found him healthy."
+        },
+        {
+          "value": "The doctor found healthy him.",
+          "display": "The doctor found healthy him."
+        },
+        {
+          "value": "The doctor him found healthy.",
+          "display": "The doctor him found healthy."
+        }
+      ],
+      "answer": "The doctor found him healthy.",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・SVOC",
+        "sourceFile": "nyushi_eigo_gojun.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo_gojun-134",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "SVOC",
+      "prompt": "意味:彼女は彼を友達とみなす。",
+      "meaning": null,
+      "hint": null,
+      "explanation": "treat＋O＋as。",
+      "choices": [
+        {
+          "value": "She treats as a friend him.",
+          "display": "She treats as a friend him."
+        },
+        {
+          "value": "She treats him as a friend.",
+          "display": "She treats him as a friend."
+        },
+        {
+          "value": "She him treats as a friend.",
+          "display": "She him treats as a friend."
+        }
+      ],
+      "answer": "She treats him as a friend.",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・SVOC",
+        "sourceFile": "nyushi_eigo_gojun.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo_gojun-135",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "SVOC",
+      "prompt": "意味:私たちは彼をリーダーに任命した。",
+      "meaning": null,
+      "hint": null,
+      "explanation": "appoint＋O＋C。",
+      "choices": [
+        {
+          "value": "We appointed leader him.",
+          "display": "We appointed leader him."
+        },
+        {
+          "value": "We him appointed leader.",
+          "display": "We him appointed leader."
+        },
+        {
+          "value": "We appointed him leader.",
+          "display": "We appointed him leader."
+        }
+      ],
+      "answer": "We appointed him leader.",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・SVOC",
+        "sourceFile": "nyushi_eigo_gojun.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo_gojun-136",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "SVOC",
+      "prompt": "意味:私たちは彼を隊長に選んだ。",
+      "meaning": null,
+      "hint": null,
+      "explanation": "choose＋O＋C（役職）の語順。",
+      "choices": [
+        {
+          "value": "We chose him captain.",
+          "display": "We chose him captain."
+        },
+        {
+          "value": "We chose captain him.",
+          "display": "We chose captain him."
+        },
+        {
+          "value": "We him chose captain.",
+          "display": "We him chose captain."
+        }
+      ],
+      "answer": "We chose him captain.",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・SVOC",
+        "sourceFile": "nyushi_eigo_gojun.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo_gojun-137",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "SVOC",
+      "prompt": "意味:彼女は子供たちを安全に保つ。",
+      "meaning": null,
+      "hint": null,
+      "explanation": "keep＋O＋safe。",
+      "choices": [
+        {
+          "value": "She keeps safe her children.",
+          "display": "She keeps safe her children."
+        },
+        {
+          "value": "She keeps her children safe.",
+          "display": "She keeps her children safe."
+        },
+        {
+          "value": "She her children keeps safe.",
+          "display": "She her children keeps safe."
+        }
+      ],
+      "answer": "She keeps her children safe.",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・SVOC",
+        "sourceFile": "nyushi_eigo_gojun.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo_gojun-138",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "SVOC",
+      "prompt": "意味:私は英語を役に立つと思う。",
+      "meaning": null,
+      "hint": null,
+      "explanation": "find＋O＋形容詞。",
+      "choices": [
+        {
+          "value": "I find useful English.",
+          "display": "I find useful English."
+        },
+        {
+          "value": "I English find useful.",
+          "display": "I English find useful."
+        },
+        {
+          "value": "I find English useful.",
+          "display": "I find English useful."
+        }
+      ],
+      "answer": "I find English useful.",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・SVOC",
+        "sourceFile": "nyushi_eigo_gojun.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo_gojun-139",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "SVOC",
+      "prompt": "意味:彼は彼女を妻として紹介した。",
+      "meaning": null,
+      "hint": null,
+      "explanation": "introduce＋O＋as。",
+      "choices": [
+        {
+          "value": "He introduced her as his wife.",
+          "display": "He introduced her as his wife."
+        },
+        {
+          "value": "He introduced as his wife her.",
+          "display": "He introduced as his wife her."
+        },
+        {
+          "value": "He her introduced as his wife.",
+          "display": "He her introduced as his wife."
+        }
+      ],
+      "answer": "He introduced her as his wife.",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・SVOC",
+        "sourceFile": "nyushi_eigo_gojun.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo_gojun-140",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "SVOC",
+      "prompt": "意味:彼女は壁を白く塗った。",
+      "meaning": null,
+      "hint": null,
+      "explanation": "paint＋O＋C（色）の語順。",
+      "choices": [
+        {
+          "value": "She painted white the wall.",
+          "display": "She painted white the wall."
+        },
+        {
+          "value": "She painted the wall white.",
+          "display": "She painted the wall white."
+        },
+        {
+          "value": "She the wall painted white.",
+          "display": "She the wall painted white."
+        }
+      ],
+      "answer": "She painted the wall white.",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・SVOC",
+        "sourceFile": "nyushi_eigo_gojun.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo_gojun-141",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "SVOC",
+      "prompt": "意味:彼らは部屋をきれいな状態で残した。",
+      "meaning": null,
+      "hint": null,
+      "explanation": "leave＋O＋Cの語順。",
+      "choices": [
+        {
+          "value": "They left tidy the room.",
+          "display": "They left tidy the room."
+        },
+        {
+          "value": "They the room left tidy.",
+          "display": "They the room left tidy."
+        },
+        {
+          "value": "They left the room tidy.",
+          "display": "They left the room tidy."
+        }
+      ],
+      "answer": "They left the room tidy.",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・SVOC",
+        "sourceFile": "nyushi_eigo_gojun.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo_gojun-142",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "SVOC",
+      "prompt": "意味:私は彼を信頼できると思う。",
+      "meaning": null,
+      "hint": null,
+      "explanation": "find＋O＋C。",
+      "choices": [
+        {
+          "value": "I find him trustworthy.",
+          "display": "I find him trustworthy."
+        },
+        {
+          "value": "I find trustworthy him.",
+          "display": "I find trustworthy him."
+        },
+        {
+          "value": "I him find trustworthy.",
+          "display": "I him find trustworthy."
+        }
+      ],
+      "answer": "I find him trustworthy.",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・SVOC",
+        "sourceFile": "nyushi_eigo_gojun.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo_gojun-143",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "SVOC",
+      "prompt": "意味:彼らは町を美しくした。",
+      "meaning": null,
+      "hint": null,
+      "explanation": "make＋O＋形容詞。",
+      "choices": [
+        {
+          "value": "They made beautiful the town.",
+          "display": "They made beautiful the town."
+        },
+        {
+          "value": "They made the town beautiful.",
+          "display": "They made the town beautiful."
+        },
+        {
+          "value": "They the town made beautiful.",
+          "display": "They the town made beautiful."
+        }
+      ],
+      "answer": "They made the town beautiful.",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・SVOC",
+        "sourceFile": "nyushi_eigo_gojun.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo_gojun-144",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "SVOC",
+      "prompt": "意味:母はケンが砂糖を加えるのを許した。",
+      "meaning": null,
+      "hint": null,
+      "explanation": "let＋目的語＋動詞の原形で「人が～するのを許す」。",
+      "choices": [
+        {
+          "value": "Mom let add sugar Ken.",
+          "display": "Mom let add sugar Ken."
+        },
+        {
+          "value": "Mom Ken let add sugar.",
+          "display": "Mom Ken let add sugar."
+        },
+        {
+          "value": "Mom let Ken add sugar.",
+          "display": "Mom let Ken add sugar."
+        }
+      ],
+      "answer": "Mom let Ken add sugar.",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・SVOC",
+        "sourceFile": "nyushi_eigo_gojun.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo_gojun-145",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "SVOC",
+      "prompt": "意味:私は彼女を頼もしいと思う。",
+      "meaning": null,
+      "hint": null,
+      "explanation": "consider＋O＋C。",
+      "choices": [
+        {
+          "value": "I consider her reliable.",
+          "display": "I consider her reliable."
+        },
+        {
+          "value": "I consider reliable her.",
+          "display": "I consider reliable her."
+        },
+        {
+          "value": "I her consider reliable.",
+          "display": "I her consider reliable."
+        }
+      ],
+      "answer": "I consider her reliable.",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・SVOC",
+        "sourceFile": "nyushi_eigo_gojun.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo_gojun-146",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "SVOC",
+      "prompt": "意味:彼は自分が幸せだと感じた。",
+      "meaning": null,
+      "hint": null,
+      "explanation": "find＋O＋C。",
+      "choices": [
+        {
+          "value": "He found happy himself.",
+          "display": "He found happy himself."
+        },
+        {
+          "value": "He himself found happy.",
+          "display": "He himself found happy."
+        },
+        {
+          "value": "He found himself happy.",
+          "display": "He found himself happy."
+        }
+      ],
+      "answer": "He found himself happy.",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・SVOC",
+        "sourceFile": "nyushi_eigo_gojun.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo_gojun-147",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "SVOC",
+      "prompt": "意味:彼女は部屋を暖かくした。",
+      "meaning": null,
+      "hint": null,
+      "explanation": "make＋O＋warm。",
+      "choices": [
+        {
+          "value": "She made warm the room.",
+          "display": "She made warm the room."
+        },
+        {
+          "value": "She the room made warm.",
+          "display": "She the room made warm."
+        },
+        {
+          "value": "She made the room warm.",
+          "display": "She made the room warm."
+        }
+      ],
+      "answer": "She made the room warm.",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・SVOC",
+        "sourceFile": "nyushi_eigo_gojun.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo_gojun-148",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "SVOC",
+      "prompt": "意味:私たちは彼をヒーローと呼んだ。",
+      "meaning": null,
+      "hint": null,
+      "explanation": "name＋O＋C。",
+      "choices": [
+        {
+          "value": "We named him a hero.",
+          "display": "We named him a hero."
+        },
+        {
+          "value": "We named a hero him.",
+          "display": "We named a hero him."
+        },
+        {
+          "value": "We him named a hero.",
+          "display": "We him named a hero."
+        }
+      ],
+      "answer": "We named him a hero.",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・SVOC",
+        "sourceFile": "nyushi_eigo_gojun.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo_gojun-149",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "SVOC",
+      "prompt": "意味:先生は生徒に窓を開けさせた。",
+      "meaning": null,
+      "hint": null,
+      "explanation": "have＋O＋原形。",
+      "choices": [
+        {
+          "value": "The teacher had open the students the windows.",
+          "display": "The teacher had open the students the windows."
+        },
+        {
+          "value": "The teacher had the students open the windows.",
+          "display": "The teacher had the students open the windows."
+        },
+        {
+          "value": "The teacher the students had open the windows.",
+          "display": "The teacher the students had open the windows."
+        }
+      ],
+      "answer": "The teacher had the students open the windows.",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・SVOC",
+        "sourceFile": "nyushi_eigo_gojun.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo_gojun-150",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "SVOC",
+      "prompt": "意味:彼は髪を短く切った。",
+      "meaning": null,
+      "hint": null,
+      "explanation": "have＋O＋過去分詞。",
+      "choices": [
+        {
+          "value": "He had his hair short cut.",
+          "display": "He had his hair short cut."
+        },
+        {
+          "value": "He his hair had cut short.",
+          "display": "He his hair had cut short."
+        },
+        {
+          "value": "He had his hair cut short.",
+          "display": "He had his hair cut short."
+        }
+      ],
+      "answer": "He had his hair cut short.",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・SVOC",
+        "sourceFile": "nyushi_eigo_gojun.json"
+      }
+    }
+  ]
+}

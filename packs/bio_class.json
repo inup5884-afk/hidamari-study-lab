@@ -1,0 +1,3000 @@
+{
+  "schemaVersion": 1,
+  "pack": {
+    "id": "study.content.bio_class",
+    "version": 1,
+    "title": "生物",
+    "mode": "single",
+    "gradeBand": [
+      "中2",
+      "中3",
+      "高1"
+    ],
+    "settings": {
+      "choiceCount": 3,
+      "shuffleEachPresentation": true
+    },
+    "source": {
+      "path": "content/bio_class.json",
+      "adoptionStatus": "DONE"
+    }
+  },
+  "items": [
+    {
+      "id": "bio_class-001",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "植物の分類",
+      "prompt": "胚珠が子房に包まれている植物のなかまを何という？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "花を咲かせて種子をつくる植物のうち、胚珠が子房に包まれているなかまを被子植物といいます。子房のない裸子植物は胚珠がむき出しになっており、シダ植物は種子ではなく胞子でふえます。",
+      "choices": [
+        {
+          "value": "被子植物",
+          "display": "被子植物"
+        },
+        {
+          "value": "裸子植物",
+          "display": "裸子植物"
+        },
+        {
+          "value": "シダ植物",
+          "display": "シダ植物"
+        }
+      ],
+      "answer": "被子植物",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学理科教科書・植物の分類",
+        "sourceFile": "bio_class.json"
+      }
+    },
+    {
+      "id": "bio_class-002",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "植物の分類",
+      "prompt": "マツやイチョウのように、子房がなく胚珠がむき出しになっている植物のなかまを何という？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "種子をつくる植物のうち、子房がなく胚珠がむき出しになっているなかまを裸子植物といいます。マツやイチョウ、スギなどが代表例で、胚珠が子房に包まれる被子植物とは区別されます。",
+      "choices": [
+        {
+          "value": "裸子植物",
+          "display": "裸子植物"
+        },
+        {
+          "value": "被子植物",
+          "display": "被子植物"
+        },
+        {
+          "value": "コケ植物",
+          "display": "コケ植物"
+        }
+      ],
+      "answer": "裸子植物",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学理科教科書・植物の分類",
+        "sourceFile": "bio_class.json"
+      }
+    },
+    {
+      "id": "bio_class-003",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "植物の分類",
+      "prompt": "アブラナやタンポポのように、種子が発芽するときに最初に出る子葉が 2 枚ある被子植物のなかまは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "被子植物のうち子葉が 2 枚あるなかまを双子葉類といいます。子葉が 1 枚のなかまは単子葉類と呼ばれ、裸子植物は子房をもたない種子植物です。",
+      "choices": [
+        {
+          "value": "双子葉類",
+          "display": "双子葉類"
+        },
+        {
+          "value": "単子葉類",
+          "display": "単子葉類"
+        },
+        {
+          "value": "裸子植物",
+          "display": "裸子植物"
+        }
+      ],
+      "answer": "双子葉類",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学理科教科書・植物の分類",
+        "sourceFile": "bio_class.json"
+      }
+    },
+    {
+      "id": "bio_class-004",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "植物の分類",
+      "prompt": "イネやトウモロコシのように、葉の葉脈が平行に並んでいる（平行脈）被子植物のなかまは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "イネやトウモロコシ、ツユクサなどは子葉が 1 枚で葉脈が平行脈になる単子葉類です。双子葉類の多くは網目状の網状脈をもち、シダ植物は種子をつくりません。",
+      "choices": [
+        {
+          "value": "単子葉類",
+          "display": "単子葉類"
+        },
+        {
+          "value": "双子葉類",
+          "display": "双子葉類"
+        },
+        {
+          "value": "シダ植物",
+          "display": "シダ植物"
+        }
+      ],
+      "answer": "単子葉類",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学理科教科書・植物の分類",
+        "sourceFile": "bio_class.json"
+      }
+    },
+    {
+      "id": "bio_class-005",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "植物の分類",
+      "prompt": "根・茎・葉の区別があり、維管束をもつが、花を咲かせず胞子でふえる植物のなかまは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "イヌワラビやゼンマイなどのシダ植物は、根・茎・葉の区別や維管束をもちながら、花や種子をつくらず胞子でふえます。コケ植物には維管束がなく、裸子植物は種子でふえます。",
+      "choices": [
+        {
+          "value": "シダ植物",
+          "display": "シダ植物"
+        },
+        {
+          "value": "コケ植物",
+          "display": "コケ植物"
+        },
+        {
+          "value": "裸子植物",
+          "display": "裸子植物"
+        }
+      ],
+      "answer": "シダ植物",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学理科教科書・植物の分類",
+        "sourceFile": "bio_class.json"
+      }
+    },
+    {
+      "id": "bio_class-006",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "植物の分類",
+      "prompt": "スギゴケやゼニゴケのように、維管束がなく、体の表面全体から水を吸収して胞子でふえる植物のなかまは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "コケ植物は根・茎・葉の区別や維管束をもたず、仮根で体を支えながら体全体から水を取り入れます。シダ植物は維管束をもち、被子植物は種子をつくります。",
+      "choices": [
+        {
+          "value": "コケ植物",
+          "display": "コケ植物"
+        },
+        {
+          "value": "シダ植物",
+          "display": "シダ植物"
+        },
+        {
+          "value": "被子植物",
+          "display": "被子植物"
+        }
+      ],
+      "answer": "コケ植物",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学理科教科書・植物の分類",
+        "sourceFile": "bio_class.json"
+      }
+    },
+    {
+      "id": "bio_class-007",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "植物の分類",
+      "prompt": "被子植物の花で、受粉のあと子房が成長してできるつくりは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "被子植物では、受粉後に受精が起こると、胚珠は種子に、それを包む子房は果実に成長します。胞子はシダ植物やコケ植物などがつくる生殖のための粒です。",
+      "choices": [
+        {
+          "value": "果実",
+          "display": "果実"
+        },
+        {
+          "value": "種子",
+          "display": "種子"
+        },
+        {
+          "value": "胞子",
+          "display": "胞子"
+        }
+      ],
+      "answer": "果実",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学理科教科書・花のつくりと働き",
+        "sourceFile": "bio_class.json"
+      }
+    },
+    {
+      "id": "bio_class-008",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "植物の分類",
+      "prompt": "花のつくりで、柱頭・花柱・子房からなり、内側に胚珠をもつ部分は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "めしべは花の中心にあり、先端の柱頭に花粉がついた後、受精を経て子房の中の胚珠が種子になります。おしべは花粉をつくる部分、がくは花の外側を守るつくりです。",
+      "choices": [
+        {
+          "value": "めしべ",
+          "display": "めしべ"
+        },
+        {
+          "value": "おしべ",
+          "display": "おしべ"
+        },
+        {
+          "value": "がく",
+          "display": "がく"
+        }
+      ],
+      "answer": "めしべ",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学理科教科書・花のつくりと働き",
+        "sourceFile": "bio_class.json"
+      }
+    },
+    {
+      "id": "bio_class-009",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "植物の分類",
+      "prompt": "タンポポやアサガオのように、花弁（花びら）の根もとがつながって 1 つになっている花のなかまは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "花弁どうしがくっついて筒状や広がった形になる双子葉類を合弁花類といいます。サクラやエンドウのように花弁が 1 枚ずつ離れているなかまは離弁花類です。",
+      "choices": [
+        {
+          "value": "合弁花類",
+          "display": "合弁花類"
+        },
+        {
+          "value": "離弁花類",
+          "display": "離弁花類"
+        },
+        {
+          "value": "単子葉類",
+          "display": "単子葉類"
+        }
+      ],
+      "answer": "合弁花類",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学理科教科書・被子植物の分類",
+        "sourceFile": "bio_class.json"
+      }
+    },
+    {
+      "id": "bio_class-010",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "植物の分類",
+      "prompt": "サクラやアブラナのように、花弁（花びら）が 1 枚ずつ離れている双子葉類のなかまは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "花弁が 1 枚ずつ離れてつく双子葉類を離弁花類といいます。花弁がつながっているのが合弁花類で、裸子植物には花弁がありません。",
+      "choices": [
+        {
+          "value": "離弁花類",
+          "display": "離弁花類"
+        },
+        {
+          "value": "合弁花類",
+          "display": "合弁花類"
+        },
+        {
+          "value": "裸子植物",
+          "display": "裸子植物"
+        }
+      ],
+      "answer": "離弁花類",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学理科教科書・被子植物の分類",
+        "sourceFile": "bio_class.json"
+      }
+    },
+    {
+      "id": "bio_class-011",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "植物の分類",
+      "prompt": "双子葉類の根によく見られる、太い中心の根とそこから枝分かれする細い根の組み合わせは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "双子葉類の多くは、太い主根とそこから生える側根からなります。ひげ根は単子葉類に多く見られる根で、仮根はコケ植物の体を支えるつくりです。",
+      "choices": [
+        {
+          "value": "主根と側根",
+          "display": "主根と側根"
+        },
+        {
+          "value": "ひげ根",
+          "display": "ひげ根"
+        },
+        {
+          "value": "仮根",
+          "display": "仮根"
+        }
+      ],
+      "answer": "主根と側根",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学理科教科書・被子植物の分類",
+        "sourceFile": "bio_class.json"
+      }
+    },
+    {
+      "id": "bio_class-012",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "植物の分類",
+      "prompt": "ツユクサやユリなど単子葉類に見られる、細い根が茎の根もとから同じような太さでたくさん生えたものは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "単子葉類の多くでは、太い主根が発達せず細いひげ根が広がります。主根と側根は双子葉類の多くに見られる根のつくり、気根は地上部の茎などから空気中に伸びる根です。",
+      "choices": [
+        {
+          "value": "ひげ根",
+          "display": "ひげ根"
+        },
+        {
+          "value": "主根と側根",
+          "display": "主根と側根"
+        },
+        {
+          "value": "気根",
+          "display": "気根"
+        }
+      ],
+      "answer": "ひげ根",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学理科教科書・被子植物の分類",
+        "sourceFile": "bio_class.json"
+      }
+    },
+    {
+      "id": "bio_class-013",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "植物の分類",
+      "prompt": "裸子植物のマツのように、花粉が風によって運ばれて受粉する仕組みを何という？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "マツなどの裸子植物は花弁やみつをもたず、大量の軽い花粉を風に運ばせる風媒によって受粉します。虫媒は昆虫に運ばれる仕組み、水媒は水に運ばれる仕組みです。",
+      "choices": [
+        {
+          "value": "風媒",
+          "display": "風媒"
+        },
+        {
+          "value": "虫媒",
+          "display": "虫媒"
+        },
+        {
+          "value": "水媒",
+          "display": "水媒"
+        }
+      ],
+      "answer": "風媒",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学理科教科書・植物のなかま",
+        "sourceFile": "bio_class.json"
+      }
+    },
+    {
+      "id": "bio_class-014",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "植物の分類",
+      "prompt": "コケ植物が岩や土の表面に体を固定するために出している、根に似た細いつくりは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "コケ植物には水を吸い上げるための管が通った本当の根はなく、体を固定する役割をもつ仮根があります。側根やひげ根は維管束をもつ植物の根です。",
+      "choices": [
+        {
+          "value": "仮根",
+          "display": "仮根"
+        },
+        {
+          "value": "側根",
+          "display": "側根"
+        },
+        {
+          "value": "ひげ根",
+          "display": "ひげ根"
+        }
+      ],
+      "answer": "仮根",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学理科教科書・シダ植物とコケ植物",
+        "sourceFile": "bio_class.json"
+      }
+    },
+    {
+      "id": "bio_class-015",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "植物の分類",
+      "prompt": "茎の断面で、維管束が輪のように規則正しく並んでいる植物は、次のうちどれ？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "ホウセンカは双子葉類のため、茎の維管束が輪のように並びます。トウモロコシやイネは単子葉類であり、維管束が茎の全体に散らばっています。",
+      "choices": [
+        {
+          "value": "ホウセンカ",
+          "display": "ホウセンカ"
+        },
+        {
+          "value": "トウモロコシ",
+          "display": "トウモロコシ"
+        },
+        {
+          "value": "イネ",
+          "display": "イネ"
+        }
+      ],
+      "answer": "ホウセンカ",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学理科教科書・被子植物の分類",
+        "sourceFile": "bio_class.json"
+      }
+    },
+    {
+      "id": "bio_class-016",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "植物の分類",
+      "prompt": "イヌワラビなどのシダ植物で、葉の裏側に集まって見られる、胞子をつくる小さな袋を何という？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "シダ植物の葉の裏などには胞子のうが集まっており、熟すと中から胞子が飛び出します。やくは種子植物のおしべで花粉をつくる袋、子房は被子植物で胚珠を包む部分です。",
+      "choices": [
+        {
+          "value": "胞子のう",
+          "display": "胞子のう"
+        },
+        {
+          "value": "やく",
+          "display": "やく"
+        },
+        {
+          "value": "子房",
+          "display": "子房"
+        }
+      ],
+      "answer": "胞子のう",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学理科教科書・シダ植物とコケ植物",
+        "sourceFile": "bio_class.json"
+      }
+    },
+    {
+      "id": "bio_class-017",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "植物の分類",
+      "prompt": "一年中葉をつけており、ツヤのある厚い葉をもつ照葉樹林（暖温帯）の代表的な常緑広葉樹はどれ？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "タブノキやシイ、カシのなかまは照葉樹林をつくる代表的な常緑広葉樹です。ブナは冬に葉を落とす夏緑樹林の代表種、トドマツは針葉樹林の代表種です。",
+      "choices": [
+        {
+          "value": "タブノキ",
+          "display": "タブノキ"
+        },
+        {
+          "value": "ブナ",
+          "display": "ブナ"
+        },
+        {
+          "value": "トドマツ",
+          "display": "トドマツ"
+        }
+      ],
+      "answer": "タブノキ",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校「生物基礎」教科書・植生の多様性と分布",
+        "sourceFile": "bio_class.json"
+      }
+    },
+    {
+      "id": "bio_class-018",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "植物の分類",
+      "prompt": "冬に葉を落とす落葉広葉樹が優占する夏緑樹林（冷温帯）の代表的な樹木はどれ？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "ブナやミズナラは寒い季節に葉を落とす落葉広葉樹で、夏緑樹林の代表種です。シイは照葉樹林の常緑広葉樹、ガジュマルは亜熱帯多雨林に見られる常緑樹です。",
+      "choices": [
+        {
+          "value": "ブナ",
+          "display": "ブナ"
+        },
+        {
+          "value": "シイ",
+          "display": "シイ"
+        },
+        {
+          "value": "ガジュマル",
+          "display": "ガジュマル"
+        }
+      ],
+      "answer": "ブナ",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校「生物基礎」教科書・植生の多様性と分布",
+        "sourceFile": "bio_class.json"
+      }
+    },
+    {
+      "id": "bio_class-019",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "植物の分類",
+      "prompt": "亜寒帯の針葉樹林をつくる代表的な常緑針葉樹はどれ？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "エゾマツやトドマツ、シラビソなどは細い針のような葉をもつ常緑針葉樹で、寒冷な地域の針葉樹林をつくります。ミズナラは落葉広葉樹、クスノキは常緑広葉樹です。",
+      "choices": [
+        {
+          "value": "エゾマツ",
+          "display": "エゾマツ"
+        },
+        {
+          "value": "ミズナラ",
+          "display": "ミズナラ"
+        },
+        {
+          "value": "クスノキ",
+          "display": "クスノキ"
+        }
+      ],
+      "answer": "エゾマツ",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校「生物基礎」教科書・植生の多様性と分布",
+        "sourceFile": "bio_class.json"
+      }
+    },
+    {
+      "id": "bio_class-020",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "植物の分類",
+      "prompt": "サボテンのトゲとエンドウの巻きひげのように、進化のうえでもとは同じ器官（葉）から変化したものは何と呼ばれる？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "見た目やはたらきが違っていても、もとは同じ器官に由来するものを相同器官といいます。起源が別で似たはたらきをもつものは相似器官、退化して残ったものは痕跡器官です。",
+      "choices": [
+        {
+          "value": "相同器官",
+          "display": "相同器官"
+        },
+        {
+          "value": "相似器官",
+          "display": "相似器官"
+        },
+        {
+          "value": "痕跡器官",
+          "display": "痕跡器官"
+        }
+      ],
+      "answer": "相同器官",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校「生物基礎」教科書・生物の多様性と共通性",
+        "sourceFile": "bio_class.json"
+      }
+    },
+    {
+      "id": "bio_class-021",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "植物の分類",
+      "prompt": "光補償点が高く、明るい環境でよく育つ一方、暗い林床では育ちにくいアカマツやシラカンバなどの樹木は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "強い光のもとで高い光合成速度を示す樹木を陽樹といい、遷移の初期に現れやすい特徴があります。陰樹は弱い光でも育つ樹木、多肉植物は乾燥地に適応して水を蓄える植物です。",
+      "choices": [
+        {
+          "value": "陽樹",
+          "display": "陽樹"
+        },
+        {
+          "value": "陰樹",
+          "display": "陰樹"
+        },
+        {
+          "value": "多肉植物",
+          "display": "多肉植物"
+        }
+      ],
+      "answer": "陽樹",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校「生物基礎」教科書・植生の多様性と遷移",
+        "sourceFile": "bio_class.json"
+      }
+    },
+    {
+      "id": "bio_class-022",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "植物の分類",
+      "prompt": "ブナやシイのように光補償点が低く、他の木の下の暗い場所でも芽生えて育つことができる樹木は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "少ない光量でも光合成と呼吸がつり合う陰樹は、森林の暗い林床でも生き延びてやがて高木に育ちます。陽樹は強い光を必要とする樹木、寄生植物は他の植物から養分を得る植物です。",
+      "choices": [
+        {
+          "value": "陰樹",
+          "display": "陰樹"
+        },
+        {
+          "value": "陽樹",
+          "display": "陽樹"
+        },
+        {
+          "value": "寄生植物",
+          "display": "寄生植物"
+        }
+      ],
+      "answer": "陰樹",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校「生物基礎」教科書・植生の多様性と遷移",
+        "sourceFile": "bio_class.json"
+      }
+    },
+    {
+      "id": "bio_class-023",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "植物の分類",
+      "prompt": "植物が水辺から陸上へ進出する過程で、水分の蒸発を防ぐため表皮の外側に発達した防水性の層は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "陸上植物の葉や茎の表皮の表面にはろう状のクチクラ層があり、水分の過度な損失を防いでいます。海綿状組織は葉の内部にある隙間のある組織、師管は養分を運ぶ管です。",
+      "choices": [
+        {
+          "value": "クチクラ層",
+          "display": "クチクラ層"
+        },
+        {
+          "value": "海綿状組織",
+          "display": "海綿状組織"
+        },
+        {
+          "value": "師管",
+          "display": "師管"
+        }
+      ],
+      "answer": "クチクラ層",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校「生物基礎」教科書・生物の特徴と系統",
+        "sourceFile": "bio_class.json"
+      }
+    },
+    {
+      "id": "bio_class-024",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "植物の分類",
+      "prompt": "双子葉類の木本（木になる植物）の茎で、維管束の木部と師部の間にあり、茎を太くする細胞分裂を行う層は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "多くの双子葉類や裸子植物の維管束には木部と師部の間に形成層があり、分裂によって茎を太く成長させます。さく状組織は葉の表側で光合成が盛んな組織、表皮は体の表面をおおう組織です。",
+      "choices": [
+        {
+          "value": "形成層",
+          "display": "形成層"
+        },
+        {
+          "value": "さく状組織",
+          "display": "さく状組織"
+        },
+        {
+          "value": "表皮",
+          "display": "表皮"
+        }
+      ],
+      "answer": "形成層",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校「生物基礎」教科書・植物の体のつくり",
+        "sourceFile": "bio_class.json"
+      }
+    },
+    {
+      "id": "bio_class-025",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "動物の分類",
+      "prompt": "背骨（脊椎）をもつ動物をまとめて何という？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "体の中心を通る背骨（脊椎）をもつ動物をセキツイ動物といいます。背骨をもたない動物は無セキツイ動物と呼ばれ、節足動物はその一つです。",
+      "choices": [
+        {
+          "value": "セキツイ動物",
+          "display": "セキツイ動物"
+        },
+        {
+          "value": "無セキツイ動物",
+          "display": "無セキツイ動物"
+        },
+        {
+          "value": "節足動物",
+          "display": "節足動物"
+        }
+      ],
+      "answer": "セキツイ動物",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学理科教科書・動物の分類",
+        "sourceFile": "bio_class.json"
+      }
+    },
+    {
+      "id": "bio_class-026",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "動物の分類",
+      "prompt": "イカやタコ、アサリのように、背骨がなく内臓が外とう膜に包まれている無セキツイ動物のなかまは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "軟体動物は背骨をもたず、内臓が外とう膜という膜に包まれているなかまです。節足動物は外骨格と節のあるあしをもつ動物で、両生類はセキツイ動物です。",
+      "choices": [
+        {
+          "value": "軟体動物",
+          "display": "軟体動物"
+        },
+        {
+          "value": "節足動物",
+          "display": "節足動物"
+        },
+        {
+          "value": "両生類",
+          "display": "両生類"
+        }
+      ],
+      "answer": "軟体動物",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学理科教科書・無セキツイ動物",
+        "sourceFile": "bio_class.json"
+      }
+    },
+    {
+      "id": "bio_class-027",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "動物の分類",
+      "prompt": "バッタやエビ、クモのように、体の表面が硬い外骨格でおおわれ、体やあしに節があるなかまは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "体やあしに多くの節があり、外骨格で体を守る無セキツイ動物を節足動物といいます。軟体動物には外骨格や節がなく、爬虫類はセキツイ動物です。",
+      "choices": [
+        {
+          "value": "節足動物",
+          "display": "節足動物"
+        },
+        {
+          "value": "軟体動物",
+          "display": "軟体動物"
+        },
+        {
+          "value": "爬虫類",
+          "display": "爬虫類"
+        }
+      ],
+      "answer": "節足動物",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学理科教科書・無セキツイ動物",
+        "sourceFile": "bio_class.json"
+      }
+    },
+    {
+      "id": "bio_class-028",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "動物の分類",
+      "prompt": "一生を水中で過ごし、えらで呼吸してひれを使って泳ぐセキツイ動物のなかまは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "メダカやフナなどの魚類は水中で生活し、えらで呼吸するセキツイ動物です。両生類は成体になると陸上でも生活でき、クジラなどの水生哺乳類は肺で呼吸します。",
+      "choices": [
+        {
+          "value": "魚類",
+          "display": "魚類"
+        },
+        {
+          "value": "両生類",
+          "display": "両生類"
+        },
+        {
+          "value": "哺乳類",
+          "display": "哺乳類"
+        }
+      ],
+      "answer": "魚類",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学理科教科書・セキツイ動物の分類",
+        "sourceFile": "bio_class.json"
+      }
+    },
+    {
+      "id": "bio_class-029",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "動物の分類",
+      "prompt": "カエルやイモリのように、子のときは水中でえら呼吸し、成体になると主に肺と皮膚で呼吸するなかまは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "両生類は水辺で暮らし、幼生のときはえら呼吸、成長すると肺とぬれた皮膚で呼吸します。爬虫類は一生肺で呼吸し、魚類はえらで呼吸します。",
+      "choices": [
+        {
+          "value": "両生類",
+          "display": "両生類"
+        },
+        {
+          "value": "爬虫類",
+          "display": "爬虫類"
+        },
+        {
+          "value": "魚類",
+          "display": "魚類"
+        }
+      ],
+      "answer": "両生類",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学理科教科書・セキツイ動物の分類",
+        "sourceFile": "bio_class.json"
+      }
+    },
+    {
+      "id": "bio_class-030",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "動物の分類",
+      "prompt": "鳥類や哺乳類のように、まわりの温度が変わっても体温をほぼ一定に保つことができる動物を何という？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "外気の温度に関わらず体温をほぼ一定に保てる動物を恒温動物といいます。まわりの温度変化に応じて体温が変わる魚類・両生類・爬虫類は変温動物、背骨をもたない動物は無セキツイ動物です。",
+      "choices": [
+        {
+          "value": "恒温動物",
+          "display": "恒温動物"
+        },
+        {
+          "value": "変温動物",
+          "display": "変温動物"
+        },
+        {
+          "value": "無セキツイ動物",
+          "display": "無セキツイ動物"
+        }
+      ],
+      "answer": "恒温動物",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学理科教科書・セキツイ動物の分類",
+        "sourceFile": "bio_class.json"
+      }
+    },
+    {
+      "id": "bio_class-031",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "動物の分類",
+      "prompt": "魚類・両生類・爬虫類のように、まわりの温度の変化にともなって体温が変わる動物を何という？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "周囲の温度に応じて体温が変化する動物を変温動物といいます。体温をほぼ一定に保つ鳥類や哺乳類は恒温動物と呼ばれ、節足動物は外骨格をもつ無セキツイ動物です。",
+      "choices": [
+        {
+          "value": "変温動物",
+          "display": "変温動物"
+        },
+        {
+          "value": "恒温動物",
+          "display": "恒温動物"
+        },
+        {
+          "value": "節足動物",
+          "display": "節足動物"
+        }
+      ],
+      "answer": "変温動物",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学理科教科書・セキツイ動物の分類",
+        "sourceFile": "bio_class.json"
+      }
+    },
+    {
+      "id": "bio_class-032",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "動物の分類",
+      "prompt": "昆虫類の体のつくりで、体の区分と胸から出ているあしの数の正しい組み合わせは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "バッタやカブトムシなどの昆虫類は、体が頭・胸・腹の 3 つに分かれ、胸に 6 本のあしがあります。頭胸部と腹に分かれあしが 8 本あるのはクモ類の特徴、あしが 10 本あるのはエビやカニなど一部の甲殻類の特徴です。",
+      "choices": [
+        {
+          "value": "頭・胸・腹、あし 6 本",
+          "display": "頭・胸・腹、あし 6 本"
+        },
+        {
+          "value": "頭胸部・腹、あし 8 本",
+          "display": "頭胸部・腹、あし 8 本"
+        },
+        {
+          "value": "頭・胸・腹、あし 10 本",
+          "display": "頭・胸・腹、あし 10 本"
+        }
+      ],
+      "answer": "頭・胸・腹、あし 6 本",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学理科教科書・節足動物の分類",
+        "sourceFile": "bio_class.json"
+      }
+    },
+    {
+      "id": "bio_class-033",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "動物の分類",
+      "prompt": "名前が似ていて見分けが問われやすい動物のうち、両生類に分類されるものはどれ？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "イモリは皮膚がぬれていて水辺にすむ両生類です。ヤモリとトカゲはうろこにおおわれた皮膚をもち、肺で呼吸する爬虫類です。",
+      "choices": [
+        {
+          "value": "イモリ",
+          "display": "イモリ"
+        },
+        {
+          "value": "ヤモリ",
+          "display": "ヤモリ"
+        },
+        {
+          "value": "トカゲ",
+          "display": "トカゲ"
+        }
+      ],
+      "answer": "イモリ",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学理科教科書・セキツイ動物の分類",
+        "sourceFile": "bio_class.json"
+      }
+    },
+    {
+      "id": "bio_class-034",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "動物の分類",
+      "prompt": "海で暮らしているが、えらではなく肺で呼吸し、子どもを乳で育てる哺乳類に分類される動物はどれ？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "イルカやクジラは魚に似た体形をしていますが、肺呼吸をして乳で子を育てる哺乳類です。サメはえら呼吸をする魚類、ウミガメは卵を産み乳を出さない爬虫類です。",
+      "choices": [
+        {
+          "value": "イルカ",
+          "display": "イルカ"
+        },
+        {
+          "value": "サメ",
+          "display": "サメ"
+        },
+        {
+          "value": "ウミガメ",
+          "display": "ウミガメ"
+        }
+      ],
+      "answer": "イルカ",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学理科教科書・セキツイ動物の分類",
+        "sourceFile": "bio_class.json"
+      }
+    },
+    {
+      "id": "bio_class-035",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "動物の分類",
+      "prompt": "草食動物（ウマやウシなど）の歯のつくりで、草をすりつぶすのに適して発達している歯は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "草食動物はかたい植物をすりつぶすため、奥にある平らな臼歯が大きく発達しています。犬歯は肉食動物で獲物を引きさくために発達する歯、門歯は食べ物をかみ切る前歯です。",
+      "choices": [
+        {
+          "value": "臼歯",
+          "display": "臼歯"
+        },
+        {
+          "value": "犬歯",
+          "display": "犬歯"
+        },
+        {
+          "value": "門歯",
+          "display": "門歯"
+        }
+      ],
+      "answer": "臼歯",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学理科教科書・動物の生活と体のつくり",
+        "sourceFile": "bio_class.json"
+      }
+    },
+    {
+      "id": "bio_class-036",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "動物の分類",
+      "prompt": "肉食動物の両目が顔の正面についている利点は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "肉食動物は両目が顔の正面についているため、左右の視野が重なって獲物までの距離を正確に測ることができます。目が顔の側面についていて広い視野をもつのは草食動物の特徴です。",
+      "choices": [
+        {
+          "value": "立体視して距離をつかみやすい",
+          "display": "立体視して距離をつかみやすい"
+        },
+        {
+          "value": "広い範囲を見渡しやすい",
+          "display": "広い範囲を見渡しやすい"
+        },
+        {
+          "value": "真後ろの敵に気づきやすい",
+          "display": "真後ろの敵に気づきやすい"
+        }
+      ],
+      "answer": "立体視して距離をつかみやすい",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学理科教科書・動物の生活と体のつくり",
+        "sourceFile": "bio_class.json"
+      }
+    },
+    {
+      "id": "bio_class-037",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "動物の分類",
+      "prompt": "セキツイ動物の 5 つのなかまのうち、体表が「羽毛」におおわれているなかまは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "鳥類の体は羽毛におおわれており、体温を保ったり飛ぶときに役立ったりします。哺乳類の多くは毛におおわれ、爬虫類はうろこにおおわれています。",
+      "choices": [
+        {
+          "value": "鳥類",
+          "display": "鳥類"
+        },
+        {
+          "value": "哺乳類",
+          "display": "哺乳類"
+        },
+        {
+          "value": "爬虫類",
+          "display": "爬虫類"
+        }
+      ],
+      "answer": "鳥類",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学理科教科書・セキツイ動物の分類",
+        "sourceFile": "bio_class.json"
+      }
+    },
+    {
+      "id": "bio_class-038",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "動物の分類",
+      "prompt": "乾燥に強い皮膚をもち、一生肺で呼吸する変温動物のなかまは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "爬虫類は変温動物で、一生を通じて肺で呼吸します。トカゲやヘビの皮膚は角質のうろこにおおわれ、カメ類にはこうらがあります。両生類は皮膚でも呼吸し、鳥類は羽毛のある恒温動物です。",
+      "choices": [
+        {
+          "value": "爬虫類",
+          "display": "爬虫類"
+        },
+        {
+          "value": "両生類",
+          "display": "両生類"
+        },
+        {
+          "value": "鳥類",
+          "display": "鳥類"
+        }
+      ],
+      "answer": "爬虫類",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学理科教科書・セキツイ動物の分類",
+        "sourceFile": "bio_class.json"
+      }
+    },
+    {
+      "id": "bio_class-039",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "動物の分類",
+      "prompt": "バッタやカニなどの節足動物において、成長して体が大きくなるときに古い外骨格をぬぎすてる現象は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "節足動物の外骨格は体と一緒に伸びないため、成長の過程で古い外骨格を脱ぎ捨てる脱皮を行います。変態は幼生から成体へ体のつくりが大きく変わる現象、休眠は一時的に活動を抑える状態です。",
+      "choices": [
+        {
+          "value": "脱皮",
+          "display": "脱皮"
+        },
+        {
+          "value": "変態",
+          "display": "変態"
+        },
+        {
+          "value": "休眠",
+          "display": "休眠"
+        }
+      ],
+      "answer": "脱皮",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学理科教科書・無セキツイ動物",
+        "sourceFile": "bio_class.json"
+      }
+    },
+    {
+      "id": "bio_class-040",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "動物の分類",
+      "prompt": "軟体動物のイカやアサリなどで、内臓を包み、種類によっては貝がらを分泌するつくりは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "軟体動物は内臓が外とう膜に包まれており、アサリなどではこの膜から貝がらが作られます。外骨格は節足動物の体を支える硬い殻、気門は昆虫類の呼吸用の穴です。",
+      "choices": [
+        {
+          "value": "外とう膜",
+          "display": "外とう膜"
+        },
+        {
+          "value": "外骨格",
+          "display": "外骨格"
+        },
+        {
+          "value": "気門",
+          "display": "気門"
+        }
+      ],
+      "answer": "外とう膜",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学理科教科書・無セキツイ動物",
+        "sourceFile": "bio_class.json"
+      }
+    },
+    {
+      "id": "bio_class-041",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "動物の分類",
+      "prompt": "昆虫の羽と鳥の翼のように、起源となるつくりは異なるが、飛ぶという同じはたらきをもつ器官どうしを何という？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "起源は別々でも、似た環境に適応して同じはたらきをもつようになった器官どうしを相似器官といいます。起源が同じものを相同器官、退化して残ったものを痕跡器官と呼びます。",
+      "choices": [
+        {
+          "value": "相似器官",
+          "display": "相似器官"
+        },
+        {
+          "value": "相同器官",
+          "display": "相同器官"
+        },
+        {
+          "value": "痕跡器官",
+          "display": "痕跡器官"
+        }
+      ],
+      "answer": "相似器官",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校「生物基礎」教科書・生物の多様性と共通性",
+        "sourceFile": "bio_class.json"
+      }
+    },
+    {
+      "id": "bio_class-042",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "動物の分類",
+      "prompt": "クジラの腰の骨やヒトの尾てい骨のように、祖先でははたらいていたが進化の過程で退化して残った器官は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "進化の過程でかつての機能を失い、縮小して残った器官を痕跡器官といいます。相似器官は起源が異なる似た器官、相同器官は同じ起源をもつ器官です。",
+      "choices": [
+        {
+          "value": "痕跡器官",
+          "display": "痕跡器官"
+        },
+        {
+          "value": "相似器官",
+          "display": "相似器官"
+        },
+        {
+          "value": "相同器官",
+          "display": "相同器官"
+        }
+      ],
+      "answer": "痕跡器官",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校「生物基礎」教科書・生物の多様性と共通性",
+        "sourceFile": "bio_class.json"
+      }
+    },
+    {
+      "id": "bio_class-043",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "動物の分類",
+      "prompt": "動物のように、他の生物がつくった有機物を食べてエネルギー源にする生物の区分を何という？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "自ら無機物から有機物をつくれず、他の生物などから有機物を取り入れて生きる生物を従属栄養生物といいます。光合成などで自ら有機物をつくるのが独立栄養生物、化学エネルギーで有機物をつくるのが化学合成細菌です。",
+      "choices": [
+        {
+          "value": "従属栄養生物",
+          "display": "従属栄養生物"
+        },
+        {
+          "value": "独立栄養生物",
+          "display": "独立栄養生物"
+        },
+        {
+          "value": "化学合成細菌",
+          "display": "化学合成細菌"
+        }
+      ],
+      "answer": "従属栄養生物",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校「生物基礎」教科書・エネルギーと代謝",
+        "sourceFile": "bio_class.json"
+      }
+    },
+    {
+      "id": "bio_class-044",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "動物の分類",
+      "prompt": "羽毛と翼をもちながら、歯や長い尾の骨など爬虫類のような特徴もあわせもつ中生代の化石生物は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "始祖鳥は鳥類と爬虫類の両方の特徴を備えており、鳥類が爬虫類のなかまから進化したことを示す重要な化石生物です。アンモナイトは軟体動物、サンヨウチュウは節足動物の化石です。",
+      "choices": [
+        {
+          "value": "始祖鳥",
+          "display": "始祖鳥"
+        },
+        {
+          "value": "アンモナイト",
+          "display": "アンモナイト"
+        },
+        {
+          "value": "サンヨウチュウ",
+          "display": "サンヨウチュウ"
+        }
+      ],
+      "answer": "始祖鳥",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校「生物基礎」教科書・生物の進化と系統",
+        "sourceFile": "bio_class.json"
+      }
+    },
+    {
+      "id": "bio_class-045",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "動物の分類",
+      "prompt": "セキツイ動物の主なグループの進化の順序を、古い時代に現れたものから順に並べたものはどれ？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "魚類から両生類の祖先が現れ、その後に羊膜類が分岐しました。羊膜類から哺乳類や爬虫類などが生まれました。",
+      "choices": [
+        {
+          "value": "魚類 → 両生類 → 羊膜類（爬虫類・哺乳類など）",
+          "display": "魚類 → 両生類 → 羊膜類（爬虫類・哺乳類など）"
+        },
+        {
+          "value": "両生類 → 魚類 → 爬虫類 → 哺乳類",
+          "display": "両生類 → 魚類 → 爬虫類 → 哺乳類"
+        },
+        {
+          "value": "魚類 → 爬虫類 → 両生類 → 鳥類",
+          "display": "魚類 → 爬虫類 → 両生類 → 鳥類"
+        }
+      ],
+      "answer": "魚類 → 両生類 → 羊膜類（爬虫類・哺乳類など）",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校「生物基礎」教科書・生物の進化と系統",
+        "sourceFile": "bio_class.json"
+      }
+    },
+    {
+      "id": "bio_class-046",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "動物の分類",
+      "prompt": "生物どうしの類縁関係と進化の道筋を、枝分かれの図で表したものを何という？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "共通祖先からさまざまな生物がどのように枝分かれして進化してきたかを示す図を系統樹といいます。食物網は食べる・食べられるのつながりの図、生存曲線は年齢ごとの生き残り数を表すグラフです。",
+      "choices": [
+        {
+          "value": "系統樹",
+          "display": "系統樹"
+        },
+        {
+          "value": "食物網",
+          "display": "食物網"
+        },
+        {
+          "value": "生存曲線",
+          "display": "生存曲線"
+        }
+      ],
+      "answer": "系統樹",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校「生物基礎」教科書・生物の多様性と共通性",
+        "sourceFile": "bio_class.json"
+      }
+    },
+    {
+      "id": "bio_class-047",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "動物の分類",
+      "prompt": "現生生物を大きく 3 つに分ける「3 ドメイン説」で、動物・植物・菌類などが含まれるドメインは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "3 ドメイン説では生物を細菌・古細菌・真核生物の 3 つに分け、核膜をもつ動物・植物・菌類などは真核生物ドメインに属します。細菌ドメインと古細菌ドメインは核膜をもたない原核生物です。",
+      "choices": [
+        {
+          "value": "真核生物ドメイン",
+          "display": "真核生物ドメイン"
+        },
+        {
+          "value": "細菌ドメイン",
+          "display": "細菌ドメイン"
+        },
+        {
+          "value": "古細菌ドメイン",
+          "display": "古細菌ドメイン"
+        }
+      ],
+      "answer": "真核生物ドメイン",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校「生物基礎」教科書・生物の多様性と共通性",
+        "sourceFile": "bio_class.json"
+      }
+    },
+    {
+      "id": "bio_class-048",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "動物の分類",
+      "prompt": "五界説において「動物界」に分類される生物に共通する特徴の組み合わせとして正しいものは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "五界説における動物界は、核をもつ真核生物で、多数の細胞からなり、他の生物などから有機物を取り入れる従属栄養生物としてまとめられます。単細胞の真核生物は原生生物界などに区分されます。",
+      "choices": [
+        {
+          "value": "真核生物・多細胞生物・従属栄養",
+          "display": "真核生物・多細胞生物・従属栄養"
+        },
+        {
+          "value": "真核生物・単細胞生物・独立栄養",
+          "display": "真核生物・単細胞生物・独立栄養"
+        },
+        {
+          "value": "原核生物・多細胞生物・従属栄養",
+          "display": "原核生物・多細胞生物・従属栄養"
+        }
+      ],
+      "answer": "真核生物・多細胞生物・従属栄養",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校「生物基礎」教科書・生物の多様性と共通性",
+        "sourceFile": "bio_class.json"
+      }
+    },
+    {
+      "id": "bio_class-049",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "体のつくり",
+      "prompt": "植物の維管束のうち、根から吸収した水や水に溶けた養分が通る管は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "根から吸い上げた水や無機養分が葉などへ運ばれる通路を道管といいます。光合成で作られた養分が通るのは師管、気管は動物の空気の通り道です。",
+      "choices": [
+        {
+          "value": "道管",
+          "display": "道管"
+        },
+        {
+          "value": "師管",
+          "display": "師管"
+        },
+        {
+          "value": "気管",
+          "display": "気管"
+        }
+      ],
+      "answer": "道管",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学理科教科書・植物の体のつくりとはたらき",
+        "sourceFile": "bio_class.json"
+      }
+    },
+    {
+      "id": "bio_class-050",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "体のつくり",
+      "prompt": "植物の維管束のうち、葉の光合成でつくられた養分が運ばれるときに通る管は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "光合成によって葉でつくられた養分が、成長する部分や根などへ運ばれる通路を師管といいます。道管は水や無機養分の通り道、輸尿管は腎臓から膀胱へ尿を送る管です。",
+      "choices": [
+        {
+          "value": "師管",
+          "display": "師管"
+        },
+        {
+          "value": "道管",
+          "display": "道管"
+        },
+        {
+          "value": "輸尿管",
+          "display": "輸尿管"
+        }
+      ],
+      "answer": "師管",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学理科教科書・植物の体のつくりとはたらき",
+        "sourceFile": "bio_class.json"
+      }
+    },
+    {
+      "id": "bio_class-051",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "体のつくり",
+      "prompt": "葉の表皮で気孔を囲み、膨らみ方を変えて気孔を開閉させる細胞に特有の名称は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "気孔は一対の孔辺細胞に囲まれ、孔辺細胞が水を含んで膨らむと気孔が開いて蒸散や気体交換を行います。多くの植物の孔辺細胞は三日月形ですが、イネ科では形が異なります。表皮細胞は葉の表面をおおう細胞、道管は水を運ぶ管です。",
+      "choices": [
+        {
+          "value": "孔辺細胞",
+          "display": "孔辺細胞"
+        },
+        {
+          "value": "表皮細胞",
+          "display": "表皮細胞"
+        },
+        {
+          "value": "道管",
+          "display": "道管"
+        }
+      ],
+      "answer": "孔辺細胞",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学理科教科書・植物の体のつくりとはたらき",
+        "sourceFile": "bio_class.json"
+      }
+    },
+    {
+      "id": "bio_class-052",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "体のつくり",
+      "prompt": "植物の根の先端近くに見られる、表面積を広げて水や養分を効率よく吸収する細かな毛のようなつくりは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "根の先端付近に生えている多数の根毛は、土とふれ合う表面積を大きくし、水や水に溶けた養分を吸収しやすくしています。柔毛は小腸の内壁の突起、仮根はコケ植物が体を支えるつくりです。",
+      "choices": [
+        {
+          "value": "根毛",
+          "display": "根毛"
+        },
+        {
+          "value": "柔毛",
+          "display": "柔毛"
+        },
+        {
+          "value": "仮根",
+          "display": "仮根"
+        }
+      ],
+      "answer": "根毛",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学理科教科書・植物の体のつくりとはたらき",
+        "sourceFile": "bio_class.json"
+      }
+    },
+    {
+      "id": "bio_class-053",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "体のつくり",
+      "prompt": "血液の成分のうち、酸素を体のすみずみまで運ぶ役割をもつ、ヘモグロビンを含んだ血球は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "赤血球は赤い色素タンパク質であるヘモグロビンをもち、酸素の多い肺で酸素と結びついて全身へ運びます。白血球は細菌などを排除する働き、血小板は血液を固まらせる働きを担います。",
+      "choices": [
+        {
+          "value": "赤血球",
+          "display": "赤血球"
+        },
+        {
+          "value": "白血球",
+          "display": "白血球"
+        },
+        {
+          "value": "血小板",
+          "display": "血小板"
+        }
+      ],
+      "answer": "赤血球",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学理科教科書・動物の体のつくりとはたらき",
+        "sourceFile": "bio_class.json"
+      }
+    },
+    {
+      "id": "bio_class-054",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "体のつくり",
+      "prompt": "心臓から血液が送り出されるときに通る、厚くて弾力のある壁をもつ血管を何という？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "心臓が縮むときの強い圧力に耐えて血液を送り出すため、動脈の壁は厚く弾力があります。静脈は心臓へ戻る血液が通る血管、毛細血管は細胞と物質交換をする細い血管です。",
+      "choices": [
+        {
+          "value": "動脈",
+          "display": "動脈"
+        },
+        {
+          "value": "静脈",
+          "display": "静脈"
+        },
+        {
+          "value": "毛細血管",
+          "display": "毛細血管"
+        }
+      ],
+      "answer": "動脈",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学理科教科書・血液の循環",
+        "sourceFile": "bio_class.json"
+      }
+    },
+    {
+      "id": "bio_class-055",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "体のつくり",
+      "prompt": "血液が逆流するのを防ぐための「弁」が血管の内部にあることが多いのは、どの血管？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "静脈には、血液の逆流を防ぐ弁があるものが多く見られます。動脈は心臓から血液を送り出す血管、毛細血管は細胞との物質交換をする細い血管です。",
+      "choices": [
+        {
+          "value": "静脈",
+          "display": "静脈"
+        },
+        {
+          "value": "動脈",
+          "display": "動脈"
+        },
+        {
+          "value": "毛細血管",
+          "display": "毛細血管"
+        }
+      ],
+      "answer": "静脈",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学理科教科書・血液の循環",
+        "sourceFile": "bio_class.json"
+      }
+    },
+    {
+      "id": "bio_class-056",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "体のつくり",
+      "prompt": "タンパク質の消化にはたらく消化酵素「ペプシン」を含む消化液が分泌される器官は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "胃から分泌される胃液にはペプシンが含まれ、酸性の環境でタンパク質を分解し始めます。すい臓は三大栄養素を消化するすい液を作り、肝臓は脂肪の消化を助ける胆汁を作ります。",
+      "choices": [
+        {
+          "value": "胃",
+          "display": "胃"
+        },
+        {
+          "value": "すい臓",
+          "display": "すい臓"
+        },
+        {
+          "value": "肝臓",
+          "display": "肝臓"
+        }
+      ],
+      "answer": "胃",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学理科教科書・消化と吸収",
+        "sourceFile": "bio_class.json"
+      }
+    },
+    {
+      "id": "bio_class-057",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "体のつくり",
+      "prompt": "脂肪の消化を助ける「胆汁」をつくり、また有害なアンモニアを毒性の低い尿素に変える器官は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "肝臓は胆汁の生成やアンモニアの尿素への変換、栄養分の貯蔵など多くの働きを担っています。胆のうは肝臓で作られた胆汁を一時的にためる袋、じん臓は血液から尿素などをこし出して尿をつくる器官です。",
+      "choices": [
+        {
+          "value": "肝臓",
+          "display": "肝臓"
+        },
+        {
+          "value": "胆のう",
+          "display": "胆のう"
+        },
+        {
+          "value": "じん臓",
+          "display": "じん臓"
+        }
+      ],
+      "answer": "肝臓",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学理科教科書・消化と排出",
+        "sourceFile": "bio_class.json"
+      }
+    },
+    {
+      "id": "bio_class-058",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "体のつくり",
+      "prompt": "血液中から不要になった尿素や余分な水分・塩分をこし出し、尿をつくる器官は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "じん臓は血液中の老廃物をろ過して尿をつくる重要な器官です。肝臓はアンモニアを尿素に変える働きをもち、ぼうこうは作られた尿を一時的にためる袋です。",
+      "choices": [
+        {
+          "value": "じん臓",
+          "display": "じん臓"
+        },
+        {
+          "value": "肝臓",
+          "display": "肝臓"
+        },
+        {
+          "value": "ぼうこう",
+          "display": "ぼうこう"
+        }
+      ],
+      "answer": "じん臓",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学理科教科書・排出のしくみ",
+        "sourceFile": "bio_class.json"
+      }
+    },
+    {
+      "id": "bio_class-059",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "体のつくり",
+      "prompt": "小腸の柔毛で吸収された「ブドウ糖」や「アミノ酸」が入って運ばれる管はどれ？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "デンプンが分解されたブドウ糖と、タンパク質が分解されたアミノ酸は、柔毛内の毛細血管に入り肝臓へ運ばれます。脂肪が分解された成分は再び脂肪になり、リンパ管へ入ります。",
+      "choices": [
+        {
+          "value": "毛細血管",
+          "display": "毛細血管"
+        },
+        {
+          "value": "リンパ管",
+          "display": "リンパ管"
+        },
+        {
+          "value": "気管支",
+          "display": "気管支"
+        }
+      ],
+      "answer": "毛細血管",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学理科教科書・消化と吸収",
+        "sourceFile": "bio_class.json"
+      }
+    },
+    {
+      "id": "bio_class-060",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "体のつくり",
+      "prompt": "小腸の柔毛で吸収されたあと再び脂肪に戻った養分が入り、血管と合流して全身に運ばれる管は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "脂肪は消化されて吸収されたのち柔毛の細胞で再び脂肪になり、柔毛の中心を通るリンパ管へ入ります。ブドウ糖やアミノ酸は毛細血管に入り、輸尿管は尿を運ぶ管です。",
+      "choices": [
+        {
+          "value": "リンパ管",
+          "display": "リンパ管"
+        },
+        {
+          "value": "毛細血管",
+          "display": "毛細血管"
+        },
+        {
+          "value": "輸尿管",
+          "display": "輸尿管"
+        }
+      ],
+      "answer": "リンパ管",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学理科教科書・消化と吸収",
+        "sourceFile": "bio_class.json"
+      }
+    },
+    {
+      "id": "bio_class-061",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "体のつくり",
+      "prompt": "血液の液体成分である血しょうが毛細血管からしみ出して、細胞のまわりを満たしている液を何という？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "毛細血管の壁から血しょうの一部がしみ出たものを組織液といい、血液と細胞の間で酸素や養分・二酸化炭素のやり取りを仲立ちします。組織液の一部はリンパ管に入りリンパ液となります。",
+      "choices": [
+        {
+          "value": "組織液",
+          "display": "組織液"
+        },
+        {
+          "value": "リンパ液",
+          "display": "リンパ液"
+        },
+        {
+          "value": "消化液",
+          "display": "消化液"
+        }
+      ],
+      "answer": "組織液",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学理科教科書・血液の循環",
+        "sourceFile": "bio_class.json"
+      }
+    },
+    {
+      "id": "bio_class-062",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "体のつくり",
+      "prompt": "肺で酸素を多く取り込んだ血液（動脈血）が流れているが、心臓に向かって血液を戻すため「静脈」と呼ばれる血管は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "肺でガス交換を終えて心臓の左心房に戻る血管が肺静脈で、酸素を多く含む動脈血が流れています。肺動脈は心臓から肺へ静脈血を送る血管、大静脈は全身から心臓へ静脈血を戻す血管です。",
+      "choices": [
+        {
+          "value": "肺静脈",
+          "display": "肺静脈"
+        },
+        {
+          "value": "肺動脈",
+          "display": "肺動脈"
+        },
+        {
+          "value": "大静脈",
+          "display": "大静脈"
+        }
+      ],
+      "answer": "肺静脈",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学理科教科書・血液の循環",
+        "sourceFile": "bio_class.json"
+      }
+    },
+    {
+      "id": "bio_class-063",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "体のつくり",
+      "prompt": "光の刺激を受け取る目のつくりで、厚さを変えてピントを合わせ、網膜に像を結ばせる部分は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "目に入った光はレンズ（水晶体）で屈折し、見るものの遠近に合わせて厚さを変えることで網膜上に像を結びます。虹彩は伸び縮みしてひとみ（瞳孔）の大きさを変え、光の量を調節します。",
+      "choices": [
+        {
+          "value": "レンズ（水晶体）",
+          "display": "レンズ（水晶体）"
+        },
+        {
+          "value": "ひとみ（瞳孔）",
+          "display": "ひとみ（瞳孔）"
+        },
+        {
+          "value": "虹彩",
+          "display": "虹彩"
+        }
+      ],
+      "answer": "レンズ（水晶体）",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学理科教科書・感覚器官と神経",
+        "sourceFile": "bio_class.json"
+      }
+    },
+    {
+      "id": "bio_class-064",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "体のつくり",
+      "prompt": "運動するときに筋肉が骨を引いて体を動かせるよう、筋肉と骨をつないでいる丈夫なすじは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "筋肉の両端にある丈夫なけんが骨についているため、筋肉が縮むと骨が引っ張られて動きます。関節は骨と骨が動くように結びついた部分、せきずいは背骨の中を通る中枢神経です。",
+      "choices": [
+        {
+          "value": "けん",
+          "display": "けん"
+        },
+        {
+          "value": "関節",
+          "display": "関節"
+        },
+        {
+          "value": "せきずい",
+          "display": "せきずい"
+        }
+      ],
+      "answer": "けん",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学理科教科書・骨と筋肉のつくり",
+        "sourceFile": "bio_class.json"
+      }
+    },
+    {
+      "id": "bio_class-065",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "体のつくり",
+      "prompt": "腎臓で血液をろ過して尿をつくる基本単位（腎小体と細尿管からなる構造）を何という？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "腎小体（糸球体とボーマンのう）と細尿管を合わせた腎臓の機能単位をネフロン（腎単位）といいます。ランゲルハンス島はすい臓のホルモン分泌部、ニューロンは神経系の基本単位です。",
+      "choices": [
+        {
+          "value": "ネフロン",
+          "display": "ネフロン"
+        },
+        {
+          "value": "ランゲルハンス島",
+          "display": "ランゲルハンス島"
+        },
+        {
+          "value": "ニューロン",
+          "display": "ニューロン"
+        }
+      ],
+      "answer": "ネフロン",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校「生物基礎」教科書・体内環境の維持",
+        "sourceFile": "bio_class.json"
+      }
+    },
+    {
+      "id": "bio_class-066",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "体のつくり",
+      "prompt": "腎臓の糸球体からボーマンのうへ血しょうの一部がこし出されてできた、再吸収される前の液体は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "糸球体でろ過されてボーマンのうに出たばかりの液を原尿といい、グルコースや必要な水分・無機塩類が細尿管で再吸収された残りが尿となります。リンパ液はリンパ管を流れる体液です。",
+      "choices": [
+        {
+          "value": "原尿",
+          "display": "原尿"
+        },
+        {
+          "value": "尿",
+          "display": "尿"
+        },
+        {
+          "value": "リンパ液",
+          "display": "リンパ液"
+        }
+      ],
+      "answer": "原尿",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校「生物基礎」教科書・体内環境の維持",
+        "sourceFile": "bio_class.json"
+      }
+    },
+    {
+      "id": "bio_class-067",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "体のつくり",
+      "prompt": "交感神経と副交感神経の 2 つからなり、心拍や消化など内臓の働きを無意識に調節する神経系は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "体内の環境に合わせて内臓や血管の働きを調節するのが自律神経系です。体性神経系は感覚や骨格筋の運動に関わり、中枢神経系は脳と脊髄を指します。",
+      "choices": [
+        {
+          "value": "自律神経系",
+          "display": "自律神経系"
+        },
+        {
+          "value": "体性神経系",
+          "display": "体性神経系"
+        },
+        {
+          "value": "中枢神経系",
+          "display": "中枢神経系"
+        }
+      ],
+      "answer": "自律神経系",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校「生物基礎」教科書・自律神経とホルモン",
+        "sourceFile": "bio_class.json"
+      }
+    },
+    {
+      "id": "bio_class-068",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "体のつくり",
+      "prompt": "交感神経が優位になったときに起こる体の反応として、教科書で正しいものはどれ？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "活動時や緊張時に優位になる交感神経は、心拍数を増やし瞳孔や気管支を広げます。安静時に優位となる副交感神経は、心拍数を抑えて消化管のぜん動運動などを促します。",
+      "choices": [
+        {
+          "value": "心拍数が増加し、瞳孔が広がる",
+          "display": "心拍数が増加し、瞳孔が広がる"
+        },
+        {
+          "value": "心拍数が減少し、消化管の働きが活発になる",
+          "display": "心拍数が減少し、消化管の働きが活発になる"
+        },
+        {
+          "value": "瞳孔が狭くなり、気管支が収縮する",
+          "display": "瞳孔が狭くなり、気管支が収縮する"
+        }
+      ],
+      "answer": "心拍数が増加し、瞳孔が広がる",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校「生物基礎」教科書・自律神経とホルモン",
+        "sourceFile": "bio_class.json"
+      }
+    },
+    {
+      "id": "bio_class-069",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "体のつくり",
+      "prompt": "小腸などで吸収された養分を多く含む血液を、直接肝臓へ運ぶ太い血管は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "消化管で吸収した栄養分などを豊富に含む血液を肝臓へ運び込む血管を肝門脈（門脈）といいます。肝動脈は酸素を多く含む血液を肝臓へ送り、肝静脈は肝臓から出た血液を心臓側へ流します。",
+      "choices": [
+        {
+          "value": "肝門脈",
+          "display": "肝門脈"
+        },
+        {
+          "value": "肝動脈",
+          "display": "肝動脈"
+        },
+        {
+          "value": "肝静脈",
+          "display": "肝静脈"
+        }
+      ],
+      "answer": "肝門脈",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校「生物基礎」教科書・肝臓のはたらき",
+        "sourceFile": "bio_class.json"
+      }
+    },
+    {
+      "id": "bio_class-070",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "体のつくり",
+      "prompt": "食作用によって体内に侵入した異物（細菌など）を取り込んで分解する代表的な免疫細胞は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "自然免疫では、マクロファージなどの食細胞が異物を食べて排除し、その情報を獲得免疫の細胞に伝える役割も担います。B 細胞は主に抗体産生に関わり、赤血球は酸素を運びます。",
+      "choices": [
+        {
+          "value": "マクロファージ",
+          "display": "マクロファージ"
+        },
+        {
+          "value": "B 細胞",
+          "display": "B 細胞"
+        },
+        {
+          "value": "赤血球",
+          "display": "赤血球"
+        }
+      ],
+      "answer": "マクロファージ",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校「生物基礎」教科書・免疫のしくみ",
+        "sourceFile": "bio_class.json"
+      }
+    },
+    {
+      "id": "bio_class-071",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "体のつくり",
+      "prompt": "体液性免疫において、抗原の刺激を受けて形質細胞（抗体産生細胞）へと分化し、抗体をつくるリンパ球は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "骨髄で成熟する B 細胞は、抗原を認識しヘルパー T 細胞の助けを受けると形質細胞に分化して抗体をつくります。キラー T 細胞は感染細胞を直接攻撃する細胞性免疫の主役、好中球は自然免疫の食細胞です。",
+      "choices": [
+        {
+          "value": "B 細胞",
+          "display": "B 細胞"
+        },
+        {
+          "value": "キラー T 細胞",
+          "display": "キラー T 細胞"
+        },
+        {
+          "value": "好中球",
+          "display": "好中球"
+        }
+      ],
+      "answer": "B 細胞",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校「生物基礎」教科書・免疫のしくみ",
+        "sourceFile": "bio_class.json"
+      }
+    },
+    {
+      "id": "bio_class-072",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "体のつくり",
+      "prompt": "同じ抗原が 2 度目以降に侵入したとき、1 回目より速く大量に抗体がつくられる「二次応答」を可能にしている細胞は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "最初の感染時に一部の B 細胞や T 細胞が記憶細胞として体内に残るため、同じ抗原が再び入った際にすばやく強く反応する二次応答が起こります。好中球は自然免疫の食細胞、血小板は血液凝固に関わる成分です。",
+      "choices": [
+        {
+          "value": "記憶細胞",
+          "display": "記憶細胞"
+        },
+        {
+          "value": "好中球",
+          "display": "好中球"
+        },
+        {
+          "value": "血小板",
+          "display": "血小板"
+        }
+      ],
+      "answer": "記憶細胞",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校「生物基礎」教科書・免疫のしくみ",
+        "sourceFile": "bio_class.json"
+      }
+    },
+    {
+      "id": "bio_class-073",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "細胞と生殖",
+      "prompt": "細胞の中に 1 つあり、酢酸オルセイン液などでよく染まり、遺伝に関わる情報を含むつくりは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "核は細胞活動の指令塔にあたるつくりで、染色液によって赤紫色などに染まります。液胞は細胞液をためる袋、細胞膜は細胞の内部と外部を隔てる薄い膜です。",
+      "choices": [
+        {
+          "value": "核",
+          "display": "核"
+        },
+        {
+          "value": "液胞",
+          "display": "液胞"
+        },
+        {
+          "value": "細胞膜",
+          "display": "細胞膜"
+        }
+      ],
+      "answer": "核",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学理科教科書・細胞と生物のつくり",
+        "sourceFile": "bio_class.json"
+      }
+    },
+    {
+      "id": "bio_class-074",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "細胞と生殖",
+      "prompt": "植物細胞にも動物細胞にも共通してあり、核のまわりの細胞質を包んで物質の出入りを調節する薄い膜は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "植物細胞と動物細胞のどちらにもある細胞膜は、細胞の内と外を区切り物質の出入りを調節しています。細胞壁と葉緑体は植物細胞などにあり、動物の細胞にはありません。",
+      "choices": [
+        {
+          "value": "細胞膜",
+          "display": "細胞膜"
+        },
+        {
+          "value": "細胞壁",
+          "display": "細胞壁"
+        },
+        {
+          "value": "葉緑体",
+          "display": "葉緑体"
+        }
+      ],
+      "answer": "細胞膜",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学理科教科書・細胞と生物のつくり",
+        "sourceFile": "bio_class.json"
+      }
+    },
+    {
+      "id": "bio_class-075",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "細胞と生殖",
+      "prompt": "成長した植物細胞で大きく発達しており、水や養分などの細胞液をためている袋状のつくりは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "液胞は水や糖、色素などを含んだ細胞液を満たす袋で、特に成長した植物の細胞で大きく見られます。核は遺伝情報を含む部分、気孔は葉の表皮にあるすき間です。",
+      "choices": [
+        {
+          "value": "液胞",
+          "display": "液胞"
+        },
+        {
+          "value": "核",
+          "display": "核"
+        },
+        {
+          "value": "気孔",
+          "display": "気孔"
+        }
+      ],
+      "answer": "液胞",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学理科教科書・細胞と生物のつくり",
+        "sourceFile": "bio_class.json"
+      }
+    },
+    {
+      "id": "bio_class-076",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "細胞と生殖",
+      "prompt": "ゾウリムシやアメーバのように、たった 1 個の細胞だけで 1 つの個体ができている生物を何という？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "1 つの細胞だけで生命活動を行っている生物を単細胞生物といいます。多数の細胞が集まって役割を分担するのは多細胞生物、背骨をもたない多細胞動物は無セキツイ動物です。",
+      "choices": [
+        {
+          "value": "単細胞生物",
+          "display": "単細胞生物"
+        },
+        {
+          "value": "多細胞生物",
+          "display": "多細胞生物"
+        },
+        {
+          "value": "無セキツイ動物",
+          "display": "無セキツイ動物"
+        }
+      ],
+      "answer": "単細胞生物",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学理科教科書・単細胞生物と多細胞生物",
+        "sourceFile": "bio_class.json"
+      }
+    },
+    {
+      "id": "bio_class-077",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "細胞と生殖",
+      "prompt": "顕微鏡で細胞を観察するとき、スライドガラス上の試料に気泡が入らないように静かにかぶせる薄いガラスは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "観察する材料を載せる厚めの板がスライドガラス、その上から気泡が入らないようにかぶせる薄いガラスがカバーガラスです。材料を載せてカバーガラスをかけた一式をプレパラートといいます。",
+      "choices": [
+        {
+          "value": "カバーガラス",
+          "display": "カバーガラス"
+        },
+        {
+          "value": "スライドガラス",
+          "display": "スライドガラス"
+        },
+        {
+          "value": "プレパラート",
+          "display": "プレパラート"
+        }
+      ],
+      "answer": "カバーガラス",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学理科教科書・顕微鏡の使い方と細胞観察",
+        "sourceFile": "bio_class.json"
+      }
+    },
+    {
+      "id": "bio_class-078",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "細胞と生殖",
+      "prompt": "ヨウ素液で青紫色に染まることから、光合成によって葉緑体の中で作られたことが確かめられる物質は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "光合成によって葉の葉緑体では糖がつくられ、デンプンに変えて蓄えられるため、ヨウ素液を加えると青紫色に変化します。セルロースは細胞壁の成分、タンパク質はアミノ酸から作られる物質です。",
+      "choices": [
+        {
+          "value": "デンプン",
+          "display": "デンプン"
+        },
+        {
+          "value": "セルロース",
+          "display": "セルロース"
+        },
+        {
+          "value": "タンパク質",
+          "display": "タンパク質"
+        }
+      ],
+      "answer": "デンプン",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学理科教科書・光合成のしくみ",
+        "sourceFile": "bio_class.json"
+      }
+    },
+    {
+      "id": "bio_class-079",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "細胞と生殖",
+      "prompt": "植物や動物の多くの細胞で、酸素を使って養分を分解し、生きるためのエネルギーを取り出すはたらきは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "植物や動物の多くの細胞では、酸素を使って養分を分解し、その過程で生命活動に使うエネルギーを取り出します。このはたらきを呼吸といいます。生物や細胞によっては、酸素を使わない方法でエネルギーを得る場合もあります。",
+      "choices": [
+        {
+          "value": "呼吸",
+          "display": "呼吸"
+        },
+        {
+          "value": "光合成",
+          "display": "光合成"
+        },
+        {
+          "value": "蒸散",
+          "display": "蒸散"
+        }
+      ],
+      "answer": "呼吸",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学理科教科書・細胞の呼吸",
+        "sourceFile": "bio_class.json"
+      }
+    },
+    {
+      "id": "bio_class-080",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "細胞と生殖",
+      "prompt": "動物や植物のように多数の細胞からできており、場所によって細胞の形やはたらきが異なる生物を何という？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "多細胞生物は多数の細胞が集まってできており、体の場所や役割によって細胞の形やはたらきが異なることがあります。単細胞生物は一つの細胞で個体をつくります。",
+      "choices": [
+        {
+          "value": "多細胞生物",
+          "display": "多細胞生物"
+        },
+        {
+          "value": "単細胞生物",
+          "display": "単細胞生物"
+        },
+        {
+          "value": "ウイルス",
+          "display": "ウイルス"
+        }
+      ],
+      "answer": "多細胞生物",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学理科教科書・単細胞生物と多細胞生物",
+        "sourceFile": "bio_class.json"
+      }
+    },
+    {
+      "id": "bio_class-081",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "細胞と生殖",
+      "prompt": "雄の生殖細胞である精子と、雌の生殖細胞である卵が合体して新しい 1 つの細胞をつくることを何という？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "精子と卵の核が合体することを受精といい、こうしてできた細胞を受精卵といいます。受粉は花粉がめしべの柱頭につくこと、分裂は 1 つの細胞が 2 つなどに分かれることです。",
+      "choices": [
+        {
+          "value": "受精",
+          "display": "受精"
+        },
+        {
+          "value": "受粉",
+          "display": "受粉"
+        },
+        {
+          "value": "分裂",
+          "display": "分裂"
+        }
+      ],
+      "answer": "受精",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学理科教科書・生物のふえ方",
+        "sourceFile": "bio_class.json"
+      }
+    },
+    {
+      "id": "bio_class-082",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "細胞と生殖",
+      "prompt": "受精卵が体細胞分裂をくり返し、いろいろな細胞に分化しながら生物の体ができあがっていく過程を何という？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "受精卵が分裂を続けて組織や器官をつくり、成体と同じような体の基本ができあがるまでの過程を発生といいます。成長は主に体が大きくなること、変態は幼生から成体へ形が大きく変わることです。",
+      "choices": [
+        {
+          "value": "発生",
+          "display": "発生"
+        },
+        {
+          "value": "成長",
+          "display": "成長"
+        },
+        {
+          "value": "変態",
+          "display": "変態"
+        }
+      ],
+      "answer": "発生",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学理科教科書・生物の成長と生殖",
+        "sourceFile": "bio_class.json"
+      }
+    },
+    {
+      "id": "bio_class-083",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "細胞と生殖",
+      "prompt": "カエルの初期発生などに見られる、受精卵がほとんど大きくならずにすばやく細胞分裂をくり返す特別な分裂は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "卵割では、受精卵（胚）全体の体積がほとんど増えないまま分裂をくり返すため、分裂後の細胞（割球）は次第に小さくなります。減数分裂は生殖細胞をつくるときに染色体を半減させる分裂、出芽は親の体の一部がふくらんで子ができる無性生殖です。",
+      "choices": [
+        {
+          "value": "卵割",
+          "display": "卵割"
+        },
+        {
+          "value": "減数分裂",
+          "display": "減数分裂"
+        },
+        {
+          "value": "出芽",
+          "display": "出芽"
+        }
+      ],
+      "answer": "卵割",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学理科教科書・動物の発生",
+        "sourceFile": "bio_class.json"
+      }
+    },
+    {
+      "id": "bio_class-084",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "細胞と生殖",
+      "prompt": "ジャガイモのいもやサクラのさし木のように、植物の葉・茎・根などから新しい個体をつくる無性生殖の代表例は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "植物が種子ではなく体の一部（栄養器官）を使って子孫を残す無性生殖を栄養生殖といいます。有性生殖は雌雄の生殖細胞が受精してふえる方法、分裂は単細胞生物などが体を分けてふえる方法です。",
+      "choices": [
+        {
+          "value": "栄養生殖",
+          "display": "栄養生殖"
+        },
+        {
+          "value": "有性生殖",
+          "display": "有性生殖"
+        },
+        {
+          "value": "分裂",
+          "display": "分裂"
+        }
+      ],
+      "answer": "栄養生殖",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学理科教科書・無性生殖",
+        "sourceFile": "bio_class.json"
+      }
+    },
+    {
+      "id": "bio_class-085",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "細胞と生殖",
+      "prompt": "ヒドラや酵母菌のように、親の体の一部がこぶのようにふくらみ、やがて切り離されて新しい個体になる無性生殖は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "親の体の一部が芽のように突き出して成長し、新しい個体として独立するふえ方を出芽といいます。栄養生殖は植物の葉・茎・根からふえる生殖、受精は雌雄の生殖細胞が合体することです。",
+      "choices": [
+        {
+          "value": "出芽",
+          "display": "出芽"
+        },
+        {
+          "value": "栄養生殖",
+          "display": "栄養生殖"
+        },
+        {
+          "value": "受精",
+          "display": "受精"
+        }
+      ],
+      "answer": "出芽",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学理科教科書・無性生殖",
+        "sourceFile": "bio_class.json"
+      }
+    },
+    {
+      "id": "bio_class-086",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "細胞と生殖",
+      "prompt": "無性生殖で生まれた子が、原則として親と同じ形質を受け継ぐ理由はどれ？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "無性生殖では受精を行わず体細胞分裂によって親の体の一部が分かれるため、親と同じ遺伝子の組み合わせが子に受け継がれます。",
+      "choices": [
+        {
+          "value": "体細胞分裂によってふえ、親と同じ遺伝子を受け継ぐから",
+          "display": "体細胞分裂によってふえ、親と同じ遺伝子を受け継ぐから"
+        },
+        {
+          "value": "減数分裂によって染色体の数が 2 倍に増えるから",
+          "display": "減数分裂によって染色体の数が 2 倍に増えるから"
+        },
+        {
+          "value": "異なる 2 つの親の遺伝子が組み合わさるから",
+          "display": "異なる 2 つの親の遺伝子が組み合わさるから"
+        }
+      ],
+      "answer": "体細胞分裂によってふえ、親と同じ遺伝子を受け継ぐから",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学理科教科書・遺伝の規則性",
+        "sourceFile": "bio_class.json"
+      }
+    },
+    {
+      "id": "bio_class-087",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "細胞と生殖",
+      "prompt": "丸い種子としわの種子の純系を掛け合わせた子に現れる「丸い」形質は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "対立形質をもつ純系どうしを掛け合わせた子（雑種第一代）に現れる形質を顕性形質（以前の教科書では優性形質）といいます。現れにくいほうを潜性形質、同じ形質が代々伝わる系統を純系といいます。",
+      "choices": [
+        {
+          "value": "顕性形質",
+          "display": "顕性形質"
+        },
+        {
+          "value": "潜性形質",
+          "display": "潜性形質"
+        },
+        {
+          "value": "純系",
+          "display": "純系"
+        }
+      ],
+      "answer": "顕性形質",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学理科教科書・遺伝の規則性",
+        "sourceFile": "bio_class.json"
+      }
+    },
+    {
+      "id": "bio_class-088",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "細胞と生殖",
+      "prompt": "減数分裂によって生殖細胞がつくられるとき、対になっていた遺伝子が分かれて別々の生殖細胞に入るという法則は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "減数分裂の際、対になる 2 つの遺伝子が離れて別々の生殖細胞に 1 つずつ入る規則性を分離の法則といいます。顕性の法則は雑種第一代に顕性形質だけが現れる規則性、質量保存の法則は化学反応での質量の法則です。",
+      "choices": [
+        {
+          "value": "分離の法則",
+          "display": "分離の法則"
+        },
+        {
+          "value": "顕性の法則",
+          "display": "顕性の法則"
+        },
+        {
+          "value": "質量保存の法則",
+          "display": "質量保存の法則"
+        }
+      ],
+      "answer": "分離の法則",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学理科教科書・遺伝の規則性",
+        "sourceFile": "bio_class.json"
+      }
+    },
+    {
+      "id": "bio_class-089",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "細胞と生殖",
+      "prompt": "すべての生物は細胞を基本単位としてできているという「細胞説」を、植物と動物でそれぞれ提唱した科学者の組み合わせは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "1838 年にシュライデンが植物について、1839 年にシュワンが動物について細胞が基本単位であることを主張し、細胞説が確立されました。ワトソンとクリックは DNA の二重らせん構造を解明し、フックは細胞を命名しました。",
+      "choices": [
+        {
+          "value": "シュライデンとシュワン",
+          "display": "シュライデンとシュワン"
+        },
+        {
+          "value": "ワトソンとクリック",
+          "display": "ワトソンとクリック"
+        },
+        {
+          "value": "フックとレーウェンフック",
+          "display": "フックとレーウェンフック"
+        }
+      ],
+      "answer": "シュライデンとシュワン",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校「生物基礎」教科書・生物の特徴と細胞",
+        "sourceFile": "bio_class.json"
+      }
+    },
+    {
+      "id": "bio_class-090",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "細胞と生殖",
+      "prompt": "DNA の二重らせんで、必ず対をつくる塩基の組み合わせは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "DNA ではアデニン（A）とチミン（T）、グアニン（G）とシトシン（C）がそれぞれ決まって結合し、この性質を塩基の相補性といいます。ウラシル（U）は DNA ではなく RNA に含まれる塩基です。",
+      "choices": [
+        {
+          "value": "A と T、G と C",
+          "display": "A と T、G と C"
+        },
+        {
+          "value": "A と G、T と C",
+          "display": "A と G、T と C"
+        },
+        {
+          "value": "A と C、G と T",
+          "display": "A と C、G と T"
+        }
+      ],
+      "answer": "A と T、G と C",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校「生物基礎」教科書・遺伝子とそのはたらき",
+        "sourceFile": "bio_class.json"
+      }
+    },
+    {
+      "id": "bio_class-091",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "細胞と生殖",
+      "prompt": "DNA 複製で、古い鎖と新しい鎖が 1 本ずつ組になって増える仕組みは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "複製後の DNA は、もとの鎖1本と新しく合成された鎖1本からなります。この方式を半保存的複製といいます。",
+      "choices": [
+        {
+          "value": "半保存的複製",
+          "display": "半保存的複製"
+        },
+        {
+          "value": "減数分裂",
+          "display": "減数分裂"
+        },
+        {
+          "value": "転写",
+          "display": "転写"
+        }
+      ],
+      "answer": "半保存的複製",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校「生物基礎」教科書・遺伝情報の複製",
+        "sourceFile": "bio_class.json"
+      }
+    },
+    {
+      "id": "bio_class-092",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "細胞と生殖",
+      "prompt": "細胞周期のうち、分裂期の準備として DNA の複製（DNA 量の倍加）が行われる時期は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "間期は G1 期・S 期・G2 期に分かれ、そのうちの S 期に DNA の複製が行われます。G1 期は DNA 合成の準備をする時期、M 期は核や細胞質が分かれる分裂期です。",
+      "choices": [
+        {
+          "value": "S 期（DNA 合成期）",
+          "display": "S 期（DNA 合成期）"
+        },
+        {
+          "value": "G1 期（DNA 合成準備期）",
+          "display": "G1 期（DNA 合成準備期）"
+        },
+        {
+          "value": "M 期（分裂期）",
+          "display": "M 期（分裂期）"
+        }
+      ],
+      "answer": "S 期（DNA 合成期）",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校「生物基礎」教科書・細胞周期と体細胞分裂",
+        "sourceFile": "bio_class.json"
+      }
+    },
+    {
+      "id": "bio_class-093",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "細胞と生殖",
+      "prompt": "体細胞分裂の過程のうち、凝縮した染色体が細胞の中央（赤道面）に並び、観察しやすくなる時期は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "体細胞分裂の中期では、最も凝縮した染色体が細胞の中央（赤道面）に一列に並ぶため形や数を観察しやすくなります。前期は核膜が消え染色体が現れる時期、後期は染色分体が両極へ分かれる時期です。",
+      "choices": [
+        {
+          "value": "中期",
+          "display": "中期"
+        },
+        {
+          "value": "前期",
+          "display": "前期"
+        },
+        {
+          "value": "後期",
+          "display": "後期"
+        }
+      ],
+      "answer": "中期",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校「生物基礎」教科書・細胞周期と体細胞分裂",
+        "sourceFile": "bio_class.json"
+      }
+    },
+    {
+      "id": "bio_class-094",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "細胞と生殖",
+      "prompt": "生物が生命を維持し生殖を行うために必要な、1 セット分の最小限の遺伝情報をまとめて何という？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "その生物の生存に必要な最小限の遺伝情報 1 セットをゲノムといい、ヒトなどの体細胞には原則としてゲノムが 2 セット含まれています。コドンは mRNA 上の 3 つの塩基の並び、クロマチンは DNA とタンパク質の複合体です。",
+      "choices": [
+        {
+          "value": "ゲノム",
+          "display": "ゲノム"
+        },
+        {
+          "value": "コドン",
+          "display": "コドン"
+        },
+        {
+          "value": "クロマチン",
+          "display": "クロマチン"
+        }
+      ],
+      "answer": "ゲノム",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校「生物基礎」教科書・遺伝情報の発現",
+        "sourceFile": "bio_class.json"
+      }
+    },
+    {
+      "id": "bio_class-095",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "細胞と生殖",
+      "prompt": "同じ遺伝情報をもつ細胞が、筋肉や神経など異なる役割の細胞に変わることは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "同じ個体の多くの体細胞は基本的に同じ遺伝情報をもちますが、細胞の種類ごとに発現する遺伝子が異なることで特徴的な形や機能をもつようになります。これを細胞の分化といいます。",
+      "choices": [
+        {
+          "value": "細胞の分化",
+          "display": "細胞の分化"
+        },
+        {
+          "value": "遺伝子の突然変異",
+          "display": "遺伝子の突然変異"
+        },
+        {
+          "value": "相補的結合",
+          "display": "相補的結合"
+        }
+      ],
+      "answer": "細胞の分化",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校「生物基礎」教科書・遺伝情報の発現と分化",
+        "sourceFile": "bio_class.json"
+      }
+    },
+    {
+      "id": "bio_class-096",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "細胞と生殖",
+      "prompt": "DNA の情報をもとに RNA を合成する過程は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "DNA の塩基配列をもとに RNA をつくる過程を転写といいます。翻訳では RNA の情報をもとにタンパク質が合成されます。",
+      "choices": [
+        {
+          "value": "転写",
+          "display": "転写"
+        },
+        {
+          "value": "翻訳",
+          "display": "翻訳"
+        },
+        {
+          "value": "複製",
+          "display": "複製"
+        }
+      ],
+      "answer": "転写",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校「生物基礎」教科書・遺伝情報の発現と分化",
+        "sourceFile": "bio_class.json"
+      }
+    }
+  ]
+}

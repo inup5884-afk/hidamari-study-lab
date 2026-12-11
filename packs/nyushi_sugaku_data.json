@@ -1,0 +1,4672 @@
+{
+  "schemaVersion": 1,
+  "pack": {
+    "id": "study.content.nyushi_sugaku_data",
+    "version": 1,
+    "title": "高校入試 データの活用",
+    "mode": "single",
+    "gradeBand": [
+      "中3"
+    ],
+    "settings": {
+      "choiceCount": 3,
+      "shuffleEachPresentation": true
+    },
+    "source": {
+      "path": "content/nyushi_sugaku_data.json",
+      "adoptionStatus": "DONE"
+    }
+  },
+  "items": [
+    {
+      "id": "nyushi_sugaku_data-001",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "平均値",
+      "prompt": "11,13,15,17,19の平均は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "合計75を5個で割って 75÷5＝15 です。",
+      "choices": [
+        {
+          "value": "15",
+          "display": "15"
+        },
+        {
+          "value": "25",
+          "display": "25"
+        },
+        {
+          "value": "75",
+          "display": "75"
+        }
+      ],
+      "answer": "15",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・代表値",
+        "sourceFile": "nyushi_sugaku_data.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_data-002",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "平均値",
+      "prompt": "22,24,26,28,30の平均は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "合計130を5個で割って 130÷5＝26 です。",
+      "choices": [
+        {
+          "value": "130",
+          "display": "130"
+        },
+        {
+          "value": "26",
+          "display": "26"
+        },
+        {
+          "value": "4",
+          "display": "4"
+        }
+      ],
+      "answer": "26",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・代表値",
+        "sourceFile": "nyushi_sugaku_data.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_data-003",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "平均値",
+      "prompt": "14,16,18,20,22,24の平均は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "合計114を6個で割って 114÷6＝19 です。",
+      "choices": [
+        {
+          "value": "16",
+          "display": "16"
+        },
+        {
+          "value": "5",
+          "display": "5"
+        },
+        {
+          "value": "19",
+          "display": "19"
+        }
+      ],
+      "answer": "19",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・代表値",
+        "sourceFile": "nyushi_sugaku_data.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_data-004",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "平均値",
+      "prompt": "9,11,13,15,17,19の平均は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "合計84を6個で割って 84÷6＝14 です。",
+      "choices": [
+        {
+          "value": "14",
+          "display": "14"
+        },
+        {
+          "value": "12",
+          "display": "12"
+        },
+        {
+          "value": "5",
+          "display": "5"
+        }
+      ],
+      "answer": "14",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・代表値",
+        "sourceFile": "nyushi_sugaku_data.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_data-005",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "平均値",
+      "prompt": "25,27,29,31,33,35の平均は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "合計180を6個で割って 180÷6＝30 です。",
+      "choices": [
+        {
+          "value": "10",
+          "display": "10"
+        },
+        {
+          "value": "30",
+          "display": "30"
+        },
+        {
+          "value": "5",
+          "display": "5"
+        }
+      ],
+      "answer": "30",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・代表値",
+        "sourceFile": "nyushi_sugaku_data.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_data-006",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "平均値",
+      "prompt": "12,14,16,18,20,22,24の平均は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "合計126を7個で割って 126÷7＝18 です。",
+      "choices": [
+        {
+          "value": "21",
+          "display": "21"
+        },
+        {
+          "value": "126",
+          "display": "126"
+        },
+        {
+          "value": "18",
+          "display": "18"
+        }
+      ],
+      "answer": "18",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・代表値",
+        "sourceFile": "nyushi_sugaku_data.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_data-007",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "平均値",
+      "prompt": "21,23,25,27,29,31,33の平均は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "合計189を7個で割って 189÷7＝27 です。",
+      "choices": [
+        {
+          "value": "27",
+          "display": "27"
+        },
+        {
+          "value": "21",
+          "display": "21"
+        },
+        {
+          "value": "189",
+          "display": "189"
+        }
+      ],
+      "answer": "27",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・代表値",
+        "sourceFile": "nyushi_sugaku_data.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_data-008",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "平均値",
+      "prompt": "16,18,20,22,24,26,28の平均は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "合計154を7個で割って 154÷7＝22 です。",
+      "choices": [
+        {
+          "value": "6",
+          "display": "6"
+        },
+        {
+          "value": "22",
+          "display": "22"
+        },
+        {
+          "value": "154",
+          "display": "154"
+        }
+      ],
+      "answer": "22",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・代表値",
+        "sourceFile": "nyushi_sugaku_data.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_data-009",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "平均値",
+      "prompt": "19,21,23,25,27,29,31,33の平均は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "合計208を8個で割って 208÷8＝26 です。",
+      "choices": [
+        {
+          "value": "14",
+          "display": "14"
+        },
+        {
+          "value": "7",
+          "display": "7"
+        },
+        {
+          "value": "26",
+          "display": "26"
+        }
+      ],
+      "answer": "26",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・代表値",
+        "sourceFile": "nyushi_sugaku_data.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_data-010",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "平均値",
+      "prompt": "10,12,14,16,18,20,22,24の平均は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "合計136を8個で割って 136÷8＝17 です。",
+      "choices": [
+        {
+          "value": "17",
+          "display": "17"
+        },
+        {
+          "value": "14",
+          "display": "14"
+        },
+        {
+          "value": "7",
+          "display": "7"
+        }
+      ],
+      "answer": "17",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・代表値",
+        "sourceFile": "nyushi_sugaku_data.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_data-011",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "平均値",
+      "prompt": "15,17,19,21,23,25,27,29の平均は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "合計176を8個で割って 176÷8＝22 です。",
+      "choices": [
+        {
+          "value": "176",
+          "display": "176"
+        },
+        {
+          "value": "22",
+          "display": "22"
+        },
+        {
+          "value": "23",
+          "display": "23"
+        }
+      ],
+      "answer": "22",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・代表値",
+        "sourceFile": "nyushi_sugaku_data.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_data-012",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "平均値",
+      "prompt": "13,15,17,19,21,23,25,27,29の平均は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "合計189を9個で割って 189÷9＝21 です。",
+      "choices": [
+        {
+          "value": "27",
+          "display": "27"
+        },
+        {
+          "value": "189",
+          "display": "189"
+        },
+        {
+          "value": "21",
+          "display": "21"
+        }
+      ],
+      "answer": "21",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・代表値",
+        "sourceFile": "nyushi_sugaku_data.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_data-013",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "平均値",
+      "prompt": "8,10,12,14,16,18,20,22,24の平均は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "合計144を9個で割って 144÷9＝16 です。",
+      "choices": [
+        {
+          "value": "16",
+          "display": "16"
+        },
+        {
+          "value": "144",
+          "display": "144"
+        },
+        {
+          "value": "18",
+          "display": "18"
+        }
+      ],
+      "answer": "16",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・代表値",
+        "sourceFile": "nyushi_sugaku_data.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_data-014",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "平均値",
+      "prompt": "17,19,21,23,25,27,29,31,33の平均は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "合計225を9個で割って 225÷9＝25 です。",
+      "choices": [
+        {
+          "value": "8",
+          "display": "8"
+        },
+        {
+          "value": "25",
+          "display": "25"
+        },
+        {
+          "value": "225",
+          "display": "225"
+        }
+      ],
+      "answer": "25",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・代表値",
+        "sourceFile": "nyushi_sugaku_data.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_data-015",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "平均値",
+      "prompt": "6,8,10,12,14,16,18,20,22の平均は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "合計126を9個で割って 126÷9＝14 です。",
+      "choices": [
+        {
+          "value": "126",
+          "display": "126"
+        },
+        {
+          "value": "15",
+          "display": "15"
+        },
+        {
+          "value": "14",
+          "display": "14"
+        }
+      ],
+      "answer": "14",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・代表値",
+        "sourceFile": "nyushi_sugaku_data.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_data-016",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "平均値",
+      "prompt": "20,22,24,26,28,30,32の平均は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "合計182を7個で割って 182÷7＝26 です。",
+      "choices": [
+        {
+          "value": "26",
+          "display": "26"
+        },
+        {
+          "value": "6",
+          "display": "6"
+        },
+        {
+          "value": "182",
+          "display": "182"
+        }
+      ],
+      "answer": "26",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・代表値",
+        "sourceFile": "nyushi_sugaku_data.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_data-017",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "平均値",
+      "prompt": "7,9,11,13,15,17,19の平均は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "合計91を7個で割って 91÷7＝13 です。",
+      "choices": [
+        {
+          "value": "6",
+          "display": "6"
+        },
+        {
+          "value": "13",
+          "display": "13"
+        },
+        {
+          "value": "91",
+          "display": "91"
+        }
+      ],
+      "answer": "13",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・代表値",
+        "sourceFile": "nyushi_sugaku_data.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_data-018",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "平均値",
+      "prompt": "18,20,22,24,26の平均は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "合計110を5個で割って 110÷5＝22 です。",
+      "choices": [
+        {
+          "value": "4",
+          "display": "4"
+        },
+        {
+          "value": "110",
+          "display": "110"
+        },
+        {
+          "value": "22",
+          "display": "22"
+        }
+      ],
+      "answer": "22",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・代表値",
+        "sourceFile": "nyushi_sugaku_data.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_data-019",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "平均値",
+      "prompt": "30,32,34,36,38,40の平均は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "合計210を6個で割って 210÷6＝35 です。",
+      "choices": [
+        {
+          "value": "35",
+          "display": "35"
+        },
+        {
+          "value": "210",
+          "display": "210"
+        },
+        {
+          "value": "42",
+          "display": "42"
+        }
+      ],
+      "answer": "35",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・代表値",
+        "sourceFile": "nyushi_sugaku_data.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_data-020",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "平均値",
+      "prompt": "5,7,9,11,13,15の平均は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "合計60を6個で割って 60÷6＝10 です。",
+      "choices": [
+        {
+          "value": "12",
+          "display": "12"
+        },
+        {
+          "value": "10",
+          "display": "10"
+        },
+        {
+          "value": "15",
+          "display": "15"
+        }
+      ],
+      "answer": "10",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・代表値",
+        "sourceFile": "nyushi_sugaku_data.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_data-021",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "中央値",
+      "prompt": "9,3,7,5,11を並べた中央値は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "並べ替えて真ん中は 7 です。",
+      "choices": [
+        {
+          "value": "3",
+          "display": "3"
+        },
+        {
+          "value": "9",
+          "display": "9"
+        },
+        {
+          "value": "7",
+          "display": "7"
+        }
+      ],
+      "answer": "7",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・代表値",
+        "sourceFile": "nyushi_sugaku_data.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_data-022",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "中央値",
+      "prompt": "14,8,12,6,10を並べた中央値は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "並べ替えて真ん中は 10 です。",
+      "choices": [
+        {
+          "value": "10",
+          "display": "10"
+        },
+        {
+          "value": "6",
+          "display": "6"
+        },
+        {
+          "value": "12",
+          "display": "12"
+        }
+      ],
+      "answer": "10",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・代表値",
+        "sourceFile": "nyushi_sugaku_data.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_data-023",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "中央値",
+      "prompt": "21,17,19,15,23を並べた中央値は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "並べ替えて真ん中は 19 です。",
+      "choices": [
+        {
+          "value": "17",
+          "display": "17"
+        },
+        {
+          "value": "19",
+          "display": "19"
+        },
+        {
+          "value": "23",
+          "display": "23"
+        }
+      ],
+      "answer": "19",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・代表値",
+        "sourceFile": "nyushi_sugaku_data.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_data-024",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "中央値",
+      "prompt": "4,8,2,6,10,12を並べた中央値は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "並べ替え中央2数 6と8 の平均で (6＋8)÷2＝7 です。",
+      "choices": [
+        {
+          "value": "6",
+          "display": "6"
+        },
+        {
+          "value": "10",
+          "display": "10"
+        },
+        {
+          "value": "7",
+          "display": "7"
+        }
+      ],
+      "answer": "7",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・代表値",
+        "sourceFile": "nyushi_sugaku_data.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_data-025",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "中央値",
+      "prompt": "13,9,11,7,15,17を並べた中央値は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "並べ替え中央2数 11と13 の平均で (11＋13)÷2＝12 です。",
+      "choices": [
+        {
+          "value": "12",
+          "display": "12"
+        },
+        {
+          "value": "11",
+          "display": "11"
+        },
+        {
+          "value": "15",
+          "display": "15"
+        }
+      ],
+      "answer": "12",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・代表値",
+        "sourceFile": "nyushi_sugaku_data.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_data-026",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "中央値",
+      "prompt": "20,16,18,14,22,24を並べた中央値は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "並べ替え中央2数 18と20 の平均で (18＋20)÷2＝19 です。",
+      "choices": [
+        {
+          "value": "18",
+          "display": "18"
+        },
+        {
+          "value": "19",
+          "display": "19"
+        },
+        {
+          "value": "22",
+          "display": "22"
+        }
+      ],
+      "answer": "19",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・代表値",
+        "sourceFile": "nyushi_sugaku_data.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_data-027",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "中央値",
+      "prompt": "25,21,23,19,27,29,31を並べた中央値は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "並べ替えて真ん中は 25 です。",
+      "choices": [
+        {
+          "value": "19",
+          "display": "19"
+        },
+        {
+          "value": "23",
+          "display": "23"
+        },
+        {
+          "value": "25",
+          "display": "25"
+        }
+      ],
+      "answer": "25",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・代表値",
+        "sourceFile": "nyushi_sugaku_data.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_data-028",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "中央値",
+      "prompt": "12,8,10,6,14,16,18を並べた中央値は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "並べ替えて真ん中は 12 です。",
+      "choices": [
+        {
+          "value": "12",
+          "display": "12"
+        },
+        {
+          "value": "6",
+          "display": "6"
+        },
+        {
+          "value": "10",
+          "display": "10"
+        }
+      ],
+      "answer": "12",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・代表値",
+        "sourceFile": "nyushi_sugaku_data.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_data-029",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "中央値",
+      "prompt": "30,26,28,24,32,34,36を並べた中央値は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "並べ替えて真ん中は 30 です。",
+      "choices": [
+        {
+          "value": "32",
+          "display": "32"
+        },
+        {
+          "value": "30",
+          "display": "30"
+        },
+        {
+          "value": "24",
+          "display": "24"
+        }
+      ],
+      "answer": "30",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・代表値",
+        "sourceFile": "nyushi_sugaku_data.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_data-030",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "中央値",
+      "prompt": "11,7,9,5,13,15,17,19を並べた中央値は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "並べ替え中央2数 11と13 の平均で (11＋13)÷2＝12 です。",
+      "choices": [
+        {
+          "value": "11",
+          "display": "11"
+        },
+        {
+          "value": "15",
+          "display": "15"
+        },
+        {
+          "value": "12",
+          "display": "12"
+        }
+      ],
+      "answer": "12",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・代表値",
+        "sourceFile": "nyushi_sugaku_data.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_data-031",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "中央値",
+      "prompt": "22,18,20,16,24,26,28,30を並べた中央値は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "並べ替え中央2数 22と24 の平均で (22＋24)÷2＝23 です。",
+      "choices": [
+        {
+          "value": "23",
+          "display": "23"
+        },
+        {
+          "value": "16",
+          "display": "16"
+        },
+        {
+          "value": "22",
+          "display": "22"
+        }
+      ],
+      "answer": "23",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・代表値",
+        "sourceFile": "nyushi_sugaku_data.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_data-032",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "中央値",
+      "prompt": "3,9,5,11,7,13,15,17,21を並べた中央値は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "並べ替えて真ん中は 11 です。",
+      "choices": [
+        {
+          "value": "3",
+          "display": "3"
+        },
+        {
+          "value": "11",
+          "display": "11"
+        },
+        {
+          "value": "9",
+          "display": "9"
+        }
+      ],
+      "answer": "11",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・代表値",
+        "sourceFile": "nyushi_sugaku_data.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_data-033",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "中央値",
+      "prompt": "18,14,16,12,20,22,24,26,28を並べた中央値は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "並べ替えて真ん中は 20 です。",
+      "choices": [
+        {
+          "value": "18",
+          "display": "18"
+        },
+        {
+          "value": "12",
+          "display": "12"
+        },
+        {
+          "value": "20",
+          "display": "20"
+        }
+      ],
+      "answer": "20",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・代表値",
+        "sourceFile": "nyushi_sugaku_data.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_data-034",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "中央値",
+      "prompt": "40,36,38,34,42,44,46,48,50を並べた中央値は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "並べ替えて真ん中は 42 です。",
+      "choices": [
+        {
+          "value": "42",
+          "display": "42"
+        },
+        {
+          "value": "34",
+          "display": "34"
+        },
+        {
+          "value": "40",
+          "display": "40"
+        }
+      ],
+      "answer": "42",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・代表値",
+        "sourceFile": "nyushi_sugaku_data.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_data-035",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "中央値",
+      "prompt": "5,15,9,11,13,17,21を並べた中央値は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "並べ替えて真ん中は 13 です。",
+      "choices": [
+        {
+          "value": "5",
+          "display": "5"
+        },
+        {
+          "value": "13",
+          "display": "13"
+        },
+        {
+          "value": "15",
+          "display": "15"
+        }
+      ],
+      "answer": "13",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・代表値",
+        "sourceFile": "nyushi_sugaku_data.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_data-036",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "中央値",
+      "prompt": "2,6,4,8,10,12,14を並べた中央値は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "並べ替えて真ん中は 8 です。",
+      "choices": [
+        {
+          "value": "2",
+          "display": "2"
+        },
+        {
+          "value": "10",
+          "display": "10"
+        },
+        {
+          "value": "8",
+          "display": "8"
+        }
+      ],
+      "answer": "8",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・代表値",
+        "sourceFile": "nyushi_sugaku_data.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_data-037",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "中央値",
+      "prompt": "27,23,25,21,29,31,33,35を並べた中央値は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "並べ替え中央2数 27と29 の平均で (27＋29)÷2＝28 です。",
+      "choices": [
+        {
+          "value": "28",
+          "display": "28"
+        },
+        {
+          "value": "21",
+          "display": "21"
+        },
+        {
+          "value": "27",
+          "display": "27"
+        }
+      ],
+      "answer": "28",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・代表値",
+        "sourceFile": "nyushi_sugaku_data.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_data-038",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "中央値",
+      "prompt": "1,5,3,7,9,11,13,15を並べた中央値は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "並べ替え中央2数 7と9 の平均で (7＋9)÷2＝8 です。",
+      "choices": [
+        {
+          "value": "9",
+          "display": "9"
+        },
+        {
+          "value": "8",
+          "display": "8"
+        },
+        {
+          "value": "11",
+          "display": "11"
+        }
+      ],
+      "answer": "8",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・代表値",
+        "sourceFile": "nyushi_sugaku_data.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_data-039",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "中央値",
+      "prompt": "32,28,30,26,34,36,38を並べた中央値は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "並べ替えて真ん中は 32 です。",
+      "choices": [
+        {
+          "value": "34",
+          "display": "34"
+        },
+        {
+          "value": "38",
+          "display": "38"
+        },
+        {
+          "value": "32",
+          "display": "32"
+        }
+      ],
+      "answer": "32",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・代表値",
+        "sourceFile": "nyushi_sugaku_data.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_data-040",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "中央値",
+      "prompt": "6,14,10,12,16,18,20,22を並べた中央値は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "並べ替え中央2数 14と16 の平均で (14＋16)÷2＝15 です。",
+      "choices": [
+        {
+          "value": "15",
+          "display": "15"
+        },
+        {
+          "value": "16",
+          "display": "16"
+        },
+        {
+          "value": "18",
+          "display": "18"
+        }
+      ],
+      "answer": "15",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・代表値",
+        "sourceFile": "nyushi_sugaku_data.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_data-041",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "最頻値",
+      "prompt": "3,3,5,7,9の最頻値は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "3 が 2 回と一番多いです。",
+      "choices": [
+        {
+          "value": "2",
+          "display": "2"
+        },
+        {
+          "value": "3",
+          "display": "3"
+        },
+        {
+          "value": "5",
+          "display": "5"
+        }
+      ],
+      "answer": "3",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・代表値",
+        "sourceFile": "nyushi_sugaku_data.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_data-042",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "最頻値",
+      "prompt": "4,4,4,6,8の最頻値は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "4 が 3 回と一番多いです。",
+      "choices": [
+        {
+          "value": "3",
+          "display": "3"
+        },
+        {
+          "value": "6",
+          "display": "6"
+        },
+        {
+          "value": "4",
+          "display": "4"
+        }
+      ],
+      "answer": "4",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・代表値",
+        "sourceFile": "nyushi_sugaku_data.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_data-043",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "最頻値",
+      "prompt": "2,5,2,7,2,9の最頻値は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "2 が 3 回と一番多いです。",
+      "choices": [
+        {
+          "value": "2",
+          "display": "2"
+        },
+        {
+          "value": "1",
+          "display": "1"
+        },
+        {
+          "value": "5",
+          "display": "5"
+        }
+      ],
+      "answer": "2",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・代表値",
+        "sourceFile": "nyushi_sugaku_data.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_data-044",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "最頻値",
+      "prompt": "10,12,10,14,16,10の最頻値は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "10 が 3 回と一番多いです。",
+      "choices": [
+        {
+          "value": "3",
+          "display": "3"
+        },
+        {
+          "value": "10",
+          "display": "10"
+        },
+        {
+          "value": "12",
+          "display": "12"
+        }
+      ],
+      "answer": "10",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・代表値",
+        "sourceFile": "nyushi_sugaku_data.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_data-045",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "最頻値",
+      "prompt": "8,8,9,9,9,11の最頻値は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "9 が 3 回と一番多いです。",
+      "choices": [
+        {
+          "value": "3",
+          "display": "3"
+        },
+        {
+          "value": "8",
+          "display": "8"
+        },
+        {
+          "value": "9",
+          "display": "9"
+        }
+      ],
+      "answer": "9",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・代表値",
+        "sourceFile": "nyushi_sugaku_data.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_data-046",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "最頻値",
+      "prompt": "6,6,6,8,10,12,12の最頻値は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "6 が 3 回と一番多いです。",
+      "choices": [
+        {
+          "value": "6",
+          "display": "6"
+        },
+        {
+          "value": "3",
+          "display": "3"
+        },
+        {
+          "value": "8",
+          "display": "8"
+        }
+      ],
+      "answer": "6",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・代表値",
+        "sourceFile": "nyushi_sugaku_data.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_data-047",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "最頻値",
+      "prompt": "15,15,17,19,21,15,23の最頻値は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "15 が 3 回と一番多いです。",
+      "choices": [
+        {
+          "value": "17",
+          "display": "17"
+        },
+        {
+          "value": "15",
+          "display": "15"
+        },
+        {
+          "value": "21",
+          "display": "21"
+        }
+      ],
+      "answer": "15",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・代表値",
+        "sourceFile": "nyushi_sugaku_data.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_data-048",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "最頻値",
+      "prompt": "7,7,9,11,11,13,7の最頻値は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "7 が 3 回と一番多いです。",
+      "choices": [
+        {
+          "value": "9",
+          "display": "9"
+        },
+        {
+          "value": "13",
+          "display": "13"
+        },
+        {
+          "value": "7",
+          "display": "7"
+        }
+      ],
+      "answer": "7",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・代表値",
+        "sourceFile": "nyushi_sugaku_data.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_data-049",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "最頻値",
+      "prompt": "20,22,20,24,26,20,28,30の最頻値は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "20 が 3 回と一番多いです。",
+      "choices": [
+        {
+          "value": "20",
+          "display": "20"
+        },
+        {
+          "value": "22",
+          "display": "22"
+        },
+        {
+          "value": "26",
+          "display": "26"
+        }
+      ],
+      "answer": "20",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・代表値",
+        "sourceFile": "nyushi_sugaku_data.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_data-050",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "最頻値",
+      "prompt": "5,5,8,8,8,10,12,14の最頻値は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "8 が 3 回と一番多いです。",
+      "choices": [
+        {
+          "value": "10",
+          "display": "10"
+        },
+        {
+          "value": "8",
+          "display": "8"
+        },
+        {
+          "value": "14",
+          "display": "14"
+        }
+      ],
+      "answer": "8",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・代表値",
+        "sourceFile": "nyushi_sugaku_data.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_data-051",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "最頻値",
+      "prompt": "18,18,20,22,24,18,26,28の最頻値は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "18 が 3 回と一番多いです。",
+      "choices": [
+        {
+          "value": "20",
+          "display": "20"
+        },
+        {
+          "value": "24",
+          "display": "24"
+        },
+        {
+          "value": "18",
+          "display": "18"
+        }
+      ],
+      "answer": "18",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・代表値",
+        "sourceFile": "nyushi_sugaku_data.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_data-052",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "最頻値",
+      "prompt": "9,11,9,13,15,9,17,19の最頻値は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "9 が 3 回と一番多いです。",
+      "choices": [
+        {
+          "value": "9",
+          "display": "9"
+        },
+        {
+          "value": "11",
+          "display": "11"
+        },
+        {
+          "value": "15",
+          "display": "15"
+        }
+      ],
+      "answer": "9",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・代表値",
+        "sourceFile": "nyushi_sugaku_data.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_data-053",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "最頻値",
+      "prompt": "14,16,14,18,20,22,14,24の最頻値は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "14 が 3 回と一番多いです。",
+      "choices": [
+        {
+          "value": "16",
+          "display": "16"
+        },
+        {
+          "value": "14",
+          "display": "14"
+        },
+        {
+          "value": "20",
+          "display": "20"
+        }
+      ],
+      "answer": "14",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・代表値",
+        "sourceFile": "nyushi_sugaku_data.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_data-054",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "最頻値",
+      "prompt": "11,13,11,15,17,19,21,11の最頻値は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "11 が 3 回と一番多いです。",
+      "choices": [
+        {
+          "value": "13",
+          "display": "13"
+        },
+        {
+          "value": "17",
+          "display": "17"
+        },
+        {
+          "value": "11",
+          "display": "11"
+        }
+      ],
+      "answer": "11",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・代表値",
+        "sourceFile": "nyushi_sugaku_data.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_data-055",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "最頻値",
+      "prompt": "4,6,4,8,10,12,14,16,4の最頻値は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "4 が 3 回と一番多いです。",
+      "choices": [
+        {
+          "value": "4",
+          "display": "4"
+        },
+        {
+          "value": "6",
+          "display": "6"
+        },
+        {
+          "value": "10",
+          "display": "10"
+        }
+      ],
+      "answer": "4",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・代表値",
+        "sourceFile": "nyushi_sugaku_data.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_data-056",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "最頻値",
+      "prompt": "25,27,25,29,31,33,25,35の最頻値は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "25 が 3 回と一番多いです。",
+      "choices": [
+        {
+          "value": "27",
+          "display": "27"
+        },
+        {
+          "value": "25",
+          "display": "25"
+        },
+        {
+          "value": "31",
+          "display": "31"
+        }
+      ],
+      "answer": "25",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・代表値",
+        "sourceFile": "nyushi_sugaku_data.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_data-057",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "最頻値",
+      "prompt": "3,5,7,7,7,9,11,13,15の最頻値は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "7 が 3 回と一番多いです。",
+      "choices": [
+        {
+          "value": "3",
+          "display": "3"
+        },
+        {
+          "value": "9",
+          "display": "9"
+        },
+        {
+          "value": "7",
+          "display": "7"
+        }
+      ],
+      "answer": "7",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・代表値",
+        "sourceFile": "nyushi_sugaku_data.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_data-058",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "最頻値",
+      "prompt": "12,14,16,16,16,18,20,22,24の最頻値は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "16 が 3 回と一番多いです。",
+      "choices": [
+        {
+          "value": "16",
+          "display": "16"
+        },
+        {
+          "value": "18",
+          "display": "18"
+        },
+        {
+          "value": "22",
+          "display": "22"
+        }
+      ],
+      "answer": "16",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・代表値",
+        "sourceFile": "nyushi_sugaku_data.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_data-059",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "最頻値",
+      "prompt": "6,8,10,10,10,12,14,16,18の最頻値は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "10 が 3 回と一番多いです。",
+      "choices": [
+        {
+          "value": "3",
+          "display": "3"
+        },
+        {
+          "value": "10",
+          "display": "10"
+        },
+        {
+          "value": "12",
+          "display": "12"
+        }
+      ],
+      "answer": "10",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・代表値",
+        "sourceFile": "nyushi_sugaku_data.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_data-060",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "範囲",
+      "prompt": "12,18,15,21,9の範囲は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "最大21−最小9＝12 です。",
+      "choices": [
+        {
+          "value": "9",
+          "display": "9"
+        },
+        {
+          "value": "21",
+          "display": "21"
+        },
+        {
+          "value": "12",
+          "display": "12"
+        }
+      ],
+      "answer": "12",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・ばらつき",
+        "sourceFile": "nyushi_sugaku_data.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_data-061",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "範囲",
+      "prompt": "25,31,28,34,22の範囲は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "最大34−最小22＝12 です。",
+      "choices": [
+        {
+          "value": "12",
+          "display": "12"
+        },
+        {
+          "value": "34",
+          "display": "34"
+        },
+        {
+          "value": "13",
+          "display": "13"
+        }
+      ],
+      "answer": "12",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・ばらつき",
+        "sourceFile": "nyushi_sugaku_data.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_data-062",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "範囲",
+      "prompt": "7,13,10,16,4の範囲は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "最大16−最小4＝12 です。",
+      "choices": [
+        {
+          "value": "16",
+          "display": "16"
+        },
+        {
+          "value": "12",
+          "display": "12"
+        },
+        {
+          "value": "4",
+          "display": "4"
+        }
+      ],
+      "answer": "12",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・ばらつき",
+        "sourceFile": "nyushi_sugaku_data.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_data-063",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "範囲",
+      "prompt": "40,46,43,49,37,52の範囲は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "最大52−最小37＝15 です。",
+      "choices": [
+        {
+          "value": "16",
+          "display": "16"
+        },
+        {
+          "value": "52",
+          "display": "52"
+        },
+        {
+          "value": "15",
+          "display": "15"
+        }
+      ],
+      "answer": "15",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・ばらつき",
+        "sourceFile": "nyushi_sugaku_data.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_data-064",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "範囲",
+      "prompt": "19,25,22,28,16,31の範囲は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "最大31−最小16＝15 です。",
+      "choices": [
+        {
+          "value": "15",
+          "display": "15"
+        },
+        {
+          "value": "16",
+          "display": "16"
+        },
+        {
+          "value": "31",
+          "display": "31"
+        }
+      ],
+      "answer": "15",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・ばらつき",
+        "sourceFile": "nyushi_sugaku_data.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_data-065",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "範囲",
+      "prompt": "33,39,36,42,30,45,48の範囲は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "最大48−最小30＝18 です。",
+      "choices": [
+        {
+          "value": "48",
+          "display": "48"
+        },
+        {
+          "value": "18",
+          "display": "18"
+        },
+        {
+          "value": "19",
+          "display": "19"
+        }
+      ],
+      "answer": "18",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・ばらつき",
+        "sourceFile": "nyushi_sugaku_data.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_data-066",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "範囲",
+      "prompt": "8,14,11,17,5,20,23の範囲は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "最大23−最小5＝18 です。",
+      "choices": [
+        {
+          "value": "5",
+          "display": "5"
+        },
+        {
+          "value": "23",
+          "display": "23"
+        },
+        {
+          "value": "18",
+          "display": "18"
+        }
+      ],
+      "answer": "18",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・ばらつき",
+        "sourceFile": "nyushi_sugaku_data.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_data-067",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "範囲",
+      "prompt": "50,56,53,59,47,62,65の範囲は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "最大65−最小47＝18 です。",
+      "choices": [
+        {
+          "value": "18",
+          "display": "18"
+        },
+        {
+          "value": "65",
+          "display": "65"
+        },
+        {
+          "value": "19",
+          "display": "19"
+        }
+      ],
+      "answer": "18",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・ばらつき",
+        "sourceFile": "nyushi_sugaku_data.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_data-068",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "範囲",
+      "prompt": "11,17,14,20,8,23,26,29の範囲は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "最大29−最小8＝21 です。",
+      "choices": [
+        {
+          "value": "8",
+          "display": "8"
+        },
+        {
+          "value": "21",
+          "display": "21"
+        },
+        {
+          "value": "29",
+          "display": "29"
+        }
+      ],
+      "answer": "21",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・ばらつき",
+        "sourceFile": "nyushi_sugaku_data.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_data-069",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "範囲",
+      "prompt": "27,33,30,36,24,39,42,45の範囲は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "最大45−最小24＝21 です。",
+      "choices": [
+        {
+          "value": "45",
+          "display": "45"
+        },
+        {
+          "value": "22",
+          "display": "22"
+        },
+        {
+          "value": "21",
+          "display": "21"
+        }
+      ],
+      "answer": "21",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・ばらつき",
+        "sourceFile": "nyushi_sugaku_data.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_data-070",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "範囲",
+      "prompt": "6,12,9,15,3,18,21,24,27の範囲は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "最大27−最小3＝24 です。",
+      "choices": [
+        {
+          "value": "24",
+          "display": "24"
+        },
+        {
+          "value": "3",
+          "display": "3"
+        },
+        {
+          "value": "27",
+          "display": "27"
+        }
+      ],
+      "answer": "24",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・ばらつき",
+        "sourceFile": "nyushi_sugaku_data.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_data-071",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "範囲",
+      "prompt": "35,41,38,44,32,47,50,53,56の範囲は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "最大56−最小32＝24 です。",
+      "choices": [
+        {
+          "value": "56",
+          "display": "56"
+        },
+        {
+          "value": "24",
+          "display": "24"
+        },
+        {
+          "value": "25",
+          "display": "25"
+        }
+      ],
+      "answer": "24",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・ばらつき",
+        "sourceFile": "nyushi_sugaku_data.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_data-072",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "範囲",
+      "prompt": "14,20,17,23,11,26,29,32,35の範囲は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "最大35−最小11＝24 です。",
+      "choices": [
+        {
+          "value": "11",
+          "display": "11"
+        },
+        {
+          "value": "35",
+          "display": "35"
+        },
+        {
+          "value": "24",
+          "display": "24"
+        }
+      ],
+      "answer": "24",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・ばらつき",
+        "sourceFile": "nyushi_sugaku_data.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_data-073",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "範囲",
+      "prompt": "60,66,63,69,57,72,75,78,81の範囲は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "最大81−最小57＝24 です。",
+      "choices": [
+        {
+          "value": "24",
+          "display": "24"
+        },
+        {
+          "value": "81",
+          "display": "81"
+        },
+        {
+          "value": "25",
+          "display": "25"
+        }
+      ],
+      "answer": "24",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・ばらつき",
+        "sourceFile": "nyushi_sugaku_data.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_data-074",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "範囲",
+      "prompt": "2,8,5,11,14,17,20,23,26の範囲は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "最大26−最小2＝24 です。",
+      "choices": [
+        {
+          "value": "26",
+          "display": "26"
+        },
+        {
+          "value": "24",
+          "display": "24"
+        },
+        {
+          "value": "2",
+          "display": "2"
+        }
+      ],
+      "answer": "24",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・ばらつき",
+        "sourceFile": "nyushi_sugaku_data.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_data-075",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "範囲",
+      "prompt": "45,51,48,54,42,57,60,63の範囲は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "最大63−最小42＝21 です。",
+      "choices": [
+        {
+          "value": "22",
+          "display": "22"
+        },
+        {
+          "value": "63",
+          "display": "63"
+        },
+        {
+          "value": "21",
+          "display": "21"
+        }
+      ],
+      "answer": "21",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・ばらつき",
+        "sourceFile": "nyushi_sugaku_data.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_data-076",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "範囲",
+      "prompt": "9,15,12,18,21,24,27,30の範囲は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "最大30−最小9＝21 です。",
+      "choices": [
+        {
+          "value": "21",
+          "display": "21"
+        },
+        {
+          "value": "30",
+          "display": "30"
+        },
+        {
+          "value": "22",
+          "display": "22"
+        }
+      ],
+      "answer": "21",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・ばらつき",
+        "sourceFile": "nyushi_sugaku_data.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_data-077",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "範囲",
+      "prompt": "70,76,73,79,67,82,85の範囲は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "最大85−最小67＝18 です。",
+      "choices": [
+        {
+          "value": "19",
+          "display": "19"
+        },
+        {
+          "value": "18",
+          "display": "18"
+        },
+        {
+          "value": "85",
+          "display": "85"
+        }
+      ],
+      "answer": "18",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・ばらつき",
+        "sourceFile": "nyushi_sugaku_data.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_data-078",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "範囲",
+      "prompt": "16,22,19,25,28,31,34の範囲は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "最大34−最小16＝18 です。",
+      "choices": [
+        {
+          "value": "16",
+          "display": "16"
+        },
+        {
+          "value": "34",
+          "display": "34"
+        },
+        {
+          "value": "18",
+          "display": "18"
+        }
+      ],
+      "answer": "18",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・ばらつき",
+        "sourceFile": "nyushi_sugaku_data.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_data-079",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "四分位数",
+      "prompt": "5,9,3,11,7の第1四分位数Q1は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "下半分は (3＋5)÷2＝4 です。",
+      "choices": [
+        {
+          "value": "4",
+          "display": "4"
+        },
+        {
+          "value": "5",
+          "display": "5"
+        },
+        {
+          "value": "7",
+          "display": "7"
+        }
+      ],
+      "answer": "4",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・四分位数",
+        "sourceFile": "nyushi_sugaku_data.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_data-080",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "四分位数",
+      "prompt": "12,16,8,20,14の第3四分位数Q3は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "上半分は (16＋20)÷2＝18 です。",
+      "choices": [
+        {
+          "value": "16",
+          "display": "16"
+        },
+        {
+          "value": "18",
+          "display": "18"
+        },
+        {
+          "value": "12",
+          "display": "12"
+        }
+      ],
+      "answer": "18",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・四分位数",
+        "sourceFile": "nyushi_sugaku_data.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_data-081",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "四分位数",
+      "prompt": "21,25,17,29,23,27の四分位範囲は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "Q3−Q1で 27−21＝6 です。",
+      "choices": [
+        {
+          "value": "21",
+          "display": "21"
+        },
+        {
+          "value": "12",
+          "display": "12"
+        },
+        {
+          "value": "6",
+          "display": "6"
+        }
+      ],
+      "answer": "6",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・四分位数",
+        "sourceFile": "nyushi_sugaku_data.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_data-082",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "四分位数",
+      "prompt": "10,14,6,18,12,16の第1四分位数Q1は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "下半分の中央は 10 です。",
+      "choices": [
+        {
+          "value": "10",
+          "display": "10"
+        },
+        {
+          "value": "11",
+          "display": "11"
+        },
+        {
+          "value": "13",
+          "display": "13"
+        }
+      ],
+      "answer": "10",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・四分位数",
+        "sourceFile": "nyushi_sugaku_data.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_data-083",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "四分位数",
+      "prompt": "30,34,26,38,32,36,40の第3四分位数Q3は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "上半分の中央は 38 です。",
+      "choices": [
+        {
+          "value": "34",
+          "display": "34"
+        },
+        {
+          "value": "38",
+          "display": "38"
+        },
+        {
+          "value": "40",
+          "display": "40"
+        }
+      ],
+      "answer": "38",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・四分位数",
+        "sourceFile": "nyushi_sugaku_data.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_data-084",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "四分位数",
+      "prompt": "15,19,11,23,17,21,25の四分位範囲は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "Q3−Q1で 23−15＝8 です。",
+      "choices": [
+        {
+          "value": "23",
+          "display": "23"
+        },
+        {
+          "value": "14",
+          "display": "14"
+        },
+        {
+          "value": "8",
+          "display": "8"
+        }
+      ],
+      "answer": "8",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・四分位数",
+        "sourceFile": "nyushi_sugaku_data.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_data-085",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "四分位数",
+      "prompt": "42,46,38,50,44,48,52,54の第1四分位数Q1は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "下半分は (42＋44)÷2＝43 です。",
+      "choices": [
+        {
+          "value": "43",
+          "display": "43"
+        },
+        {
+          "value": "38",
+          "display": "38"
+        },
+        {
+          "value": "42",
+          "display": "42"
+        }
+      ],
+      "answer": "43",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・四分位数",
+        "sourceFile": "nyushi_sugaku_data.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_data-086",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "四分位数",
+      "prompt": "24,28,20,32,26,30,34,36の第3四分位数Q3は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "上半分は (32＋34)÷2＝33 です。",
+      "choices": [
+        {
+          "value": "30",
+          "display": "30"
+        },
+        {
+          "value": "33",
+          "display": "33"
+        },
+        {
+          "value": "34",
+          "display": "34"
+        }
+      ],
+      "answer": "33",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・四分位数",
+        "sourceFile": "nyushi_sugaku_data.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_data-087",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "四分位数",
+      "prompt": "6,10,2,14,8,12,16,18,20の四分位範囲は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "Q3−Q1で 17−7＝10 です。",
+      "choices": [
+        {
+          "value": "17",
+          "display": "17"
+        },
+        {
+          "value": "18",
+          "display": "18"
+        },
+        {
+          "value": "10",
+          "display": "10"
+        }
+      ],
+      "answer": "10",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・四分位数",
+        "sourceFile": "nyushi_sugaku_data.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_data-088",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "四分位数",
+      "prompt": "33,37,29,41,35,39,43,45,47の第1四分位数Q1は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "下半分は (33＋35)÷2＝34 です。",
+      "choices": [
+        {
+          "value": "34",
+          "display": "34"
+        },
+        {
+          "value": "29",
+          "display": "29"
+        },
+        {
+          "value": "33",
+          "display": "33"
+        }
+      ],
+      "answer": "34",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・四分位数",
+        "sourceFile": "nyushi_sugaku_data.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_data-089",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "四分位数",
+      "prompt": "18,22,14,26,20,24,28,30,32の第3四分位数Q3は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "上半分は (28＋30)÷2＝29 です。",
+      "choices": [
+        {
+          "value": "26",
+          "display": "26"
+        },
+        {
+          "value": "29",
+          "display": "29"
+        },
+        {
+          "value": "30",
+          "display": "30"
+        }
+      ],
+      "answer": "29",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・四分位数",
+        "sourceFile": "nyushi_sugaku_data.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_data-090",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "四分位数",
+      "prompt": "50,54,46,58,52,56,60,62,64の四分位範囲は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "Q3−Q1で 61−51＝10 です。",
+      "choices": [
+        {
+          "value": "51",
+          "display": "51"
+        },
+        {
+          "value": "18",
+          "display": "18"
+        },
+        {
+          "value": "10",
+          "display": "10"
+        }
+      ],
+      "answer": "10",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・四分位数",
+        "sourceFile": "nyushi_sugaku_data.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_data-091",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "四分位数",
+      "prompt": "7,11,3,15,9,13,17,19,21の第1四分位数Q1は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "下半分は (7＋9)÷2＝8 です。",
+      "choices": [
+        {
+          "value": "8",
+          "display": "8"
+        },
+        {
+          "value": "3",
+          "display": "3"
+        },
+        {
+          "value": "7",
+          "display": "7"
+        }
+      ],
+      "answer": "8",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・四分位数",
+        "sourceFile": "nyushi_sugaku_data.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_data-092",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "四分位数",
+      "prompt": "28,32,24,36,30,34,38,40,42の第3四分位数Q3は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "上半分は (38＋40)÷2＝39 です。",
+      "choices": [
+        {
+          "value": "36",
+          "display": "36"
+        },
+        {
+          "value": "39",
+          "display": "39"
+        },
+        {
+          "value": "40",
+          "display": "40"
+        }
+      ],
+      "answer": "39",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・四分位数",
+        "sourceFile": "nyushi_sugaku_data.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_data-093",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "四分位数",
+      "prompt": "40,44,36,48,42,46,50,52,54の四分位範囲は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "Q3−Q1で 51−41＝10 です。",
+      "choices": [
+        {
+          "value": "18",
+          "display": "18"
+        },
+        {
+          "value": "41",
+          "display": "41"
+        },
+        {
+          "value": "10",
+          "display": "10"
+        }
+      ],
+      "answer": "10",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・四分位数",
+        "sourceFile": "nyushi_sugaku_data.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_data-094",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "四分位数",
+      "prompt": "9,13,5,17,11,15,19の四分位範囲は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "Q3−Q1で 17−9＝8 です。",
+      "choices": [
+        {
+          "value": "8",
+          "display": "8"
+        },
+        {
+          "value": "9",
+          "display": "9"
+        },
+        {
+          "value": "14",
+          "display": "14"
+        }
+      ],
+      "answer": "8",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・四分位数",
+        "sourceFile": "nyushi_sugaku_data.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_data-095",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "四分位数",
+      "prompt": "32,36,28,40,34,38,42,44の四分位範囲は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "Q3−Q1で 41−33＝8 です。",
+      "choices": [
+        {
+          "value": "16",
+          "display": "16"
+        },
+        {
+          "value": "8",
+          "display": "8"
+        },
+        {
+          "value": "33",
+          "display": "33"
+        }
+      ],
+      "answer": "8",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・四分位数",
+        "sourceFile": "nyushi_sugaku_data.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_data-096",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "四分位数",
+      "prompt": "4,8,2,12,6,10,14,16,18の四分位範囲は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "Q3−Q1で 15−5＝10 です。",
+      "choices": [
+        {
+          "value": "5",
+          "display": "5"
+        },
+        {
+          "value": "16",
+          "display": "16"
+        },
+        {
+          "value": "10",
+          "display": "10"
+        }
+      ],
+      "answer": "10",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・四分位数",
+        "sourceFile": "nyushi_sugaku_data.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_data-097",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "四分位数",
+      "prompt": "45,49,41,53,47,51,55,57の四分位範囲は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "Q3−Q1で 54−46＝8 です。",
+      "choices": [
+        {
+          "value": "8",
+          "display": "8"
+        },
+        {
+          "value": "46",
+          "display": "46"
+        },
+        {
+          "value": "10",
+          "display": "10"
+        }
+      ],
+      "answer": "8",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・四分位数",
+        "sourceFile": "nyushi_sugaku_data.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_data-098",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "四分位数",
+      "prompt": "19,23,15,27,21,25,29,31,33の四分位範囲は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "Q3−Q1で 30−20＝10 です。",
+      "choices": [
+        {
+          "value": "20",
+          "display": "20"
+        },
+        {
+          "value": "10",
+          "display": "10"
+        },
+        {
+          "value": "12",
+          "display": "12"
+        }
+      ],
+      "answer": "10",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・四分位数",
+        "sourceFile": "nyushi_sugaku_data.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_data-099",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "相対度数",
+      "prompt": "4,4,6,8,10で4の相対度数(%)は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "4は2個なので 2÷5×100＝40% です。",
+      "choices": [
+        {
+          "value": "50",
+          "display": "50"
+        },
+        {
+          "value": "20",
+          "display": "20"
+        },
+        {
+          "value": "40",
+          "display": "40"
+        }
+      ],
+      "answer": "40",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・相対度数",
+        "sourceFile": "nyushi_sugaku_data.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_data-100",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "相対度数",
+      "prompt": "5,5,5,7,9で5の相対度数(%)は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "5は3個なので 3÷5×100＝60% です。",
+      "choices": [
+        {
+          "value": "60",
+          "display": "60"
+        },
+        {
+          "value": "40",
+          "display": "40"
+        },
+        {
+          "value": "62",
+          "display": "62"
+        }
+      ],
+      "answer": "60",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・相対度数",
+        "sourceFile": "nyushi_sugaku_data.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_data-101",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "相対度数",
+      "prompt": "3,6,6,9,12で6の相対度数(%)は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "6は2個なので 2÷5×100＝40% です。",
+      "choices": [
+        {
+          "value": "20",
+          "display": "20"
+        },
+        {
+          "value": "40",
+          "display": "40"
+        },
+        {
+          "value": "42",
+          "display": "42"
+        }
+      ],
+      "answer": "40",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・相対度数",
+        "sourceFile": "nyushi_sugaku_data.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_data-102",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "相対度数",
+      "prompt": "2,2,4,4,6,6,8で2の相対度数は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "2は7個のうち2個なので 2/7 です。",
+      "choices": [
+        {
+          "value": "1/2",
+          "display": "1/2"
+        },
+        {
+          "value": "1/3",
+          "display": "1/3"
+        },
+        {
+          "value": "2/7",
+          "display": "2/7"
+        }
+      ],
+      "answer": "2/7",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・相対度数",
+        "sourceFile": "nyushi_sugaku_data.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_data-103",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "相対度数",
+      "prompt": "7,7,9,11,13,15で7の相対度数は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "7は6個のうち2個なので 2/6＝1/3 です。",
+      "choices": [
+        {
+          "value": "1/3",
+          "display": "1/3"
+        },
+        {
+          "value": "1/5",
+          "display": "1/5"
+        },
+        {
+          "value": "2/5",
+          "display": "2/5"
+        }
+      ],
+      "answer": "1/3",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・相対度数",
+        "sourceFile": "nyushi_sugaku_data.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_data-104",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "相対度数",
+      "prompt": "10,10,12,14,16,18,20で10の相対度数は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "10は7個のうち2個なので 2/7 です。",
+      "choices": [
+        {
+          "value": "1/6",
+          "display": "1/6"
+        },
+        {
+          "value": "2/7",
+          "display": "2/7"
+        },
+        {
+          "value": "1/7",
+          "display": "1/7"
+        }
+      ],
+      "answer": "2/7",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・相対度数",
+        "sourceFile": "nyushi_sugaku_data.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_data-105",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "相対度数",
+      "prompt": "8,8,8,10,12,14,16,18で8の相対度数は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "8は8個のうち3個なので 3/8 です。",
+      "choices": [
+        {
+          "value": "1/2",
+          "display": "1/2"
+        },
+        {
+          "value": "3/7",
+          "display": "3/7"
+        },
+        {
+          "value": "3/8",
+          "display": "3/8"
+        }
+      ],
+      "answer": "3/8",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・相対度数",
+        "sourceFile": "nyushi_sugaku_data.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_data-106",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "相対度数",
+      "prompt": "5,7,7,9,11,13,15,17,19で7の相対度数は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "7は9個のうち2個なので 2/9 です。",
+      "choices": [
+        {
+          "value": "2/9",
+          "display": "2/9"
+        },
+        {
+          "value": "1/9",
+          "display": "1/9"
+        },
+        {
+          "value": "1/8",
+          "display": "1/8"
+        }
+      ],
+      "answer": "2/9",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・相対度数",
+        "sourceFile": "nyushi_sugaku_data.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_data-107",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "相対度数",
+      "prompt": "12,12,14,16,18,20,22,24,26で12の相対度数は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "12は9個のうち2個なので 2/9 です。",
+      "choices": [
+        {
+          "value": "1/9",
+          "display": "1/9"
+        },
+        {
+          "value": "2/9",
+          "display": "2/9"
+        },
+        {
+          "value": "1/8",
+          "display": "1/8"
+        }
+      ],
+      "answer": "2/9",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・相対度数",
+        "sourceFile": "nyushi_sugaku_data.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_data-108",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "相対度数",
+      "prompt": "6,6,6,6,8,10,12,14,16で6の相対度数は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "6は9個のうち4個なので 4/9 です。",
+      "choices": [
+        {
+          "value": "1/2",
+          "display": "1/2"
+        },
+        {
+          "value": "5/9",
+          "display": "5/9"
+        },
+        {
+          "value": "4/9",
+          "display": "4/9"
+        }
+      ],
+      "answer": "4/9",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・相対度数",
+        "sourceFile": "nyushi_sugaku_data.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_data-109",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "相対度数",
+      "prompt": "9,11,11,13,15,17,19,21,23で11の相対度数は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "11は9個のうち2個なので 2/9 です。",
+      "choices": [
+        {
+          "value": "2/9",
+          "display": "2/9"
+        },
+        {
+          "value": "1/9",
+          "display": "1/9"
+        },
+        {
+          "value": "1/8",
+          "display": "1/8"
+        }
+      ],
+      "answer": "2/9",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・相対度数",
+        "sourceFile": "nyushi_sugaku_data.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_data-110",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "相対度数",
+      "prompt": "4,6,6,8,8,10,12,14,16で8の相対度数は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "8は9個のうち2個なので 2/9 です。",
+      "choices": [
+        {
+          "value": "1/4",
+          "display": "1/4"
+        },
+        {
+          "value": "2/9",
+          "display": "2/9"
+        },
+        {
+          "value": "2/7",
+          "display": "2/7"
+        }
+      ],
+      "answer": "2/9",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・相対度数",
+        "sourceFile": "nyushi_sugaku_data.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_data-111",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "相対度数",
+      "prompt": "15,15,17,19,21,23,25,27,29で15の相対度数は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "15は9個のうち2個なので 2/9 です。",
+      "choices": [
+        {
+          "value": "1/9",
+          "display": "1/9"
+        },
+        {
+          "value": "1/8",
+          "display": "1/8"
+        },
+        {
+          "value": "2/9",
+          "display": "2/9"
+        }
+      ],
+      "answer": "2/9",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・相対度数",
+        "sourceFile": "nyushi_sugaku_data.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_data-112",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "相対度数",
+      "prompt": "3,3,5,7,9,11,13,15,17で3の相対度数は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "3は9個のうち2個なので 2/9 です。",
+      "choices": [
+        {
+          "value": "2/9",
+          "display": "2/9"
+        },
+        {
+          "value": "1/9",
+          "display": "1/9"
+        },
+        {
+          "value": "1/8",
+          "display": "1/8"
+        }
+      ],
+      "answer": "2/9",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・相対度数",
+        "sourceFile": "nyushi_sugaku_data.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_data-113",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "相対度数",
+      "prompt": "20,20,22,24,26,28,30,32,34で20の相対度数は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "20は9個のうち2個なので 2/9 です。",
+      "choices": [
+        {
+          "value": "1/9",
+          "display": "1/9"
+        },
+        {
+          "value": "2/9",
+          "display": "2/9"
+        },
+        {
+          "value": "1/8",
+          "display": "1/8"
+        }
+      ],
+      "answer": "2/9",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・相対度数",
+        "sourceFile": "nyushi_sugaku_data.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_data-114",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "相対度数",
+      "prompt": "8,10,10,12,14,16,18,20,22で10の相対度数は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "10は9個のうち2個なので 2/9 です。",
+      "choices": [
+        {
+          "value": "1/4",
+          "display": "1/4"
+        },
+        {
+          "value": "7/9",
+          "display": "7/9"
+        },
+        {
+          "value": "2/9",
+          "display": "2/9"
+        }
+      ],
+      "answer": "2/9",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・相対度数",
+        "sourceFile": "nyushi_sugaku_data.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_data-115",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "相対度数",
+      "prompt": "6,8,10,10,12,14,16,18,20で10の相対度数は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "10は9個のうち2個なので 2/9 です。",
+      "choices": [
+        {
+          "value": "2/9",
+          "display": "2/9"
+        },
+        {
+          "value": "1/9",
+          "display": "1/9"
+        },
+        {
+          "value": "1/8",
+          "display": "1/8"
+        }
+      ],
+      "answer": "2/9",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・相対度数",
+        "sourceFile": "nyushi_sugaku_data.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_data-116",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "相対度数",
+      "prompt": "11,13,13,15,17,19,21,23,25で13の相対度数は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "13は9個のうち2個なので 2/9 です。",
+      "choices": [
+        {
+          "value": "1/9",
+          "display": "1/9"
+        },
+        {
+          "value": "2/9",
+          "display": "2/9"
+        },
+        {
+          "value": "1/8",
+          "display": "1/8"
+        }
+      ],
+      "answer": "2/9",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・相対度数",
+        "sourceFile": "nyushi_sugaku_data.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_data-117",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "累積相対度数",
+      "prompt": "3,5,7,9,11で7以下の累積相対度数(%)は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "7以下は3個で 3÷5×100＝60% です。",
+      "choices": [
+        {
+          "value": "3",
+          "display": "3"
+        },
+        {
+          "value": "40",
+          "display": "40"
+        },
+        {
+          "value": "60",
+          "display": "60"
+        }
+      ],
+      "answer": "60",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・累積相対度数",
+        "sourceFile": "nyushi_sugaku_data.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_data-118",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "累積相対度数",
+      "prompt": "4,6,8,10,12,14で10以下の累積相対度数は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "10以下は4個なので 4/6＝2/3 です。",
+      "choices": [
+        {
+          "value": "2/3",
+          "display": "2/3"
+        },
+        {
+          "value": "1/2",
+          "display": "1/2"
+        },
+        {
+          "value": "1/6",
+          "display": "1/6"
+        }
+      ],
+      "answer": "2/3",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・累積相対度数",
+        "sourceFile": "nyushi_sugaku_data.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_data-119",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "累積相対度数",
+      "prompt": "15,17,19,21,23,25,27で21以下の累積相対度数は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "21以下は4個なので 4/7 です。",
+      "choices": [
+        {
+          "value": "3/7",
+          "display": "3/7"
+        },
+        {
+          "value": "4/7",
+          "display": "4/7"
+        },
+        {
+          "value": "6/7",
+          "display": "6/7"
+        }
+      ],
+      "answer": "4/7",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・累積相対度数",
+        "sourceFile": "nyushi_sugaku_data.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_data-120",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "累積相対度数",
+      "prompt": "6,8,10,12,14,16,18,20で14以下の累積相対度数は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "14以下は5個なので 5/8 です。",
+      "choices": [
+        {
+          "value": "1/2",
+          "display": "1/2"
+        },
+        {
+          "value": "3/4",
+          "display": "3/4"
+        },
+        {
+          "value": "5/8",
+          "display": "5/8"
+        }
+      ],
+      "answer": "5/8",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・累積相対度数",
+        "sourceFile": "nyushi_sugaku_data.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_data-121",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "累積相対度数",
+      "prompt": "9,11,13,15,17,19,21,23,25で17以下の累積相対度数は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "17以下は5個なので 5/9 です。",
+      "choices": [
+        {
+          "value": "5/9",
+          "display": "5/9"
+        },
+        {
+          "value": "2/3",
+          "display": "2/3"
+        },
+        {
+          "value": "4/9",
+          "display": "4/9"
+        }
+      ],
+      "answer": "5/9",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・累積相対度数",
+        "sourceFile": "nyushi_sugaku_data.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_data-122",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "累積相対度数",
+      "prompt": "12,14,16,18,20,22,24,26,28で20以下の累積相対度数は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "20以下は5個なので 5/9 です。",
+      "choices": [
+        {
+          "value": "2/3",
+          "display": "2/3"
+        },
+        {
+          "value": "5/9",
+          "display": "5/9"
+        },
+        {
+          "value": "4/9",
+          "display": "4/9"
+        }
+      ],
+      "answer": "5/9",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・累積相対度数",
+        "sourceFile": "nyushi_sugaku_data.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_data-123",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "累積相対度数",
+      "prompt": "5,7,9,11,13,15,17,19,21で13以下の累積相対度数は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "13以下は5個なので 5/9 です。",
+      "choices": [
+        {
+          "value": "2/3",
+          "display": "2/3"
+        },
+        {
+          "value": "4/9",
+          "display": "4/9"
+        },
+        {
+          "value": "5/9",
+          "display": "5/9"
+        }
+      ],
+      "answer": "5/9",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・累積相対度数",
+        "sourceFile": "nyushi_sugaku_data.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_data-124",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "累積相対度数",
+      "prompt": "10,12,14,16,18,20,22,24,26で18以下の累積相対度数は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "18以下は5個なので 5/9 です。",
+      "choices": [
+        {
+          "value": "5/9",
+          "display": "5/9"
+        },
+        {
+          "value": "2/3",
+          "display": "2/3"
+        },
+        {
+          "value": "4/9",
+          "display": "4/9"
+        }
+      ],
+      "answer": "5/9",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・累積相対度数",
+        "sourceFile": "nyushi_sugaku_data.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_data-125",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "累積相対度数",
+      "prompt": "8,10,12,14,16,18,20,22,24で16以下の累積相対度数は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "16以下は5個なので 5/9 です。",
+      "choices": [
+        {
+          "value": "2/3",
+          "display": "2/3"
+        },
+        {
+          "value": "5/9",
+          "display": "5/9"
+        },
+        {
+          "value": "4/9",
+          "display": "4/9"
+        }
+      ],
+      "answer": "5/9",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・累積相対度数",
+        "sourceFile": "nyushi_sugaku_data.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_data-126",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "累積相対度数",
+      "prompt": "20,22,24,26,28,30,32,34,36で28以下の累積相対度数は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "28以下は5個なので 5/9 です。",
+      "choices": [
+        {
+          "value": "1/9",
+          "display": "1/9"
+        },
+        {
+          "value": "4/9",
+          "display": "4/9"
+        },
+        {
+          "value": "5/9",
+          "display": "5/9"
+        }
+      ],
+      "answer": "5/9",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・累積相対度数",
+        "sourceFile": "nyushi_sugaku_data.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_data-127",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "累積相対度数",
+      "prompt": "7,9,11,13,15,17,19で13以下の累積相対度数は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "13以下は4個なので 4/7 です。",
+      "choices": [
+        {
+          "value": "4/7",
+          "display": "4/7"
+        },
+        {
+          "value": "2/7",
+          "display": "2/7"
+        },
+        {
+          "value": "5/7",
+          "display": "5/7"
+        }
+      ],
+      "answer": "4/7",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・累積相対度数",
+        "sourceFile": "nyushi_sugaku_data.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_data-128",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "累積相対度数",
+      "prompt": "11,13,15,17,19,21,23で17以下の累積相対度数は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "17以下は4個なので 4/7 です。",
+      "choices": [
+        {
+          "value": "3/7",
+          "display": "3/7"
+        },
+        {
+          "value": "4/7",
+          "display": "4/7"
+        },
+        {
+          "value": "6/7",
+          "display": "6/7"
+        }
+      ],
+      "answer": "4/7",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・累積相対度数",
+        "sourceFile": "nyushi_sugaku_data.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_data-129",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "累積相対度数",
+      "prompt": "14,16,18,20,22,24,26,28で22以下の累積相対度数は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "22以下は5個なので 5/8 です。",
+      "choices": [
+        {
+          "value": "1/2",
+          "display": "1/2"
+        },
+        {
+          "value": "1/8",
+          "display": "1/8"
+        },
+        {
+          "value": "5/8",
+          "display": "5/8"
+        }
+      ],
+      "answer": "5/8",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・累積相対度数",
+        "sourceFile": "nyushi_sugaku_data.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_data-130",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "累積相対度数",
+      "prompt": "2,4,6,8,10,12,14,16で10以下の累積相対度数は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "10以下は5個なので 5/8 です。",
+      "choices": [
+        {
+          "value": "5/8",
+          "display": "5/8"
+        },
+        {
+          "value": "1/2",
+          "display": "1/2"
+        },
+        {
+          "value": "1/8",
+          "display": "1/8"
+        }
+      ],
+      "answer": "5/8",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・累積相対度数",
+        "sourceFile": "nyushi_sugaku_data.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_data-131",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "累積相対度数",
+      "prompt": "25,27,29,31,33,35,37,39で31以下の累積相対度数(%)は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "31以下は4個で 4÷8×100＝50% です。",
+      "choices": [
+        {
+          "value": "51",
+          "display": "51"
+        },
+        {
+          "value": "50",
+          "display": "50"
+        },
+        {
+          "value": "37",
+          "display": "37"
+        }
+      ],
+      "answer": "50",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・累積相対度数",
+        "sourceFile": "nyushi_sugaku_data.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_data-132",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "累積相対度数",
+      "prompt": "6,9,12,15,18,21,24,27,30で18以下の累積相対度数は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "18以下は5個なので 5/9 です。",
+      "choices": [
+        {
+          "value": "1/9",
+          "display": "1/9"
+        },
+        {
+          "value": "4/9",
+          "display": "4/9"
+        },
+        {
+          "value": "5/9",
+          "display": "5/9"
+        }
+      ],
+      "answer": "5/9",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・累積相対度数",
+        "sourceFile": "nyushi_sugaku_data.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_data-133",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "累積相対度数",
+      "prompt": "13,16,19,22,25,28,31,34で25以下の累積相対度数は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "25以下は5個なので 5/8 です。",
+      "choices": [
+        {
+          "value": "5/8",
+          "display": "5/8"
+        },
+        {
+          "value": "1/2",
+          "display": "1/2"
+        },
+        {
+          "value": "1/8",
+          "display": "1/8"
+        }
+      ],
+      "answer": "5/8",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・累積相対度数",
+        "sourceFile": "nyushi_sugaku_data.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_data-134",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "累積相対度数",
+      "prompt": "5,8,11,14,17,20,23,26,29で17以下の累積相対度数は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "17以下は5個なので 5/9 です。",
+      "choices": [
+        {
+          "value": "1/9",
+          "display": "1/9"
+        },
+        {
+          "value": "5/9",
+          "display": "5/9"
+        },
+        {
+          "value": "4/9",
+          "display": "4/9"
+        }
+      ],
+      "answer": "5/9",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・累積相対度数",
+        "sourceFile": "nyushi_sugaku_data.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_data-135",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "標本調査",
+      "prompt": "7クラスの標本人数12,14,16,18,20,22,24の合計は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "クラスごとの合計 126（7クラス）です。",
+      "choices": [
+        {
+          "value": "102",
+          "display": "102"
+        },
+        {
+          "value": "63",
+          "display": "63"
+        },
+        {
+          "value": "126",
+          "display": "126"
+        }
+      ],
+      "answer": "126",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・標本調査",
+        "sourceFile": "nyushi_sugaku_data.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_data-136",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "標本調査",
+      "prompt": "8クラスの標本人数15,17,19,21,23,25,27,29の合計は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "クラスごとの合計 176（8クラス）です。",
+      "choices": [
+        {
+          "value": "176",
+          "display": "176"
+        },
+        {
+          "value": "88",
+          "display": "88"
+        },
+        {
+          "value": "147",
+          "display": "147"
+        }
+      ],
+      "answer": "176",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・標本調査",
+        "sourceFile": "nyushi_sugaku_data.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_data-137",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "標本調査",
+      "prompt": "7クラスの標本人数20,22,24,26,28,30,32の合計は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "クラスごとの合計 182（7クラス）です。",
+      "choices": [
+        {
+          "value": "91",
+          "display": "91"
+        },
+        {
+          "value": "182",
+          "display": "182"
+        },
+        {
+          "value": "150",
+          "display": "150"
+        }
+      ],
+      "answer": "182",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・標本調査",
+        "sourceFile": "nyushi_sugaku_data.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_data-138",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "標本調査",
+      "prompt": "7クラスの標本人数10,12,14,16,18,20,22の合計は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "クラスごとの合計 112（7クラス）です。",
+      "choices": [
+        {
+          "value": "56",
+          "display": "56"
+        },
+        {
+          "value": "90",
+          "display": "90"
+        },
+        {
+          "value": "112",
+          "display": "112"
+        }
+      ],
+      "answer": "112",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・標本調査",
+        "sourceFile": "nyushi_sugaku_data.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_data-139",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "標本調査",
+      "prompt": "6クラスの標本人数8,10,12,14,16,18の合計は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "クラスごとの合計 78（6クラス）です。",
+      "choices": [
+        {
+          "value": "78",
+          "display": "78"
+        },
+        {
+          "value": "60",
+          "display": "60"
+        },
+        {
+          "value": "86",
+          "display": "86"
+        }
+      ],
+      "answer": "78",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・標本調査",
+        "sourceFile": "nyushi_sugaku_data.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_data-140",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "標本調査",
+      "prompt": "8クラスの標本人数11,13,15,17,19,21,23,25の合計は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "クラスごとの合計 144（8クラス）です。",
+      "choices": [
+        {
+          "value": "72",
+          "display": "72"
+        },
+        {
+          "value": "144",
+          "display": "144"
+        },
+        {
+          "value": "119",
+          "display": "119"
+        }
+      ],
+      "answer": "144",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・標本調査",
+        "sourceFile": "nyushi_sugaku_data.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_data-141",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "標本調査",
+      "prompt": "8クラスの標本人数9,11,13,15,17,19,21,23の合計は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "クラスごとの合計 128（8クラス）です。",
+      "choices": [
+        {
+          "value": "64",
+          "display": "64"
+        },
+        {
+          "value": "105",
+          "display": "105"
+        },
+        {
+          "value": "128",
+          "display": "128"
+        }
+      ],
+      "answer": "128",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・標本調査",
+        "sourceFile": "nyushi_sugaku_data.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_data-142",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "標本調査",
+      "prompt": "8クラスの標本人数14,16,18,20,22,24,26,28の合計は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "クラスごとの合計 168（8クラス）です。",
+      "choices": [
+        {
+          "value": "168",
+          "display": "168"
+        },
+        {
+          "value": "140",
+          "display": "140"
+        },
+        {
+          "value": "84",
+          "display": "84"
+        }
+      ],
+      "answer": "168",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・標本調査",
+        "sourceFile": "nyushi_sugaku_data.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_data-143",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "標本調査",
+      "prompt": "母集団630人、各クラスの標本人数12,14,16,18,20,22,24。抽出率(%)は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "標本126人÷母集団630人×100＝20% です。",
+      "choices": [
+        {
+          "value": "80",
+          "display": "80"
+        },
+        {
+          "value": "20",
+          "display": "20"
+        },
+        {
+          "value": "19",
+          "display": "19"
+        }
+      ],
+      "answer": "20",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・標本調査",
+        "sourceFile": "nyushi_sugaku_data.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_data-144",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "標本調査",
+      "prompt": "母集団440人、各クラスの標本人数15,17,19,21,23,25,27,29。抽出率(%)は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "標本176人÷母集団440人×100＝40% です。",
+      "choices": [
+        {
+          "value": "60",
+          "display": "60"
+        },
+        {
+          "value": "39",
+          "display": "39"
+        },
+        {
+          "value": "40",
+          "display": "40"
+        }
+      ],
+      "answer": "40",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・標本調査",
+        "sourceFile": "nyushi_sugaku_data.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_data-145",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "標本調査",
+      "prompt": "母集団364人、各クラスの標本人数20,22,24,26,28,30,32。抽出率(%)は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "標本182人÷母集団364人×100＝50% です。",
+      "choices": [
+        {
+          "value": "50",
+          "display": "50"
+        },
+        {
+          "value": "49",
+          "display": "49"
+        },
+        {
+          "value": "182",
+          "display": "182"
+        }
+      ],
+      "answer": "50",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・標本調査",
+        "sourceFile": "nyushi_sugaku_data.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_data-146",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "標本調査",
+      "prompt": "母集団560人、各クラスの標本人数10,12,14,16,18,20,22。抽出率(%)は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "標本112人÷母集団560人×100＝20% です。",
+      "choices": [
+        {
+          "value": "19",
+          "display": "19"
+        },
+        {
+          "value": "20",
+          "display": "20"
+        },
+        {
+          "value": "80",
+          "display": "80"
+        }
+      ],
+      "answer": "20",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・標本調査",
+        "sourceFile": "nyushi_sugaku_data.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_data-147",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "標本調査",
+      "prompt": "母集団390人、各クラスの標本人数8,10,12,14,16,18。抽出率(%)は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "標本78人÷母集団390人×100＝20% です。",
+      "choices": [
+        {
+          "value": "19",
+          "display": "19"
+        },
+        {
+          "value": "78",
+          "display": "78"
+        },
+        {
+          "value": "20",
+          "display": "20"
+        }
+      ],
+      "answer": "20",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・標本調査",
+        "sourceFile": "nyushi_sugaku_data.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_data-148",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "標本調査",
+      "prompt": "母集団480人、各クラスの標本人数11,13,15,17,19,21,23,25。抽出率(%)は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "標本144人÷母集団480人×100＝30% です。",
+      "choices": [
+        {
+          "value": "30",
+          "display": "30"
+        },
+        {
+          "value": "29",
+          "display": "29"
+        },
+        {
+          "value": "70",
+          "display": "70"
+        }
+      ],
+      "answer": "30",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・標本調査",
+        "sourceFile": "nyushi_sugaku_data.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_data-149",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "標本調査",
+      "prompt": "母集団640人、各クラスの標本人数9,11,13,15,17,19,21,23。抽出率(%)は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "標本128人÷母集団640人×100＝20% です。",
+      "choices": [
+        {
+          "value": "19",
+          "display": "19"
+        },
+        {
+          "value": "20",
+          "display": "20"
+        },
+        {
+          "value": "80",
+          "display": "80"
+        }
+      ],
+      "answer": "20",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・標本調査",
+        "sourceFile": "nyushi_sugaku_data.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku_data-150",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "標本調査",
+      "prompt": "母集団560人、各クラスの標本人数14,16,18,20,22,24,26,28。抽出率(%)は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "標本168人÷母集団560人×100＝30% です。",
+      "choices": [
+        {
+          "value": "29",
+          "display": "29"
+        },
+        {
+          "value": "70",
+          "display": "70"
+        },
+        {
+          "value": "30",
+          "display": "30"
+        }
+      ],
+      "answer": "30",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・標本調査",
+        "sourceFile": "nyushi_sugaku_data.json"
+      }
+    }
+  ]
+}

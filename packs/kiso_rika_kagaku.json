@@ -1,0 +1,4672 @@
+{
+  "schemaVersion": 1,
+  "pack": {
+    "id": "study.content.kiso_rika_kagaku",
+    "version": 1,
+    "title": "中1〜中2 化学変化と原子・分子",
+    "mode": "single",
+    "gradeBand": [
+      "中2"
+    ],
+    "settings": {
+      "choiceCount": 3,
+      "shuffleEachPresentation": true
+    },
+    "source": {
+      "path": "content/kiso_rika_kagaku.json",
+      "adoptionStatus": "DONE"
+    }
+  },
+  "items": [
+    {
+      "id": "kiso_rika_kagaku-001",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "物質の分解",
+      "prompt": "炭酸水素ナトリウムを固体のまま強熱すると主に？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "熱で二酸化炭素と水などに分かれます。分解反応の例。",
+      "choices": [
+        {
+          "value": "燃えるだけ",
+          "display": "燃えるだけ"
+        },
+        {
+          "value": "分解する",
+          "display": "分解する"
+        },
+        {
+          "value": "溶解だけ",
+          "display": "溶解だけ"
+        }
+      ],
+      "answer": "分解する",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科・化学変化と原子・分子（下書きNSU3）",
+        "sourceFile": "kiso_rika_kagaku.json"
+      }
+    },
+    {
+      "id": "kiso_rika_kagaku-002",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "物質の分解",
+      "prompt": "炭酸水素ナトリウム加熱で出る石灰水を白くする気体は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "CO₂が石灰水を白くにごらせます。検出反応です。",
+      "choices": [
+        {
+          "value": "酸素",
+          "display": "酸素"
+        },
+        {
+          "value": "二酸化炭素",
+          "display": "二酸化炭素"
+        },
+        {
+          "value": "水素",
+          "display": "水素"
+        }
+      ],
+      "answer": "二酸化炭素",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科・化学変化と原子・分子（下書きNSU3）",
+        "sourceFile": "kiso_rika_kagaku.json"
+      }
+    },
+    {
+      "id": "kiso_rika_kagaku-003",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "物質の分解",
+      "prompt": "炭酸水素ナトリウムを加熱したとき、試験管の口付近につく液体は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "加熱で出た水蒸気が冷やされ、試験管の口付近に水滴としてつきます。",
+      "choices": [
+        {
+          "value": "うすい塩酸",
+          "display": "うすい塩酸"
+        },
+        {
+          "value": "石灰水",
+          "display": "石灰水"
+        },
+        {
+          "value": "水",
+          "display": "水"
+        }
+      ],
+      "answer": "水",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科・化学変化と原子・分子（下書きNSU3）",
+        "sourceFile": "kiso_rika_kagaku.json"
+      }
+    },
+    {
+      "id": "kiso_rika_kagaku-004",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "物質の分解",
+      "prompt": "黒い酸化銀を加熱したあとに残る白っぽい固体は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "2Ag₂O→4Ag+O₂ の熱分解で銀が残ります。",
+      "choices": [
+        {
+          "value": "銅",
+          "display": "銅"
+        },
+        {
+          "value": "炭素",
+          "display": "炭素"
+        },
+        {
+          "value": "銀",
+          "display": "銀"
+        }
+      ],
+      "answer": "銀",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科・化学変化と原子・分子（下書きNSU3）",
+        "sourceFile": "kiso_rika_kagaku.json"
+      }
+    },
+    {
+      "id": "kiso_rika_kagaku-005",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "物質の分解",
+      "prompt": "水の電気分解で体積が多いほうの気体は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "水素と酸素の体積比は2対1で、多いほうは水素です。陰極で発生します。",
+      "choices": [
+        {
+          "value": "酸素",
+          "display": "酸素"
+        },
+        {
+          "value": "窒素",
+          "display": "窒素"
+        },
+        {
+          "value": "水素",
+          "display": "水素"
+        }
+      ],
+      "answer": "水素",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科・化学変化と原子・分子（下書きNSU3）",
+        "sourceFile": "kiso_rika_kagaku.json"
+      }
+    },
+    {
+      "id": "kiso_rika_kagaku-006",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "物質の分解",
+      "prompt": "水の電気分解の水素と酸素の体積比は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "2H₂O→2H₂+O₂ より体積2:1。質量比とは異なる。",
+      "choices": [
+        {
+          "value": "1対2",
+          "display": "1対2"
+        },
+        {
+          "value": "2対1",
+          "display": "2対1"
+        },
+        {
+          "value": "1対1",
+          "display": "1対1"
+        }
+      ],
+      "answer": "2対1",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科・化学変化と原子・分子（下書きNSU3）",
+        "sourceFile": "kiso_rika_kagaku.json"
+      }
+    },
+    {
+      "id": "kiso_rika_kagaku-007",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "物質の分解",
+      "prompt": "水の電気分解に少量の電解質を加える目的は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "純水は電流を流しにくいので、うすい水酸化ナトリウムなどを少し入れる。",
+      "choices": [
+        {
+          "value": "色を付ける",
+          "display": "色を付ける"
+        },
+        {
+          "value": "温度を下げる",
+          "display": "温度を下げる"
+        },
+        {
+          "value": "電流を流しやすく",
+          "display": "電流を流しやすく"
+        }
+      ],
+      "answer": "電流を流しやすく",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科・化学変化と原子・分子（下書きNSU3）",
+        "sourceFile": "kiso_rika_kagaku.json"
+      }
+    },
+    {
+      "id": "kiso_rika_kagaku-008",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "物質の分解",
+      "prompt": "過酸化水素水に二酸化マンガンを入れると？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "触媒でH₂O₂が分解しO₂発生。酸素の検出に使える。",
+      "choices": [
+        {
+          "value": "酸素が発生",
+          "display": "酸素が発生"
+        },
+        {
+          "value": "水素だけ",
+          "display": "水素だけ"
+        },
+        {
+          "value": "反応しない",
+          "display": "反応しない"
+        }
+      ],
+      "answer": "酸素が発生",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科・化学変化と原子・分子（下書きNSU3）",
+        "sourceFile": "kiso_rika_kagaku.json"
+      }
+    },
+    {
+      "id": "kiso_rika_kagaku-009",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "物質の分解",
+      "prompt": "石灰石を強熱すると生じる気体は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "CaCO₃→CaO+CO₂。生石灰が残る。",
+      "choices": [
+        {
+          "value": "二酸化炭素",
+          "display": "二酸化炭素"
+        },
+        {
+          "value": "酸素",
+          "display": "酸素"
+        },
+        {
+          "value": "水素",
+          "display": "水素"
+        }
+      ],
+      "answer": "二酸化炭素",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科・化学変化と原子・分子（下書きNSU3）",
+        "sourceFile": "kiso_rika_kagaku.json"
+      }
+    },
+    {
+      "id": "kiso_rika_kagaku-010",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "物質の分解",
+      "prompt": "酸化銀を加熱すると、銀と何ができる？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "酸化銀は熱分解して銀と酸素になります。",
+      "choices": [
+        {
+          "value": "水素",
+          "display": "水素"
+        },
+        {
+          "value": "二酸化炭素",
+          "display": "二酸化炭素"
+        },
+        {
+          "value": "酸素",
+          "display": "酸素"
+        }
+      ],
+      "answer": "酸素",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科・化学変化と原子・分子（下書きNSU3）",
+        "sourceFile": "kiso_rika_kagaku.json"
+      }
+    },
+    {
+      "id": "kiso_rika_kagaku-011",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "物質の分解",
+      "prompt": "水酸化銅を加熱するとできる黒い物質は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "Cu(OH)₂→CuO+H₂O の熱分解。黒いCuOが残る。",
+      "choices": [
+        {
+          "value": "水酸化銅",
+          "display": "水酸化銅"
+        },
+        {
+          "value": "酸化銅(II)",
+          "display": "酸化銅(II)"
+        },
+        {
+          "value": "銅金属",
+          "display": "銅金属"
+        }
+      ],
+      "answer": "酸化銅(II)",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科・化学変化と原子・分子（下書きNSU3）",
+        "sourceFile": "kiso_rika_kagaku.json"
+      }
+    },
+    {
+      "id": "kiso_rika_kagaku-012",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "物質の分解",
+      "prompt": "分解反応の一般形は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "1つの物質が複数に分かれる。化合の逆イメージ。",
+      "choices": [
+        {
+          "value": "複数→1つ",
+          "display": "複数→1つ"
+        },
+        {
+          "value": "元素だけ交換",
+          "display": "元素だけ交換"
+        },
+        {
+          "value": "1つ→複数",
+          "display": "1つ→複数"
+        }
+      ],
+      "answer": "1つ→複数",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科・化学変化と原子・分子（下書きNSU3）",
+        "sourceFile": "kiso_rika_kagaku.json"
+      }
+    },
+    {
+      "id": "kiso_rika_kagaku-013",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "物質の分解",
+      "prompt": "硝酸銀を光に当て続けると試験管内は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "光分解で銀が細かく析出し、試験管が黒く見えます。",
+      "choices": [
+        {
+          "value": "透明のまま",
+          "display": "透明のまま"
+        },
+        {
+          "value": "青く光る",
+          "display": "青く光る"
+        },
+        {
+          "value": "黒く濁る",
+          "display": "黒く濁る"
+        }
+      ],
+      "answer": "黒く濁る",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科・化学変化と原子・分子（下書きNSU3）",
+        "sourceFile": "kiso_rika_kagaku.json"
+      }
+    },
+    {
+      "id": "kiso_rika_kagaku-014",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "物質の分解",
+      "prompt": "電気分解は何の力で化合物を分ける？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "直流電流で陰陽極に物質が移動。イオン移動が鍵。",
+      "choices": [
+        {
+          "value": "電気の力",
+          "display": "電気の力"
+        },
+        {
+          "value": "磁力だけ",
+          "display": "磁力だけ"
+        },
+        {
+          "value": "圧力だけ",
+          "display": "圧力だけ"
+        }
+      ],
+      "answer": "電気の力",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科・化学変化と原子・分子（下書きNSU3）",
+        "sourceFile": "kiso_rika_kagaku.json"
+      }
+    },
+    {
+      "id": "kiso_rika_kagaku-015",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "物質の分解",
+      "prompt": "熱分解で試験管の口をどうする？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "水滴が加熱部に戻ると試験管が割れるので、口を少し下げる。",
+      "choices": [
+        {
+          "value": "口を上げる",
+          "display": "口を上げる"
+        },
+        {
+          "value": "口を水につける",
+          "display": "口を水につける"
+        },
+        {
+          "value": "口を少し下げる",
+          "display": "口を少し下げる"
+        }
+      ],
+      "answer": "口を少し下げる",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科・化学変化と原子・分子（下書きNSU3）",
+        "sourceFile": "kiso_rika_kagaku.json"
+      }
+    },
+    {
+      "id": "kiso_rika_kagaku-016",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "物質の分解",
+      "prompt": "炭酸水素ナトリウムを加熱すると、白い固体は何に変わる？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "加熱すると炭酸ナトリウム、水、二酸化炭素ができます。",
+      "choices": [
+        {
+          "value": "酸化ナトリウム",
+          "display": "酸化ナトリウム"
+        },
+        {
+          "value": "炭酸ナトリウム",
+          "display": "炭酸ナトリウム"
+        },
+        {
+          "value": "水酸化ナトリウム",
+          "display": "水酸化ナトリウム"
+        }
+      ],
+      "answer": "炭酸ナトリウム",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科・化学変化と原子・分子（下書きNSU3）",
+        "sourceFile": "kiso_rika_kagaku.json"
+      }
+    },
+    {
+      "id": "kiso_rika_kagaku-017",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "物質の分解",
+      "prompt": "酸素の中に火の消えかかった線香を入れると、どうなる？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "酸素には物質を燃やすはたらきがあります。",
+      "choices": [
+        {
+          "value": "火がすぐ消える",
+          "display": "火がすぐ消える"
+        },
+        {
+          "value": "色が変わる",
+          "display": "色が変わる"
+        },
+        {
+          "value": "再び燃え出す",
+          "display": "再び燃え出す"
+        }
+      ],
+      "answer": "再び燃え出す",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科・化学変化と原子・分子（下書きNSU3）",
+        "sourceFile": "kiso_rika_kagaku.json"
+      }
+    },
+    {
+      "id": "kiso_rika_kagaku-018",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "物質の分解",
+      "prompt": "水の電気分解で陽極から出る気体は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "うすい硫酸水などでは陽極で酸素が発生。体積は水素の半分。",
+      "choices": [
+        {
+          "value": "水素",
+          "display": "水素"
+        },
+        {
+          "value": "窒素",
+          "display": "窒素"
+        },
+        {
+          "value": "酸素",
+          "display": "酸素"
+        }
+      ],
+      "answer": "酸素",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科・化学変化と原子・分子（下書きNSU3）",
+        "sourceFile": "kiso_rika_kagaku.json"
+      }
+    },
+    {
+      "id": "kiso_rika_kagaku-019",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "物質の分解",
+      "prompt": "電気分解で陰極（−極）に起きる変化は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "陰極では還元（電子受取）。金属イオンの析出など。",
+      "choices": [
+        {
+          "value": "還元",
+          "display": "還元"
+        },
+        {
+          "value": "酸化",
+          "display": "酸化"
+        },
+        {
+          "value": "蒸発だけ",
+          "display": "蒸発だけ"
+        }
+      ],
+      "answer": "還元",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科・化学変化と原子・分子（下書きNSU3）",
+        "sourceFile": "kiso_rika_kagaku.json"
+      }
+    },
+    {
+      "id": "kiso_rika_kagaku-020",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "物質の分解",
+      "prompt": "水の電気分解で使用する電極材料の例は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "反応しにくい電極を使います。学校教育実験では炭素。",
+      "choices": [
+        {
+          "value": "純銀だけ",
+          "display": "純銀だけ"
+        },
+        {
+          "value": "純金だけ",
+          "display": "純金だけ"
+        },
+        {
+          "value": "白金や炭素",
+          "display": "白金や炭素"
+        }
+      ],
+      "answer": "白金や炭素",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科・化学変化と原子・分子（下書きNSU3）",
+        "sourceFile": "kiso_rika_kagaku.json"
+      }
+    },
+    {
+      "id": "kiso_rika_kagaku-021",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "物質の分解",
+      "prompt": "1つの物質がいくつかに分かれる反応は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "反応物より生成物の種類が増える。教科書の分類。",
+      "choices": [
+        {
+          "value": "化合反応",
+          "display": "化合反応"
+        },
+        {
+          "value": "分解反応",
+          "display": "分解反応"
+        },
+        {
+          "value": "置換反応",
+          "display": "置換反応"
+        }
+      ],
+      "answer": "分解反応",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科・化学変化と原子・分子（下書きNSU3）",
+        "sourceFile": "kiso_rika_kagaku.json"
+      }
+    },
+    {
+      "id": "kiso_rika_kagaku-022",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "物質の分解",
+      "prompt": "炭酸水素ナトリウムに酸を加えると出る気体は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "酸と炭酸塩の反応でCO₂。熱分解とは別経路。",
+      "choices": [
+        {
+          "value": "酸素",
+          "display": "酸素"
+        },
+        {
+          "value": "二酸化炭素",
+          "display": "二酸化炭素"
+        },
+        {
+          "value": "水素",
+          "display": "水素"
+        }
+      ],
+      "answer": "二酸化炭素",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科・化学変化と原子・分子（下書きNSU3）",
+        "sourceFile": "kiso_rika_kagaku.json"
+      }
+    },
+    {
+      "id": "kiso_rika_kagaku-023",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "物質の分解",
+      "prompt": "加熱で酸化銀が銀色になるのは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "酸素が出て銀が残る。酸化→還元の変化。",
+      "choices": [
+        {
+          "value": "酸素が沈殿",
+          "display": "酸素が沈殿"
+        },
+        {
+          "value": "銀が析出",
+          "display": "銀が析出"
+        },
+        {
+          "value": "水が結晶",
+          "display": "水が結晶"
+        }
+      ],
+      "answer": "銀が析出",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科・化学変化と原子・分子（下書きNSU3）",
+        "sourceFile": "kiso_rika_kagaku.json"
+      }
+    },
+    {
+      "id": "kiso_rika_kagaku-024",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "物質の分解",
+      "prompt": "水の電気分解装置で気泡が出るのは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "水素・酸素が両方発生。試験管で集める。",
+      "choices": [
+        {
+          "value": "陽極だけ",
+          "display": "陽極だけ"
+        },
+        {
+          "value": "どこも出ない",
+          "display": "どこも出ない"
+        },
+        {
+          "value": "両電極",
+          "display": "両電極"
+        }
+      ],
+      "answer": "両電極",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科・化学変化と原子・分子（下書きNSU3）",
+        "sourceFile": "kiso_rika_kagaku.json"
+      }
+    },
+    {
+      "id": "kiso_rika_kagaku-025",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "物質の分解",
+      "prompt": "石灰水を白くにごらす気体の化学式は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "二酸化炭素が石灰水と反応して沈殿ができます。",
+      "choices": [
+        {
+          "value": "O₂",
+          "display": "O₂"
+        },
+        {
+          "value": "CO₂",
+          "display": "CO₂"
+        },
+        {
+          "value": "H₂",
+          "display": "H₂"
+        }
+      ],
+      "answer": "CO₂",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科・化学変化と原子・分子（下書きNSU3）",
+        "sourceFile": "kiso_rika_kagaku.json"
+      }
+    },
+    {
+      "id": "kiso_rika_kagaku-026",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "原子と分子",
+      "prompt": "化学変化の前後で、種類や数が変わらない粒子は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "化学変化では原子の種類や数は変わりません。",
+      "choices": [
+        {
+          "value": "分子",
+          "display": "分子"
+        },
+        {
+          "value": "電子",
+          "display": "電子"
+        },
+        {
+          "value": "原子",
+          "display": "原子"
+        }
+      ],
+      "answer": "原子",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科・化学変化と原子・分子（下書きNSU3）",
+        "sourceFile": "kiso_rika_kagaku.json"
+      }
+    },
+    {
+      "id": "kiso_rika_kagaku-027",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "原子と分子",
+      "prompt": "酸素の分子は酸素原子を何個つなげたもの？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "O₂の下付きの2は、酸素原子が2個あることを示します。",
+      "choices": [
+        {
+          "value": "1個",
+          "display": "1個"
+        },
+        {
+          "value": "2個",
+          "display": "2個"
+        },
+        {
+          "value": "3個",
+          "display": "3個"
+        }
+      ],
+      "answer": "2個",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科・化学変化と原子・分子（下書きNSU3）",
+        "sourceFile": "kiso_rika_kagaku.json"
+      }
+    },
+    {
+      "id": "kiso_rika_kagaku-028",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "原子と分子",
+      "prompt": "化学変化で原子の種類と数はどうなる？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "化学変化では原子の種類と数は変わらず、組み合わせが変わります。",
+      "choices": [
+        {
+          "value": "種類だけ変わる",
+          "display": "種類だけ変わる"
+        },
+        {
+          "value": "数だけ変わる",
+          "display": "数だけ変わる"
+        },
+        {
+          "value": "変わらない",
+          "display": "変わらない"
+        }
+      ],
+      "answer": "変わらない",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科・化学変化と原子・分子（下書きNSU3）",
+        "sourceFile": "kiso_rika_kagaku.json"
+      }
+    },
+    {
+      "id": "kiso_rika_kagaku-029",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "原子と分子",
+      "prompt": "水素原子2個と酸素原子1個からできる分子は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "水分子は水素原子2個と酸素原子1個からできています。",
+      "choices": [
+        {
+          "value": "水素分子",
+          "display": "水素分子"
+        },
+        {
+          "value": "酸素分子",
+          "display": "酸素分子"
+        },
+        {
+          "value": "水分子",
+          "display": "水分子"
+        }
+      ],
+      "answer": "水分子",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科・化学変化と原子・分子（下書きNSU3）",
+        "sourceFile": "kiso_rika_kagaku.json"
+      }
+    },
+    {
+      "id": "kiso_rika_kagaku-030",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "原子と分子",
+      "prompt": "化学変化で原子の組み合わせが変わってできるものは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "原子の組み合わせが変わると、反応前とは別の物質ができます。",
+      "choices": [
+        {
+          "value": "同じ原子だけ",
+          "display": "同じ原子だけ"
+        },
+        {
+          "value": "消えた原子",
+          "display": "消えた原子"
+        },
+        {
+          "value": "別の物質",
+          "display": "別の物質"
+        }
+      ],
+      "answer": "別の物質",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科・化学変化と原子・分子（下書きNSU3）",
+        "sourceFile": "kiso_rika_kagaku.json"
+      }
+    },
+    {
+      "id": "kiso_rika_kagaku-031",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "原子と分子",
+      "prompt": "原子の種類を表す記号を何という？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "HやOなど1文字または2文字。周期表と対応。",
+      "choices": [
+        {
+          "value": "化学式",
+          "display": "化学式"
+        },
+        {
+          "value": "イオン式",
+          "display": "イオン式"
+        },
+        {
+          "value": "元素記号",
+          "display": "元素記号"
+        }
+      ],
+      "answer": "元素記号",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科・化学変化と原子・分子（下書きNSU3）",
+        "sourceFile": "kiso_rika_kagaku.json"
+      }
+    },
+    {
+      "id": "kiso_rika_kagaku-032",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "原子と分子",
+      "prompt": "分子式は分子中の何を表す？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "H₂OはH2個O1個。構造式とは別表現です。",
+      "choices": [
+        {
+          "value": "密度だけ",
+          "display": "密度だけ"
+        },
+        {
+          "value": "原子の種類と数",
+          "display": "原子の種類と数"
+        },
+        {
+          "value": "温度だけ",
+          "display": "温度だけ"
+        }
+      ],
+      "answer": "原子の種類と数",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科・化学変化と原子・分子（下書きNSU3）",
+        "sourceFile": "kiso_rika_kagaku.json"
+      }
+    },
+    {
+      "id": "kiso_rika_kagaku-033",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "原子と分子",
+      "prompt": "H₂Oをつくる原子は何種類？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "水分子は水素原子と酸素原子からできています。",
+      "choices": [
+        {
+          "value": "1種類",
+          "display": "1種類"
+        },
+        {
+          "value": "3種類",
+          "display": "3種類"
+        },
+        {
+          "value": "2種類",
+          "display": "2種類"
+        }
+      ],
+      "answer": "2種類",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科・化学変化と原子・分子（下書きNSU3）",
+        "sourceFile": "kiso_rika_kagaku.json"
+      }
+    },
+    {
+      "id": "kiso_rika_kagaku-034",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "原子と分子",
+      "prompt": "二酸化炭素をつくる元素の組み合わせは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "二酸化炭素は炭素と酸素からできています。",
+      "choices": [
+        {
+          "value": "炭素と酸素",
+          "display": "炭素と酸素"
+        },
+        {
+          "value": "水素と酸素",
+          "display": "水素と酸素"
+        },
+        {
+          "value": "窒素と酸素",
+          "display": "窒素と酸素"
+        }
+      ],
+      "answer": "炭素と酸素",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科・化学変化と原子・分子（下書きNSU3）",
+        "sourceFile": "kiso_rika_kagaku.json"
+      }
+    },
+    {
+      "id": "kiso_rika_kagaku-035",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "原子と分子",
+      "prompt": "化合物は2種類以上の何が結びついた物質？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "化合物は異なる種類の元素が化学的に結びついた物質です。",
+      "choices": [
+        {
+          "value": "混合物",
+          "display": "混合物"
+        },
+        {
+          "value": "元素",
+          "display": "元素"
+        },
+        {
+          "value": "気体",
+          "display": "気体"
+        }
+      ],
+      "answer": "元素",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科・化学変化と原子・分子（下書きNSU3）",
+        "sourceFile": "kiso_rika_kagaku.json"
+      }
+    },
+    {
+      "id": "kiso_rika_kagaku-036",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "原子と分子",
+      "prompt": "化学変化を原子や分子のモデルで考えるとき、原子は何を表す？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "原子や分子のモデルは、物質をつくる粒子の組み合わせを表します。",
+      "choices": [
+        {
+          "value": "温度",
+          "display": "温度"
+        },
+        {
+          "value": "電流",
+          "display": "電流"
+        },
+        {
+          "value": "物質をつくる粒子",
+          "display": "物質をつくる粒子"
+        }
+      ],
+      "answer": "物質をつくる粒子",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科・化学変化と原子・分子（下書きNSU3）",
+        "sourceFile": "kiso_rika_kagaku.json"
+      }
+    },
+    {
+      "id": "kiso_rika_kagaku-037",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "原子と分子",
+      "prompt": "化学変化の前後で、原子そのものは消えたり新しくできたりする？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "化学変化では原子は消えず、原子の組み合わせが変化します。",
+      "choices": [
+        {
+          "value": "しない",
+          "display": "しない"
+        },
+        {
+          "value": "する",
+          "display": "する"
+        },
+        {
+          "value": "半分だけする",
+          "display": "半分だけする"
+        }
+      ],
+      "answer": "しない",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科・化学変化と原子・分子（下書きNSU3）",
+        "sourceFile": "kiso_rika_kagaku.json"
+      }
+    },
+    {
+      "id": "kiso_rika_kagaku-038",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "原子と分子",
+      "prompt": "化合物の組成を元素記号で表したものは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "化合物をつくる元素の種類や数は化学式で表します。",
+      "choices": [
+        {
+          "value": "回路図",
+          "display": "回路図"
+        },
+        {
+          "value": "化学式",
+          "display": "化学式"
+        },
+        {
+          "value": "化学反応",
+          "display": "化学反応"
+        }
+      ],
+      "answer": "化学式",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科・化学変化と原子・分子（下書きNSU3）",
+        "sourceFile": "kiso_rika_kagaku.json"
+      }
+    },
+    {
+      "id": "kiso_rika_kagaku-039",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "原子と分子",
+      "prompt": "化学変化を化学式と矢印で表したものは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "反応する物質とできる物質を化学反応式で表します。",
+      "choices": [
+        {
+          "value": "元素記号",
+          "display": "元素記号"
+        },
+        {
+          "value": "分子模型",
+          "display": "分子模型"
+        },
+        {
+          "value": "化学反応式",
+          "display": "化学反応式"
+        }
+      ],
+      "answer": "化学反応式",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科・化学変化と原子・分子（下書きNSU3）",
+        "sourceFile": "kiso_rika_kagaku.json"
+      }
+    },
+    {
+      "id": "kiso_rika_kagaku-040",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "原子と分子",
+      "prompt": "水を電気分解すると、水素と酸素のほかにできる物質は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "水の電気分解では水素と酸素ができます。",
+      "choices": [
+        {
+          "value": "ない",
+          "display": "ない"
+        },
+        {
+          "value": "二酸化炭素",
+          "display": "二酸化炭素"
+        },
+        {
+          "value": "窒素",
+          "display": "窒素"
+        }
+      ],
+      "answer": "ない",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科・化学変化と原子・分子（下書きNSU3）",
+        "sourceFile": "kiso_rika_kagaku.json"
+      }
+    },
+    {
+      "id": "kiso_rika_kagaku-041",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "原子と分子",
+      "prompt": "化学変化の前後で物質をつくる原子の総数は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "化学変化の前後で原子の種類と数は保存されます。",
+      "choices": [
+        {
+          "value": "同じ",
+          "display": "同じ"
+        },
+        {
+          "value": "増える",
+          "display": "増える"
+        },
+        {
+          "value": "減る",
+          "display": "減る"
+        }
+      ],
+      "answer": "同じ",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科・化学変化と原子・分子（下書きNSU3）",
+        "sourceFile": "kiso_rika_kagaku.json"
+      }
+    },
+    {
+      "id": "kiso_rika_kagaku-042",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "原子と分子",
+      "prompt": "H₂Oのように物質の種類と原子の数を表す記号は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "化学式は元素記号と数字で物質の組成を表します。",
+      "choices": [
+        {
+          "value": "回路記号",
+          "display": "回路記号"
+        },
+        {
+          "value": "化学式",
+          "display": "化学式"
+        },
+        {
+          "value": "単位",
+          "display": "単位"
+        }
+      ],
+      "answer": "化学式",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科・化学変化と原子・分子（下書きNSU3）",
+        "sourceFile": "kiso_rika_kagaku.json"
+      }
+    },
+    {
+      "id": "kiso_rika_kagaku-043",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "原子と分子",
+      "prompt": "NH₃ 1分子に含まれる原子は全部で何個？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "窒素原子1個と水素原子3個で、合計4個です。",
+      "choices": [
+        {
+          "value": "4個",
+          "display": "4個"
+        },
+        {
+          "value": "3個",
+          "display": "3個"
+        },
+        {
+          "value": "5個",
+          "display": "5個"
+        }
+      ],
+      "answer": "4個",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科・化学変化と原子・分子（下書きNSU3）",
+        "sourceFile": "kiso_rika_kagaku.json"
+      }
+    },
+    {
+      "id": "kiso_rika_kagaku-044",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "原子と分子",
+      "prompt": "化学変化で原子は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "原子の種類と数は保存されます。質量保存の基礎です。",
+      "choices": [
+        {
+          "value": "増減自由",
+          "display": "増減自由"
+        },
+        {
+          "value": "元素が変わる",
+          "display": "元素が変わる"
+        },
+        {
+          "value": "種類も数も変わらない",
+          "display": "種類も数も変わらない"
+        }
+      ],
+      "answer": "種類も数も変わらない",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科・化学変化と原子・分子（下書きNSU3）",
+        "sourceFile": "kiso_rika_kagaku.json"
+      }
+    },
+    {
+      "id": "kiso_rika_kagaku-045",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "原子と分子",
+      "prompt": "物理変化では分子は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "状態変化など。化学変化とは区別。",
+      "choices": [
+        {
+          "value": "必ず分解",
+          "display": "必ず分解"
+        },
+        {
+          "value": "種類は同じ",
+          "display": "種類は同じ"
+        },
+        {
+          "value": "必ず燃える",
+          "display": "必ず燃える"
+        }
+      ],
+      "answer": "種類は同じ",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科・化学変化と原子・分子（下書きNSU3）",
+        "sourceFile": "kiso_rika_kagaku.json"
+      }
+    },
+    {
+      "id": "kiso_rika_kagaku-046",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "原子と分子",
+      "prompt": "水素の分子1個は水素原子を何個つなげたもの？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "H₂の下付きの2は、水素原子2個を表します。",
+      "choices": [
+        {
+          "value": "1個",
+          "display": "1個"
+        },
+        {
+          "value": "2個",
+          "display": "2個"
+        },
+        {
+          "value": "3個",
+          "display": "3個"
+        }
+      ],
+      "answer": "2個",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科・化学変化と原子・分子（下書きNSU3）",
+        "sourceFile": "kiso_rika_kagaku.json"
+      }
+    },
+    {
+      "id": "kiso_rika_kagaku-047",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "原子と分子",
+      "prompt": "水分子中の水素原子数は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "H₂Oの下付き数字。構造の基本。",
+      "choices": [
+        {
+          "value": "1個",
+          "display": "1個"
+        },
+        {
+          "value": "3個",
+          "display": "3個"
+        },
+        {
+          "value": "2個",
+          "display": "2個"
+        }
+      ],
+      "answer": "2個",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科・化学変化と原子・分子（下書きNSU3）",
+        "sourceFile": "kiso_rika_kagaku.json"
+      }
+    },
+    {
+      "id": "kiso_rika_kagaku-048",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "原子と分子",
+      "prompt": "酸素分子の化学式は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "酸素分子は酸素原子2個からできています。",
+      "choices": [
+        {
+          "value": "O",
+          "display": "O"
+        },
+        {
+          "value": "O₂",
+          "display": "O₂"
+        },
+        {
+          "value": "O₃",
+          "display": "O₃"
+        }
+      ],
+      "answer": "O₂",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科・化学変化と原子・分子（下書きNSU3）",
+        "sourceFile": "kiso_rika_kagaku.json"
+      }
+    },
+    {
+      "id": "kiso_rika_kagaku-049",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "原子と分子",
+      "prompt": "水を電気分解すると、陰極で発生する気体は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "水の電気分解では陰極に水素、陽極に酸素が発生します。",
+      "choices": [
+        {
+          "value": "酸素",
+          "display": "酸素"
+        },
+        {
+          "value": "水素",
+          "display": "水素"
+        },
+        {
+          "value": "窒素",
+          "display": "窒素"
+        }
+      ],
+      "answer": "水素",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科・化学変化と原子・分子（下書きNSU3）",
+        "sourceFile": "kiso_rika_kagaku.json"
+      }
+    },
+    {
+      "id": "kiso_rika_kagaku-050",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "原子と分子",
+      "prompt": "二酸化炭素1分子に含まれる酸素原子は何個？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "CO₂の2は酸素原子が2個あることを示します。",
+      "choices": [
+        {
+          "value": "1個",
+          "display": "1個"
+        },
+        {
+          "value": "2個",
+          "display": "2個"
+        },
+        {
+          "value": "3個",
+          "display": "3個"
+        }
+      ],
+      "answer": "2個",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科・化学変化と原子・分子（下書きNSU3）",
+        "sourceFile": "kiso_rika_kagaku.json"
+      }
+    },
+    {
+      "id": "kiso_rika_kagaku-051",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "化学式",
+      "prompt": "マグネシウムにうすい塩酸を加えると発生する気体は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "マグネシウムと塩酸の反応では水素が発生します。",
+      "choices": [
+        {
+          "value": "水素",
+          "display": "水素"
+        },
+        {
+          "value": "酸素",
+          "display": "酸素"
+        },
+        {
+          "value": "二酸化炭素",
+          "display": "二酸化炭素"
+        }
+      ],
+      "answer": "水素",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科・化学変化と原子・分子（下書きNSU3）",
+        "sourceFile": "kiso_rika_kagaku.json"
+      }
+    },
+    {
+      "id": "kiso_rika_kagaku-052",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "化学式",
+      "prompt": "酸性の水溶液に青色リトマス紙を入れると何色に変わる？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "酸性の水溶液は青色リトマス紙を赤色に変えます。",
+      "choices": [
+        {
+          "value": "青色のまま",
+          "display": "青色のまま"
+        },
+        {
+          "value": "緑色",
+          "display": "緑色"
+        },
+        {
+          "value": "赤色",
+          "display": "赤色"
+        }
+      ],
+      "answer": "赤色",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科・化学変化と原子・分子（下書きNSU3）",
+        "sourceFile": "kiso_rika_kagaku.json"
+      }
+    },
+    {
+      "id": "kiso_rika_kagaku-053",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "化学式",
+      "prompt": "H₂Oの水素原子と酸素原子の個数の比は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "H₂Oには水素原子が2個、酸素原子が1個あります。",
+      "choices": [
+        {
+          "value": "1対1",
+          "display": "1対1"
+        },
+        {
+          "value": "1対2",
+          "display": "1対2"
+        },
+        {
+          "value": "2対1",
+          "display": "2対1"
+        }
+      ],
+      "answer": "2対1",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科・化学変化と原子・分子（下書きNSU3）",
+        "sourceFile": "kiso_rika_kagaku.json"
+      }
+    },
+    {
+      "id": "kiso_rika_kagaku-054",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "化学式",
+      "prompt": "硫黄の単体を元素記号で表すと？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "中学校の化学式では硫黄の単体をSと表します。",
+      "choices": [
+        {
+          "value": "SO₂",
+          "display": "SO₂"
+        },
+        {
+          "value": "H₂S",
+          "display": "H₂S"
+        },
+        {
+          "value": "S",
+          "display": "S"
+        }
+      ],
+      "answer": "S",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科・化学変化と原子・分子（下書きNSU3）",
+        "sourceFile": "kiso_rika_kagaku.json"
+      }
+    },
+    {
+      "id": "kiso_rika_kagaku-055",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "化学式",
+      "prompt": "マグネシウムの元素記号は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "マグネシウムはMgです。最初の文字は大文字、次は小文字です。",
+      "choices": [
+        {
+          "value": "Mg",
+          "display": "Mg"
+        },
+        {
+          "value": "Mn",
+          "display": "Mn"
+        },
+        {
+          "value": "Ag",
+          "display": "Ag"
+        }
+      ],
+      "answer": "Mg",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科・化学変化と原子・分子（下書きNSU3）",
+        "sourceFile": "kiso_rika_kagaku.json"
+      }
+    },
+    {
+      "id": "kiso_rika_kagaku-056",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "化学式",
+      "prompt": "化学変化で原子の種類や数が変わらないことを何という？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "化学変化の前後で原子の種類と数は保存されます。",
+      "choices": [
+        {
+          "value": "原子の消滅",
+          "display": "原子の消滅"
+        },
+        {
+          "value": "原子の増加",
+          "display": "原子の増加"
+        },
+        {
+          "value": "原子の保存",
+          "display": "原子の保存"
+        }
+      ],
+      "answer": "原子の保存",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科・化学変化と原子・分子（下書きNSU3）",
+        "sourceFile": "kiso_rika_kagaku.json"
+      }
+    },
+    {
+      "id": "kiso_rika_kagaku-057",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "化学式",
+      "prompt": "生石灰の化学式は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "石灰石加熱の生成物。水と反応して消石灰。",
+      "choices": [
+        {
+          "value": "CaCO₃",
+          "display": "CaCO₃"
+        },
+        {
+          "value": "Ca(OH)₂",
+          "display": "Ca(OH)₂"
+        },
+        {
+          "value": "CaO",
+          "display": "CaO"
+        }
+      ],
+      "answer": "CaO",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科・化学変化と原子・分子（下書きNSU3）",
+        "sourceFile": "kiso_rika_kagaku.json"
+      }
+    },
+    {
+      "id": "kiso_rika_kagaku-058",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "化学式",
+      "prompt": "消石灰の化学式は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "水酸化カルシウム。二酸化炭素を吸収。",
+      "choices": [
+        {
+          "value": "CaO",
+          "display": "CaO"
+        },
+        {
+          "value": "Ca(OH)₂",
+          "display": "Ca(OH)₂"
+        },
+        {
+          "value": "CaCO₃",
+          "display": "CaCO₃"
+        }
+      ],
+      "answer": "Ca(OH)₂",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科・化学変化と原子・分子（下書きNSU3）",
+        "sourceFile": "kiso_rika_kagaku.json"
+      }
+    },
+    {
+      "id": "kiso_rika_kagaku-059",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "化学式",
+      "prompt": "炭酸カルシウムの式は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "石灰石の主成分。塩酸でCO₂。",
+      "choices": [
+        {
+          "value": "CaCO₃",
+          "display": "CaCO₃"
+        },
+        {
+          "value": "CaO",
+          "display": "CaO"
+        },
+        {
+          "value": "CaCl₂",
+          "display": "CaCl₂"
+        }
+      ],
+      "answer": "CaCO₃",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科・化学変化と原子・分子（下書きNSU3）",
+        "sourceFile": "kiso_rika_kagaku.json"
+      }
+    },
+    {
+      "id": "kiso_rika_kagaku-060",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "化学式",
+      "prompt": "酸化銅と炭素を加熱すると、酸化銅から取り除かれるものは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "炭素が酸化銅から酸素を奪い、銅ができます。",
+      "choices": [
+        {
+          "value": "酸素",
+          "display": "酸素"
+        },
+        {
+          "value": "水素",
+          "display": "水素"
+        },
+        {
+          "value": "窒素",
+          "display": "窒素"
+        }
+      ],
+      "answer": "酸素",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科・化学変化と原子・分子（下書きNSU3）",
+        "sourceFile": "kiso_rika_kagaku.json"
+      }
+    },
+    {
+      "id": "kiso_rika_kagaku-061",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "化学式",
+      "prompt": "鉄と硫黄を加熱してできる硫化鉄の化学式は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "鉄と硫黄が1対1で結びついた硫化鉄はFeSです。",
+      "choices": [
+        {
+          "value": "Fe₂S",
+          "display": "Fe₂S"
+        },
+        {
+          "value": "FeS",
+          "display": "FeS"
+        },
+        {
+          "value": "FeSO₄",
+          "display": "FeSO₄"
+        }
+      ],
+      "answer": "FeS",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科・化学変化と原子・分子（下書きNSU3）",
+        "sourceFile": "kiso_rika_kagaku.json"
+      }
+    },
+    {
+      "id": "kiso_rika_kagaku-062",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "化学式",
+      "prompt": "一酸化炭素の式は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "不完全燃焼で出る有毒ガス。二酸化炭素と区別。",
+      "choices": [
+        {
+          "value": "CO",
+          "display": "CO"
+        },
+        {
+          "value": "CO₂",
+          "display": "CO₂"
+        },
+        {
+          "value": "C₂O",
+          "display": "C₂O"
+        }
+      ],
+      "answer": "CO",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科・化学変化と原子・分子（下書きNSU3）",
+        "sourceFile": "kiso_rika_kagaku.json"
+      }
+    },
+    {
+      "id": "kiso_rika_kagaku-063",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "化学式",
+      "prompt": "H₂SO₄ 1分子に含まれる原子の総数は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "H₂SO₄は水素2個、硫黄1個、酸素4個で合計7個です。",
+      "choices": [
+        {
+          "value": "6個",
+          "display": "6個"
+        },
+        {
+          "value": "7個",
+          "display": "7個"
+        },
+        {
+          "value": "8個",
+          "display": "8個"
+        }
+      ],
+      "answer": "7個",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科・化学変化と原子・分子（下書きNSU3）",
+        "sourceFile": "kiso_rika_kagaku.json"
+      }
+    },
+    {
+      "id": "kiso_rika_kagaku-064",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "化学式",
+      "prompt": "加熱したあとの物質の質量は、はじめの銅とくらべて？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "酸素と結びつき酸化銅になるので、銅単体より質量は増えます。",
+      "choices": [
+        {
+          "value": "増える",
+          "display": "増える"
+        },
+        {
+          "value": "減る",
+          "display": "減る"
+        },
+        {
+          "value": "変わらない",
+          "display": "変わらない"
+        }
+      ],
+      "answer": "増える",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科・化学変化と原子・分子（下書きNSU3）",
+        "sourceFile": "kiso_rika_kagaku.json"
+      }
+    },
+    {
+      "id": "kiso_rika_kagaku-065",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "化学式",
+      "prompt": "マグネシウムを燃やすとできる白色の物質は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "マグネシウムは酸素と結びつき酸化マグネシウムになります。",
+      "choices": [
+        {
+          "value": "炭酸マグネシウム",
+          "display": "炭酸マグネシウム"
+        },
+        {
+          "value": "酸化マグネシウム",
+          "display": "酸化マグネシウム"
+        },
+        {
+          "value": "硫化マグネシウム",
+          "display": "硫化マグネシウム"
+        }
+      ],
+      "answer": "酸化マグネシウム",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科・化学変化と原子・分子（下書きNSU3）",
+        "sourceFile": "kiso_rika_kagaku.json"
+      }
+    },
+    {
+      "id": "kiso_rika_kagaku-066",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "化学式",
+      "prompt": "水素の化学式は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "水素は水素原子2個からなる分子です。",
+      "choices": [
+        {
+          "value": "H",
+          "display": "H"
+        },
+        {
+          "value": "H₂O",
+          "display": "H₂O"
+        },
+        {
+          "value": "H₂",
+          "display": "H₂"
+        }
+      ],
+      "answer": "H₂",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科・化学変化と原子・分子（下書きNSU3）",
+        "sourceFile": "kiso_rika_kagaku.json"
+      }
+    },
+    {
+      "id": "kiso_rika_kagaku-067",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "化学式",
+      "prompt": "水素原子1個だけを表す記号は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "元素記号Hは水素原子1個を表します。",
+      "choices": [
+        {
+          "value": "H",
+          "display": "H"
+        },
+        {
+          "value": "H₂",
+          "display": "H₂"
+        },
+        {
+          "value": "He",
+          "display": "He"
+        }
+      ],
+      "answer": "H",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科・化学変化と原子・分子（下書きNSU3）",
+        "sourceFile": "kiso_rika_kagaku.json"
+      }
+    },
+    {
+      "id": "kiso_rika_kagaku-068",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "化学式",
+      "prompt": "窒素分子の化学式は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "窒素分子は窒素原子2個からできています。",
+      "choices": [
+        {
+          "value": "N",
+          "display": "N"
+        },
+        {
+          "value": "NO₂",
+          "display": "NO₂"
+        },
+        {
+          "value": "N₂",
+          "display": "N₂"
+        }
+      ],
+      "answer": "N₂",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科・化学変化と原子・分子（下書きNSU3）",
+        "sourceFile": "kiso_rika_kagaku.json"
+      }
+    },
+    {
+      "id": "kiso_rika_kagaku-069",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "化学式",
+      "prompt": "水分子を原子の記号で表すと？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "水分子は水素原子2個と酸素原子1個からなるH₂Oです。",
+      "choices": [
+        {
+          "value": "H₂O",
+          "display": "H₂O"
+        },
+        {
+          "value": "HO",
+          "display": "HO"
+        },
+        {
+          "value": "H₂O₂",
+          "display": "H₂O₂"
+        }
+      ],
+      "answer": "H₂O",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科・化学変化と原子・分子（下書きNSU3）",
+        "sourceFile": "kiso_rika_kagaku.json"
+      }
+    },
+    {
+      "id": "kiso_rika_kagaku-070",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "化学式",
+      "prompt": "塩素分子の化学式は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "塩素分子は塩素原子2個からできています。",
+      "choices": [
+        {
+          "value": "Cl",
+          "display": "Cl"
+        },
+        {
+          "value": "HCl",
+          "display": "HCl"
+        },
+        {
+          "value": "Cl₂",
+          "display": "Cl₂"
+        }
+      ],
+      "answer": "Cl₂",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科・化学変化と原子・分子（下書きNSU3）",
+        "sourceFile": "kiso_rika_kagaku.json"
+      }
+    },
+    {
+      "id": "kiso_rika_kagaku-071",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "化学式",
+      "prompt": "化学変化で物質をつくる粒子の種類を表す記号は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "元素記号は原子の種類を表す記号です。",
+      "choices": [
+        {
+          "value": "化学反応式",
+          "display": "化学反応式"
+        },
+        {
+          "value": "化学式",
+          "display": "化学式"
+        },
+        {
+          "value": "元素記号",
+          "display": "元素記号"
+        }
+      ],
+      "answer": "元素記号",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科・化学変化と原子・分子（下書きNSU3）",
+        "sourceFile": "kiso_rika_kagaku.json"
+      }
+    },
+    {
+      "id": "kiso_rika_kagaku-072",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "化学式",
+      "prompt": "化学変化を物質の記号と式で表したものは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "化学反応式は反応前後の物質を式で表します。",
+      "choices": [
+        {
+          "value": "化学式",
+          "display": "化学式"
+        },
+        {
+          "value": "化学反応式",
+          "display": "化学反応式"
+        },
+        {
+          "value": "元素記号",
+          "display": "元素記号"
+        }
+      ],
+      "answer": "化学反応式",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科・化学変化と原子・分子（下書きNSU3）",
+        "sourceFile": "kiso_rika_kagaku.json"
+      }
+    },
+    {
+      "id": "kiso_rika_kagaku-073",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "化学式",
+      "prompt": "化学式で、原子の種類と数を表したまとまりは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "分子は原子が結びついた粒子です。",
+      "choices": [
+        {
+          "value": "分子",
+          "display": "分子"
+        },
+        {
+          "value": "元素",
+          "display": "元素"
+        },
+        {
+          "value": "原子",
+          "display": "原子"
+        }
+      ],
+      "answer": "分子",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科・化学変化と原子・分子（下書きNSU3）",
+        "sourceFile": "kiso_rika_kagaku.json"
+      }
+    },
+    {
+      "id": "kiso_rika_kagaku-074",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "化学式",
+      "prompt": "酸化銅の化学式として中学の実験で使うものは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "酸化銅は銅と酸素が1対1のCuOとして扱います。",
+      "choices": [
+        {
+          "value": "Cu₂O",
+          "display": "Cu₂O"
+        },
+        {
+          "value": "CuO",
+          "display": "CuO"
+        },
+        {
+          "value": "CuCO₃",
+          "display": "CuCO₃"
+        }
+      ],
+      "answer": "CuO",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科・化学変化と原子・分子（下書きNSU3）",
+        "sourceFile": "kiso_rika_kagaku.json"
+      }
+    },
+    {
+      "id": "kiso_rika_kagaku-075",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "化学式",
+      "prompt": "酸化マグネシウムの化学式は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "酸化マグネシウムはMgとOが1対1のMgOです。",
+      "choices": [
+        {
+          "value": "MgO",
+          "display": "MgO"
+        },
+        {
+          "value": "Mg₂O",
+          "display": "Mg₂O"
+        },
+        {
+          "value": "MgO₂",
+          "display": "MgO₂"
+        }
+      ],
+      "answer": "MgO",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科・化学変化と原子・分子（下書きNSU3）",
+        "sourceFile": "kiso_rika_kagaku.json"
+      }
+    },
+    {
+      "id": "kiso_rika_kagaku-076",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "化学反応式",
+      "prompt": "係数を最小の整数比にするとき、H₂+O₂→H₂OのH₂の係数は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "2H₂+O₂→2H₂Oとなるので、水素分子の係数は2です。",
+      "choices": [
+        {
+          "value": "2",
+          "display": "2"
+        },
+        {
+          "value": "1",
+          "display": "1"
+        },
+        {
+          "value": "4",
+          "display": "4"
+        }
+      ],
+      "answer": "2",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科・化学変化と原子・分子（下書きNSU3）",
+        "sourceFile": "kiso_rika_kagaku.json"
+      }
+    },
+    {
+      "id": "kiso_rika_kagaku-077",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "化学反応式",
+      "prompt": "係数を最小の整数比にするとき、C+O₂→CO₂のCの係数は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "C+O₂→CO₂はすでに原子数がそろい、係数は1です。",
+      "choices": [
+        {
+          "value": "2",
+          "display": "2"
+        },
+        {
+          "value": "1",
+          "display": "1"
+        },
+        {
+          "value": "4",
+          "display": "4"
+        }
+      ],
+      "answer": "1",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科・化学変化と原子・分子（下書きNSU3）",
+        "sourceFile": "kiso_rika_kagaku.json"
+      }
+    },
+    {
+      "id": "kiso_rika_kagaku-078",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "化学反応式",
+      "prompt": "係数を最小の整数比にするとき、Mg+O₂→MgOのO₂の係数は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "2Mg+O₂→2MgOとなるので、O₂の係数は1です。",
+      "choices": [
+        {
+          "value": "2",
+          "display": "2"
+        },
+        {
+          "value": "0",
+          "display": "0"
+        },
+        {
+          "value": "1",
+          "display": "1"
+        }
+      ],
+      "answer": "1",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科・化学変化と原子・分子（下書きNSU3）",
+        "sourceFile": "kiso_rika_kagaku.json"
+      }
+    },
+    {
+      "id": "kiso_rika_kagaku-079",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "化学反応式",
+      "prompt": "係数を最小の整数比にするとき、Fe+S→FeSのFeの係数は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "Fe+S→FeSは原子数がそろい、Feの係数は1です。",
+      "choices": [
+        {
+          "value": "2",
+          "display": "2"
+        },
+        {
+          "value": "3",
+          "display": "3"
+        },
+        {
+          "value": "1",
+          "display": "1"
+        }
+      ],
+      "answer": "1",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科・化学変化と原子・分子（下書きNSU3）",
+        "sourceFile": "kiso_rika_kagaku.json"
+      }
+    },
+    {
+      "id": "kiso_rika_kagaku-080",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "化学反応式",
+      "prompt": "係数を最小の整数比にするとき、Na+H₂O→NaOH+H₂のNaの係数は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "2Na+2H₂O→2NaOH+H₂となります。",
+      "choices": [
+        {
+          "value": "1",
+          "display": "1"
+        },
+        {
+          "value": "2",
+          "display": "2"
+        },
+        {
+          "value": "4",
+          "display": "4"
+        }
+      ],
+      "answer": "2",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科・化学変化と原子・分子（下書きNSU3）",
+        "sourceFile": "kiso_rika_kagaku.json"
+      }
+    },
+    {
+      "id": "kiso_rika_kagaku-081",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "化学反応式",
+      "prompt": "係数を最小の整数比にするとき、CH₄+O₂→CO₂+H₂OのCH₄の係数は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "CH₄+2O₂→CO₂+2H₂Oとなるので係数は1です。",
+      "choices": [
+        {
+          "value": "2",
+          "display": "2"
+        },
+        {
+          "value": "0",
+          "display": "0"
+        },
+        {
+          "value": "1",
+          "display": "1"
+        }
+      ],
+      "answer": "1",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科・化学変化と原子・分子（下書きNSU3）",
+        "sourceFile": "kiso_rika_kagaku.json"
+      }
+    },
+    {
+      "id": "kiso_rika_kagaku-082",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "化学反応式",
+      "prompt": "係数を最小の整数比にするとき、C₃H₈+O₂→CO₂+H₂OのCO₂の係数は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "C₃H₈+5O₂→3CO₂+4H₂Oとなります。",
+      "choices": [
+        {
+          "value": "3",
+          "display": "3"
+        },
+        {
+          "value": "1",
+          "display": "1"
+        },
+        {
+          "value": "2",
+          "display": "2"
+        }
+      ],
+      "answer": "3",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科・化学変化と原子・分子（下書きNSU3）",
+        "sourceFile": "kiso_rika_kagaku.json"
+      }
+    },
+    {
+      "id": "kiso_rika_kagaku-083",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "化学反応式",
+      "prompt": "係数を最小の整数比にするとき、NH₃+O₂→NO+H₂OのNOの係数は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "4NH₃+5O₂→4NO+6H₂Oとなります。",
+      "choices": [
+        {
+          "value": "4",
+          "display": "4"
+        },
+        {
+          "value": "1",
+          "display": "1"
+        },
+        {
+          "value": "2",
+          "display": "2"
+        }
+      ],
+      "answer": "4",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科・化学変化と原子・分子（下書きNSU3）",
+        "sourceFile": "kiso_rika_kagaku.json"
+      }
+    },
+    {
+      "id": "kiso_rika_kagaku-084",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "化学反応式",
+      "prompt": "係数を最小の整数比にするとき、Zn+HCl→ZnCl₂+H₂のHClの係数は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "Zn+2HCl→ZnCl₂+H₂となります。",
+      "choices": [
+        {
+          "value": "2",
+          "display": "2"
+        },
+        {
+          "value": "1",
+          "display": "1"
+        },
+        {
+          "value": "4",
+          "display": "4"
+        }
+      ],
+      "answer": "2",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科・化学変化と原子・分子（下書きNSU3）",
+        "sourceFile": "kiso_rika_kagaku.json"
+      }
+    },
+    {
+      "id": "kiso_rika_kagaku-085",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "化学反応式",
+      "prompt": "係数を最小の整数比にするとき、CaCO₃→CaO+CO₂のCaCO₃の係数は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "CaCO₃→CaO+CO₂はすでに原子数がそろい、係数は1です。",
+      "choices": [
+        {
+          "value": "1",
+          "display": "1"
+        },
+        {
+          "value": "2",
+          "display": "2"
+        },
+        {
+          "value": "3",
+          "display": "3"
+        }
+      ],
+      "answer": "1",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科・化学変化と原子・分子（下書きNSU3）",
+        "sourceFile": "kiso_rika_kagaku.json"
+      }
+    },
+    {
+      "id": "kiso_rika_kagaku-086",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "化学反応式",
+      "prompt": "係数を最小の整数比にするとき、Ag₂O→Ag+O₂のO₂の係数は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "2Ag₂O→4Ag+O₂となるので、O₂の係数は1です。",
+      "choices": [
+        {
+          "value": "2",
+          "display": "2"
+        },
+        {
+          "value": "4",
+          "display": "4"
+        },
+        {
+          "value": "1",
+          "display": "1"
+        }
+      ],
+      "answer": "1",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科・化学変化と原子・分子（下書きNSU3）",
+        "sourceFile": "kiso_rika_kagaku.json"
+      }
+    },
+    {
+      "id": "kiso_rika_kagaku-087",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "化学反応式",
+      "prompt": "係数を最小の整数比にするとき、CuO+H₂→Cu+H₂OのCuOの係数は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "CuO+H₂→Cu+H₂Oはすでに原子数がそろっています。",
+      "choices": [
+        {
+          "value": "1",
+          "display": "1"
+        },
+        {
+          "value": "2",
+          "display": "2"
+        },
+        {
+          "value": "0",
+          "display": "0"
+        }
+      ],
+      "answer": "1",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科・化学変化と原子・分子（下書きNSU3）",
+        "sourceFile": "kiso_rika_kagaku.json"
+      }
+    },
+    {
+      "id": "kiso_rika_kagaku-088",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "化学反応式",
+      "prompt": "係数を最小の整数比にするとき、H₂O→H₂+O₂のH₂の係数は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "2H₂O→2H₂+O₂となります。",
+      "choices": [
+        {
+          "value": "2",
+          "display": "2"
+        },
+        {
+          "value": "1",
+          "display": "1"
+        },
+        {
+          "value": "3",
+          "display": "3"
+        }
+      ],
+      "answer": "2",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科・化学変化と原子・分子（下書きNSU3）",
+        "sourceFile": "kiso_rika_kagaku.json"
+      }
+    },
+    {
+      "id": "kiso_rika_kagaku-089",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "化学反応式",
+      "prompt": "係数を最小の整数比にするとき、KClO₃→KCl+O₂のO₂の係数は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "2KClO₃→2KCl+3O₂となります。",
+      "choices": [
+        {
+          "value": "1",
+          "display": "1"
+        },
+        {
+          "value": "3",
+          "display": "3"
+        },
+        {
+          "value": "2",
+          "display": "2"
+        }
+      ],
+      "answer": "3",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科・化学変化と原子・分子（下書きNSU3）",
+        "sourceFile": "kiso_rika_kagaku.json"
+      }
+    },
+    {
+      "id": "kiso_rika_kagaku-090",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "化学反応式",
+      "prompt": "係数を最小の整数比にするとき、Fe+CuSO₄→FeSO₄+CuのFeの係数は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "Fe+CuSO₄→FeSO₄+Cuは係数1でそろいます。",
+      "choices": [
+        {
+          "value": "2",
+          "display": "2"
+        },
+        {
+          "value": "1",
+          "display": "1"
+        },
+        {
+          "value": "0",
+          "display": "0"
+        }
+      ],
+      "answer": "1",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科・化学変化と原子・分子（下書きNSU3）",
+        "sourceFile": "kiso_rika_kagaku.json"
+      }
+    },
+    {
+      "id": "kiso_rika_kagaku-091",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "化学反応式",
+      "prompt": "係数を最小の整数比にするとき、NaHCO₃→Na₂CO₃+H₂O+CO₂のCO₂の係数は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "2NaHCO₃→Na₂CO₃+H₂O+CO₂となります。",
+      "choices": [
+        {
+          "value": "1",
+          "display": "1"
+        },
+        {
+          "value": "2",
+          "display": "2"
+        },
+        {
+          "value": "4",
+          "display": "4"
+        }
+      ],
+      "answer": "1",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科・化学変化と原子・分子（下書きNSU3）",
+        "sourceFile": "kiso_rika_kagaku.json"
+      }
+    },
+    {
+      "id": "kiso_rika_kagaku-092",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "化学反応式",
+      "prompt": "係数を最小の整数比にするとき、Al+Fe₂O₃→Al₂O₃+FeのAlの係数は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "2Al+Fe₂O₃→Al₂O₃+2Feとなります。",
+      "choices": [
+        {
+          "value": "1",
+          "display": "1"
+        },
+        {
+          "value": "2",
+          "display": "2"
+        },
+        {
+          "value": "4",
+          "display": "4"
+        }
+      ],
+      "answer": "2",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科・化学変化と原子・分子（下書きNSU3）",
+        "sourceFile": "kiso_rika_kagaku.json"
+      }
+    },
+    {
+      "id": "kiso_rika_kagaku-093",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "化学反応式",
+      "prompt": "係数を最小の整数比にするとき、HCl+NaOH→NaCl+H₂OのNaOHの係数は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "HCl+NaOH→NaCl+H₂Oは係数1でそろいます。",
+      "choices": [
+        {
+          "value": "2",
+          "display": "2"
+        },
+        {
+          "value": "3",
+          "display": "3"
+        },
+        {
+          "value": "1",
+          "display": "1"
+        }
+      ],
+      "answer": "1",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科・化学変化と原子・分子（下書きNSU3）",
+        "sourceFile": "kiso_rika_kagaku.json"
+      }
+    },
+    {
+      "id": "kiso_rika_kagaku-094",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "化学反応式",
+      "prompt": "係数を最小の整数比にするとき、CO+O₂→CO₂のCOの係数は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "2CO+O₂→2CO₂となります。",
+      "choices": [
+        {
+          "value": "2",
+          "display": "2"
+        },
+        {
+          "value": "1",
+          "display": "1"
+        },
+        {
+          "value": "4",
+          "display": "4"
+        }
+      ],
+      "answer": "2",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科・化学変化と原子・分子（下書きNSU3）",
+        "sourceFile": "kiso_rika_kagaku.json"
+      }
+    },
+    {
+      "id": "kiso_rika_kagaku-095",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "化学反応式",
+      "prompt": "係数を最小の整数比にするとき、PbO+C→Pb+COのCの係数は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "PbO+C→Pb+COは係数1でそろいます。",
+      "choices": [
+        {
+          "value": "2",
+          "display": "2"
+        },
+        {
+          "value": "0",
+          "display": "0"
+        },
+        {
+          "value": "1",
+          "display": "1"
+        }
+      ],
+      "answer": "1",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科・化学変化と原子・分子（下書きNSU3）",
+        "sourceFile": "kiso_rika_kagaku.json"
+      }
+    },
+    {
+      "id": "kiso_rika_kagaku-096",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "化学反応式",
+      "prompt": "式を釣り合わせる基本は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "反応前後で各原子の個数を一致。質量保存と一致。",
+      "choices": [
+        {
+          "value": "電子だけ保存",
+          "display": "電子だけ保存"
+        },
+        {
+          "value": "原子数保存",
+          "display": "原子数保存"
+        },
+        {
+          "value": "体積保存",
+          "display": "体積保存"
+        }
+      ],
+      "answer": "原子数保存",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科・化学変化と原子・分子（下書きNSU3）",
+        "sourceFile": "kiso_rika_kagaku.json"
+      }
+    },
+    {
+      "id": "kiso_rika_kagaku-097",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "化学反応式",
+      "prompt": "係数を最も小さい整数比に直した反応の式を何という？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "係数調整後の式。実験式とは別。",
+      "choices": [
+        {
+          "value": "化学反応式",
+          "display": "化学反応式"
+        },
+        {
+          "value": "構造式",
+          "display": "構造式"
+        },
+        {
+          "value": "実験式",
+          "display": "実験式"
+        }
+      ],
+      "answer": "化学反応式",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科・化学変化と原子・分子（下書きNSU3）",
+        "sourceFile": "kiso_rika_kagaku.json"
+      }
+    },
+    {
+      "id": "kiso_rika_kagaku-098",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "化学反応式",
+      "prompt": "オゾン分子を作る酸素原子の個数は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "O₃は3原子。オゾンはO₂とは別物。",
+      "choices": [
+        {
+          "value": "3",
+          "display": "3"
+        },
+        {
+          "value": "1",
+          "display": "1"
+        },
+        {
+          "value": "2",
+          "display": "2"
+        }
+      ],
+      "answer": "3",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科・化学変化と原子・分子（下書きNSU3）",
+        "sourceFile": "kiso_rika_kagaku.json"
+      }
+    },
+    {
+      "id": "kiso_rika_kagaku-099",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "化学反応式",
+      "prompt": "水を電気分解する反応式で、水分子の個数を表す係数は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "左辺は2H₂Oなので、水分子の係数は2です。",
+      "choices": [
+        {
+          "value": "1",
+          "display": "1"
+        },
+        {
+          "value": "2",
+          "display": "2"
+        },
+        {
+          "value": "4",
+          "display": "4"
+        }
+      ],
+      "answer": "2",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科・化学変化と原子・分子（下書きNSU3）",
+        "sourceFile": "kiso_rika_kagaku.json"
+      }
+    },
+    {
+      "id": "kiso_rika_kagaku-100",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "化学反応式",
+      "prompt": "反応式の右側に書く物質は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "左が反応物右が生成物。矢印の向きに注意。",
+      "choices": [
+        {
+          "value": "生成物",
+          "display": "生成物"
+        },
+        {
+          "value": "反応物",
+          "display": "反応物"
+        },
+        {
+          "value": "触媒",
+          "display": "触媒"
+        }
+      ],
+      "answer": "生成物",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科・化学変化と原子・分子（下書きNSU3）",
+        "sourceFile": "kiso_rika_kagaku.json"
+      }
+    },
+    {
+      "id": "kiso_rika_kagaku-101",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "酸化と還元",
+      "prompt": "マグネシウムを燃やしたときマグネシウムは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "酸素と化合して酸化マグネシウムができる。発光発熱を伴う。",
+      "choices": [
+        {
+          "value": "還元",
+          "display": "還元"
+        },
+        {
+          "value": "酸化",
+          "display": "酸化"
+        },
+        {
+          "value": "蒸発だけ",
+          "display": "蒸発だけ"
+        }
+      ],
+      "answer": "酸化",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科・化学変化と原子・分子（下書きNSU3）",
+        "sourceFile": "kiso_rika_kagaku.json"
+      }
+    },
+    {
+      "id": "kiso_rika_kagaku-102",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "酸化と還元",
+      "prompt": "酸化銅に水素を通して銅が出るとき銅は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "CuOからCuになる変化は還元。水素は酸化される。",
+      "choices": [
+        {
+          "value": "酸化",
+          "display": "酸化"
+        },
+        {
+          "value": "還元",
+          "display": "還元"
+        },
+        {
+          "value": "溶解",
+          "display": "溶解"
+        }
+      ],
+      "answer": "還元",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科・化学変化と原子・分子（下書きNSU3）",
+        "sourceFile": "kiso_rika_kagaku.json"
+      }
+    },
+    {
+      "id": "kiso_rika_kagaku-103",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "酸化と還元",
+      "prompt": "物質が酸素と結びついて別の物質になる化学変化は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "酸素と結びつく化学変化を酸化といいます。",
+      "choices": [
+        {
+          "value": "還元",
+          "display": "還元"
+        },
+        {
+          "value": "分解",
+          "display": "分解"
+        },
+        {
+          "value": "酸化",
+          "display": "酸化"
+        }
+      ],
+      "answer": "酸化",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科・化学変化と原子・分子（下書きNSU3）",
+        "sourceFile": "kiso_rika_kagaku.json"
+      }
+    },
+    {
+      "id": "kiso_rika_kagaku-104",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "酸化と還元",
+      "prompt": "酸化銅から酸素が取り除かれる変化を何という？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "物質から酸素が取り除かれる変化を還元といいます。",
+      "choices": [
+        {
+          "value": "酸化",
+          "display": "酸化"
+        },
+        {
+          "value": "分解",
+          "display": "分解"
+        },
+        {
+          "value": "還元",
+          "display": "還元"
+        }
+      ],
+      "answer": "還元",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科・化学変化と原子・分子（下書きNSU3）",
+        "sourceFile": "kiso_rika_kagaku.json"
+      }
+    },
+    {
+      "id": "kiso_rika_kagaku-105",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "酸化と還元",
+      "prompt": "マグネシウムリボンを強く燃やしたときの主な化学変化は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "酸素と結びつき白い酸化物ができる。発光発熱を伴う。",
+      "choices": [
+        {
+          "value": "化合",
+          "display": "化合"
+        },
+        {
+          "value": "分解",
+          "display": "分解"
+        },
+        {
+          "value": "蒸発",
+          "display": "蒸発"
+        }
+      ],
+      "answer": "化合",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科・化学変化と原子・分子（下書きNSU3）",
+        "sourceFile": "kiso_rika_kagaku.json"
+      }
+    },
+    {
+      "id": "kiso_rika_kagaku-106",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "酸化と還元",
+      "prompt": "黒色のCuOに水素を通して銅が出るときCuOは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "CuOからCuになる変化。酸素が取り除かれる側。",
+      "choices": [
+        {
+          "value": "酸化される",
+          "display": "酸化される"
+        },
+        {
+          "value": "還元される",
+          "display": "還元される"
+        },
+        {
+          "value": "蒸発する",
+          "display": "蒸発する"
+        }
+      ],
+      "answer": "還元される",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科・化学変化と原子・分子（下書きNSU3）",
+        "sourceFile": "kiso_rika_kagaku.json"
+      }
+    },
+    {
+      "id": "kiso_rika_kagaku-107",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "酸化と還元",
+      "prompt": "鉄がさびる主な化学変化は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "酸素と結合して酸化鉄ができる。水分が促進。",
+      "choices": [
+        {
+          "value": "水素との化合",
+          "display": "水素との化合"
+        },
+        {
+          "value": "融解だけ",
+          "display": "融解だけ"
+        },
+        {
+          "value": "酸素との化合",
+          "display": "酸素との化合"
+        }
+      ],
+      "answer": "酸素との化合",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科・化学変化と原子・分子（下書きNSU3）",
+        "sourceFile": "kiso_rika_kagaku.json"
+      }
+    },
+    {
+      "id": "kiso_rika_kagaku-108",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "酸化と還元",
+      "prompt": "鉄のさびを防ぐ塗装の役割は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "空気中の酸素や水分との接触を減らします。防錆の基本です。",
+      "choices": [
+        {
+          "value": "水だけ増やす",
+          "display": "水だけ増やす"
+        },
+        {
+          "value": "必ず還元する",
+          "display": "必ず還元する"
+        },
+        {
+          "value": "酸素を遮る",
+          "display": "酸素を遮る"
+        }
+      ],
+      "answer": "酸素を遮る",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科・化学変化と原子・分子（下書きNSU3）",
+        "sourceFile": "kiso_rika_kagaku.json"
+      }
+    },
+    {
+      "id": "kiso_rika_kagaku-109",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "酸化と還元",
+      "prompt": "燃焼は一般に？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "酸素との激しい酸化。発熱が伴う。",
+      "choices": [
+        {
+          "value": "還元のみ",
+          "display": "還元のみ"
+        },
+        {
+          "value": "酸化反応",
+          "display": "酸化反応"
+        },
+        {
+          "value": "物理変化",
+          "display": "物理変化"
+        }
+      ],
+      "answer": "酸化反応",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科・化学変化と原子・分子（下書きNSU3）",
+        "sourceFile": "kiso_rika_kagaku.json"
+      }
+    },
+    {
+      "id": "kiso_rika_kagaku-110",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "酸化と還元",
+      "prompt": "水素を当てた黒色粉末から銅が出るとき水素は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "水素が酸素と結びつき水になる。CuOの還元と同時に起きる。",
+      "choices": [
+        {
+          "value": "還元",
+          "display": "還元"
+        },
+        {
+          "value": "酸化",
+          "display": "酸化"
+        },
+        {
+          "value": "変化しない",
+          "display": "変化しない"
+        }
+      ],
+      "answer": "酸化",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科・化学変化と原子・分子（下書きNSU3）",
+        "sourceFile": "kiso_rika_kagaku.json"
+      }
+    },
+    {
+      "id": "kiso_rika_kagaku-111",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "酸化と還元",
+      "prompt": "銅を空気中で加熱すると、銅は酸素と結びついて何に変わる？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "銅は酸素と結びつき、黒色の酸化銅になります。",
+      "choices": [
+        {
+          "value": "水酸化銅",
+          "display": "水酸化銅"
+        },
+        {
+          "value": "炭酸銅",
+          "display": "炭酸銅"
+        },
+        {
+          "value": "酸化銅",
+          "display": "酸化銅"
+        }
+      ],
+      "answer": "酸化銅",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科・化学変化と原子・分子（下書きNSU3）",
+        "sourceFile": "kiso_rika_kagaku.json"
+      }
+    },
+    {
+      "id": "kiso_rika_kagaku-112",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "酸化と還元",
+      "prompt": "酸化と還元は同時に？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "一方の酸化と他方の還元。酸素の授受として見る。",
+      "choices": [
+        {
+          "value": "起きる",
+          "display": "起きる"
+        },
+        {
+          "value": "別々のみ",
+          "display": "別々のみ"
+        },
+        {
+          "value": "起きない",
+          "display": "起きない"
+        }
+      ],
+      "answer": "起きる",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科・化学変化と原子・分子（下書きNSU3）",
+        "sourceFile": "kiso_rika_kagaku.json"
+      }
+    },
+    {
+      "id": "kiso_rika_kagaku-113",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "酸化と還元",
+      "prompt": "炭素が完全燃焼したときの変化は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "炭素が酸素と化合して酸素原子が増える。燃焼は酸化。",
+      "choices": [
+        {
+          "value": "酸化",
+          "display": "酸化"
+        },
+        {
+          "value": "還元",
+          "display": "還元"
+        },
+        {
+          "value": "中和",
+          "display": "中和"
+        }
+      ],
+      "answer": "酸化",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科・化学変化と原子・分子（下書きNSU3）",
+        "sourceFile": "kiso_rika_kagaku.json"
+      }
+    },
+    {
+      "id": "kiso_rika_kagaku-114",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "酸化と還元",
+      "prompt": "使い捨てカイロの発熱は鉄の？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "鉄粉が酸素と反応。ゆっくり酸化。",
+      "choices": [
+        {
+          "value": "還元",
+          "display": "還元"
+        },
+        {
+          "value": "酸化",
+          "display": "酸化"
+        },
+        {
+          "value": "蒸発",
+          "display": "蒸発"
+        }
+      ],
+      "answer": "酸化",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科・化学変化と原子・分子（下書きNSU3）",
+        "sourceFile": "kiso_rika_kagaku.json"
+      }
+    },
+    {
+      "id": "kiso_rika_kagaku-115",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "酸化と還元",
+      "prompt": "銅を空気中で加熱すると黒くなるのは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "Cu→CuOの酸化。酸化銅(II)。",
+      "choices": [
+        {
+          "value": "還元",
+          "display": "還元"
+        },
+        {
+          "value": "酸化",
+          "display": "酸化"
+        },
+        {
+          "value": "溶解",
+          "display": "溶解"
+        }
+      ],
+      "answer": "酸化",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科・化学変化と原子・分子（下書きNSU3）",
+        "sourceFile": "kiso_rika_kagaku.json"
+      }
+    },
+    {
+      "id": "kiso_rika_kagaku-116",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "酸化と還元",
+      "prompt": "酸化銅を炭素と加熱して銅にするとき、酸化銅は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "酸化銅から酸素が取り除かれるので還元です。",
+      "choices": [
+        {
+          "value": "還元される",
+          "display": "還元される"
+        },
+        {
+          "value": "酸化される",
+          "display": "酸化される"
+        },
+        {
+          "value": "蒸発する",
+          "display": "蒸発する"
+        }
+      ],
+      "answer": "還元される",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科・化学変化と原子・分子（下書きNSU3）",
+        "sourceFile": "kiso_rika_kagaku.json"
+      }
+    },
+    {
+      "id": "kiso_rika_kagaku-117",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "酸化と還元",
+      "prompt": "物質が酸素と結びつき酸素原子数が増える定義では？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "古典的な酸化の定義。酸素化合物ができる側。",
+      "choices": [
+        {
+          "value": "還元に当たる",
+          "display": "還元に当たる"
+        },
+        {
+          "value": "酸化に当たる",
+          "display": "酸化に当たる"
+        },
+        {
+          "value": "中和に当たる",
+          "display": "中和に当たる"
+        }
+      ],
+      "answer": "酸化に当たる",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科・化学変化と原子・分子（下書きNSU3）",
+        "sourceFile": "kiso_rika_kagaku.json"
+      }
+    },
+    {
+      "id": "kiso_rika_kagaku-118",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "酸化と還元",
+      "prompt": "銅粉を空気中で加熱すると固体の質量が増えるのはなぜ？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "銅が空気中の酸素と結びつくため、固体の質量が増えます。",
+      "choices": [
+        {
+          "value": "酸素が結びつく",
+          "display": "酸素が結びつく"
+        },
+        {
+          "value": "銅が増える",
+          "display": "銅が増える"
+        },
+        {
+          "value": "水素が結びつく",
+          "display": "水素が結びつく"
+        }
+      ],
+      "answer": "酸素が結びつく",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科・化学変化と原子・分子（下書きNSU3）",
+        "sourceFile": "kiso_rika_kagaku.json"
+      }
+    },
+    {
+      "id": "kiso_rika_kagaku-119",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "酸化と還元",
+      "prompt": "光で硝酸銀が分解して銀が出るのは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "光分解で銀が析出し試験管が黒ずみます。写真の原理です。",
+      "choices": [
+        {
+          "value": "分解反応",
+          "display": "分解反応"
+        },
+        {
+          "value": "化合のみ",
+          "display": "化合のみ"
+        },
+        {
+          "value": "蒸発だけ",
+          "display": "蒸発だけ"
+        }
+      ],
+      "answer": "分解反応",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科・化学変化と原子・分子（下書きNSU3）",
+        "sourceFile": "kiso_rika_kagaku.json"
+      }
+    },
+    {
+      "id": "kiso_rika_kagaku-120",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "酸化と還元",
+      "prompt": "黒いCuOが銅色の金属になる変化は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "酸化銅から酸素が取り除かれ銅になる変化は還元です。",
+      "choices": [
+        {
+          "value": "酸化",
+          "display": "酸化"
+        },
+        {
+          "value": "還元",
+          "display": "還元"
+        },
+        {
+          "value": "中和",
+          "display": "中和"
+        }
+      ],
+      "answer": "還元",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科・化学変化と原子・分子（下書きNSU3）",
+        "sourceFile": "kiso_rika_kagaku.json"
+      }
+    },
+    {
+      "id": "kiso_rika_kagaku-121",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "酸化と還元",
+      "prompt": "化学変化で別の物質ができても変わらないものは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "化学変化で原子の種類と数は保存されます。",
+      "choices": [
+        {
+          "value": "分子の形",
+          "display": "分子の形"
+        },
+        {
+          "value": "物質の色",
+          "display": "物質の色"
+        },
+        {
+          "value": "原子の種類と数",
+          "display": "原子の種類と数"
+        }
+      ],
+      "answer": "原子の種類と数",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科・化学変化と原子・分子（下書きNSU3）",
+        "sourceFile": "kiso_rika_kagaku.json"
+      }
+    },
+    {
+      "id": "kiso_rika_kagaku-122",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "酸化と還元",
+      "prompt": "水素が酸素と燃えて水になるとき水素は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "水素は酸素と化合して水になる。発熱の激しい酸化。",
+      "choices": [
+        {
+          "value": "酸化",
+          "display": "酸化"
+        },
+        {
+          "value": "還元",
+          "display": "還元"
+        },
+        {
+          "value": "変化しない",
+          "display": "変化しない"
+        }
+      ],
+      "answer": "酸化",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科・化学変化と原子・分子（下書きNSU3）",
+        "sourceFile": "kiso_rika_kagaku.json"
+      }
+    },
+    {
+      "id": "kiso_rika_kagaku-123",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "酸化と還元",
+      "prompt": "酸化銀を熱して酸素が出るとき、酸化銀は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "酸化銀から酸素が離れて銀が残るので還元。",
+      "choices": [
+        {
+          "value": "酸化",
+          "display": "酸化"
+        },
+        {
+          "value": "変化しない",
+          "display": "変化しない"
+        },
+        {
+          "value": "還元",
+          "display": "還元"
+        }
+      ],
+      "answer": "還元",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科・化学変化と原子・分子（下書きNSU3）",
+        "sourceFile": "kiso_rika_kagaku.json"
+      }
+    },
+    {
+      "id": "kiso_rika_kagaku-124",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "酸化と還元",
+      "prompt": "炭素が酸化銅から酸素を受け取ると、炭素は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "酸素を受け取った炭素は酸化されます。",
+      "choices": [
+        {
+          "value": "酸化される",
+          "display": "酸化される"
+        },
+        {
+          "value": "還元される",
+          "display": "還元される"
+        },
+        {
+          "value": "変化しない",
+          "display": "変化しない"
+        }
+      ],
+      "answer": "酸化される",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科・化学変化と原子・分子（下書きNSU3）",
+        "sourceFile": "kiso_rika_kagaku.json"
+      }
+    },
+    {
+      "id": "kiso_rika_kagaku-125",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "酸化と還元",
+      "prompt": "黒いCuOに水素を通して銅ができるとき水素は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "酸化銅は酸素を失って還元され、水素は酸素と結びついて酸化されます（水ができる）。",
+      "choices": [
+        {
+          "value": "酸化",
+          "display": "酸化"
+        },
+        {
+          "value": "還元",
+          "display": "還元"
+        },
+        {
+          "value": "変化しない",
+          "display": "変化しない"
+        }
+      ],
+      "answer": "酸化",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科・化学変化と原子・分子（下書きNSU3）",
+        "sourceFile": "kiso_rika_kagaku.json"
+      }
+    },
+    {
+      "id": "kiso_rika_kagaku-126",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "質量と反応熱",
+      "prompt": "質量保存の法則は反応前後の？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "閉じ系で質量は保存。原子の再配列。",
+      "choices": [
+        {
+          "value": "体積不変",
+          "display": "体積不変"
+        },
+        {
+          "value": "総質量不変",
+          "display": "総質量不変"
+        },
+        {
+          "value": "色不変",
+          "display": "色不変"
+        }
+      ],
+      "answer": "総質量不変",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科・化学変化と原子・分子（下書きNSU3）",
+        "sourceFile": "kiso_rika_kagaku.json"
+      }
+    },
+    {
+      "id": "kiso_rika_kagaku-127",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "質量と反応熱",
+      "prompt": "閉じた容器内の化学変化で増減しないのは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "質量保存の法則です。開放系では気体出入に注意します。",
+      "choices": [
+        {
+          "value": "物質の総質量",
+          "display": "物質の総質量"
+        },
+        {
+          "value": "気体の体積",
+          "display": "気体の体積"
+        },
+        {
+          "value": "元素番号",
+          "display": "元素番号"
+        }
+      ],
+      "answer": "物質の総質量",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科・化学変化と原子・分子（下書きNSU3）",
+        "sourceFile": "kiso_rika_kagaku.json"
+      }
+    },
+    {
+      "id": "kiso_rika_kagaku-128",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "質量と反応熱",
+      "prompt": "炭酸水素ナトリウムを加熱した試験管の口につく液体は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "炭酸水素ナトリウムは熱分解し、水も生じます。",
+      "choices": [
+        {
+          "value": "水",
+          "display": "水"
+        },
+        {
+          "value": "水素",
+          "display": "水素"
+        },
+        {
+          "value": "二酸化炭素",
+          "display": "二酸化炭素"
+        }
+      ],
+      "answer": "水",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科・化学変化と原子・分子（下書きNSU3）",
+        "sourceFile": "kiso_rika_kagaku.json"
+      }
+    },
+    {
+      "id": "kiso_rika_kagaku-129",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "質量と反応熱",
+      "prompt": "最小の整数比にしたCuO+C→Cu+CO₂で、CuOの係数は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "2CuO+C→2Cu+CO₂となります。",
+      "choices": [
+        {
+          "value": "1",
+          "display": "1"
+        },
+        {
+          "value": "2",
+          "display": "2"
+        },
+        {
+          "value": "3",
+          "display": "3"
+        }
+      ],
+      "answer": "2",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科・化学変化と原子・分子（下書きNSU3）",
+        "sourceFile": "kiso_rika_kagaku.json"
+      }
+    },
+    {
+      "id": "kiso_rika_kagaku-130",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "質量と反応熱",
+      "prompt": "化学反応式で矢印の左側に書く物質は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "矢印の左に反応物、右に生成物を書きます。",
+      "choices": [
+        {
+          "value": "生成物",
+          "display": "生成物"
+        },
+        {
+          "value": "触媒だけ",
+          "display": "触媒だけ"
+        },
+        {
+          "value": "反応物",
+          "display": "反応物"
+        }
+      ],
+      "answer": "反応物",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科・化学変化と原子・分子（下書きNSU3）",
+        "sourceFile": "kiso_rika_kagaku.json"
+      }
+    },
+    {
+      "id": "kiso_rika_kagaku-131",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "質量と反応熱",
+      "prompt": "発熱反応は周囲の温度を？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "反応熱が環境へ放出。燃焼など。",
+      "choices": [
+        {
+          "value": "上げる",
+          "display": "上げる"
+        },
+        {
+          "value": "下げる",
+          "display": "下げる"
+        },
+        {
+          "value": "常に一定",
+          "display": "常に一定"
+        }
+      ],
+      "answer": "上げる",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科・化学変化と原子・分子（下書きNSU3）",
+        "sourceFile": "kiso_rika_kagaku.json"
+      }
+    },
+    {
+      "id": "kiso_rika_kagaku-132",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "質量と反応熱",
+      "prompt": "吸熱反応は周囲の温度を？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "環境から熱を奪う。例として炭酸水素ナトリウムとうすい酸。",
+      "choices": [
+        {
+          "value": "下げる",
+          "display": "下げる"
+        },
+        {
+          "value": "上げる",
+          "display": "上げる"
+        },
+        {
+          "value": "常に一定",
+          "display": "常に一定"
+        }
+      ],
+      "answer": "下げる",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科・化学変化と原子・分子（下書きNSU3）",
+        "sourceFile": "kiso_rika_kagaku.json"
+      }
+    },
+    {
+      "id": "kiso_rika_kagaku-133",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "質量と反応熱",
+      "prompt": "炭酸ナトリウムをうすい酸に溶かすと容器は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "Na₂CO₃と酸の反応は発熱し、容器は熱くなります。",
+      "choices": [
+        {
+          "value": "熱い",
+          "display": "熱い"
+        },
+        {
+          "value": "変わらない",
+          "display": "変わらない"
+        },
+        {
+          "value": "冷える",
+          "display": "冷える"
+        }
+      ],
+      "answer": "熱い",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科・化学変化と原子・分子（下書きNSU3）",
+        "sourceFile": "kiso_rika_kagaku.json"
+      }
+    },
+    {
+      "id": "kiso_rika_kagaku-134",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "質量と反応熱",
+      "prompt": "生石灰に水を加えると？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "CaO+H₂O→Ca(OH)₂+熱。消石灰ができる発熱反応。",
+      "choices": [
+        {
+          "value": "激しく発熱",
+          "display": "激しく発熱"
+        },
+        {
+          "value": "吸熱のみ",
+          "display": "吸熱のみ"
+        },
+        {
+          "value": "変化なし",
+          "display": "変化なし"
+        }
+      ],
+      "answer": "激しく発熱",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科・化学変化と原子・分子（下書きNSU3）",
+        "sourceFile": "kiso_rika_kagaku.json"
+      }
+    },
+    {
+      "id": "kiso_rika_kagaku-135",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "質量と反応熱",
+      "prompt": "使い捨てカイロは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "鉄の酸化熱。ゆっくり温度上昇。",
+      "choices": [
+        {
+          "value": "吸熱反応",
+          "display": "吸熱反応"
+        },
+        {
+          "value": "物理冷却",
+          "display": "物理冷却"
+        },
+        {
+          "value": "発熱反応",
+          "display": "発熱反応"
+        }
+      ],
+      "answer": "発熱反応",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科・化学変化と原子・分子（下書きNSU3）",
+        "sourceFile": "kiso_rika_kagaku.json"
+      }
+    },
+    {
+      "id": "kiso_rika_kagaku-136",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "質量と反応熱",
+      "prompt": "氷を溶かすのは主に？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "融解熱を奪う。化学式は変わらない。",
+      "choices": [
+        {
+          "value": "発熱化学変化",
+          "display": "発熱化学変化"
+        },
+        {
+          "value": "吸熱の物理変化",
+          "display": "吸熱の物理変化"
+        },
+        {
+          "value": "燃焼",
+          "display": "燃焼"
+        }
+      ],
+      "answer": "吸熱の物理変化",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科・化学変化と原子・分子（下書きNSU3）",
+        "sourceFile": "kiso_rika_kagaku.json"
+      }
+    },
+    {
+      "id": "kiso_rika_kagaku-137",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "質量と反応熱",
+      "prompt": "中和反応は多くの場合？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "酸と塩基の中和熱。実験でわずかに温かい。",
+      "choices": [
+        {
+          "value": "発熱",
+          "display": "発熱"
+        },
+        {
+          "value": "吸熱",
+          "display": "吸熱"
+        },
+        {
+          "value": "温度無関係",
+          "display": "温度無関係"
+        }
+      ],
+      "answer": "発熱",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科・化学変化と原子・分子（下書きNSU3）",
+        "sourceFile": "kiso_rika_kagaku.json"
+      }
+    },
+    {
+      "id": "kiso_rika_kagaku-138",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "質量と反応熱",
+      "prompt": "鉄と硫黄が結びつく反応では、周囲の温度はどうなる？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "鉄と硫黄の化合では熱が発生し、周囲の温度が上がります。",
+      "choices": [
+        {
+          "value": "下がる",
+          "display": "下がる"
+        },
+        {
+          "value": "上がる",
+          "display": "上がる"
+        },
+        {
+          "value": "変わらない",
+          "display": "変わらない"
+        }
+      ],
+      "answer": "上がる",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科・化学変化と原子・分子（下書きNSU3）",
+        "sourceFile": "kiso_rika_kagaku.json"
+      }
+    },
+    {
+      "id": "kiso_rika_kagaku-139",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "質量と反応熱",
+      "prompt": "燃焼は典型的な？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "光と熱を出す。酸素が必要。",
+      "choices": [
+        {
+          "value": "発熱反応",
+          "display": "発熱反応"
+        },
+        {
+          "value": "吸熱反応",
+          "display": "吸熱反応"
+        },
+        {
+          "value": "中性化のみ",
+          "display": "中性化のみ"
+        }
+      ],
+      "answer": "発熱反応",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科・化学変化と原子・分子（下書きNSU3）",
+        "sourceFile": "kiso_rika_kagaku.json"
+      }
+    },
+    {
+      "id": "kiso_rika_kagaku-140",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "質量と反応熱",
+      "prompt": "鉄粉が空気中の酸素とゆっくり反応して熱を出す製品は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "使い捨てカイロでは鉄粉の酸化で熱が発生します。",
+      "choices": [
+        {
+          "value": "保冷剤",
+          "display": "保冷剤"
+        },
+        {
+          "value": "使い捨てカイロ",
+          "display": "使い捨てカイロ"
+        },
+        {
+          "value": "乾電池",
+          "display": "乾電池"
+        }
+      ],
+      "answer": "使い捨てカイロ",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科・化学変化と原子・分子（下書きNSU3）",
+        "sourceFile": "kiso_rika_kagaku.json"
+      }
+    },
+    {
+      "id": "kiso_rika_kagaku-141",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "質量と反応熱",
+      "prompt": "H₂ 4gとO₂ 32gが反応して水ができるとき、水は何gできる？（すべて反応）",
+      "meaning": null,
+      "hint": null,
+      "explanation": "反応前後で質量は保存されます。4g+32g=36gです。",
+      "choices": [
+        {
+          "value": "32g",
+          "display": "32g"
+        },
+        {
+          "value": "40g",
+          "display": "40g"
+        },
+        {
+          "value": "36g",
+          "display": "36g"
+        }
+      ],
+      "answer": "36g",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科・化学変化と原子・分子（下書きNSU3）",
+        "sourceFile": "kiso_rika_kagaku.json"
+      }
+    },
+    {
+      "id": "kiso_rika_kagaku-142",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "質量と反応熱",
+      "prompt": "MgとMgOの質量比が3:5のとき、Mg 24gからできるMgOは何g？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "3:5=24:x より x=40gです。",
+      "choices": [
+        {
+          "value": "48g",
+          "display": "48g"
+        },
+        {
+          "value": "40g",
+          "display": "40g"
+        },
+        {
+          "value": "32g",
+          "display": "32g"
+        }
+      ],
+      "answer": "40g",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科・化学変化と原子・分子（下書きNSU3）",
+        "sourceFile": "kiso_rika_kagaku.json"
+      }
+    },
+    {
+      "id": "kiso_rika_kagaku-143",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "質量と反応熱",
+      "prompt": "CとCO₂の質量比が3:11のとき、C 12gからできるCO₂は何g？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "3:11=12:x より x=44gです。",
+      "choices": [
+        {
+          "value": "36g",
+          "display": "36g"
+        },
+        {
+          "value": "44g",
+          "display": "44g"
+        },
+        {
+          "value": "48g",
+          "display": "48g"
+        }
+      ],
+      "answer": "44g",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科・化学変化と原子・分子（下書きNSU3）",
+        "sourceFile": "kiso_rika_kagaku.json"
+      }
+    },
+    {
+      "id": "kiso_rika_kagaku-144",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "質量と反応熱",
+      "prompt": "CaCO₃とCaOの質量比が25:14のとき、CaCO₃ 100gからできるCaOは何g？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "25:14=100:x より x=56gです。",
+      "choices": [
+        {
+          "value": "70g",
+          "display": "70g"
+        },
+        {
+          "value": "44g",
+          "display": "44g"
+        },
+        {
+          "value": "56g",
+          "display": "56g"
+        }
+      ],
+      "answer": "56g",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科・化学変化と原子・分子（下書きNSU3）",
+        "sourceFile": "kiso_rika_kagaku.json"
+      }
+    },
+    {
+      "id": "kiso_rika_kagaku-145",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "質量と反応熱",
+      "prompt": "銅粉を加熱した後の質量が増えた分は、主に何の質量？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "銅に酸素が結びつくため、加熱後の質量は増えます。",
+      "choices": [
+        {
+          "value": "結びついた酸素",
+          "display": "結びついた酸素"
+        },
+        {
+          "value": "逃げた銅",
+          "display": "逃げた銅"
+        },
+        {
+          "value": "水素",
+          "display": "水素"
+        }
+      ],
+      "answer": "結びついた酸素",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科・化学変化と原子・分子（下書きNSU3）",
+        "sourceFile": "kiso_rika_kagaku.json"
+      }
+    },
+    {
+      "id": "kiso_rika_kagaku-146",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "質量と反応熱",
+      "prompt": "SとSO₂の質量比が1:2のとき、S 32gからできるSO₂は何g？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "1:2=32:x より x=64gです。",
+      "choices": [
+        {
+          "value": "80g",
+          "display": "80g"
+        },
+        {
+          "value": "64g",
+          "display": "64g"
+        },
+        {
+          "value": "48g",
+          "display": "48g"
+        }
+      ],
+      "answer": "64g",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科・化学変化と原子・分子（下書きNSU3）",
+        "sourceFile": "kiso_rika_kagaku.json"
+      }
+    },
+    {
+      "id": "kiso_rika_kagaku-147",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "質量と反応熱",
+      "prompt": "FeとFe₂O₃の質量比が7:10のとき、Fe 56gからできるFe₂O₃は何g？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "7:10=56:x より x=80gです。質量比を使った比例計算です。",
+      "choices": [
+        {
+          "value": "90g",
+          "display": "90g"
+        },
+        {
+          "value": "70g",
+          "display": "70g"
+        },
+        {
+          "value": "80g",
+          "display": "80g"
+        }
+      ],
+      "answer": "80g",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科・化学変化と原子・分子（下書きNSU3）",
+        "sourceFile": "kiso_rika_kagaku.json"
+      }
+    },
+    {
+      "id": "kiso_rika_kagaku-148",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "質量と反応熱",
+      "prompt": "黒色の酸化物と炭素を強熱してできた赤褐色の金属は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "酸化銅は炭素により還元され、銅になります。",
+      "choices": [
+        {
+          "value": "銅",
+          "display": "銅"
+        },
+        {
+          "value": "鉄",
+          "display": "鉄"
+        },
+        {
+          "value": "銀",
+          "display": "銀"
+        }
+      ],
+      "answer": "銅",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科・化学変化と原子・分子（下書きNSU3）",
+        "sourceFile": "kiso_rika_kagaku.json"
+      }
+    },
+    {
+      "id": "kiso_rika_kagaku-149",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "質量と反応熱",
+      "prompt": "炭酸水素ナトリウムの加熱で出た気体を確認する方法は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "発生した二酸化炭素は石灰水を白くにごらせます。",
+      "choices": [
+        {
+          "value": "青色リトマス紙を入れる",
+          "display": "青色リトマス紙を入れる"
+        },
+        {
+          "value": "火のついた線香を近づける",
+          "display": "火のついた線香を近づける"
+        },
+        {
+          "value": "石灰水に通す",
+          "display": "石灰水に通す"
+        }
+      ],
+      "answer": "石灰水に通す",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科・化学変化と原子・分子（下書きNSU3）",
+        "sourceFile": "kiso_rika_kagaku.json"
+      }
+    },
+    {
+      "id": "kiso_rika_kagaku-150",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "質量と反応熱",
+      "prompt": "水ができたことを確かめる試験紙は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "青色の塩化コバルト紙は水があると赤色に変わります。",
+      "choices": [
+        {
+          "value": "リトマス紙",
+          "display": "リトマス紙"
+        },
+        {
+          "value": "塩化コバルト紙",
+          "display": "塩化コバルト紙"
+        },
+        {
+          "value": "石灰水",
+          "display": "石灰水"
+        }
+      ],
+      "answer": "塩化コバルト紙",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科・化学変化と原子・分子（下書きNSU3）",
+        "sourceFile": "kiso_rika_kagaku.json"
+      }
+    }
+  ]
+}

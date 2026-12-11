@@ -1,0 +1,4672 @@
+{
+  "schemaVersion": 1,
+  "pack": {
+    "id": "study.content.nyushi_rika_seibutsu_keisan",
+    "version": 1,
+    "title": "高校入試 生物の計算",
+    "mode": "single",
+    "gradeBand": [
+      "中3"
+    ],
+    "settings": {
+      "choiceCount": 3,
+      "shuffleEachPresentation": true
+    },
+    "source": {
+      "path": "content/nyushi_rika_seibutsu_keisan.json",
+      "adoptionStatus": "DONE"
+    }
+  },
+  "items": [
+    {
+      "id": "nyushi_rika_seibutsu_keisan-001",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "遺伝の分離比",
+      "prompt": "Aa同士の子のAA:Aa:aa比は1:2:1。4個体ならAAは何個と考える？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "Aa同士ではAAの割合は全体の1/4なので、4÷4=1個体です。",
+      "choices": [
+        {
+          "value": "2個",
+          "display": "2個"
+        },
+        {
+          "value": "3個",
+          "display": "3個"
+        },
+        {
+          "value": "1個",
+          "display": "1個"
+        }
+      ],
+      "answer": "1個",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学理科教科書・高校入試の基本計算",
+        "sourceFile": "nyushi_rika_seibutsu_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_keisan-002",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "遺伝の分離比",
+      "prompt": "Aa同士の子のAA:Aa:aa比は1:2:1。8個体ならAaは何個と考える？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "Aa同士ではAaの割合は全体の1/2なので、8÷2=4個体です。",
+      "choices": [
+        {
+          "value": "4個",
+          "display": "4個"
+        },
+        {
+          "value": "2個",
+          "display": "2個"
+        },
+        {
+          "value": "6個",
+          "display": "6個"
+        }
+      ],
+      "answer": "4個",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学理科教科書・高校入試の基本計算",
+        "sourceFile": "nyushi_rika_seibutsu_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_keisan-003",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "遺伝の分離比",
+      "prompt": "Aa同士の子のAA:Aa:aa比は1:2:1。12個体ならaaは何個と考える？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "Aa同士ではaaの割合は全体の1/4なので、12÷4=3個体です。",
+      "choices": [
+        {
+          "value": "9個",
+          "display": "9個"
+        },
+        {
+          "value": "3個",
+          "display": "3個"
+        },
+        {
+          "value": "6個",
+          "display": "6個"
+        }
+      ],
+      "answer": "3個",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学理科教科書・高校入試の基本計算",
+        "sourceFile": "nyushi_rika_seibutsu_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_keisan-004",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "遺伝の分離比",
+      "prompt": "Aa同士の子のAA:Aa:aa比は1:2:1。16個体ならAAは何個と考える？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "Aa同士ではAAの割合は全体の1/4なので、16÷4=4個体です。",
+      "choices": [
+        {
+          "value": "8個",
+          "display": "8個"
+        },
+        {
+          "value": "12個",
+          "display": "12個"
+        },
+        {
+          "value": "4個",
+          "display": "4個"
+        }
+      ],
+      "answer": "4個",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学理科教科書・高校入試の基本計算",
+        "sourceFile": "nyushi_rika_seibutsu_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_keisan-005",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "遺伝の分離比",
+      "prompt": "Aa同士の子のAA:Aa:aa比は1:2:1。20個体ならAaは何個と考える？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "Aa同士ではAaの割合は全体の1/2なので、20÷2=10個体です。",
+      "choices": [
+        {
+          "value": "10個",
+          "display": "10個"
+        },
+        {
+          "value": "5個",
+          "display": "5個"
+        },
+        {
+          "value": "15個",
+          "display": "15個"
+        }
+      ],
+      "answer": "10個",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学理科教科書・高校入試の基本計算",
+        "sourceFile": "nyushi_rika_seibutsu_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_keisan-006",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "遺伝の分離比",
+      "prompt": "Aa同士の子のAA:Aa:aa比は1:2:1。24個体ならaaは何個と考える？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "Aa同士ではaaの割合は全体の1/4なので、24÷4=6個体です。",
+      "choices": [
+        {
+          "value": "18個",
+          "display": "18個"
+        },
+        {
+          "value": "6個",
+          "display": "6個"
+        },
+        {
+          "value": "12個",
+          "display": "12個"
+        }
+      ],
+      "answer": "6個",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学理科教科書・高校入試の基本計算",
+        "sourceFile": "nyushi_rika_seibutsu_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_keisan-007",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "遺伝の分離比",
+      "prompt": "Aa同士の子のAA:Aa:aa比は1:2:1。40個体ならAAは何個と考える？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "Aa同士ではAAの割合は全体の1/4なので、40÷4=10個体です。",
+      "choices": [
+        {
+          "value": "20個",
+          "display": "20個"
+        },
+        {
+          "value": "30個",
+          "display": "30個"
+        },
+        {
+          "value": "10個",
+          "display": "10個"
+        }
+      ],
+      "answer": "10個",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学理科教科書・高校入試の基本計算",
+        "sourceFile": "nyushi_rika_seibutsu_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_keisan-008",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "遺伝の分離比",
+      "prompt": "Aa同士の子のAA:Aa:aa比は1:2:1。100個体ならAaは何個と考える？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "Aa同士ではAaの割合は全体の1/2なので、100÷2=50個体です。",
+      "choices": [
+        {
+          "value": "50個",
+          "display": "50個"
+        },
+        {
+          "value": "25個",
+          "display": "25個"
+        },
+        {
+          "value": "75個",
+          "display": "75個"
+        }
+      ],
+      "answer": "50個",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学理科教科書・高校入試の基本計算",
+        "sourceFile": "nyushi_rika_seibutsu_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_keisan-009",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "遺伝の分離比",
+      "prompt": "Aa同士の子のAA:Aa:aa比は1:2:1。32個体ならaaは何個と考える？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "Aa同士ではaaの割合は全体の1/4なので、32÷4=8個体です。",
+      "choices": [
+        {
+          "value": "24個",
+          "display": "24個"
+        },
+        {
+          "value": "8個",
+          "display": "8個"
+        },
+        {
+          "value": "16個",
+          "display": "16個"
+        }
+      ],
+      "answer": "8個",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学理科教科書・高校入試の基本計算",
+        "sourceFile": "nyushi_rika_seibutsu_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_keisan-010",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "遺伝の分離比",
+      "prompt": "Aa同士の子のAA:Aa:aa比は1:2:1。60個体ならAAは何個と考える？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "Aa同士ではAAの割合は全体の1/4なので、60÷4=15個体です。",
+      "choices": [
+        {
+          "value": "30個",
+          "display": "30個"
+        },
+        {
+          "value": "45個",
+          "display": "45個"
+        },
+        {
+          "value": "15個",
+          "display": "15個"
+        }
+      ],
+      "answer": "15個",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学理科教科書・高校入試の基本計算",
+        "sourceFile": "nyushi_rika_seibutsu_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_keisan-011",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "遺伝の分離比",
+      "prompt": "Aa同士の子のAA:Aa:aa比は1:2:1。4個体ならAaは何個と考える？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "Aa同士ではAaの割合は全体の1/2なので、4÷2=2個体です。",
+      "choices": [
+        {
+          "value": "2個",
+          "display": "2個"
+        },
+        {
+          "value": "1個",
+          "display": "1個"
+        },
+        {
+          "value": "3個",
+          "display": "3個"
+        }
+      ],
+      "answer": "2個",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学理科教科書・高校入試の基本計算",
+        "sourceFile": "nyushi_rika_seibutsu_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_keisan-012",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "遺伝の分離比",
+      "prompt": "Aa同士の子のAA:Aa:aa比は1:2:1。8個体ならaaは何個と考える？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "Aa同士ではaaの割合は全体の1/4なので、8÷4=2個体です。",
+      "choices": [
+        {
+          "value": "6個",
+          "display": "6個"
+        },
+        {
+          "value": "2個",
+          "display": "2個"
+        },
+        {
+          "value": "4個",
+          "display": "4個"
+        }
+      ],
+      "answer": "2個",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学理科教科書・高校入試の基本計算",
+        "sourceFile": "nyushi_rika_seibutsu_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_keisan-013",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "遺伝の分離比",
+      "prompt": "Aa同士の子のAA:Aa:aa比は1:2:1。12個体ならAAは何個と考える？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "Aa同士ではAAの割合は全体の1/4なので、12÷4=3個体です。",
+      "choices": [
+        {
+          "value": "6個",
+          "display": "6個"
+        },
+        {
+          "value": "9個",
+          "display": "9個"
+        },
+        {
+          "value": "3個",
+          "display": "3個"
+        }
+      ],
+      "answer": "3個",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学理科教科書・高校入試の基本計算",
+        "sourceFile": "nyushi_rika_seibutsu_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_keisan-014",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "遺伝の分離比",
+      "prompt": "Aa同士の子のAA:Aa:aa比は1:2:1。16個体ならAaは何個と考える？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "Aa同士ではAaの割合は全体の1/2なので、16÷2=8個体です。",
+      "choices": [
+        {
+          "value": "8個",
+          "display": "8個"
+        },
+        {
+          "value": "4個",
+          "display": "4個"
+        },
+        {
+          "value": "12個",
+          "display": "12個"
+        }
+      ],
+      "answer": "8個",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学理科教科書・高校入試の基本計算",
+        "sourceFile": "nyushi_rika_seibutsu_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_keisan-015",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "遺伝の分離比",
+      "prompt": "Aa同士の子のAA:Aa:aa比は1:2:1。20個体ならaaは何個と考える？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "Aa同士ではaaの割合は全体の1/4なので、20÷4=5個体です。",
+      "choices": [
+        {
+          "value": "15個",
+          "display": "15個"
+        },
+        {
+          "value": "5個",
+          "display": "5個"
+        },
+        {
+          "value": "10個",
+          "display": "10個"
+        }
+      ],
+      "answer": "5個",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学理科教科書・高校入試の基本計算",
+        "sourceFile": "nyushi_rika_seibutsu_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_keisan-016",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "遺伝の分離比",
+      "prompt": "Aa同士の子のAA:Aa:aa比は1:2:1。24個体ならAAは何個と考える？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "Aa同士ではAAの割合は全体の1/4なので、24÷4=6個体です。",
+      "choices": [
+        {
+          "value": "12個",
+          "display": "12個"
+        },
+        {
+          "value": "18個",
+          "display": "18個"
+        },
+        {
+          "value": "6個",
+          "display": "6個"
+        }
+      ],
+      "answer": "6個",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学理科教科書・高校入試の基本計算",
+        "sourceFile": "nyushi_rika_seibutsu_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_keisan-017",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "遺伝の分離比",
+      "prompt": "Aa同士の子のAA:Aa:aa比は1:2:1。40個体ならAaは何個と考える？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "Aa同士ではAaの割合は全体の1/2なので、40÷2=20個体です。",
+      "choices": [
+        {
+          "value": "20個",
+          "display": "20個"
+        },
+        {
+          "value": "10個",
+          "display": "10個"
+        },
+        {
+          "value": "30個",
+          "display": "30個"
+        }
+      ],
+      "answer": "20個",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学理科教科書・高校入試の基本計算",
+        "sourceFile": "nyushi_rika_seibutsu_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_keisan-018",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "遺伝の分離比",
+      "prompt": "Aa同士の子のAA:Aa:aa比は1:2:1。100個体ならaaは何個と考える？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "Aa同士ではaaの割合は全体の1/4なので、100÷4=25個体です。",
+      "choices": [
+        {
+          "value": "75個",
+          "display": "75個"
+        },
+        {
+          "value": "25個",
+          "display": "25個"
+        },
+        {
+          "value": "50個",
+          "display": "50個"
+        }
+      ],
+      "answer": "25個",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学理科教科書・高校入試の基本計算",
+        "sourceFile": "nyushi_rika_seibutsu_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_keisan-019",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "遺伝の分離比",
+      "prompt": "Aa同士の子のAA:Aa:aa比は1:2:1。32個体ならAAは何個と考える？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "Aa同士ではAAの割合は全体の1/4なので、32÷4=8個体です。",
+      "choices": [
+        {
+          "value": "16個",
+          "display": "16個"
+        },
+        {
+          "value": "24個",
+          "display": "24個"
+        },
+        {
+          "value": "8個",
+          "display": "8個"
+        }
+      ],
+      "answer": "8個",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学理科教科書・高校入試の基本計算",
+        "sourceFile": "nyushi_rika_seibutsu_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_keisan-020",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "遺伝の分離比",
+      "prompt": "Aa同士の子のAA:Aa:aa比は1:2:1。60個体ならAaは何個と考える？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "Aa同士ではAaの割合は全体の1/2なので、60÷2=30個体です。",
+      "choices": [
+        {
+          "value": "30個",
+          "display": "30個"
+        },
+        {
+          "value": "15個",
+          "display": "15個"
+        },
+        {
+          "value": "45個",
+          "display": "45個"
+        }
+      ],
+      "answer": "30個",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学理科教科書・高校入試の基本計算",
+        "sourceFile": "nyushi_rika_seibutsu_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_keisan-021",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "遺伝の分離比",
+      "prompt": "Aa同士の子のAA:Aa:aa比は1:2:1。4個体ならaaは何個と考える？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "Aa同士ではaaの割合は全体の1/4なので、4÷4=1個体です。",
+      "choices": [
+        {
+          "value": "3個",
+          "display": "3個"
+        },
+        {
+          "value": "1個",
+          "display": "1個"
+        },
+        {
+          "value": "2個",
+          "display": "2個"
+        }
+      ],
+      "answer": "1個",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学理科教科書・高校入試の基本計算",
+        "sourceFile": "nyushi_rika_seibutsu_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_keisan-022",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "遺伝の分離比",
+      "prompt": "Aa同士の子のAA:Aa:aa比は1:2:1。8個体ならAAは何個と考える？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "Aa同士ではAAの割合は全体の1/4なので、8÷4=2個体です。",
+      "choices": [
+        {
+          "value": "4個",
+          "display": "4個"
+        },
+        {
+          "value": "6個",
+          "display": "6個"
+        },
+        {
+          "value": "2個",
+          "display": "2個"
+        }
+      ],
+      "answer": "2個",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学理科教科書・高校入試の基本計算",
+        "sourceFile": "nyushi_rika_seibutsu_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_keisan-023",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "遺伝の分離比",
+      "prompt": "Aa同士の子のAA:Aa:aa比は1:2:1。12個体ならAaは何個と考える？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "Aa同士ではAaの割合は全体の1/2なので、12÷2=6個体です。",
+      "choices": [
+        {
+          "value": "6個",
+          "display": "6個"
+        },
+        {
+          "value": "3個",
+          "display": "3個"
+        },
+        {
+          "value": "9個",
+          "display": "9個"
+        }
+      ],
+      "answer": "6個",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学理科教科書・高校入試の基本計算",
+        "sourceFile": "nyushi_rika_seibutsu_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_keisan-024",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "遺伝の分離比",
+      "prompt": "Aa同士の子のAA:Aa:aa比は1:2:1。16個体ならaaは何個と考える？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "Aa同士ではaaの割合は全体の1/4なので、16÷4=4個体です。",
+      "choices": [
+        {
+          "value": "12個",
+          "display": "12個"
+        },
+        {
+          "value": "4個",
+          "display": "4個"
+        },
+        {
+          "value": "8個",
+          "display": "8個"
+        }
+      ],
+      "answer": "4個",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学理科教科書・高校入試の基本計算",
+        "sourceFile": "nyushi_rika_seibutsu_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_keisan-025",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "遺伝の分離比",
+      "prompt": "Aa同士の子のAA:Aa:aa比は1:2:1。20個体ならAAは何個と考える？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "Aa同士ではAAの割合は全体の1/4なので、20÷4=5個体です。",
+      "choices": [
+        {
+          "value": "10個",
+          "display": "10個"
+        },
+        {
+          "value": "15個",
+          "display": "15個"
+        },
+        {
+          "value": "5個",
+          "display": "5個"
+        }
+      ],
+      "answer": "5個",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学理科教科書・高校入試の基本計算",
+        "sourceFile": "nyushi_rika_seibutsu_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_keisan-026",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "遺伝の分離比",
+      "prompt": "Aa同士の子のAA:Aa:aa比は1:2:1。24個体ならAaは何個と考える？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "Aa同士ではAaの割合は全体の1/2なので、24÷2=12個体です。",
+      "choices": [
+        {
+          "value": "12個",
+          "display": "12個"
+        },
+        {
+          "value": "6個",
+          "display": "6個"
+        },
+        {
+          "value": "18個",
+          "display": "18個"
+        }
+      ],
+      "answer": "12個",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学理科教科書・高校入試の基本計算",
+        "sourceFile": "nyushi_rika_seibutsu_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_keisan-027",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "遺伝の分離比",
+      "prompt": "Aa同士の子のAA:Aa:aa比は1:2:1。40個体ならaaは何個と考える？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "Aa同士ではaaの割合は全体の1/4なので、40÷4=10個体です。",
+      "choices": [
+        {
+          "value": "30個",
+          "display": "30個"
+        },
+        {
+          "value": "10個",
+          "display": "10個"
+        },
+        {
+          "value": "20個",
+          "display": "20個"
+        }
+      ],
+      "answer": "10個",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学理科教科書・高校入試の基本計算",
+        "sourceFile": "nyushi_rika_seibutsu_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_keisan-028",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "遺伝の分離比",
+      "prompt": "Aa同士の子のAA:Aa:aa比は1:2:1。100個体ならAAは何個と考える？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "Aa同士ではAAの割合は全体の1/4なので、100÷4=25個体です。",
+      "choices": [
+        {
+          "value": "50個",
+          "display": "50個"
+        },
+        {
+          "value": "75個",
+          "display": "75個"
+        },
+        {
+          "value": "25個",
+          "display": "25個"
+        }
+      ],
+      "answer": "25個",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学理科教科書・高校入試の基本計算",
+        "sourceFile": "nyushi_rika_seibutsu_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_keisan-029",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "遺伝の分離比",
+      "prompt": "Aa同士の子のAA:Aa:aa比は1:2:1。32個体ならAaは何個と考える？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "Aa同士ではAaの割合は全体の1/2なので、32÷2=16個体です。",
+      "choices": [
+        {
+          "value": "16個",
+          "display": "16個"
+        },
+        {
+          "value": "8個",
+          "display": "8個"
+        },
+        {
+          "value": "24個",
+          "display": "24個"
+        }
+      ],
+      "answer": "16個",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学理科教科書・高校入試の基本計算",
+        "sourceFile": "nyushi_rika_seibutsu_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_keisan-030",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "遺伝の分離比",
+      "prompt": "Aa同士の子のAA:Aa:aa比は1:2:1。60個体ならaaは何個と考える？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "Aa同士ではaaの割合は全体の1/4なので、60÷4=15個体です。",
+      "choices": [
+        {
+          "value": "45個",
+          "display": "45個"
+        },
+        {
+          "value": "15個",
+          "display": "15個"
+        },
+        {
+          "value": "30個",
+          "display": "30個"
+        }
+      ],
+      "answer": "15個",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学理科教科書・高校入試の基本計算",
+        "sourceFile": "nyushi_rika_seibutsu_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_keisan-031",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "蒸散量",
+      "prompt": "鉢植え2株を同時間測定。土面を覆い、葉裏以外の蒸散は同量。葉裏にワセリンを塗らない株は6g減、塗ると2g減。葉裏分は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "土面を覆い、葉裏以外の蒸散量も同じとします。葉裏にワセリンを塗ると蒸散が防がれ、差の6−2=4gが葉裏分です。",
+      "choices": [
+        {
+          "value": "6g",
+          "display": "6g"
+        },
+        {
+          "value": "2g",
+          "display": "2g"
+        },
+        {
+          "value": "4g",
+          "display": "4g"
+        }
+      ],
+      "answer": "4g",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学理科教科書・高校入試の基本計算",
+        "sourceFile": "nyushi_rika_seibutsu_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_keisan-032",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "蒸散量",
+      "prompt": "葉全体の蒸散が6gで表:裏＝1:2。表側の量は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "表側は全体の3分の1なので、6÷3=2gです。",
+      "choices": [
+        {
+          "value": "2g",
+          "display": "2g"
+        },
+        {
+          "value": "3g",
+          "display": "3g"
+        },
+        {
+          "value": "4g",
+          "display": "4g"
+        }
+      ],
+      "answer": "2g",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学理科教科書・高校入試の基本計算",
+        "sourceFile": "nyushi_rika_seibutsu_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_keisan-033",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "蒸散量",
+      "prompt": "葉と茎の蒸散量は計8g、茎は全体の4分の1。葉は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "茎は2gなので、葉は8−2=6gです。",
+      "choices": [
+        {
+          "value": "8g",
+          "display": "8g"
+        },
+        {
+          "value": "6g",
+          "display": "6g"
+        },
+        {
+          "value": "2g",
+          "display": "2g"
+        }
+      ],
+      "answer": "6g",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学理科教科書・高校入試の基本計算",
+        "sourceFile": "nyushi_rika_seibutsu_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_keisan-034",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "蒸散量",
+      "prompt": "鉢植え2株を同時間測定。土面を覆い、葉裏以外の蒸散は同量。葉裏にワセリンを塗らない株は9g減、塗ると3g減。葉裏分は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "土面を覆い、葉裏以外の蒸散量も同じとします。葉裏にワセリンを塗ると蒸散が防がれ、差の9−3=6gが葉裏分です。",
+      "choices": [
+        {
+          "value": "9g",
+          "display": "9g"
+        },
+        {
+          "value": "3g",
+          "display": "3g"
+        },
+        {
+          "value": "6g",
+          "display": "6g"
+        }
+      ],
+      "answer": "6g",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学理科教科書・高校入試の基本計算",
+        "sourceFile": "nyushi_rika_seibutsu_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_keisan-035",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "蒸散量",
+      "prompt": "葉全体の蒸散が9gで表:裏＝1:2。表側の量は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "表側は全体の3分の1なので、9÷3=3gです。",
+      "choices": [
+        {
+          "value": "3g",
+          "display": "3g"
+        },
+        {
+          "value": "4g",
+          "display": "4g"
+        },
+        {
+          "value": "6g",
+          "display": "6g"
+        }
+      ],
+      "answer": "3g",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学理科教科書・高校入試の基本計算",
+        "sourceFile": "nyushi_rika_seibutsu_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_keisan-036",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "蒸散量",
+      "prompt": "葉と茎の蒸散量は計12g、茎は全体の4分の1。葉は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "茎は3gなので、葉は12−3=9gです。",
+      "choices": [
+        {
+          "value": "12g",
+          "display": "12g"
+        },
+        {
+          "value": "9g",
+          "display": "9g"
+        },
+        {
+          "value": "3g",
+          "display": "3g"
+        }
+      ],
+      "answer": "9g",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学理科教科書・高校入試の基本計算",
+        "sourceFile": "nyushi_rika_seibutsu_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_keisan-037",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "蒸散量",
+      "prompt": "鉢植え2株を同時間測定。土面を覆い、葉裏以外の蒸散は同量。葉裏にワセリンを塗らない株は12g減、塗ると4g減。葉裏分は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "土面を覆い、葉裏以外の蒸散量も同じとします。葉裏にワセリンを塗ると蒸散が防がれ、差の12−4=8gが葉裏分です。",
+      "choices": [
+        {
+          "value": "12g",
+          "display": "12g"
+        },
+        {
+          "value": "4g",
+          "display": "4g"
+        },
+        {
+          "value": "8g",
+          "display": "8g"
+        }
+      ],
+      "answer": "8g",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学理科教科書・高校入試の基本計算",
+        "sourceFile": "nyushi_rika_seibutsu_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_keisan-038",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "蒸散量",
+      "prompt": "葉全体の蒸散が12gで表:裏＝1:2。表側の量は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "表側は全体の3分の1なので、12÷3=4gです。",
+      "choices": [
+        {
+          "value": "4g",
+          "display": "4g"
+        },
+        {
+          "value": "6g",
+          "display": "6g"
+        },
+        {
+          "value": "8g",
+          "display": "8g"
+        }
+      ],
+      "answer": "4g",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学理科教科書・高校入試の基本計算",
+        "sourceFile": "nyushi_rika_seibutsu_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_keisan-039",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "蒸散量",
+      "prompt": "葉と茎の蒸散量は計16g、茎は全体の4分の1。葉は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "茎は4gなので、葉は16−4=12gです。",
+      "choices": [
+        {
+          "value": "16g",
+          "display": "16g"
+        },
+        {
+          "value": "12g",
+          "display": "12g"
+        },
+        {
+          "value": "4g",
+          "display": "4g"
+        }
+      ],
+      "answer": "12g",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学理科教科書・高校入試の基本計算",
+        "sourceFile": "nyushi_rika_seibutsu_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_keisan-040",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "蒸散量",
+      "prompt": "鉢植え2株を同時間測定。土面を覆い、葉裏以外の蒸散は同量。葉裏にワセリンを塗らない株は15g減、塗ると5g減。葉裏分は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "土面を覆い、葉裏以外の蒸散量も同じとします。葉裏にワセリンを塗ると蒸散が防がれ、差の15−5=10gが葉裏分です。",
+      "choices": [
+        {
+          "value": "15g",
+          "display": "15g"
+        },
+        {
+          "value": "5g",
+          "display": "5g"
+        },
+        {
+          "value": "10g",
+          "display": "10g"
+        }
+      ],
+      "answer": "10g",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学理科教科書・高校入試の基本計算",
+        "sourceFile": "nyushi_rika_seibutsu_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_keisan-041",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "蒸散量",
+      "prompt": "葉全体の蒸散が15gで表:裏＝1:2。表側の量は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "表側は全体の3分の1なので、15÷3=5gです。",
+      "choices": [
+        {
+          "value": "5g",
+          "display": "5g"
+        },
+        {
+          "value": "7g",
+          "display": "7g"
+        },
+        {
+          "value": "10g",
+          "display": "10g"
+        }
+      ],
+      "answer": "5g",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学理科教科書・高校入試の基本計算",
+        "sourceFile": "nyushi_rika_seibutsu_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_keisan-042",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "蒸散量",
+      "prompt": "葉と茎の蒸散量は計20g、茎は全体の4分の1。葉は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "茎は5gなので、葉は20−5=15gです。",
+      "choices": [
+        {
+          "value": "20g",
+          "display": "20g"
+        },
+        {
+          "value": "15g",
+          "display": "15g"
+        },
+        {
+          "value": "5g",
+          "display": "5g"
+        }
+      ],
+      "answer": "15g",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学理科教科書・高校入試の基本計算",
+        "sourceFile": "nyushi_rika_seibutsu_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_keisan-043",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "蒸散量",
+      "prompt": "鉢植え2株を同時間測定。土面を覆い、葉裏以外の蒸散は同量。葉裏にワセリンを塗らない株は18g減、塗ると6g減。葉裏分は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "土面を覆い、葉裏以外の蒸散量も同じとします。葉裏にワセリンを塗ると蒸散が防がれ、差の18−6=12gが葉裏分です。",
+      "choices": [
+        {
+          "value": "18g",
+          "display": "18g"
+        },
+        {
+          "value": "6g",
+          "display": "6g"
+        },
+        {
+          "value": "12g",
+          "display": "12g"
+        }
+      ],
+      "answer": "12g",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学理科教科書・高校入試の基本計算",
+        "sourceFile": "nyushi_rika_seibutsu_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_keisan-044",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "蒸散量",
+      "prompt": "葉全体の蒸散が18gで表:裏＝1:2。表側の量は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "表側は全体の3分の1なので、18÷3=6gです。",
+      "choices": [
+        {
+          "value": "6g",
+          "display": "6g"
+        },
+        {
+          "value": "9g",
+          "display": "9g"
+        },
+        {
+          "value": "12g",
+          "display": "12g"
+        }
+      ],
+      "answer": "6g",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学理科教科書・高校入試の基本計算",
+        "sourceFile": "nyushi_rika_seibutsu_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_keisan-045",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "蒸散量",
+      "prompt": "葉と茎の蒸散量は計24g、茎は全体の4分の1。葉は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "茎は6gなので、葉は24−6=18gです。",
+      "choices": [
+        {
+          "value": "24g",
+          "display": "24g"
+        },
+        {
+          "value": "18g",
+          "display": "18g"
+        },
+        {
+          "value": "6g",
+          "display": "6g"
+        }
+      ],
+      "answer": "18g",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学理科教科書・高校入試の基本計算",
+        "sourceFile": "nyushi_rika_seibutsu_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_keisan-046",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "蒸散量",
+      "prompt": "鉢植え2株を同時間測定。土面を覆い、葉裏以外の蒸散は同量。葉裏にワセリンを塗らない株は8g減、塗ると2g減。葉裏分は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "土面を覆い、葉裏以外の蒸散量も同じとします。葉裏にワセリンを塗ると蒸散が防がれ、差の8−2=6gが葉裏分です。",
+      "choices": [
+        {
+          "value": "8g",
+          "display": "8g"
+        },
+        {
+          "value": "2g",
+          "display": "2g"
+        },
+        {
+          "value": "6g",
+          "display": "6g"
+        }
+      ],
+      "answer": "6g",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学理科教科書・高校入試の基本計算",
+        "sourceFile": "nyushi_rika_seibutsu_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_keisan-047",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "蒸散量",
+      "prompt": "葉全体の蒸散が21gで表:裏＝1:2。表側の量は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "表側は全体の3分の1なので、21÷3=7gです。",
+      "choices": [
+        {
+          "value": "7g",
+          "display": "7g"
+        },
+        {
+          "value": "10g",
+          "display": "10g"
+        },
+        {
+          "value": "14g",
+          "display": "14g"
+        }
+      ],
+      "answer": "7g",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学理科教科書・高校入試の基本計算",
+        "sourceFile": "nyushi_rika_seibutsu_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_keisan-048",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "蒸散量",
+      "prompt": "葉と茎の蒸散量は計28g、茎は全体の4分の1。葉は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "茎は7gなので、葉は28−7=21gです。",
+      "choices": [
+        {
+          "value": "28g",
+          "display": "28g"
+        },
+        {
+          "value": "21g",
+          "display": "21g"
+        },
+        {
+          "value": "7g",
+          "display": "7g"
+        }
+      ],
+      "answer": "21g",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学理科教科書・高校入試の基本計算",
+        "sourceFile": "nyushi_rika_seibutsu_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_keisan-049",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "蒸散量",
+      "prompt": "鉢植え2株を同時間測定。土面を覆い、葉裏以外の蒸散は同量。葉裏にワセリンを塗らない株は11g減、塗ると3g減。葉裏分は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "土面を覆い、葉裏以外の蒸散量も同じとします。葉裏にワセリンを塗ると蒸散が防がれ、差の11−3=8gが葉裏分です。",
+      "choices": [
+        {
+          "value": "11g",
+          "display": "11g"
+        },
+        {
+          "value": "3g",
+          "display": "3g"
+        },
+        {
+          "value": "8g",
+          "display": "8g"
+        }
+      ],
+      "answer": "8g",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学理科教科書・高校入試の基本計算",
+        "sourceFile": "nyushi_rika_seibutsu_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_keisan-050",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "蒸散量",
+      "prompt": "葉全体の蒸散が24gで表:裏＝1:2。表側の量は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "表側は全体の3分の1なので、24÷3=8gです。",
+      "choices": [
+        {
+          "value": "8g",
+          "display": "8g"
+        },
+        {
+          "value": "12g",
+          "display": "12g"
+        },
+        {
+          "value": "16g",
+          "display": "16g"
+        }
+      ],
+      "answer": "8g",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学理科教科書・高校入試の基本計算",
+        "sourceFile": "nyushi_rika_seibutsu_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_keisan-051",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "蒸散量",
+      "prompt": "葉と茎の蒸散量は計32g、茎は全体の4分の1。葉は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "茎は8gなので、葉は32−8=24gです。",
+      "choices": [
+        {
+          "value": "32g",
+          "display": "32g"
+        },
+        {
+          "value": "24g",
+          "display": "24g"
+        },
+        {
+          "value": "8g",
+          "display": "8g"
+        }
+      ],
+      "answer": "24g",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学理科教科書・高校入試の基本計算",
+        "sourceFile": "nyushi_rika_seibutsu_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_keisan-052",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "蒸散量",
+      "prompt": "鉢植え2株を同時間測定。土面を覆い、葉裏以外の蒸散は同量。葉裏にワセリンを塗らない株は14g減、塗ると4g減。葉裏分は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "土面を覆い、葉裏以外の蒸散量も同じとします。葉裏にワセリンを塗ると蒸散が防がれ、差の14−4=10gが葉裏分です。",
+      "choices": [
+        {
+          "value": "14g",
+          "display": "14g"
+        },
+        {
+          "value": "4g",
+          "display": "4g"
+        },
+        {
+          "value": "10g",
+          "display": "10g"
+        }
+      ],
+      "answer": "10g",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学理科教科書・高校入試の基本計算",
+        "sourceFile": "nyushi_rika_seibutsu_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_keisan-053",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "蒸散量",
+      "prompt": "葉全体の蒸散が27gで表:裏＝1:2。表側の量は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "表側は全体の3分の1なので、27÷3=9gです。",
+      "choices": [
+        {
+          "value": "9g",
+          "display": "9g"
+        },
+        {
+          "value": "13g",
+          "display": "13g"
+        },
+        {
+          "value": "18g",
+          "display": "18g"
+        }
+      ],
+      "answer": "9g",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学理科教科書・高校入試の基本計算",
+        "sourceFile": "nyushi_rika_seibutsu_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_keisan-054",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "蒸散量",
+      "prompt": "葉と茎の蒸散量は計36g、茎は全体の4分の1。葉は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "茎は9gなので、葉は36−9=27gです。",
+      "choices": [
+        {
+          "value": "36g",
+          "display": "36g"
+        },
+        {
+          "value": "27g",
+          "display": "27g"
+        },
+        {
+          "value": "9g",
+          "display": "9g"
+        }
+      ],
+      "answer": "27g",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学理科教科書・高校入試の基本計算",
+        "sourceFile": "nyushi_rika_seibutsu_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_keisan-055",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "蒸散量",
+      "prompt": "鉢植え2株を同時間測定。土面を覆い、葉裏以外の蒸散は同量。葉裏にワセリンを塗らない株は17g減、塗ると5g減。葉裏分は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "土面を覆い、葉裏以外の蒸散量も同じとします。葉裏にワセリンを塗ると蒸散が防がれ、差の17−5=12gが葉裏分です。",
+      "choices": [
+        {
+          "value": "17g",
+          "display": "17g"
+        },
+        {
+          "value": "5g",
+          "display": "5g"
+        },
+        {
+          "value": "12g",
+          "display": "12g"
+        }
+      ],
+      "answer": "12g",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学理科教科書・高校入試の基本計算",
+        "sourceFile": "nyushi_rika_seibutsu_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_keisan-056",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "蒸散量",
+      "prompt": "葉全体の蒸散が30gで表:裏＝1:2。表側の量は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "表側は全体の3分の1なので、30÷3=10gです。",
+      "choices": [
+        {
+          "value": "10g",
+          "display": "10g"
+        },
+        {
+          "value": "15g",
+          "display": "15g"
+        },
+        {
+          "value": "20g",
+          "display": "20g"
+        }
+      ],
+      "answer": "10g",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学理科教科書・高校入試の基本計算",
+        "sourceFile": "nyushi_rika_seibutsu_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_keisan-057",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "蒸散量",
+      "prompt": "葉と茎の蒸散量は計40g、茎は全体の4分の1。葉は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "茎は10gなので、葉は40−10=30gです。",
+      "choices": [
+        {
+          "value": "40g",
+          "display": "40g"
+        },
+        {
+          "value": "30g",
+          "display": "30g"
+        },
+        {
+          "value": "10g",
+          "display": "10g"
+        }
+      ],
+      "answer": "30g",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学理科教科書・高校入試の基本計算",
+        "sourceFile": "nyushi_rika_seibutsu_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_keisan-058",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "蒸散量",
+      "prompt": "鉢植え2株を同時間測定。土面を覆い、葉裏以外の蒸散は同量。葉裏にワセリンを塗らない株は10g減、塗ると6g減。葉裏分は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "土面を覆い、葉裏以外の蒸散量も同じとします。葉裏にワセリンを塗ると蒸散が防がれ、差の10−6=4gが葉裏分です。",
+      "choices": [
+        {
+          "value": "10g",
+          "display": "10g"
+        },
+        {
+          "value": "6g",
+          "display": "6g"
+        },
+        {
+          "value": "4g",
+          "display": "4g"
+        }
+      ],
+      "answer": "4g",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学理科教科書・高校入試の基本計算",
+        "sourceFile": "nyushi_rika_seibutsu_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_keisan-059",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "蒸散量",
+      "prompt": "葉全体の蒸散が33gで表:裏＝1:2。表側の量は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "表側は全体の3分の1なので、33÷3=11gです。",
+      "choices": [
+        {
+          "value": "11g",
+          "display": "11g"
+        },
+        {
+          "value": "16g",
+          "display": "16g"
+        },
+        {
+          "value": "22g",
+          "display": "22g"
+        }
+      ],
+      "answer": "11g",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学理科教科書・高校入試の基本計算",
+        "sourceFile": "nyushi_rika_seibutsu_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_keisan-060",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "蒸散量",
+      "prompt": "葉と茎の蒸散量は計44g、茎は全体の4分の1。葉は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "茎は11gなので、葉は44−11=33gです。",
+      "choices": [
+        {
+          "value": "44g",
+          "display": "44g"
+        },
+        {
+          "value": "33g",
+          "display": "33g"
+        },
+        {
+          "value": "11g",
+          "display": "11g"
+        }
+      ],
+      "answer": "33g",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学理科教科書・高校入試の基本計算",
+        "sourceFile": "nyushi_rika_seibutsu_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_keisan-061",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "細胞分裂",
+      "prompt": "細胞1個が全て分裂を1回くり返すと、何個？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "1回ごとに2倍になり、1×2^1=2個です。",
+      "choices": [
+        {
+          "value": "4個",
+          "display": "4個"
+        },
+        {
+          "value": "3個",
+          "display": "3個"
+        },
+        {
+          "value": "2個",
+          "display": "2個"
+        }
+      ],
+      "answer": "2個",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学理科教科書・高校入試の基本計算",
+        "sourceFile": "nyushi_rika_seibutsu_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_keisan-062",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "細胞分裂",
+      "prompt": "細胞2個が全て分裂を1回くり返すと、何個？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "1回ごとに2倍になり、2×2^1=4個です。",
+      "choices": [
+        {
+          "value": "4個",
+          "display": "4個"
+        },
+        {
+          "value": "8個",
+          "display": "8個"
+        },
+        {
+          "value": "6個",
+          "display": "6個"
+        }
+      ],
+      "answer": "4個",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学理科教科書・高校入試の基本計算",
+        "sourceFile": "nyushi_rika_seibutsu_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_keisan-063",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "細胞分裂",
+      "prompt": "細胞3個が全て分裂を1回くり返すと、何個？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "1回ごとに2倍になり、3×2^1=6個です。",
+      "choices": [
+        {
+          "value": "9個",
+          "display": "9個"
+        },
+        {
+          "value": "6個",
+          "display": "6個"
+        },
+        {
+          "value": "12個",
+          "display": "12個"
+        }
+      ],
+      "answer": "6個",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学理科教科書・高校入試の基本計算",
+        "sourceFile": "nyushi_rika_seibutsu_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_keisan-064",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "細胞分裂",
+      "prompt": "細胞4個が全て分裂を1回くり返すと、何個？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "1回ごとに2倍になり、4×2^1=8個です。",
+      "choices": [
+        {
+          "value": "16個",
+          "display": "16個"
+        },
+        {
+          "value": "12個",
+          "display": "12個"
+        },
+        {
+          "value": "8個",
+          "display": "8個"
+        }
+      ],
+      "answer": "8個",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学理科教科書・高校入試の基本計算",
+        "sourceFile": "nyushi_rika_seibutsu_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_keisan-065",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "細胞分裂",
+      "prompt": "細胞5個が全て分裂を1回くり返すと、何個？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "1回ごとに2倍になり、5×2^1=10個です。",
+      "choices": [
+        {
+          "value": "10個",
+          "display": "10個"
+        },
+        {
+          "value": "20個",
+          "display": "20個"
+        },
+        {
+          "value": "15個",
+          "display": "15個"
+        }
+      ],
+      "answer": "10個",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学理科教科書・高校入試の基本計算",
+        "sourceFile": "nyushi_rika_seibutsu_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_keisan-066",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "細胞分裂",
+      "prompt": "細胞6個が全て分裂を1回くり返すと、何個？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "1回ごとに2倍になり、6×2^1=12個です。",
+      "choices": [
+        {
+          "value": "18個",
+          "display": "18個"
+        },
+        {
+          "value": "12個",
+          "display": "12個"
+        },
+        {
+          "value": "24個",
+          "display": "24個"
+        }
+      ],
+      "answer": "12個",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学理科教科書・高校入試の基本計算",
+        "sourceFile": "nyushi_rika_seibutsu_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_keisan-067",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "細胞分裂",
+      "prompt": "細胞7個が全て分裂を1回くり返すと、何個？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "1回ごとに2倍になり、7×2^1=14個です。",
+      "choices": [
+        {
+          "value": "28個",
+          "display": "28個"
+        },
+        {
+          "value": "21個",
+          "display": "21個"
+        },
+        {
+          "value": "14個",
+          "display": "14個"
+        }
+      ],
+      "answer": "14個",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学理科教科書・高校入試の基本計算",
+        "sourceFile": "nyushi_rika_seibutsu_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_keisan-068",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "細胞分裂",
+      "prompt": "細胞8個が全て分裂を1回くり返すと、何個？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "1回ごとに2倍になり、8×2^1=16個です。",
+      "choices": [
+        {
+          "value": "16個",
+          "display": "16個"
+        },
+        {
+          "value": "32個",
+          "display": "32個"
+        },
+        {
+          "value": "24個",
+          "display": "24個"
+        }
+      ],
+      "answer": "16個",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学理科教科書・高校入試の基本計算",
+        "sourceFile": "nyushi_rika_seibutsu_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_keisan-069",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "細胞分裂",
+      "prompt": "細胞9個が全て分裂を1回くり返すと、何個？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "1回ごとに2倍になり、9×2^1=18個です。",
+      "choices": [
+        {
+          "value": "27個",
+          "display": "27個"
+        },
+        {
+          "value": "18個",
+          "display": "18個"
+        },
+        {
+          "value": "36個",
+          "display": "36個"
+        }
+      ],
+      "answer": "18個",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学理科教科書・高校入試の基本計算",
+        "sourceFile": "nyushi_rika_seibutsu_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_keisan-070",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "細胞分裂",
+      "prompt": "細胞10個が全て分裂を1回くり返すと、何個？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "1回ごとに2倍になり、10×2^1=20個です。",
+      "choices": [
+        {
+          "value": "40個",
+          "display": "40個"
+        },
+        {
+          "value": "30個",
+          "display": "30個"
+        },
+        {
+          "value": "20個",
+          "display": "20個"
+        }
+      ],
+      "answer": "20個",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学理科教科書・高校入試の基本計算",
+        "sourceFile": "nyushi_rika_seibutsu_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_keisan-071",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "細胞分裂",
+      "prompt": "細胞1個が全て分裂を2回くり返すと、何個？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "1回ごとに2倍になり、1×2^2=4個です。",
+      "choices": [
+        {
+          "value": "4個",
+          "display": "4個"
+        },
+        {
+          "value": "8個",
+          "display": "8個"
+        },
+        {
+          "value": "5個",
+          "display": "5個"
+        }
+      ],
+      "answer": "4個",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学理科教科書・高校入試の基本計算",
+        "sourceFile": "nyushi_rika_seibutsu_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_keisan-072",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "細胞分裂",
+      "prompt": "細胞2個が全て分裂を2回くり返すと、何個？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "1回ごとに2倍になり、2×2^2=8個です。",
+      "choices": [
+        {
+          "value": "10個",
+          "display": "10個"
+        },
+        {
+          "value": "8個",
+          "display": "8個"
+        },
+        {
+          "value": "16個",
+          "display": "16個"
+        }
+      ],
+      "answer": "8個",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学理科教科書・高校入試の基本計算",
+        "sourceFile": "nyushi_rika_seibutsu_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_keisan-073",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "細胞分裂",
+      "prompt": "細胞3個が全て分裂を2回くり返すと、何個？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "1回ごとに2倍になり、3×2^2=12個です。",
+      "choices": [
+        {
+          "value": "24個",
+          "display": "24個"
+        },
+        {
+          "value": "15個",
+          "display": "15個"
+        },
+        {
+          "value": "12個",
+          "display": "12個"
+        }
+      ],
+      "answer": "12個",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学理科教科書・高校入試の基本計算",
+        "sourceFile": "nyushi_rika_seibutsu_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_keisan-074",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "細胞分裂",
+      "prompt": "細胞4個が全て分裂を2回くり返すと、何個？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "1回ごとに2倍になり、4×2^2=16個です。",
+      "choices": [
+        {
+          "value": "16個",
+          "display": "16個"
+        },
+        {
+          "value": "32個",
+          "display": "32個"
+        },
+        {
+          "value": "20個",
+          "display": "20個"
+        }
+      ],
+      "answer": "16個",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学理科教科書・高校入試の基本計算",
+        "sourceFile": "nyushi_rika_seibutsu_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_keisan-075",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "細胞分裂",
+      "prompt": "細胞5個が全て分裂を2回くり返すと、何個？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "1回ごとに2倍になり、5×2^2=20個です。",
+      "choices": [
+        {
+          "value": "25個",
+          "display": "25個"
+        },
+        {
+          "value": "20個",
+          "display": "20個"
+        },
+        {
+          "value": "40個",
+          "display": "40個"
+        }
+      ],
+      "answer": "20個",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学理科教科書・高校入試の基本計算",
+        "sourceFile": "nyushi_rika_seibutsu_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_keisan-076",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "細胞分裂",
+      "prompt": "細胞6個が全て分裂を2回くり返すと、何個？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "1回ごとに2倍になり、6×2^2=24個です。",
+      "choices": [
+        {
+          "value": "48個",
+          "display": "48個"
+        },
+        {
+          "value": "30個",
+          "display": "30個"
+        },
+        {
+          "value": "24個",
+          "display": "24個"
+        }
+      ],
+      "answer": "24個",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学理科教科書・高校入試の基本計算",
+        "sourceFile": "nyushi_rika_seibutsu_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_keisan-077",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "細胞分裂",
+      "prompt": "細胞7個が全て分裂を2回くり返すと、何個？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "1回ごとに2倍になり、7×2^2=28個です。",
+      "choices": [
+        {
+          "value": "28個",
+          "display": "28個"
+        },
+        {
+          "value": "56個",
+          "display": "56個"
+        },
+        {
+          "value": "35個",
+          "display": "35個"
+        }
+      ],
+      "answer": "28個",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学理科教科書・高校入試の基本計算",
+        "sourceFile": "nyushi_rika_seibutsu_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_keisan-078",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "細胞分裂",
+      "prompt": "細胞8個が全て分裂を2回くり返すと、何個？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "1回ごとに2倍になり、8×2^2=32個です。",
+      "choices": [
+        {
+          "value": "40個",
+          "display": "40個"
+        },
+        {
+          "value": "32個",
+          "display": "32個"
+        },
+        {
+          "value": "64個",
+          "display": "64個"
+        }
+      ],
+      "answer": "32個",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学理科教科書・高校入試の基本計算",
+        "sourceFile": "nyushi_rika_seibutsu_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_keisan-079",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "細胞分裂",
+      "prompt": "細胞9個が全て分裂を2回くり返すと、何個？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "1回ごとに2倍になり、9×2^2=36個です。",
+      "choices": [
+        {
+          "value": "72個",
+          "display": "72個"
+        },
+        {
+          "value": "45個",
+          "display": "45個"
+        },
+        {
+          "value": "36個",
+          "display": "36個"
+        }
+      ],
+      "answer": "36個",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学理科教科書・高校入試の基本計算",
+        "sourceFile": "nyushi_rika_seibutsu_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_keisan-080",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "細胞分裂",
+      "prompt": "細胞10個が全て分裂を2回くり返すと、何個？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "1回ごとに2倍になり、10×2^2=40個です。",
+      "choices": [
+        {
+          "value": "40個",
+          "display": "40個"
+        },
+        {
+          "value": "80個",
+          "display": "80個"
+        },
+        {
+          "value": "50個",
+          "display": "50個"
+        }
+      ],
+      "answer": "40個",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学理科教科書・高校入試の基本計算",
+        "sourceFile": "nyushi_rika_seibutsu_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_keisan-081",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "細胞分裂",
+      "prompt": "細胞1個が全て分裂を3回くり返すと、何個？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "1回ごとに2倍になり、1×2^3=8個です。",
+      "choices": [
+        {
+          "value": "9個",
+          "display": "9個"
+        },
+        {
+          "value": "8個",
+          "display": "8個"
+        },
+        {
+          "value": "16個",
+          "display": "16個"
+        }
+      ],
+      "answer": "8個",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学理科教科書・高校入試の基本計算",
+        "sourceFile": "nyushi_rika_seibutsu_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_keisan-082",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "細胞分裂",
+      "prompt": "細胞2個が全て分裂を3回くり返すと、何個？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "1回ごとに2倍になり、2×2^3=16個です。",
+      "choices": [
+        {
+          "value": "32個",
+          "display": "32個"
+        },
+        {
+          "value": "18個",
+          "display": "18個"
+        },
+        {
+          "value": "16個",
+          "display": "16個"
+        }
+      ],
+      "answer": "16個",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学理科教科書・高校入試の基本計算",
+        "sourceFile": "nyushi_rika_seibutsu_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_keisan-083",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "細胞分裂",
+      "prompt": "細胞3個が全て分裂を3回くり返すと、何個？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "1回ごとに2倍になり、3×2^3=24個です。",
+      "choices": [
+        {
+          "value": "24個",
+          "display": "24個"
+        },
+        {
+          "value": "48個",
+          "display": "48個"
+        },
+        {
+          "value": "27個",
+          "display": "27個"
+        }
+      ],
+      "answer": "24個",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学理科教科書・高校入試の基本計算",
+        "sourceFile": "nyushi_rika_seibutsu_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_keisan-084",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "細胞分裂",
+      "prompt": "細胞4個が全て分裂を3回くり返すと、何個？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "1回ごとに2倍になり、4×2^3=32個です。",
+      "choices": [
+        {
+          "value": "36個",
+          "display": "36個"
+        },
+        {
+          "value": "32個",
+          "display": "32個"
+        },
+        {
+          "value": "64個",
+          "display": "64個"
+        }
+      ],
+      "answer": "32個",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学理科教科書・高校入試の基本計算",
+        "sourceFile": "nyushi_rika_seibutsu_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_keisan-085",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "細胞分裂",
+      "prompt": "細胞5個が全て分裂を3回くり返すと、何個？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "1回ごとに2倍になり、5×2^3=40個です。",
+      "choices": [
+        {
+          "value": "80個",
+          "display": "80個"
+        },
+        {
+          "value": "45個",
+          "display": "45個"
+        },
+        {
+          "value": "40個",
+          "display": "40個"
+        }
+      ],
+      "answer": "40個",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学理科教科書・高校入試の基本計算",
+        "sourceFile": "nyushi_rika_seibutsu_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_keisan-086",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "細胞分裂",
+      "prompt": "細胞6個が全て分裂を3回くり返すと、何個？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "1回ごとに2倍になり、6×2^3=48個です。",
+      "choices": [
+        {
+          "value": "48個",
+          "display": "48個"
+        },
+        {
+          "value": "96個",
+          "display": "96個"
+        },
+        {
+          "value": "54個",
+          "display": "54個"
+        }
+      ],
+      "answer": "48個",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学理科教科書・高校入試の基本計算",
+        "sourceFile": "nyushi_rika_seibutsu_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_keisan-087",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "細胞分裂",
+      "prompt": "細胞7個が全て分裂を3回くり返すと、何個？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "1回ごとに2倍になり、7×2^3=56個です。",
+      "choices": [
+        {
+          "value": "63個",
+          "display": "63個"
+        },
+        {
+          "value": "56個",
+          "display": "56個"
+        },
+        {
+          "value": "112個",
+          "display": "112個"
+        }
+      ],
+      "answer": "56個",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学理科教科書・高校入試の基本計算",
+        "sourceFile": "nyushi_rika_seibutsu_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_keisan-088",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "細胞分裂",
+      "prompt": "細胞8個が全て分裂を3回くり返すと、何個？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "1回ごとに2倍になり、8×2^3=64個です。",
+      "choices": [
+        {
+          "value": "128個",
+          "display": "128個"
+        },
+        {
+          "value": "72個",
+          "display": "72個"
+        },
+        {
+          "value": "64個",
+          "display": "64個"
+        }
+      ],
+      "answer": "64個",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学理科教科書・高校入試の基本計算",
+        "sourceFile": "nyushi_rika_seibutsu_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_keisan-089",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "細胞分裂",
+      "prompt": "細胞9個が全て分裂を3回くり返すと、何個？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "1回ごとに2倍になり、9×2^3=72個です。",
+      "choices": [
+        {
+          "value": "72個",
+          "display": "72個"
+        },
+        {
+          "value": "144個",
+          "display": "144個"
+        },
+        {
+          "value": "81個",
+          "display": "81個"
+        }
+      ],
+      "answer": "72個",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学理科教科書・高校入試の基本計算",
+        "sourceFile": "nyushi_rika_seibutsu_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_keisan-090",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "細胞分裂",
+      "prompt": "細胞10個が全て分裂を3回くり返すと、何個？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "1回ごとに2倍になり、10×2^3=80個です。",
+      "choices": [
+        {
+          "value": "90個",
+          "display": "90個"
+        },
+        {
+          "value": "80個",
+          "display": "80個"
+        },
+        {
+          "value": "160個",
+          "display": "160個"
+        }
+      ],
+      "answer": "80個",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学理科教科書・高校入試の基本計算",
+        "sourceFile": "nyushi_rika_seibutsu_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_keisan-091",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "心臓の拍出量と血液量",
+      "prompt": "血液量は3000mL、1回の拍出量は40mL。同じ量は何回分？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "血液量を1回量で割り、3000÷40=75回分です。",
+      "choices": [
+        {
+          "value": "85回",
+          "display": "85回"
+        },
+        {
+          "value": "65回",
+          "display": "65回"
+        },
+        {
+          "value": "75回",
+          "display": "75回"
+        }
+      ],
+      "answer": "75回",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学理科教科書・高校入試の基本計算",
+        "sourceFile": "nyushi_rika_seibutsu_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_keisan-092",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "心臓の拍出量",
+      "prompt": "1回60mL、毎分60回。2分間の拍出量は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "2分では60×2回拍出するので、60×60×2=7200mLです。",
+      "choices": [
+        {
+          "value": "7200mL",
+          "display": "7200mL"
+        },
+        {
+          "value": "3600mL",
+          "display": "3600mL"
+        },
+        {
+          "value": "3720mL",
+          "display": "3720mL"
+        }
+      ],
+      "answer": "7200mL",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学理科教科書・高校入試の基本計算",
+        "sourceFile": "nyushi_rika_seibutsu_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_keisan-093",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "心臓の拍出量と血液量",
+      "prompt": "血液量は4000mL、1回の拍出量は50mL。同じ量は何回分？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "血液量を1回量で割り、4000÷50=80回分です。",
+      "choices": [
+        {
+          "value": "70回",
+          "display": "70回"
+        },
+        {
+          "value": "80回",
+          "display": "80回"
+        },
+        {
+          "value": "90回",
+          "display": "90回"
+        }
+      ],
+      "answer": "80回",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学理科教科書・高校入試の基本計算",
+        "sourceFile": "nyushi_rika_seibutsu_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_keisan-094",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "心臓の拍出量",
+      "prompt": "1回80mL、毎分60回。2分間の拍出量は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "2分では60×2回拍出するので、80×60×2=9600mLです。",
+      "choices": [
+        {
+          "value": "4800mL",
+          "display": "4800mL"
+        },
+        {
+          "value": "4960mL",
+          "display": "4960mL"
+        },
+        {
+          "value": "9600mL",
+          "display": "9600mL"
+        }
+      ],
+      "answer": "9600mL",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学理科教科書・高校入試の基本計算",
+        "sourceFile": "nyushi_rika_seibutsu_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_keisan-095",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "心臓の拍出量と血液量",
+      "prompt": "血液量は4200mL、1回の拍出量は60mL。同じ量は何回分？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "血液量を1回量で割り、4200÷60=70回分です。",
+      "choices": [
+        {
+          "value": "70回",
+          "display": "70回"
+        },
+        {
+          "value": "80回",
+          "display": "80回"
+        },
+        {
+          "value": "60回",
+          "display": "60回"
+        }
+      ],
+      "answer": "70回",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学理科教科書・高校入試の基本計算",
+        "sourceFile": "nyushi_rika_seibutsu_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_keisan-096",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "心臓の拍出量",
+      "prompt": "1回100mL、毎分60回。2分間の拍出量は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "2分では60×2回拍出するので、100×60×2=12000mLです。",
+      "choices": [
+        {
+          "value": "6200mL",
+          "display": "6200mL"
+        },
+        {
+          "value": "12000mL",
+          "display": "12000mL"
+        },
+        {
+          "value": "6000mL",
+          "display": "6000mL"
+        }
+      ],
+      "answer": "12000mL",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学理科教科書・高校入試の基本計算",
+        "sourceFile": "nyushi_rika_seibutsu_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_keisan-097",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "心臓の拍出量と血液量",
+      "prompt": "血液量は4200mL、1回の拍出量は70mL。同じ量は何回分？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "血液量を1回量で割り、4200÷70=60回分です。",
+      "choices": [
+        {
+          "value": "70回",
+          "display": "70回"
+        },
+        {
+          "value": "50回",
+          "display": "50回"
+        },
+        {
+          "value": "60回",
+          "display": "60回"
+        }
+      ],
+      "answer": "60回",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学理科教科書・高校入試の基本計算",
+        "sourceFile": "nyushi_rika_seibutsu_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_keisan-098",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "心臓の拍出量",
+      "prompt": "1回60mL、毎分70回。2分間の拍出量は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "2分では70×2回拍出するので、60×70×2=8400mLです。",
+      "choices": [
+        {
+          "value": "8400mL",
+          "display": "8400mL"
+        },
+        {
+          "value": "4200mL",
+          "display": "4200mL"
+        },
+        {
+          "value": "4320mL",
+          "display": "4320mL"
+        }
+      ],
+      "answer": "8400mL",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学理科教科書・高校入試の基本計算",
+        "sourceFile": "nyushi_rika_seibutsu_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_keisan-099",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "心臓の拍出量と血液量",
+      "prompt": "血液量は4000mL、1回の拍出量は80mL。同じ量は何回分？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "血液量を1回量で割り、4000÷80=50回分です。",
+      "choices": [
+        {
+          "value": "40回",
+          "display": "40回"
+        },
+        {
+          "value": "50回",
+          "display": "50回"
+        },
+        {
+          "value": "60回",
+          "display": "60回"
+        }
+      ],
+      "answer": "50回",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学理科教科書・高校入試の基本計算",
+        "sourceFile": "nyushi_rika_seibutsu_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_keisan-100",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "心臓の拍出量",
+      "prompt": "1回80mL、毎分70回。2分間の拍出量は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "2分では70×2回拍出するので、80×70×2=11200mLです。",
+      "choices": [
+        {
+          "value": "5600mL",
+          "display": "5600mL"
+        },
+        {
+          "value": "5760mL",
+          "display": "5760mL"
+        },
+        {
+          "value": "11200mL",
+          "display": "11200mL"
+        }
+      ],
+      "answer": "11200mL",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学理科教科書・高校入試の基本計算",
+        "sourceFile": "nyushi_rika_seibutsu_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_keisan-101",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "心臓の拍出量と血液量",
+      "prompt": "血液量は3600mL、1回の拍出量は90mL。同じ量は何回分？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "血液量を1回量で割り、3600÷90=40回分です。",
+      "choices": [
+        {
+          "value": "40回",
+          "display": "40回"
+        },
+        {
+          "value": "50回",
+          "display": "50回"
+        },
+        {
+          "value": "30回",
+          "display": "30回"
+        }
+      ],
+      "answer": "40回",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学理科教科書・高校入試の基本計算",
+        "sourceFile": "nyushi_rika_seibutsu_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_keisan-102",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "心臓の拍出量",
+      "prompt": "1回100mL、毎分70回。2分間の拍出量は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "2分では70×2回拍出するので、100×70×2=14000mLです。",
+      "choices": [
+        {
+          "value": "7200mL",
+          "display": "7200mL"
+        },
+        {
+          "value": "14000mL",
+          "display": "14000mL"
+        },
+        {
+          "value": "7000mL",
+          "display": "7000mL"
+        }
+      ],
+      "answer": "14000mL",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学理科教科書・高校入試の基本計算",
+        "sourceFile": "nyushi_rika_seibutsu_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_keisan-103",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "心臓の拍出量と血液量",
+      "prompt": "血液量は4000mL、1回の拍出量は100mL。同じ量は何回分？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "血液量を1回量で割り、4000÷100=40回分です。",
+      "choices": [
+        {
+          "value": "50回",
+          "display": "50回"
+        },
+        {
+          "value": "30回",
+          "display": "30回"
+        },
+        {
+          "value": "40回",
+          "display": "40回"
+        }
+      ],
+      "answer": "40回",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学理科教科書・高校入試の基本計算",
+        "sourceFile": "nyushi_rika_seibutsu_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_keisan-104",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "心臓の拍出量",
+      "prompt": "1回60mL、毎分80回。2分間の拍出量は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "2分では80×2回拍出するので、60×80×2=9600mLです。",
+      "choices": [
+        {
+          "value": "9600mL",
+          "display": "9600mL"
+        },
+        {
+          "value": "4800mL",
+          "display": "4800mL"
+        },
+        {
+          "value": "4920mL",
+          "display": "4920mL"
+        }
+      ],
+      "answer": "9600mL",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学理科教科書・高校入試の基本計算",
+        "sourceFile": "nyushi_rika_seibutsu_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_keisan-105",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "心臓の拍出量と血液量",
+      "prompt": "血液量は4000mL、1回の拍出量は40mL。同じ量は何回分？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "血液量を1回量で割り、4000÷40=100回分です。",
+      "choices": [
+        {
+          "value": "90回",
+          "display": "90回"
+        },
+        {
+          "value": "100回",
+          "display": "100回"
+        },
+        {
+          "value": "110回",
+          "display": "110回"
+        }
+      ],
+      "answer": "100回",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学理科教科書・高校入試の基本計算",
+        "sourceFile": "nyushi_rika_seibutsu_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_keisan-106",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "心臓の拍出量",
+      "prompt": "1回80mL、毎分80回。2分間の拍出量は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "2分では80×2回拍出するので、80×80×2=12800mLです。",
+      "choices": [
+        {
+          "value": "6400mL",
+          "display": "6400mL"
+        },
+        {
+          "value": "6560mL",
+          "display": "6560mL"
+        },
+        {
+          "value": "12800mL",
+          "display": "12800mL"
+        }
+      ],
+      "answer": "12800mL",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学理科教科書・高校入試の基本計算",
+        "sourceFile": "nyushi_rika_seibutsu_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_keisan-107",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "心臓の拍出量と血液量",
+      "prompt": "血液量は5000mL、1回の拍出量は50mL。同じ量は何回分？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "血液量を1回量で割り、5000÷50=100回分です。",
+      "choices": [
+        {
+          "value": "100回",
+          "display": "100回"
+        },
+        {
+          "value": "110回",
+          "display": "110回"
+        },
+        {
+          "value": "90回",
+          "display": "90回"
+        }
+      ],
+      "answer": "100回",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学理科教科書・高校入試の基本計算",
+        "sourceFile": "nyushi_rika_seibutsu_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_keisan-108",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "心臓の拍出量",
+      "prompt": "1回100mL、毎分80回。2分間の拍出量は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "2分では80×2回拍出するので、100×80×2=16000mLです。",
+      "choices": [
+        {
+          "value": "8200mL",
+          "display": "8200mL"
+        },
+        {
+          "value": "16000mL",
+          "display": "16000mL"
+        },
+        {
+          "value": "8000mL",
+          "display": "8000mL"
+        }
+      ],
+      "answer": "16000mL",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学理科教科書・高校入試の基本計算",
+        "sourceFile": "nyushi_rika_seibutsu_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_keisan-109",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "心臓の拍出量と血液量",
+      "prompt": "血液量は5400mL、1回の拍出量は60mL。同じ量は何回分？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "血液量を1回量で割り、5400÷60=90回分です。",
+      "choices": [
+        {
+          "value": "100回",
+          "display": "100回"
+        },
+        {
+          "value": "80回",
+          "display": "80回"
+        },
+        {
+          "value": "90回",
+          "display": "90回"
+        }
+      ],
+      "answer": "90回",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学理科教科書・高校入試の基本計算",
+        "sourceFile": "nyushi_rika_seibutsu_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_keisan-110",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "心臓の拍出量",
+      "prompt": "1回60mL、毎分90回。2分間の拍出量は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "2分では90×2回拍出するので、60×90×2=10800mLです。",
+      "choices": [
+        {
+          "value": "10800mL",
+          "display": "10800mL"
+        },
+        {
+          "value": "5400mL",
+          "display": "5400mL"
+        },
+        {
+          "value": "5520mL",
+          "display": "5520mL"
+        }
+      ],
+      "answer": "10800mL",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学理科教科書・高校入試の基本計算",
+        "sourceFile": "nyushi_rika_seibutsu_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_keisan-111",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "心臓の拍出量と血液量",
+      "prompt": "血液量は5600mL、1回の拍出量は70mL。同じ量は何回分？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "血液量を1回量で割り、5600÷70=80回分です。",
+      "choices": [
+        {
+          "value": "70回",
+          "display": "70回"
+        },
+        {
+          "value": "80回",
+          "display": "80回"
+        },
+        {
+          "value": "90回",
+          "display": "90回"
+        }
+      ],
+      "answer": "80回",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学理科教科書・高校入試の基本計算",
+        "sourceFile": "nyushi_rika_seibutsu_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_keisan-112",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "心臓の拍出量",
+      "prompt": "1回80mL、毎分90回。2分間の拍出量は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "2分では90×2回拍出するので、80×90×2=14400mLです。",
+      "choices": [
+        {
+          "value": "7200mL",
+          "display": "7200mL"
+        },
+        {
+          "value": "7360mL",
+          "display": "7360mL"
+        },
+        {
+          "value": "14400mL",
+          "display": "14400mL"
+        }
+      ],
+      "answer": "14400mL",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学理科教科書・高校入試の基本計算",
+        "sourceFile": "nyushi_rika_seibutsu_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_keisan-113",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "心臓の拍出量と血液量",
+      "prompt": "血液量は5600mL、1回の拍出量は80mL。同じ量は何回分？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "血液量を1回量で割り、5600÷80=70回分です。",
+      "choices": [
+        {
+          "value": "70回",
+          "display": "70回"
+        },
+        {
+          "value": "80回",
+          "display": "80回"
+        },
+        {
+          "value": "60回",
+          "display": "60回"
+        }
+      ],
+      "answer": "70回",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学理科教科書・高校入試の基本計算",
+        "sourceFile": "nyushi_rika_seibutsu_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_keisan-114",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "心臓の拍出量",
+      "prompt": "1回100mL、毎分90回。2分間の拍出量は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "2分では90×2回拍出するので、100×90×2=18000mLです。",
+      "choices": [
+        {
+          "value": "9200mL",
+          "display": "9200mL"
+        },
+        {
+          "value": "18000mL",
+          "display": "18000mL"
+        },
+        {
+          "value": "9000mL",
+          "display": "9000mL"
+        }
+      ],
+      "answer": "18000mL",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学理科教科書・高校入試の基本計算",
+        "sourceFile": "nyushi_rika_seibutsu_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_keisan-115",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "心臓の拍出量と血液量",
+      "prompt": "血液量は5400mL、1回の拍出量は90mL。同じ量は何回分？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "血液量を1回量で割り、5400÷90=60回分です。",
+      "choices": [
+        {
+          "value": "70回",
+          "display": "70回"
+        },
+        {
+          "value": "50回",
+          "display": "50回"
+        },
+        {
+          "value": "60回",
+          "display": "60回"
+        }
+      ],
+      "answer": "60回",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学理科教科書・高校入試の基本計算",
+        "sourceFile": "nyushi_rika_seibutsu_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_keisan-116",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "心臓の拍出量",
+      "prompt": "1回60mL、毎分100回。2分間の拍出量は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "2分では100×2回拍出するので、60×100×2=12000mLです。",
+      "choices": [
+        {
+          "value": "12000mL",
+          "display": "12000mL"
+        },
+        {
+          "value": "6000mL",
+          "display": "6000mL"
+        },
+        {
+          "value": "6120mL",
+          "display": "6120mL"
+        }
+      ],
+      "answer": "12000mL",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学理科教科書・高校入試の基本計算",
+        "sourceFile": "nyushi_rika_seibutsu_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_keisan-117",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "心臓の拍出量と血液量",
+      "prompt": "血液量は5000mL、1回の拍出量は100mL。同じ量は何回分？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "血液量を1回量で割り、5000÷100=50回分です。",
+      "choices": [
+        {
+          "value": "40回",
+          "display": "40回"
+        },
+        {
+          "value": "50回",
+          "display": "50回"
+        },
+        {
+          "value": "60回",
+          "display": "60回"
+        }
+      ],
+      "answer": "50回",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学理科教科書・高校入試の基本計算",
+        "sourceFile": "nyushi_rika_seibutsu_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_keisan-118",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "心臓の拍出量",
+      "prompt": "1回80mL、毎分100回。2分間の拍出量は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "2分では100×2回拍出するので、80×100×2=16000mLです。",
+      "choices": [
+        {
+          "value": "8000mL",
+          "display": "8000mL"
+        },
+        {
+          "value": "8160mL",
+          "display": "8160mL"
+        },
+        {
+          "value": "16000mL",
+          "display": "16000mL"
+        }
+      ],
+      "answer": "16000mL",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学理科教科書・高校入試の基本計算",
+        "sourceFile": "nyushi_rika_seibutsu_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_keisan-119",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "心臓の拍出量と血液量",
+      "prompt": "血液量は4500mL、1回の拍出量は50mL。同じ量は何回分？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "血液量を1回量で割り、4500÷50=90回分です。",
+      "choices": [
+        {
+          "value": "90回",
+          "display": "90回"
+        },
+        {
+          "value": "100回",
+          "display": "100回"
+        },
+        {
+          "value": "80回",
+          "display": "80回"
+        }
+      ],
+      "answer": "90回",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学理科教科書・高校入試の基本計算",
+        "sourceFile": "nyushi_rika_seibutsu_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_keisan-120",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "心臓の拍出量",
+      "prompt": "1回100mL、毎分100回。2分間の拍出量は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "2分では100×2回拍出するので、100×100×2=20000mLです。",
+      "choices": [
+        {
+          "value": "10200mL",
+          "display": "10200mL"
+        },
+        {
+          "value": "20000mL",
+          "display": "20000mL"
+        },
+        {
+          "value": "10000mL",
+          "display": "10000mL"
+        }
+      ],
+      "answer": "20000mL",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学理科教科書・高校入試の基本計算",
+        "sourceFile": "nyushi_rika_seibutsu_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_keisan-121",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "食物連鎖の数量",
+      "prompt": "草食動物20匹の半数が減った。残りは何匹？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "半数が減るので、残りは20÷2=10匹です。",
+      "choices": [
+        {
+          "value": "20匹",
+          "display": "20匹"
+        },
+        {
+          "value": "5匹",
+          "display": "5匹"
+        },
+        {
+          "value": "10匹",
+          "display": "10匹"
+        }
+      ],
+      "answer": "10匹",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学理科教科書・高校入試の基本計算",
+        "sourceFile": "nyushi_rika_seibutsu_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_keisan-122",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "食物連鎖の数量",
+      "prompt": "被食者12匹に対し捕食者は4分の1。何匹？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "捕食者数は被食者数の4分の1なので、12÷4=3匹です。",
+      "choices": [
+        {
+          "value": "3匹",
+          "display": "3匹"
+        },
+        {
+          "value": "6匹",
+          "display": "6匹"
+        },
+        {
+          "value": "9匹",
+          "display": "9匹"
+        }
+      ],
+      "answer": "3匹",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学理科教科書・高校入試の基本計算",
+        "sourceFile": "nyushi_rika_seibutsu_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_keisan-123",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "食物連鎖の数量",
+      "prompt": "草30本の5分の1が食べられた。残りは何本？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "食べられたのは30÷5=6本で、残りは30−6=24本です。",
+      "choices": [
+        {
+          "value": "30本",
+          "display": "30本"
+        },
+        {
+          "value": "24本",
+          "display": "24本"
+        },
+        {
+          "value": "6本",
+          "display": "6本"
+        }
+      ],
+      "answer": "24本",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学理科教科書・高校入試の基本計算",
+        "sourceFile": "nyushi_rika_seibutsu_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_keisan-124",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "食物連鎖の数量",
+      "prompt": "草食動物30匹の半数が減った。残りは何匹？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "半数が減るので、残りは30÷2=15匹です。",
+      "choices": [
+        {
+          "value": "30匹",
+          "display": "30匹"
+        },
+        {
+          "value": "7匹",
+          "display": "7匹"
+        },
+        {
+          "value": "15匹",
+          "display": "15匹"
+        }
+      ],
+      "answer": "15匹",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学理科教科書・高校入試の基本計算",
+        "sourceFile": "nyushi_rika_seibutsu_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_keisan-125",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "食物連鎖の数量",
+      "prompt": "被食者16匹に対し捕食者は4分の1。何匹？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "捕食者数は被食者数の4分の1なので、16÷4=4匹です。",
+      "choices": [
+        {
+          "value": "4匹",
+          "display": "4匹"
+        },
+        {
+          "value": "8匹",
+          "display": "8匹"
+        },
+        {
+          "value": "12匹",
+          "display": "12匹"
+        }
+      ],
+      "answer": "4匹",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学理科教科書・高校入試の基本計算",
+        "sourceFile": "nyushi_rika_seibutsu_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_keisan-126",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "食物連鎖の数量",
+      "prompt": "草40本の5分の1が食べられた。残りは何本？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "食べられたのは40÷5=8本で、残りは40−8=32本です。",
+      "choices": [
+        {
+          "value": "40本",
+          "display": "40本"
+        },
+        {
+          "value": "32本",
+          "display": "32本"
+        },
+        {
+          "value": "8本",
+          "display": "8本"
+        }
+      ],
+      "answer": "32本",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学理科教科書・高校入試の基本計算",
+        "sourceFile": "nyushi_rika_seibutsu_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_keisan-127",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "食物連鎖の数量",
+      "prompt": "草食動物40匹の半数が減った。残りは何匹？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "半数が減るので、残りは40÷2=20匹です。",
+      "choices": [
+        {
+          "value": "40匹",
+          "display": "40匹"
+        },
+        {
+          "value": "10匹",
+          "display": "10匹"
+        },
+        {
+          "value": "20匹",
+          "display": "20匹"
+        }
+      ],
+      "answer": "20匹",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学理科教科書・高校入試の基本計算",
+        "sourceFile": "nyushi_rika_seibutsu_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_keisan-128",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "食物連鎖の数量",
+      "prompt": "被食者20匹に対し捕食者は4分の1。何匹？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "捕食者数は被食者数の4分の1なので、20÷4=5匹です。",
+      "choices": [
+        {
+          "value": "5匹",
+          "display": "5匹"
+        },
+        {
+          "value": "10匹",
+          "display": "10匹"
+        },
+        {
+          "value": "15匹",
+          "display": "15匹"
+        }
+      ],
+      "answer": "5匹",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学理科教科書・高校入試の基本計算",
+        "sourceFile": "nyushi_rika_seibutsu_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_keisan-129",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "食物連鎖の数量",
+      "prompt": "草50本の5分の1が食べられた。残りは何本？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "食べられたのは50÷5=10本で、残りは50−10=40本です。",
+      "choices": [
+        {
+          "value": "50本",
+          "display": "50本"
+        },
+        {
+          "value": "40本",
+          "display": "40本"
+        },
+        {
+          "value": "10本",
+          "display": "10本"
+        }
+      ],
+      "answer": "40本",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学理科教科書・高校入試の基本計算",
+        "sourceFile": "nyushi_rika_seibutsu_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_keisan-130",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "食物連鎖の数量",
+      "prompt": "草食動物50匹の半数が減った。残りは何匹？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "半数が減るので、残りは50÷2=25匹です。",
+      "choices": [
+        {
+          "value": "50匹",
+          "display": "50匹"
+        },
+        {
+          "value": "12匹",
+          "display": "12匹"
+        },
+        {
+          "value": "25匹",
+          "display": "25匹"
+        }
+      ],
+      "answer": "25匹",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学理科教科書・高校入試の基本計算",
+        "sourceFile": "nyushi_rika_seibutsu_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_keisan-131",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "食物連鎖の数量",
+      "prompt": "被食者24匹に対し捕食者は4分の1。何匹？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "捕食者数は被食者数の4分の1なので、24÷4=6匹です。",
+      "choices": [
+        {
+          "value": "6匹",
+          "display": "6匹"
+        },
+        {
+          "value": "12匹",
+          "display": "12匹"
+        },
+        {
+          "value": "18匹",
+          "display": "18匹"
+        }
+      ],
+      "answer": "6匹",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学理科教科書・高校入試の基本計算",
+        "sourceFile": "nyushi_rika_seibutsu_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_keisan-132",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "食物連鎖の数量",
+      "prompt": "草60本の5分の1が食べられた。残りは何本？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "食べられたのは60÷5=12本で、残りは60−12=48本です。",
+      "choices": [
+        {
+          "value": "60本",
+          "display": "60本"
+        },
+        {
+          "value": "48本",
+          "display": "48本"
+        },
+        {
+          "value": "12本",
+          "display": "12本"
+        }
+      ],
+      "answer": "48本",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学理科教科書・高校入試の基本計算",
+        "sourceFile": "nyushi_rika_seibutsu_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_keisan-133",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "食物連鎖の数量",
+      "prompt": "草食動物60匹の半数が減った。残りは何匹？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "半数が減るので、残りは60÷2=30匹です。",
+      "choices": [
+        {
+          "value": "60匹",
+          "display": "60匹"
+        },
+        {
+          "value": "15匹",
+          "display": "15匹"
+        },
+        {
+          "value": "30匹",
+          "display": "30匹"
+        }
+      ],
+      "answer": "30匹",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学理科教科書・高校入試の基本計算",
+        "sourceFile": "nyushi_rika_seibutsu_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_keisan-134",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "食物連鎖の数量",
+      "prompt": "被食者28匹に対し捕食者は4分の1。何匹？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "捕食者数は被食者数の4分の1なので、28÷4=7匹です。",
+      "choices": [
+        {
+          "value": "7匹",
+          "display": "7匹"
+        },
+        {
+          "value": "14匹",
+          "display": "14匹"
+        },
+        {
+          "value": "21匹",
+          "display": "21匹"
+        }
+      ],
+      "answer": "7匹",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学理科教科書・高校入試の基本計算",
+        "sourceFile": "nyushi_rika_seibutsu_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_keisan-135",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "食物連鎖の数量",
+      "prompt": "草70本の5分の1が食べられた。残りは何本？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "食べられたのは70÷5=14本で、残りは70−14=56本です。",
+      "choices": [
+        {
+          "value": "70本",
+          "display": "70本"
+        },
+        {
+          "value": "56本",
+          "display": "56本"
+        },
+        {
+          "value": "14本",
+          "display": "14本"
+        }
+      ],
+      "answer": "56本",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学理科教科書・高校入試の基本計算",
+        "sourceFile": "nyushi_rika_seibutsu_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_keisan-136",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "食物連鎖の数量",
+      "prompt": "草食動物24匹から、初めの数の半分だけ増えた。今は何匹？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "増えた数は24÷2=12匹で、今は24+12=36匹です。",
+      "choices": [
+        {
+          "value": "24匹",
+          "display": "24匹"
+        },
+        {
+          "value": "12匹",
+          "display": "12匹"
+        },
+        {
+          "value": "36匹",
+          "display": "36匹"
+        }
+      ],
+      "answer": "36匹",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学理科教科書・高校入試の基本計算",
+        "sourceFile": "nyushi_rika_seibutsu_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_keisan-137",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "食物連鎖の数量",
+      "prompt": "被食者32匹に対し捕食者は4分の1。何匹？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "捕食者数は被食者数の4分の1なので、32÷4=8匹です。",
+      "choices": [
+        {
+          "value": "8匹",
+          "display": "8匹"
+        },
+        {
+          "value": "16匹",
+          "display": "16匹"
+        },
+        {
+          "value": "24匹",
+          "display": "24匹"
+        }
+      ],
+      "answer": "8匹",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学理科教科書・高校入試の基本計算",
+        "sourceFile": "nyushi_rika_seibutsu_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_keisan-138",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "食物連鎖の数量",
+      "prompt": "草35本の5分の1が食べられた。残りは何本？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "食べられたのは35÷5=7本で、残りは35−7=28本です。",
+      "choices": [
+        {
+          "value": "35本",
+          "display": "35本"
+        },
+        {
+          "value": "28本",
+          "display": "28本"
+        },
+        {
+          "value": "7本",
+          "display": "7本"
+        }
+      ],
+      "answer": "28本",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学理科教科書・高校入試の基本計算",
+        "sourceFile": "nyushi_rika_seibutsu_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_keisan-139",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "食物連鎖の数量",
+      "prompt": "草食動物32匹から、初めの数の半分だけ増えた。今は何匹？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "増えた数は32÷2=16匹で、今は32+16=48匹です。",
+      "choices": [
+        {
+          "value": "32匹",
+          "display": "32匹"
+        },
+        {
+          "value": "16匹",
+          "display": "16匹"
+        },
+        {
+          "value": "48匹",
+          "display": "48匹"
+        }
+      ],
+      "answer": "48匹",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学理科教科書・高校入試の基本計算",
+        "sourceFile": "nyushi_rika_seibutsu_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_keisan-140",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "食物連鎖の数量",
+      "prompt": "被食者36匹に対し捕食者は4分の1。何匹？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "捕食者数は被食者数の4分の1なので、36÷4=9匹です。",
+      "choices": [
+        {
+          "value": "9匹",
+          "display": "9匹"
+        },
+        {
+          "value": "18匹",
+          "display": "18匹"
+        },
+        {
+          "value": "27匹",
+          "display": "27匹"
+        }
+      ],
+      "answer": "9匹",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学理科教科書・高校入試の基本計算",
+        "sourceFile": "nyushi_rika_seibutsu_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_keisan-141",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "食物連鎖の数量",
+      "prompt": "草45本の5分の1が食べられた。残りは何本？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "食べられたのは45÷5=9本で、残りは45−9=36本です。",
+      "choices": [
+        {
+          "value": "45本",
+          "display": "45本"
+        },
+        {
+          "value": "36本",
+          "display": "36本"
+        },
+        {
+          "value": "9本",
+          "display": "9本"
+        }
+      ],
+      "answer": "36本",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学理科教科書・高校入試の基本計算",
+        "sourceFile": "nyushi_rika_seibutsu_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_keisan-142",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "食物連鎖の数量",
+      "prompt": "草食動物36匹から、初めの数の半分だけ増えた。今は何匹？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "増えた数は36÷2=18匹で、今は36+18=54匹です。",
+      "choices": [
+        {
+          "value": "36匹",
+          "display": "36匹"
+        },
+        {
+          "value": "18匹",
+          "display": "18匹"
+        },
+        {
+          "value": "54匹",
+          "display": "54匹"
+        }
+      ],
+      "answer": "54匹",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学理科教科書・高校入試の基本計算",
+        "sourceFile": "nyushi_rika_seibutsu_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_keisan-143",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "食物連鎖の数量",
+      "prompt": "被食者40匹に対し捕食者は4分の1。何匹？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "捕食者数は被食者数の4分の1なので、40÷4=10匹です。",
+      "choices": [
+        {
+          "value": "10匹",
+          "display": "10匹"
+        },
+        {
+          "value": "20匹",
+          "display": "20匹"
+        },
+        {
+          "value": "30匹",
+          "display": "30匹"
+        }
+      ],
+      "answer": "10匹",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学理科教科書・高校入試の基本計算",
+        "sourceFile": "nyushi_rika_seibutsu_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_keisan-144",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "食物連鎖の数量",
+      "prompt": "草55本の5分の1が食べられた。残りは何本？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "食べられたのは55÷5=11本で、残りは55−11=44本です。",
+      "choices": [
+        {
+          "value": "55本",
+          "display": "55本"
+        },
+        {
+          "value": "44本",
+          "display": "44本"
+        },
+        {
+          "value": "11本",
+          "display": "11本"
+        }
+      ],
+      "answer": "44本",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学理科教科書・高校入試の基本計算",
+        "sourceFile": "nyushi_rika_seibutsu_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_keisan-145",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "食物連鎖の数量",
+      "prompt": "草食動物48匹から、初めの数の半分だけ増えた。今は何匹？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "増えた数は48÷2=24匹で、今は48+24=72匹です。",
+      "choices": [
+        {
+          "value": "48匹",
+          "display": "48匹"
+        },
+        {
+          "value": "24匹",
+          "display": "24匹"
+        },
+        {
+          "value": "72匹",
+          "display": "72匹"
+        }
+      ],
+      "answer": "72匹",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学理科教科書・高校入試の基本計算",
+        "sourceFile": "nyushi_rika_seibutsu_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_keisan-146",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "食物連鎖の数量",
+      "prompt": "被食者44匹に対し捕食者は4分の1。何匹？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "捕食者数は被食者数の4分の1なので、44÷4=11匹です。",
+      "choices": [
+        {
+          "value": "11匹",
+          "display": "11匹"
+        },
+        {
+          "value": "22匹",
+          "display": "22匹"
+        },
+        {
+          "value": "33匹",
+          "display": "33匹"
+        }
+      ],
+      "answer": "11匹",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学理科教科書・高校入試の基本計算",
+        "sourceFile": "nyushi_rika_seibutsu_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_keisan-147",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "食物連鎖の数量",
+      "prompt": "草65本の5分の1が食べられた。残りは何本？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "食べられたのは65÷5=13本で、残りは65−13=52本です。",
+      "choices": [
+        {
+          "value": "65本",
+          "display": "65本"
+        },
+        {
+          "value": "52本",
+          "display": "52本"
+        },
+        {
+          "value": "13本",
+          "display": "13本"
+        }
+      ],
+      "answer": "52本",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学理科教科書・高校入試の基本計算",
+        "sourceFile": "nyushi_rika_seibutsu_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_keisan-148",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "食物連鎖の数量",
+      "prompt": "草食動物56匹から、初めの数の半分だけ増えた。今は何匹？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "増えた数は56÷2=28匹で、今は56+28=84匹です。",
+      "choices": [
+        {
+          "value": "56匹",
+          "display": "56匹"
+        },
+        {
+          "value": "28匹",
+          "display": "28匹"
+        },
+        {
+          "value": "84匹",
+          "display": "84匹"
+        }
+      ],
+      "answer": "84匹",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学理科教科書・高校入試の基本計算",
+        "sourceFile": "nyushi_rika_seibutsu_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_keisan-149",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "食物連鎖の数量",
+      "prompt": "被食者48匹に対し捕食者は4分の1。何匹？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "捕食者数は被食者数の4分の1なので、48÷4=12匹です。",
+      "choices": [
+        {
+          "value": "12匹",
+          "display": "12匹"
+        },
+        {
+          "value": "24匹",
+          "display": "24匹"
+        },
+        {
+          "value": "36匹",
+          "display": "36匹"
+        }
+      ],
+      "answer": "12匹",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学理科教科書・高校入試の基本計算",
+        "sourceFile": "nyushi_rika_seibutsu_keisan.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_seibutsu_keisan-150",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "食物連鎖の数量",
+      "prompt": "草75本の5分の1が食べられた。残りは何本？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "食べられたのは75÷5=15本で、残りは75−15=60本です。",
+      "choices": [
+        {
+          "value": "75本",
+          "display": "75本"
+        },
+        {
+          "value": "60本",
+          "display": "60本"
+        },
+        {
+          "value": "15本",
+          "display": "15本"
+        }
+      ],
+      "answer": "60本",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学理科教科書・高校入試の基本計算",
+        "sourceFile": "nyushi_rika_seibutsu_keisan.json"
+      }
+    }
+  ]
+}

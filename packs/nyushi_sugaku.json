@@ -1,0 +1,6222 @@
+{
+  "schemaVersion": 1,
+  "pack": {
+    "id": "study.content.nyushi_sugaku",
+    "version": 1,
+    "title": "高校入試 数学",
+    "mode": "single",
+    "gradeBand": [
+      "中3"
+    ],
+    "settings": {
+      "choiceCount": 3,
+      "shuffleEachPresentation": true
+    },
+    "source": {
+      "path": "content/nyushi_sugaku.json",
+      "adoptionStatus": "DONE"
+    }
+  },
+  "items": [
+    {
+      "id": "nyushi_sugaku-001",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "計算",
+      "prompt": "(-3)+(+5)の値は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "-3+(5)=2。異符号なので絶対値を引き、大きい方の符号にします。",
+      "choices": [
+        {
+          "value": "2",
+          "display": "2"
+        },
+        {
+          "value": "-8",
+          "display": "-8"
+        },
+        {
+          "value": "8",
+          "display": "8"
+        }
+      ],
+      "answer": "2",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3数学教科書・高校入試範囲",
+        "sourceFile": "nyushi_sugaku.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku-002",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "計算",
+      "prompt": "(+7)+(-4)の値は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "7+(-4)=3。異符号なので絶対値を引き、大きい方の符号にします。",
+      "choices": [
+        {
+          "value": "11",
+          "display": "11"
+        },
+        {
+          "value": "3",
+          "display": "3"
+        },
+        {
+          "value": "-3",
+          "display": "-3"
+        }
+      ],
+      "answer": "3",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3数学教科書・高校入試範囲",
+        "sourceFile": "nyushi_sugaku.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku-003",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "計算",
+      "prompt": "(-2)+(-6)の値は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "-2+(-6)=-8。同符号なので絶対値を足し、符号を付けます。",
+      "choices": [
+        {
+          "value": "4",
+          "display": "4"
+        },
+        {
+          "value": "8",
+          "display": "8"
+        },
+        {
+          "value": "-8",
+          "display": "-8"
+        }
+      ],
+      "answer": "-8",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3数学教科書・高校入試範囲",
+        "sourceFile": "nyushi_sugaku.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku-004",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "計算",
+      "prompt": "(+9)+(-9)の値は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "9+(-9)=0。反対符号で絶対値が同じなので、互いに打ち消し合います。",
+      "choices": [
+        {
+          "value": "0",
+          "display": "0"
+        },
+        {
+          "value": "18",
+          "display": "18"
+        },
+        {
+          "value": "-18",
+          "display": "-18"
+        }
+      ],
+      "answer": "0",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3数学教科書・高校入試範囲",
+        "sourceFile": "nyushi_sugaku.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku-005",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "計算",
+      "prompt": "(-5)+(+2)の値は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "-5+(2)=-3。異符号なので絶対値を引き、大きい方の符号にします。",
+      "choices": [
+        {
+          "value": "-7",
+          "display": "-7"
+        },
+        {
+          "value": "-3",
+          "display": "-3"
+        },
+        {
+          "value": "7",
+          "display": "7"
+        }
+      ],
+      "answer": "-3",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3数学教科書・高校入試範囲",
+        "sourceFile": "nyushi_sugaku.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku-006",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "計算",
+      "prompt": "(+4)+(+6)の値は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "4+(6)=10。同符号なので絶対値を足し、符号を付けます。",
+      "choices": [
+        {
+          "value": "2",
+          "display": "2"
+        },
+        {
+          "value": "-10",
+          "display": "-10"
+        },
+        {
+          "value": "10",
+          "display": "10"
+        }
+      ],
+      "answer": "10",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3数学教科書・高校入試範囲",
+        "sourceFile": "nyushi_sugaku.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku-007",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "計算",
+      "prompt": "(-8)+(+3)の値は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "-8+(3)=-5。異符号なので絶対値を引き、大きい方の符号にします。",
+      "choices": [
+        {
+          "value": "-5",
+          "display": "-5"
+        },
+        {
+          "value": "-11",
+          "display": "-11"
+        },
+        {
+          "value": "11",
+          "display": "11"
+        }
+      ],
+      "answer": "-5",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3数学教科書・高校入試範囲",
+        "sourceFile": "nyushi_sugaku.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku-008",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "計算",
+      "prompt": "(+1)+(-10)の値は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "1+(-10)=-9。異符号なので絶対値を引き、大きい方の符号にします。",
+      "choices": [
+        {
+          "value": "11",
+          "display": "11"
+        },
+        {
+          "value": "-9",
+          "display": "-9"
+        },
+        {
+          "value": "9",
+          "display": "9"
+        }
+      ],
+      "answer": "-9",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3数学教科書・高校入試範囲",
+        "sourceFile": "nyushi_sugaku.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku-009",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "計算",
+      "prompt": "(-6)+(-1)の値は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "-6+(-1)=-7。同符号なので絶対値を足し、符号を付けます。",
+      "choices": [
+        {
+          "value": "-5",
+          "display": "-5"
+        },
+        {
+          "value": "5",
+          "display": "5"
+        },
+        {
+          "value": "-7",
+          "display": "-7"
+        }
+      ],
+      "answer": "-7",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3数学教科書・高校入試範囲",
+        "sourceFile": "nyushi_sugaku.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku-010",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "計算",
+      "prompt": "(+12)+(-5)の値は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "12+(-5)=7。異符号なので絶対値を引き、大きい方の符号にします。",
+      "choices": [
+        {
+          "value": "7",
+          "display": "7"
+        },
+        {
+          "value": "17",
+          "display": "17"
+        },
+        {
+          "value": "-7",
+          "display": "-7"
+        }
+      ],
+      "answer": "7",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3数学教科書・高校入試範囲",
+        "sourceFile": "nyushi_sugaku.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku-011",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "計算",
+      "prompt": "(+3)×(+4)の値は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "3×(4)=12。同符号なので積は正です。",
+      "choices": [
+        {
+          "value": "-12",
+          "display": "-12"
+        },
+        {
+          "value": "12",
+          "display": "12"
+        },
+        {
+          "value": "7",
+          "display": "7"
+        }
+      ],
+      "answer": "12",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3数学教科書・高校入試範囲",
+        "sourceFile": "nyushi_sugaku.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku-012",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "計算",
+      "prompt": "(-3)×(+4)の値は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "-3×(4)=-12。異符号なので積は負です。",
+      "choices": [
+        {
+          "value": "12",
+          "display": "12"
+        },
+        {
+          "value": "1",
+          "display": "1"
+        },
+        {
+          "value": "-12",
+          "display": "-12"
+        }
+      ],
+      "answer": "-12",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3数学教科書・高校入試範囲",
+        "sourceFile": "nyushi_sugaku.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku-013",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "計算",
+      "prompt": "(+3)×(-5)の値は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "3×(-5)=-15。異符号なので積は負です。",
+      "choices": [
+        {
+          "value": "-15",
+          "display": "-15"
+        },
+        {
+          "value": "15",
+          "display": "15"
+        },
+        {
+          "value": "-8",
+          "display": "-8"
+        }
+      ],
+      "answer": "-15",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3数学教科書・高校入試範囲",
+        "sourceFile": "nyushi_sugaku.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku-014",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "計算",
+      "prompt": "(-3)×(-4)の値は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "-3×(-4)=12。同符号なので積は正です。",
+      "choices": [
+        {
+          "value": "-12",
+          "display": "-12"
+        },
+        {
+          "value": "12",
+          "display": "12"
+        },
+        {
+          "value": "-7",
+          "display": "-7"
+        }
+      ],
+      "answer": "12",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3数学教科書・高校入試範囲",
+        "sourceFile": "nyushi_sugaku.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku-015",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "計算",
+      "prompt": "(+5)×(+6)の値は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "5×(6)=30。同符号なので積は正です。",
+      "choices": [
+        {
+          "value": "-30",
+          "display": "-30"
+        },
+        {
+          "value": "11",
+          "display": "11"
+        },
+        {
+          "value": "30",
+          "display": "30"
+        }
+      ],
+      "answer": "30",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3数学教科書・高校入試範囲",
+        "sourceFile": "nyushi_sugaku.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku-016",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "計算",
+      "prompt": "(-2)×(+7)の値は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "-2×(7)=-14。異符号なので積は負です。",
+      "choices": [
+        {
+          "value": "-14",
+          "display": "-14"
+        },
+        {
+          "value": "14",
+          "display": "14"
+        },
+        {
+          "value": "5",
+          "display": "5"
+        }
+      ],
+      "answer": "-14",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3数学教科書・高校入試範囲",
+        "sourceFile": "nyushi_sugaku.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku-017",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "計算",
+      "prompt": "(-5)×(-2)の値は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "-5×(-2)=10。同符号なので積は正です。",
+      "choices": [
+        {
+          "value": "-10",
+          "display": "-10"
+        },
+        {
+          "value": "10",
+          "display": "10"
+        },
+        {
+          "value": "-7",
+          "display": "-7"
+        }
+      ],
+      "answer": "10",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3数学教科書・高校入試範囲",
+        "sourceFile": "nyushi_sugaku.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku-018",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "計算",
+      "prompt": "(+8)×(-3)の値は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "8×(-3)=-24。異符号なので積は負です。",
+      "choices": [
+        {
+          "value": "24",
+          "display": "24"
+        },
+        {
+          "value": "5",
+          "display": "5"
+        },
+        {
+          "value": "-24",
+          "display": "-24"
+        }
+      ],
+      "answer": "-24",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3数学教科書・高校入試範囲",
+        "sourceFile": "nyushi_sugaku.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku-019",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "計算",
+      "prompt": "(-6)×(+5)の値は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "-6×(5)=-30。異符号なので積は負です。",
+      "choices": [
+        {
+          "value": "-30",
+          "display": "-30"
+        },
+        {
+          "value": "30",
+          "display": "30"
+        },
+        {
+          "value": "-1",
+          "display": "-1"
+        }
+      ],
+      "answer": "-30",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3数学教科書・高校入試範囲",
+        "sourceFile": "nyushi_sugaku.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku-020",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "計算",
+      "prompt": "(+9)×(-2)の値は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "9×(-2)=-18。異符号なので積は負です。",
+      "choices": [
+        {
+          "value": "18",
+          "display": "18"
+        },
+        {
+          "value": "-18",
+          "display": "-18"
+        },
+        {
+          "value": "7",
+          "display": "7"
+        }
+      ],
+      "answer": "-18",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3数学教科書・高校入試範囲",
+        "sourceFile": "nyushi_sugaku.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku-021",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "計算",
+      "prompt": "3x+(5)x を計算すると？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "3x+(5)x=(3+(5))x=8x。同じxの係数を足してまとめます。",
+      "choices": [
+        {
+          "value": "2x",
+          "display": "2x"
+        },
+        {
+          "value": "-2x",
+          "display": "-2x"
+        },
+        {
+          "value": "8x",
+          "display": "8x"
+        }
+      ],
+      "answer": "8x",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3数学教科書・高校入試範囲",
+        "sourceFile": "nyushi_sugaku.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku-022",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "計算",
+      "prompt": "2x+(-4)x を計算すると？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "2x+(-4)x=(2+(-4))x=-2x。同じxの係数を足してまとめます。",
+      "choices": [
+        {
+          "value": "-2x",
+          "display": "-2x"
+        },
+        {
+          "value": "6x",
+          "display": "6x"
+        },
+        {
+          "value": "-6x",
+          "display": "-6x"
+        }
+      ],
+      "answer": "-2x",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3数学教科書・高校入試範囲",
+        "sourceFile": "nyushi_sugaku.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku-023",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "計算",
+      "prompt": "-3x+(2)x を計算すると？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "-3x+(2)x=(-3+(2))x=-x。同じxの係数を足してまとめます。",
+      "choices": [
+        {
+          "value": "x",
+          "display": "x"
+        },
+        {
+          "value": "-x",
+          "display": "-x"
+        },
+        {
+          "value": "-5x",
+          "display": "-5x"
+        }
+      ],
+      "answer": "-x",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3数学教科書・高校入試範囲",
+        "sourceFile": "nyushi_sugaku.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku-024",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "計算",
+      "prompt": "4x+(7)x を計算すると？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "4x+(7)x=(4+(7))x=11x。同じxの係数を足してまとめます。",
+      "choices": [
+        {
+          "value": "-3x",
+          "display": "-3x"
+        },
+        {
+          "value": "3x",
+          "display": "3x"
+        },
+        {
+          "value": "11x",
+          "display": "11x"
+        }
+      ],
+      "answer": "11x",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3数学教科書・高校入試範囲",
+        "sourceFile": "nyushi_sugaku.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku-025",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "計算",
+      "prompt": "x²−121を因数分解すると？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "121=11²なので、2乗の差を和と差に分けます。x²−121=(x−11)(x+11)。",
+      "choices": [
+        {
+          "value": "(x−11)²",
+          "display": "(x−11)²"
+        },
+        {
+          "value": "(x−11)(x+11)",
+          "display": "(x−11)(x+11)"
+        },
+        {
+          "value": "(x−121)(x+1)",
+          "display": "(x−121)(x+1)"
+        }
+      ],
+      "answer": "(x−11)(x+11)",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・差し替え問題",
+        "sourceFile": "nyushi_sugaku.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku-026",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "計算",
+      "prompt": "(x+1)(x+5)を展開したときのxの係数は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "xの項は1x+5x=(1+5)x=6xなので、xの係数は1+5=6です。",
+      "choices": [
+        {
+          "value": "5",
+          "display": "5"
+        },
+        {
+          "value": "6",
+          "display": "6"
+        },
+        {
+          "value": "1",
+          "display": "1"
+        }
+      ],
+      "answer": "6",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3数学教科書・高校入試範囲",
+        "sourceFile": "nyushi_sugaku.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku-027",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "計算",
+      "prompt": "(x-2)(x+4)を展開したときの定数項は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "定数項は(-2)×4=-8です。定数どうしをかけます。",
+      "choices": [
+        {
+          "value": "8",
+          "display": "8"
+        },
+        {
+          "value": "-2",
+          "display": "-2"
+        },
+        {
+          "value": "-8",
+          "display": "-8"
+        }
+      ],
+      "answer": "-8",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3数学教科書・高校入試範囲",
+        "sourceFile": "nyushi_sugaku.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku-028",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "計算",
+      "prompt": "(2x+1)(x+3)を展開したときのx²の係数は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "x²の項は2x×x=2x²なので、x²の係数は2×1=2です。",
+      "choices": [
+        {
+          "value": "2",
+          "display": "2"
+        },
+        {
+          "value": "3",
+          "display": "3"
+        },
+        {
+          "value": "5",
+          "display": "5"
+        }
+      ],
+      "answer": "2",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3数学教科書・高校入試範囲",
+        "sourceFile": "nyushi_sugaku.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku-029",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "計算",
+      "prompt": "(x-3)²を展開したときの定数項は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "定数項は(-3)×(-3)=9です。定数どうしをかけます。",
+      "choices": [
+        {
+          "value": "-9",
+          "display": "-9"
+        },
+        {
+          "value": "9",
+          "display": "9"
+        },
+        {
+          "value": "6",
+          "display": "6"
+        }
+      ],
+      "answer": "9",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3数学教科書・高校入試範囲",
+        "sourceFile": "nyushi_sugaku.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku-030",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "計算",
+      "prompt": "(x+4)(x-4)を展開すると？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "和と差の積なのでx²-4²=x²-16となります。",
+      "choices": [
+        {
+          "value": "x²+16",
+          "display": "x²+16"
+        },
+        {
+          "value": "x²-8",
+          "display": "x²-8"
+        },
+        {
+          "value": "x²-16",
+          "display": "x²-16"
+        }
+      ],
+      "answer": "x²-16",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3数学教科書・高校入試範囲",
+        "sourceFile": "nyushi_sugaku.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku-031",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "計算",
+      "prompt": "x²+5x+6を因数分解すると？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "和が5、積が6になる2と3を使います。x²+5x+6=(x+2)(x+3)。",
+      "choices": [
+        {
+          "value": "(x+2)(x+3)",
+          "display": "(x+2)(x+3)"
+        },
+        {
+          "value": "(x+1)(x+6)",
+          "display": "(x+1)(x+6)"
+        },
+        {
+          "value": "(x+2)(x+4)",
+          "display": "(x+2)(x+4)"
+        }
+      ],
+      "answer": "(x+2)(x+3)",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3数学教科書・高校入試範囲",
+        "sourceFile": "nyushi_sugaku.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku-032",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "計算",
+      "prompt": "x²−144を因数分解すると？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "144=12²なので、2乗の差を和と差に分けます。x²−144=(x−12)(x+12)。",
+      "choices": [
+        {
+          "value": "(x−12)²",
+          "display": "(x−12)²"
+        },
+        {
+          "value": "(x−12)(x+12)",
+          "display": "(x−12)(x+12)"
+        },
+        {
+          "value": "(x−144)(x+1)",
+          "display": "(x−144)(x+1)"
+        }
+      ],
+      "answer": "(x−12)(x+12)",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・差し替え問題",
+        "sourceFile": "nyushi_sugaku.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku-033",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "計算",
+      "prompt": "2x²+4xを因数分解すると？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "2x²+4x=2x(x+2)。各項に共通する2xでくくると、展開して元の式に戻ります。",
+      "choices": [
+        {
+          "value": "2(x²+4)",
+          "display": "2(x²+4)"
+        },
+        {
+          "value": "x(x+4)",
+          "display": "x(x+4)"
+        },
+        {
+          "value": "2x(x+2)",
+          "display": "2x(x+2)"
+        }
+      ],
+      "answer": "2x(x+2)",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3数学教科書・高校入試範囲",
+        "sourceFile": "nyushi_sugaku.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku-034",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "計算",
+      "prompt": "x²-7x+12を因数分解すると？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "和が−7、積が12になる−3と−4を使います。x²−7x+12=(x−3)(x−4)。",
+      "choices": [
+        {
+          "value": "(x-3)(x-4)",
+          "display": "(x-3)(x-4)"
+        },
+        {
+          "value": "(x+3)(x+4)",
+          "display": "(x+3)(x+4)"
+        },
+        {
+          "value": "(x-2)(x-6)",
+          "display": "(x-2)(x-6)"
+        }
+      ],
+      "answer": "(x-3)(x-4)",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3数学教科書・高校入試範囲",
+        "sourceFile": "nyushi_sugaku.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku-035",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "計算",
+      "prompt": "√4 の値は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "2²=4なので、√4=2です。平方根は2乗して元の数になる数です。",
+      "choices": [
+        {
+          "value": "3",
+          "display": "3"
+        },
+        {
+          "value": "2",
+          "display": "2"
+        },
+        {
+          "value": "1",
+          "display": "1"
+        }
+      ],
+      "answer": "2",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3数学教科書・高校入試範囲",
+        "sourceFile": "nyushi_sugaku.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku-036",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "計算",
+      "prompt": "√9 の値は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "3²=9なので、√9=3です。平方根は2乗して元の数になる数です。",
+      "choices": [
+        {
+          "value": "4",
+          "display": "4"
+        },
+        {
+          "value": "2",
+          "display": "2"
+        },
+        {
+          "value": "3",
+          "display": "3"
+        }
+      ],
+      "answer": "3",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3数学教科書・高校入試範囲",
+        "sourceFile": "nyushi_sugaku.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku-037",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "計算",
+      "prompt": "√16 の値は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "4²=16なので、√16=4です。平方根は2乗して元の数になる数です。",
+      "choices": [
+        {
+          "value": "4",
+          "display": "4"
+        },
+        {
+          "value": "5",
+          "display": "5"
+        },
+        {
+          "value": "3",
+          "display": "3"
+        }
+      ],
+      "answer": "4",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3数学教科書・高校入試範囲",
+        "sourceFile": "nyushi_sugaku.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku-038",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "計算",
+      "prompt": "√25 の値は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "5²=25なので、√25=5です。平方根は2乗して元の数になる数です。",
+      "choices": [
+        {
+          "value": "6",
+          "display": "6"
+        },
+        {
+          "value": "5",
+          "display": "5"
+        },
+        {
+          "value": "4",
+          "display": "4"
+        }
+      ],
+      "answer": "5",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3数学教科書・高校入試範囲",
+        "sourceFile": "nyushi_sugaku.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku-039",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "計算",
+      "prompt": "√36 の値は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "6²=36なので、√36=6です。平方根は2乗して元の数になる数です。",
+      "choices": [
+        {
+          "value": "7",
+          "display": "7"
+        },
+        {
+          "value": "5",
+          "display": "5"
+        },
+        {
+          "value": "6",
+          "display": "6"
+        }
+      ],
+      "answer": "6",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3数学教科書・高校入試範囲",
+        "sourceFile": "nyushi_sugaku.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku-040",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "計算",
+      "prompt": "√49 の値は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "7²=49なので、√49=7です。平方根は2乗して元の数になる数です。",
+      "choices": [
+        {
+          "value": "7",
+          "display": "7"
+        },
+        {
+          "value": "8",
+          "display": "8"
+        },
+        {
+          "value": "6",
+          "display": "6"
+        }
+      ],
+      "answer": "7",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3数学教科書・高校入試範囲",
+        "sourceFile": "nyushi_sugaku.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku-041",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "方程式",
+      "prompt": "2x+(3)=11のときxの値は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "移項して 2x=8 より x=4 です。",
+      "choices": [
+        {
+          "value": "5",
+          "display": "5"
+        },
+        {
+          "value": "4",
+          "display": "4"
+        },
+        {
+          "value": "3",
+          "display": "3"
+        }
+      ],
+      "answer": "4",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3数学教科書・高校入試範囲",
+        "sourceFile": "nyushi_sugaku.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku-042",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "方程式",
+      "prompt": "3x+(-1)=8のときxの値は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "移項して 3x=9 より x=3 です。",
+      "choices": [
+        {
+          "value": "4",
+          "display": "4"
+        },
+        {
+          "value": "2",
+          "display": "2"
+        },
+        {
+          "value": "3",
+          "display": "3"
+        }
+      ],
+      "answer": "3",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3数学教科書・高校入試範囲",
+        "sourceFile": "nyushi_sugaku.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku-043",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "方程式",
+      "prompt": "5x+(2)=22のときxの値は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "両辺から2を引くと5x=20なので、x=4です。",
+      "choices": [
+        {
+          "value": "4",
+          "display": "4"
+        },
+        {
+          "value": "3",
+          "display": "3"
+        },
+        {
+          "value": "5",
+          "display": "5"
+        }
+      ],
+      "answer": "4",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3数学教科書・高校入試範囲",
+        "sourceFile": "nyushi_sugaku.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku-044",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "方程式",
+      "prompt": "-2x+(5)=9のときxの値は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "移項して -2x=4 より x=-2 です。",
+      "choices": [
+        {
+          "value": "-1",
+          "display": "-1"
+        },
+        {
+          "value": "-2",
+          "display": "-2"
+        },
+        {
+          "value": "-3",
+          "display": "-3"
+        }
+      ],
+      "answer": "-2",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3数学教科書・高校入試範囲",
+        "sourceFile": "nyushi_sugaku.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku-045",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "方程式",
+      "prompt": "4x+(-6)=10のときxの値は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "移項して 4x=16 より x=4 です。",
+      "choices": [
+        {
+          "value": "5",
+          "display": "5"
+        },
+        {
+          "value": "3",
+          "display": "3"
+        },
+        {
+          "value": "4",
+          "display": "4"
+        }
+      ],
+      "answer": "4",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3数学教科書・高校入試範囲",
+        "sourceFile": "nyushi_sugaku.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku-046",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "方程式",
+      "prompt": "7x+(1)=22のときxの値は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "移項して 7x=21 より x=3 です。",
+      "choices": [
+        {
+          "value": "3",
+          "display": "3"
+        },
+        {
+          "value": "4",
+          "display": "4"
+        },
+        {
+          "value": "2",
+          "display": "2"
+        }
+      ],
+      "answer": "3",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3数学教科書・高校入試範囲",
+        "sourceFile": "nyushi_sugaku.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku-047",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "方程式",
+      "prompt": "-3x+(4)=-8のときxの値は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "両辺から4を引くと-3x=-12なので、x=4です。",
+      "choices": [
+        {
+          "value": "4",
+          "display": "4"
+        },
+        {
+          "value": "3",
+          "display": "3"
+        },
+        {
+          "value": "2",
+          "display": "2"
+        }
+      ],
+      "answer": "4",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3数学教科書・高校入試範囲",
+        "sourceFile": "nyushi_sugaku.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku-048",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "方程式",
+      "prompt": "6x+(5)=35のときxの値は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "両辺から5を引くと6x=30なので、x=5です。",
+      "choices": [
+        {
+          "value": "5",
+          "display": "5"
+        },
+        {
+          "value": "4",
+          "display": "4"
+        },
+        {
+          "value": "6",
+          "display": "6"
+        }
+      ],
+      "answer": "5",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3数学教科書・高校入試範囲",
+        "sourceFile": "nyushi_sugaku.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku-049",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "方程式",
+      "prompt": "8x+(-3)=13のときxの値は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "移項して 8x=16 より x=2 です。",
+      "choices": [
+        {
+          "value": "2",
+          "display": "2"
+        },
+        {
+          "value": "3",
+          "display": "3"
+        },
+        {
+          "value": "1",
+          "display": "1"
+        }
+      ],
+      "answer": "2",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3数学教科書・高校入試範囲",
+        "sourceFile": "nyushi_sugaku.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku-050",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "方程式",
+      "prompt": "-4x+(7)=3のときxの値は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "移項して -4x=-4 より x=1 です。",
+      "choices": [
+        {
+          "value": "2",
+          "display": "2"
+        },
+        {
+          "value": "1",
+          "display": "1"
+        },
+        {
+          "value": "0",
+          "display": "0"
+        }
+      ],
+      "answer": "1",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3数学教科書・高校入試範囲",
+        "sourceFile": "nyushi_sugaku.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku-051",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "方程式",
+      "prompt": "9x+(2)=29のときxの値は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "移項して 9x=27 より x=3 です。",
+      "choices": [
+        {
+          "value": "4",
+          "display": "4"
+        },
+        {
+          "value": "2",
+          "display": "2"
+        },
+        {
+          "value": "3",
+          "display": "3"
+        }
+      ],
+      "answer": "3",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3数学教科書・高校入試範囲",
+        "sourceFile": "nyushi_sugaku.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku-052",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "方程式",
+      "prompt": "5x+(-8)=12のときxの値は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "両辺に8を足すと5x=20なので、x=4です。",
+      "choices": [
+        {
+          "value": "4",
+          "display": "4"
+        },
+        {
+          "value": "3",
+          "display": "3"
+        },
+        {
+          "value": "2",
+          "display": "2"
+        }
+      ],
+      "answer": "4",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3数学教科書・高校入試範囲",
+        "sourceFile": "nyushi_sugaku.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku-053",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "方程式",
+      "prompt": "2x+(4)=14のときxの値は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "移項して 2x=10 より x=5 です。",
+      "choices": [
+        {
+          "value": "6",
+          "display": "6"
+        },
+        {
+          "value": "5",
+          "display": "5"
+        },
+        {
+          "value": "4",
+          "display": "4"
+        }
+      ],
+      "answer": "5",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3数学教科書・高校入試範囲",
+        "sourceFile": "nyushi_sugaku.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku-054",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "方程式",
+      "prompt": "-6x+(1)=-11のときxの値は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "移項して -6x=-12 より x=2 です。",
+      "choices": [
+        {
+          "value": "3",
+          "display": "3"
+        },
+        {
+          "value": "1",
+          "display": "1"
+        },
+        {
+          "value": "2",
+          "display": "2"
+        }
+      ],
+      "answer": "2",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3数学教科書・高校入試範囲",
+        "sourceFile": "nyushi_sugaku.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku-055",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "方程式",
+      "prompt": "3x+(6)=21のときxの値は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "移項して 3x=15 より x=5 です。",
+      "choices": [
+        {
+          "value": "5",
+          "display": "5"
+        },
+        {
+          "value": "6",
+          "display": "6"
+        },
+        {
+          "value": "4",
+          "display": "4"
+        }
+      ],
+      "answer": "5",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3数学教科書・高校入試範囲",
+        "sourceFile": "nyushi_sugaku.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku-056",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "方程式",
+      "prompt": "x+y=7とx-y=1のときxは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "x+y=7とx-y=1を足すと2x=8、x=4。求めるのはxです。",
+      "choices": [
+        {
+          "value": "3",
+          "display": "3"
+        },
+        {
+          "value": "4",
+          "display": "4"
+        },
+        {
+          "value": "5",
+          "display": "5"
+        }
+      ],
+      "answer": "4",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3数学教科書・高校入試範囲",
+        "sourceFile": "nyushi_sugaku.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku-057",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "方程式",
+      "prompt": "x+y=5とx-y=1のときyは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "x+y=5とx-y=1を引くと2y=4、y=2。求めるのはyです。",
+      "choices": [
+        {
+          "value": "3",
+          "display": "3"
+        },
+        {
+          "value": "4",
+          "display": "4"
+        },
+        {
+          "value": "2",
+          "display": "2"
+        }
+      ],
+      "answer": "2",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3数学教科書・高校入試範囲",
+        "sourceFile": "nyushi_sugaku.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku-058",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "方程式",
+      "prompt": "2x+y=8とx+y=5のときxは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "2x+y=8からx+y=5を引くとx=3。2式の差でxが出ます。",
+      "choices": [
+        {
+          "value": "3",
+          "display": "3"
+        },
+        {
+          "value": "2",
+          "display": "2"
+        },
+        {
+          "value": "4",
+          "display": "4"
+        }
+      ],
+      "answer": "3",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3数学教科書・高校入試範囲",
+        "sourceFile": "nyushi_sugaku.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku-059",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "方程式",
+      "prompt": "x+2y=7とx-y=1のときyは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "x+2y=7からx-y=1を引くと3y=6、y=2です。",
+      "choices": [
+        {
+          "value": "3",
+          "display": "3"
+        },
+        {
+          "value": "2",
+          "display": "2"
+        },
+        {
+          "value": "1",
+          "display": "1"
+        }
+      ],
+      "answer": "2",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3数学教科書・高校入試範囲",
+        "sourceFile": "nyushi_sugaku.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku-060",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "方程式",
+      "prompt": "3x+y=10とx+y=4のときxは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "3x+y=10からx+y=4を引くと2x=6、x=3です。",
+      "choices": [
+        {
+          "value": "2",
+          "display": "2"
+        },
+        {
+          "value": "4",
+          "display": "4"
+        },
+        {
+          "value": "3",
+          "display": "3"
+        }
+      ],
+      "answer": "3",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3数学教科書・高校入試範囲",
+        "sourceFile": "nyushi_sugaku.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku-061",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "方程式",
+      "prompt": "x+y=6と2x-y=6のときyは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "2式を足すと3x=12よりx=4です。x+y=6に代入してy=2です。",
+      "choices": [
+        {
+          "value": "2",
+          "display": "2"
+        },
+        {
+          "value": "3",
+          "display": "3"
+        },
+        {
+          "value": "4",
+          "display": "4"
+        }
+      ],
+      "answer": "2",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3数学教科書・高校入試範囲",
+        "sourceFile": "nyushi_sugaku.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku-062",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "方程式",
+      "prompt": "x+y=9とx+2y=13のときxは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "x+2y=13とx+y=9を引くとy=4、x=5です。",
+      "choices": [
+        {
+          "value": "4",
+          "display": "4"
+        },
+        {
+          "value": "5",
+          "display": "5"
+        },
+        {
+          "value": "6",
+          "display": "6"
+        }
+      ],
+      "answer": "5",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3数学教科書・高校入試範囲",
+        "sourceFile": "nyushi_sugaku.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku-063",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "方程式",
+      "prompt": "2x+y=7とx-y=2のときyは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "2x+y=7とx-y=2を足すと3x=9、x=3。y=1です。",
+      "choices": [
+        {
+          "value": "2",
+          "display": "2"
+        },
+        {
+          "value": "3",
+          "display": "3"
+        },
+        {
+          "value": "1",
+          "display": "1"
+        }
+      ],
+      "answer": "1",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3数学教科書・高校入試範囲",
+        "sourceFile": "nyushi_sugaku.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku-064",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "方程式",
+      "prompt": "x+y=10とx-y=4のときxは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "x+y=10とx-y=4を足すと2x=14、x=7です。",
+      "choices": [
+        {
+          "value": "7",
+          "display": "7"
+        },
+        {
+          "value": "6",
+          "display": "6"
+        },
+        {
+          "value": "8",
+          "display": "8"
+        }
+      ],
+      "answer": "7",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3数学教科書・高校入試範囲",
+        "sourceFile": "nyushi_sugaku.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku-065",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "方程式",
+      "prompt": "3x+2y=12とx+2y=8のときxは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "3x+2y=12とx+2y=8を引くと2x=4、x=2です。",
+      "choices": [
+        {
+          "value": "3",
+          "display": "3"
+        },
+        {
+          "value": "2",
+          "display": "2"
+        },
+        {
+          "value": "4",
+          "display": "4"
+        }
+      ],
+      "answer": "2",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3数学教科書・高校入試範囲",
+        "sourceFile": "nyushi_sugaku.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku-066",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "方程式",
+      "prompt": "x²-5x+6=0の大きい正の解は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "x²+(-5)x+(6)=(x−(2))(x−(3))=0なので、解は2と3。条件に合う解はx=3です。",
+      "choices": [
+        {
+          "value": "2",
+          "display": "2"
+        },
+        {
+          "value": "-3",
+          "display": "-3"
+        },
+        {
+          "value": "3",
+          "display": "3"
+        }
+      ],
+      "answer": "3",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3数学教科書・高校入試範囲",
+        "sourceFile": "nyushi_sugaku.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku-067",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "方程式",
+      "prompt": "x²−4x−12＝0の小さい方の解は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "x²+(-4)x+(-12)=(x−(-2))(x−(6))=0なので、解は-2と6。条件に合う解はx=−2です。",
+      "choices": [
+        {
+          "value": "−2",
+          "display": "−2"
+        },
+        {
+          "value": "2",
+          "display": "2"
+        },
+        {
+          "value": "6",
+          "display": "6"
+        }
+      ],
+      "answer": "−2",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・差し替え問題",
+        "sourceFile": "nyushi_sugaku.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku-068",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "方程式",
+      "prompt": "x²-9=0の正の解は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "x²+(0)x+(-9)=(x−(-3))(x−(3))=0なので、解は-3と3。条件に合う解はx=3です。",
+      "choices": [
+        {
+          "value": "-3",
+          "display": "-3"
+        },
+        {
+          "value": "3",
+          "display": "3"
+        },
+        {
+          "value": "9",
+          "display": "9"
+        }
+      ],
+      "answer": "3",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3数学教科書・高校入試範囲",
+        "sourceFile": "nyushi_sugaku.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku-069",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "方程式",
+      "prompt": "x²+5x+6=0の小さい解は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "x²+(5)x+(6)=(x−(-3))(x−(-2))=0なので、解は-3と-2。条件に合う解はx=-3です。",
+      "choices": [
+        {
+          "value": "-2",
+          "display": "-2"
+        },
+        {
+          "value": "2",
+          "display": "2"
+        },
+        {
+          "value": "-3",
+          "display": "-3"
+        }
+      ],
+      "answer": "-3",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3数学教科書・高校入試範囲",
+        "sourceFile": "nyushi_sugaku.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku-070",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "方程式",
+      "prompt": "(x-2)(x+3)=0の解の1つは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "x²+(1)x+(-6)=(x−(-3))(x−(2))=0なので、解は-3と2。条件に合う解はx=2です。",
+      "choices": [
+        {
+          "value": "2",
+          "display": "2"
+        },
+        {
+          "value": "-2",
+          "display": "-2"
+        },
+        {
+          "value": "3",
+          "display": "3"
+        }
+      ],
+      "answer": "2",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3数学教科書・高校入試範囲",
+        "sourceFile": "nyushi_sugaku.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku-071",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "方程式",
+      "prompt": "x²=16の正の解は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "x²+(0)x+(-16)=(x−(-4))(x−(4))=0なので、解は-4と4。条件に合う解はx=4です。",
+      "choices": [
+        {
+          "value": "-4",
+          "display": "-4"
+        },
+        {
+          "value": "4",
+          "display": "4"
+        },
+        {
+          "value": "8",
+          "display": "8"
+        }
+      ],
+      "answer": "4",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3数学教科書・高校入試範囲",
+        "sourceFile": "nyushi_sugaku.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku-072",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "方程式",
+      "prompt": "x²-6x+9=0の解は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "x²+(-6)x+(9)=(x−(3))(x−(3))=0なので、解は3と3。条件に合う解はx=3です。",
+      "choices": [
+        {
+          "value": "-3",
+          "display": "-3"
+        },
+        {
+          "value": "0",
+          "display": "0"
+        },
+        {
+          "value": "3",
+          "display": "3"
+        }
+      ],
+      "answer": "3",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3数学教科書・高校入試範囲",
+        "sourceFile": "nyushi_sugaku.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku-073",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "方程式",
+      "prompt": "x²+x-6=0の正の解は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "x²+(1)x+(-6)=(x−(-3))(x−(2))=0なので、解は-3と2。条件に合う解はx=2です。",
+      "choices": [
+        {
+          "value": "2",
+          "display": "2"
+        },
+        {
+          "value": "-3",
+          "display": "-3"
+        },
+        {
+          "value": "3",
+          "display": "3"
+        }
+      ],
+      "answer": "2",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3数学教科書・高校入試範囲",
+        "sourceFile": "nyushi_sugaku.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku-074",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "方程式",
+      "prompt": "x²-6x+8=0の大きい解は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "x²+(-6)x+(8)=(x−(2))(x−(4))=0なので、解は2と4。条件に合う解はx=4です。",
+      "choices": [
+        {
+          "value": "4",
+          "display": "4"
+        },
+        {
+          "value": "2",
+          "display": "2"
+        },
+        {
+          "value": "6",
+          "display": "6"
+        }
+      ],
+      "answer": "4",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3数学教科書・高校入試範囲",
+        "sourceFile": "nyushi_sugaku.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku-075",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "方程式",
+      "prompt": "x²+2x-8=0の大きい解は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "x²+(2)x+(-8)=(x−(-4))(x−(2))=0なので、解は-4と2。条件に合う解はx=2です。",
+      "choices": [
+        {
+          "value": "2",
+          "display": "2"
+        },
+        {
+          "value": "-4",
+          "display": "-4"
+        },
+        {
+          "value": "4",
+          "display": "4"
+        }
+      ],
+      "answer": "2",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3数学教科書・高校入試範囲",
+        "sourceFile": "nyushi_sugaku.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku-076",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "方程式",
+      "prompt": "x²-10x+21=0の大きい解は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "x²+(-10)x+(21)=(x−(3))(x−(7))=0なので、解は3と7。条件に合う解はx=7です。",
+      "choices": [
+        {
+          "value": "7",
+          "display": "7"
+        },
+        {
+          "value": "3",
+          "display": "3"
+        },
+        {
+          "value": "-7",
+          "display": "-7"
+        }
+      ],
+      "answer": "7",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3数学教科書・高校入試範囲",
+        "sourceFile": "nyushi_sugaku.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku-077",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "方程式",
+      "prompt": "x²-x-12=0の正の解は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "x²+(-1)x+(-12)=(x−(-3))(x−(4))=0なので、解は-3と4。条件に合う解はx=4です。",
+      "choices": [
+        {
+          "value": "-3",
+          "display": "-3"
+        },
+        {
+          "value": "4",
+          "display": "4"
+        },
+        {
+          "value": "3",
+          "display": "3"
+        }
+      ],
+      "answer": "4",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3数学教科書・高校入試範囲",
+        "sourceFile": "nyushi_sugaku.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku-078",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "方程式",
+      "prompt": "x²+6x+5=0の絶対値が大きい解は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "x²+(6)x+(5)=(x−(-5))(x−(-1))=0なので、解は-5と-1。条件に合う解はx=-5です。",
+      "choices": [
+        {
+          "value": "-1",
+          "display": "-1"
+        },
+        {
+          "value": "1",
+          "display": "1"
+        },
+        {
+          "value": "-5",
+          "display": "-5"
+        }
+      ],
+      "answer": "-5",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3数学教科書・高校入試範囲",
+        "sourceFile": "nyushi_sugaku.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku-079",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "方程式",
+      "prompt": "x²−10x＋21＝0の小さい方の解は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "x²+(-10)x+(21)=(x−(3))(x−(7))=0なので、解は3と7。条件に合う解はx=3です。",
+      "choices": [
+        {
+          "value": "3",
+          "display": "3"
+        },
+        {
+          "value": "7",
+          "display": "7"
+        },
+        {
+          "value": "−3",
+          "display": "−3"
+        }
+      ],
+      "answer": "3",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・差し替え問題",
+        "sourceFile": "nyushi_sugaku.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku-080",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "方程式",
+      "prompt": "x²=25の正の解は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "x²+(0)x+(-25)=(x−(-5))(x−(5))=0なので、解は-5と5。条件に合う解はx=5です。",
+      "choices": [
+        {
+          "value": "-5",
+          "display": "-5"
+        },
+        {
+          "value": "5",
+          "display": "5"
+        },
+        {
+          "value": "25",
+          "display": "25"
+        }
+      ],
+      "answer": "5",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3数学教科書・高校入試範囲",
+        "sourceFile": "nyushi_sugaku.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku-081",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "関数",
+      "prompt": "y=2xでx=3のときyは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "x=3を式に代入します。2×(3)=6。",
+      "choices": [
+        {
+          "value": "8",
+          "display": "8"
+        },
+        {
+          "value": "4",
+          "display": "4"
+        },
+        {
+          "value": "6",
+          "display": "6"
+        }
+      ],
+      "answer": "6",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3数学教科書・高校入試範囲",
+        "sourceFile": "nyushi_sugaku.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku-082",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "関数",
+      "prompt": "y=3xでx=4のときyは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "x=4を式に代入します。3×(4)=12。",
+      "choices": [
+        {
+          "value": "12",
+          "display": "12"
+        },
+        {
+          "value": "15",
+          "display": "15"
+        },
+        {
+          "value": "9",
+          "display": "9"
+        }
+      ],
+      "answer": "12",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3数学教科書・高校入試範囲",
+        "sourceFile": "nyushi_sugaku.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku-083",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "関数",
+      "prompt": "y=4xでx=5のときyは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "x=5を式に代入します。4×(5)=20。",
+      "choices": [
+        {
+          "value": "24",
+          "display": "24"
+        },
+        {
+          "value": "20",
+          "display": "20"
+        },
+        {
+          "value": "16",
+          "display": "16"
+        }
+      ],
+      "answer": "20",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3数学教科書・高校入試範囲",
+        "sourceFile": "nyushi_sugaku.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku-084",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "関数",
+      "prompt": "y=-2xでx=4のときyは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "x=4を式に代入します。-2×(4)=-8。",
+      "choices": [
+        {
+          "value": "-10",
+          "display": "-10"
+        },
+        {
+          "value": "-6",
+          "display": "-6"
+        },
+        {
+          "value": "-8",
+          "display": "-8"
+        }
+      ],
+      "answer": "-8",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3数学教科書・高校入試範囲",
+        "sourceFile": "nyushi_sugaku.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku-085",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "関数",
+      "prompt": "y=5xでx=2のときyは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "x=2を式に代入します。5×(2)=10。",
+      "choices": [
+        {
+          "value": "10",
+          "display": "10"
+        },
+        {
+          "value": "15",
+          "display": "15"
+        },
+        {
+          "value": "5",
+          "display": "5"
+        }
+      ],
+      "answer": "10",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3数学教科書・高校入試範囲",
+        "sourceFile": "nyushi_sugaku.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku-086",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "関数",
+      "prompt": "y=6xでx=7のときyは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "x=7を式に代入します。6×(7)=42。",
+      "choices": [
+        {
+          "value": "48",
+          "display": "48"
+        },
+        {
+          "value": "42",
+          "display": "42"
+        },
+        {
+          "value": "36",
+          "display": "36"
+        }
+      ],
+      "answer": "42",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3数学教科書・高校入試範囲",
+        "sourceFile": "nyushi_sugaku.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku-087",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "関数",
+      "prompt": "y=2x+1でx=3のときyは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "x=3を式に代入します。2×(3)+1=7。",
+      "choices": [
+        {
+          "value": "6",
+          "display": "6"
+        },
+        {
+          "value": "5",
+          "display": "5"
+        },
+        {
+          "value": "7",
+          "display": "7"
+        }
+      ],
+      "answer": "7",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3数学教科書・高校入試範囲",
+        "sourceFile": "nyushi_sugaku.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku-088",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "関数",
+      "prompt": "y=-x+4でx=2のときyは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "x=2を式に代入します。-1×(2)+4=2。",
+      "choices": [
+        {
+          "value": "2",
+          "display": "2"
+        },
+        {
+          "value": "6",
+          "display": "6"
+        },
+        {
+          "value": "-2",
+          "display": "-2"
+        }
+      ],
+      "answer": "2",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3数学教科書・高校入試範囲",
+        "sourceFile": "nyushi_sugaku.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku-089",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "関数",
+      "prompt": "y=3x-2の傾きは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "y=3x+bではxの係数が傾きなので、傾き=3です。",
+      "choices": [
+        {
+          "value": "-2",
+          "display": "-2"
+        },
+        {
+          "value": "3",
+          "display": "3"
+        },
+        {
+          "value": "2",
+          "display": "2"
+        }
+      ],
+      "answer": "3",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3数学教科書・高校入試範囲",
+        "sourceFile": "nyushi_sugaku.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku-090",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "関数",
+      "prompt": "y=-2x+5の切片は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "一次関数y=ax+bの切片は定数項bです。この式では切片=5です。",
+      "choices": [
+        {
+          "value": "-2",
+          "display": "-2"
+        },
+        {
+          "value": "2",
+          "display": "2"
+        },
+        {
+          "value": "5",
+          "display": "5"
+        }
+      ],
+      "answer": "5",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3数学教科書・高校入試範囲",
+        "sourceFile": "nyushi_sugaku.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku-091",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "関数",
+      "prompt": "y=4x-1でx=0のときyは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "y=4x+(-1)にx=0を代入します。4×0+(-1)=-1です。",
+      "choices": [
+        {
+          "value": "-1",
+          "display": "-1"
+        },
+        {
+          "value": "4",
+          "display": "4"
+        },
+        {
+          "value": "1",
+          "display": "1"
+        }
+      ],
+      "answer": "-1",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3数学教科書・高校入試範囲",
+        "sourceFile": "nyushi_sugaku.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku-092",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "関数",
+      "prompt": "y=x+6でx=-3のときyは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "y=1x+(6)にx=-3を代入します。1×-3+(6)=3です。",
+      "choices": [
+        {
+          "value": "-3",
+          "display": "-3"
+        },
+        {
+          "value": "3",
+          "display": "3"
+        },
+        {
+          "value": "9",
+          "display": "9"
+        }
+      ],
+      "answer": "3",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3数学教科書・高校入試範囲",
+        "sourceFile": "nyushi_sugaku.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku-093",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "関数",
+      "prompt": "y=5x-3の傾きは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "y=5x+bではxの係数が傾きなので、傾き=5です。",
+      "choices": [
+        {
+          "value": "-3",
+          "display": "-3"
+        },
+        {
+          "value": "3",
+          "display": "3"
+        },
+        {
+          "value": "5",
+          "display": "5"
+        }
+      ],
+      "answer": "5",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3数学教科書・高校入試範囲",
+        "sourceFile": "nyushi_sugaku.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku-094",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "関数",
+      "prompt": "y=-3x+7でx=1のときyは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "y=-3x+(7)にx=1を代入します。-3×1+(7)=4です。",
+      "choices": [
+        {
+          "value": "4",
+          "display": "4"
+        },
+        {
+          "value": "10",
+          "display": "10"
+        },
+        {
+          "value": "-4",
+          "display": "-4"
+        }
+      ],
+      "answer": "4",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3数学教科書・高校入試範囲",
+        "sourceFile": "nyushi_sugaku.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku-095",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "関数",
+      "prompt": "y=2x-8でx=4のときyは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "y=2x+(-8)にx=4を代入します。2×4+(-8)=0です。",
+      "choices": [
+        {
+          "value": "8",
+          "display": "8"
+        },
+        {
+          "value": "0",
+          "display": "0"
+        },
+        {
+          "value": "-8",
+          "display": "-8"
+        }
+      ],
+      "answer": "0",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3数学教科書・高校入試範囲",
+        "sourceFile": "nyushi_sugaku.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku-096",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "関数",
+      "prompt": "y=x-5の切片は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "一次関数y=ax+bの切片は定数項bです。この式では切片=-5です。",
+      "choices": [
+        {
+          "value": "1",
+          "display": "1"
+        },
+        {
+          "value": "5",
+          "display": "5"
+        },
+        {
+          "value": "-5",
+          "display": "-5"
+        }
+      ],
+      "answer": "-5",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3数学教科書・高校入試範囲",
+        "sourceFile": "nyushi_sugaku.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku-097",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "関数",
+      "prompt": "y=x²でx=3のときyは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "1×(3)²=9なのでy=9です。",
+      "choices": [
+        {
+          "value": "9",
+          "display": "9"
+        },
+        {
+          "value": "6",
+          "display": "6"
+        },
+        {
+          "value": "3",
+          "display": "3"
+        }
+      ],
+      "answer": "9",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3数学教科書・高校入試範囲",
+        "sourceFile": "nyushi_sugaku.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku-098",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "関数",
+      "prompt": "y=2x²でx=2のときyは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "y=2x²+0に代入します。2×(2)²=8なのでy=8です。",
+      "choices": [
+        {
+          "value": "4",
+          "display": "4"
+        },
+        {
+          "value": "8",
+          "display": "8"
+        },
+        {
+          "value": "16",
+          "display": "16"
+        }
+      ],
+      "answer": "8",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3数学教科書・高校入試範囲",
+        "sourceFile": "nyushi_sugaku.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku-099",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "関数",
+      "prompt": "y=x²でx=-4のときyは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "1×(-4)²=16なのでy=16です。",
+      "choices": [
+        {
+          "value": "-16",
+          "display": "-16"
+        },
+        {
+          "value": "8",
+          "display": "8"
+        },
+        {
+          "value": "16",
+          "display": "16"
+        }
+      ],
+      "answer": "16",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3数学教科書・高校入試範囲",
+        "sourceFile": "nyushi_sugaku.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku-100",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "関数",
+      "prompt": "y=3x²でx=1のときyは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "y=3x²+0に代入します。3×(1)²=3なのでy=3です。",
+      "choices": [
+        {
+          "value": "3",
+          "display": "3"
+        },
+        {
+          "value": "6",
+          "display": "6"
+        },
+        {
+          "value": "9",
+          "display": "9"
+        }
+      ],
+      "answer": "3",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3数学教科書・高校入試範囲",
+        "sourceFile": "nyushi_sugaku.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku-101",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "関数",
+      "prompt": "y=x²の変化の割合（x=0〜2）は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "変化の割合=(yの増加量)÷(xの増加量)です。(4−0)÷(2−0)=2です。",
+      "choices": [
+        {
+          "value": "2",
+          "display": "2"
+        },
+        {
+          "value": "0",
+          "display": "0"
+        },
+        {
+          "value": "3",
+          "display": "3"
+        }
+      ],
+      "answer": "2",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3数学教科書・高校入試範囲",
+        "sourceFile": "nyushi_sugaku.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku-102",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "関数",
+      "prompt": "y=2x²の変化の割合（x=2〜3）は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "a=2、端点2,3を入れると2×(2+3)=10です。",
+      "choices": [
+        {
+          "value": "6",
+          "display": "6"
+        },
+        {
+          "value": "8",
+          "display": "8"
+        },
+        {
+          "value": "10",
+          "display": "10"
+        }
+      ],
+      "answer": "10",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3数学教科書・高校入試範囲",
+        "sourceFile": "nyushi_sugaku.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku-103",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "関数",
+      "prompt": "y=x²でx=0のときyは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "1×(0)²=0なのでy=0です。",
+      "choices": [
+        {
+          "value": "0",
+          "display": "0"
+        },
+        {
+          "value": "1",
+          "display": "1"
+        },
+        {
+          "value": "2",
+          "display": "2"
+        }
+      ],
+      "answer": "0",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3数学教科書・高校入試範囲",
+        "sourceFile": "nyushi_sugaku.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku-104",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "関数",
+      "prompt": "y=-x²でx=2のときyは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "y=-1x²+0に代入します。-1×(2)²=-4なのでy=-4です。",
+      "choices": [
+        {
+          "value": "4",
+          "display": "4"
+        },
+        {
+          "value": "-4",
+          "display": "-4"
+        },
+        {
+          "value": "-2",
+          "display": "-2"
+        }
+      ],
+      "answer": "-4",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3数学教科書・高校入試範囲",
+        "sourceFile": "nyushi_sugaku.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku-105",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "関数",
+      "prompt": "y=4x²でx=3のときyは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "y=4x²+0に代入します。4×(3)²=36なのでy=36です。",
+      "choices": [
+        {
+          "value": "12",
+          "display": "12"
+        },
+        {
+          "value": "24",
+          "display": "24"
+        },
+        {
+          "value": "36",
+          "display": "36"
+        }
+      ],
+      "answer": "36",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3数学教科書・高校入試範囲",
+        "sourceFile": "nyushi_sugaku.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku-106",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "関数",
+      "prompt": "y=x²の変化の割合（x=2〜3）は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "a=1、端点2,3を入れると1×(2+3)=5です。",
+      "choices": [
+        {
+          "value": "5",
+          "display": "5"
+        },
+        {
+          "value": "3",
+          "display": "3"
+        },
+        {
+          "value": "4",
+          "display": "4"
+        }
+      ],
+      "answer": "5",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3数学教科書・高校入試範囲",
+        "sourceFile": "nyushi_sugaku.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku-107",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "関数",
+      "prompt": "y=3x²+1でx=2のときyは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "y=3x²+1に代入します。3×(2)²+(1)=13なのでy=13です。",
+      "choices": [
+        {
+          "value": "12",
+          "display": "12"
+        },
+        {
+          "value": "13",
+          "display": "13"
+        },
+        {
+          "value": "7",
+          "display": "7"
+        }
+      ],
+      "answer": "13",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3数学教科書・高校入試範囲",
+        "sourceFile": "nyushi_sugaku.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku-108",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "関数",
+      "prompt": "y=x²-4でx=3のときyは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "y=1x²-4に代入します。1×(3)²-4=5なのでy=5です。",
+      "choices": [
+        {
+          "value": "13",
+          "display": "13"
+        },
+        {
+          "value": "-1",
+          "display": "-1"
+        },
+        {
+          "value": "5",
+          "display": "5"
+        }
+      ],
+      "answer": "5",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3数学教科書・高校入試範囲",
+        "sourceFile": "nyushi_sugaku.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku-109",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "関数",
+      "prompt": "y=2x²でx=-1のときyは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "y=2x²+0に代入します。2×(-1)²=2なのでy=2です。",
+      "choices": [
+        {
+          "value": "2",
+          "display": "2"
+        },
+        {
+          "value": "-2",
+          "display": "-2"
+        },
+        {
+          "value": "1",
+          "display": "1"
+        }
+      ],
+      "answer": "2",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3数学教科書・高校入試範囲",
+        "sourceFile": "nyushi_sugaku.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku-110",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "関数",
+      "prompt": "y=x²の変化の割合（x=0〜1）は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "a=1、端点0,1を入れると1×(0+1)=1です。",
+      "choices": [
+        {
+          "value": "0",
+          "display": "0"
+        },
+        {
+          "value": "1",
+          "display": "1"
+        },
+        {
+          "value": "2",
+          "display": "2"
+        }
+      ],
+      "answer": "1",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3数学教科書・高校入試範囲",
+        "sourceFile": "nyushi_sugaku.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku-111",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "関数",
+      "prompt": "y=5x²でx=2のときyは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "y=5x²+0に代入します。5×(2)²=20なのでy=20です。",
+      "choices": [
+        {
+          "value": "10",
+          "display": "10"
+        },
+        {
+          "value": "25",
+          "display": "25"
+        },
+        {
+          "value": "20",
+          "display": "20"
+        }
+      ],
+      "answer": "20",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3数学教科書・高校入試範囲",
+        "sourceFile": "nyushi_sugaku.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku-112",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "関数",
+      "prompt": "y=-2x+1でx=-2のときyは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "y=-2x+(1)にx=-2を代入します。-2×-2+(1)=5です。",
+      "choices": [
+        {
+          "value": "5",
+          "display": "5"
+        },
+        {
+          "value": "-3",
+          "display": "-3"
+        },
+        {
+          "value": "3",
+          "display": "3"
+        }
+      ],
+      "answer": "5",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3数学教科書・高校入試範囲",
+        "sourceFile": "nyushi_sugaku.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku-113",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "関数",
+      "prompt": "y=7x-4でx=2のときyは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "y=7x+(-4)にx=2を代入します。7×2+(-4)=10です。",
+      "choices": [
+        {
+          "value": "11",
+          "display": "11"
+        },
+        {
+          "value": "10",
+          "display": "10"
+        },
+        {
+          "value": "9",
+          "display": "9"
+        }
+      ],
+      "answer": "10",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3数学教科書・高校入試範囲",
+        "sourceFile": "nyushi_sugaku.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku-114",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "関数",
+      "prompt": "y=-4x+9でx=1のときyは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "y=-4x+(9)にx=1を代入します。-4×1+(9)=5です。",
+      "choices": [
+        {
+          "value": "13",
+          "display": "13"
+        },
+        {
+          "value": "-5",
+          "display": "-5"
+        },
+        {
+          "value": "5",
+          "display": "5"
+        }
+      ],
+      "answer": "5",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3数学教科書・高校入試範囲",
+        "sourceFile": "nyushi_sugaku.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku-115",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "関数",
+      "prompt": "y=x+11でx=-5のときyは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "y=1x+(11)にx=-5を代入します。1×-5+(11)=6です。",
+      "choices": [
+        {
+          "value": "6",
+          "display": "6"
+        },
+        {
+          "value": "16",
+          "display": "16"
+        },
+        {
+          "value": "-6",
+          "display": "-6"
+        }
+      ],
+      "answer": "6",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3数学教科書・高校入試範囲",
+        "sourceFile": "nyushi_sugaku.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku-116",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "関数",
+      "prompt": "y=7xの傾きは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "比例y=7xではxの係数が傾きなので、傾き=7です。",
+      "choices": [
+        {
+          "value": "0",
+          "display": "0"
+        },
+        {
+          "value": "7",
+          "display": "7"
+        },
+        {
+          "value": "1",
+          "display": "1"
+        }
+      ],
+      "answer": "7",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3数学教科書・高校入試範囲",
+        "sourceFile": "nyushi_sugaku.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku-117",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "関数",
+      "prompt": "y=-x-2の傾きは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "y=-1x+bではxの係数が傾きなので、傾き=-1です。",
+      "choices": [
+        {
+          "value": "2",
+          "display": "2"
+        },
+        {
+          "value": "1",
+          "display": "1"
+        },
+        {
+          "value": "-1",
+          "display": "-1"
+        }
+      ],
+      "answer": "-1",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3数学教科書・高校入試範囲",
+        "sourceFile": "nyushi_sugaku.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku-118",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "関数",
+      "prompt": "y=x²の変化の割合（x=3〜4）は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "a=1、端点3,4を入れると1×(3+4)=7です。",
+      "choices": [
+        {
+          "value": "7",
+          "display": "7"
+        },
+        {
+          "value": "6",
+          "display": "6"
+        },
+        {
+          "value": "8",
+          "display": "8"
+        }
+      ],
+      "answer": "7",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3数学教科書・高校入試範囲",
+        "sourceFile": "nyushi_sugaku.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku-119",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "関数",
+      "prompt": "y=4x²でx=-1のときyは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "y=4x²+0に代入します。4×(-1)²=4なのでy=4です。",
+      "choices": [
+        {
+          "value": "-4",
+          "display": "-4"
+        },
+        {
+          "value": "4",
+          "display": "4"
+        },
+        {
+          "value": "2",
+          "display": "2"
+        }
+      ],
+      "answer": "4",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3数学教科書・高校入試範囲",
+        "sourceFile": "nyushi_sugaku.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku-120",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "関数",
+      "prompt": "y=-3x+2でx=0のときyは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "y=-3x+(2)にx=0を代入します。-3×0+(2)=2です。",
+      "choices": [
+        {
+          "value": "-3",
+          "display": "-3"
+        },
+        {
+          "value": "0",
+          "display": "0"
+        },
+        {
+          "value": "2",
+          "display": "2"
+        }
+      ],
+      "answer": "2",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3数学教科書・高校入試範囲",
+        "sourceFile": "nyushi_sugaku.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku-121",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "図形",
+      "prompt": "正五角形の内角の和はいくつ？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "五角形は三角形3つに分けられるので、(5−2)×180°=540°です。",
+      "choices": [
+        {
+          "value": "360°",
+          "display": "360°"
+        },
+        {
+          "value": "540°",
+          "display": "540°"
+        },
+        {
+          "value": "720°",
+          "display": "720°"
+        }
+      ],
+      "answer": "540°",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3数学教科書・高校入試範囲",
+        "sourceFile": "nyushi_sugaku.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku-122",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "図形",
+      "prompt": "正八角形の1内角は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "正八角形の内角の和は(8-2)×180=1080°、1つ分は1080÷8=135°です。",
+      "choices": [
+        {
+          "value": "120°",
+          "display": "120°"
+        },
+        {
+          "value": "135°",
+          "display": "135°"
+        },
+        {
+          "value": "140°",
+          "display": "140°"
+        }
+      ],
+      "answer": "135°",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3数学教科書・高校入試範囲",
+        "sourceFile": "nyushi_sugaku.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku-123",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "図形",
+      "prompt": "正六角形の1内角は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "正六角形の内角の和は(6-2)×180=720°、1つ分は720÷6=120°です。",
+      "choices": [
+        {
+          "value": "108°",
+          "display": "108°"
+        },
+        {
+          "value": "135°",
+          "display": "135°"
+        },
+        {
+          "value": "120°",
+          "display": "120°"
+        }
+      ],
+      "answer": "120°",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3数学教科書・高校入試範囲",
+        "sourceFile": "nyushi_sugaku.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku-124",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "図形",
+      "prompt": "直角三角形の鋭角2つの和は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "三角形の内角の和は180°で、直角は90°です。180°−90°=90°が残る2角の和です。",
+      "choices": [
+        {
+          "value": "90°",
+          "display": "90°"
+        },
+        {
+          "value": "180°",
+          "display": "180°"
+        },
+        {
+          "value": "45°",
+          "display": "45°"
+        }
+      ],
+      "answer": "90°",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3数学教科書・高校入試範囲",
+        "sourceFile": "nyushi_sugaku.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku-125",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "図形",
+      "prompt": "直線AB上の点Cで∠ACBが平角のとき∠ACBは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "一直線の角は半回転分なので、∠ACB=180°です。",
+      "choices": [
+        {
+          "value": "90°",
+          "display": "90°"
+        },
+        {
+          "value": "180°",
+          "display": "180°"
+        },
+        {
+          "value": "360°",
+          "display": "360°"
+        }
+      ],
+      "answer": "180°",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3数学教科書・高校入試範囲",
+        "sourceFile": "nyushi_sugaku.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku-126",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "図形",
+      "prompt": "二等辺三角形の底角が70°のとき頂角は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "二等辺三角形の底角は等しいので、頂角は180°-70°-70°=40°です。",
+      "choices": [
+        {
+          "value": "70°",
+          "display": "70°"
+        },
+        {
+          "value": "110°",
+          "display": "110°"
+        },
+        {
+          "value": "40°",
+          "display": "40°"
+        }
+      ],
+      "answer": "40°",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3数学教科書・高校入試範囲",
+        "sourceFile": "nyushi_sugaku.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku-127",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "図形",
+      "prompt": "平行線と横断線で同位角は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "平行線の同位角は等しくなります。",
+      "choices": [
+        {
+          "value": "等しい",
+          "display": "等しい"
+        },
+        {
+          "value": "補角",
+          "display": "補角"
+        },
+        {
+          "value": "2倍になる",
+          "display": "2倍になる"
+        }
+      ],
+      "answer": "等しい",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3数学教科書・高校入試範囲",
+        "sourceFile": "nyushi_sugaku.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku-128",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "図形",
+      "prompt": "∠60°の補角は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "補角の和は180°です。180°-60°=120°となります。",
+      "choices": [
+        {
+          "value": "30°",
+          "display": "30°"
+        },
+        {
+          "value": "120°",
+          "display": "120°"
+        },
+        {
+          "value": "60°",
+          "display": "60°"
+        }
+      ],
+      "answer": "120°",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3数学教科書・高校入試範囲",
+        "sourceFile": "nyushi_sugaku.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku-129",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "図形",
+      "prompt": "∠35°の余角は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "余角の和は90°です。90°-35°=55°となります。",
+      "choices": [
+        {
+          "value": "145°",
+          "display": "145°"
+        },
+        {
+          "value": "35°",
+          "display": "35°"
+        },
+        {
+          "value": "55°",
+          "display": "55°"
+        }
+      ],
+      "answer": "55°",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3数学教科書・高校入試範囲",
+        "sourceFile": "nyushi_sugaku.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku-130",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "図形",
+      "prompt": "正三角形の1内角は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "正三角形の3つの角は等しく、180°÷3=60°です。",
+      "choices": [
+        {
+          "value": "60°",
+          "display": "60°"
+        },
+        {
+          "value": "90°",
+          "display": "90°"
+        },
+        {
+          "value": "120°",
+          "display": "120°"
+        }
+      ],
+      "answer": "60°",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3数学教科書・高校入試範囲",
+        "sourceFile": "nyushi_sugaku.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku-131",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "図形",
+      "prompt": "相似比2:3の三角形で対応する辺の長さの比は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "相似な図形の対応する辺は相似比と同じなので、2:3=2:3です。",
+      "choices": [
+        {
+          "value": "4:9",
+          "display": "4:9"
+        },
+        {
+          "value": "2:3",
+          "display": "2:3"
+        },
+        {
+          "value": "2:5",
+          "display": "2:5"
+        }
+      ],
+      "answer": "2:3",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3数学教科書・高校入試範囲",
+        "sourceFile": "nyushi_sugaku.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku-132",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "図形",
+      "prompt": "相似比1:2なら面積比は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "面積比は相似比を2乗します。1²:2²=1:4です。",
+      "choices": [
+        {
+          "value": "1:2",
+          "display": "1:2"
+        },
+        {
+          "value": "1:8",
+          "display": "1:8"
+        },
+        {
+          "value": "1:4",
+          "display": "1:4"
+        }
+      ],
+      "answer": "1:4",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3数学教科書・高校入試範囲",
+        "sourceFile": "nyushi_sugaku.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku-133",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "図形",
+      "prompt": "△ABC∽△DEFでAB:DE=3:4、BC=9のときEFは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "AB:DE=3:4なのでBC:EFも3:4です。EF=9×4÷3=12になります。",
+      "choices": [
+        {
+          "value": "12",
+          "display": "12"
+        },
+        {
+          "value": "9",
+          "display": "9"
+        },
+        {
+          "value": "6",
+          "display": "6"
+        }
+      ],
+      "answer": "12",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3数学教科書・高校入試範囲",
+        "sourceFile": "nyushi_sugaku.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku-134",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "図形",
+      "prompt": "相似な図形で対応する角は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "相似な図形は形が同じで拡大縮小だけが違うため、対応する角は等しくなります。",
+      "choices": [
+        {
+          "value": "2倍",
+          "display": "2倍"
+        },
+        {
+          "value": "等しい",
+          "display": "等しい"
+        },
+        {
+          "value": "補角",
+          "display": "補角"
+        }
+      ],
+      "answer": "等しい",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3数学教科書・高校入試範囲",
+        "sourceFile": "nyushi_sugaku.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku-135",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "図形",
+      "prompt": "相似比5:2の立体で体積比は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "体積比は相似比を3乗します。5³:2³=125:8です。",
+      "choices": [
+        {
+          "value": "25:4",
+          "display": "25:4"
+        },
+        {
+          "value": "5:2",
+          "display": "5:2"
+        },
+        {
+          "value": "125:8",
+          "display": "125:8"
+        }
+      ],
+      "answer": "125:8",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3数学教科書・高校入試範囲",
+        "sourceFile": "nyushi_sugaku.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku-136",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "図形",
+      "prompt": "△ABC∽△DEFのとき、∠Bに対応する角は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "△ABC∽△DEFの順に頂点が対応するので、A↔D、B↔E、C↔Fです。",
+      "choices": [
+        {
+          "value": "∠D",
+          "display": "∠D"
+        },
+        {
+          "value": "∠E",
+          "display": "∠E"
+        },
+        {
+          "value": "∠F",
+          "display": "∠F"
+        }
+      ],
+      "answer": "∠E",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3数学教科書・高校入試範囲",
+        "sourceFile": "nyushi_sugaku.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku-137",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "図形",
+      "prompt": "直角三角形で斜辺に対する中線の長さは斜辺の？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "直角三角形では斜辺の中点が3頂点から等距離になり、その長さは斜辺の半分です。",
+      "choices": [
+        {
+          "value": "2倍",
+          "display": "2倍"
+        },
+        {
+          "value": "半分",
+          "display": "半分"
+        },
+        {
+          "value": "同じ",
+          "display": "同じ"
+        }
+      ],
+      "answer": "半分",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3数学教科書・高校入試範囲",
+        "sourceFile": "nyushi_sugaku.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku-138",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "図形",
+      "prompt": "中心角80°に対する円周角は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "同じ弧に対する円周角は中心角の半分なので、80°÷2=40°です。",
+      "choices": [
+        {
+          "value": "40°",
+          "display": "40°"
+        },
+        {
+          "value": "80°",
+          "display": "80°"
+        },
+        {
+          "value": "160°",
+          "display": "160°"
+        }
+      ],
+      "answer": "40°",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3数学教科書・高校入試範囲",
+        "sourceFile": "nyushi_sugaku.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku-139",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "図形",
+      "prompt": "直径を見込む円周角は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "直径に対する円周角は半円の中心角180°の半分なので、180°÷2=90°です。",
+      "choices": [
+        {
+          "value": "90°",
+          "display": "90°"
+        },
+        {
+          "value": "180°",
+          "display": "180°"
+        },
+        {
+          "value": "45°",
+          "display": "45°"
+        }
+      ],
+      "answer": "90°",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3数学教科書・高校入試範囲",
+        "sourceFile": "nyushi_sugaku.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku-140",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "図形",
+      "prompt": "円の接点で、接線と半径はどのような関係？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "接点への半径は接線に垂直なので、交わる角は90°です。",
+      "choices": [
+        {
+          "value": "平行に交わる",
+          "display": "平行に交わる"
+        },
+        {
+          "value": "垂直に交わる",
+          "display": "垂直に交わる"
+        },
+        {
+          "value": "同じ長さ",
+          "display": "同じ長さ"
+        }
+      ],
+      "answer": "垂直に交わる",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3数学教科書・高校入試範囲",
+        "sourceFile": "nyushi_sugaku.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku-141",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "図形",
+      "prompt": "直角辺が3cmと4cmの直角三角形の斜辺は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "三平方の定理より斜辺は√(3²+4²)=5cmです。",
+      "choices": [
+        {
+          "value": "7cm",
+          "display": "7cm"
+        },
+        {
+          "value": "6cm",
+          "display": "6cm"
+        },
+        {
+          "value": "5cm",
+          "display": "5cm"
+        }
+      ],
+      "answer": "5cm",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3数学教科書・高校入試範囲",
+        "sourceFile": "nyushi_sugaku.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku-142",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "図形",
+      "prompt": "直角をはさむ2辺が5cm,12cmのとき斜辺は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "三平方の定理より、斜辺は√(5²+12²)=√169=13cmです。",
+      "choices": [
+        {
+          "value": "13cm",
+          "display": "13cm"
+        },
+        {
+          "value": "17cm",
+          "display": "17cm"
+        },
+        {
+          "value": "7cm",
+          "display": "7cm"
+        }
+      ],
+      "answer": "13cm",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3数学教科書・高校入試範囲",
+        "sourceFile": "nyushi_sugaku.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku-143",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "図形",
+      "prompt": "斜辺10cmで一方の直角辺が6cmのとき他方は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "三平方の定理より、他方の辺は√(10²-6²)=√64=8cmです。",
+      "choices": [
+        {
+          "value": "4cm",
+          "display": "4cm"
+        },
+        {
+          "value": "8cm",
+          "display": "8cm"
+        },
+        {
+          "value": "16cm",
+          "display": "16cm"
+        }
+      ],
+      "answer": "8cm",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3数学教科書・高校入試範囲",
+        "sourceFile": "nyushi_sugaku.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku-144",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "図形",
+      "prompt": "1辺2cmの正三角形の高さは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "正三角形を半分にすると斜辺2cm、底辺1cmの直角三角形です。高さは√(2²-1²)=√3cmです。",
+      "choices": [
+        {
+          "value": "2cm",
+          "display": "2cm"
+        },
+        {
+          "value": "1cm",
+          "display": "1cm"
+        },
+        {
+          "value": "√3cm",
+          "display": "√3cm"
+        }
+      ],
+      "answer": "√3cm",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3数学教科書・高校入試範囲",
+        "sourceFile": "nyushi_sugaku.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku-145",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "図形",
+      "prompt": "半径5cmの円の直径は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "直径は半径の2倍です。5×2=10cmとなります。",
+      "choices": [
+        {
+          "value": "10cm",
+          "display": "10cm"
+        },
+        {
+          "value": "25cm",
+          "display": "25cm"
+        },
+        {
+          "value": "5cm",
+          "display": "5cm"
+        }
+      ],
+      "answer": "10cm",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3数学教科書・高校入試範囲",
+        "sourceFile": "nyushi_sugaku.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku-146",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "図形",
+      "prompt": "円周率π≒3.14で半径4cmの円周は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "円周は2πrです。2×3.14×4=25.12cmとなります。",
+      "choices": [
+        {
+          "value": "12.56cm",
+          "display": "12.56cm"
+        },
+        {
+          "value": "25.12cm",
+          "display": "25.12cm"
+        },
+        {
+          "value": "50.24cm",
+          "display": "50.24cm"
+        }
+      ],
+      "answer": "25.12cm",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3数学教科書・高校入試範囲",
+        "sourceFile": "nyushi_sugaku.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku-147",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "図形",
+      "prompt": "円の中心から弦に垂線を引くと、弦はどうなる？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "中心から弦に下ろした垂線は弦を二等分します。弦の両端までの距離が等しくなるためです。",
+      "choices": [
+        {
+          "value": "二等分される",
+          "display": "二等分される"
+        },
+        {
+          "value": "3等分される",
+          "display": "3等分される"
+        },
+        {
+          "value": "長さが2倍になる",
+          "display": "長さが2倍になる"
+        }
+      ],
+      "answer": "二等分される",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3数学教科書・高校入試範囲",
+        "sourceFile": "nyushi_sugaku.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku-148",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "図形",
+      "prompt": "半径6cmの円の面積は？（πはそのまま）",
+      "meaning": null,
+      "hint": null,
+      "explanation": "円の面積はπr²です。半径6cmなので、π×6²=36πcm²です。",
+      "choices": [
+        {
+          "value": "36πcm²",
+          "display": "36πcm²"
+        },
+        {
+          "value": "12πcm²",
+          "display": "12πcm²"
+        },
+        {
+          "value": "6πcm²",
+          "display": "6πcm²"
+        }
+      ],
+      "answer": "36πcm²",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3数学教科書・高校入試範囲",
+        "sourceFile": "nyushi_sugaku.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku-149",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "図形",
+      "prompt": "縦4横3の長方形の対角線は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "三平方の定理より、対角線は√(4²+3²)=√25=5です。",
+      "choices": [
+        {
+          "value": "7",
+          "display": "7"
+        },
+        {
+          "value": "5",
+          "display": "5"
+        },
+        {
+          "value": "6",
+          "display": "6"
+        }
+      ],
+      "answer": "5",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3数学教科書・高校入試範囲",
+        "sourceFile": "nyushi_sugaku.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku-150",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "図形",
+      "prompt": "一辺5cmの立方体の体積は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "立方体の体積は一辺×一辺×一辺です。5×5×5=125cm³です。",
+      "choices": [
+        {
+          "value": "25cm³",
+          "display": "25cm³"
+        },
+        {
+          "value": "15cm³",
+          "display": "15cm³"
+        },
+        {
+          "value": "125cm³",
+          "display": "125cm³"
+        }
+      ],
+      "answer": "125cm³",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3数学教科書・高校入試範囲",
+        "sourceFile": "nyushi_sugaku.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku-151",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "図形",
+      "prompt": "直角をはさむ2辺が8cm,15cmのとき斜辺は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "三平方の定理より、√(8²+15²)=√289=17cm。直角をはさむ辺の2乗を足します。",
+      "choices": [
+        {
+          "value": "17cm",
+          "display": "17cm"
+        },
+        {
+          "value": "16cm",
+          "display": "16cm"
+        },
+        {
+          "value": "18cm",
+          "display": "18cm"
+        }
+      ],
+      "answer": "17cm",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3数学教科書・高校入試範囲",
+        "sourceFile": "nyushi_sugaku.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku-152",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "図形",
+      "prompt": "直角をはさむ2辺が7cm,24cmのとき斜辺は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "三平方の定理より、√(7²+24²)=√625=25cm。直角をはさむ辺の2乗を足します。",
+      "choices": [
+        {
+          "value": "26cm",
+          "display": "26cm"
+        },
+        {
+          "value": "25cm",
+          "display": "25cm"
+        },
+        {
+          "value": "24cm",
+          "display": "24cm"
+        }
+      ],
+      "answer": "25cm",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3数学教科書・高校入試範囲",
+        "sourceFile": "nyushi_sugaku.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku-153",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "図形",
+      "prompt": "直角をはさむ2辺が9cm,12cmのとき斜辺は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "三平方の定理より、√(9²+12²)=√225=15cm。直角をはさむ辺の2乗を足します。",
+      "choices": [
+        {
+          "value": "14cm",
+          "display": "14cm"
+        },
+        {
+          "value": "16cm",
+          "display": "16cm"
+        },
+        {
+          "value": "15cm",
+          "display": "15cm"
+        }
+      ],
+      "answer": "15cm",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3数学教科書・高校入試範囲",
+        "sourceFile": "nyushi_sugaku.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku-154",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "図形",
+      "prompt": "直角をはさむ2辺が6cm,8cmのとき斜辺は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "三平方の定理より、√(6²+8²)=√100=10cm。直角をはさむ辺の2乗を足します。",
+      "choices": [
+        {
+          "value": "10cm",
+          "display": "10cm"
+        },
+        {
+          "value": "9cm",
+          "display": "9cm"
+        },
+        {
+          "value": "11cm",
+          "display": "11cm"
+        }
+      ],
+      "answer": "10cm",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3数学教科書・高校入試範囲",
+        "sourceFile": "nyushi_sugaku.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku-155",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "図形",
+      "prompt": "直角をはさむ2辺が11cm,60cmのとき斜辺は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "三平方の定理より、√(11²+60²)=√3721=61cm。直角をはさむ辺の2乗を足します。",
+      "choices": [
+        {
+          "value": "60cm",
+          "display": "60cm"
+        },
+        {
+          "value": "61cm",
+          "display": "61cm"
+        },
+        {
+          "value": "62cm",
+          "display": "62cm"
+        }
+      ],
+      "answer": "61cm",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3数学教科書・高校入試範囲",
+        "sourceFile": "nyushi_sugaku.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku-156",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "図形",
+      "prompt": "中心角100°に対する円周角は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "同じ弧の円周角は中心角の半分なので、100°÷2=50°です。",
+      "choices": [
+        {
+          "value": "100°",
+          "display": "100°"
+        },
+        {
+          "value": "200°",
+          "display": "200°"
+        },
+        {
+          "value": "50°",
+          "display": "50°"
+        }
+      ],
+      "answer": "50°",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3数学教科書・高校入試範囲",
+        "sourceFile": "nyushi_sugaku.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku-157",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "図形",
+      "prompt": "相似比3:5で面積比は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "相似な図形の面積比は相似比の2乗です。3²:5²=9:25です。",
+      "choices": [
+        {
+          "value": "9:25",
+          "display": "9:25"
+        },
+        {
+          "value": "3:5",
+          "display": "3:5"
+        },
+        {
+          "value": "6:10",
+          "display": "6:10"
+        }
+      ],
+      "answer": "9:25",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3数学教科書・高校入試範囲",
+        "sourceFile": "nyushi_sugaku.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku-158",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "図形",
+      "prompt": "△ABC∽△DEFでAB:DE=2:5、AC=6のときDFは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "相似比2:5なので、対応する辺は6:DF=2:5です。DF=6×5÷2=15となります。",
+      "choices": [
+        {
+          "value": "12",
+          "display": "12"
+        },
+        {
+          "value": "15",
+          "display": "15"
+        },
+        {
+          "value": "10",
+          "display": "10"
+        }
+      ],
+      "answer": "15",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3数学教科書・高校入試範囲",
+        "sourceFile": "nyushi_sugaku.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku-159",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "図形",
+      "prompt": "正十角形の1外角は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "多角形の外角の和は360°です。正十角形の1外角は360°÷10=36°です。",
+      "choices": [
+        {
+          "value": "144°",
+          "display": "144°"
+        },
+        {
+          "value": "40°",
+          "display": "40°"
+        },
+        {
+          "value": "36°",
+          "display": "36°"
+        }
+      ],
+      "answer": "36°",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3数学教科書・高校入試範囲",
+        "sourceFile": "nyushi_sugaku.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku-160",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "図形",
+      "prompt": "半径8cmの円の面積は？（πはそのまま）",
+      "meaning": null,
+      "hint": null,
+      "explanation": "円の面積はπr²です。π×8²=64πcm²となります。",
+      "choices": [
+        {
+          "value": "64πcm²",
+          "display": "64πcm²"
+        },
+        {
+          "value": "16πcm²",
+          "display": "16πcm²"
+        },
+        {
+          "value": "8πcm²",
+          "display": "8πcm²"
+        }
+      ],
+      "answer": "64πcm²",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3数学教科書・高校入試範囲",
+        "sourceFile": "nyushi_sugaku.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku-161",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "データと確率",
+      "prompt": "1,3,3,5,8の平均は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "(1+3+3+5+8)÷5=4。平均は合計を個数で割ります。",
+      "choices": [
+        {
+          "value": "5",
+          "display": "5"
+        },
+        {
+          "value": "4",
+          "display": "4"
+        },
+        {
+          "value": "3",
+          "display": "3"
+        }
+      ],
+      "answer": "4",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3数学教科書・高校入試範囲",
+        "sourceFile": "nyushi_sugaku.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku-162",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "データと確率",
+      "prompt": "2,4,6,8,10の中央値は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "2,4,6,8,10の3番目=6が中央なので中央値は6です。",
+      "choices": [
+        {
+          "value": "5",
+          "display": "5"
+        },
+        {
+          "value": "8",
+          "display": "8"
+        },
+        {
+          "value": "6",
+          "display": "6"
+        }
+      ],
+      "answer": "6",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3数学教科書・高校入試範囲",
+        "sourceFile": "nyushi_sugaku.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku-163",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "データと確率",
+      "prompt": "3,3,5,7,7,7の最頻値は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "7は3回、他の値より多く出るので最頻値=7です。",
+      "choices": [
+        {
+          "value": "7",
+          "display": "7"
+        },
+        {
+          "value": "3",
+          "display": "3"
+        },
+        {
+          "value": "5",
+          "display": "5"
+        }
+      ],
+      "answer": "7",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3数学教科書・高校入試範囲",
+        "sourceFile": "nyushi_sugaku.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku-164",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "データと確率",
+      "prompt": "10,20,30,40,50の中央値は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "10,20,30,40,50の3番目=30が中央なので中央値は30です。",
+      "choices": [
+        {
+          "value": "25",
+          "display": "25"
+        },
+        {
+          "value": "30",
+          "display": "30"
+        },
+        {
+          "value": "35",
+          "display": "35"
+        }
+      ],
+      "answer": "30",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3数学教科書・高校入試範囲",
+        "sourceFile": "nyushi_sugaku.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku-165",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "データと確率",
+      "prompt": "4,6,8,10の平均は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "(4+6+8+10)÷4=7。平均は合計を個数で割ります。",
+      "choices": [
+        {
+          "value": "8",
+          "display": "8"
+        },
+        {
+          "value": "6",
+          "display": "6"
+        },
+        {
+          "value": "7",
+          "display": "7"
+        }
+      ],
+      "answer": "7",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3数学教科書・高校入試範囲",
+        "sourceFile": "nyushi_sugaku.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku-166",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "データと確率",
+      "prompt": "1,2,2,3,9の最頻値は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "2は2回、他の値より多く出るので最頻値=2です。",
+      "choices": [
+        {
+          "value": "2",
+          "display": "2"
+        },
+        {
+          "value": "3",
+          "display": "3"
+        },
+        {
+          "value": "1",
+          "display": "1"
+        }
+      ],
+      "answer": "2",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3数学教科書・高校入試範囲",
+        "sourceFile": "nyushi_sugaku.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku-167",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "データと確率",
+      "prompt": "5,5,5,10,15の平均は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "(5+5+5+10+15)÷5=8。平均は合計を個数で割ります。",
+      "choices": [
+        {
+          "value": "10",
+          "display": "10"
+        },
+        {
+          "value": "8",
+          "display": "8"
+        },
+        {
+          "value": "5",
+          "display": "5"
+        }
+      ],
+      "answer": "8",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3数学教科書・高校入試範囲",
+        "sourceFile": "nyushi_sugaku.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku-168",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "データと確率",
+      "prompt": "12,15,18,21の中央値は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "中央2つの平均は(15+18)÷2=16.5です。偶数個なので中央2値を平均します。",
+      "choices": [
+        {
+          "value": "15",
+          "display": "15"
+        },
+        {
+          "value": "18",
+          "display": "18"
+        },
+        {
+          "value": "16.5",
+          "display": "16.5"
+        }
+      ],
+      "answer": "16.5",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3数学教科書・高校入試範囲",
+        "sourceFile": "nyushi_sugaku.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku-169",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "データと確率",
+      "prompt": "2,2,2,4,6の最頻値の値は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "2は3回、他の値より多く出るので最頻値=2です。",
+      "choices": [
+        {
+          "value": "2",
+          "display": "2"
+        },
+        {
+          "value": "4",
+          "display": "4"
+        },
+        {
+          "value": "6",
+          "display": "6"
+        }
+      ],
+      "answer": "2",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3数学教科書・高校入試範囲",
+        "sourceFile": "nyushi_sugaku.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku-170",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "データと確率",
+      "prompt": "100,200,300の平均は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "(100+200+300)÷3=200。平均は合計を個数で割ります。",
+      "choices": [
+        {
+          "value": "150",
+          "display": "150"
+        },
+        {
+          "value": "200",
+          "display": "200"
+        },
+        {
+          "value": "250",
+          "display": "250"
+        }
+      ],
+      "answer": "200",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3数学教科書・高校入試範囲",
+        "sourceFile": "nyushi_sugaku.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku-171",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "データと確率",
+      "prompt": "2個のさいころを投げるとき、目の積が偶数になる確率は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "偶数の積は全36通りから奇数同士の9通りを除くので、(36−9)/36=27/36=3/4です。",
+      "choices": [
+        {
+          "value": "1/4",
+          "display": "1/4"
+        },
+        {
+          "value": "1/2",
+          "display": "1/2"
+        },
+        {
+          "value": "3/4",
+          "display": "3/4"
+        }
+      ],
+      "answer": "3/4",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・差し替え問題",
+        "sourceFile": "nyushi_sugaku.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku-172",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "データと確率",
+      "prompt": "1から8までの番号が1つずつ書かれたカードから1枚引くとき、7か8を引く確率は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "当たりは7と8の2枚、全部で8枚なので、2/8=1/4です。",
+      "choices": [
+        {
+          "value": "1/8",
+          "display": "1/8"
+        },
+        {
+          "value": "1/4",
+          "display": "1/4"
+        },
+        {
+          "value": "1/2",
+          "display": "1/2"
+        }
+      ],
+      "answer": "1/4",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・差し替え問題",
+        "sourceFile": "nyushi_sugaku.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku-173",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "データと確率",
+      "prompt": "公平なコインを3回投げるとき、少なくとも1回表が出る確率は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "全部8通りから裏だけ1通りを引き、(8−1)/8=7/8が確率です。",
+      "choices": [
+        {
+          "value": "1/8",
+          "display": "1/8"
+        },
+        {
+          "value": "3/8",
+          "display": "3/8"
+        },
+        {
+          "value": "7/8",
+          "display": "7/8"
+        }
+      ],
+      "answer": "7/8",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・差し替え問題",
+        "sourceFile": "nyushi_sugaku.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku-174",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "データと確率",
+      "prompt": "1〜10のカードで3の倍数が出る確率は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "3の倍数は3,6,9の3枚で、全部10枚なので、3/10=3/10です。",
+      "choices": [
+        {
+          "value": "1/10",
+          "display": "1/10"
+        },
+        {
+          "value": "3/5",
+          "display": "3/5"
+        },
+        {
+          "value": "3/10",
+          "display": "3/10"
+        }
+      ],
+      "answer": "3/10",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3数学教科書・高校入試範囲",
+        "sourceFile": "nyushi_sugaku.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku-175",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "データと確率",
+      "prompt": "赤2個、青3個、白1個の玉が入った袋から1個取り出すとき、青の玉を取る確率は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "青3個、全体は2+3+1=6個なので、3/6=1/2です。",
+      "choices": [
+        {
+          "value": "1/3",
+          "display": "1/3"
+        },
+        {
+          "value": "1/2",
+          "display": "1/2"
+        },
+        {
+          "value": "2/3",
+          "display": "2/3"
+        }
+      ],
+      "answer": "1/2",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・差し替え問題",
+        "sourceFile": "nyushi_sugaku.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku-176",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "データと確率",
+      "prompt": "3種類を同じ確率で出すじゃんけんで、グーの確率は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "グー・チョキ・パーの3通りが同じ確率なので、1/3=1/3です。",
+      "choices": [
+        {
+          "value": "1/2",
+          "display": "1/2"
+        },
+        {
+          "value": "1/3",
+          "display": "1/3"
+        },
+        {
+          "value": "1/6",
+          "display": "1/6"
+        }
+      ],
+      "answer": "1/3",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3数学教科書・高校入試範囲",
+        "sourceFile": "nyushi_sugaku.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku-177",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "データと確率",
+      "prompt": "2個のさいころを投げるとき、目の和が4以下になる確率は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "和が4以下は6通り、全36通りなので、6/36=1/6です。",
+      "choices": [
+        {
+          "value": "1/12",
+          "display": "1/12"
+        },
+        {
+          "value": "1/6",
+          "display": "1/6"
+        },
+        {
+          "value": "1/3",
+          "display": "1/3"
+        }
+      ],
+      "answer": "1/6",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・差し替え問題",
+        "sourceFile": "nyushi_sugaku.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku-178",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "データと確率",
+      "prompt": "1から12までの番号が1つずつ書かれたカードから1枚引くとき、8以上の数を引く確率は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "8以上は8〜12の5枚で全12枚なので、5/12=5/12です。",
+      "choices": [
+        {
+          "value": "1/4",
+          "display": "1/4"
+        },
+        {
+          "value": "5/12",
+          "display": "5/12"
+        },
+        {
+          "value": "1/2",
+          "display": "1/2"
+        }
+      ],
+      "answer": "5/12",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・差し替え問題",
+        "sourceFile": "nyushi_sugaku.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku-179",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "データと確率",
+      "prompt": "10人から1人選ぶとき特定の1人の確率は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "10人のうち特定の1人は1人なので、1/10=1/10です。",
+      "choices": [
+        {
+          "value": "1/5",
+          "display": "1/5"
+        },
+        {
+          "value": "1/10",
+          "display": "1/10"
+        },
+        {
+          "value": "1/100",
+          "display": "1/100"
+        }
+      ],
+      "answer": "1/10",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3数学教科書・高校入試範囲",
+        "sourceFile": "nyushi_sugaku.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku-180",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "データと確率",
+      "prompt": "公平なコインを3回投げるとき、表が2回以上出る確率は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "表2回以上は3+1=4通り、全8通りなので、4/8=1/2です。",
+      "choices": [
+        {
+          "value": "1/4",
+          "display": "1/4"
+        },
+        {
+          "value": "1/2",
+          "display": "1/2"
+        },
+        {
+          "value": "3/4",
+          "display": "3/4"
+        }
+      ],
+      "answer": "1/2",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・差し替え問題",
+        "sourceFile": "nyushi_sugaku.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku-181",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "データと確率",
+      "prompt": "2個のさいころを投げるとき、目の和が11以上になる確率は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "和が11以上は3通り、全36通りなので、3/36=1/12です。",
+      "choices": [
+        {
+          "value": "1/18",
+          "display": "1/18"
+        },
+        {
+          "value": "1/12",
+          "display": "1/12"
+        },
+        {
+          "value": "1/6",
+          "display": "1/6"
+        }
+      ],
+      "answer": "1/12",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・差し替え問題",
+        "sourceFile": "nyushi_sugaku.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku-182",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "データと確率",
+      "prompt": "白3個・黒1個から白を取る確率は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "白3個、全体は3+1=4個なので、3/4=3/4です。",
+      "choices": [
+        {
+          "value": "1/4",
+          "display": "1/4"
+        },
+        {
+          "value": "3/4",
+          "display": "3/4"
+        },
+        {
+          "value": "1/3",
+          "display": "1/3"
+        }
+      ],
+      "answer": "3/4",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3数学教科書・高校入試範囲",
+        "sourceFile": "nyushi_sugaku.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku-183",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "データと確率",
+      "prompt": "1〜6で4以下が出る確率は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "1〜6のうち4以下は4個なので、4/6=2/3です。",
+      "choices": [
+        {
+          "value": "1/2",
+          "display": "1/2"
+        },
+        {
+          "value": "1/3",
+          "display": "1/3"
+        },
+        {
+          "value": "2/3",
+          "display": "2/3"
+        }
+      ],
+      "answer": "2/3",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3数学教科書・高校入試範囲",
+        "sourceFile": "nyushi_sugaku.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku-184",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "データと確率",
+      "prompt": "2個のさいころを投げるとき、2つの目の差が1になる確率は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "差が1の組は10通り、全36通りなので、10/36=5/18です。",
+      "choices": [
+        {
+          "value": "1/6",
+          "display": "1/6"
+        },
+        {
+          "value": "5/18",
+          "display": "5/18"
+        },
+        {
+          "value": "1/3",
+          "display": "1/3"
+        }
+      ],
+      "answer": "5/18",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・差し替え問題",
+        "sourceFile": "nyushi_sugaku.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku-185",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "データと確率",
+      "prompt": "3枚の札A,B,CからAを取る確率は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "A,B,Cの3枚のうちAは1枚なので、1/3=1/3です。",
+      "choices": [
+        {
+          "value": "1/2",
+          "display": "1/2"
+        },
+        {
+          "value": "1/3",
+          "display": "1/3"
+        },
+        {
+          "value": "1/6",
+          "display": "1/6"
+        }
+      ],
+      "answer": "1/3",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3数学教科書・高校入試範囲",
+        "sourceFile": "nyushi_sugaku.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku-186",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "データと確率",
+      "prompt": "赤4個・白3個から赤を取る確率は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "全部4+3=7個で赤は4個なので、4/7=4/7です。",
+      "choices": [
+        {
+          "value": "3/7",
+          "display": "3/7"
+        },
+        {
+          "value": "1/4",
+          "display": "1/4"
+        },
+        {
+          "value": "4/7",
+          "display": "4/7"
+        }
+      ],
+      "answer": "4/7",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3数学教科書・高校入試範囲",
+        "sourceFile": "nyushi_sugaku.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku-187",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "データと確率",
+      "prompt": "1から8までの数字が1枚ずつ書かれたカードから2枚同時に引くとき、数の和が9になる確率は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "和が9の組は4通り、全組合せは8×7÷2=28通りなので、4/28=1/7です。",
+      "choices": [
+        {
+          "value": "1/14",
+          "display": "1/14"
+        },
+        {
+          "value": "1/7",
+          "display": "1/7"
+        },
+        {
+          "value": "1/4",
+          "display": "1/4"
+        }
+      ],
+      "answer": "1/7",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・差し替え問題",
+        "sourceFile": "nyushi_sugaku.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku-188",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "データと確率",
+      "prompt": "赤6個・白3個から赤を取る確率は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "全部6+3=9個で赤は6個なので、6/9=2/3です。",
+      "choices": [
+        {
+          "value": "1/3",
+          "display": "1/3"
+        },
+        {
+          "value": "2/3",
+          "display": "2/3"
+        },
+        {
+          "value": "5/9",
+          "display": "5/9"
+        }
+      ],
+      "answer": "2/3",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3数学教科書・高校入試範囲",
+        "sourceFile": "nyushi_sugaku.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku-189",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "データと確率",
+      "prompt": "赤7個・白3個から赤を取る確率は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "全部7+3=10個で赤は7個なので、7/10=7/10です。",
+      "choices": [
+        {
+          "value": "3/10",
+          "display": "3/10"
+        },
+        {
+          "value": "7/3",
+          "display": "7/3"
+        },
+        {
+          "value": "7/10",
+          "display": "7/10"
+        }
+      ],
+      "answer": "7/10",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3数学教科書・高校入試範囲",
+        "sourceFile": "nyushi_sugaku.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku-190",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "データと確率",
+      "prompt": "赤8個・白2個から赤を取る確率は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "全部8+2=10個で赤は8個なので、8/10=4/5です。",
+      "choices": [
+        {
+          "value": "4/5",
+          "display": "4/5"
+        },
+        {
+          "value": "2/5",
+          "display": "2/5"
+        },
+        {
+          "value": "3/5",
+          "display": "3/5"
+        }
+      ],
+      "answer": "4/5",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3数学教科書・高校入試範囲",
+        "sourceFile": "nyushi_sugaku.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku-191",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "データと確率",
+      "prompt": "赤9個・白1個から赤を取る確率は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "全部9+1=10個で赤は9個なので、9/10=9/10です。",
+      "choices": [
+        {
+          "value": "1/10",
+          "display": "1/10"
+        },
+        {
+          "value": "9/10",
+          "display": "9/10"
+        },
+        {
+          "value": "9/1",
+          "display": "9/1"
+        }
+      ],
+      "answer": "9/10",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3数学教科書・高校入試範囲",
+        "sourceFile": "nyushi_sugaku.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku-192",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "データと確率",
+      "prompt": "1,5,9,13,17の平均は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "5つの数の合計45÷5=9です。",
+      "choices": [
+        {
+          "value": "13",
+          "display": "13"
+        },
+        {
+          "value": "11",
+          "display": "11"
+        },
+        {
+          "value": "9",
+          "display": "9"
+        }
+      ],
+      "answer": "9",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3数学教科書・高校入試範囲",
+        "sourceFile": "nyushi_sugaku.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku-193",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "データと確率",
+      "prompt": "3,5,5,7,10の中央値は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "3,5,5,7,10の3番目=5が中央なので、中央値は5です。",
+      "choices": [
+        {
+          "value": "5",
+          "display": "5"
+        },
+        {
+          "value": "7",
+          "display": "7"
+        },
+        {
+          "value": "6",
+          "display": "6"
+        }
+      ],
+      "answer": "5",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3数学教科書・高校入試範囲",
+        "sourceFile": "nyushi_sugaku.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku-194",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "データと確率",
+      "prompt": "4,4,6,8,8,8,10の最頻値は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "8は3回、4と6と10は1回、他は2回なので最頻値=8です。",
+      "choices": [
+        {
+          "value": "4",
+          "display": "4"
+        },
+        {
+          "value": "8",
+          "display": "8"
+        },
+        {
+          "value": "6",
+          "display": "6"
+        }
+      ],
+      "answer": "8",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3数学教科書・高校入試範囲",
+        "sourceFile": "nyushi_sugaku.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku-195",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "データと確率",
+      "prompt": "サイコロ2回で6が一度も出ない確率は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "1回で6以外は5/6なので、2回とも出ない確率は(5/6)²=25/36です。",
+      "choices": [
+        {
+          "value": "5/6",
+          "display": "5/6"
+        },
+        {
+          "value": "1/36",
+          "display": "1/36"
+        },
+        {
+          "value": "25/36",
+          "display": "25/36"
+        }
+      ],
+      "answer": "25/36",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3数学教科書・高校入試範囲",
+        "sourceFile": "nyushi_sugaku.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku-196",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "データと確率",
+      "prompt": "1〜8のカードから1枚引くとき、6より大きい数を引く確率は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "6より大きいカードは7,8の2枚で、全部8枚なので、2/8=1/4です。",
+      "choices": [
+        {
+          "value": "1/8",
+          "display": "1/8"
+        },
+        {
+          "value": "1/4",
+          "display": "1/4"
+        },
+        {
+          "value": "3/8",
+          "display": "3/8"
+        }
+      ],
+      "answer": "1/4",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3数学教科書・高校入試範囲",
+        "sourceFile": "nyushi_sugaku.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku-197",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "データと確率",
+      "prompt": "4, 6, 9, 11, 15の範囲は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "範囲は最大値−最小値なので、15−4=11です。",
+      "choices": [
+        {
+          "value": "9",
+          "display": "9"
+        },
+        {
+          "value": "11",
+          "display": "11"
+        },
+        {
+          "value": "15",
+          "display": "15"
+        }
+      ],
+      "answer": "11",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3数学教科書・高校入試範囲",
+        "sourceFile": "nyushi_sugaku.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku-198",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "データと確率",
+      "prompt": "1,2,3,100の中央値は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "中央2数の平均は(2+3)÷2=2.5です。",
+      "choices": [
+        {
+          "value": "3",
+          "display": "3"
+        },
+        {
+          "value": "2",
+          "display": "2"
+        },
+        {
+          "value": "2.5",
+          "display": "2.5"
+        }
+      ],
+      "answer": "2.5",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3数学教科書・高校入試範囲",
+        "sourceFile": "nyushi_sugaku.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku-199",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "データと確率",
+      "prompt": "A,B,Cの3人から2人選ぶ組合せは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "2人の組はAB,AC,BCの3通りなので、組合せ数=3通りです。",
+      "choices": [
+        {
+          "value": "3通り",
+          "display": "3通り"
+        },
+        {
+          "value": "6通り",
+          "display": "6通り"
+        },
+        {
+          "value": "2通り",
+          "display": "2通り"
+        }
+      ],
+      "answer": "3通り",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3数学教科書・高校入試範囲",
+        "sourceFile": "nyushi_sugaku.json"
+      }
+    },
+    {
+      "id": "nyushi_sugaku-200",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "データと確率",
+      "prompt": "袋に当たり1個・外れ4個、当たりの確率は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "全部1+4=5個で当たりは1個なので、確率=1/5です。",
+      "choices": [
+        {
+          "value": "4/5",
+          "display": "4/5"
+        },
+        {
+          "value": "1/5",
+          "display": "1/5"
+        },
+        {
+          "value": "1/4",
+          "display": "1/4"
+        }
+      ],
+      "answer": "1/5",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3数学教科書・高校入試範囲",
+        "sourceFile": "nyushi_sugaku.json"
+      }
+    }
+  ]
+}

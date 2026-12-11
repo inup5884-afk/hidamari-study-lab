@@ -1,0 +1,3000 @@
+{
+  "schemaVersion": 1,
+  "pack": {
+    "id": "study.content.sci_terms",
+    "version": 1,
+    "title": "理科用語",
+    "mode": "single",
+    "gradeBand": [
+      "中2",
+      "中3",
+      "高1"
+    ],
+    "settings": {
+      "choiceCount": 3,
+      "shuffleEachPresentation": true
+    },
+    "source": {
+      "path": "content/sci_terms.json",
+      "adoptionStatus": "DONE"
+    }
+  },
+  "items": [
+    {
+      "id": "sci_terms-001",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "物理",
+      "prompt": "電流の大きさを表す単位は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "電流の大きさの単位は A（アンペア）です。V（ボルト）は電圧、W（ワット）は電力を表す単位です。",
+      "choices": [
+        {
+          "value": "A（アンペア）",
+          "display": "A（アンペア）"
+        },
+        {
+          "value": "V（ボルト）",
+          "display": "V（ボルト）"
+        },
+        {
+          "value": "W（ワット）",
+          "display": "W（ワット）"
+        }
+      ],
+      "answer": "A（アンペア）",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科教科書・電流とその利用",
+        "sourceFile": "sci_terms.json"
+      }
+    },
+    {
+      "id": "sci_terms-002",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "物理",
+      "prompt": "電気を流そうとするはたらきの大きさを表す「電圧」の単位は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "電圧の単位は V（ボルト）です。電流の流れにくさを表す電気抵抗には Ω（オーム）が使われます。",
+      "choices": [
+        {
+          "value": "A（アンペア）",
+          "display": "A（アンペア）"
+        },
+        {
+          "value": "V（ボルト）",
+          "display": "V（ボルト）"
+        },
+        {
+          "value": "Ω（オーム）",
+          "display": "Ω（オーム）"
+        }
+      ],
+      "answer": "V（ボルト）",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科教科書・電流とその利用",
+        "sourceFile": "sci_terms.json"
+      }
+    },
+    {
+      "id": "sci_terms-003",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "物理",
+      "prompt": "電流が 1 秒間あたりにする仕事量にあたる「電力」の単位は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "電力の単位は W（ワット）で、電圧（V）と電流（A）の積で求められます。J（ジュール）は電力量やエネルギー、Hz（ヘルツ）は振動数の単位です。",
+      "choices": [
+        {
+          "value": "J（ジュール）",
+          "display": "J（ジュール）"
+        },
+        {
+          "value": "Hz（ヘルツ）",
+          "display": "Hz（ヘルツ）"
+        },
+        {
+          "value": "W（ワット）",
+          "display": "W（ワット）"
+        }
+      ],
+      "answer": "W（ワット）",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科教科書・電流とその利用",
+        "sourceFile": "sci_terms.json"
+      }
+    },
+    {
+      "id": "sci_terms-004",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "物理",
+      "prompt": "温度が一定の抵抗器に加える電圧の大きさと、流れる電流の強さが比例するという法則は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "抵抗器の温度が一定で電気抵抗が一定のとき、加える電圧と流れる電流が比例し、その比が電気抵抗になる関係をオームの法則といいます。フックの法則はばねののびと力の関係を表す法則です。",
+      "choices": [
+        {
+          "value": "オームの法則",
+          "display": "オームの法則"
+        },
+        {
+          "value": "ジュールの法則",
+          "display": "ジュールの法則"
+        },
+        {
+          "value": "フックの法則",
+          "display": "フックの法則"
+        }
+      ],
+      "answer": "オームの法則",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科教科書・電流とその利用",
+        "sourceFile": "sci_terms.json"
+      }
+    },
+    {
+      "id": "sci_terms-005",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "物理",
+      "prompt": "コイルの中の磁界を変化させると、コイルに電流が流れようとする現象は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "磁石をコイルに近づけたり遠ざけたりして磁界を変化させると電流が生じる現象を電磁誘導といいます。発電機はこの仕組みを利用しています。",
+      "choices": [
+        {
+          "value": "静電誘導",
+          "display": "静電誘導"
+        },
+        {
+          "value": "電磁誘導",
+          "display": "電磁誘導"
+        },
+        {
+          "value": "電気分解",
+          "display": "電気分解"
+        }
+      ],
+      "answer": "電磁誘導",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科教科書・電流と磁界",
+        "sourceFile": "sci_terms.json"
+      }
+    },
+    {
+      "id": "sci_terms-006",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "物理",
+      "prompt": "電磁誘導によってコイルなどに流れる電流を何という？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "電磁誘導によって生じる電流を誘導電流といいます。磁石を動かす向きを逆にすると、誘導電流の向きも逆になります。",
+      "choices": [
+        {
+          "value": "陰極線",
+          "display": "陰極線"
+        },
+        {
+          "value": "静電気",
+          "display": "静電気"
+        },
+        {
+          "value": "誘導電流",
+          "display": "誘導電流"
+        }
+      ],
+      "answer": "誘導電流",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科教科書・電流と磁界",
+        "sourceFile": "sci_terms.json"
+      }
+    },
+    {
+      "id": "sci_terms-007",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "物理",
+      "prompt": "流れる向きと大きさが周期的に変化する電流を何という？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "プラスとマイナスの向きが周期的に入れ替わりながら流れる電流を交流といいます。家庭のコンセントに届く電気も交流です。",
+      "choices": [
+        {
+          "value": "交流",
+          "display": "交流"
+        },
+        {
+          "value": "直流",
+          "display": "直流"
+        },
+        {
+          "value": "静電気",
+          "display": "静電気"
+        }
+      ],
+      "answer": "交流",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科教科書・電流と磁界",
+        "sourceFile": "sci_terms.json"
+      }
+    },
+    {
+      "id": "sci_terms-008",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "物理",
+      "prompt": "電流の流れにくさを表す「電気抵抗」の単位は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "電気抵抗の大きさを表す単位は Ω（オーム）です。W（ワット）は電力、N（ニュートン）は力の大きさを表します。",
+      "choices": [
+        {
+          "value": "W（ワット）",
+          "display": "W（ワット）"
+        },
+        {
+          "value": "Ω（オーム）",
+          "display": "Ω（オーム）"
+        },
+        {
+          "value": "N（ニュートン）",
+          "display": "N（ニュートン）"
+        }
+      ],
+      "answer": "Ω（オーム）",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科教科書・電流とその利用",
+        "sourceFile": "sci_terms.json"
+      }
+    },
+    {
+      "id": "sci_terms-009",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "化学",
+      "prompt": "もとの物質とは性質の異なる別の物質ができる変化を何という？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "物質そのものが別の物質に変わる変化を化学変化（化学反応）といいます。氷が溶けて水になるように姿だけが変わるのは状態変化です。",
+      "choices": [
+        {
+          "value": "状態変化",
+          "display": "状態変化"
+        },
+        {
+          "value": "質量変化",
+          "display": "質量変化"
+        },
+        {
+          "value": "化学変化",
+          "display": "化学変化"
+        }
+      ],
+      "answer": "化学変化",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科教科書・化学変化と原子・分子",
+        "sourceFile": "sci_terms.json"
+      }
+    },
+    {
+      "id": "sci_terms-010",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "化学",
+      "prompt": "物質を加熱したときに、2 種類以上の別の物質に分かれる化学変化は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "炭酸水素ナトリウムを加熱すると別の物質に分かれるように、加熱によって物質が分かれる化学変化を熱分解といいます。",
+      "choices": [
+        {
+          "value": "熱分解",
+          "display": "熱分解"
+        },
+        {
+          "value": "化合",
+          "display": "化合"
+        },
+        {
+          "value": "電気分解",
+          "display": "電気分解"
+        }
+      ],
+      "answer": "熱分解",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科教科書・化学変化と原子・分子",
+        "sourceFile": "sci_terms.json"
+      }
+    },
+    {
+      "id": "sci_terms-011",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "化学",
+      "prompt": "2 種類以上の物質が結びついて、別の 1 種類の物質ができる化学変化は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "鉄と硫黄が結びついて硫化鉄ができるように、複数の物質が結びついて新しい物質ができる変化を化合といいます。",
+      "choices": [
+        {
+          "value": "分解",
+          "display": "分解"
+        },
+        {
+          "value": "化合",
+          "display": "化合"
+        },
+        {
+          "value": "中和",
+          "display": "中和"
+        }
+      ],
+      "answer": "化合",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科教科書・化学変化と原子・分子",
+        "sourceFile": "sci_terms.json"
+      }
+    },
+    {
+      "id": "sci_terms-012",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "化学",
+      "prompt": "物質をつくっている、化学変化によってそれ以上分けることができない最小の粒子は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "物質を構成する基本的な粒子で、化学変化によって新しくできたりなくなったりしないものを原子といいます。",
+      "choices": [
+        {
+          "value": "分子",
+          "display": "分子"
+        },
+        {
+          "value": "細胞",
+          "display": "細胞"
+        },
+        {
+          "value": "原子",
+          "display": "原子"
+        }
+      ],
+      "answer": "原子",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科教科書・化学変化と原子・分子",
+        "sourceFile": "sci_terms.json"
+      }
+    },
+    {
+      "id": "sci_terms-013",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "化学",
+      "prompt": "いくつかの原子が結びついてできていて、その物質の性質を示す最小の粒子は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "水や二酸化炭素のように、いくつかの原子が結びついて物質の性質を保つまとまりをつくっている粒子を分子といいます。",
+      "choices": [
+        {
+          "value": "分子",
+          "display": "分子"
+        },
+        {
+          "value": "イオン",
+          "display": "イオン"
+        },
+        {
+          "value": "電子",
+          "display": "電子"
+        }
+      ],
+      "answer": "分子",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科教科書・化学変化と原子・分子",
+        "sourceFile": "sci_terms.json"
+      }
+    },
+    {
+      "id": "sci_terms-014",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "化学",
+      "prompt": "物質が酸素と結びつく化学変化を何という？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "物質が酸素と結びつく化学変化を酸化といいます。鉄がさびるようなゆっくりした変化も、激しく燃える変化も酸化の一つです。",
+      "choices": [
+        {
+          "value": "還元",
+          "display": "還元"
+        },
+        {
+          "value": "酸化",
+          "display": "酸化"
+        },
+        {
+          "value": "蒸発",
+          "display": "蒸発"
+        }
+      ],
+      "answer": "酸化",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科教科書・化学変化と原子・分子",
+        "sourceFile": "sci_terms.json"
+      }
+    },
+    {
+      "id": "sci_terms-015",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "化学",
+      "prompt": "酸化物から酸素がうばわれる化学変化を何という？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "酸化銅を炭素と混ぜて加熱すると銅に戻るように、酸化物から酸素を取り除く化学変化を還元といいます。",
+      "choices": [
+        {
+          "value": "酸化",
+          "display": "酸化"
+        },
+        {
+          "value": "腐敗",
+          "display": "腐敗"
+        },
+        {
+          "value": "還元",
+          "display": "還元"
+        }
+      ],
+      "answer": "還元",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科教科書・化学変化と原子・分子",
+        "sourceFile": "sci_terms.json"
+      }
+    },
+    {
+      "id": "sci_terms-016",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "化学",
+      "prompt": "化学変化の前後で、物質全体の質量の合計が変わらないという法則は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "化学変化では原子の組み合わせが変わるだけで原子の種類や数は変わらないため、反応の前後で全体の質量は保たれます。",
+      "choices": [
+        {
+          "value": "質量保存の法則",
+          "display": "質量保存の法則"
+        },
+        {
+          "value": "定比例の法則",
+          "display": "定比例の法則"
+        },
+        {
+          "value": "エネルギー保存の法則",
+          "display": "エネルギー保存の法則"
+        }
+      ],
+      "answer": "質量保存の法則",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科教科書・化学変化と質量",
+        "sourceFile": "sci_terms.json"
+      }
+    },
+    {
+      "id": "sci_terms-017",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "生物",
+      "prompt": "植物が光のエネルギーを使って、水と二酸化炭素からデンプンなどの養分をつくるはたらきは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "植物の葉緑体で光のエネルギーを利用して養分と酸素をつくり出すはたらきを光合成といいます。",
+      "choices": [
+        {
+          "value": "呼吸",
+          "display": "呼吸"
+        },
+        {
+          "value": "光合成",
+          "display": "光合成"
+        },
+        {
+          "value": "蒸散",
+          "display": "蒸散"
+        }
+      ],
+      "answer": "光合成",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科教科書・生物のからだのつくりとはたらき",
+        "sourceFile": "sci_terms.json"
+      }
+    },
+    {
+      "id": "sci_terms-018",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "生物",
+      "prompt": "植物の葉の裏側などにある気孔から、水が水蒸気として体外へ出ていく現象は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "根から吸い上げた水が気孔を通って水蒸気となり、空気中に出ていくはたらきを蒸散といいます。",
+      "choices": [
+        {
+          "value": "呼吸",
+          "display": "呼吸"
+        },
+        {
+          "value": "光合成",
+          "display": "光合成"
+        },
+        {
+          "value": "蒸散",
+          "display": "蒸散"
+        }
+      ],
+      "answer": "蒸散",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科教科書・生物のからだのつくりとはたらき",
+        "sourceFile": "sci_terms.json"
+      }
+    },
+    {
+      "id": "sci_terms-019",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "生物",
+      "prompt": "植物の細胞の外側をおおっていて、からだを支えるのに役立っているじょうぶなつくりは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "植物の細胞には細胞膜の外側にじょうぶな細胞壁があり、植物のからだの形を支えています。動物の細胞には見られません。",
+      "choices": [
+        {
+          "value": "細胞壁",
+          "display": "細胞壁"
+        },
+        {
+          "value": "細胞膜",
+          "display": "細胞膜"
+        },
+        {
+          "value": "核",
+          "display": "核"
+        }
+      ],
+      "answer": "細胞壁",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科教科書・生物のからだのつくりとはたらき",
+        "sourceFile": "sci_terms.json"
+      }
+    },
+    {
+      "id": "sci_terms-020",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "生物",
+      "prompt": "植物の緑色の細胞などに含まれ、光合成を行う小さな粒状のつくりは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "葉緑体は植物の細胞などにある緑色の粒で、光を受けて光合成を行う場所です。",
+      "choices": [
+        {
+          "value": "ミトコンドリア",
+          "display": "ミトコンドリア"
+        },
+        {
+          "value": "葉緑体",
+          "display": "葉緑体"
+        },
+        {
+          "value": "液胞",
+          "display": "液胞"
+        }
+      ],
+      "answer": "葉緑体",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科教科書・生物のからだのつくりとはたらき",
+        "sourceFile": "sci_terms.json"
+      }
+    },
+    {
+      "id": "sci_terms-021",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "生物",
+      "prompt": "だ液に含まれるアミラーゼのように、食べ物の養分を分解するはたらきをもつ物質は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "消化液に含まれ、デンプンやタンパク質などの大きな分子を吸収しやすい小さな分子に分解するはたらきをもつのが消化酵素です。",
+      "choices": [
+        {
+          "value": "ホルモン",
+          "display": "ホルモン"
+        },
+        {
+          "value": "抗体",
+          "display": "抗体"
+        },
+        {
+          "value": "消化酵素",
+          "display": "消化酵素"
+        }
+      ],
+      "answer": "消化酵素",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科教科書・動物のからだのつくりとはたらき",
+        "sourceFile": "sci_terms.json"
+      }
+    },
+    {
+      "id": "sci_terms-022",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "生物",
+      "prompt": "小腸の内側の壁一面にあり、消化された養分を効率よく吸収するための小さな突起は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "小腸の壁にあるひだの表面に無数の柔毛があることで、表面積がとても広くなり、養分を効率よく吸収できます。",
+      "choices": [
+        {
+          "value": "柔毛",
+          "display": "柔毛"
+        },
+        {
+          "value": "肺胞",
+          "display": "肺胞"
+        },
+        {
+          "value": "気孔",
+          "display": "気孔"
+        }
+      ],
+      "answer": "柔毛",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科教科書・動物のからだのつくりとはたらき",
+        "sourceFile": "sci_terms.json"
+      }
+    },
+    {
+      "id": "sci_terms-023",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "生物",
+      "prompt": "肺の中で気管支の先端につながっている、酸素と二酸化炭素を交換する小さな袋状のつくりは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "無数の肺胞が毛細血管に囲まれているため、広い表面積で効率よく酸素を取り込み、二酸化炭素を排出できます。",
+      "choices": [
+        {
+          "value": "柔毛",
+          "display": "柔毛"
+        },
+        {
+          "value": "肺胞",
+          "display": "肺胞"
+        },
+        {
+          "value": "弁",
+          "display": "弁"
+        }
+      ],
+      "answer": "肺胞",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科教科書・動物のからだのつくりとはたらき",
+        "sourceFile": "sci_terms.json"
+      }
+    },
+    {
+      "id": "sci_terms-024",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "生物",
+      "prompt": "熱いものにふれたとき、意識とは無関係に思わず手を引っ込めるような反応を何という？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "刺激に対して大脳を通さず、せきずいなどから無意識のうちに起こる素早い反応を反射といいます。危険から身を守るのに役立ちます。",
+      "choices": [
+        {
+          "value": "屈折",
+          "display": "屈折"
+        },
+        {
+          "value": "条件づけ",
+          "display": "条件づけ"
+        },
+        {
+          "value": "反射",
+          "display": "反射"
+        }
+      ],
+      "answer": "反射",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科教科書・刺激と反応",
+        "sourceFile": "sci_terms.json"
+      }
+    },
+    {
+      "id": "sci_terms-025",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "地学",
+      "prompt": "空気を冷やしていったとき、含まれていた水蒸気が水滴に変わり始める温度を何という？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "空気中の水蒸気量が飽和水蒸気量に達して、水滴ができ始める温度を露点といいます。沸点や融点は物質が状態変化する温度です。",
+      "choices": [
+        {
+          "value": "露点",
+          "display": "露点"
+        },
+        {
+          "value": "沸点",
+          "display": "沸点"
+        },
+        {
+          "value": "融点",
+          "display": "融点"
+        }
+      ],
+      "answer": "露点",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科教科書・気象のしくみ",
+        "sourceFile": "sci_terms.json"
+      }
+    },
+    {
+      "id": "sci_terms-026",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "地学",
+      "prompt": "ある温度の空気 1 m³ 中に含むことができる水蒸気の最大の質量を何という？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "空気 1 m³ が抱えられる水蒸気の上限を飽和水蒸気量といい、気温が高いほど大きな値になります。",
+      "choices": [
+        {
+          "value": "相対湿度",
+          "display": "相対湿度"
+        },
+        {
+          "value": "飽和水蒸気量",
+          "display": "飽和水蒸気量"
+        },
+        {
+          "value": "気圧傾度",
+          "display": "気圧傾度"
+        }
+      ],
+      "answer": "飽和水蒸気量",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科教科書・気象のしくみ",
+        "sourceFile": "sci_terms.json"
+      }
+    },
+    {
+      "id": "sci_terms-027",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "地学",
+      "prompt": "天気図上で、同じ気圧の地点をなめらかに結んだ線を何という？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "同じ気圧の場所を結んだ線が等圧線です。等圧線の間隔がせまいところほど風が強く吹きます。",
+      "choices": [
+        {
+          "value": "等高線",
+          "display": "等高線"
+        },
+        {
+          "value": "等温線",
+          "display": "等温線"
+        },
+        {
+          "value": "等圧線",
+          "display": "等圧線"
+        }
+      ],
+      "answer": "等圧線",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科教科書・天気の変化",
+        "sourceFile": "sci_terms.json"
+      }
+    },
+    {
+      "id": "sci_terms-028",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "地学",
+      "prompt": "周囲より気圧が高く、中心付近では下降気流が生じて天気が良くなりやすい領域は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "高気圧では空気が中心から外へ吹き出し、上空から空気が下りてくるため雲ができにくく、晴れやすくなります。",
+      "choices": [
+        {
+          "value": "高気圧",
+          "display": "高気圧"
+        },
+        {
+          "value": "低気圧",
+          "display": "低気圧"
+        },
+        {
+          "value": "停滞前線",
+          "display": "停滞前線"
+        }
+      ],
+      "answer": "高気圧",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科教科書・天気の変化",
+        "sourceFile": "sci_terms.json"
+      }
+    },
+    {
+      "id": "sci_terms-029",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "地学",
+      "prompt": "冷たい空気（寒気）が暖かい空気（暖気）の下にもぐりこみながら進むときにできる前線は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "寒気が暖気を急激に押し上げるため、寒冷前線の付近では積乱雲が発達し、短時間に強い雨が降りやすくなります。",
+      "choices": [
+        {
+          "value": "温暖前線",
+          "display": "温暖前線"
+        },
+        {
+          "value": "寒冷前線",
+          "display": "寒冷前線"
+        },
+        {
+          "value": "閉塞前線",
+          "display": "閉塞前線"
+        }
+      ],
+      "answer": "寒冷前線",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科教科書・日本の天気",
+        "sourceFile": "sci_terms.json"
+      }
+    },
+    {
+      "id": "sci_terms-030",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "地学",
+      "prompt": "暖かい空気（暖気）が冷たい空気（寒気）の上にはい上がるようにして進むときにできる前線は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "暖気が寒気の上をゆるやかに上っていくため、温暖前線では広い範囲に層状の雲ができ、しとしとと長い雨になりやすいです。",
+      "choices": [
+        {
+          "value": "寒冷前線",
+          "display": "寒冷前線"
+        },
+        {
+          "value": "停滞前線",
+          "display": "停滞前線"
+        },
+        {
+          "value": "温暖前線",
+          "display": "温暖前線"
+        }
+      ],
+      "answer": "温暖前線",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科教科書・日本の天気",
+        "sourceFile": "sci_terms.json"
+      }
+    },
+    {
+      "id": "sci_terms-031",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "地学",
+      "prompt": "寒気と暖気の勢力がほぼ同じで、ほとんど移動しない前線を何という？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "寒気と暖気が押し合って同じ場所に長く留まる前線を停滞前線といいます。梅雨前線や秋雨前線がその代表です。",
+      "choices": [
+        {
+          "value": "停滞前線",
+          "display": "停滞前線"
+        },
+        {
+          "value": "寒冷前線",
+          "display": "寒冷前線"
+        },
+        {
+          "value": "季節風",
+          "display": "季節風"
+        }
+      ],
+      "answer": "停滞前線",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科教科書・日本の天気",
+        "sourceFile": "sci_terms.json"
+      }
+    },
+    {
+      "id": "sci_terms-032",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "地学",
+      "prompt": "夏は海から陸へ、冬は陸から海へというように、季節によって風向きが大きく変わる風は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "陸と海の温まりやすさ・冷めやすさの違いによって、夏と冬で反対向きに吹く風を季節風といいます。海陸風は昼と夜で入れ替わる風です。",
+      "choices": [
+        {
+          "value": "偏西風",
+          "display": "偏西風"
+        },
+        {
+          "value": "季節風",
+          "display": "季節風"
+        },
+        {
+          "value": "海陸風",
+          "display": "海陸風"
+        }
+      ],
+      "answer": "季節風",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科教科書・日本の天気",
+        "sourceFile": "sci_terms.json"
+      }
+    },
+    {
+      "id": "sci_terms-033",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "物理",
+      "prompt": "物体に力を加えて、その力の向きに動かしたときの「仕事」を表す単位は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "物理における仕事の単位は J（ジュール）で、力の大きさ（N）と動かした距離（m）をかけて求めます。W（ワット）は仕事率の単位です。",
+      "choices": [
+        {
+          "value": "N（ニュートン）",
+          "display": "N（ニュートン）"
+        },
+        {
+          "value": "W（ワット）",
+          "display": "W（ワット）"
+        },
+        {
+          "value": "J（ジュール）",
+          "display": "J（ジュール）"
+        }
+      ],
+      "answer": "J（ジュール）",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3理科教科書・運動とエネルギー",
+        "sourceFile": "sci_terms.json"
+      }
+    },
+    {
+      "id": "sci_terms-034",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "物理",
+      "prompt": "1 秒間あたりにする仕事の大きさを表す量で、単位に W（ワット）を使うものは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "同じ仕事でも短い時間でこなすほど仕事率は大きくなります。単位には電力と同じ W（ワット）を使います。",
+      "choices": [
+        {
+          "value": "仕事率",
+          "display": "仕事率"
+        },
+        {
+          "value": "エネルギー",
+          "display": "エネルギー"
+        },
+        {
+          "value": "加速度",
+          "display": "加速度"
+        }
+      ],
+      "answer": "仕事率",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3理科教科書・運動とエネルギー",
+        "sourceFile": "sci_terms.json"
+      }
+    },
+    {
+      "id": "sci_terms-035",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "物理",
+      "prompt": "高いところにある物体がもっているエネルギーを何という？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "基準面より高い位置にある物体は、落ちることで他の物体に仕事ができるため位置エネルギーをもっています。質量や高さが大きいほど増えます。",
+      "choices": [
+        {
+          "value": "運動エネルギー",
+          "display": "運動エネルギー"
+        },
+        {
+          "value": "位置エネルギー",
+          "display": "位置エネルギー"
+        },
+        {
+          "value": "熱エネルギー",
+          "display": "熱エネルギー"
+        }
+      ],
+      "answer": "位置エネルギー",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3理科教科書・運動とエネルギー",
+        "sourceFile": "sci_terms.json"
+      }
+    },
+    {
+      "id": "sci_terms-036",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "物理",
+      "prompt": "運動している物体がもっているエネルギーを何という？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "動いている物体は他の物体にぶつかって動かすはたらきができ、これを運動エネルギーといいます。質量と速さによって決まります。",
+      "choices": [
+        {
+          "value": "弾性エネルギー",
+          "display": "弾性エネルギー"
+        },
+        {
+          "value": "化学エネルギー",
+          "display": "化学エネルギー"
+        },
+        {
+          "value": "運動エネルギー",
+          "display": "運動エネルギー"
+        }
+      ],
+      "answer": "運動エネルギー",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3理科教科書・運動とエネルギー",
+        "sourceFile": "sci_terms.json"
+      }
+    },
+    {
+      "id": "sci_terms-037",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "物理",
+      "prompt": "位置エネルギーと運動エネルギーの和をまとめて何という？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "位置エネルギーと運動エネルギーの合計を力学的エネルギーといいます。摩擦や空気の抵抗がないとき、その和は一定に保たれます。",
+      "choices": [
+        {
+          "value": "力学的エネルギー",
+          "display": "力学的エネルギー"
+        },
+        {
+          "value": "核エネルギー",
+          "display": "核エネルギー"
+        },
+        {
+          "value": "電気エネルギー",
+          "display": "電気エネルギー"
+        }
+      ],
+      "answer": "力学的エネルギー",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3理科教科書・運動とエネルギー",
+        "sourceFile": "sci_terms.json"
+      }
+    },
+    {
+      "id": "sci_terms-038",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "物理",
+      "prompt": "物体に力がはたらかないとき、動いている物体が同じ速さでまっすぐ進み続ける運動は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "速さも向きも変えずに一直線上を進み続ける運動を等速直線運動といいます。摩擦のない水平面上などで見られます。",
+      "choices": [
+        {
+          "value": "自由落下運動",
+          "display": "自由落下運動"
+        },
+        {
+          "value": "等速直線運動",
+          "display": "等速直線運動"
+        },
+        {
+          "value": "等加速度運動",
+          "display": "等加速度運動"
+        }
+      ],
+      "answer": "等速直線運動",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3理科教科書・運動とエネルギー",
+        "sourceFile": "sci_terms.json"
+      }
+    },
+    {
+      "id": "sci_terms-039",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "物理",
+      "prompt": "静止している物体は静止し続け、動いている物体は等速直線運動を続けようとする性質は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "外から力が加わらない限り、今の運動の状態を保ち続けようとする物体の性質を慣性といいます。",
+      "choices": [
+        {
+          "value": "弾性",
+          "display": "弾性"
+        },
+        {
+          "value": "浮力",
+          "display": "浮力"
+        },
+        {
+          "value": "慣性",
+          "display": "慣性"
+        }
+      ],
+      "answer": "慣性",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3理科教科書・運動とエネルギー",
+        "sourceFile": "sci_terms.json"
+      }
+    },
+    {
+      "id": "sci_terms-040",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "物理",
+      "prompt": "A が B を押すと、B から A へ同じ大きさで逆向きの力が返る法則は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "力は常に 2 つの物体の間に対になってはたらき、これを作用・反作用の法則といいます。壁を押すと自分も押し返されるのがその例です。",
+      "choices": [
+        {
+          "value": "作用・反作用の法則",
+          "display": "作用・反作用の法則"
+        },
+        {
+          "value": "慣性の法則",
+          "display": "慣性の法則"
+        },
+        {
+          "value": "万有引力の法則",
+          "display": "万有引力の法則"
+        }
+      ],
+      "answer": "作用・反作用の法則",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3理科教科書・運動とエネルギー",
+        "sourceFile": "sci_terms.json"
+      }
+    },
+    {
+      "id": "sci_terms-041",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "化学",
+      "prompt": "水に溶かしたとき、その水溶液に電流が流れる物質を何という？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "食塩や塩化水素のように、水に溶けると陽イオンと陰イオンに分かれて電流を通すようになる物質を電解質といいます。",
+      "choices": [
+        {
+          "value": "非電解質",
+          "display": "非電解質"
+        },
+        {
+          "value": "電解質",
+          "display": "電解質"
+        },
+        {
+          "value": "絶縁体",
+          "display": "絶縁体"
+        }
+      ],
+      "answer": "電解質",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3理科教科書・化学変化とイオン",
+        "sourceFile": "sci_terms.json"
+      }
+    },
+    {
+      "id": "sci_terms-042",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "化学",
+      "prompt": "電解質が水に溶けて、陽イオンと陰イオンに分かれる現象を何という？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "水中で電解質が電気を帯びた粒子（イオン）に分かれることを電離といいます。電気を流して物質を分解する電気分解とは区別します。",
+      "choices": [
+        {
+          "value": "電気分解",
+          "display": "電気分解"
+        },
+        {
+          "value": "中和",
+          "display": "中和"
+        },
+        {
+          "value": "電離",
+          "display": "電離"
+        }
+      ],
+      "answer": "電離",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3理科教科書・化学変化とイオン",
+        "sourceFile": "sci_terms.json"
+      }
+    },
+    {
+      "id": "sci_terms-043",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "化学",
+      "prompt": "原子が電子を失って、プラス（＋）の電気を帯びた粒子を何という？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "電気的に中性の原子がマイナスの電気をもつ電子を失うと、プラスの電気を帯びた陽イオンになります。",
+      "choices": [
+        {
+          "value": "陽イオン",
+          "display": "陽イオン"
+        },
+        {
+          "value": "陰イオン",
+          "display": "陰イオン"
+        },
+        {
+          "value": "中性子",
+          "display": "中性子"
+        }
+      ],
+      "answer": "陽イオン",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3理科教科書・化学変化とイオン",
+        "sourceFile": "sci_terms.json"
+      }
+    },
+    {
+      "id": "sci_terms-044",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "化学",
+      "prompt": "原子が電子を受け取って、マイナス（－）の電気を帯びた粒子を何という？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "原子がマイナスの電気をもつ電子を受け取ると、全体としてマイナスの電気を帯びた陰イオンになります。",
+      "choices": [
+        {
+          "value": "陽イオン",
+          "display": "陽イオン"
+        },
+        {
+          "value": "陰イオン",
+          "display": "陰イオン"
+        },
+        {
+          "value": "陽子",
+          "display": "陽子"
+        }
+      ],
+      "answer": "陰イオン",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3理科教科書・化学変化とイオン",
+        "sourceFile": "sci_terms.json"
+      }
+    },
+    {
+      "id": "sci_terms-045",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "化学",
+      "prompt": "酸性の水溶液とアルカリ性の水溶液を混ぜ合わせたとき、互いの性質を打ち消し合う反応は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "酸とアルカリが反応して水と塩（えん）ができ、互いの性質を打ち消し合う化学変化を中和といいます。",
+      "choices": [
+        {
+          "value": "酸化",
+          "display": "酸化"
+        },
+        {
+          "value": "電離",
+          "display": "電離"
+        },
+        {
+          "value": "中和",
+          "display": "中和"
+        }
+      ],
+      "answer": "中和",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3理科教科書・酸・アルカリとイオン",
+        "sourceFile": "sci_terms.json"
+      }
+    },
+    {
+      "id": "sci_terms-046",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "化学",
+      "prompt": "酸の陰イオンとアルカリの陽イオンが結びついてできる、中和で水とともに生じる物質は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "中和反応では水とともに塩（えん）ができます。塩化ナトリウム（食塩）だけでなく、硫酸バリウムなども化学では塩の一種です。",
+      "choices": [
+        {
+          "value": "塩（えん）",
+          "display": "塩（えん）"
+        },
+        {
+          "value": "単体",
+          "display": "単体"
+        },
+        {
+          "value": "混合物",
+          "display": "混合物"
+        }
+      ],
+      "answer": "塩（えん）",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3理科教科書・酸・アルカリとイオン",
+        "sourceFile": "sci_terms.json"
+      }
+    },
+    {
+      "id": "sci_terms-047",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "化学",
+      "prompt": "酸・アルカリを調べる BTB 溶液は、中性の水溶液に加えると何色になる？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "BTB 溶液は酸性で黄色、中性で緑色、アルカリ性で青色に変化します。リトマス紙やフェノールフタレイン溶液と合わせてよく使われます。",
+      "choices": [
+        {
+          "value": "黄色",
+          "display": "黄色"
+        },
+        {
+          "value": "緑色",
+          "display": "緑色"
+        },
+        {
+          "value": "青色",
+          "display": "青色"
+        }
+      ],
+      "answer": "緑色",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3理科教科書・酸・アルカリとイオン",
+        "sourceFile": "sci_terms.json"
+      }
+    },
+    {
+      "id": "sci_terms-048",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "化学",
+      "prompt": "無色の指示薬で、アルカリ性の水溶液に加えると赤色（赤紫色）に変化するものは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "フェノールフタレイン溶液は酸性・中性では無色のままですが、アルカリ性になると鮮やかな赤色に変化します。",
+      "choices": [
+        {
+          "value": "BTB 溶液",
+          "display": "BTB 溶液"
+        },
+        {
+          "value": "ヨウ素液",
+          "display": "ヨウ素液"
+        },
+        {
+          "value": "フェノールフタレイン溶液",
+          "display": "フェノールフタレイン溶液"
+        }
+      ],
+      "answer": "フェノールフタレイン溶液",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3理科教科書・酸・アルカリとイオン",
+        "sourceFile": "sci_terms.json"
+      }
+    },
+    {
+      "id": "sci_terms-049",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "生物",
+      "prompt": "生物が成長するときなどに行われる、もとの細胞と同じ数の染色体をもつ細胞ができる分裂は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "根や茎の先端など成長が盛んな部分で行われ、分裂の前後で染色体の数が変わらない細胞分裂を体細胞分裂といいます。",
+      "choices": [
+        {
+          "value": "体細胞分裂",
+          "display": "体細胞分裂"
+        },
+        {
+          "value": "減数分裂",
+          "display": "減数分裂"
+        },
+        {
+          "value": "出芽",
+          "display": "出芽"
+        }
+      ],
+      "answer": "体細胞分裂",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3理科教科書・生命の連続性",
+        "sourceFile": "sci_terms.json"
+      }
+    },
+    {
+      "id": "sci_terms-050",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "生物",
+      "prompt": "生殖細胞がつくられるときに行われる、染色体の数が半分になる特別な細胞分裂は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "精子や卵などの生殖細胞ができる際には減数分裂が起こり、染色体の数がもとの細胞の半分になります。",
+      "choices": [
+        {
+          "value": "体細胞分裂",
+          "display": "体細胞分裂"
+        },
+        {
+          "value": "減数分裂",
+          "display": "減数分裂"
+        },
+        {
+          "value": "受精",
+          "display": "受精"
+        }
+      ],
+      "answer": "減数分裂",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3理科教科書・生命の連続性",
+        "sourceFile": "sci_terms.json"
+      }
+    },
+    {
+      "id": "sci_terms-051",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "生物",
+      "prompt": "受精を行わず、親のからだの一部が分かれて新しい個体ができるふえ方を何という？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "ジャガイモのいもやミカヅキモの分裂のように、卵や精子などの生殖細胞をつくらずに子孫を残すふえ方を無性生殖といいます。",
+      "choices": [
+        {
+          "value": "有性生殖",
+          "display": "有性生殖"
+        },
+        {
+          "value": "受精",
+          "display": "受精"
+        },
+        {
+          "value": "無性生殖",
+          "display": "無性生殖"
+        }
+      ],
+      "answer": "無性生殖",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3理科教科書・生命の連続性",
+        "sourceFile": "sci_terms.json"
+      }
+    },
+    {
+      "id": "sci_terms-052",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "生物",
+      "prompt": "生物がもつ、丸い種子やしわのある種子といった色や形などの特徴を何という？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "生物のからだの形や性質など、親から子へ受け継がれる特徴のことを形質といいます。",
+      "choices": [
+        {
+          "value": "形質",
+          "display": "形質"
+        },
+        {
+          "value": "遺伝子",
+          "display": "遺伝子"
+        },
+        {
+          "value": "染色体",
+          "display": "染色体"
+        }
+      ],
+      "answer": "形質",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3理科教科書・遺伝の規則性と遺伝子",
+        "sourceFile": "sci_terms.json"
+      }
+    },
+    {
+      "id": "sci_terms-053",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "生物",
+      "prompt": "親から子へ形質を伝えるもとになるもので、細胞の核の中の染色体にあるものは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "生物の形質を決める情報が記録されている本体が遺伝子です。二倍体の生物では、対になった染色体と遺伝子が減数分裂で分かれ、各生殖細胞に一方ずつ入ります。",
+      "choices": [
+        {
+          "value": "葉緑体",
+          "display": "葉緑体"
+        },
+        {
+          "value": "遺伝子",
+          "display": "遺伝子"
+        },
+        {
+          "value": "消化酵素",
+          "display": "消化酵素"
+        }
+      ],
+      "answer": "遺伝子",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3理科教科書・遺伝の規則性と遺伝子",
+        "sourceFile": "sci_terms.json"
+      }
+    },
+    {
+      "id": "sci_terms-054",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "生物",
+      "prompt": "生態系の中で、光合成によって無機物から有機物をつくり出す植物などの生物を何という？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "太陽の光を使って自ら養分（有機物）をつくり出す植物などは、生態系の食う・食われるの関係の出発点となるため生産者と呼ばれます。",
+      "choices": [
+        {
+          "value": "消費者",
+          "display": "消費者"
+        },
+        {
+          "value": "分解者",
+          "display": "分解者"
+        },
+        {
+          "value": "生産者",
+          "display": "生産者"
+        }
+      ],
+      "answer": "生産者",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3理科教科書・自然と人間",
+        "sourceFile": "sci_terms.json"
+      }
+    },
+    {
+      "id": "sci_terms-055",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "生物",
+      "prompt": "落ち葉や動物の死がい・ふんなどの有機物を、水や二酸化炭素などの無機物に分解する菌類や細菌類は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "菌類や細菌類は、落ち葉や死がいなどを無機物に戻すはたらきをしており、自然界の物質循環を支える分解者です。",
+      "choices": [
+        {
+          "value": "分解者",
+          "display": "分解者"
+        },
+        {
+          "value": "生産者",
+          "display": "生産者"
+        },
+        {
+          "value": "消費者",
+          "display": "消費者"
+        }
+      ],
+      "answer": "分解者",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3理科教科書・自然と人間",
+        "sourceFile": "sci_terms.json"
+      }
+    },
+    {
+      "id": "sci_terms-056",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "生物",
+      "prompt": "生態系における、生物どうしの「食べる・食べられる」というつながりを何という？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "植物が草食動物に食べられ、それが肉食動物に食べられるといった「食べる・食べられる」のつながりを食物連鎖といいます。",
+      "choices": [
+        {
+          "value": "生物濃縮",
+          "display": "生物濃縮"
+        },
+        {
+          "value": "食物連鎖",
+          "display": "食物連鎖"
+        },
+        {
+          "value": "物質循環",
+          "display": "物質循環"
+        }
+      ],
+      "answer": "食物連鎖",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3理科教科書・自然と人間",
+        "sourceFile": "sci_terms.json"
+      }
+    },
+    {
+      "id": "sci_terms-057",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "地学",
+      "prompt": "地球が地軸を中心として 1 日に約 1 回転する運動を何という？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "地球が北極と南極を結ぶ地軸のまわりに西から東へ回る運動が自転です。これによって昼と夜のくり返しや天体の日周運動が起こります。",
+      "choices": [
+        {
+          "value": "公転",
+          "display": "公転"
+        },
+        {
+          "value": "歳差運動",
+          "display": "歳差運動"
+        },
+        {
+          "value": "自転",
+          "display": "自転"
+        }
+      ],
+      "answer": "自転",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3理科教科書・地球と宇宙",
+        "sourceFile": "sci_terms.json"
+      }
+    },
+    {
+      "id": "sci_terms-058",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "地学",
+      "prompt": "地球が太陽のまわりを約 1 年かけて 1 周する運動を何という？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "地球が太陽のまわりを回る運動を公転といいます。地軸が傾いたまま公転することで、日本などに季節の変化が生まれます。",
+      "choices": [
+        {
+          "value": "公転",
+          "display": "公転"
+        },
+        {
+          "value": "自転",
+          "display": "自転"
+        },
+        {
+          "value": "日周運動",
+          "display": "日周運動"
+        }
+      ],
+      "answer": "公転",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3理科教科書・地球と宇宙",
+        "sourceFile": "sci_terms.json"
+      }
+    },
+    {
+      "id": "sci_terms-059",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "地学",
+      "prompt": "地球の自転によって、太陽や星座が 1 日に 1 周して見える見かけの動きを何という？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "地球が西から東へ自転するため、天体は日周運動をします。日本では多くの星が東から昇って西に沈むように見えますが、北極星の近くには地平線の上を回り続け、沈まない星もあります。",
+      "choices": [
+        {
+          "value": "年周運動",
+          "display": "年周運動"
+        },
+        {
+          "value": "日周運動",
+          "display": "日周運動"
+        },
+        {
+          "value": "逆行",
+          "display": "逆行"
+        }
+      ],
+      "answer": "日周運動",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3理科教科書・地球と宇宙",
+        "sourceFile": "sci_terms.json"
+      }
+    },
+    {
+      "id": "sci_terms-060",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "地学",
+      "prompt": "地球の公転によって、同じ時刻に見える星座の位置が 1 年かけて少しずつ変わっていく見かけの動きは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "地球が太陽のまわりを公転するため、同じ時刻に星を観察すると 1 日に約 1 度ずつ西へ動いて見え、1 年でもとの位置に戻ります。",
+      "choices": [
+        {
+          "value": "日周運動",
+          "display": "日周運動"
+        },
+        {
+          "value": "自転運動",
+          "display": "自転運動"
+        },
+        {
+          "value": "年周運動",
+          "display": "年周運動"
+        }
+      ],
+      "answer": "年周運動",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3理科教科書・地球と宇宙",
+        "sourceFile": "sci_terms.json"
+      }
+    },
+    {
+      "id": "sci_terms-061",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "地学",
+      "prompt": "太陽のように、自ら光や熱を出して輝いている天体を何という？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "自らの内部の反応によって光を放つ天体を恒星といいます。太陽は地球に最も近い恒星です。",
+      "choices": [
+        {
+          "value": "恒星",
+          "display": "恒星"
+        },
+        {
+          "value": "惑星",
+          "display": "惑星"
+        },
+        {
+          "value": "衛星",
+          "display": "衛星"
+        }
+      ],
+      "answer": "恒星",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3理科教科書・地球と宇宙",
+        "sourceFile": "sci_terms.json"
+      }
+    },
+    {
+      "id": "sci_terms-062",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "地学",
+      "prompt": "月のように、惑星のまわりを公転している天体を何という？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "惑星のまわりを回る天体を衛星といいます。地球の衛星は月で、木星や土星には多くの衛星が見つかっています。",
+      "choices": [
+        {
+          "value": "恒星",
+          "display": "恒星"
+        },
+        {
+          "value": "衛星",
+          "display": "衛星"
+        },
+        {
+          "value": "すい星",
+          "display": "すい星"
+        }
+      ],
+      "answer": "衛星",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3理科教科書・地球と宇宙",
+        "sourceFile": "sci_terms.json"
+      }
+    },
+    {
+      "id": "sci_terms-063",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "地学",
+      "prompt": "太陽の表面に見られる、周囲より温度が低いため暗く見えている場所は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "周囲より温度が低いために暗く見えますが、実際にはとても高温です。黒点の動きを観察すると、太陽が球形で自転していることがわかります。",
+      "choices": [
+        {
+          "value": "プロミネンス",
+          "display": "プロミネンス"
+        },
+        {
+          "value": "コロナ",
+          "display": "コロナ"
+        },
+        {
+          "value": "黒点",
+          "display": "黒点"
+        }
+      ],
+      "answer": "黒点",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3理科教科書・地球と宇宙",
+        "sourceFile": "sci_terms.json"
+      }
+    },
+    {
+      "id": "sci_terms-064",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "地学",
+      "prompt": "太陽と地球の間に月が入り、地球から見て太陽が月にかくされて欠けたり見えなくなったりする現象は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "太陽・月・地球の順に一直線に並んだとき、月の影が地球に落ちて太陽がかくされる現象を日食といいます。",
+      "choices": [
+        {
+          "value": "日食",
+          "display": "日食"
+        },
+        {
+          "value": "月食",
+          "display": "月食"
+        },
+        {
+          "value": "新月",
+          "display": "新月"
+        }
+      ],
+      "answer": "日食",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3理科教科書・地球と宇宙",
+        "sourceFile": "sci_terms.json"
+      }
+    },
+    {
+      "id": "sci_terms-065",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "物理",
+      "prompt": "単位時間あたりの速度の変化を表す量で、単位に m/s² を使うものは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "1 秒あたりに速度がどれだけ変化するかを表すのが加速度です。向きも含めて考える量で、単位には m/s² が使われます。",
+      "choices": [
+        {
+          "value": "速さ",
+          "display": "速さ"
+        },
+        {
+          "value": "加速度",
+          "display": "加速度"
+        },
+        {
+          "value": "変位",
+          "display": "変位"
+        }
+      ],
+      "answer": "加速度",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校「物理基礎」教科書・運動の表し方",
+        "sourceFile": "sci_terms.json"
+      }
+    },
+    {
+      "id": "sci_terms-066",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "物理",
+      "prompt": "空気の抵抗などを無視できるとき、物体が初速度 0 で重力だけを受けて落ちる運動は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "そっと手を離した物体が重力だけを受けて落ちる運動を自由落下といいます。物体の質量によらず同じ加速度で落下します。",
+      "choices": [
+        {
+          "value": "等速直線運動",
+          "display": "等速直線運動"
+        },
+        {
+          "value": "放物運動",
+          "display": "放物運動"
+        },
+        {
+          "value": "自由落下",
+          "display": "自由落下"
+        }
+      ],
+      "answer": "自由落下",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校「物理基礎」教科書・落体の運動",
+        "sourceFile": "sci_terms.json"
+      }
+    },
+    {
+      "id": "sci_terms-067",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "物理",
+      "prompt": "波や振動が 1 秒間にくり返される回数「振動数」を表す単位は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "1 秒あたりの振動の回数を振動数といい、単位は Hz（ヘルツ）です。1 回の振動にかかる時間である周期（単位 s）とは逆数の関係にあります。",
+      "choices": [
+        {
+          "value": "Hz（ヘルツ）",
+          "display": "Hz（ヘルツ）"
+        },
+        {
+          "value": "s（秒）",
+          "display": "s（秒）"
+        },
+        {
+          "value": "m（メートル）",
+          "display": "m（メートル）"
+        }
+      ],
+      "answer": "Hz（ヘルツ）",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校「物理基礎」教科書・波の性質",
+        "sourceFile": "sci_terms.json"
+      }
+    },
+    {
+      "id": "sci_terms-068",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "物理",
+      "prompt": "波の 1 回分の振動で進む距離、または隣り合う山と山（谷と谷）の間の長さは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "波の山から次の山までの距離を波長といいます。波の速さは「振動数 × 波長」で求めることができます。",
+      "choices": [
+        {
+          "value": "振幅",
+          "display": "振幅"
+        },
+        {
+          "value": "波長",
+          "display": "波長"
+        },
+        {
+          "value": "周期",
+          "display": "周期"
+        }
+      ],
+      "answer": "波長",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校「物理基礎」教科書・波の性質",
+        "sourceFile": "sci_terms.json"
+      }
+    },
+    {
+      "id": "sci_terms-069",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "物理",
+      "prompt": "音波のように、媒質の振動する向きと波が進む向きが平行な波を何という？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "媒質が波の進行方向と同じ向きに振動して疎と密が伝わる波を縦波（疎密波）といいます。空気中を伝わる音はその代表です。",
+      "choices": [
+        {
+          "value": "横波",
+          "display": "横波"
+        },
+        {
+          "value": "定常波",
+          "display": "定常波"
+        },
+        {
+          "value": "縦波",
+          "display": "縦波"
+        }
+      ],
+      "answer": "縦波",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校「物理基礎」教科書・波と音",
+        "sourceFile": "sci_terms.json"
+      }
+    },
+    {
+      "id": "sci_terms-070",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "物理",
+      "prompt": "ロープを上下に振って伝わる波のように、媒質の振動する向きと波が進む向きが垂直な波は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "進行方向に対して直角の向きに媒質が振動する波を横波といいます。光や電磁波も横波の性質をもっています。",
+      "choices": [
+        {
+          "value": "横波",
+          "display": "横波"
+        },
+        {
+          "value": "縦波",
+          "display": "縦波"
+        },
+        {
+          "value": "疎密波",
+          "display": "疎密波"
+        }
+      ],
+      "answer": "横波",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校「物理基礎」教科書・波の性質",
+        "sourceFile": "sci_terms.json"
+      }
+    },
+    {
+      "id": "sci_terms-071",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "物理",
+      "prompt": "単位に K（ケルビン）を使い、理論上の最低温度を 0 として表す温度は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "理論上の最低温度を 0 K（絶対零度）として表す温度を絶対温度といいます。気温などで使うセルシウス温度とは基準点が異なります。",
+      "choices": [
+        {
+          "value": "セルシウス温度",
+          "display": "セルシウス温度"
+        },
+        {
+          "value": "絶対温度",
+          "display": "絶対温度"
+        },
+        {
+          "value": "凝固点",
+          "display": "凝固点"
+        }
+      ],
+      "answer": "絶対温度",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校「物理基礎」教科書・熱とエネルギー",
+        "sourceFile": "sci_terms.json"
+      }
+    },
+    {
+      "id": "sci_terms-072",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "物理",
+      "prompt": "光が屈折率の大きい媒質から小さい媒質へ大きな入射角で進むとき、境界面ですべて反射する現象は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "光が水やガラスの中から空気中へ斜めに進むとき、ある角度を超えると光が外へ出ずに境界面で反射する現象を全反射といいます。光ファイバーに利用されています。",
+      "choices": [
+        {
+          "value": "屈折",
+          "display": "屈折"
+        },
+        {
+          "value": "回折",
+          "display": "回折"
+        },
+        {
+          "value": "全反射",
+          "display": "全反射"
+        }
+      ],
+      "answer": "全反射",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校「科学と人間生活」・物理分野",
+        "sourceFile": "sci_terms.json"
+      }
+    },
+    {
+      "id": "sci_terms-073",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "化学",
+      "prompt": "ダイヤモンドと黒鉛のように、同じ元素で性質が違う単体どうしは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "同じ種類の元素からなる単体で、結合や配列の違いによって性質が異なるものを同素体といいます。酸素とオゾンも同素体の関係です。",
+      "choices": [
+        {
+          "value": "同素体",
+          "display": "同素体"
+        },
+        {
+          "value": "同位体",
+          "display": "同位体"
+        },
+        {
+          "value": "異性体",
+          "display": "異性体"
+        }
+      ],
+      "answer": "同素体",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校「化学基礎」教科書・物質の構成",
+        "sourceFile": "sci_terms.json"
+      }
+    },
+    {
+      "id": "sci_terms-074",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "化学",
+      "prompt": "原子番号（陽子の数）が同じで、中性子の数が異なる原子どうしを何という？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "陽子の数が同じなので同じ元素ですが、中性子の数が違うため質量数が異なる原子どうしを同位体（アイソトープ）といいます。",
+      "choices": [
+        {
+          "value": "同素体",
+          "display": "同素体"
+        },
+        {
+          "value": "同位体",
+          "display": "同位体"
+        },
+        {
+          "value": "同族元素",
+          "display": "同族元素"
+        }
+      ],
+      "answer": "同位体",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校「化学基礎」教科書・物質の構成粒子",
+        "sourceFile": "sci_terms.json"
+      }
+    },
+    {
+      "id": "sci_terms-075",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "化学",
+      "prompt": "原子の原子核に含まれる陽子の数と中性子の数の和を何という？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "電子はとても軽いため、原子の質量のほとんどは原子核の陽子と中性子が占めます。その合計の数を質量数といいます。",
+      "choices": [
+        {
+          "value": "原子番号",
+          "display": "原子番号"
+        },
+        {
+          "value": "電子数",
+          "display": "電子数"
+        },
+        {
+          "value": "質量数",
+          "display": "質量数"
+        }
+      ],
+      "answer": "質量数",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校「化学基礎」教科書・物質の構成粒子",
+        "sourceFile": "sci_terms.json"
+      }
+    },
+    {
+      "id": "sci_terms-076",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "化学",
+      "prompt": "非金属原子どうしが電子を出し合い、電子対を共有する結合は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "原子どうしが電子を共有して結びつく結合を共有結合といいます。水や二酸化炭素などの分子はこの結合でできています。",
+      "choices": [
+        {
+          "value": "共有結合",
+          "display": "共有結合"
+        },
+        {
+          "value": "イオン結合",
+          "display": "イオン結合"
+        },
+        {
+          "value": "金属結合",
+          "display": "金属結合"
+        }
+      ],
+      "answer": "共有結合",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校「化学基礎」教科書・化学結合",
+        "sourceFile": "sci_terms.json"
+      }
+    },
+    {
+      "id": "sci_terms-077",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "化学",
+      "prompt": "＋の電気を帯びた粒と－の電気を帯びた粒が引き合ってできる結合は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "プラスの電気を帯びた陽イオンとマイナスの陰イオンが引き合って結びつくのをイオン結合といいます。食塩（塩化ナトリウム）がその代表です。",
+      "choices": [
+        {
+          "value": "共有結合",
+          "display": "共有結合"
+        },
+        {
+          "value": "イオン結合",
+          "display": "イオン結合"
+        },
+        {
+          "value": "水素結合",
+          "display": "水素結合"
+        }
+      ],
+      "answer": "イオン結合",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校「化学基礎」教科書・化学結合",
+        "sourceFile": "sci_terms.json"
+      }
+    },
+    {
+      "id": "sci_terms-078",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "化学",
+      "prompt": "陽イオンの間を自由電子が動き回って保つ結合を何という？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "金属原子から離れた自由電子が全体を結びつける金属結合のおかげで、金属は電気や熱をよく通し、たたいてのばせる性質をもちます。",
+      "choices": [
+        {
+          "value": "共有結合",
+          "display": "共有結合"
+        },
+        {
+          "value": "イオン結合",
+          "display": "イオン結合"
+        },
+        {
+          "value": "金属結合",
+          "display": "金属結合"
+        }
+      ],
+      "answer": "金属結合",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校「化学基礎」教科書・化学結合",
+        "sourceFile": "sci_terms.json"
+      }
+    },
+    {
+      "id": "sci_terms-079",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "化学",
+      "prompt": "原子や分子などの粒子を数えるときに使う「物質量」の単位は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "非常に小さな原子や分子をまとめて扱うため、決まった個数の集まりを 1 mol（モル）とする物質量の単位が使われます。",
+      "choices": [
+        {
+          "value": "mol（モル）",
+          "display": "mol（モル）"
+        },
+        {
+          "value": "g（グラム）",
+          "display": "g（グラム）"
+        },
+        {
+          "value": "L（リットル）",
+          "display": "L（リットル）"
+        }
+      ],
+      "answer": "mol（モル）",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校「化学基礎」教科書・物質量と化学反応式",
+        "sourceFile": "sci_terms.json"
+      }
+    },
+    {
+      "id": "sci_terms-080",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "化学",
+      "prompt": "温度による溶解度の違いを利用して、不純物を含む固体を溶媒に溶かしたあと再び結晶として取り出す操作は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "固体を高い温度の溶媒に溶かしてから冷やし、溶解度の差を利用して不純物の少ない結晶を析出させる方法を再結晶といいます。",
+      "choices": [
+        {
+          "value": "ろ過",
+          "display": "ろ過"
+        },
+        {
+          "value": "再結晶",
+          "display": "再結晶"
+        },
+        {
+          "value": "昇華",
+          "display": "昇華"
+        }
+      ],
+      "answer": "再結晶",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校「化学基礎」教科書・物質の分離と精製",
+        "sourceFile": "sci_terms.json"
+      }
+    },
+    {
+      "id": "sci_terms-081",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "生物",
+      "prompt": "真核細胞に存在し、呼吸によって養分から生命活動に必要なエネルギー（ATP）を取り出す細胞小器官は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "ミトコンドリアは酸素を使って有機物を分解し、細胞のエネルギー通貨と呼ばれる ATP を多くつくり出すはたらきを担っています。",
+      "choices": [
+        {
+          "value": "リボソーム",
+          "display": "リボソーム"
+        },
+        {
+          "value": "ゴルジ体",
+          "display": "ゴルジ体"
+        },
+        {
+          "value": "ミトコンドリア",
+          "display": "ミトコンドリア"
+        }
+      ],
+      "answer": "ミトコンドリア",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校「生物基礎」教科書・生物の特徴",
+        "sourceFile": "sci_terms.json"
+      }
+    },
+    {
+      "id": "sci_terms-082",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "生物",
+      "prompt": "生物の体内で「エネルギーの通貨」と呼ばれる物質は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "ATP（アデノシン三リン酸）は高エネルギーリン酸結合をもち、リン酸が 1 つ外れて ADP に変わるときに放出されるエネルギーが生命活動に使われます。",
+      "choices": [
+        {
+          "value": "ATP",
+          "display": "ATP"
+        },
+        {
+          "value": "DNA",
+          "display": "DNA"
+        },
+        {
+          "value": "RNA",
+          "display": "RNA"
+        }
+      ],
+      "answer": "ATP",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校「生物基礎」教科書・エネルギーと代謝",
+        "sourceFile": "sci_terms.json"
+      }
+    },
+    {
+      "id": "sci_terms-083",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "生物",
+      "prompt": "大腸菌やシアノバクテリアのように、核膜に包まれた核をもたない細胞からなる生物は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "DNA が核膜で包まれず細胞質基質にそのまま存在する細胞を原核細胞といい、それでできている生物を原核生物といいます。",
+      "choices": [
+        {
+          "value": "真核生物",
+          "display": "真核生物"
+        },
+        {
+          "value": "原核生物",
+          "display": "原核生物"
+        },
+        {
+          "value": "多細胞生物",
+          "display": "多細胞生物"
+        }
+      ],
+      "answer": "原核生物",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校「生物基礎」教科書・生物の特徴",
+        "sourceFile": "sci_terms.json"
+      }
+    },
+    {
+      "id": "sci_terms-084",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "生物",
+      "prompt": "外部の環境が変化しても、体温や血糖濃度などの体内環境を一定の範囲に保とうとする性質は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "神経系や内分泌系、免疫などのはたらきによって体内環境を安定に保つ性質を恒常性（ホメオスタシス）といいます。",
+      "choices": [
+        {
+          "value": "適応",
+          "display": "適応"
+        },
+        {
+          "value": "代謝",
+          "display": "代謝"
+        },
+        {
+          "value": "恒常性",
+          "display": "恒常性"
+        }
+      ],
+      "answer": "恒常性",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校「生物基礎」教科書・生物の体内環境の維持",
+        "sourceFile": "sci_terms.json"
+      }
+    },
+    {
+      "id": "sci_terms-085",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "生物",
+      "prompt": "内分泌腺から血液中に分泌され、特定の標的器官に届いてはたらきを調節する物質は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "ホルモンはごく微量で体内環境を調節する化学物質です。血液によって運ばれ、決まった受容体をもつ標的細胞に作用します。",
+      "choices": [
+        {
+          "value": "ホルモン",
+          "display": "ホルモン"
+        },
+        {
+          "value": "酵素",
+          "display": "酵素"
+        },
+        {
+          "value": "神経伝達物質",
+          "display": "神経伝達物質"
+        }
+      ],
+      "answer": "ホルモン",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校「生物基礎」教科書・体内環境の維持",
+        "sourceFile": "sci_terms.json"
+      }
+    },
+    {
+      "id": "sci_terms-086",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "生物",
+      "prompt": "すい臓のランゲルハンス島から分泌され、血糖濃度を下げるはたらきをもつホルモンは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "インスリンは細胞へのグルコース（ブドウ糖）の取り込みなどを促し、上がった血糖濃度を下げるはたらきをするホルモンです。グルカゴンやアドレナリンは血糖濃度を上げます。",
+      "choices": [
+        {
+          "value": "グルカゴン",
+          "display": "グルカゴン"
+        },
+        {
+          "value": "インスリン",
+          "display": "インスリン"
+        },
+        {
+          "value": "アドレナリン",
+          "display": "アドレナリン"
+        }
+      ],
+      "answer": "インスリン",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校「生物基礎」教科書・体内環境の維持",
+        "sourceFile": "sci_terms.json"
+      }
+    },
+    {
+      "id": "sci_terms-087",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "生物",
+      "prompt": "裸地（らち）から森林へと、長い時間をかけて植生が変わっていく現象は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "環境の変化とともにその場所の植生が段階的に移り変わっていくことを遷移といいます。気候やかく乱などの条件によっては、やがて環境とつり合った極相林に達します。",
+      "choices": [
+        {
+          "value": "自然選択",
+          "display": "自然選択"
+        },
+        {
+          "value": "適応放散",
+          "display": "適応放散"
+        },
+        {
+          "value": "遷移",
+          "display": "遷移"
+        }
+      ],
+      "answer": "遷移",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校「生物基礎」教科書・植生の多様性と分布",
+        "sourceFile": "sci_terms.json"
+      }
+    },
+    {
+      "id": "sci_terms-088",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "生物",
+      "prompt": "気温や降水量などの気候条件に応じて地球上に分布する、同じような特徴をもつ生物群集のまとまりを何という？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "熱帯多雨林やサバンナ、針葉樹林などのように、気候帯に対応した植生とそこにすむ動物のまとまりをバイオーム（生物群系）といいます。",
+      "choices": [
+        {
+          "value": "バイオーム",
+          "display": "バイオーム"
+        },
+        {
+          "value": "ビオトープ",
+          "display": "ビオトープ"
+        },
+        {
+          "value": "ニッチ",
+          "display": "ニッチ"
+        }
+      ],
+      "answer": "バイオーム",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校「生物基礎」教科書・植生の多様性と分布",
+        "sourceFile": "sci_terms.json"
+      }
+    },
+    {
+      "id": "sci_terms-089",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "地学",
+      "prompt": "地球の表面をおおっている、地殻とマントル最上部からなる硬い板状の岩盤を何という？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "地球の表層は十数枚のプレートに分かれてゆっくり動いており、プレートどうしの境界付近で地震や火山活動が多く起こります。",
+      "choices": [
+        {
+          "value": "マントル",
+          "display": "マントル"
+        },
+        {
+          "value": "プレート",
+          "display": "プレート"
+        },
+        {
+          "value": "コア",
+          "display": "コア"
+        }
+      ],
+      "answer": "プレート",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校「地学基礎」教科書・変動する地球",
+        "sourceFile": "sci_terms.json"
+      }
+    },
+    {
+      "id": "sci_terms-090",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "地学",
+      "prompt": "地震が発生したとき、地下で実際に岩石の破壊が起きた場所を何という？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "地下で地震が発生した場所を震源といい、震源の真上の地表の地点を震央といいます。",
+      "choices": [
+        {
+          "value": "震央",
+          "display": "震央"
+        },
+        {
+          "value": "震度",
+          "display": "震度"
+        },
+        {
+          "value": "震源",
+          "display": "震源"
+        }
+      ],
+      "answer": "震源",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校「地学基礎」教科書・地震のしくみ",
+        "sourceFile": "sci_terms.json"
+      }
+    },
+    {
+      "id": "sci_terms-091",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "地学",
+      "prompt": "地震のとき、伝わる速さが速い P 波によって最初に起こる小刻みなゆれを何という？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "最初に到達する P 波による小さなゆれを初期微動、遅れて届く S 波による大きなゆれを主要動といいます。",
+      "choices": [
+        {
+          "value": "初期微動",
+          "display": "初期微動"
+        },
+        {
+          "value": "主要動",
+          "display": "主要動"
+        },
+        {
+          "value": "表面波",
+          "display": "表面波"
+        }
+      ],
+      "answer": "初期微動",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校「地学基礎」教科書・地震のしくみ",
+        "sourceFile": "sci_terms.json"
+      }
+    },
+    {
+      "id": "sci_terms-092",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "地学",
+      "prompt": "各地のゆれの強さである「震度」に対し、地震そのものが放出したエネルギーの規模を表す指標は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "震度は観測地点ごとのゆれの強さを表しますが、マグニチュードは 1 つの地震そのものの規模を表す数値です。",
+      "choices": [
+        {
+          "value": "震度",
+          "display": "震度"
+        },
+        {
+          "value": "マグニチュード",
+          "display": "マグニチュード"
+        },
+        {
+          "value": "ガル",
+          "display": "ガル"
+        }
+      ],
+      "answer": "マグニチュード",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校「地学基礎」教科書・地震のしくみ",
+        "sourceFile": "sci_terms.json"
+      }
+    },
+    {
+      "id": "sci_terms-093",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "地学",
+      "prompt": "アンモナイトやサンヨウチュウのように、地層が堆積した地質時代を知る手がかりになる化石は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "広い範囲に分布し、限られた時代だけ栄えた生物の化石は示準化石と呼ばれ、地層の時代を特定するのに役立ちます。",
+      "choices": [
+        {
+          "value": "示相化石",
+          "display": "示相化石"
+        },
+        {
+          "value": "生痕化石",
+          "display": "生痕化石"
+        },
+        {
+          "value": "示準化石",
+          "display": "示準化石"
+        }
+      ],
+      "answer": "示準化石",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校「地学基礎」教科書・地球の変遷",
+        "sourceFile": "sci_terms.json"
+      }
+    },
+    {
+      "id": "sci_terms-094",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "地学",
+      "prompt": "サンゴやシジミのように、当時の環境がわかる化石は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "特定の環境だけで生きる生物の化石は、その地層ができた頃の自然環境を教えてくれるため示相化石と呼ばれます。",
+      "choices": [
+        {
+          "value": "示相化石",
+          "display": "示相化石"
+        },
+        {
+          "value": "示準化石",
+          "display": "示準化石"
+        },
+        {
+          "value": "生痕化石",
+          "display": "生痕化石"
+        }
+      ],
+      "answer": "示相化石",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校「地学基礎」教科書・地球の変遷",
+        "sourceFile": "sci_terms.json"
+      }
+    },
+    {
+      "id": "sci_terms-095",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "地学",
+      "prompt": "地球の中緯度帯の上空で、一年中ほぼ西から東へ向かって吹いている大規模な風は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "日本付近の上空を一年中吹いている西よりの風を偏西風といい、日本の天気が西から東へ移り変わる大きな原因となっています。",
+      "choices": [
+        {
+          "value": "貿易風",
+          "display": "貿易風"
+        },
+        {
+          "value": "偏西風",
+          "display": "偏西風"
+        },
+        {
+          "value": "季節風",
+          "display": "季節風"
+        }
+      ],
+      "answer": "偏西風",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校「地学基礎」教科書・大気の運動",
+        "sourceFile": "sci_terms.json"
+      }
+    },
+    {
+      "id": "sci_terms-096",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "地学",
+      "prompt": "宇宙がかつて超高温・超高密度の状態から急激に膨張して始まったとする理論における、その始まりの現象は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "遠くの銀河ほど速く遠ざかっているという観測事実などから導かれた、宇宙初期の高温・高密度状態からの急膨張をビッグバンといいます。",
+      "choices": [
+        {
+          "value": "超新星爆発",
+          "display": "超新星爆発"
+        },
+        {
+          "value": "太陽風",
+          "display": "太陽風"
+        },
+        {
+          "value": "ビッグバン",
+          "display": "ビッグバン"
+        }
+      ],
+      "answer": "ビッグバン",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校「地学基礎」教科書・宇宙の構成",
+        "sourceFile": "sci_terms.json"
+      }
+    }
+  ]
+}

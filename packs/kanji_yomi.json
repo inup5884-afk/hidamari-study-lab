@@ -1,0 +1,3000 @@
+{
+  "schemaVersion": 1,
+  "pack": {
+    "id": "study.content.kanji_yomi",
+    "version": 1,
+    "title": "漢字の読み",
+    "mode": "single",
+    "gradeBand": [
+      "中2",
+      "中3",
+      "高1"
+    ],
+    "settings": {
+      "choiceCount": 3,
+      "shuffleEachPresentation": true
+    },
+    "source": {
+      "path": "content/kanji_yomi.json",
+      "adoptionStatus": "DONE"
+    }
+  },
+  "items": [
+    {
+      "id": "kanji_yomi-001",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "音訓",
+      "prompt": "【生】ものは早めに食べよう",
+      "meaning": null,
+      "hint": null,
+      "explanation": "火を通していない新鮮な食べ物を表すときは訓読みで「なま（生もの）」と読みます。「せい」や「しょう」は熟語で使う音読みです。",
+      "choices": [
+        {
+          "value": "なま",
+          "display": "なま"
+        },
+        {
+          "value": "せい",
+          "display": "せい"
+        },
+        {
+          "value": "しょう",
+          "display": "しょう"
+        }
+      ],
+      "answer": "なま",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "文化庁『常用漢字表』・中学国語教科書",
+        "sourceFile": "kanji_yomi.json"
+      }
+    },
+    {
+      "id": "kanji_yomi-002",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "音訓",
+      "prompt": "通学路の【角】を右に曲がる",
+      "meaning": null,
+      "hint": null,
+      "explanation": "道や建物の曲がりめを表すときは「かど」と読みます。「つの」は動物の頭の突起、「かく」は三角形などの角や角度で使う読み方です。",
+      "choices": [
+        {
+          "value": "つの",
+          "display": "つの"
+        },
+        {
+          "value": "かど",
+          "display": "かど"
+        },
+        {
+          "value": "かく",
+          "display": "かく"
+        }
+      ],
+      "answer": "かど",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "文化庁『常用漢字表』・中学国語教科書",
+        "sourceFile": "kanji_yomi.json"
+      }
+    },
+    {
+      "id": "kanji_yomi-003",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "音訓",
+      "prompt": "封筒の【表】に相手の住所を書く",
+      "meaning": null,
+      "hint": null,
+      "explanation": "裏と対になる外側・正面の面を指すときは訓読みで「おもて」と読みます。「ひょう」は一覧表、「あらわ」は「表す」などの読みです。",
+      "choices": [
+        {
+          "value": "ひょう",
+          "display": "ひょう"
+        },
+        {
+          "value": "あらわ",
+          "display": "あらわ"
+        },
+        {
+          "value": "おもて",
+          "display": "おもて"
+        }
+      ],
+      "answer": "おもて",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "文化庁『常用漢字表』・中学国語教科書",
+        "sourceFile": "kanji_yomi.json"
+      }
+    },
+    {
+      "id": "kanji_yomi-004",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "音訓",
+      "prompt": "遠くの島を目指して船で【渡】る",
+      "meaning": null,
+      "hint": null,
+      "explanation": "海や川などを向こう側へ移動するときは訓読みで「わた（渡る）」と読みます。「と」は「渡航」などで使う音読みです。",
+      "choices": [
+        {
+          "value": "わた",
+          "display": "わた"
+        },
+        {
+          "value": "と",
+          "display": "と"
+        },
+        {
+          "value": "こ",
+          "display": "こ"
+        }
+      ],
+      "answer": "わた",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "文化庁『常用漢字表』・中学国語教科書",
+        "sourceFile": "kanji_yomi.json"
+      }
+    },
+    {
+      "id": "kanji_yomi-005",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "音訓",
+      "prompt": "庭の梅の木に白い花が【咲】く",
+      "meaning": null,
+      "hint": null,
+      "explanation": "花が開くことを表すときは訓読みで「さ（咲く）」と読みます。「しょう」は音読みですが、単独で動詞としては使いません。",
+      "choices": [
+        {
+          "value": "しょう",
+          "display": "しょう"
+        },
+        {
+          "value": "さ",
+          "display": "さ"
+        },
+        {
+          "value": "え",
+          "display": "え"
+        }
+      ],
+      "answer": "さ",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "文化庁『常用漢字表』・中学国語教科書",
+        "sourceFile": "kanji_yomi.json"
+      }
+    },
+    {
+      "id": "kanji_yomi-006",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "音訓",
+      "prompt": "暗い夜道を懐中電灯で【照】らす",
+      "meaning": null,
+      "hint": null,
+      "explanation": "光を当てて明るくするときは訓読みで「て（照らす）」と読みます。「しょう」は「照明」などの熟語で使う音読みです。",
+      "choices": [
+        {
+          "value": "しょう",
+          "display": "しょう"
+        },
+        {
+          "value": "あき",
+          "display": "あき"
+        },
+        {
+          "value": "て",
+          "display": "て"
+        }
+      ],
+      "answer": "て",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "文化庁『常用漢字表』・中学国語教科書",
+        "sourceFile": "kanji_yomi.json"
+      }
+    },
+    {
+      "id": "kanji_yomi-007",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "音訓",
+      "prompt": "新しい計画をみんなで【練】る",
+      "meaning": null,
+      "hint": null,
+      "explanation": "考えや案をよく整えてまとめるときは訓読みで「ね（練る）」と読みます。「れん」は「練習」などで使う音読みです。",
+      "choices": [
+        {
+          "value": "ね",
+          "display": "ね"
+        },
+        {
+          "value": "れん",
+          "display": "れん"
+        },
+        {
+          "value": "つら",
+          "display": "つら"
+        }
+      ],
+      "answer": "ね",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "文化庁『常用漢字表』・中学国語教科書",
+        "sourceFile": "kanji_yomi.json"
+      }
+    },
+    {
+      "id": "kanji_yomi-008",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "音訓",
+      "prompt": "遠くの景色を双眼鏡で【眺】める",
+      "meaning": null,
+      "hint": null,
+      "explanation": "遠くまでじっくりと見渡すときは訓読みで「なが（眺める）」と読みます。「ちょう」は「眺望」などの熟語で使う音読みです。",
+      "choices": [
+        {
+          "value": "ちょう",
+          "display": "ちょう"
+        },
+        {
+          "value": "なが",
+          "display": "なが"
+        },
+        {
+          "value": "み",
+          "display": "み"
+        }
+      ],
+      "answer": "なが",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "文化庁『常用漢字表』・中学国語教科書",
+        "sourceFile": "kanji_yomi.json"
+      }
+    },
+    {
+      "id": "kanji_yomi-009",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "音訓",
+      "prompt": "【強】いて言うならこちらを選びたい",
+      "meaning": null,
+      "hint": null,
+      "explanation": "無理にでもそうする意味の「強いて」は「し（いて）」と読みます。「つよ（強い）」や「きょう（強力）」とは読み方が異なります。",
+      "choices": [
+        {
+          "value": "つよ",
+          "display": "つよ"
+        },
+        {
+          "value": "きょう",
+          "display": "きょう"
+        },
+        {
+          "value": "し",
+          "display": "し"
+        }
+      ],
+      "answer": "し",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "文化庁『常用漢字表』・中学国語教科書",
+        "sourceFile": "kanji_yomi.json"
+      }
+    },
+    {
+      "id": "kanji_yomi-010",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "音訓",
+      "prompt": "自分の行いを静かに【省】みる",
+      "meaning": null,
+      "hint": null,
+      "explanation": "これまでの自分の言動を振り返り確かめることは訓読みで「かえり（省みる）」と読みます。「せい」は「反省」、「しょう」は「省略」などの音読みです。",
+      "choices": [
+        {
+          "value": "かえり",
+          "display": "かえり"
+        },
+        {
+          "value": "せい",
+          "display": "せい"
+        },
+        {
+          "value": "しょう",
+          "display": "しょう"
+        }
+      ],
+      "answer": "かえり",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "文化庁『常用漢字表』・中学国語教科書",
+        "sourceFile": "kanji_yomi.json"
+      }
+    },
+    {
+      "id": "kanji_yomi-011",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "音訓",
+      "prompt": "地域の人々と季節ごとに【親】しむ",
+      "meaning": null,
+      "hint": null,
+      "explanation": "仲よく交わったり慣れ親しんだりするときは訓読みで「した（親しむ）」と読みます。「しん」は「親切」、「おや」は「親子」の読みです。",
+      "choices": [
+        {
+          "value": "しん",
+          "display": "しん"
+        },
+        {
+          "value": "した",
+          "display": "した"
+        },
+        {
+          "value": "おや",
+          "display": "おや"
+        }
+      ],
+      "answer": "した",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "文化庁『常用漢字表』・中学国語教科書",
+        "sourceFile": "kanji_yomi.json"
+      }
+    },
+    {
+      "id": "kanji_yomi-012",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "音訓",
+      "prompt": "落ち込んでいる友人を優しく【慰】める",
+      "meaning": null,
+      "hint": null,
+      "explanation": "相手のつらい気持ちを和らげて元気づけることは訓読みで「なぐさ（慰める）」と読みます。「い」は「慰問」などの音読みです。",
+      "choices": [
+        {
+          "value": "い",
+          "display": "い"
+        },
+        {
+          "value": "いた",
+          "display": "いた"
+        },
+        {
+          "value": "なぐさ",
+          "display": "なぐさ"
+        }
+      ],
+      "answer": "なぐさ",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "文化庁『常用漢字表』・中学国語教科書",
+        "sourceFile": "kanji_yomi.json"
+      }
+    },
+    {
+      "id": "kanji_yomi-013",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "音訓",
+      "prompt": "クラスで大きな目標を【掲】げる",
+      "meaning": null,
+      "hint": null,
+      "explanation": "目標や旗などを高く差し出して示すときは訓読みで「かか（掲げる）」と読みます。「けい」は「掲示」などの熟語で使う音読みです。",
+      "choices": [
+        {
+          "value": "かか",
+          "display": "かか"
+        },
+        {
+          "value": "けい",
+          "display": "けい"
+        },
+        {
+          "value": "あ",
+          "display": "あ"
+        }
+      ],
+      "answer": "かか",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "文化庁『常用漢字表』・中学国語教科書",
+        "sourceFile": "kanji_yomi.json"
+      }
+    },
+    {
+      "id": "kanji_yomi-014",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "音訓",
+      "prompt": "豊かな自然を次の世代へ【保】つ",
+      "meaning": null,
+      "hint": null,
+      "explanation": "良い状態を壊さずにそのまま持ち続けるときは訓読みで「たも（保つ）」と読みます。「ほ」は「保護」などの音読みです。",
+      "choices": [
+        {
+          "value": "ほ",
+          "display": "ほ"
+        },
+        {
+          "value": "たも",
+          "display": "たも"
+        },
+        {
+          "value": "まも",
+          "display": "まも"
+        }
+      ],
+      "answer": "たも",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "文化庁『常用漢字表』・中学国語教科書",
+        "sourceFile": "kanji_yomi.json"
+      }
+    },
+    {
+      "id": "kanji_yomi-015",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "音訓",
+      "prompt": "失敗を恐れずに新しい課題へ【挑】む",
+      "meaning": null,
+      "hint": null,
+      "explanation": "困難なものに立ち向かうときは訓読みで「いど（挑む）」と読みます。「ちょう」は「挑戦」などの熟語で使う音読みです。",
+      "choices": [
+        {
+          "value": "ちょう",
+          "display": "ちょう"
+        },
+        {
+          "value": "のぞ",
+          "display": "のぞ"
+        },
+        {
+          "value": "いど",
+          "display": "いど"
+        }
+      ],
+      "answer": "いど",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "文化庁『常用漢字表』・中学国語教科書",
+        "sourceFile": "kanji_yomi.json"
+      }
+    },
+    {
+      "id": "kanji_yomi-016",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "音訓",
+      "prompt": "地域の長い歴史を【誇】る",
+      "meaning": null,
+      "hint": null,
+      "explanation": "すぐれていることを自慢に思うときは訓読みで「ほこ（誇る）」と読みます。「こ」は「誇張」などの音読みです。",
+      "choices": [
+        {
+          "value": "ほこ",
+          "display": "ほこ"
+        },
+        {
+          "value": "こ",
+          "display": "こ"
+        },
+        {
+          "value": "かざ",
+          "display": "かざ"
+        }
+      ],
+      "answer": "ほこ",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "文化庁『常用漢字表』・中学国語教科書",
+        "sourceFile": "kanji_yomi.json"
+      }
+    },
+    {
+      "id": "kanji_yomi-017",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "音訓",
+      "prompt": "資料が【乏】しくて結論を出せない",
+      "meaning": null,
+      "hint": null,
+      "explanation": "数量や内容が足りない様子を表すときは訓読みで「とぼ（乏しい）」と読みます。「ぼう」は「欠乏」などの熟語で使う音読みです。",
+      "choices": [
+        {
+          "value": "ぼう",
+          "display": "ぼう"
+        },
+        {
+          "value": "とぼ",
+          "display": "とぼ"
+        },
+        {
+          "value": "まず",
+          "display": "まず"
+        }
+      ],
+      "answer": "とぼ",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "文化庁『常用漢字表』・高校現代文教科書",
+        "sourceFile": "kanji_yomi.json"
+      }
+    },
+    {
+      "id": "kanji_yomi-018",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "音訓",
+      "prompt": "参加を【促】す案内文を配る",
+      "meaning": null,
+      "hint": null,
+      "explanation": "相手に早く行動するよう働きかけることは訓読みで「うなが（促す）」と読みます。「そく」は「促進」などの音読みです。",
+      "choices": [
+        {
+          "value": "そく",
+          "display": "そく"
+        },
+        {
+          "value": "さそ",
+          "display": "さそ"
+        },
+        {
+          "value": "うなが",
+          "display": "うなが"
+        }
+      ],
+      "answer": "うなが",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "文化庁『常用漢字表』・高校現代文教科書",
+        "sourceFile": "kanji_yomi.json"
+      }
+    },
+    {
+      "id": "kanji_yomi-019",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "音訓",
+      "prompt": "競技の審判として【潔】く判定に従う",
+      "meaning": null,
+      "hint": null,
+      "explanation": "未練がなくさっぱりとしている様子は訓読みで「いさぎよ（潔く）」と読みます。「けつ」は「清潔」などの音読みです。",
+      "choices": [
+        {
+          "value": "いさぎよ",
+          "display": "いさぎよ"
+        },
+        {
+          "value": "けつ",
+          "display": "けつ"
+        },
+        {
+          "value": "きよ",
+          "display": "きよ"
+        }
+      ],
+      "answer": "いさぎよ",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "文化庁『常用漢字表』・高校現代文教科書",
+        "sourceFile": "kanji_yomi.json"
+      }
+    },
+    {
+      "id": "kanji_yomi-020",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "音訓",
+      "prompt": "日々の読書で豊かな感性を【培】う",
+      "meaning": null,
+      "hint": null,
+      "explanation": "植物の根元に土を寄せて育てることから、力や心を育て上げることを訓読みで「つちか（培う）」と読みます。「ばい」は「栽培」などの音読みです。",
+      "choices": [
+        {
+          "value": "ばい",
+          "display": "ばい"
+        },
+        {
+          "value": "つちか",
+          "display": "つちか"
+        },
+        {
+          "value": "やしな",
+          "display": "やしな"
+        }
+      ],
+      "answer": "つちか",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "文化庁『常用漢字表』・高校現代文教科書",
+        "sourceFile": "kanji_yomi.json"
+      }
+    },
+    {
+      "id": "kanji_yomi-021",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "音訓",
+      "prompt": "大切な資料を両手に【携】えて歩く",
+      "meaning": null,
+      "hint": null,
+      "explanation": "手に持って運んだり伴ったりすることは訓読みで「たずさ（携える）」と読みます。「けい」は「携帯」などの音読みです。",
+      "choices": [
+        {
+          "value": "けい",
+          "display": "けい"
+        },
+        {
+          "value": "かか",
+          "display": "かか"
+        },
+        {
+          "value": "たずさ",
+          "display": "たずさ"
+        }
+      ],
+      "answer": "たずさ",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "文化庁『常用漢字表』・高校現代文教科書",
+        "sourceFile": "kanji_yomi.json"
+      }
+    },
+    {
+      "id": "kanji_yomi-022",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "音訓",
+      "prompt": "相手の主張を最後まで【遮】らずに聞く",
+      "meaning": null,
+      "hint": null,
+      "explanation": "途中で邪魔をしたり視界や通り道をふさいだりすることは訓読みで「さえぎ（遮る）」と読みます。「しゃ」は「遮断」などの音読みです。",
+      "choices": [
+        {
+          "value": "さえぎ",
+          "display": "さえぎ"
+        },
+        {
+          "value": "しゃ",
+          "display": "しゃ"
+        },
+        {
+          "value": "と",
+          "display": "と"
+        }
+      ],
+      "answer": "さえぎ",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "文化庁『常用漢字表』・高校現代文教科書",
+        "sourceFile": "kanji_yomi.json"
+      }
+    },
+    {
+      "id": "kanji_yomi-023",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "音訓",
+      "prompt": "不公平な扱いを【憤】る声が上がる",
+      "meaning": null,
+      "hint": null,
+      "explanation": "道理に合わないことに対して強く腹を立てることは訓読みで「いきどお（憤る）」と読みます。「ふん」は「憤慨」などの音読みです。",
+      "choices": [
+        {
+          "value": "ふん",
+          "display": "ふん"
+        },
+        {
+          "value": "いきどお",
+          "display": "いきどお"
+        },
+        {
+          "value": "おこ",
+          "display": "おこ"
+        }
+      ],
+      "answer": "いきどお",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "文化庁『常用漢字表』・高校現代文教科書",
+        "sourceFile": "kanji_yomi.json"
+      }
+    },
+    {
+      "id": "kanji_yomi-024",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "音訓",
+      "prompt": "事故の原因を詳しく【究】める",
+      "meaning": null,
+      "hint": null,
+      "explanation": "物事の奥底まで徹底的に調べ尽くすときは訓読みで「きわ（究める）」と読みます。「きゅう」は「研究」などの音読みです。",
+      "choices": [
+        {
+          "value": "きゅう",
+          "display": "きゅう"
+        },
+        {
+          "value": "さが",
+          "display": "さが"
+        },
+        {
+          "value": "きわ",
+          "display": "きわ"
+        }
+      ],
+      "answer": "きわ",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "文化庁『常用漢字表』・高校現代文教科書",
+        "sourceFile": "kanji_yomi.json"
+      }
+    },
+    {
+      "id": "kanji_yomi-025",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "熟字訓",
+      "prompt": "夏休みに【田舎】の祖父母を訪ねる",
+      "meaning": null,
+      "hint": null,
+      "explanation": "漢字一字ずつの音訓ではなく熟語全体に訓を当てた熟字訓で、「田舎」は「いなか」と読みます。",
+      "choices": [
+        {
+          "value": "いなか",
+          "display": "いなか"
+        },
+        {
+          "value": "でんしゃ",
+          "display": "でんしゃ"
+        },
+        {
+          "value": "たしゃ",
+          "display": "たしゃ"
+        }
+      ],
+      "answer": "いなか",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "文化庁『常用漢字表』付表・中学国語教科書",
+        "sourceFile": "kanji_yomi.json"
+      }
+    },
+    {
+      "id": "kanji_yomi-026",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "熟字訓",
+      "prompt": "テレビで【相撲】の取り組みを観戦する",
+      "meaning": null,
+      "hint": null,
+      "explanation": "日本の伝統競技を表す熟字訓で、「相撲」は「すもう」と読みます。漢字を分けて「あいぼく」や「そうぼく」とは読みません。",
+      "choices": [
+        {
+          "value": "あいぼく",
+          "display": "あいぼく"
+        },
+        {
+          "value": "すもう",
+          "display": "すもう"
+        },
+        {
+          "value": "そうぼく",
+          "display": "そうぼく"
+        }
+      ],
+      "answer": "すもう",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "文化庁『常用漢字表』付表・中学国語教科書",
+        "sourceFile": "kanji_yomi.json"
+      }
+    },
+    {
+      "id": "kanji_yomi-027",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "熟字訓",
+      "prompt": "旅先から家族に【土産】を持ち帰る",
+      "meaning": null,
+      "hint": null,
+      "explanation": "旅行先で買った品物を『土産（みやげ）』と読みます。",
+      "choices": [
+        {
+          "value": "つちさん",
+          "display": "つちさん"
+        },
+        {
+          "value": "みやげ",
+          "display": "みやげ"
+        },
+        {
+          "value": "どざん",
+          "display": "どざん"
+        }
+      ],
+      "answer": "みやげ",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "文化庁『常用漢字表』付表・中学国語教科書",
+        "sourceFile": "kanji_yomi.json"
+      }
+    },
+    {
+      "id": "kanji_yomi-028",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "熟字訓",
+      "prompt": "迷子になった飼い猫の【行方】を捜す",
+      "meaning": null,
+      "hint": null,
+      "explanation": "どこへ行ったかという行き先や居場所を指す熟字訓で、「行方」は「ゆくえ」と読みます。",
+      "choices": [
+        {
+          "value": "ゆくえ",
+          "display": "ゆくえ"
+        },
+        {
+          "value": "ぎょうほう",
+          "display": "ぎょうほう"
+        },
+        {
+          "value": "こうほう",
+          "display": "こうほう"
+        }
+      ],
+      "answer": "ゆくえ",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "文化庁『常用漢字表』付表・中学国語教科書",
+        "sourceFile": "kanji_yomi.json"
+      }
+    },
+    {
+      "id": "kanji_yomi-029",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "熟字訓",
+      "prompt": "夕立がやみ、公園の【芝生】がきらめく",
+      "meaning": null,
+      "hint": null,
+      "explanation": "芝が敷き詰められた場所を表す熟字訓で、「芝生」は「しばふ」と読みます。",
+      "choices": [
+        {
+          "value": "しせい",
+          "display": "しせい"
+        },
+        {
+          "value": "しばふ",
+          "display": "しばふ"
+        },
+        {
+          "value": "しばお",
+          "display": "しばお"
+        }
+      ],
+      "answer": "しばふ",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "文化庁『常用漢字表』付表・中学国語教科書",
+        "sourceFile": "kanji_yomi.json"
+      }
+    },
+    {
+      "id": "kanji_yomi-030",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "熟字訓",
+      "prompt": "夏祭りに着る【浴衣】の読みは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「浴衣」は、湯上がりに着た「湯帷子（ゆかたびら）」が短くなった語です。「帷子」は裏地のない着物を指します。",
+      "choices": [
+        {
+          "value": "ゆがた",
+          "display": "ゆがた"
+        },
+        {
+          "value": "ゆうい",
+          "display": "ゆうい"
+        },
+        {
+          "value": "ゆかた",
+          "display": "ゆかた"
+        }
+      ],
+      "answer": "ゆかた",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "文化庁『常用漢字表』付表・中学国語教科書",
+        "sourceFile": "kanji_yomi.json"
+      }
+    },
+    {
+      "id": "kanji_yomi-031",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "熟字訓",
+      "prompt": "強い【吹雪】で視界が真っ白になった",
+      "meaning": null,
+      "hint": null,
+      "explanation": "強い風を伴って雪が激しく降る気象を表す熟字訓で、「吹雪」は「ふぶき」と読みます。",
+      "choices": [
+        {
+          "value": "ふぶき",
+          "display": "ふぶき"
+        },
+        {
+          "value": "すいせつ",
+          "display": "すいせつ"
+        },
+        {
+          "value": "ふきゆき",
+          "display": "ふきゆき"
+        }
+      ],
+      "answer": "ふぶき",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "文化庁『常用漢字表』付表・中学国語教科書",
+        "sourceFile": "kanji_yomi.json"
+      }
+    },
+    {
+      "id": "kanji_yomi-032",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "熟字訓",
+      "prompt": "剣道部の生徒が【竹刀】を力強く振る",
+      "meaning": null,
+      "hint": null,
+      "explanation": "竹を割って組み、剣道で使う道具を表す熟字訓で、「竹刀」は「しない」と読みます。",
+      "choices": [
+        {
+          "value": "ちくとう",
+          "display": "ちくとう"
+        },
+        {
+          "value": "しない",
+          "display": "しない"
+        },
+        {
+          "value": "たけがたな",
+          "display": "たけがたな"
+        }
+      ],
+      "answer": "しない",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "文化庁『常用漢字表』付表・中学国語教科書",
+        "sourceFile": "kanji_yomi.json"
+      }
+    },
+    {
+      "id": "kanji_yomi-033",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "熟字訓",
+      "prompt": "春の山道では【雪崩】への警戒が必要だ",
+      "meaning": null,
+      "hint": null,
+      "explanation": "山の斜面に積もった雪が滑り落ちる現象を表す熟字訓で、「雪崩」は「なだれ」と読みます。",
+      "choices": [
+        {
+          "value": "せつほう",
+          "display": "せつほう"
+        },
+        {
+          "value": "ゆきくずれ",
+          "display": "ゆきくずれ"
+        },
+        {
+          "value": "なだれ",
+          "display": "なだれ"
+        }
+      ],
+      "answer": "なだれ",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "文化庁『常用漢字表』付表・中学国語教科書",
+        "sourceFile": "kanji_yomi.json"
+      }
+    },
+    {
+      "id": "kanji_yomi-034",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "熟字訓",
+      "prompt": "秋の冷たい【時雨】にぬれて帰宅する",
+      "meaning": null,
+      "hint": null,
+      "explanation": "秋から初冬にかけて降ったりやんだりする通り雨を表す熟字訓で、「時雨」は「しぐれ」と読みます。",
+      "choices": [
+        {
+          "value": "しぐれ",
+          "display": "しぐれ"
+        },
+        {
+          "value": "じう",
+          "display": "じう"
+        },
+        {
+          "value": "ときあめ",
+          "display": "ときあめ"
+        }
+      ],
+      "answer": "しぐれ",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "文化庁『常用漢字表』付表・中学国語教科書",
+        "sourceFile": "kanji_yomi.json"
+      }
+    },
+    {
+      "id": "kanji_yomi-035",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "熟字訓",
+      "prompt": "夏の【名残】を惜しみながら海を眺める",
+      "meaning": null,
+      "hint": null,
+      "explanation": "過ぎ去った出来事や季節の気配がまだ残っていることを表す熟字訓で、「名残」は「なごり」と読みます。",
+      "choices": [
+        {
+          "value": "めいざん",
+          "display": "めいざん"
+        },
+        {
+          "value": "なごり",
+          "display": "なごり"
+        },
+        {
+          "value": "なざん",
+          "display": "なざん"
+        }
+      ],
+      "answer": "なごり",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "文化庁『常用漢字表』付表・中学国語教科書",
+        "sourceFile": "kanji_yomi.json"
+      }
+    },
+    {
+      "id": "kanji_yomi-036",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "熟字訓",
+      "prompt": "和服に合わせて足元に白い【足袋】を履く",
+      "meaning": null,
+      "hint": null,
+      "explanation": "和装で草履などを履くときに足に履く袋状の履物を表す熟字訓で、「足袋」は「たび」と読みます。",
+      "choices": [
+        {
+          "value": "そくたい",
+          "display": "そくたい"
+        },
+        {
+          "value": "あしぶくろ",
+          "display": "あしぶくろ"
+        },
+        {
+          "value": "たび",
+          "display": "たび"
+        }
+      ],
+      "answer": "たび",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "文化庁『常用漢字表』付表・中学国語教科書",
+        "sourceFile": "kanji_yomi.json"
+      }
+    },
+    {
+      "id": "kanji_yomi-037",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "熟字訓",
+      "prompt": "まだ経験の浅い【素人】でも楽しめる",
+      "meaning": null,
+      "hint": null,
+      "explanation": "ある分野の経験や専門知識が浅い人を指す熟字訓で、「素人」は「しろうと」と読みます。",
+      "choices": [
+        {
+          "value": "しろうと",
+          "display": "しろうと"
+        },
+        {
+          "value": "そじん",
+          "display": "そじん"
+        },
+        {
+          "value": "しらひと",
+          "display": "しらひと"
+        }
+      ],
+      "answer": "しろうと",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "文化庁『常用漢字表』付表・中学国語教科書",
+        "sourceFile": "kanji_yomi.json"
+      }
+    },
+    {
+      "id": "kanji_yomi-038",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "熟字訓",
+      "prompt": "プロの【玄人】も驚くほど見事な作品だ",
+      "meaning": null,
+      "hint": null,
+      "explanation": "技芸や仕事に熟練した専門家を意味する熟字訓で、「玄人」は「くろうと」と読みます。「素人（しろうと）」の対義語です。",
+      "choices": [
+        {
+          "value": "げんじん",
+          "display": "げんじん"
+        },
+        {
+          "value": "くろうと",
+          "display": "くろうと"
+        },
+        {
+          "value": "くろひと",
+          "display": "くろひと"
+        }
+      ],
+      "answer": "くろうと",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "文化庁『常用漢字表』付表・中学国語教科書",
+        "sourceFile": "kanji_yomi.json"
+      }
+    },
+    {
+      "id": "kanji_yomi-039",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "熟字訓",
+      "prompt": "玄関の土間に【草履】をそろえて並べる",
+      "meaning": null,
+      "hint": null,
+      "explanation": "鼻緒がついた日本伝統の履物を表す熟字訓で、「草履」は「ぞうり」と読みます。",
+      "choices": [
+        {
+          "value": "そうり",
+          "display": "そうり"
+        },
+        {
+          "value": "くさぐつ",
+          "display": "くさぐつ"
+        },
+        {
+          "value": "ぞうり",
+          "display": "ぞうり"
+        }
+      ],
+      "answer": "ぞうり",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "文化庁『常用漢字表』付表・中学国語教科書",
+        "sourceFile": "kanji_yomi.json"
+      }
+    },
+    {
+      "id": "kanji_yomi-040",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "熟字訓",
+      "prompt": "駐車場の地面に白い【砂利】を敷き詰める",
+      "meaning": null,
+      "hint": null,
+      "explanation": "砂と小石が混ざったものを表す熟字訓で、「砂利」は「じゃり」と読みます。",
+      "choices": [
+        {
+          "value": "じゃり",
+          "display": "じゃり"
+        },
+        {
+          "value": "さり",
+          "display": "さり"
+        },
+        {
+          "value": "すなとし",
+          "display": "すなとし"
+        }
+      ],
+      "answer": "じゃり",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "文化庁『常用漢字表』付表・中学国語教科書",
+        "sourceFile": "kanji_yomi.json"
+      }
+    },
+    {
+      "id": "kanji_yomi-041",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "熟字訓",
+      "prompt": "ニュースで外国【為替】の相場を報じる",
+      "meaning": null,
+      "hint": null,
+      "explanation": "現金を直接送らずに手形や送金で決済したり通貨を交換したりする仕組みを表す熟字訓で、「為替」は「かわせ」と読みます。",
+      "choices": [
+        {
+          "value": "いかえ",
+          "display": "いかえ"
+        },
+        {
+          "value": "かわせ",
+          "display": "かわせ"
+        },
+        {
+          "value": "ためかえ",
+          "display": "ためかえ"
+        }
+      ],
+      "answer": "かわせ",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "文化庁『常用漢字表』付表・高校現代文教科書",
+        "sourceFile": "kanji_yomi.json"
+      }
+    },
+    {
+      "id": "kanji_yomi-042",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "熟字訓",
+      "prompt": "草木の芽に春の【息吹】を感じる季節",
+      "meaning": null,
+      "hint": null,
+      "explanation": "生き物の呼吸や、自然の生命力があふれ出る様子を表す熟字訓で、「息吹」は「いぶき」と読みます。",
+      "choices": [
+        {
+          "value": "そくすい",
+          "display": "そくすい"
+        },
+        {
+          "value": "いきふき",
+          "display": "いきふき"
+        },
+        {
+          "value": "いぶき",
+          "display": "いぶき"
+        }
+      ],
+      "answer": "いぶき",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "文化庁『常用漢字表』付表・高校現代文教科書",
+        "sourceFile": "kanji_yomi.json"
+      }
+    },
+    {
+      "id": "kanji_yomi-043",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "熟字訓",
+      "prompt": "遠く水平線まで広がる青い【海原】",
+      "meaning": null,
+      "hint": null,
+      "explanation": "どこまでも広々と続く海を表す熟字訓で、「海原」は「うなばら」と読みます。",
+      "choices": [
+        {
+          "value": "うなばら",
+          "display": "うなばら"
+        },
+        {
+          "value": "かいげん",
+          "display": "かいげん"
+        },
+        {
+          "value": "うみはら",
+          "display": "うみはら"
+        }
+      ],
+      "answer": "うなばら",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "文化庁『常用漢字表』付表・高校現代文教科書",
+        "sourceFile": "kanji_yomi.json"
+      }
+    },
+    {
+      "id": "kanji_yomi-044",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "熟字訓",
+      "prompt": "週末に有名な【寄席】で落語を楽しむ",
+      "meaning": null,
+      "hint": null,
+      "explanation": "落語や漫才などの演芸を上演する演芸場を表す熟字訓で、「寄席」は「よせ」と読みます。",
+      "choices": [
+        {
+          "value": "きせき",
+          "display": "きせき"
+        },
+        {
+          "value": "よせ",
+          "display": "よせ"
+        },
+        {
+          "value": "よりせき",
+          "display": "よりせき"
+        }
+      ],
+      "answer": "よせ",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "文化庁『常用漢字表』付表・高校現代文教科書",
+        "sourceFile": "kanji_yomi.json"
+      }
+    },
+    {
+      "id": "kanji_yomi-045",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "熟字訓",
+      "prompt": "未来を担う【若人】に向けた応援の言葉",
+      "meaning": null,
+      "hint": null,
+      "explanation": "若い人たちをやや改まった表現で呼ぶ熟字訓で、「若人」は「わこうど」と読みます。",
+      "choices": [
+        {
+          "value": "じゃくじん",
+          "display": "じゃくじん"
+        },
+        {
+          "value": "わかひと",
+          "display": "わかひと"
+        },
+        {
+          "value": "わこうど",
+          "display": "わこうど"
+        }
+      ],
+      "answer": "わこうど",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "文化庁『常用漢字表』付表・高校現代文教科書",
+        "sourceFile": "kanji_yomi.json"
+      }
+    },
+    {
+      "id": "kanji_yomi-046",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "熟字訓",
+      "prompt": "歴史資料館で古い【太刀】を見学する",
+      "meaning": null,
+      "hint": null,
+      "explanation": "刃を下にして腰に下げる長い日本刀を表す熟字訓で、「太刀」は「たち」と読みます。",
+      "choices": [
+        {
+          "value": "たち",
+          "display": "たち"
+        },
+        {
+          "value": "たいとう",
+          "display": "たいとう"
+        },
+        {
+          "value": "ふとがたな",
+          "display": "ふとがたな"
+        }
+      ],
+      "answer": "たち",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "文化庁『常用漢字表』付表・高校現代文教科書",
+        "sourceFile": "kanji_yomi.json"
+      }
+    },
+    {
+      "id": "kanji_yomi-047",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "熟字訓",
+      "prompt": "伝統の技を受け継ぐ刀【鍛冶】の工房",
+      "meaning": null,
+      "hint": null,
+      "explanation": "鉄を熱して打ち鍛え、刀や道具を作る仕事や職人を指す熟字訓で、「鍛冶」は「かじ」と読みます。",
+      "choices": [
+        {
+          "value": "たんや",
+          "display": "たんや"
+        },
+        {
+          "value": "かじ",
+          "display": "かじ"
+        },
+        {
+          "value": "きたいや",
+          "display": "きたいや"
+        }
+      ],
+      "answer": "かじ",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "文化庁『常用漢字表』付表・高校現代文教科書",
+        "sourceFile": "kanji_yomi.json"
+      }
+    },
+    {
+      "id": "kanji_yomi-048",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "熟字訓",
+      "prompt": "港の【波止場】から島へ向かう船に乗る",
+      "meaning": null,
+      "hint": null,
+      "explanation": "船が発着する港の埠頭や桟橋のあたりを指す熟字訓で、「波止場」は「はとば」と読みます。",
+      "choices": [
+        {
+          "value": "はしじょう",
+          "display": "はしじょう"
+        },
+        {
+          "value": "なみとめば",
+          "display": "なみとめば"
+        },
+        {
+          "value": "はとば",
+          "display": "はとば"
+        }
+      ],
+      "answer": "はとば",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "文化庁『常用漢字表』付表・高校現代文教科書",
+        "sourceFile": "kanji_yomi.json"
+      }
+    },
+    {
+      "id": "kanji_yomi-049",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "同字異音",
+      "prompt": "売店の前で【行】列を作って順番を待つ",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「行」は語によって音読みが変わり、「行列」では「ぎょう」と読みます。「行動」や「銀行」では「こう」と読みます。",
+      "choices": [
+        {
+          "value": "ぎょう",
+          "display": "ぎょう"
+        },
+        {
+          "value": "こう",
+          "display": "こう"
+        },
+        {
+          "value": "おこな",
+          "display": "おこな"
+        }
+      ],
+      "answer": "ぎょう",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "文化庁『常用漢字表』・中学国語教科書",
+        "sourceFile": "kanji_yomi.json"
+      }
+    },
+    {
+      "id": "kanji_yomi-050",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "同字異音",
+      "prompt": "自分の【行】動に最後まで責任を持つ",
+      "meaning": null,
+      "hint": null,
+      "explanation": "同じ「行」でも「行動」や「旅行」では「こう」と読みます。「行列」のときは「ぎょう」と読み分けます。",
+      "choices": [
+        {
+          "value": "ぎょう",
+          "display": "ぎょう"
+        },
+        {
+          "value": "こう",
+          "display": "こう"
+        },
+        {
+          "value": "おこな",
+          "display": "おこな"
+        }
+      ],
+      "answer": "こう",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "文化庁『常用漢字表』・中学国語教科書",
+        "sourceFile": "kanji_yomi.json"
+      }
+    },
+    {
+      "id": "kanji_yomi-051",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "同字異音",
+      "prompt": "商店街の店先に和風の【人】形を飾る",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「人」は熟語によって音読みが変わり、「人形」や「人数」では「にん」と読みます。「人口」などでは「じん」と読みます。",
+      "choices": [
+        {
+          "value": "じん",
+          "display": "じん"
+        },
+        {
+          "value": "ひと",
+          "display": "ひと"
+        },
+        {
+          "value": "にん",
+          "display": "にん"
+        }
+      ],
+      "answer": "にん",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "文化庁『常用漢字表』・中学国語教科書",
+        "sourceFile": "kanji_yomi.json"
+      }
+    },
+    {
+      "id": "kanji_yomi-052",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "同字異音",
+      "prompt": "統計資料で日本の総【人】口を調べる",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「人口」や「人間（じんかん）」などの熟語では「じん」と読みます。「人形（にんぎょう）」の「にん」と区別して覚えます。",
+      "choices": [
+        {
+          "value": "じん",
+          "display": "じん"
+        },
+        {
+          "value": "にん",
+          "display": "にん"
+        },
+        {
+          "value": "ひと",
+          "display": "ひと"
+        }
+      ],
+      "answer": "じん",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "文化庁『常用漢字表』・中学国語教科書",
+        "sourceFile": "kanji_yomi.json"
+      }
+    },
+    {
+      "id": "kanji_yomi-053",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "同字異音",
+      "prompt": "駅のコインロッカーに荷【物】を預ける",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「物」には「ブツ」と「モツ」の音読みがあり、「荷物」や「食物（しょくもつ）」では「もつ」と読みます。",
+      "choices": [
+        {
+          "value": "ぶつ",
+          "display": "ぶつ"
+        },
+        {
+          "value": "もつ",
+          "display": "もつ"
+        },
+        {
+          "value": "もの",
+          "display": "もの"
+        }
+      ],
+      "answer": "もつ",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "文化庁『常用漢字表』・中学国語教科書",
+        "sourceFile": "kanji_yomi.json"
+      }
+    },
+    {
+      "id": "kanji_yomi-054",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "同字異音",
+      "prompt": "図鑑を開いて地域の特産【物】を調べる",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「特産物」や「動物」のような語では「ぶつ」と読みます。「荷物（にもつ）」の「もつ」と同じ漢字でも読みが異なります。",
+      "choices": [
+        {
+          "value": "もつ",
+          "display": "もつ"
+        },
+        {
+          "value": "もの",
+          "display": "もの"
+        },
+        {
+          "value": "ぶつ",
+          "display": "ぶつ"
+        }
+      ],
+      "answer": "ぶつ",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "文化庁『常用漢字表』・中学国語教科書",
+        "sourceFile": "kanji_yomi.json"
+      }
+    },
+    {
+      "id": "kanji_yomi-055",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "同字異音",
+      "prompt": "食堂で昼食の注【文】を店員に伝える",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「文」は「注文」では「もん」と読みます。「作文」や「長文」などで使われる「ぶん」との読み分けに注意が必要です。",
+      "choices": [
+        {
+          "value": "もん",
+          "display": "もん"
+        },
+        {
+          "value": "ぶん",
+          "display": "ぶん"
+        },
+        {
+          "value": "ふみ",
+          "display": "ふみ"
+        }
+      ],
+      "answer": "もん",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "文化庁『常用漢字表』・中学国語教科書",
+        "sourceFile": "kanji_yomi.json"
+      }
+    },
+    {
+      "id": "kanji_yomi-056",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "同字異音",
+      "prompt": "夏休みに図書館で長【文】の小説を読む",
+      "meaning": null,
+      "hint": null,
+      "explanation": "文章の長さを表す「長文」では「ぶん」と読みます。「注文（ちゅうもん）」などの「もん」と使い分けます。",
+      "choices": [
+        {
+          "value": "もん",
+          "display": "もん"
+        },
+        {
+          "value": "ぶん",
+          "display": "ぶん"
+        },
+        {
+          "value": "ふみ",
+          "display": "ふみ"
+        }
+      ],
+      "answer": "ぶん",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "文化庁『常用漢字表』・中学国語教科書",
+        "sourceFile": "kanji_yomi.json"
+      }
+    },
+    {
+      "id": "kanji_yomi-057",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "同字異音",
+      "prompt": "留守番電話に短い伝【言】を残す",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「言」には「ゲン」と「ゴン」の音読みがあり、「伝言」や「無言」では「ごん」と読みます。",
+      "choices": [
+        {
+          "value": "げん",
+          "display": "げん"
+        },
+        {
+          "value": "こと",
+          "display": "こと"
+        },
+        {
+          "value": "ごん",
+          "display": "ごん"
+        }
+      ],
+      "answer": "ごん",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "文化庁『常用漢字表』・中学国語教科書",
+        "sourceFile": "kanji_yomi.json"
+      }
+    },
+    {
+      "id": "kanji_yomi-058",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "同字異音",
+      "prompt": "社会科の授業で【言】論の自由を学ぶ",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「言論」や「発言」では「げん」と読みます。「伝言（でんごん）」の「ごん」と同じ字でも熟語によって音が変化します。",
+      "choices": [
+        {
+          "value": "げん",
+          "display": "げん"
+        },
+        {
+          "value": "ごん",
+          "display": "ごん"
+        },
+        {
+          "value": "こと",
+          "display": "こと"
+        }
+      ],
+      "answer": "げん",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "文化庁『常用漢字表』・中学国語教科書",
+        "sourceFile": "kanji_yomi.json"
+      }
+    },
+    {
+      "id": "kanji_yomi-059",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "同字異音",
+      "prompt": "大工が家づくりに適した【木】材を選ぶ",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「木」には「モク」と「ボク」の音読みがあり、「木材」や「木曜日」では「もく」と読みます。",
+      "choices": [
+        {
+          "value": "ぼく",
+          "display": "ぼく"
+        },
+        {
+          "value": "もく",
+          "display": "もく"
+        },
+        {
+          "value": "き",
+          "display": "き"
+        }
+      ],
+      "answer": "もく",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "文化庁『常用漢字表』・中学国語教科書",
+        "sourceFile": "kanji_yomi.json"
+      }
+    },
+    {
+      "id": "kanji_yomi-060",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "同字異音",
+      "prompt": "川の堤防を修繕する土【木】工事が進む",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「土木」や「大木（たいぼく）」などの熟語では「ぼく」と読みます。「木材（もくざい）」の「もく」と区別します。",
+      "choices": [
+        {
+          "value": "もく",
+          "display": "もく"
+        },
+        {
+          "value": "き",
+          "display": "き"
+        },
+        {
+          "value": "ぼく",
+          "display": "ぼく"
+        }
+      ],
+      "answer": "ぼく",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "文化庁『常用漢字表』・中学国語教科書",
+        "sourceFile": "kanji_yomi.json"
+      }
+    },
+    {
+      "id": "kanji_yomi-061",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "同字異音",
+      "prompt": "英語の授業で単語の発【音】を練習する",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「音」は「発音」や「音楽」では「おん」と読みますが、「福音」などの語では「いん」と読みます。",
+      "choices": [
+        {
+          "value": "おん",
+          "display": "おん"
+        },
+        {
+          "value": "いん",
+          "display": "いん"
+        },
+        {
+          "value": "おと",
+          "display": "おと"
+        }
+      ],
+      "answer": "おん",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "文化庁『常用漢字表』・中学国語教科書",
+        "sourceFile": "kanji_yomi.json"
+      }
+    },
+    {
+      "id": "kanji_yomi-062",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "同字異音",
+      "prompt": "待ち望んでいた合格の福【音】が届く",
+      "meaning": null,
+      "hint": null,
+      "explanation": "良い知らせを意味する「福音」では「いん（ふくいん）」と読みます。「音」には「オン」と「イン」の二つの音読みがあります。",
+      "choices": [
+        {
+          "value": "おん",
+          "display": "おん"
+        },
+        {
+          "value": "いん",
+          "display": "いん"
+        },
+        {
+          "value": "ね",
+          "display": "ね"
+        }
+      ],
+      "answer": "いん",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "文化庁『常用漢字表』・中学国語教科書",
+        "sourceFile": "kanji_yomi.json"
+      }
+    },
+    {
+      "id": "kanji_yomi-063",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "同字異音",
+      "prompt": "マラソンの先【頭】集団が折り返す",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「頭」は「先頭」や「頭角」では「とう」と読みます。「頭痛」などで使う「ず」との違いに注意します。",
+      "choices": [
+        {
+          "value": "ず",
+          "display": "ず"
+        },
+        {
+          "value": "あたま",
+          "display": "あたま"
+        },
+        {
+          "value": "とう",
+          "display": "とう"
+        }
+      ],
+      "answer": "とう",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "文化庁『常用漢字表』・中学国語教科書",
+        "sourceFile": "kanji_yomi.json"
+      }
+    },
+    {
+      "id": "kanji_yomi-064",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "同字異音",
+      "prompt": "睡眠不足が続いて朝から【頭】痛がする",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「頭痛」や「頭脳」などの熟語では「ず」と読みます。「先頭（せんとう）」の「とう」と同じ漢字で音が異なります。",
+      "choices": [
+        {
+          "value": "ず",
+          "display": "ず"
+        },
+        {
+          "value": "とう",
+          "display": "とう"
+        },
+        {
+          "value": "あたま",
+          "display": "あたま"
+        }
+      ],
+      "answer": "ず",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "文化庁『常用漢字表』・中学国語教科書",
+        "sourceFile": "kanji_yomi.json"
+      }
+    },
+    {
+      "id": "kanji_yomi-065",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "同字異音",
+      "prompt": "行き詰まった議論に光【明】が差し込む",
+      "meaning": null,
+      "hint": null,
+      "explanation": "希望や解決の兆しを意味する「光明」では「みょう（こうみょう）」と読みます。「文明」などの「めい」と読み分けます。",
+      "choices": [
+        {
+          "value": "めい",
+          "display": "めい"
+        },
+        {
+          "value": "みょう",
+          "display": "みょう"
+        },
+        {
+          "value": "あき",
+          "display": "あき"
+        }
+      ],
+      "answer": "みょう",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "文化庁『常用漢字表』・高校現代文教科書",
+        "sourceFile": "kanji_yomi.json"
+      }
+    },
+    {
+      "id": "kanji_yomi-066",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "同字異音",
+      "prompt": "世界史の授業で古代の文【明】を学ぶ",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「文明」や「説明」などの熟語では「めい」と読みます。「光明（こうみょう）」や「明朝（みょうちょう）」の「みょう」と対比して覚えます。",
+      "choices": [
+        {
+          "value": "みょう",
+          "display": "みょう"
+        },
+        {
+          "value": "あき",
+          "display": "あき"
+        },
+        {
+          "value": "めい",
+          "display": "めい"
+        }
+      ],
+      "answer": "めい",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "文化庁『常用漢字表』・高校現代文教科書",
+        "sourceFile": "kanji_yomi.json"
+      }
+    },
+    {
+      "id": "kanji_yomi-067",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "同字異音",
+      "prompt": "二つの点を定規で結び【直】線を引く",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「直」には「チョク」と「ジキ」の音読みがあり、「直線」や「直接」では「ちょく」と読みます。",
+      "choices": [
+        {
+          "value": "ちょく",
+          "display": "ちょく"
+        },
+        {
+          "value": "じき",
+          "display": "じき"
+        },
+        {
+          "value": "なお",
+          "display": "なお"
+        }
+      ],
+      "answer": "ちょく",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "文化庁『常用漢字表』・高校現代文教科書",
+        "sourceFile": "kanji_yomi.json"
+      }
+    },
+    {
+      "id": "kanji_yomi-068",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "同字異音",
+      "prompt": "責任者に【直】談判して改善を求める",
+      "meaning": null,
+      "hint": null,
+      "explanation": "仲介者を介さず当事者が直接交渉する「直談判」では「じき」と読みます。「直線（ちょくせん）」の「ちょく」とは音読みが異なります。",
+      "choices": [
+        {
+          "value": "ちょく",
+          "display": "ちょく"
+        },
+        {
+          "value": "じき",
+          "display": "じき"
+        },
+        {
+          "value": "ただ",
+          "display": "ただ"
+        }
+      ],
+      "answer": "じき",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "文化庁『常用漢字表』・高校現代文教科書",
+        "sourceFile": "kanji_yomi.json"
+      }
+    },
+    {
+      "id": "kanji_yomi-069",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "同字異音",
+      "prompt": "駅前に新しい文化【施】設が開館する",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「施」には「シ」と「セ」の音読みがあり、「施設」や「実施」では「し」と読みます。",
+      "choices": [
+        {
+          "value": "せ",
+          "display": "せ"
+        },
+        {
+          "value": "ほどこ",
+          "display": "ほどこ"
+        },
+        {
+          "value": "し",
+          "display": "し"
+        }
+      ],
+      "answer": "し",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "文化庁『常用漢字表』・高校現代文教科書",
+        "sourceFile": "kanji_yomi.json"
+      }
+    },
+    {
+      "id": "kanji_yomi-070",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "同字異音",
+      "prompt": "寺院の法要で大切な【施】主を務める",
+      "meaning": null,
+      "hint": null,
+      "explanation": "仏事や法要を取り仕切る立場を指す「施主」では「せ（せしゅ）」と読みます。「施設（しせつ）」の「し」と読み分けます。",
+      "choices": [
+        {
+          "value": "せ",
+          "display": "せ"
+        },
+        {
+          "value": "し",
+          "display": "し"
+        },
+        {
+          "value": "ほどこ",
+          "display": "ほどこ"
+        }
+      ],
+      "answer": "せ",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "文化庁『常用漢字表』・高校現代文教科書",
+        "sourceFile": "kanji_yomi.json"
+      }
+    },
+    {
+      "id": "kanji_yomi-071",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "同字異音",
+      "prompt": "ニュースを通じて日本【経】済を学ぶ",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「経」には「ケイ」と「キョウ」の音読みがあり、「経済」や「経験」では「けい」と読みます。",
+      "choices": [
+        {
+          "value": "きょう",
+          "display": "きょう"
+        },
+        {
+          "value": "けい",
+          "display": "けい"
+        },
+        {
+          "value": "へ",
+          "display": "へ"
+        }
+      ],
+      "answer": "けい",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "文化庁『常用漢字表』・高校現代文教科書",
+        "sourceFile": "kanji_yomi.json"
+      }
+    },
+    {
+      "id": "kanji_yomi-072",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "同字異音",
+      "prompt": "静かな本堂の中で僧侶がお【経】を唱える",
+      "meaning": null,
+      "hint": null,
+      "explanation": "仏教の教えを記した書物を指す「お経」では「きょう」と読みます。「経済（けいざい）」の「けい」と使い分けます。",
+      "choices": [
+        {
+          "value": "けい",
+          "display": "けい"
+        },
+        {
+          "value": "へ",
+          "display": "へ"
+        },
+        {
+          "value": "きょう",
+          "display": "きょう"
+        }
+      ],
+      "answer": "きょう",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "文化庁『常用漢字表』・高校現代文教科書",
+        "sourceFile": "kanji_yomi.json"
+      }
+    },
+    {
+      "id": "kanji_yomi-073",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "誤りやすい読み",
+      "prompt": "教室の明るい【雰囲気】がとても好きだ",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「ふん（雰）・い（囲）・き（気）」と読みます。会話の中で「ふいんき」と読み違えやすいので、一字ずつの音を確認しましょう。",
+      "choices": [
+        {
+          "value": "ふんいき",
+          "display": "ふんいき"
+        },
+        {
+          "value": "ふいんき",
+          "display": "ふいんき"
+        },
+        {
+          "value": "ふんき",
+          "display": "ふんき"
+        }
+      ],
+      "answer": "ふんいき",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "文化庁『常用漢字表』・中学国語教科書",
+        "sourceFile": "kanji_yomi.json"
+      }
+    },
+    {
+      "id": "kanji_yomi-074",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "誤りやすい読み",
+      "prompt": "実験がうまくいかなかった【原因】を調べる",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「原（げん）」と「因（いん）」を合わせて「げんいん」と読みます。「ん」を「い」と読み違えて「げいいん」としないようにしましょう。",
+      "choices": [
+        {
+          "value": "げいいん",
+          "display": "げいいん"
+        },
+        {
+          "value": "げんいん",
+          "display": "げんいん"
+        },
+        {
+          "value": "げんきん",
+          "display": "げんきん"
+        }
+      ],
+      "answer": "げんいん",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "文化庁『常用漢字表』・中学国語教科書",
+        "sourceFile": "kanji_yomi.json"
+      }
+    },
+    {
+      "id": "kanji_yomi-075",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "誤りやすい読み",
+      "prompt": "体育館の講堂は【定員】三百名までだ",
+      "meaning": null,
+      "hint": null,
+      "explanation": "定められた人数を意味する「定員」は「ていいん」と読みます。「店員（てんいん）」と混同して「てんいん」と読まないよう気をつけます。",
+      "choices": [
+        {
+          "value": "てんいん",
+          "display": "てんいん"
+        },
+        {
+          "value": "ていん",
+          "display": "ていん"
+        },
+        {
+          "value": "ていいん",
+          "display": "ていいん"
+        }
+      ],
+      "answer": "ていいん",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "文化庁『常用漢字表』・中学国語教科書",
+        "sourceFile": "kanji_yomi.json"
+      }
+    },
+    {
+      "id": "kanji_yomi-076",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "誤りやすい読み",
+      "prompt": "午後の【体育】の授業で長距離を走る",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「体（たい）」と「育（いく）」が続いて「たいいく」と読みます。早口で「たいく」と縮めて読まないよう注意します。",
+      "choices": [
+        {
+          "value": "たいいく",
+          "display": "たいいく"
+        },
+        {
+          "value": "たいく",
+          "display": "たいく"
+        },
+        {
+          "value": "たいき",
+          "display": "たいき"
+        }
+      ],
+      "answer": "たいいく",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "文化庁『常用漢字表』・中学国語教科書",
+        "sourceFile": "kanji_yomi.json"
+      }
+    },
+    {
+      "id": "kanji_yomi-077",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "誤りやすい読み",
+      "prompt": "今日の給食の【献立】を楽しみに待つ",
+      "meaning": null,
+      "hint": null,
+      "explanation": "料理のメニューの組み合わせを表す「献立」は、重箱読みに連濁が起きて「こんだて」と読みます。「けんりつ」とは読みません。",
+      "choices": [
+        {
+          "value": "けんりつ",
+          "display": "けんりつ"
+        },
+        {
+          "value": "こんだて",
+          "display": "こんだて"
+        },
+        {
+          "value": "けんだて",
+          "display": "けんだて"
+        }
+      ],
+      "answer": "こんだて",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "文化庁『常用漢字表』・中学国語教科書",
+        "sourceFile": "kanji_yomi.json"
+      }
+    },
+    {
+      "id": "kanji_yomi-078",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "誤りやすい読み",
+      "prompt": "互いの損失を【相殺】して差し引く",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「相殺」は一般に「そうさい」と読み、互いの損失などを差し引くことです。辞書には「そうさつ」という読みもありますが、選択肢の「そうざつ」とは異なります。「あいさつ」は「相」を「あい」と読む誤りです。",
+      "choices": [
+        {
+          "value": "そうさい",
+          "display": "そうさい"
+        },
+        {
+          "value": "そうざつ",
+          "display": "そうざつ"
+        },
+        {
+          "value": "あいさつ",
+          "display": "あいさつ"
+        }
+      ],
+      "answer": "そうさい",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "デジタル大辞泉・精選版 日本国語大辞典は「そうさつ」も差し引く意味の「そうさい」を参照するため、誤答に置かない。",
+        "sourceFile": "kanji_yomi.json"
+      }
+    },
+    {
+      "id": "kanji_yomi-079",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "誤りやすい読み",
+      "prompt": "借りていた本を【延滞】して図書室へ謝る",
+      "meaning": null,
+      "hint": null,
+      "explanation": "期日に遅れて滞ることを表す「延滞」は「えんたい」と清音で読みます。「滞」を「だい」と濁らないよう注意します。",
+      "choices": [
+        {
+          "value": "えんたい",
+          "display": "えんたい"
+        },
+        {
+          "value": "えんだい",
+          "display": "えんだい"
+        },
+        {
+          "value": "のびたい",
+          "display": "のびたい"
+        }
+      ],
+      "answer": "えんたい",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "文化庁『常用漢字表』・中学国語教科書",
+        "sourceFile": "kanji_yomi.json"
+      }
+    },
+    {
+      "id": "kanji_yomi-080",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "誤りやすい読み",
+      "prompt": "難しい漢字の【由来】を漢和辞典で調べる",
+      "meaning": null,
+      "hint": null,
+      "explanation": "物事の起こりや来歴を指す「由来」は「ゆらい」と短く読みます。「ゆうらい」と伸ばして読まないよう気をつけます。",
+      "choices": [
+        {
+          "value": "ゆうらい",
+          "display": "ゆうらい"
+        },
+        {
+          "value": "ゆらい",
+          "display": "ゆらい"
+        },
+        {
+          "value": "よしらい",
+          "display": "よしらい"
+        }
+      ],
+      "answer": "ゆらい",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "文化庁『常用漢字表』・中学国語教科書",
+        "sourceFile": "kanji_yomi.json"
+      }
+    },
+    {
+      "id": "kanji_yomi-081",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "誤りやすい読み",
+      "prompt": "事件の証拠品が警察に【押収】される",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「押（おう）」と「収（しゅう）」を合わせて「おうしゅう」と読みます。「おっしゅう」と詰めて読まないよう注意します。",
+      "choices": [
+        {
+          "value": "おっしゅう",
+          "display": "おっしゅう"
+        },
+        {
+          "value": "おうさつ",
+          "display": "おうさつ"
+        },
+        {
+          "value": "おうしゅう",
+          "display": "おうしゅう"
+        }
+      ],
+      "answer": "おうしゅう",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "文化庁『常用漢字表』・中学国語教科書",
+        "sourceFile": "kanji_yomi.json"
+      }
+    },
+    {
+      "id": "kanji_yomi-082",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "誤りやすい読み",
+      "prompt": "兄に作文の【添削】を頼んで見てもらう",
+      "meaning": null,
+      "hint": null,
+      "explanation": "文章に手を加えて直したり削ったりすることを意味する「添削」は、音読みで「てんさく」と読みます。",
+      "choices": [
+        {
+          "value": "てんさく",
+          "display": "てんさく"
+        },
+        {
+          "value": "そえさく",
+          "display": "そえさく"
+        },
+        {
+          "value": "てんしょう",
+          "display": "てんしょう"
+        }
+      ],
+      "answer": "てんさく",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "文化庁『常用漢字表』・中学国語教科書",
+        "sourceFile": "kanji_yomi.json"
+      }
+    },
+    {
+      "id": "kanji_yomi-083",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "誤りやすい読み",
+      "prompt": "テストの解答を最後まで【完璧】に仕上げる",
+      "meaning": null,
+      "hint": null,
+      "explanation": "欠点や抜かりがないことを表す「完璧」は、「完（かん）」と「璧（へき）」が半濁音化して「かんぺき」と読みます。",
+      "choices": [
+        {
+          "value": "かんべき",
+          "display": "かんべき"
+        },
+        {
+          "value": "かんぺき",
+          "display": "かんぺき"
+        },
+        {
+          "value": "かんへき",
+          "display": "かんへき"
+        }
+      ],
+      "answer": "かんぺき",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "文化庁『常用漢字表』・中学国語教科書",
+        "sourceFile": "kanji_yomi.json"
+      }
+    },
+    {
+      "id": "kanji_yomi-084",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "誤りやすい読み",
+      "prompt": "先代のやり方を変えずにそのまま【踏襲】する",
+      "meaning": null,
+      "hint": null,
+      "explanation": "これまでの方法や方針を受け継ぐことを意味する「踏襲」は「とうしゅう」と読みます。「とうそう」や「ふみしゅう」は誤りです。",
+      "choices": [
+        {
+          "value": "とうそう",
+          "display": "とうそう"
+        },
+        {
+          "value": "ふみしゅう",
+          "display": "ふみしゅう"
+        },
+        {
+          "value": "とうしゅう",
+          "display": "とうしゅう"
+        }
+      ],
+      "answer": "とうしゅう",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "文化庁『常用漢字表』・中学国語教科書",
+        "sourceFile": "kanji_yomi.json"
+      }
+    },
+    {
+      "id": "kanji_yomi-085",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "誤りやすい読み",
+      "prompt": "隠し通していた嘘がとうとう【発覚】した",
+      "meaning": null,
+      "hint": null,
+      "explanation": "隠れていた悪事や秘密が明るみに出ることを表す「発覚」は、「はっかく」と促音で読みます。",
+      "choices": [
+        {
+          "value": "はっかく",
+          "display": "はっかく"
+        },
+        {
+          "value": "はつかく",
+          "display": "はつかく"
+        },
+        {
+          "value": "ほっかく",
+          "display": "ほっかく"
+        }
+      ],
+      "answer": "はっかく",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "文化庁『常用漢字表』・中学国語教科書",
+        "sourceFile": "kanji_yomi.json"
+      }
+    },
+    {
+      "id": "kanji_yomi-086",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "誤りやすい読み",
+      "prompt": "舞台の主役に選ばれ、多くの【脚光】を浴びる",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「脚光」は舞台を照らす光を指し、転じて注目を意味します。「脚」は「きゃく」と読むため、「脚光」は促音を含む「きゃっこう」です。",
+      "choices": [
+        {
+          "value": "あしこう",
+          "display": "あしこう"
+        },
+        {
+          "value": "きゃっこう",
+          "display": "きゃっこう"
+        },
+        {
+          "value": "きゃこう",
+          "display": "きゃこう"
+        }
+      ],
+      "answer": "きゃっこう",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "文化庁『常用漢字表』・中学国語教科書",
+        "sourceFile": "kanji_yomi.json"
+      }
+    },
+    {
+      "id": "kanji_yomi-087",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "誤りやすい読み",
+      "prompt": "相手チームの強い【執念】に圧倒される",
+      "meaning": null,
+      "hint": null,
+      "explanation": "一つのことに強くこだわり続ける心を意味する「執念」は「しゅうねん」と読みます。「執」を「しつ」と読まないよう注意します。",
+      "choices": [
+        {
+          "value": "しつねん",
+          "display": "しつねん"
+        },
+        {
+          "value": "とりねん",
+          "display": "とりねん"
+        },
+        {
+          "value": "しゅうねん",
+          "display": "しゅうねん"
+        }
+      ],
+      "answer": "しゅうねん",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "文化庁『常用漢字表』・中学国語教科書",
+        "sourceFile": "kanji_yomi.json"
+      }
+    },
+    {
+      "id": "kanji_yomi-088",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "誤りやすい読み",
+      "prompt": "風邪をひいたのか少し【悪寒】がする",
+      "meaning": null,
+      "hint": null,
+      "explanation": "発熱前などにゾクゾクと寒気を感じることを表す「悪寒」は、「悪」を「お」と読んで「おかん」と読みます。「あっかん」とは読みません。",
+      "choices": [
+        {
+          "value": "おかん",
+          "display": "おかん"
+        },
+        {
+          "value": "あっかん",
+          "display": "あっかん"
+        },
+        {
+          "value": "わるさむ",
+          "display": "わるさむ"
+        }
+      ],
+      "answer": "おかん",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "文化庁『常用漢字表』・中学国語教科書",
+        "sourceFile": "kanji_yomi.json"
+      }
+    },
+    {
+      "id": "kanji_yomi-089",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "誤りやすい読み",
+      "prompt": "重要な資料を隅から隅まで【網羅】する",
+      "meaning": null,
+      "hint": null,
+      "explanation": "魚や鳥を網で残さず捕えるように、対象を隅々まで残らず取り入れることを表す「網羅」は、「網」を「もう」と読んで「もうら」と読みます。",
+      "choices": [
+        {
+          "value": "あみら",
+          "display": "あみら"
+        },
+        {
+          "value": "もうら",
+          "display": "もうら"
+        },
+        {
+          "value": "ぼうら",
+          "display": "ぼうら"
+        }
+      ],
+      "answer": "もうら",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "文化庁『常用漢字表』・高校現代文教科書",
+        "sourceFile": "kanji_yomi.json"
+      }
+    },
+    {
+      "id": "kanji_yomi-090",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "誤りやすい読み",
+      "prompt": "無理な計画の【破綻】を防ぐために見直す",
+      "meaning": null,
+      "hint": null,
+      "explanation": "物事がうまくいかなくなり成り立たなくなることを表す「破綻」は、「綻」を「たん」と読んで「はたん」と読みます。",
+      "choices": [
+        {
+          "value": "はじょう",
+          "display": "はじょう"
+        },
+        {
+          "value": "はてい",
+          "display": "はてい"
+        },
+        {
+          "value": "はたん",
+          "display": "はたん"
+        }
+      ],
+      "answer": "はたん",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "文化庁『常用漢字表』・高校現代文教科書",
+        "sourceFile": "kanji_yomi.json"
+      }
+    },
+    {
+      "id": "kanji_yomi-091",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "誤りやすい読み",
+      "prompt": "班の調査の【進捗】状況を先生に報告する",
+      "meaning": null,
+      "hint": null,
+      "explanation": "仕事や計画がはかどって進む様子を表す「進捗」は、「捗」を「ちょく」と読んで「しんちょく」と読みます。「進歩（しんぽ）」とは別の字です。",
+      "choices": [
+        {
+          "value": "しんちょく",
+          "display": "しんちょく"
+        },
+        {
+          "value": "しんぽ",
+          "display": "しんぽ"
+        },
+        {
+          "value": "しんしょう",
+          "display": "しんしょう"
+        }
+      ],
+      "answer": "しんちょく",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "文化庁『常用漢字表』・高校現代文教科書",
+        "sourceFile": "kanji_yomi.json"
+      }
+    },
+    {
+      "id": "kanji_yomi-092",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "誤りやすい読み",
+      "prompt": "選挙期間に各地を【遊説】して政策を語る",
+      "meaning": null,
+      "hint": null,
+      "explanation": "各地を回って自分の主張を説いて回ることを表す「遊説」は、「説」を「ぜい」と読んで「ゆうぜい」と読みます。",
+      "choices": [
+        {
+          "value": "ゆうせつ",
+          "display": "ゆうせつ"
+        },
+        {
+          "value": "ゆうぜい",
+          "display": "ゆうぜい"
+        },
+        {
+          "value": "ゆうぜつ",
+          "display": "ゆうぜつ"
+        }
+      ],
+      "answer": "ゆうぜい",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "文化庁『常用漢字表』・高校現代文教科書",
+        "sourceFile": "kanji_yomi.json"
+      }
+    },
+    {
+      "id": "kanji_yomi-093",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "誤りやすい読み",
+      "prompt": "責任ある役職を最後まで立派に【完遂】する",
+      "meaning": null,
+      "hint": null,
+      "explanation": "最後までやり遂げることを意味する「完遂」は、「遂」を「すい」と読んで「かんすい」と読みます。「かんつい」と読み間違えやすい言葉です。",
+      "choices": [
+        {
+          "value": "かんつい",
+          "display": "かんつい"
+        },
+        {
+          "value": "かんとう",
+          "display": "かんとう"
+        },
+        {
+          "value": "かんすい",
+          "display": "かんすい"
+        }
+      ],
+      "answer": "かんすい",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "文化庁『常用漢字表』・高校現代文教科書",
+        "sourceFile": "kanji_yomi.json"
+      }
+    },
+    {
+      "id": "kanji_yomi-094",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "誤りやすい読み",
+      "prompt": "長年の偏見を【払拭】して新しい一歩を踏み出す",
+      "meaning": null,
+      "hint": null,
+      "explanation": "不安や古い考えなどをすっかり取り払うことを表す「払拭」は、現在一般的に「ふっしょく」と読みます。",
+      "choices": [
+        {
+          "value": "ふっしょく",
+          "display": "ふっしょく"
+        },
+        {
+          "value": "ふっせき",
+          "display": "ふっせき"
+        },
+        {
+          "value": "はらいしょく",
+          "display": "はらいしょく"
+        }
+      ],
+      "answer": "ふっしょく",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "文化庁『常用漢字表』・高校現代文教科書",
+        "sourceFile": "kanji_yomi.json"
+      }
+    },
+    {
+      "id": "kanji_yomi-095",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "誤りやすい読み",
+      "prompt": "問題の解決に向けて【抜本】的な改革を行う",
+      "meaning": null,
+      "hint": null,
+      "explanation": "根本にさかのぼって徹底的に改めることを表す「抜本」は、「ばつ」と「ほん」が音変化して「ばっぽん」と読みます。",
+      "choices": [
+        {
+          "value": "ぬきほん",
+          "display": "ぬきほん"
+        },
+        {
+          "value": "ばっぽん",
+          "display": "ばっぽん"
+        },
+        {
+          "value": "ばつほん",
+          "display": "ばつほん"
+        }
+      ],
+      "answer": "ばっぽん",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "文化庁『常用漢字表』・高校現代文教科書",
+        "sourceFile": "kanji_yomi.json"
+      }
+    },
+    {
+      "id": "kanji_yomi-096",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "誤りやすい読み",
+      "prompt": "相手の無根拠な主張をきっぱりと【一蹴】する",
+      "meaning": null,
+      "hint": null,
+      "explanation": "相手の要求や意見を一言で退けることを意味する「一蹴」は、「いち」と「しゅう」が促音化して「いっしゅう」と読みます。",
+      "choices": [
+        {
+          "value": "いちしゅう",
+          "display": "いちしゅう"
+        },
+        {
+          "value": "いっしゅ",
+          "display": "いっしゅ"
+        },
+        {
+          "value": "いっしゅう",
+          "display": "いっしゅう"
+        }
+      ],
+      "answer": "いっしゅう",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "文化庁『常用漢字表』・高校現代文教科書",
+        "sourceFile": "kanji_yomi.json"
+      }
+    }
+  ]
+}

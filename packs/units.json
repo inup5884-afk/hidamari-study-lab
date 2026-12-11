@@ -1,0 +1,3000 @@
+{
+  "schemaVersion": 1,
+  "pack": {
+    "id": "study.content.units",
+    "version": 1,
+    "title": "単位と換算",
+    "mode": "single",
+    "gradeBand": [
+      "中2",
+      "中3",
+      "高1"
+    ],
+    "settings": {
+      "choiceCount": 3,
+      "shuffleEachPresentation": true
+    },
+    "source": {
+      "path": "content/units.json",
+      "adoptionStatus": "DONE"
+    }
+  },
+  "items": [
+    {
+      "id": "units-001",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "長さ",
+      "prompt": "1 cm は何 mm？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "1 cm（センチメートル）は 10 mm（ミリメートル）です。1 cm の長さの中には、1 mm の間隔が 10 個あります。",
+      "choices": [
+        {
+          "value": "10 mm",
+          "display": "10 mm"
+        },
+        {
+          "value": "100 mm",
+          "display": "100 mm"
+        },
+        {
+          "value": "1000 mm",
+          "display": "1000 mm"
+        }
+      ],
+      "answer": "10 mm",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "小学校算数・中学校数学教科書・国際単位系（SI）",
+        "sourceFile": "units.json"
+      }
+    },
+    {
+      "id": "units-002",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "長さ",
+      "prompt": "1 m は何 cm？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "1 m（メートル）は 100 cm（センチメートル）です。接頭語の c（センチ）が「100分の1」を表すため、100 個集まると 1 m になります。",
+      "choices": [
+        {
+          "value": "10 cm",
+          "display": "10 cm"
+        },
+        {
+          "value": "100 cm",
+          "display": "100 cm"
+        },
+        {
+          "value": "1000 cm",
+          "display": "1000 cm"
+        }
+      ],
+      "answer": "100 cm",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "小学校算数・中学校数学教科書・国際単位系（SI）",
+        "sourceFile": "units.json"
+      }
+    },
+    {
+      "id": "units-003",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "長さ",
+      "prompt": "1 km は何 m？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "1 km（キロメートル）は 1000 m（メートル）です。接頭語の k（キロ）が「1000倍」を表します。",
+      "choices": [
+        {
+          "value": "100 m",
+          "display": "100 m"
+        },
+        {
+          "value": "10000 m",
+          "display": "10000 m"
+        },
+        {
+          "value": "1000 m",
+          "display": "1000 m"
+        }
+      ],
+      "answer": "1000 m",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "小学校算数・中学校数学教科書・国際単位系（SI）",
+        "sourceFile": "units.json"
+      }
+    },
+    {
+      "id": "units-004",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "長さ",
+      "prompt": "1 m は何 mm？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "1 m は 100 cm であり、1 cm は 10 mm なので、1 m は 100 × 10 = 1000 mm です。m（ミリ）は「1000分の1」を表します。",
+      "choices": [
+        {
+          "value": "1000 mm",
+          "display": "1000 mm"
+        },
+        {
+          "value": "100 mm",
+          "display": "100 mm"
+        },
+        {
+          "value": "10000 mm",
+          "display": "10000 mm"
+        }
+      ],
+      "answer": "1000 mm",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "小学校算数・中学校数学教科書・国際単位系（SI）",
+        "sourceFile": "units.json"
+      }
+    },
+    {
+      "id": "units-005",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "長さ",
+      "prompt": "500 m は何 km？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "1 km = 1000 m なので、500 m は 1 km の半分にあたる 0.5 km です。m から km へ直すときは 1000 で割ります。",
+      "choices": [
+        {
+          "value": "0.05 km",
+          "display": "0.05 km"
+        },
+        {
+          "value": "0.5 km",
+          "display": "0.5 km"
+        },
+        {
+          "value": "5 km",
+          "display": "5 km"
+        }
+      ],
+      "answer": "0.5 km",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "小学校算数・中学校数学教科書・国際単位系（SI）",
+        "sourceFile": "units.json"
+      }
+    },
+    {
+      "id": "units-006",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "長さ",
+      "prompt": "3.5 cm は何 mm？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "1 cm = 10 mm なので、cm を mm に直すときは 10 倍します。3.5 × 10 = 35 mm になります。",
+      "choices": [
+        {
+          "value": "0.35 mm",
+          "display": "0.35 mm"
+        },
+        {
+          "value": "350 mm",
+          "display": "350 mm"
+        },
+        {
+          "value": "35 mm",
+          "display": "35 mm"
+        }
+      ],
+      "answer": "35 mm",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "小学校算数・中学校数学教科書・国際単位系（SI）",
+        "sourceFile": "units.json"
+      }
+    },
+    {
+      "id": "units-007",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "長さ",
+      "prompt": "250 cm は何 m？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "1 m = 100 cm なので、cm を m に直すときは 100 で割ります。250 ÷ 100 = 2.5 m になります。",
+      "choices": [
+        {
+          "value": "2.5 m",
+          "display": "2.5 m"
+        },
+        {
+          "value": "0.25 m",
+          "display": "0.25 m"
+        },
+        {
+          "value": "25 m",
+          "display": "25 m"
+        }
+      ],
+      "answer": "2.5 m",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "小学校算数・中学校数学教科書・国際単位系（SI）",
+        "sourceFile": "units.json"
+      }
+    },
+    {
+      "id": "units-008",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "長さ",
+      "prompt": "単位の記号「k（キロ）」は、もとの単位の何倍を表す？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "国際単位系（SI）の記号 k（キロ）は 1000倍を表します。1 km は 1000 m、1 kg は 1000 g を意味します。",
+      "choices": [
+        {
+          "value": "100倍",
+          "display": "100倍"
+        },
+        {
+          "value": "1000倍",
+          "display": "1000倍"
+        },
+        {
+          "value": "10000倍",
+          "display": "10000倍"
+        }
+      ],
+      "answer": "1000倍",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校理科・数学教科書・国際単位系（SI）",
+        "sourceFile": "units.json"
+      }
+    },
+    {
+      "id": "units-009",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "長さ",
+      "prompt": "0.08 km は何 m？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "1 km = 1000 m なので、km を m に直すときは 1000 倍します。0.08 × 1000 = 80 m です。",
+      "choices": [
+        {
+          "value": "8 m",
+          "display": "8 m"
+        },
+        {
+          "value": "800 m",
+          "display": "800 m"
+        },
+        {
+          "value": "80 m",
+          "display": "80 m"
+        }
+      ],
+      "answer": "80 m",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校数学・理科教科書・国際単位系（SI）",
+        "sourceFile": "units.json"
+      }
+    },
+    {
+      "id": "units-010",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "長さ",
+      "prompt": "1200 mm は何 m？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "1 m = 1000 mm なので、mm を m に直すときは 1000 で割ります。1200 ÷ 1000 = 1.2 m です。",
+      "choices": [
+        {
+          "value": "1.2 m",
+          "display": "1.2 m"
+        },
+        {
+          "value": "0.12 m",
+          "display": "0.12 m"
+        },
+        {
+          "value": "12 m",
+          "display": "12 m"
+        }
+      ],
+      "answer": "1.2 m",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校数学・理科教科書・国際単位系（SI）",
+        "sourceFile": "units.json"
+      }
+    },
+    {
+      "id": "units-011",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "長さ",
+      "prompt": "40 mm は何 cm？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "1 cm = 10 mm なので、mm を cm に直すときは 10 で割ります。40 ÷ 10 = 4 cm です。",
+      "choices": [
+        {
+          "value": "0.4 cm",
+          "display": "0.4 cm"
+        },
+        {
+          "value": "4 cm",
+          "display": "4 cm"
+        },
+        {
+          "value": "400 cm",
+          "display": "400 cm"
+        }
+      ],
+      "answer": "4 cm",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校数学・理科教科書・国際単位系（SI）",
+        "sourceFile": "units.json"
+      }
+    },
+    {
+      "id": "units-012",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "長さ",
+      "prompt": "0.6 m は何 cm？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "1 m = 100 cm なので、m を cm に直すときは 100 倍します。0.6 × 100 = 60 cm です。",
+      "choices": [
+        {
+          "value": "6 cm",
+          "display": "6 cm"
+        },
+        {
+          "value": "600 cm",
+          "display": "600 cm"
+        },
+        {
+          "value": "60 cm",
+          "display": "60 cm"
+        }
+      ],
+      "answer": "60 cm",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校数学・理科教科書・国際単位系（SI）",
+        "sourceFile": "units.json"
+      }
+    },
+    {
+      "id": "units-013",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "長さ",
+      "prompt": "1.8 km は何 m？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "1 km = 1000 m なので、1.8 × 1000 = 1800 m です。小数点を右に 3 けた動かして考えます。",
+      "choices": [
+        {
+          "value": "1800 m",
+          "display": "1800 m"
+        },
+        {
+          "value": "180 m",
+          "display": "180 m"
+        },
+        {
+          "value": "18000 m",
+          "display": "18000 m"
+        }
+      ],
+      "answer": "1800 m",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校数学・理科教科書・国際単位系（SI）",
+        "sourceFile": "units.json"
+      }
+    },
+    {
+      "id": "units-014",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "長さ",
+      "prompt": "1 mm は何 μm（マイクロメートル）？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "1 mm は 1000 μm です。細胞などの大きさを見積もるときに、mm と μm の関係がよく使われます。",
+      "choices": [
+        {
+          "value": "10 μm",
+          "display": "10 μm"
+        },
+        {
+          "value": "1000 μm",
+          "display": "1000 μm"
+        },
+        {
+          "value": "100 μm",
+          "display": "100 μm"
+        }
+      ],
+      "answer": "1000 μm",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校理科教科書・国際単位系（SI）",
+        "sourceFile": "units.json"
+      }
+    },
+    {
+      "id": "units-015",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "長さ",
+      "prompt": "単位の記号「c（センチ）」は、もとの単位の何倍を表す？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "国際単位系（SI）の記号 c（センチ）は 100分の1（10⁻²倍）を表します。1 cm は 1 m の 100分の1 の長さです。",
+      "choices": [
+        {
+          "value": "10分の1",
+          "display": "10分の1"
+        },
+        {
+          "value": "1000分の1",
+          "display": "1000分の1"
+        },
+        {
+          "value": "100分の1",
+          "display": "100分の1"
+        }
+      ],
+      "answer": "100分の1",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校数学・理科教科書・国際単位系（SI）",
+        "sourceFile": "units.json"
+      }
+    },
+    {
+      "id": "units-016",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "長さ",
+      "prompt": "単位の記号「m（ミリ）」は、もとの単位の何倍を表す？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "国際単位系（SI）の記号 m（ミリ）は 1000分の1（10⁻³倍）を表します。1 mm は 1 m の 1000分の1 の長さです。",
+      "choices": [
+        {
+          "value": "1000分の1",
+          "display": "1000分の1"
+        },
+        {
+          "value": "100分の1",
+          "display": "100分の1"
+        },
+        {
+          "value": "10分の1",
+          "display": "10分の1"
+        }
+      ],
+      "answer": "1000分の1",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校数学・理科教科書・国際単位系（SI）",
+        "sourceFile": "units.json"
+      }
+    },
+    {
+      "id": "units-017",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "長さ",
+      "prompt": "国際単位系（SI）で、長さの基本単位はどれ？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "国際単位系（SI）における長さの基本単位は m（メートル）です。cm や km は m に接頭語をつけた単位です。",
+      "choices": [
+        {
+          "value": "cm（センチメートル）",
+          "display": "cm（センチメートル）"
+        },
+        {
+          "value": "m（メートル）",
+          "display": "m（メートル）"
+        },
+        {
+          "value": "km（キロメートル）",
+          "display": "km（キロメートル）"
+        }
+      ],
+      "answer": "m（メートル）",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校物理基礎教科書・国際単位系（SI）",
+        "sourceFile": "units.json"
+      }
+    },
+    {
+      "id": "units-018",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "長さ",
+      "prompt": "1 μm（マイクロメートル）は何 nm（ナノメートル）？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "1 μm は 10⁻⁶ m、1 nm は 10⁻⁹ m なので、1 μm = 1000 nm です。たとえば、1 μm の長さには 1 nm の間隔が 1000 個あります。",
+      "choices": [
+        {
+          "value": "10 nm",
+          "display": "10 nm"
+        },
+        {
+          "value": "100 nm",
+          "display": "100 nm"
+        },
+        {
+          "value": "1000 nm",
+          "display": "1000 nm"
+        }
+      ],
+      "answer": "1000 nm",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校物理基礎・生物基礎教科書・国際単位系（SI）",
+        "sourceFile": "units.json"
+      }
+    },
+    {
+      "id": "units-019",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "長さ",
+      "prompt": "SI 接頭語「μ（マイクロ）」は、もとの単位の何倍を表す？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "μ（マイクロ）は 10⁻⁶倍（100万分の1）を表します。ちなみに 10⁻³倍は m（ミリ）、10⁻⁹倍は n（ナノ）です。",
+      "choices": [
+        {
+          "value": "10⁻⁶倍",
+          "display": "10⁻⁶倍"
+        },
+        {
+          "value": "10⁻³倍",
+          "display": "10⁻³倍"
+        },
+        {
+          "value": "10⁻⁹倍",
+          "display": "10⁻⁹倍"
+        }
+      ],
+      "answer": "10⁻⁶倍",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校物理基礎・化学基礎教科書・国際単位系（SI）",
+        "sourceFile": "units.json"
+      }
+    },
+    {
+      "id": "units-020",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "長さ",
+      "prompt": "SI 接頭語「n（ナノ）」は、もとの単位の何倍を表す？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "n（ナノ）は 10⁻⁹倍（10億分の1）を表します。ちなみに 10⁻⁶倍は μ（マイクロ）、10⁻¹²倍は p（ピコ）です。",
+      "choices": [
+        {
+          "value": "10⁻⁶倍",
+          "display": "10⁻⁶倍"
+        },
+        {
+          "value": "10⁻⁹倍",
+          "display": "10⁻⁹倍"
+        },
+        {
+          "value": "10⁻¹²倍",
+          "display": "10⁻¹²倍"
+        }
+      ],
+      "answer": "10⁻⁹倍",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校物理基礎・化学基礎教科書・国際単位系（SI）",
+        "sourceFile": "units.json"
+      }
+    },
+    {
+      "id": "units-021",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "長さ",
+      "prompt": "1 km は何 cm？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "1 km = 10³ m、1 m = 10² cm なので、1 km = 10³ × 10² = 10⁵ cm（10万 cm）になります。",
+      "choices": [
+        {
+          "value": "10⁴ cm",
+          "display": "10⁴ cm"
+        },
+        {
+          "value": "10⁶ cm",
+          "display": "10⁶ cm"
+        },
+        {
+          "value": "10⁵ cm",
+          "display": "10⁵ cm"
+        }
+      ],
+      "answer": "10⁵ cm",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校物理基礎・数学教科書・国際単位系（SI）",
+        "sourceFile": "units.json"
+      }
+    },
+    {
+      "id": "units-022",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "長さ",
+      "prompt": "500 μm は何 mm？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "1 mm = 1000 μm なので、500 μm は 500 ÷ 1000 = 0.5 mm になります。",
+      "choices": [
+        {
+          "value": "0.5 mm",
+          "display": "0.5 mm"
+        },
+        {
+          "value": "0.05 mm",
+          "display": "0.05 mm"
+        },
+        {
+          "value": "5 mm",
+          "display": "5 mm"
+        }
+      ],
+      "answer": "0.5 mm",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校生物基礎・物理基礎教科書・国際単位系（SI）",
+        "sourceFile": "units.json"
+      }
+    },
+    {
+      "id": "units-023",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "長さ",
+      "prompt": "1 m は何 μm（マイクロメートル）？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "1 μm = 10⁻⁶ m なので、1 m はその逆数にあたる 10⁶ μm（100万 μm）です。",
+      "choices": [
+        {
+          "value": "10³ μm",
+          "display": "10³ μm"
+        },
+        {
+          "value": "10⁶ μm",
+          "display": "10⁶ μm"
+        },
+        {
+          "value": "10⁹ μm",
+          "display": "10⁹ μm"
+        }
+      ],
+      "answer": "10⁶ μm",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校物理基礎・生物基礎教科書・国際単位系（SI）",
+        "sourceFile": "units.json"
+      }
+    },
+    {
+      "id": "units-024",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "長さ",
+      "prompt": "0.02 m は何 mm？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "1 m = 1000 mm なので、0.02 × 1000 = 20 mm になります。0.02 m は 2 cm でもあります。",
+      "choices": [
+        {
+          "value": "2 mm",
+          "display": "2 mm"
+        },
+        {
+          "value": "200 mm",
+          "display": "200 mm"
+        },
+        {
+          "value": "20 mm",
+          "display": "20 mm"
+        }
+      ],
+      "answer": "20 mm",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校物理基礎・数学教科書・国際単位系（SI）",
+        "sourceFile": "units.json"
+      }
+    },
+    {
+      "id": "units-025",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "面積と体積",
+      "prompt": "1 L は何 mL？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "1 L（リットル）は 1000 mL（ミリリットル）です。記号 m（ミリ）が「1000分の1」を表すので、1000 mL で 1 L になります。",
+      "choices": [
+        {
+          "value": "1000 mL",
+          "display": "1000 mL"
+        },
+        {
+          "value": "100 mL",
+          "display": "100 mL"
+        },
+        {
+          "value": "10 mL",
+          "display": "10 mL"
+        }
+      ],
+      "answer": "1000 mL",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "小学校算数・中学校理科教科書・国際単位系（SI）",
+        "sourceFile": "units.json"
+      }
+    },
+    {
+      "id": "units-026",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "面積と体積",
+      "prompt": "1 L は何 dL？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "1 L は 10 dL（デシリットル）です。接頭語の d（デシ）が「10分の1」を表すため、10 個分で 1 L になります。",
+      "choices": [
+        {
+          "value": "100 dL",
+          "display": "100 dL"
+        },
+        {
+          "value": "10 dL",
+          "display": "10 dL"
+        },
+        {
+          "value": "1000 dL",
+          "display": "1000 dL"
+        }
+      ],
+      "answer": "10 dL",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "小学校算数・国際単位系（SI）",
+        "sourceFile": "units.json"
+      }
+    },
+    {
+      "id": "units-027",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "面積と体積",
+      "prompt": "1 cm³ は何 mL？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "1 cm³（立方センチメートル）と 1 mL は同じ体積を表します。1 辺 1 cm の立方体の体積がちょうど 1 mL です。",
+      "choices": [
+        {
+          "value": "10 mL",
+          "display": "10 mL"
+        },
+        {
+          "value": "100 mL",
+          "display": "100 mL"
+        },
+        {
+          "value": "1 mL",
+          "display": "1 mL"
+        }
+      ],
+      "answer": "1 mL",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "小学校算数・中学校理科教科書・国際単位系（SI）",
+        "sourceFile": "units.json"
+      }
+    },
+    {
+      "id": "units-028",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "面積と体積",
+      "prompt": "1 m³ は何 L？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "1 辺 1 m（= 100 cm）の立方体の体積は 1000000 cm³ で、1000 cm³ = 1 L なので 1 m³ = 1000 L です。",
+      "choices": [
+        {
+          "value": "1000 L",
+          "display": "1000 L"
+        },
+        {
+          "value": "100 L",
+          "display": "100 L"
+        },
+        {
+          "value": "10000 L",
+          "display": "10000 L"
+        }
+      ],
+      "answer": "1000 L",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "小学校算数・中学校理科教科書・国際単位系（SI）",
+        "sourceFile": "units.json"
+      }
+    },
+    {
+      "id": "units-029",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "面積と体積",
+      "prompt": "1 a（アール）は何 m²？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "1 a（アール）は 100 m² です。1 辺が 10 m の正方形の面積にあたります。",
+      "choices": [
+        {
+          "value": "10 m²",
+          "display": "10 m²"
+        },
+        {
+          "value": "100 m²",
+          "display": "100 m²"
+        },
+        {
+          "value": "1000 m²",
+          "display": "1000 m²"
+        }
+      ],
+      "answer": "100 m²",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "小学校算数・中学校数学教科書・国際単位系（SI）",
+        "sourceFile": "units.json"
+      }
+    },
+    {
+      "id": "units-030",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "面積と体積",
+      "prompt": "1 ha（ヘクタール）は何 m²？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "1 ha（ヘクタール）は 10000 m² です。1 辺が 100 m の正方形の面積にあたります。",
+      "choices": [
+        {
+          "value": "100 m²",
+          "display": "100 m²"
+        },
+        {
+          "value": "1000 m²",
+          "display": "1000 m²"
+        },
+        {
+          "value": "10000 m²",
+          "display": "10000 m²"
+        }
+      ],
+      "answer": "10000 m²",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "小学校算数・中学校地理教科書・国際単位系（SI）",
+        "sourceFile": "units.json"
+      }
+    },
+    {
+      "id": "units-031",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "面積と体積",
+      "prompt": "1 ha（ヘクタール）は何 a（アール）？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "1 a = 100 m²、1 ha = 10000 m² なので、1 ha は 100 a です。ヘクト（h）が「100倍」を意味することからもわかります。",
+      "choices": [
+        {
+          "value": "100 a",
+          "display": "100 a"
+        },
+        {
+          "value": "10 a",
+          "display": "10 a"
+        },
+        {
+          "value": "1000 a",
+          "display": "1000 a"
+        }
+      ],
+      "answer": "100 a",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "小学校算数・国際単位系（SI）",
+        "sourceFile": "units.json"
+      }
+    },
+    {
+      "id": "units-032",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "面積と体積",
+      "prompt": "1 m² は何 cm²？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "1 m = 100 cm なので、1 m × 1 m の面積は 100 cm × 100 cm = 10000 cm² になります。",
+      "choices": [
+        {
+          "value": "100 cm²",
+          "display": "100 cm²"
+        },
+        {
+          "value": "10000 cm²",
+          "display": "10000 cm²"
+        },
+        {
+          "value": "1000 cm²",
+          "display": "1000 cm²"
+        }
+      ],
+      "answer": "10000 cm²",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "小学校算数・中学校数学教科書・国際単位系（SI）",
+        "sourceFile": "units.json"
+      }
+    },
+    {
+      "id": "units-033",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "面積と体積",
+      "prompt": "1 km² は何 ha（ヘクタール）？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "1 km = 1000 m、1 ha は 100 m 四方なので、たてと横にそれぞれ 10 個ずつ入り、10 × 10 = 100 ha です。",
+      "choices": [
+        {
+          "value": "10 ha",
+          "display": "10 ha"
+        },
+        {
+          "value": "1000 ha",
+          "display": "1000 ha"
+        },
+        {
+          "value": "100 ha",
+          "display": "100 ha"
+        }
+      ],
+      "answer": "100 ha",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "小学校算数・中学校地理教科書・国際単位系（SI）",
+        "sourceFile": "units.json"
+      }
+    },
+    {
+      "id": "units-034",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "面積と体積",
+      "prompt": "1 辺が 10 m の正方形の面積はどれ？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "10 m × 10 m = 100 m² は 1 a（アール）です。なお、1 辺が 100 m の正方形の面積が 1 ha になります。",
+      "choices": [
+        {
+          "value": "1 a",
+          "display": "1 a"
+        },
+        {
+          "value": "10 a",
+          "display": "10 a"
+        },
+        {
+          "value": "1 ha",
+          "display": "1 ha"
+        }
+      ],
+      "answer": "1 a",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "小学校算数・中学校数学教科書・国際単位系（SI）",
+        "sourceFile": "units.json"
+      }
+    },
+    {
+      "id": "units-035",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "面積と体積",
+      "prompt": "1 辺が 100 m の正方形の面積はどれ？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "100 m × 100 m = 10000 m² は 1 ha（ヘクタール）です。なお、1 km² は 1 辺が 1 km（1000 m）の正方形の面積です。",
+      "choices": [
+        {
+          "value": "10 a",
+          "display": "10 a"
+        },
+        {
+          "value": "1 ha",
+          "display": "1 ha"
+        },
+        {
+          "value": "1 km²",
+          "display": "1 km²"
+        }
+      ],
+      "answer": "1 ha",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "小学校算数・中学校地理教科書・国際単位系（SI）",
+        "sourceFile": "units.json"
+      }
+    },
+    {
+      "id": "units-036",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "面積と体積",
+      "prompt": "1 dL は何 cm³？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "1 L = 10 dL で、1 L = 1000 cm³ なので、1 dL はその 10分の1 にあたる 100 cm³（= 100 mL）です。",
+      "choices": [
+        {
+          "value": "10 cm³",
+          "display": "10 cm³"
+        },
+        {
+          "value": "1000 cm³",
+          "display": "1000 cm³"
+        },
+        {
+          "value": "100 cm³",
+          "display": "100 cm³"
+        }
+      ],
+      "answer": "100 cm³",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "小学校算数・中学校理科教科書・国際単位系（SI）",
+        "sourceFile": "units.json"
+      }
+    },
+    {
+      "id": "units-037",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "面積と体積",
+      "prompt": "1 L は何 cm³？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "1 L は 1000 mL であり、1 mL = 1 cm³ なので、1 L = 1000 cm³ です。1 辺 10 cm の立方体の体積にあたります。",
+      "choices": [
+        {
+          "value": "1000 cm³",
+          "display": "1000 cm³"
+        },
+        {
+          "value": "100 cm³",
+          "display": "100 cm³"
+        },
+        {
+          "value": "10000 cm³",
+          "display": "10000 cm³"
+        }
+      ],
+      "answer": "1000 cm³",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "小学校算数・中学校理科教科書・国際単位系（SI）",
+        "sourceFile": "units.json"
+      }
+    },
+    {
+      "id": "units-038",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "面積と体積",
+      "prompt": "2500 mL は何 L？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "1 L = 1000 mL なので、mL を L に直すときは 1000 で割ります。2500 ÷ 1000 = 2.5 L です。",
+      "choices": [
+        {
+          "value": "0.25 L",
+          "display": "0.25 L"
+        },
+        {
+          "value": "2.5 L",
+          "display": "2.5 L"
+        },
+        {
+          "value": "25 L",
+          "display": "25 L"
+        }
+      ],
+      "answer": "2.5 L",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "小学校算数・中学校理科教科書・国際単位系（SI）",
+        "sourceFile": "units.json"
+      }
+    },
+    {
+      "id": "units-039",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "面積と体積",
+      "prompt": "1 kL（キロリットル）は何 m³？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "1 kL は 1000 L を表し、1 m³ も 1000 L に等しいため、1 kL = 1 m³ です。",
+      "choices": [
+        {
+          "value": "0.1 m³",
+          "display": "0.1 m³"
+        },
+        {
+          "value": "10 m³",
+          "display": "10 m³"
+        },
+        {
+          "value": "1 m³",
+          "display": "1 m³"
+        }
+      ],
+      "answer": "1 m³",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校数学・理科教科書・国際単位系（SI）",
+        "sourceFile": "units.json"
+      }
+    },
+    {
+      "id": "units-040",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "面積と体積",
+      "prompt": "3 cm² は何 mm²？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "1 cm = 10 mm なので、1 cm² = 10 mm × 10 mm = 100 mm² です。したがって 3 cm² = 300 mm² になります。",
+      "choices": [
+        {
+          "value": "300 mm²",
+          "display": "300 mm²"
+        },
+        {
+          "value": "30 mm²",
+          "display": "30 mm²"
+        },
+        {
+          "value": "3000 mm²",
+          "display": "3000 mm²"
+        }
+      ],
+      "answer": "300 mm²",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校数学・理科教科書・国際単位系（SI）",
+        "sourceFile": "units.json"
+      }
+    },
+    {
+      "id": "units-041",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "面積と体積",
+      "prompt": "1 m³ は何 cm³？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "1 m = 10² cm なので、1 m³ = (10² cm)³ = 10⁶ cm³（100万 cm³）になります。",
+      "choices": [
+        {
+          "value": "10³ cm³",
+          "display": "10³ cm³"
+        },
+        {
+          "value": "10⁶ cm³",
+          "display": "10⁶ cm³"
+        },
+        {
+          "value": "10⁴ cm³",
+          "display": "10⁴ cm³"
+        }
+      ],
+      "answer": "10⁶ cm³",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校物理基礎・数学教科書・国際単位系（SI）",
+        "sourceFile": "units.json"
+      }
+    },
+    {
+      "id": "units-042",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "面積と体積",
+      "prompt": "1 km² は何 m²？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "1 km = 10³ m なので、1 km² = (10³ m)² = 10⁶ m²（100万 m²）になります。",
+      "choices": [
+        {
+          "value": "10³ m²",
+          "display": "10³ m²"
+        },
+        {
+          "value": "10⁴ m²",
+          "display": "10⁴ m²"
+        },
+        {
+          "value": "10⁶ m²",
+          "display": "10⁶ m²"
+        }
+      ],
+      "answer": "10⁶ m²",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校物理基礎・数学教科書・国際単位系（SI）",
+        "sourceFile": "units.json"
+      }
+    },
+    {
+      "id": "units-043",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "面積と体積",
+      "prompt": "1 L は何 m³？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "1 m³ = 1000 L = 10³ L なので、1 L = 10⁻³ m³（0.001 m³）です。理科や気体の体積計算でよく使います。",
+      "choices": [
+        {
+          "value": "10⁻³ m³",
+          "display": "10⁻³ m³"
+        },
+        {
+          "value": "10⁻² m³",
+          "display": "10⁻² m³"
+        },
+        {
+          "value": "10⁻⁶ m³",
+          "display": "10⁻⁶ m³"
+        }
+      ],
+      "answer": "10⁻³ m³",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校物理基礎・化学基礎教科書・国際単位系（SI）",
+        "sourceFile": "units.json"
+      }
+    },
+    {
+      "id": "units-044",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "面積と体積",
+      "prompt": "1 cm³ は何 mm³？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "1 cm = 10 mm なので、1 cm³ = 10 mm × 10 mm × 10 mm = 1000 mm³ になります。",
+      "choices": [
+        {
+          "value": "10 mm³",
+          "display": "10 mm³"
+        },
+        {
+          "value": "1000 mm³",
+          "display": "1000 mm³"
+        },
+        {
+          "value": "100 mm³",
+          "display": "100 mm³"
+        }
+      ],
+      "answer": "1000 mm³",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校物理基礎・数学教科書・国際単位系（SI）",
+        "sourceFile": "units.json"
+      }
+    },
+    {
+      "id": "units-045",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "面積と体積",
+      "prompt": "SI 接頭語「h（ヘクト）」は、もとの単位の何倍を表す？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "h（ヘクト）は 100倍（10²倍）を表します。天気図で使われる hPa（ヘクトパスカル）は 100 Pa、ha（ヘクタール）は 100 a を意味します。",
+      "choices": [
+        {
+          "value": "10倍",
+          "display": "10倍"
+        },
+        {
+          "value": "1000倍",
+          "display": "1000倍"
+        },
+        {
+          "value": "100倍",
+          "display": "100倍"
+        }
+      ],
+      "answer": "100倍",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校物理基礎・地学基礎教科書・国際単位系（SI）",
+        "sourceFile": "units.json"
+      }
+    },
+    {
+      "id": "units-046",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "面積と体積",
+      "prompt": "SI 接頭語「d（デシ）」は、もとの単位の何倍を表す？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "d（デシ）は 10分の1（10⁻¹倍）を表します。1 dL が 1 L の 10分の1 であることが身近な例です。",
+      "choices": [
+        {
+          "value": "10分の1",
+          "display": "10分の1"
+        },
+        {
+          "value": "100分の1",
+          "display": "100分の1"
+        },
+        {
+          "value": "1000分の1",
+          "display": "1000分の1"
+        }
+      ],
+      "answer": "10分の1",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校物理基礎・国際単位系（SI）",
+        "sourceFile": "units.json"
+      }
+    },
+    {
+      "id": "units-047",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "面積と体積",
+      "prompt": "0.4 m³ は何 L？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "1 m³ = 1000 L なので、m³ を L に直すときは 1000 倍します。0.4 × 1000 = 400 L です。",
+      "choices": [
+        {
+          "value": "40 L",
+          "display": "40 L"
+        },
+        {
+          "value": "400 L",
+          "display": "400 L"
+        },
+        {
+          "value": "4000 L",
+          "display": "4000 L"
+        }
+      ],
+      "answer": "400 L",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校物理基礎・化学基礎教科書・国際単位系（SI）",
+        "sourceFile": "units.json"
+      }
+    },
+    {
+      "id": "units-048",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "面積と体積",
+      "prompt": "1 mL は何 m³？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "1 L = 10⁻³ m³ であり、1 mL = 10⁻³ L なので、1 mL = 10⁻³ × 10⁻³ = 10⁻⁶ m³ です。",
+      "choices": [
+        {
+          "value": "10⁻³ m³",
+          "display": "10⁻³ m³"
+        },
+        {
+          "value": "10⁻⁴ m³",
+          "display": "10⁻⁴ m³"
+        },
+        {
+          "value": "10⁻⁶ m³",
+          "display": "10⁻⁶ m³"
+        }
+      ],
+      "answer": "10⁻⁶ m³",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校物理基礎・化学基礎教科書・国際単位系（SI）",
+        "sourceFile": "units.json"
+      }
+    },
+    {
+      "id": "units-049",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "重さ",
+      "prompt": "1 kg は何 g？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "1 kg（キログラム）は 1000 g（グラム）です。k（キロ）が「1000倍」を表すので、1000 g が 1 kg になります。",
+      "choices": [
+        {
+          "value": "1000 g",
+          "display": "1000 g"
+        },
+        {
+          "value": "100 g",
+          "display": "100 g"
+        },
+        {
+          "value": "10000 g",
+          "display": "10000 g"
+        }
+      ],
+      "answer": "1000 g",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "小学校算数・中学校理科教科書・国際単位系（SI）",
+        "sourceFile": "units.json"
+      }
+    },
+    {
+      "id": "units-050",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "重さ",
+      "prompt": "1 g は何 mg？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "1 g は 1000 mg（ミリグラム）です。m（ミリ）は「1000分の1」を意味するため、1000 mg 集まると 1 g になります。",
+      "choices": [
+        {
+          "value": "10 mg",
+          "display": "10 mg"
+        },
+        {
+          "value": "1000 mg",
+          "display": "1000 mg"
+        },
+        {
+          "value": "100 mg",
+          "display": "100 mg"
+        }
+      ],
+      "answer": "1000 mg",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "小学校算数・中学校理科教科書・国際単位系（SI）",
+        "sourceFile": "units.json"
+      }
+    },
+    {
+      "id": "units-051",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "重さ",
+      "prompt": "1 t（トン）は何 kg？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "1 t（トン）は 1000 kg です。自動車や船の荷物など、大きな質量を表すときによく使われます。",
+      "choices": [
+        {
+          "value": "100 kg",
+          "display": "100 kg"
+        },
+        {
+          "value": "10000 kg",
+          "display": "10000 kg"
+        },
+        {
+          "value": "1000 kg",
+          "display": "1000 kg"
+        }
+      ],
+      "answer": "1000 kg",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "小学校算数・中学校数学教科書・国際単位系（SI）",
+        "sourceFile": "units.json"
+      }
+    },
+    {
+      "id": "units-052",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "重さ",
+      "prompt": "0.5 kg は何 g？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "1 kg = 1000 g なので、0.5 kg はその半分にあたる 500 g です。",
+      "choices": [
+        {
+          "value": "500 g",
+          "display": "500 g"
+        },
+        {
+          "value": "50 g",
+          "display": "50 g"
+        },
+        {
+          "value": "5000 g",
+          "display": "5000 g"
+        }
+      ],
+      "answer": "500 g",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "小学校算数・中学校理科教科書・国際単位系（SI）",
+        "sourceFile": "units.json"
+      }
+    },
+    {
+      "id": "units-053",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "重さ",
+      "prompt": "3000 g は何 kg？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "1 kg = 1000 g なので、g を kg に直すときは 1000 で割ります。3000 ÷ 1000 = 3 kg です。",
+      "choices": [
+        {
+          "value": "0.3 kg",
+          "display": "0.3 kg"
+        },
+        {
+          "value": "3 kg",
+          "display": "3 kg"
+        },
+        {
+          "value": "30 kg",
+          "display": "30 kg"
+        }
+      ],
+      "answer": "3 kg",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "小学校算数・中学校理科教科書・国際単位系（SI）",
+        "sourceFile": "units.json"
+      }
+    },
+    {
+      "id": "units-054",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "重さ",
+      "prompt": "2.5 t は何 kg？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "1 t = 1000 kg なので、t を kg に直すときは 1000 倍します。2.5 × 1000 = 2500 kg です。",
+      "choices": [
+        {
+          "value": "250 kg",
+          "display": "250 kg"
+        },
+        {
+          "value": "25000 kg",
+          "display": "25000 kg"
+        },
+        {
+          "value": "2500 kg",
+          "display": "2500 kg"
+        }
+      ],
+      "answer": "2500 kg",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "小学校算数・中学校数学教科書・国際単位系（SI）",
+        "sourceFile": "units.json"
+      }
+    },
+    {
+      "id": "units-055",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "重さ",
+      "prompt": "200 mg は何 g？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "1 g = 1000 mg なので、mg を g に直すときは 1000 で割ります。200 ÷ 1000 = 0.2 g です。",
+      "choices": [
+        {
+          "value": "0.2 g",
+          "display": "0.2 g"
+        },
+        {
+          "value": "0.02 g",
+          "display": "0.02 g"
+        },
+        {
+          "value": "2 g",
+          "display": "2 g"
+        }
+      ],
+      "answer": "0.2 g",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "小学校算数・中学校理科教科書・国際単位系（SI）",
+        "sourceFile": "units.json"
+      }
+    },
+    {
+      "id": "units-056",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "重さ",
+      "prompt": "200 g は何 kg？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "1 kg = 1000 g なので、200 g は 200 ÷ 1000 = 0.2 kg です。",
+      "choices": [
+        {
+          "value": "0.02 kg",
+          "display": "0.02 kg"
+        },
+        {
+          "value": "0.2 kg",
+          "display": "0.2 kg"
+        },
+        {
+          "value": "2 kg",
+          "display": "2 kg"
+        }
+      ],
+      "answer": "0.2 kg",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "小学校算数・中学校理科教科書・国際単位系（SI）",
+        "sourceFile": "units.json"
+      }
+    },
+    {
+      "id": "units-057",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "重さ",
+      "prompt": "0.05 kg は何 g？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "1 kg = 1000 g なので、0.05 × 1000 = 50 g になります。小数点を右に 3 けた動かすと 50 です。",
+      "choices": [
+        {
+          "value": "5 g",
+          "display": "5 g"
+        },
+        {
+          "value": "500 g",
+          "display": "500 g"
+        },
+        {
+          "value": "50 g",
+          "display": "50 g"
+        }
+      ],
+      "answer": "50 g",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校数学・理科教科書・国際単位系（SI）",
+        "sourceFile": "units.json"
+      }
+    },
+    {
+      "id": "units-058",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "重さ",
+      "prompt": "4500 kg は何 t？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "1 t = 1000 kg なので、4500 ÷ 1000 = 4.5 t になります。",
+      "choices": [
+        {
+          "value": "4.5 t",
+          "display": "4.5 t"
+        },
+        {
+          "value": "0.45 t",
+          "display": "0.45 t"
+        },
+        {
+          "value": "45 t",
+          "display": "45 t"
+        }
+      ],
+      "answer": "4.5 t",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校数学・理科教科書・国際単位系（SI）",
+        "sourceFile": "units.json"
+      }
+    },
+    {
+      "id": "units-059",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "重さ",
+      "prompt": "0.35 g は何 mg？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "1 g = 1000 mg なので、0.35 × 1000 = 350 mg です。1 g 未満の小数でも 1000 倍の決まりは同じように使えます。",
+      "choices": [
+        {
+          "value": "3.5 mg",
+          "display": "3.5 mg"
+        },
+        {
+          "value": "350 mg",
+          "display": "350 mg"
+        },
+        {
+          "value": "35 mg",
+          "display": "35 mg"
+        }
+      ],
+      "answer": "350 mg",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校数学・理科教科書・国際単位系（SI）",
+        "sourceFile": "units.json"
+      }
+    },
+    {
+      "id": "units-060",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "重さ",
+      "prompt": "1800 g は何 kg？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "1 kg = 1000 g なので、1800 ÷ 1000 = 1.8 kg です。",
+      "choices": [
+        {
+          "value": "0.18 kg",
+          "display": "0.18 kg"
+        },
+        {
+          "value": "18 kg",
+          "display": "18 kg"
+        },
+        {
+          "value": "1.8 kg",
+          "display": "1.8 kg"
+        }
+      ],
+      "answer": "1.8 kg",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校数学・理科教科書・国際単位系（SI）",
+        "sourceFile": "units.json"
+      }
+    },
+    {
+      "id": "units-061",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "重さ",
+      "prompt": "0.1 t は何 kg？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "1 t = 1000 kg なので、0.1 t は 1000 kg の 10分の1 にあたる 100 kg です。",
+      "choices": [
+        {
+          "value": "100 kg",
+          "display": "100 kg"
+        },
+        {
+          "value": "10 kg",
+          "display": "10 kg"
+        },
+        {
+          "value": "1000 kg",
+          "display": "1000 kg"
+        }
+      ],
+      "answer": "100 kg",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校数学・理科教科書・国際単位系（SI）",
+        "sourceFile": "units.json"
+      }
+    },
+    {
+      "id": "units-062",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "重さ",
+      "prompt": "1500 mg は何 g？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "1 g = 1000 mg なので、1500 ÷ 1000 = 1.5 g になります。",
+      "choices": [
+        {
+          "value": "0.15 g",
+          "display": "0.15 g"
+        },
+        {
+          "value": "1.5 g",
+          "display": "1.5 g"
+        },
+        {
+          "value": "15 g",
+          "display": "15 g"
+        }
+      ],
+      "answer": "1.5 g",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校数学・理科教科書・国際単位系（SI）",
+        "sourceFile": "units.json"
+      }
+    },
+    {
+      "id": "units-063",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "重さ",
+      "prompt": "場所が変わっても変化しない「質量」を表す単位はどれ？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "質量は物体そのものの量で、kg や g などの単位で表します。N は力（重さ）、Pa は圧力を表す単位です。",
+      "choices": [
+        {
+          "value": "N（ニュートン）",
+          "display": "N（ニュートン）"
+        },
+        {
+          "value": "Pa（パスカル）",
+          "display": "Pa（パスカル）"
+        },
+        {
+          "value": "kg（キログラム）",
+          "display": "kg（キログラム）"
+        }
+      ],
+      "answer": "kg（キログラム）",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校理科教科書・国際単位系（SI）",
+        "sourceFile": "units.json"
+      }
+    },
+    {
+      "id": "units-064",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "重さ",
+      "prompt": "地球上などで物体にはたらく重力の大きさ（重さ）を表す単位はどれ？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "物体にはたらく重力の大きさ（重さ）は力の一種であり、N（ニュートン）という単位で表します。g や kg は質量を表す単位です。",
+      "choices": [
+        {
+          "value": "N（ニュートン）",
+          "display": "N（ニュートン）"
+        },
+        {
+          "value": "g（グラム）",
+          "display": "g（グラム）"
+        },
+        {
+          "value": "kg（キログラム）",
+          "display": "kg（キログラム）"
+        }
+      ],
+      "answer": "N（ニュートン）",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校理科教科書・国際単位系（SI）",
+        "sourceFile": "units.json"
+      }
+    },
+    {
+      "id": "units-065",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "重さ",
+      "prompt": "国際単位系（SI）で、質量の基本単位はどれ？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "国際単位系（SI）で質量の基本単位に定められているのは g ではなく kg（キログラム）です。7 つの SI 基本単位の中で、接頭語（k）がついたまま基本単位として使われています。",
+      "choices": [
+        {
+          "value": "g（グラム）",
+          "display": "g（グラム）"
+        },
+        {
+          "value": "kg（キログラム）",
+          "display": "kg（キログラム）"
+        },
+        {
+          "value": "t（トン）",
+          "display": "t（トン）"
+        }
+      ],
+      "answer": "kg（キログラム）",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校物理基礎教科書・国際単位系（SI）",
+        "sourceFile": "units.json"
+      }
+    },
+    {
+      "id": "units-066",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "重さ",
+      "prompt": "1 mg は何 μg（マイクログラム）？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "1 mg = 10⁻³ g、1 μg = 10⁻⁶ g なので、1 mg = 1000 μg です。栄養成分や微量の物質を表すときによく使われます。",
+      "choices": [
+        {
+          "value": "10 μg",
+          "display": "10 μg"
+        },
+        {
+          "value": "100 μg",
+          "display": "100 μg"
+        },
+        {
+          "value": "1000 μg",
+          "display": "1000 μg"
+        }
+      ],
+      "answer": "1000 μg",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校化学基礎・生物基礎教科書・国際単位系（SI）",
+        "sourceFile": "units.json"
+      }
+    },
+    {
+      "id": "units-067",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "重さ",
+      "prompt": "1 kg は何 mg？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "1 kg = 10³ g、1 g = 10³ mg なので、1 kg = 10³ × 10³ = 10⁶ mg（100万 mg）です。",
+      "choices": [
+        {
+          "value": "10⁶ mg",
+          "display": "10⁶ mg"
+        },
+        {
+          "value": "10³ mg",
+          "display": "10³ mg"
+        },
+        {
+          "value": "10⁵ mg",
+          "display": "10⁵ mg"
+        }
+      ],
+      "answer": "10⁶ mg",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校物理基礎・化学基礎教科書・国際単位系（SI）",
+        "sourceFile": "units.json"
+      }
+    },
+    {
+      "id": "units-068",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "重さ",
+      "prompt": "1 g は何 kg？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "1 kg = 1000 g = 10³ g なので、1 g = 10⁻³ kg（0.001 kg）です。物理の公式に質量を代入するときに kg へ直すことがよくあります。",
+      "choices": [
+        {
+          "value": "10⁻² kg",
+          "display": "10⁻² kg"
+        },
+        {
+          "value": "10⁻³ kg",
+          "display": "10⁻³ kg"
+        },
+        {
+          "value": "10⁻⁶ kg",
+          "display": "10⁻⁶ kg"
+        }
+      ],
+      "answer": "10⁻³ kg",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校物理基礎教科書・国際単位系（SI）",
+        "sourceFile": "units.json"
+      }
+    },
+    {
+      "id": "units-069",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "重さ",
+      "prompt": "1 t（トン）は SI 接頭語「M（メガ）」を使うと何 g？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "1 t = 1000 kg = 10⁶ g です。M（メガ）は 10⁶倍を表すので、1 t は 1 Mg（メガグラム）と同じ質量になります。",
+      "choices": [
+        {
+          "value": "10 Mg",
+          "display": "10 Mg"
+        },
+        {
+          "value": "100 Mg",
+          "display": "100 Mg"
+        },
+        {
+          "value": "1 Mg",
+          "display": "1 Mg"
+        }
+      ],
+      "answer": "1 Mg",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校物理基礎・国際単位系（SI）",
+        "sourceFile": "units.json"
+      }
+    },
+    {
+      "id": "units-070",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "重さ",
+      "prompt": "SI 接頭語「M（メガ）」は、もとの単位の何倍を表す？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "M（メガ）は 10⁶倍（100万倍）を表します。ちなみに 10³倍は k（キロ）、10⁹倍は G（ギガ）です。",
+      "choices": [
+        {
+          "value": "10⁶倍",
+          "display": "10⁶倍"
+        },
+        {
+          "value": "10³倍",
+          "display": "10³倍"
+        },
+        {
+          "value": "10⁹倍",
+          "display": "10⁹倍"
+        }
+      ],
+      "answer": "10⁶倍",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校物理基礎・情報教科書・国際単位系（SI）",
+        "sourceFile": "units.json"
+      }
+    },
+    {
+      "id": "units-071",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "重さ",
+      "prompt": "密度 1 g/cm³ は、kg/m³ で表すといくつ？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "1 g = 10⁻³ kg、1 cm³ = 10⁻⁶ m³ なので、1 g/cm³ = 10⁻³ ÷ 10⁻⁶ = 1000 kg/m³ になります。",
+      "choices": [
+        {
+          "value": "100 kg/m³",
+          "display": "100 kg/m³"
+        },
+        {
+          "value": "1000 kg/m³",
+          "display": "1000 kg/m³"
+        },
+        {
+          "value": "10000 kg/m³",
+          "display": "10000 kg/m³"
+        }
+      ],
+      "answer": "1000 kg/m³",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校物理基礎・化学基礎教科書・国際単位系（SI）",
+        "sourceFile": "units.json"
+      }
+    },
+    {
+      "id": "units-072",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "重さ",
+      "prompt": "20 μg（マイクログラム）は何 mg？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "1 mg = 1000 μg なので、μg を mg に直すときは 1000 で割ります。20 ÷ 1000 = 0.02 mg です。",
+      "choices": [
+        {
+          "value": "0.002 mg",
+          "display": "0.002 mg"
+        },
+        {
+          "value": "0.2 mg",
+          "display": "0.2 mg"
+        },
+        {
+          "value": "0.02 mg",
+          "display": "0.02 mg"
+        }
+      ],
+      "answer": "0.02 mg",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校化学基礎・生物基礎教科書・国際単位系（SI）",
+        "sourceFile": "units.json"
+      }
+    },
+    {
+      "id": "units-073",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "時間と速さ",
+      "prompt": "1 分は何秒？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "1 分は 60 秒です。また、1 時間は 60 分です。分と秒はどちらも時間の単位ですが、分を秒に直すときは 60 倍します。",
+      "choices": [
+        {
+          "value": "60 秒",
+          "display": "60 秒"
+        },
+        {
+          "value": "30 秒",
+          "display": "30 秒"
+        },
+        {
+          "value": "100 秒",
+          "display": "100 秒"
+        }
+      ],
+      "answer": "60 秒",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "小学校算数・中学校数学教科書・国際単位系（SI）",
+        "sourceFile": "units.json"
+      }
+    },
+    {
+      "id": "units-074",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "時間と速さ",
+      "prompt": "1 時間は何分？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "1 時間は 60 分です。分を時間に直すときは 60 で割り、時間を分に直すときは 60 をかけます。",
+      "choices": [
+        {
+          "value": "24 分",
+          "display": "24 分"
+        },
+        {
+          "value": "60 分",
+          "display": "60 分"
+        },
+        {
+          "value": "100 分",
+          "display": "100 分"
+        }
+      ],
+      "answer": "60 分",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "小学校算数・中学校数学教科書・国際単位系（SI）",
+        "sourceFile": "units.json"
+      }
+    },
+    {
+      "id": "units-075",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "時間と速さ",
+      "prompt": "1 日は何時間？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "1 日は 24 時間です。12 時間は 1 日の半分（半日）にあたる時間です。",
+      "choices": [
+        {
+          "value": "12 時間",
+          "display": "12 時間"
+        },
+        {
+          "value": "60 時間",
+          "display": "60 時間"
+        },
+        {
+          "value": "24 時間",
+          "display": "24 時間"
+        }
+      ],
+      "answer": "24 時間",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "小学校算数・中学校理科教科書・国際単位系（SI）",
+        "sourceFile": "units.json"
+      }
+    },
+    {
+      "id": "units-076",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "時間と速さ",
+      "prompt": "1 時間は何秒？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "1 時間 = 60 分、1 分 = 60 秒なので、1 時間は 60 × 60 = 3600 秒です。",
+      "choices": [
+        {
+          "value": "3600 秒",
+          "display": "3600 秒"
+        },
+        {
+          "value": "600 秒",
+          "display": "600 秒"
+        },
+        {
+          "value": "6000 秒",
+          "display": "6000 秒"
+        }
+      ],
+      "answer": "3600 秒",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "小学校算数・中学校理科教科書・国際単位系（SI）",
+        "sourceFile": "units.json"
+      }
+    },
+    {
+      "id": "units-077",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "時間と速さ",
+      "prompt": "2 分 30 秒は何秒？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "2 分は 60 × 2 = 120 秒なので、そこに 30 秒を足して 120 + 30 = 150 秒になります。",
+      "choices": [
+        {
+          "value": "130 秒",
+          "display": "130 秒"
+        },
+        {
+          "value": "150 秒",
+          "display": "150 秒"
+        },
+        {
+          "value": "230 秒",
+          "display": "230 秒"
+        }
+      ],
+      "answer": "150 秒",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "小学校算数・中学校数学教科書",
+        "sourceFile": "units.json"
+      }
+    },
+    {
+      "id": "units-078",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "時間と速さ",
+      "prompt": "1.5 時間は何分？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "1 時間は 60 分、0.5 時間はその半分の 30 分なので、合わせて 60 + 30 = 90 分になります。",
+      "choices": [
+        {
+          "value": "75 分",
+          "display": "75 分"
+        },
+        {
+          "value": "150 分",
+          "display": "150 分"
+        },
+        {
+          "value": "90 分",
+          "display": "90 分"
+        }
+      ],
+      "answer": "90 分",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "小学校算数・中学校数学教科書",
+        "sourceFile": "units.json"
+      }
+    },
+    {
+      "id": "units-079",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "時間と速さ",
+      "prompt": "時速 36 km は秒速何 m？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "時速 36 km は 1 時間（3600 秒）で 36000 m 進むので、1 秒あたり 36000 ÷ 3600 = 10 m/s （秒速 10 m/s）です。",
+      "choices": [
+        {
+          "value": "10 m/s",
+          "display": "10 m/s"
+        },
+        {
+          "value": "36 m/s",
+          "display": "36 m/s"
+        },
+        {
+          "value": "6 m/s",
+          "display": "6 m/s"
+        }
+      ],
+      "answer": "10 m/s",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "小学校算数・中学校理科教科書",
+        "sourceFile": "units.json"
+      }
+    },
+    {
+      "id": "units-080",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "時間と速さ",
+      "prompt": "分速 60 m は秒速何 m？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "1 分は 60 秒なので、1 分間に 60 m 進む速さは 1 秒あたり 60 ÷ 60 = 1 m/s （秒速 1 m/s）です。",
+      "choices": [
+        {
+          "value": "6 m/s",
+          "display": "6 m/s"
+        },
+        {
+          "value": "1 m/s",
+          "display": "1 m/s"
+        },
+        {
+          "value": "10 m/s",
+          "display": "10 m/s"
+        }
+      ],
+      "answer": "1 m/s",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "小学校算数・中学校理科教科書",
+        "sourceFile": "units.json"
+      }
+    },
+    {
+      "id": "units-081",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "時間と速さ",
+      "prompt": "時速 72 km は秒速何 m？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "時速 36 km/h は秒速 10 m/s なので、その 2 倍の時速 72 km/h は秒速 20 m/s です。72000 m ÷ 3600 s からも求められます。",
+      "choices": [
+        {
+          "value": "12 m/s",
+          "display": "12 m/s"
+        },
+        {
+          "value": "72 m/s",
+          "display": "72 m/s"
+        },
+        {
+          "value": "20 m/s",
+          "display": "20 m/s"
+        }
+      ],
+      "answer": "20 m/s",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校理科・数学教科書",
+        "sourceFile": "units.json"
+      }
+    },
+    {
+      "id": "units-082",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "時間と速さ",
+      "prompt": "時速 54 km は秒速何 m？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "時速 54 km/h は 3600 秒で 54000 m 進むので、54000 ÷ 3600 = 15 m/s （秒速 15 m/s）です。",
+      "choices": [
+        {
+          "value": "15 m/s",
+          "display": "15 m/s"
+        },
+        {
+          "value": "9 m/s",
+          "display": "9 m/s"
+        },
+        {
+          "value": "18 m/s",
+          "display": "18 m/s"
+        }
+      ],
+      "answer": "15 m/s",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校理科・数学教科書",
+        "sourceFile": "units.json"
+      }
+    },
+    {
+      "id": "units-083",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "時間と速さ",
+      "prompt": "秒速 30 m は時速何 km？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "秒速 10 m/s が時速 36 km/h なので、その 3 倍の秒速 30 m/s は 36 × 3 = 時速 108 km/h になります。",
+      "choices": [
+        {
+          "value": "90 km/h",
+          "display": "90 km/h"
+        },
+        {
+          "value": "108 km/h",
+          "display": "108 km/h"
+        },
+        {
+          "value": "120 km/h",
+          "display": "120 km/h"
+        }
+      ],
+      "answer": "108 km/h",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校理科・数学教科書",
+        "sourceFile": "units.json"
+      }
+    },
+    {
+      "id": "units-084",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "時間と速さ",
+      "prompt": "秒速 5 m は時速何 km？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "秒速 5 m/s は 1 時間（3600 秒）で 5 × 3600 = 18000 m = 18 km 進むので、時速 18 km/h です。",
+      "choices": [
+        {
+          "value": "15 km/h",
+          "display": "15 km/h"
+        },
+        {
+          "value": "30 km/h",
+          "display": "30 km/h"
+        },
+        {
+          "value": "18 km/h",
+          "display": "18 km/h"
+        }
+      ],
+      "answer": "18 km/h",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校理科・数学教科書",
+        "sourceFile": "units.json"
+      }
+    },
+    {
+      "id": "units-085",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "時間と速さ",
+      "prompt": "分速 300 m は秒速何 m？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "1 分 = 60 秒なので、分速 300 m/min を 60 で割ると 300 ÷ 60 = 5 m/s （秒速 5 m/s）になります。",
+      "choices": [
+        {
+          "value": "5 m/s",
+          "display": "5 m/s"
+        },
+        {
+          "value": "30 m/s",
+          "display": "30 m/s"
+        },
+        {
+          "value": "50 m/s",
+          "display": "50 m/s"
+        }
+      ],
+      "answer": "5 m/s",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校理科・数学教科書",
+        "sourceFile": "units.json"
+      }
+    },
+    {
+      "id": "units-086",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "時間と速さ",
+      "prompt": "時速 60 km は分速何 km？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "1 時間 = 60 分なので、1 時間に 60 km 進む速さは 1 分あたり 60 ÷ 60 = 1 km/min （分速 1 km/min）です。",
+      "choices": [
+        {
+          "value": "0.6 km/min",
+          "display": "0.6 km/min"
+        },
+        {
+          "value": "1 km/min",
+          "display": "1 km/min"
+        },
+        {
+          "value": "6 km/min",
+          "display": "6 km/min"
+        }
+      ],
+      "answer": "1 km/min",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校数学教科書",
+        "sourceFile": "units.json"
+      }
+    },
+    {
+      "id": "units-087",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "時間と速さ",
+      "prompt": "15 分は何時間？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "15 分は 60 分の 4分の1 なので、分数では 1/4 時間、小数では 0.25 時間になります。",
+      "choices": [
+        {
+          "value": "0.15 時間",
+          "display": "0.15 時間"
+        },
+        {
+          "value": "0.5 時間",
+          "display": "0.5 時間"
+        },
+        {
+          "value": "0.25 時間",
+          "display": "0.25 時間"
+        }
+      ],
+      "answer": "0.25 時間",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "小学校算数・中学校数学教科書",
+        "sourceFile": "units.json"
+      }
+    },
+    {
+      "id": "units-088",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "時間と速さ",
+      "prompt": "0.5 時間は何秒？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "1 時間 = 3600 秒なので、その半分にあたる 0.5 時間は 1800 秒（30 分）です。",
+      "choices": [
+        {
+          "value": "1800 秒",
+          "display": "1800 秒"
+        },
+        {
+          "value": "300 秒",
+          "display": "300 秒"
+        },
+        {
+          "value": "3600 秒",
+          "display": "3600 秒"
+        }
+      ],
+      "answer": "1800 秒",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校数学・理科教科書",
+        "sourceFile": "units.json"
+      }
+    },
+    {
+      "id": "units-089",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "時間と速さ",
+      "prompt": "国際単位系（SI）で、時間の基本単位はどれ？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "国際単位系（SI）における時間の基本単位は s（秒）です。min（分）や h（時間）は SI 併用単位として扱われます。",
+      "choices": [
+        {
+          "value": "min（分）",
+          "display": "min（分）"
+        },
+        {
+          "value": "s（秒）",
+          "display": "s（秒）"
+        },
+        {
+          "value": "h（時間）",
+          "display": "h（時間）"
+        }
+      ],
+      "answer": "s（秒）",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校物理基礎教科書・国際単位系（SI）",
+        "sourceFile": "units.json"
+      }
+    },
+    {
+      "id": "units-090",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "時間と速さ",
+      "prompt": "1 s（秒）は何 ms（ミリ秒）？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "接頭語 m（ミリ）は 10⁻³倍（1000分の1）を表すため、1 s = 1000 ms です。10進法で区切られる点が時間の中の計算と異なります。",
+      "choices": [
+        {
+          "value": "10 ms",
+          "display": "10 ms"
+        },
+        {
+          "value": "100 ms",
+          "display": "100 ms"
+        },
+        {
+          "value": "1000 ms",
+          "display": "1000 ms"
+        }
+      ],
+      "answer": "1000 ms",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校物理基礎・情報教科書・国際単位系（SI）",
+        "sourceFile": "units.json"
+      }
+    },
+    {
+      "id": "units-091",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "時間と速さ",
+      "prompt": "1 ms（ミリ秒）は何 μs（マイクロ秒）？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "1 ms = 10⁻³ s、1 μs = 10⁻⁶ s なので、1 ms = 1000 μs です。記録タイマーやコンピュータの処理時間などで使われます。",
+      "choices": [
+        {
+          "value": "1000 μs",
+          "display": "1000 μs"
+        },
+        {
+          "value": "10 μs",
+          "display": "10 μs"
+        },
+        {
+          "value": "100 μs",
+          "display": "100 μs"
+        }
+      ],
+      "answer": "1000 μs",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校物理基礎・情報教科書・国際単位系（SI）",
+        "sourceFile": "units.json"
+      }
+    },
+    {
+      "id": "units-092",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "時間と速さ",
+      "prompt": "秒速（m/s）を時速（km/h）に換算するとき、数値は何倍する？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "1 m/s は 1 時間（3600 秒）で 3600 m = 3.6 km 進むため、m/s の数値に 3.6 をかけると km/h になります。",
+      "choices": [
+        {
+          "value": "0.36倍",
+          "display": "0.36倍"
+        },
+        {
+          "value": "3.6倍",
+          "display": "3.6倍"
+        },
+        {
+          "value": "36倍",
+          "display": "36倍"
+        }
+      ],
+      "answer": "3.6倍",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校物理基礎教科書",
+        "sourceFile": "units.json"
+      }
+    },
+    {
+      "id": "units-093",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "時間と速さ",
+      "prompt": "25 m/s は何 km/h？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "m/s を km/h に直すには 3.6 倍します。25 × 3.6 = 90 km/h です（25 m/s は 100 m を 4 秒で進む速さです）。",
+      "choices": [
+        {
+          "value": "75 km/h",
+          "display": "75 km/h"
+        },
+        {
+          "value": "100 km/h",
+          "display": "100 km/h"
+        },
+        {
+          "value": "90 km/h",
+          "display": "90 km/h"
+        }
+      ],
+      "answer": "90 km/h",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校物理基礎教科書",
+        "sourceFile": "units.json"
+      }
+    },
+    {
+      "id": "units-094",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "時間と速さ",
+      "prompt": "144 km/h は何 m/s？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "km/h を m/s に直すには 3.6 で割ります。36 km/h が 10 m/s なので、その 4 倍の 144 km/h は 40 m/s です。",
+      "choices": [
+        {
+          "value": "40 m/s",
+          "display": "40 m/s"
+        },
+        {
+          "value": "36 m/s",
+          "display": "36 m/s"
+        },
+        {
+          "value": "45 m/s",
+          "display": "45 m/s"
+        }
+      ],
+      "answer": "40 m/s",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校物理基礎教科書",
+        "sourceFile": "units.json"
+      }
+    },
+    {
+      "id": "units-095",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "時間と速さ",
+      "prompt": "50 m/s は何 km/h？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "m/s を km/h に直すには 3.6 倍します。50 × 3.6 = 180 km/h です。",
+      "choices": [
+        {
+          "value": "150 km/h",
+          "display": "150 km/h"
+        },
+        {
+          "value": "180 km/h",
+          "display": "180 km/h"
+        },
+        {
+          "value": "200 km/h",
+          "display": "200 km/h"
+        }
+      ],
+      "answer": "180 km/h",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校物理基礎教科書",
+        "sourceFile": "units.json"
+      }
+    },
+    {
+      "id": "units-096",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "時間と速さ",
+      "prompt": "360 m/min は何 m/s？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "m/min は「1 分あたりに進む m」を表す分速の単位です。1 分 = 60 秒なので、360 ÷ 60 = 6 m/s になります。",
+      "choices": [
+        {
+          "value": "60 m/s",
+          "display": "60 m/s"
+        },
+        {
+          "value": "36 m/s",
+          "display": "36 m/s"
+        },
+        {
+          "value": "6 m/s",
+          "display": "6 m/s"
+        }
+      ],
+      "answer": "6 m/s",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校物理基礎教科書",
+        "sourceFile": "units.json"
+      }
+    }
+  ]
+}

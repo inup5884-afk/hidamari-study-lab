@@ -1,0 +1,4672 @@
+{
+  "schemaVersion": 1,
+  "pack": {
+    "id": "study.content.kiso_rika_denryu",
+    "version": 1,
+    "title": "中1〜中2 電流と電圧",
+    "mode": "single",
+    "gradeBand": [
+      "中2"
+    ],
+    "settings": {
+      "choiceCount": 3,
+      "shuffleEachPresentation": true
+    },
+    "source": {
+      "path": "content/kiso_rika_denryu.json",
+      "adoptionStatus": "DONE"
+    }
+  },
+  "items": [
+    {
+      "id": "kiso_rika_denryu-001",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "回路の記号",
+      "prompt": "回路図で電源の長い線はどちらの極？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "長い線を正極（＋）、短い線を負極（−）と約束します。正極から外へ電流が流れる向きと関連づけます。",
+      "choices": [
+        {
+          "value": "負極",
+          "display": "負極"
+        },
+        {
+          "value": "中性極",
+          "display": "中性極"
+        },
+        {
+          "value": "正極",
+          "display": "正極"
+        }
+      ],
+      "answer": "正極",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科・電流と電圧（下書きNSU3）",
+        "sourceFile": "kiso_rika_denryu.json"
+      }
+    },
+    {
+      "id": "kiso_rika_denryu-002",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "回路の記号",
+      "prompt": "回路図で電源の短い線はどちらの極？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "短い線が負極（−）です。電子の流れとは反対向きが電流の向きです。",
+      "choices": [
+        {
+          "value": "接地極",
+          "display": "接地極"
+        },
+        {
+          "value": "正極",
+          "display": "正極"
+        },
+        {
+          "value": "負極",
+          "display": "負極"
+        }
+      ],
+      "answer": "負極",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科・電流と電圧（下書きNSU3）",
+        "sourceFile": "kiso_rika_denryu.json"
+      }
+    },
+    {
+      "id": "kiso_rika_denryu-003",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "回路の記号",
+      "prompt": "回路図の長方形は何を表す？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "長方形は抵抗器を表します。値はラベルや色帯で示す場合があります。",
+      "choices": [
+        {
+          "value": "電源",
+          "display": "電源"
+        },
+        {
+          "value": "スイッチ",
+          "display": "スイッチ"
+        },
+        {
+          "value": "抵抗器",
+          "display": "抵抗器"
+        }
+      ],
+      "answer": "抵抗器",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科・電流と電圧（下書きNSU3）",
+        "sourceFile": "kiso_rika_denryu.json"
+      }
+    },
+    {
+      "id": "kiso_rika_denryu-004",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "回路の記号",
+      "prompt": "回路図で丸に×印は何を表す？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "丸に×は電球（ランプ）です。明るさは電力で決まります。",
+      "choices": [
+        {
+          "value": "発電機",
+          "display": "発電機"
+        },
+        {
+          "value": "モーター",
+          "display": "モーター"
+        },
+        {
+          "value": "電球",
+          "display": "電球"
+        }
+      ],
+      "answer": "電球",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科・電流と電圧（下書きNSU3）",
+        "sourceFile": "kiso_rika_denryu.json"
+      }
+    },
+    {
+      "id": "kiso_rika_denryu-005",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "回路の記号",
+      "prompt": "回路図で円にMは何を表す？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "Mはモーター（電動機）です。電流で回転する装置です。",
+      "choices": [
+        {
+          "value": "蓄電池",
+          "display": "蓄電池"
+        },
+        {
+          "value": "モーター",
+          "display": "モーター"
+        },
+        {
+          "value": "電球",
+          "display": "電球"
+        }
+      ],
+      "answer": "モーター",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科・電流と電圧（下書きNSU3）",
+        "sourceFile": "kiso_rika_denryu.json"
+      }
+    },
+    {
+      "id": "kiso_rika_denryu-006",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "回路の記号",
+      "prompt": "円の中にGと書かれた回路記号は何を表す？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "Gは発電機を表す記号です。",
+      "choices": [
+        {
+          "value": "発電機",
+          "display": "発電機"
+        },
+        {
+          "value": "電流計",
+          "display": "電流計"
+        },
+        {
+          "value": "電圧計",
+          "display": "電圧計"
+        }
+      ],
+      "answer": "発電機",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科・電流と電圧（下書きNSU3）",
+        "sourceFile": "kiso_rika_denryu.json"
+      }
+    },
+    {
+      "id": "kiso_rika_denryu-007",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "回路の記号",
+      "prompt": "回路図で円にAは何を表す？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "Aはアンペア計（電流計）です。直列につないで電流を測ります。",
+      "choices": [
+        {
+          "value": "電流計",
+          "display": "電流計"
+        },
+        {
+          "value": "電圧計",
+          "display": "電圧計"
+        },
+        {
+          "value": "発電機",
+          "display": "発電機"
+        }
+      ],
+      "answer": "電流計",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科・電流と電圧（下書きNSU3）",
+        "sourceFile": "kiso_rika_denryu.json"
+      }
+    },
+    {
+      "id": "kiso_rika_denryu-008",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "回路の記号",
+      "prompt": "回路図で円にVは何を表す？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "Vはボルト計（電圧計）です。並列につないで電圧を測ります。",
+      "choices": [
+        {
+          "value": "電流計",
+          "display": "電流計"
+        },
+        {
+          "value": "蓄電池",
+          "display": "蓄電池"
+        },
+        {
+          "value": "電圧計",
+          "display": "電圧計"
+        }
+      ],
+      "answer": "電圧計",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科・電流と電圧（下書きNSU3）",
+        "sourceFile": "kiso_rika_denryu.json"
+      }
+    },
+    {
+      "id": "kiso_rika_denryu-009",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "回路の記号",
+      "prompt": "回路図で導線が切れ、斜めの線が接点から離れた記号は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "斜めの線が接点から離れていると回路が開いています。",
+      "choices": [
+        {
+          "value": "電池",
+          "display": "電池"
+        },
+        {
+          "value": "開いたスイッチ",
+          "display": "開いたスイッチ"
+        },
+        {
+          "value": "閉じたスイッチ",
+          "display": "閉じたスイッチ"
+        }
+      ],
+      "answer": "開いたスイッチ",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科・電流と電圧（下書きNSU3）",
+        "sourceFile": "kiso_rika_denryu.json"
+      }
+    },
+    {
+      "id": "kiso_rika_denryu-010",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "回路の記号",
+      "prompt": "回路図で斜めの線が両方の接点につながる記号は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "斜めの線が両方の接点につながると回路が閉じています。",
+      "choices": [
+        {
+          "value": "開いたスイッチ",
+          "display": "開いたスイッチ"
+        },
+        {
+          "value": "閉じたスイッチ",
+          "display": "閉じたスイッチ"
+        },
+        {
+          "value": "抵抗器",
+          "display": "抵抗器"
+        }
+      ],
+      "answer": "閉じたスイッチ",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科・電流と電圧（下書きNSU3）",
+        "sourceFile": "kiso_rika_denryu.json"
+      }
+    },
+    {
+      "id": "kiso_rika_denryu-011",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "回路の記号",
+      "prompt": "回路図で導線はふつうどんな線で描く？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "回路図では導線は直線で描くのが一般的です。",
+      "choices": [
+        {
+          "value": "円",
+          "display": "円"
+        },
+        {
+          "value": "直線",
+          "display": "直線"
+        },
+        {
+          "value": "波線",
+          "display": "波線"
+        }
+      ],
+      "answer": "直線",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科・電流と電圧（下書きNSU3）",
+        "sourceFile": "kiso_rika_denryu.json"
+      }
+    },
+    {
+      "id": "kiso_rika_denryu-012",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "回路の記号",
+      "prompt": "回路図で二重線の長い組は何を表す？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "長短二重線は乾電池の記号です。複数つなぐと電圧が足し合わされます。",
+      "choices": [
+        {
+          "value": "ヒューズ",
+          "display": "ヒューズ"
+        },
+        {
+          "value": "乾電池",
+          "display": "乾電池"
+        },
+        {
+          "value": "交流電源",
+          "display": "交流電源"
+        }
+      ],
+      "answer": "乾電池",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科・電流と電圧（下書きNSU3）",
+        "sourceFile": "kiso_rika_denryu.json"
+      }
+    },
+    {
+      "id": "kiso_rika_denryu-013",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "回路の記号",
+      "prompt": "家庭のコンセントに流れる電流は直流と交流のどちら？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "家庭のコンセントは交流電源です。",
+      "choices": [
+        {
+          "value": "直流",
+          "display": "直流"
+        },
+        {
+          "value": "交流",
+          "display": "交流"
+        },
+        {
+          "value": "静電気",
+          "display": "静電気"
+        }
+      ],
+      "answer": "交流",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科・電流と電圧（下書きNSU3）",
+        "sourceFile": "kiso_rika_denryu.json"
+      }
+    },
+    {
+      "id": "kiso_rika_denryu-014",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "回路の記号",
+      "prompt": "回路図で部品どうしをつなぐ線は何を表す？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "回路図の線は電流の通り道となる導線を表します。",
+      "choices": [
+        {
+          "value": "電源",
+          "display": "電源"
+        },
+        {
+          "value": "抵抗器",
+          "display": "抵抗器"
+        },
+        {
+          "value": "導線",
+          "display": "導線"
+        }
+      ],
+      "answer": "導線",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科・電流と電圧（下書きNSU3）",
+        "sourceFile": "kiso_rika_denryu.json"
+      }
+    },
+    {
+      "id": "kiso_rika_denryu-015",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "回路の記号",
+      "prompt": "回路図で斜め矢印付き長方形は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "矢印付き長方形は抵抗値を変えられる可変抵抗です。",
+      "choices": [
+        {
+          "value": "電源",
+          "display": "電源"
+        },
+        {
+          "value": "接地",
+          "display": "接地"
+        },
+        {
+          "value": "可変抵抗",
+          "display": "可変抵抗"
+        }
+      ],
+      "answer": "可変抵抗",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科・電流と電圧（下書きNSU3）",
+        "sourceFile": "kiso_rika_denryu.json"
+      }
+    },
+    {
+      "id": "kiso_rika_denryu-016",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "回路の記号",
+      "prompt": "回路図で二つの交点に丸は何？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "交点の丸は導線がつながる接続点です。つながっていなければ飛ばします。",
+      "choices": [
+        {
+          "value": "分岐だけ",
+          "display": "分岐だけ"
+        },
+        {
+          "value": "接続点",
+          "display": "接続点"
+        },
+        {
+          "value": "断線",
+          "display": "断線"
+        }
+      ],
+      "answer": "接続点",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科・電流と電圧（下書きNSU3）",
+        "sourceFile": "kiso_rika_denryu.json"
+      }
+    },
+    {
+      "id": "kiso_rika_denryu-017",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "回路の記号",
+      "prompt": "回路図で三つ枝が出る点は何？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "枝が分かれる点は分岐点です。並列接続の分岐に使います。",
+      "choices": [
+        {
+          "value": "直列点",
+          "display": "直列点"
+        },
+        {
+          "value": "分岐点",
+          "display": "分岐点"
+        },
+        {
+          "value": "接地",
+          "display": "接地"
+        }
+      ],
+      "answer": "分岐点",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科・電流と電圧（下書きNSU3）",
+        "sourceFile": "kiso_rika_denryu.json"
+      }
+    },
+    {
+      "id": "kiso_rika_denryu-018",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "回路の記号",
+      "prompt": "同じ向きに電池を直列につなぐと電圧は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "電池直列は起電力（電圧）が足されます。向きが同じなら電圧を加算します。",
+      "choices": [
+        {
+          "value": "大きくなる",
+          "display": "大きくなる"
+        },
+        {
+          "value": "変わらない",
+          "display": "変わらない"
+        },
+        {
+          "value": "小さくなる",
+          "display": "小さくなる"
+        }
+      ],
+      "answer": "大きくなる",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科・電流と電圧（下書きNSU3）",
+        "sourceFile": "kiso_rika_denryu.json"
+      }
+    },
+    {
+      "id": "kiso_rika_denryu-019",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "回路の記号",
+      "prompt": "同じ電圧の電池2本を同じ向きに直列につなぐと、1本の場合に比べ電圧は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "直列では電池の電圧が加わります。同じ電圧の電池なら合計は1本の2倍です。",
+      "choices": [
+        {
+          "value": "2倍",
+          "display": "2倍"
+        },
+        {
+          "value": "変わらない",
+          "display": "変わらない"
+        },
+        {
+          "value": "半分",
+          "display": "半分"
+        }
+      ],
+      "answer": "2倍",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科・電流と電圧（下書きNSU3）",
+        "sourceFile": "kiso_rika_denryu.json"
+      }
+    },
+    {
+      "id": "kiso_rika_denryu-020",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "回路の記号",
+      "prompt": "回路図のヒューズ記号の役割は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "ヒューズは大きな電流で溶断して保護します。定格電流を超えると切れます。",
+      "choices": [
+        {
+          "value": "過電流で切れる",
+          "display": "過電流で切れる"
+        },
+        {
+          "value": "電流を増やす",
+          "display": "電流を増やす"
+        },
+        {
+          "value": "電圧を測る",
+          "display": "電圧を測る"
+        }
+      ],
+      "answer": "過電流で切れる",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科・電流と電圧（下書きNSU3）",
+        "sourceFile": "kiso_rika_denryu.json"
+      }
+    },
+    {
+      "id": "kiso_rika_denryu-021",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "回路の記号",
+      "prompt": "帯電した物体を導線で地面につなぎ、電荷を逃がす操作は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "導線で地面につなぎ電荷を逃がすことを接地といいます。",
+      "choices": [
+        {
+          "value": "放電",
+          "display": "放電"
+        },
+        {
+          "value": "短絡",
+          "display": "短絡"
+        },
+        {
+          "value": "接地",
+          "display": "接地"
+        }
+      ],
+      "answer": "接地",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科・電流と電圧（下書きNSU3）",
+        "sourceFile": "kiso_rika_denryu.json"
+      }
+    },
+    {
+      "id": "kiso_rika_denryu-022",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "回路の記号",
+      "prompt": "回路図で電熱器の記号は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "電熱器は長方形に波線を入れた記号です。ジュール熱を出します。",
+      "choices": [
+        {
+          "value": "長方形に波線",
+          "display": "長方形に波線"
+        },
+        {
+          "value": "円に×",
+          "display": "円に×"
+        },
+        {
+          "value": "二重直線",
+          "display": "二重直線"
+        }
+      ],
+      "answer": "長方形に波線",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科・電流と電圧（下書きNSU3）",
+        "sourceFile": "kiso_rika_denryu.json"
+      }
+    },
+    {
+      "id": "kiso_rika_denryu-023",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "回路の記号",
+      "prompt": "回路図でコイルは何本の曲線？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "コイルは曲線を重ねた記号です。電流で磁界を作ります。",
+      "choices": [
+        {
+          "value": "長方形",
+          "display": "長方形"
+        },
+        {
+          "value": "直線1本",
+          "display": "直線1本"
+        },
+        {
+          "value": "複数の丸み曲線",
+          "display": "複数の丸み曲線"
+        }
+      ],
+      "answer": "複数の丸み曲線",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科・電流と電圧（下書きNSU3）",
+        "sourceFile": "kiso_rika_denryu.json"
+      }
+    },
+    {
+      "id": "kiso_rika_denryu-024",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "回路の記号",
+      "prompt": "回路図で電圧計の接続は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "電圧計は測りたい2点に並列です。ほとんど電流を流しません。",
+      "choices": [
+        {
+          "value": "直列",
+          "display": "直列"
+        },
+        {
+          "value": "回路を切る",
+          "display": "回路を切る"
+        },
+        {
+          "value": "並列",
+          "display": "並列"
+        }
+      ],
+      "answer": "並列",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科・電流と電圧（下書きNSU3）",
+        "sourceFile": "kiso_rika_denryu.json"
+      }
+    },
+    {
+      "id": "kiso_rika_denryu-025",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "回路の記号",
+      "prompt": "回路図で電流計の接続は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "電流計は測りたい部分に直列です。内部抵抗は小さいです。",
+      "choices": [
+        {
+          "value": "直列",
+          "display": "直列"
+        },
+        {
+          "value": "電源と並列",
+          "display": "電源と並列"
+        },
+        {
+          "value": "並列",
+          "display": "並列"
+        }
+      ],
+      "answer": "直列",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科・電流と電圧（下書きNSU3）",
+        "sourceFile": "kiso_rika_denryu.json"
+      }
+    },
+    {
+      "id": "kiso_rika_denryu-026",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "直列と並列",
+      "prompt": "抵抗のない直列回路の電流は各部分で？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "枝のない直列では電流はどこでも同じです。電荷の連続性から説明できます。",
+      "choices": [
+        {
+          "value": "増加する",
+          "display": "増加する"
+        },
+        {
+          "value": "等しい",
+          "display": "等しい"
+        },
+        {
+          "value": "減少する",
+          "display": "減少する"
+        }
+      ],
+      "answer": "等しい",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科・電流と電圧（下書きNSU3）",
+        "sourceFile": "kiso_rika_denryu.json"
+      }
+    },
+    {
+      "id": "kiso_rika_denryu-027",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "直列と並列",
+      "prompt": "抵抗器2つ直列の合成抵抗は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "直列は通りにくさが足されます。R=R1+R2 です。",
+      "choices": [
+        {
+          "value": "2つの和",
+          "display": "2つの和"
+        },
+        {
+          "value": "平均値",
+          "display": "平均値"
+        },
+        {
+          "value": "大きい方だけ",
+          "display": "大きい方だけ"
+        }
+      ],
+      "answer": "2つの和",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科・電流と電圧（下書きNSU3）",
+        "sourceFile": "kiso_rika_denryu.json"
+      }
+    },
+    {
+      "id": "kiso_rika_denryu-028",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "直列と並列",
+      "prompt": "同じ大きさ2つの抵抗器直列の総抵抗は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "R+R=2R となります。同値直列の典型です。",
+      "choices": [
+        {
+          "value": "1つずつの2倍",
+          "display": "1つずつの2倍"
+        },
+        {
+          "value": "変わらない",
+          "display": "変わらない"
+        },
+        {
+          "value": "半分",
+          "display": "半分"
+        }
+      ],
+      "answer": "1つずつの2倍",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科・電流と電圧（下書きNSU3）",
+        "sourceFile": "kiso_rika_denryu.json"
+      }
+    },
+    {
+      "id": "kiso_rika_denryu-029",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "直列と並列",
+      "prompt": "導線抵抗を無視する並列の各枝の電圧は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "並列各枝には同じ電圧が加わります。電源電圧と等しくなります。",
+      "choices": [
+        {
+          "value": "電源と同じ",
+          "display": "電源と同じ"
+        },
+        {
+          "value": "枝ごとに半分",
+          "display": "枝ごとに半分"
+        },
+        {
+          "value": "ゼロになる",
+          "display": "ゼロになる"
+        }
+      ],
+      "answer": "電源と同じ",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科・電流と電圧（下書きNSU3）",
+        "sourceFile": "kiso_rika_denryu.json"
+      }
+    },
+    {
+      "id": "kiso_rika_denryu-030",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "直列と並列",
+      "prompt": "並列回路の枝が増えると全体の抵抗は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "道が増えると通りやすくなります。合成抵抗は各枝の和の逆数関係です。",
+      "choices": [
+        {
+          "value": "小さくなる",
+          "display": "小さくなる"
+        },
+        {
+          "value": "変わらない",
+          "display": "変わらない"
+        },
+        {
+          "value": "大きくなる",
+          "display": "大きくなる"
+        }
+      ],
+      "answer": "小さくなる",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科・電流と電圧（下書きNSU3）",
+        "sourceFile": "kiso_rika_denryu.json"
+      }
+    },
+    {
+      "id": "kiso_rika_denryu-031",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "直列と並列",
+      "prompt": "直列で電流計を2か所に置いたとき読みは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "直列回路ではどこにも同じ電流が流れるので、電流計の読みは同じです。",
+      "choices": [
+        {
+          "value": "2倍",
+          "display": "2倍"
+        },
+        {
+          "value": "同じ読み",
+          "display": "同じ読み"
+        },
+        {
+          "value": "半分",
+          "display": "半分"
+        }
+      ],
+      "answer": "同じ読み",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科・電流と電圧（下書きNSU3）",
+        "sourceFile": "kiso_rika_denryu.json"
+      }
+    },
+    {
+      "id": "kiso_rika_denryu-032",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "直列と並列",
+      "prompt": "電球2つ並列のそれぞれの電圧は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "並列では各電球に電源と同程度の電圧です。直列より明るくなりやすい。",
+      "choices": [
+        {
+          "value": "半分ずつ",
+          "display": "半分ずつ"
+        },
+        {
+          "value": "ゼロ",
+          "display": "ゼロ"
+        },
+        {
+          "value": "ほぼ電源電圧",
+          "display": "ほぼ電源電圧"
+        }
+      ],
+      "answer": "ほぼ電源電圧",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科・電流と電圧（下書きNSU3）",
+        "sourceFile": "kiso_rika_denryu.json"
+      }
+    },
+    {
+      "id": "kiso_rika_denryu-033",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "直列と並列",
+      "prompt": "直列で電池と電球1個のときスイッチを閉じると？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "閉じれば1つの回路ができます。直列は道が一筋です。",
+      "choices": [
+        {
+          "value": "電球が光る",
+          "display": "電球が光る"
+        },
+        {
+          "value": "電流が流れない",
+          "display": "電流が流れない"
+        },
+        {
+          "value": "電池が短絡",
+          "display": "電池が短絡"
+        }
+      ],
+      "answer": "電球が光る",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科・電流と電圧（下書きNSU3）",
+        "sourceFile": "kiso_rika_denryu.json"
+      }
+    },
+    {
+      "id": "kiso_rika_denryu-034",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "直列と並列",
+      "prompt": "並列の1枝だけ断線すると他の枝は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "他の枝には独立に電流が流れます。並列の利点の一つです。",
+      "choices": [
+        {
+          "value": "流れ続ける",
+          "display": "流れ続ける"
+        },
+        {
+          "value": "すべて止まる",
+          "display": "すべて止まる"
+        },
+        {
+          "value": "電圧がゼロ",
+          "display": "電圧がゼロ"
+        }
+      ],
+      "answer": "流れ続ける",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科・電流と電圧（下書きNSU3）",
+        "sourceFile": "kiso_rika_denryu.json"
+      }
+    },
+    {
+      "id": "kiso_rika_denryu-035",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "直列と並列",
+      "prompt": "直列で1か所断線すると回路全体は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "直列は一つの道なので全体が開きます。装飾電球の直列が例です。",
+      "choices": [
+        {
+          "value": "電圧だけ残る",
+          "display": "電圧だけ残る"
+        },
+        {
+          "value": "電流が止まる",
+          "display": "電流が止まる"
+        },
+        {
+          "value": "半分だけ流れる",
+          "display": "半分だけ流れる"
+        }
+      ],
+      "answer": "電流が止まる",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科・電流と電圧（下書きNSU3）",
+        "sourceFile": "kiso_rika_denryu.json"
+      }
+    },
+    {
+      "id": "kiso_rika_denryu-036",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "直列と並列",
+      "prompt": "直列2抵抗への電圧配分は抵抗の？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "直列では抵抗大きいほど電圧が大きい。オームの法則から求めます。",
+      "choices": [
+        {
+          "value": "逆比例",
+          "display": "逆比例"
+        },
+        {
+          "value": "大きさに比例",
+          "display": "大きさに比例"
+        },
+        {
+          "value": "常に等分",
+          "display": "常に等分"
+        }
+      ],
+      "answer": "大きさに比例",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科・電流と電圧（下書きNSU3）",
+        "sourceFile": "kiso_rika_denryu.json"
+      }
+    },
+    {
+      "id": "kiso_rika_denryu-037",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "直列と並列",
+      "prompt": "並列2枝の電流配分は抵抗の？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "抵抗小さい枝に大きい電流が流れます。I1:I2=R2:R1 の関係です。",
+      "choices": [
+        {
+          "value": "常に等しい",
+          "display": "常に等しい"
+        },
+        {
+          "value": "逆比例",
+          "display": "逆比例"
+        },
+        {
+          "value": "比例",
+          "display": "比例"
+        }
+      ],
+      "answer": "逆比例",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科・電流と電圧（下書きNSU3）",
+        "sourceFile": "kiso_rika_denryu.json"
+      }
+    },
+    {
+      "id": "kiso_rika_denryu-038",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "直列と並列",
+      "prompt": "同じ抵抗器3個を直列につないだ合成抵抗は1個の何倍？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "直列では抵抗が加わるので、同じ抵抗3個なら3倍です。",
+      "choices": [
+        {
+          "value": "3倍",
+          "display": "3倍"
+        },
+        {
+          "value": "同じ",
+          "display": "同じ"
+        },
+        {
+          "value": "3分の1倍",
+          "display": "3分の1倍"
+        }
+      ],
+      "answer": "3倍",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科・電流と電圧（下書きNSU3）",
+        "sourceFile": "kiso_rika_denryu.json"
+      }
+    },
+    {
+      "id": "kiso_rika_denryu-039",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "直列と並列",
+      "prompt": "同じ抵抗器2個を並列につないだ合成抵抗は1個の何分の1？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "同じ抵抗2個の並列接続の合成抵抗は半分です。",
+      "choices": [
+        {
+          "value": "2倍",
+          "display": "2倍"
+        },
+        {
+          "value": "同じ",
+          "display": "同じ"
+        },
+        {
+          "value": "2分の1",
+          "display": "2分の1"
+        }
+      ],
+      "answer": "2分の1",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科・電流と電圧（下書きNSU3）",
+        "sourceFile": "kiso_rika_denryu.json"
+      }
+    },
+    {
+      "id": "kiso_rika_denryu-040",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "直列と並列",
+      "prompt": "電圧一定で直列の抵抗を増やすと電流は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "I=V/R で R↑なら I↓です。オームの法則の基本です。",
+      "choices": [
+        {
+          "value": "大きくなる",
+          "display": "大きくなる"
+        },
+        {
+          "value": "変わらない",
+          "display": "変わらない"
+        },
+        {
+          "value": "小さくなる",
+          "display": "小さくなる"
+        }
+      ],
+      "answer": "小さくなる",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科・電流と電圧（下書きNSU3）",
+        "sourceFile": "kiso_rika_denryu.json"
+      }
+    },
+    {
+      "id": "kiso_rika_denryu-041",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "直列と並列",
+      "prompt": "電圧一定で並列の枝を増やすと総電流は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "枝が増えると全体の抵抗が下がり電流が増えます。電源の許す範囲に注意。",
+      "choices": [
+        {
+          "value": "一定",
+          "display": "一定"
+        },
+        {
+          "value": "小さくなる",
+          "display": "小さくなる"
+        },
+        {
+          "value": "大きくなる",
+          "display": "大きくなる"
+        }
+      ],
+      "answer": "大きくなる",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科・電流と電圧（下書きNSU3）",
+        "sourceFile": "kiso_rika_denryu.json"
+      }
+    },
+    {
+      "id": "kiso_rika_denryu-042",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "直列と並列",
+      "prompt": "直列回路で各部分の電圧の和は電源電圧と？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "直列各所の電圧降下の和は電源に等しい。キルヒホッフの電圧則の簡単な形。",
+      "choices": [
+        {
+          "value": "和は電源より小さい",
+          "display": "和は電源より小さい"
+        },
+        {
+          "value": "和は電源に等しい",
+          "display": "和は電源に等しい"
+        },
+        {
+          "value": "和は電源より大きい",
+          "display": "和は電源より大きい"
+        }
+      ],
+      "answer": "和は電源に等しい",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科・電流と電圧（下書きNSU3）",
+        "sourceFile": "kiso_rika_denryu.json"
+      }
+    },
+    {
+      "id": "kiso_rika_denryu-043",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "直列と並列",
+      "prompt": "並列2枝で片方だけ3Ω、他方6Ωなら電流比は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "I∝1/R より 3Ω:6Ω=2:1 の電流。抵抗小さい方に大電流。",
+      "choices": [
+        {
+          "value": "1対2",
+          "display": "1対2"
+        },
+        {
+          "value": "1対1",
+          "display": "1対1"
+        },
+        {
+          "value": "2対1",
+          "display": "2対1"
+        }
+      ],
+      "answer": "2対1",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科・電流と電圧（下書きNSU3）",
+        "sourceFile": "kiso_rika_denryu.json"
+      }
+    },
+    {
+      "id": "kiso_rika_denryu-044",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "直列と並列",
+      "prompt": "家庭の電気配線の電球接続は主に？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "並列なので1個切れても他は光ります。同じ100Vが各器具に加わります。",
+      "choices": [
+        {
+          "value": "直列と並列混合のみ",
+          "display": "直列と並列混合のみ"
+        },
+        {
+          "value": "直列",
+          "display": "直列"
+        },
+        {
+          "value": "並列",
+          "display": "並列"
+        }
+      ],
+      "answer": "並列",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科・電流と電圧（下書きNSU3）",
+        "sourceFile": "kiso_rika_denryu.json"
+      }
+    },
+    {
+      "id": "kiso_rika_denryu-045",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "直列と並列",
+      "prompt": "直列につないだ2つの抵抗器のうち、電圧が大きいのは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "直列回路では電圧は抵抗の大きさに比例して分かれます。",
+      "choices": [
+        {
+          "value": "抵抗が小さい方",
+          "display": "抵抗が小さい方"
+        },
+        {
+          "value": "抵抗が大きい方",
+          "display": "抵抗が大きい方"
+        },
+        {
+          "value": "常に同じ",
+          "display": "常に同じ"
+        }
+      ],
+      "answer": "抵抗が大きい方",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科・電流と電圧（下書きNSU3）",
+        "sourceFile": "kiso_rika_denryu.json"
+      }
+    },
+    {
+      "id": "kiso_rika_denryu-046",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "直列と並列",
+      "prompt": "並列接続の語の意味に近いのは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "並列は道が枝分かれします。直列は一本の道筋。",
+      "choices": [
+        {
+          "value": "枝分かれ",
+          "display": "枝分かれ"
+        },
+        {
+          "value": "一本道",
+          "display": "一本道"
+        },
+        {
+          "value": "短絡",
+          "display": "短絡"
+        }
+      ],
+      "answer": "枝分かれ",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科・電流と電圧（下書きNSU3）",
+        "sourceFile": "kiso_rika_denryu.json"
+      }
+    },
+    {
+      "id": "kiso_rika_denryu-047",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "直列と並列",
+      "prompt": "直列接続では部品をどのようにつなぐ？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "直列接続では部品を一列につなぎます。",
+      "choices": [
+        {
+          "value": "枝分かれにつなぐ",
+          "display": "枝分かれにつなぐ"
+        },
+        {
+          "value": "輪にせず置く",
+          "display": "輪にせず置く"
+        },
+        {
+          "value": "一列につなぐ",
+          "display": "一列につなぐ"
+        }
+      ],
+      "answer": "一列につなぐ",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科・電流と電圧（下書きNSU3）",
+        "sourceFile": "kiso_rika_denryu.json"
+      }
+    },
+    {
+      "id": "kiso_rika_denryu-048",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "直列と並列",
+      "prompt": "合成抵抗が最小になるつなぎ方は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "並列は通り道が増え抵抗減少。短絡に近づくと危険。",
+      "choices": [
+        {
+          "value": "直列",
+          "display": "直列"
+        },
+        {
+          "value": "並列",
+          "display": "並列"
+        },
+        {
+          "value": "どちらも同じ",
+          "display": "どちらも同じ"
+        }
+      ],
+      "answer": "並列",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科・電流と電圧（下書きNSU3）",
+        "sourceFile": "kiso_rika_denryu.json"
+      }
+    },
+    {
+      "id": "kiso_rika_denryu-049",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "直列と並列",
+      "prompt": "合成抵抗が最大になるつなぎ方は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "直列は抵抗が足され最大に。同値なら並列で最小。",
+      "choices": [
+        {
+          "value": "同じサイズのみ",
+          "display": "同じサイズのみ"
+        },
+        {
+          "value": "並列",
+          "display": "並列"
+        },
+        {
+          "value": "直列",
+          "display": "直列"
+        }
+      ],
+      "answer": "直列",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科・電流と電圧（下書きNSU3）",
+        "sourceFile": "kiso_rika_denryu.json"
+      }
+    },
+    {
+      "id": "kiso_rika_denryu-050",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "直列と並列",
+      "prompt": "電圧計を誤って直列につないだとき、回路の電流は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "電圧計の大きな内部抵抗が加わるので、回路の電流は小さくなります。",
+      "choices": [
+        {
+          "value": "小さくなる",
+          "display": "小さくなる"
+        },
+        {
+          "value": "変わらない",
+          "display": "変わらない"
+        },
+        {
+          "value": "大きくなる",
+          "display": "大きくなる"
+        }
+      ],
+      "answer": "小さくなる",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科・電流と電圧（下書きNSU3）",
+        "sourceFile": "kiso_rika_denryu.json"
+      }
+    },
+    {
+      "id": "kiso_rika_denryu-051",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "オームの法則",
+      "prompt": "抵抗値1Ωに3Vを加えると電流は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "オームの法則 I=V/R より 3÷1=3Aです。",
+      "choices": [
+        {
+          "value": "3A",
+          "display": "3A"
+        },
+        {
+          "value": "2A",
+          "display": "2A"
+        },
+        {
+          "value": "6A",
+          "display": "6A"
+        }
+      ],
+      "answer": "3A",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科・電流と電圧（下書きNSU3）",
+        "sourceFile": "kiso_rika_denryu.json"
+      }
+    },
+    {
+      "id": "kiso_rika_denryu-052",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "オームの法則",
+      "prompt": "抵抗値2Ωに6Vを加えると電流は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "オームの法則 I=V/R より 6÷2=3Aです。",
+      "choices": [
+        {
+          "value": "12A",
+          "display": "12A"
+        },
+        {
+          "value": "2A",
+          "display": "2A"
+        },
+        {
+          "value": "3A",
+          "display": "3A"
+        }
+      ],
+      "answer": "3A",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科・電流と電圧（下書きNSU3）",
+        "sourceFile": "kiso_rika_denryu.json"
+      }
+    },
+    {
+      "id": "kiso_rika_denryu-053",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "オームの法則",
+      "prompt": "抵抗値3Ωに9Vを加えると電流は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "オームの法則 I=V/R より 9÷3=3Aです。",
+      "choices": [
+        {
+          "value": "3A",
+          "display": "3A"
+        },
+        {
+          "value": "6A",
+          "display": "6A"
+        },
+        {
+          "value": "1.5A",
+          "display": "1.5A"
+        }
+      ],
+      "answer": "3A",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科・電流と電圧（下書きNSU3）",
+        "sourceFile": "kiso_rika_denryu.json"
+      }
+    },
+    {
+      "id": "kiso_rika_denryu-054",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "オームの法則",
+      "prompt": "抵抗値4Ωに12Vを加えると電流は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "オームの法則 I=V/R より 12÷4=3Aです。",
+      "choices": [
+        {
+          "value": "3A",
+          "display": "3A"
+        },
+        {
+          "value": "2A",
+          "display": "2A"
+        },
+        {
+          "value": "48A",
+          "display": "48A"
+        }
+      ],
+      "answer": "3A",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科・電流と電圧（下書きNSU3）",
+        "sourceFile": "kiso_rika_denryu.json"
+      }
+    },
+    {
+      "id": "kiso_rika_denryu-055",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "オームの法則",
+      "prompt": "抵抗値5Ωに15Vを加えると電流は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "オームの法則 I=V/R より 15÷5=3Aです。",
+      "choices": [
+        {
+          "value": "3A",
+          "display": "3A"
+        },
+        {
+          "value": "2A",
+          "display": "2A"
+        },
+        {
+          "value": "75A",
+          "display": "75A"
+        }
+      ],
+      "answer": "3A",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科・電流と電圧（下書きNSU3）",
+        "sourceFile": "kiso_rika_denryu.json"
+      }
+    },
+    {
+      "id": "kiso_rika_denryu-056",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "オームの法則",
+      "prompt": "抵抗値2Ωに8Vを加えると電流は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "オームの法則 I=V/R より 8÷2=4Aです。",
+      "choices": [
+        {
+          "value": "4A",
+          "display": "4A"
+        },
+        {
+          "value": "2A",
+          "display": "2A"
+        },
+        {
+          "value": "16A",
+          "display": "16A"
+        }
+      ],
+      "answer": "4A",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科・電流と電圧（下書きNSU3）",
+        "sourceFile": "kiso_rika_denryu.json"
+      }
+    },
+    {
+      "id": "kiso_rika_denryu-057",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "オームの法則",
+      "prompt": "抵抗値2Ωに10Vを加えると電流は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "オームの法則 I=V/R より 10÷2=5Aです。",
+      "choices": [
+        {
+          "value": "20A",
+          "display": "20A"
+        },
+        {
+          "value": "5A",
+          "display": "5A"
+        },
+        {
+          "value": "2.5A",
+          "display": "2.5A"
+        }
+      ],
+      "answer": "5A",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科・電流と電圧（下書きNSU3）",
+        "sourceFile": "kiso_rika_denryu.json"
+      }
+    },
+    {
+      "id": "kiso_rika_denryu-058",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "オームの法則",
+      "prompt": "抵抗値3Ωに12Vを加えると電流は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "オームの法則 I=V/R より 12÷3=4Aです。",
+      "choices": [
+        {
+          "value": "4A",
+          "display": "4A"
+        },
+        {
+          "value": "36A",
+          "display": "36A"
+        },
+        {
+          "value": "2A",
+          "display": "2A"
+        }
+      ],
+      "answer": "4A",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科・電流と電圧（下書きNSU3）",
+        "sourceFile": "kiso_rika_denryu.json"
+      }
+    },
+    {
+      "id": "kiso_rika_denryu-059",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "オームの法則",
+      "prompt": "抵抗値4Ωに20Vを加えると電流は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "オームの法則 I=V/R より 20÷4=5Aです。",
+      "choices": [
+        {
+          "value": "5A",
+          "display": "5A"
+        },
+        {
+          "value": "80A",
+          "display": "80A"
+        },
+        {
+          "value": "4A",
+          "display": "4A"
+        }
+      ],
+      "answer": "5A",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科・電流と電圧（下書きNSU3）",
+        "sourceFile": "kiso_rika_denryu.json"
+      }
+    },
+    {
+      "id": "kiso_rika_denryu-060",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "オームの法則",
+      "prompt": "抵抗値6Ωに18Vを加えると電流は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "オームの法則 I=V/R より 18÷6=3Aです。",
+      "choices": [
+        {
+          "value": "2A",
+          "display": "2A"
+        },
+        {
+          "value": "108A",
+          "display": "108A"
+        },
+        {
+          "value": "3A",
+          "display": "3A"
+        }
+      ],
+      "answer": "3A",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科・電流と電圧（下書きNSU3）",
+        "sourceFile": "kiso_rika_denryu.json"
+      }
+    },
+    {
+      "id": "kiso_rika_denryu-061",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "オームの法則",
+      "prompt": "抵抗2Ωと3Ωを直列につないだ合成抵抗は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "直列は足し算で 2+3=5Ω です。導線抵抗を無視します。",
+      "choices": [
+        {
+          "value": "1Ω",
+          "display": "1Ω"
+        },
+        {
+          "value": "5Ω",
+          "display": "5Ω"
+        },
+        {
+          "value": "7Ω",
+          "display": "7Ω"
+        }
+      ],
+      "answer": "5Ω",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科・電流と電圧（下書きNSU3）",
+        "sourceFile": "kiso_rika_denryu.json"
+      }
+    },
+    {
+      "id": "kiso_rika_denryu-062",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "オームの法則",
+      "prompt": "抵抗3Ωと7Ωを直列につないだ合成抵抗は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "直列は足し算で 3+7=10Ω です。導線抵抗を無視します。",
+      "choices": [
+        {
+          "value": "10Ω",
+          "display": "10Ω"
+        },
+        {
+          "value": "12Ω",
+          "display": "12Ω"
+        },
+        {
+          "value": "4Ω",
+          "display": "4Ω"
+        }
+      ],
+      "answer": "10Ω",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科・電流と電圧（下書きNSU3）",
+        "sourceFile": "kiso_rika_denryu.json"
+      }
+    },
+    {
+      "id": "kiso_rika_denryu-063",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "オームの法則",
+      "prompt": "抵抗4Ωと6Ωを直列につないだ合成抵抗は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "直列は足し算で 4+6=10Ω です。導線抵抗を無視します。",
+      "choices": [
+        {
+          "value": "2Ω",
+          "display": "2Ω"
+        },
+        {
+          "value": "10Ω",
+          "display": "10Ω"
+        },
+        {
+          "value": "12Ω",
+          "display": "12Ω"
+        }
+      ],
+      "answer": "10Ω",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科・電流と電圧（下書きNSU3）",
+        "sourceFile": "kiso_rika_denryu.json"
+      }
+    },
+    {
+      "id": "kiso_rika_denryu-064",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "オームの法則",
+      "prompt": "抵抗5Ωと5Ωを直列につないだ合成抵抗は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "直列は足し算で 5+5=10Ω です。導線抵抗を無視します。",
+      "choices": [
+        {
+          "value": "10Ω",
+          "display": "10Ω"
+        },
+        {
+          "value": "12Ω",
+          "display": "12Ω"
+        },
+        {
+          "value": "5Ω",
+          "display": "5Ω"
+        }
+      ],
+      "answer": "10Ω",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科・電流と電圧（下書きNSU3）",
+        "sourceFile": "kiso_rika_denryu.json"
+      }
+    },
+    {
+      "id": "kiso_rika_denryu-065",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "オームの法則",
+      "prompt": "抵抗8Ωと2Ωを直列につないだ合成抵抗は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "直列は足し算で 8+2=10Ω です。導線抵抗を無視します。",
+      "choices": [
+        {
+          "value": "6Ω",
+          "display": "6Ω"
+        },
+        {
+          "value": "10Ω",
+          "display": "10Ω"
+        },
+        {
+          "value": "12Ω",
+          "display": "12Ω"
+        }
+      ],
+      "answer": "10Ω",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科・電流と電圧（下書きNSU3）",
+        "sourceFile": "kiso_rika_denryu.json"
+      }
+    },
+    {
+      "id": "kiso_rika_denryu-066",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "オームの法則",
+      "prompt": "抵抗6Ωと3Ωを並列につないだ合成抵抗は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "並列は 1/R=1/6+1/3 で 2Ω です。分母が整数になる組を使います。",
+      "choices": [
+        {
+          "value": "2Ω",
+          "display": "2Ω"
+        },
+        {
+          "value": "6Ω",
+          "display": "6Ω"
+        },
+        {
+          "value": "9Ω",
+          "display": "9Ω"
+        }
+      ],
+      "answer": "2Ω",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科・電流と電圧（下書きNSU3）",
+        "sourceFile": "kiso_rika_denryu.json"
+      }
+    },
+    {
+      "id": "kiso_rika_denryu-067",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "オームの法則",
+      "prompt": "抵抗4Ωと4Ωを並列につないだ合成抵抗は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "並列は 1/R=1/4+1/4 で 2Ω です。分母が整数になる組を使います。",
+      "choices": [
+        {
+          "value": "2Ω",
+          "display": "2Ω"
+        },
+        {
+          "value": "4Ω",
+          "display": "4Ω"
+        },
+        {
+          "value": "8Ω",
+          "display": "8Ω"
+        }
+      ],
+      "answer": "2Ω",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科・電流と電圧（下書きNSU3）",
+        "sourceFile": "kiso_rika_denryu.json"
+      }
+    },
+    {
+      "id": "kiso_rika_denryu-068",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "オームの法則",
+      "prompt": "抵抗12Ωと4Ωを並列につないだ合成抵抗は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "並列は 1/R=1/12+1/4 で 3Ω です。分母が整数になる組を使います。",
+      "choices": [
+        {
+          "value": "12Ω",
+          "display": "12Ω"
+        },
+        {
+          "value": "16Ω",
+          "display": "16Ω"
+        },
+        {
+          "value": "3Ω",
+          "display": "3Ω"
+        }
+      ],
+      "answer": "3Ω",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科・電流と電圧（下書きNSU3）",
+        "sourceFile": "kiso_rika_denryu.json"
+      }
+    },
+    {
+      "id": "kiso_rika_denryu-069",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "オームの法則",
+      "prompt": "抵抗6Ωと6Ωを並列につないだ合成抵抗は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "並列は 1/R=1/6+1/6 で 3Ω です。分母が整数になる組を使います。",
+      "choices": [
+        {
+          "value": "3Ω",
+          "display": "3Ω"
+        },
+        {
+          "value": "6Ω",
+          "display": "6Ω"
+        },
+        {
+          "value": "12Ω",
+          "display": "12Ω"
+        }
+      ],
+      "answer": "3Ω",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科・電流と電圧（下書きNSU3）",
+        "sourceFile": "kiso_rika_denryu.json"
+      }
+    },
+    {
+      "id": "kiso_rika_denryu-070",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "オームの法則",
+      "prompt": "抵抗8Ωと8Ωを並列につないだ合成抵抗は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "並列は 1/R=1/8+1/8 で 4Ω です。分母が整数になる組を使います。",
+      "choices": [
+        {
+          "value": "4Ω",
+          "display": "4Ω"
+        },
+        {
+          "value": "16Ω",
+          "display": "16Ω"
+        },
+        {
+          "value": "8Ω",
+          "display": "8Ω"
+        }
+      ],
+      "answer": "4Ω",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科・電流と電圧（下書きNSU3）",
+        "sourceFile": "kiso_rika_denryu.json"
+      }
+    },
+    {
+      "id": "kiso_rika_denryu-071",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "オームの法則",
+      "prompt": "電流2Aが流れる部分の電圧が6Vのとき抵抗は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "R=V/I で 6÷2=3Ω です。抵抗の単位はオームです。",
+      "choices": [
+        {
+          "value": "2Ω",
+          "display": "2Ω"
+        },
+        {
+          "value": "3Ω",
+          "display": "3Ω"
+        },
+        {
+          "value": "5Ω",
+          "display": "5Ω"
+        }
+      ],
+      "answer": "3Ω",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科・電流と電圧（下書きNSU3）",
+        "sourceFile": "kiso_rika_denryu.json"
+      }
+    },
+    {
+      "id": "kiso_rika_denryu-072",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "オームの法則",
+      "prompt": "電流2Aが流れる部分の電圧が10Vのとき抵抗は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "R=V/I で 10÷2=5Ω です。抵抗の単位はオームです。",
+      "choices": [
+        {
+          "value": "4Ω",
+          "display": "4Ω"
+        },
+        {
+          "value": "7Ω",
+          "display": "7Ω"
+        },
+        {
+          "value": "5Ω",
+          "display": "5Ω"
+        }
+      ],
+      "answer": "5Ω",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科・電流と電圧（下書きNSU3）",
+        "sourceFile": "kiso_rika_denryu.json"
+      }
+    },
+    {
+      "id": "kiso_rika_denryu-073",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "オームの法則",
+      "prompt": "電流3Aが流れる部分の電圧が12Vのとき抵抗は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "R=V/I で 12÷3=4Ω です。抵抗の単位はオームです。",
+      "choices": [
+        {
+          "value": "6Ω",
+          "display": "6Ω"
+        },
+        {
+          "value": "3Ω",
+          "display": "3Ω"
+        },
+        {
+          "value": "4Ω",
+          "display": "4Ω"
+        }
+      ],
+      "answer": "4Ω",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科・電流と電圧（下書きNSU3）",
+        "sourceFile": "kiso_rika_denryu.json"
+      }
+    },
+    {
+      "id": "kiso_rika_denryu-074",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "オームの法則",
+      "prompt": "電流3Aが流れる部分の電圧が15Vのとき抵抗は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "R=V/I で 15÷3=5Ω です。抵抗の単位はオームです。",
+      "choices": [
+        {
+          "value": "7Ω",
+          "display": "7Ω"
+        },
+        {
+          "value": "5Ω",
+          "display": "5Ω"
+        },
+        {
+          "value": "4Ω",
+          "display": "4Ω"
+        }
+      ],
+      "answer": "5Ω",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科・電流と電圧（下書きNSU3）",
+        "sourceFile": "kiso_rika_denryu.json"
+      }
+    },
+    {
+      "id": "kiso_rika_denryu-075",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "オームの法則",
+      "prompt": "電流4Aが流れる部分の電圧が8Vのとき抵抗は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "R=V/I で 8÷4=2Ω です。抵抗の単位はオームです。",
+      "choices": [
+        {
+          "value": "1Ω",
+          "display": "1Ω"
+        },
+        {
+          "value": "4Ω",
+          "display": "4Ω"
+        },
+        {
+          "value": "2Ω",
+          "display": "2Ω"
+        }
+      ],
+      "answer": "2Ω",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科・電流と電圧（下書きNSU3）",
+        "sourceFile": "kiso_rika_denryu.json"
+      }
+    },
+    {
+      "id": "kiso_rika_denryu-076",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "電力と電力量",
+      "prompt": "電圧100V・電流2Aの部分の消費電力は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "P=VI で 100×2=200W です。消費電力の単位はワットです。",
+      "choices": [
+        {
+          "value": "200W",
+          "display": "200W"
+        },
+        {
+          "value": "250W",
+          "display": "250W"
+        },
+        {
+          "value": "170W",
+          "display": "170W"
+        }
+      ],
+      "answer": "200W",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科・電流と電圧（下書きNSU3）",
+        "sourceFile": "kiso_rika_denryu.json"
+      }
+    },
+    {
+      "id": "kiso_rika_denryu-077",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "電力と電力量",
+      "prompt": "電圧60V・電流0.5Aの部分の消費電力は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "P=VI で 60×0.5=30W です。消費電力の単位はワットです。",
+      "choices": [
+        {
+          "value": "80W",
+          "display": "80W"
+        },
+        {
+          "value": "30W",
+          "display": "30W"
+        },
+        {
+          "value": "10W",
+          "display": "10W"
+        }
+      ],
+      "answer": "30W",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科・電流と電圧（下書きNSU3）",
+        "sourceFile": "kiso_rika_denryu.json"
+      }
+    },
+    {
+      "id": "kiso_rika_denryu-078",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "電力と電力量",
+      "prompt": "電圧12V・電流1.5Aの部分の消費電力は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "P=VI で 12×1.5=18W です。消費電力の単位はワットです。",
+      "choices": [
+        {
+          "value": "68W",
+          "display": "68W"
+        },
+        {
+          "value": "18W",
+          "display": "18W"
+        },
+        {
+          "value": "10W",
+          "display": "10W"
+        }
+      ],
+      "answer": "18W",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科・電流と電圧（下書きNSU3）",
+        "sourceFile": "kiso_rika_denryu.json"
+      }
+    },
+    {
+      "id": "kiso_rika_denryu-079",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "電力と電力量",
+      "prompt": "電圧24V・電流2Aの部分の消費電力は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "P=VI で 24×2=48W です。消費電力の単位はワットです。",
+      "choices": [
+        {
+          "value": "48W",
+          "display": "48W"
+        },
+        {
+          "value": "98W",
+          "display": "98W"
+        },
+        {
+          "value": "18W",
+          "display": "18W"
+        }
+      ],
+      "answer": "48W",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科・電流と電圧（下書きNSU3）",
+        "sourceFile": "kiso_rika_denryu.json"
+      }
+    },
+    {
+      "id": "kiso_rika_denryu-080",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "電力と電力量",
+      "prompt": "電圧5V・電流4Aの部分の消費電力は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "P=VI で 5×4=20W です。消費電力の単位はワットです。",
+      "choices": [
+        {
+          "value": "70W",
+          "display": "70W"
+        },
+        {
+          "value": "20W",
+          "display": "20W"
+        },
+        {
+          "value": "10W",
+          "display": "10W"
+        }
+      ],
+      "answer": "20W",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科・電流と電圧（下書きNSU3）",
+        "sourceFile": "kiso_rika_denryu.json"
+      }
+    },
+    {
+      "id": "kiso_rika_denryu-081",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "電力と電力量",
+      "prompt": "電圧220V・電流1Aの部分の消費電力は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "P=VI で 220×1=220W です。消費電力の単位はワットです。",
+      "choices": [
+        {
+          "value": "220W",
+          "display": "220W"
+        },
+        {
+          "value": "270W",
+          "display": "270W"
+        },
+        {
+          "value": "190W",
+          "display": "190W"
+        }
+      ],
+      "answer": "220W",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科・電流と電圧（下書きNSU3）",
+        "sourceFile": "kiso_rika_denryu.json"
+      }
+    },
+    {
+      "id": "kiso_rika_denryu-082",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "電力と電力量",
+      "prompt": "電圧10V・電流3Aの部分の消費電力は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "P=VI で 10×3=30W です。消費電力の単位はワットです。",
+      "choices": [
+        {
+          "value": "10W",
+          "display": "10W"
+        },
+        {
+          "value": "30W",
+          "display": "30W"
+        },
+        {
+          "value": "80W",
+          "display": "80W"
+        }
+      ],
+      "answer": "30W",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科・電流と電圧（下書きNSU3）",
+        "sourceFile": "kiso_rika_denryu.json"
+      }
+    },
+    {
+      "id": "kiso_rika_denryu-083",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "電力と電力量",
+      "prompt": "電圧6V・電流5Aの部分の消費電力は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "P=VI で 6×5=30W です。消費電力の単位はワットです。",
+      "choices": [
+        {
+          "value": "80W",
+          "display": "80W"
+        },
+        {
+          "value": "30W",
+          "display": "30W"
+        },
+        {
+          "value": "10W",
+          "display": "10W"
+        }
+      ],
+      "answer": "30W",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科・電流と電圧（下書きNSU3）",
+        "sourceFile": "kiso_rika_denryu.json"
+      }
+    },
+    {
+      "id": "kiso_rika_denryu-084",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "電力と電力量",
+      "prompt": "消費電力200Wの器具を10秒使った電力量は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "W=Pt で 200×10=2000J です。電力量の単位はジュールです。",
+      "choices": [
+        {
+          "value": "1000J",
+          "display": "1000J"
+        },
+        {
+          "value": "2500J",
+          "display": "2500J"
+        },
+        {
+          "value": "2000J",
+          "display": "2000J"
+        }
+      ],
+      "answer": "2000J",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科・電流と電圧（下書きNSU3）",
+        "sourceFile": "kiso_rika_denryu.json"
+      }
+    },
+    {
+      "id": "kiso_rika_denryu-085",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "電力と電力量",
+      "prompt": "消費電力100Wの器具を5秒使った電力量は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "W=Pt で 100×5=500J です。電力量の単位はジュールです。",
+      "choices": [
+        {
+          "value": "500J",
+          "display": "500J"
+        },
+        {
+          "value": "250J",
+          "display": "250J"
+        },
+        {
+          "value": "1000J",
+          "display": "1000J"
+        }
+      ],
+      "answer": "500J",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科・電流と電圧（下書きNSU3）",
+        "sourceFile": "kiso_rika_denryu.json"
+      }
+    },
+    {
+      "id": "kiso_rika_denryu-086",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "電力と電力量",
+      "prompt": "消費電力60Wの器具を20秒使った電力量は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "W=Pt で 60×20=1200J です。電力量の単位はジュールです。",
+      "choices": [
+        {
+          "value": "600J",
+          "display": "600J"
+        },
+        {
+          "value": "1700J",
+          "display": "1700J"
+        },
+        {
+          "value": "1200J",
+          "display": "1200J"
+        }
+      ],
+      "answer": "1200J",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科・電流と電圧（下書きNSU3）",
+        "sourceFile": "kiso_rika_denryu.json"
+      }
+    },
+    {
+      "id": "kiso_rika_denryu-087",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "電力と電力量",
+      "prompt": "消費電力50Wの器具を4秒使った電力量は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "W=Pt で 50×4=200J です。電力量の単位はジュールです。",
+      "choices": [
+        {
+          "value": "200J",
+          "display": "200J"
+        },
+        {
+          "value": "700J",
+          "display": "700J"
+        },
+        {
+          "value": "100J",
+          "display": "100J"
+        }
+      ],
+      "answer": "200J",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科・電流と電圧（下書きNSU3）",
+        "sourceFile": "kiso_rika_denryu.json"
+      }
+    },
+    {
+      "id": "kiso_rika_denryu-088",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "電力と電力量",
+      "prompt": "消費電力40Wの器具を15秒使った電力量は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "W=Pt で 40×15=600J です。電力量の単位はジュールです。",
+      "choices": [
+        {
+          "value": "1100J",
+          "display": "1100J"
+        },
+        {
+          "value": "600J",
+          "display": "600J"
+        },
+        {
+          "value": "300J",
+          "display": "300J"
+        }
+      ],
+      "answer": "600J",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科・電流と電圧（下書きNSU3）",
+        "sourceFile": "kiso_rika_denryu.json"
+      }
+    },
+    {
+      "id": "kiso_rika_denryu-089",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "電力と電力量",
+      "prompt": "消費電力30Wの器具を60秒使った電力量は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "W=Pt で 30×60=1800J です。電力量の単位はジュールです。",
+      "choices": [
+        {
+          "value": "2300J",
+          "display": "2300J"
+        },
+        {
+          "value": "900J",
+          "display": "900J"
+        },
+        {
+          "value": "1800J",
+          "display": "1800J"
+        }
+      ],
+      "answer": "1800J",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科・電流と電圧（下書きNSU3）",
+        "sourceFile": "kiso_rika_denryu.json"
+      }
+    },
+    {
+      "id": "kiso_rika_denryu-090",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "電力と電力量",
+      "prompt": "消費電力10Wの器具を30秒使った電力量は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "W=Pt で 10×30=300J です。電力量の単位はジュールです。",
+      "choices": [
+        {
+          "value": "300J",
+          "display": "300J"
+        },
+        {
+          "value": "150J",
+          "display": "150J"
+        },
+        {
+          "value": "800J",
+          "display": "800J"
+        }
+      ],
+      "answer": "300J",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科・電流と電圧（下書きNSU3）",
+        "sourceFile": "kiso_rika_denryu.json"
+      }
+    },
+    {
+      "id": "kiso_rika_denryu-091",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "電力と電力量",
+      "prompt": "消費電力80Wの器具を25秒使った電力量は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "W=Pt で 80×25=2000J です。電力量の単位はジュールです。",
+      "choices": [
+        {
+          "value": "2000J",
+          "display": "2000J"
+        },
+        {
+          "value": "1000J",
+          "display": "1000J"
+        },
+        {
+          "value": "2500J",
+          "display": "2500J"
+        }
+      ],
+      "answer": "2000J",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科・電流と電圧（下書きNSU3）",
+        "sourceFile": "kiso_rika_denryu.json"
+      }
+    },
+    {
+      "id": "kiso_rika_denryu-092",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "電力と電力量",
+      "prompt": "電流2A・抵抗10Ωに5秒流したジュール熱は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "Q=I²Rt で 4×10×5=200J です。発熱は電気エネルギーの一部です。",
+      "choices": [
+        {
+          "value": "240J",
+          "display": "240J"
+        },
+        {
+          "value": "200J",
+          "display": "200J"
+        },
+        {
+          "value": "100J",
+          "display": "100J"
+        }
+      ],
+      "answer": "200J",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科・電流と電圧（下書きNSU3）",
+        "sourceFile": "kiso_rika_denryu.json"
+      }
+    },
+    {
+      "id": "kiso_rika_denryu-093",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "電力と電力量",
+      "prompt": "電流3A・抵抗5Ωに4秒流したジュール熱は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "Q=I²Rt で 9×5×4=180J です。発熱は電気エネルギーの一部です。",
+      "choices": [
+        {
+          "value": "220J",
+          "display": "220J"
+        },
+        {
+          "value": "90J",
+          "display": "90J"
+        },
+        {
+          "value": "180J",
+          "display": "180J"
+        }
+      ],
+      "answer": "180J",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科・電流と電圧（下書きNSU3）",
+        "sourceFile": "kiso_rika_denryu.json"
+      }
+    },
+    {
+      "id": "kiso_rika_denryu-094",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "電力と電力量",
+      "prompt": "電流2A・抵抗4Ωに10秒流したジュール熱は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "Q=I²Rt で 4×4×10=160J です。発熱は電気エネルギーの一部です。",
+      "choices": [
+        {
+          "value": "160J",
+          "display": "160J"
+        },
+        {
+          "value": "200J",
+          "display": "200J"
+        },
+        {
+          "value": "80J",
+          "display": "80J"
+        }
+      ],
+      "answer": "160J",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科・電流と電圧（下書きNSU3）",
+        "sourceFile": "kiso_rika_denryu.json"
+      }
+    },
+    {
+      "id": "kiso_rika_denryu-095",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "電力と電力量",
+      "prompt": "電流4A・抵抗5Ωに3秒流したジュール熱は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "Q=I²Rt で 16×5×3=240J です。発熱は電気エネルギーの一部です。",
+      "choices": [
+        {
+          "value": "280J",
+          "display": "280J"
+        },
+        {
+          "value": "240J",
+          "display": "240J"
+        },
+        {
+          "value": "120J",
+          "display": "120J"
+        }
+      ],
+      "answer": "240J",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科・電流と電圧（下書きNSU3）",
+        "sourceFile": "kiso_rika_denryu.json"
+      }
+    },
+    {
+      "id": "kiso_rika_denryu-096",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "電力と電力量",
+      "prompt": "3秒間に導線を12C通ったときの電流は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "I=Q/t で 12÷3=4A です。クーロンは電気量の単位です。",
+      "choices": [
+        {
+          "value": "4A",
+          "display": "4A"
+        },
+        {
+          "value": "3A",
+          "display": "3A"
+        },
+        {
+          "value": "5A",
+          "display": "5A"
+        }
+      ],
+      "answer": "4A",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科・電流と電圧（下書きNSU3）",
+        "sourceFile": "kiso_rika_denryu.json"
+      }
+    },
+    {
+      "id": "kiso_rika_denryu-097",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "電力と電力量",
+      "prompt": "4秒間に導線を20C通ったときの電流は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "I=Q/t で 20÷4=5A です。クーロンは電気量の単位です。",
+      "choices": [
+        {
+          "value": "6A",
+          "display": "6A"
+        },
+        {
+          "value": "4A",
+          "display": "4A"
+        },
+        {
+          "value": "5A",
+          "display": "5A"
+        }
+      ],
+      "answer": "5A",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科・電流と電圧（下書きNSU3）",
+        "sourceFile": "kiso_rika_denryu.json"
+      }
+    },
+    {
+      "id": "kiso_rika_denryu-098",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "電力と電力量",
+      "prompt": "6秒間に導線を18C通ったときの電流は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "I=Q/t で 18÷6=3A です。クーロンは電気量の単位です。",
+      "choices": [
+        {
+          "value": "3A",
+          "display": "3A"
+        },
+        {
+          "value": "4A",
+          "display": "4A"
+        },
+        {
+          "value": "2A",
+          "display": "2A"
+        }
+      ],
+      "answer": "3A",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科・電流と電圧（下書きNSU3）",
+        "sourceFile": "kiso_rika_denryu.json"
+      }
+    },
+    {
+      "id": "kiso_rika_denryu-099",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "電力と電力量",
+      "prompt": "5秒間に導線を30C通ったときの電流は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "I=Q/t で 30÷5=6A です。クーロンは電気量の単位です。",
+      "choices": [
+        {
+          "value": "5A",
+          "display": "5A"
+        },
+        {
+          "value": "7A",
+          "display": "7A"
+        },
+        {
+          "value": "6A",
+          "display": "6A"
+        }
+      ],
+      "answer": "6A",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科・電流と電圧（下書きNSU3）",
+        "sourceFile": "kiso_rika_denryu.json"
+      }
+    },
+    {
+      "id": "kiso_rika_denryu-100",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "電力と電力量",
+      "prompt": "8秒間に導線を24C通ったときの電流は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "I=Q/t で 24÷8=3A です。クーロンは電気量の単位です。",
+      "choices": [
+        {
+          "value": "2A",
+          "display": "2A"
+        },
+        {
+          "value": "4A",
+          "display": "4A"
+        },
+        {
+          "value": "3A",
+          "display": "3A"
+        }
+      ],
+      "answer": "3A",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科・電流と電圧（下書きNSU3）",
+        "sourceFile": "kiso_rika_denryu.json"
+      }
+    },
+    {
+      "id": "kiso_rika_denryu-101",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "静電気と電流",
+      "prompt": "ガラス棒を絹でこすったとき棒に帯びる電気は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "絹でこすったガラス棒は正の電気を帯びます。帯電の組み合わせは表で覚えます。",
+      "choices": [
+        {
+          "value": "−",
+          "display": "−"
+        },
+        {
+          "value": "＋",
+          "display": "＋"
+        },
+        {
+          "value": "中性",
+          "display": "中性"
+        }
+      ],
+      "answer": "＋",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科・電流と電圧（下書きNSU3）",
+        "sourceFile": "kiso_rika_denryu.json"
+      }
+    },
+    {
+      "id": "kiso_rika_denryu-102",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "静電気と電流",
+      "prompt": "プラスチック棒をウールでこすったとき棒は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "ウールでこすった樹脂棒は負の電気を帯びます。摩擦で電子が移動します。",
+      "choices": [
+        {
+          "value": "＋",
+          "display": "＋"
+        },
+        {
+          "value": "中性",
+          "display": "中性"
+        },
+        {
+          "value": "−",
+          "display": "−"
+        }
+      ],
+      "answer": "−",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科・電流と電圧（下書きNSU3）",
+        "sourceFile": "kiso_rika_denryu.json"
+      }
+    },
+    {
+      "id": "kiso_rika_denryu-103",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "静電気と電流",
+      "prompt": "同種の電気を帯びた2物体を近づけると？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "同種どうしはしりぞけます。異種どうしは引き合います。",
+      "choices": [
+        {
+          "value": "無関係",
+          "display": "無関係"
+        },
+        {
+          "value": "反発する",
+          "display": "反発する"
+        },
+        {
+          "value": "引き合う",
+          "display": "引き合う"
+        }
+      ],
+      "answer": "反発する",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科・電流と電圧（下書きNSU3）",
+        "sourceFile": "kiso_rika_denryu.json"
+      }
+    },
+    {
+      "id": "kiso_rika_denryu-104",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "静電気と電流",
+      "prompt": "異種の電気を帯びた2物体を近づけると？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "＋と−は引き合います。静電気の基本です。",
+      "choices": [
+        {
+          "value": "引き合う",
+          "display": "引き合う"
+        },
+        {
+          "value": "変わらない",
+          "display": "変わらない"
+        },
+        {
+          "value": "反発する",
+          "display": "反発する"
+        }
+      ],
+      "answer": "引き合う",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科・電流と電圧（下書きNSU3）",
+        "sourceFile": "kiso_rika_denryu.json"
+      }
+    },
+    {
+      "id": "kiso_rika_denryu-105",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "静電気と電流",
+      "prompt": "帯電体を中性導体に近づけたとき近い側の電荷は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "静電誘導で近い側に帯電体と異種の電荷が集まります。",
+      "choices": [
+        {
+          "value": "異種",
+          "display": "異種"
+        },
+        {
+          "value": "同種",
+          "display": "同種"
+        },
+        {
+          "value": "中性のみ",
+          "display": "中性のみ"
+        }
+      ],
+      "answer": "異種",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科・電流と電圧（下書きNSU3）",
+        "sourceFile": "kiso_rika_denryu.json"
+      }
+    },
+    {
+      "id": "kiso_rika_denryu-106",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "静電気と電流",
+      "prompt": "雷は空気中の何の放電？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "積雲内の強い静電気が放電します。放電は電荷の移動です。",
+      "choices": [
+        {
+          "value": "化学反応",
+          "display": "化学反応"
+        },
+        {
+          "value": "静電気",
+          "display": "静電気"
+        },
+        {
+          "value": "磁力",
+          "display": "磁力"
+        }
+      ],
+      "answer": "静電気",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科・電流と電圧（下書きNSU3）",
+        "sourceFile": "kiso_rika_denryu.json"
+      }
+    },
+    {
+      "id": "kiso_rika_denryu-107",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "静電気と電流",
+      "prompt": "帯電を防ぐ地面への導通を何という？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "電荷を大地に逃がす接地があります。雷避けにも使います。",
+      "choices": [
+        {
+          "value": "接地",
+          "display": "接地"
+        },
+        {
+          "value": "並列",
+          "display": "並列"
+        },
+        {
+          "value": "短絡",
+          "display": "短絡"
+        }
+      ],
+      "answer": "接地",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科・電流と電圧（下書きNSU3）",
+        "sourceFile": "kiso_rika_denryu.json"
+      }
+    },
+    {
+      "id": "kiso_rika_denryu-108",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "静電気と電流",
+      "prompt": "金属中で電流を運ぶ粒は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "自由電子が動いて電流になります。電子はマイナスの電荷です。",
+      "choices": [
+        {
+          "value": "中性子",
+          "display": "中性子"
+        },
+        {
+          "value": "電子",
+          "display": "電子"
+        },
+        {
+          "value": "陽子",
+          "display": "陽子"
+        }
+      ],
+      "answer": "電子",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科・電流と電圧（下書きNSU3）",
+        "sourceFile": "kiso_rika_denryu.json"
+      }
+    },
+    {
+      "id": "kiso_rika_denryu-109",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "静電気と電流",
+      "prompt": "回路図の電流の向きは電源の？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "電流の向きは＋極から外へと決められています。電子の動きとは逆です。",
+      "choices": [
+        {
+          "value": "どちらでも",
+          "display": "どちらでも"
+        },
+        {
+          "value": "＋から−",
+          "display": "＋から−"
+        },
+        {
+          "value": "−から＋",
+          "display": "−から＋"
+        }
+      ],
+      "answer": "＋から−",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科・電流と電圧（下書きNSU3）",
+        "sourceFile": "kiso_rika_denryu.json"
+      }
+    },
+    {
+      "id": "kiso_rika_denryu-110",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "静電気と電流",
+      "prompt": "乾燥した冬にドアノブで火花が出るのは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "身体の静電気が一気に移動します。湿度が低いと起きやすい。",
+      "choices": [
+        {
+          "value": "静電気の放電",
+          "display": "静電気の放電"
+        },
+        {
+          "value": "化学発火",
+          "display": "化学発火"
+        },
+        {
+          "value": "短絡火災",
+          "display": "短絡火災"
+        }
+      ],
+      "answer": "静電気の放電",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科・電流と電圧（下書きNSU3）",
+        "sourceFile": "kiso_rika_denryu.json"
+      }
+    },
+    {
+      "id": "kiso_rika_denryu-111",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "静電気と電流",
+      "prompt": "帯電した導体を近づけた中性導体は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "導体内の電荷が分極します。接触しなければ電荷の総量は変わりません。",
+      "choices": [
+        {
+          "value": "静電誘導する",
+          "display": "静電誘導する"
+        },
+        {
+          "value": "電流が増える",
+          "display": "電流が増える"
+        },
+        {
+          "value": "必ず帯電する",
+          "display": "必ず帯電する"
+        }
+      ],
+      "answer": "静電誘導する",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科・電流と電圧（下書きNSU3）",
+        "sourceFile": "kiso_rika_denryu.json"
+      }
+    },
+    {
+      "id": "kiso_rika_denryu-112",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "静電気と電流",
+      "prompt": "静電気で紙片がくっつく主な理由は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "帯電体が紙を誘導して引きます。軽い紙ほど動きやすい。",
+      "choices": [
+        {
+          "value": "風圧",
+          "display": "風圧"
+        },
+        {
+          "value": "誘導による引き合い",
+          "display": "誘導による引き合い"
+        },
+        {
+          "value": "重力",
+          "display": "重力"
+        }
+      ],
+      "answer": "誘導による引き合い",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科・電流と電圧（下書きNSU3）",
+        "sourceFile": "kiso_rika_denryu.json"
+      }
+    },
+    {
+      "id": "kiso_rika_denryu-113",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "静電気と電流",
+      "prompt": "導体と絶縁体の違いの要点は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "導体は電荷が自由に移動します。金属は良導体です。",
+      "choices": [
+        {
+          "value": "重さが違うか",
+          "display": "重さが違うか"
+        },
+        {
+          "value": "電荷が動きやすいか",
+          "display": "電荷が動きやすいか"
+        },
+        {
+          "value": "色が違うか",
+          "display": "色が違うか"
+        }
+      ],
+      "answer": "電荷が動きやすいか",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科・電流と電圧（下書きNSU3）",
+        "sourceFile": "kiso_rika_denryu.json"
+      }
+    },
+    {
+      "id": "kiso_rika_denryu-114",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "静電気と電流",
+      "prompt": "帯電したプラスチック袋が中性の壁にくっつく主な理由は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "壁が中性でも誘導で反対側に電荷が分かれ、袋と引き合います。",
+      "choices": [
+        {
+          "value": "壁が液体だから",
+          "display": "壁が液体だから"
+        },
+        {
+          "value": "電流が流れ続ける",
+          "display": "電流が流れ続ける"
+        },
+        {
+          "value": "静電誘導",
+          "display": "静電誘導"
+        }
+      ],
+      "answer": "静電誘導",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科・電流と電圧（下書きNSU3）",
+        "sourceFile": "kiso_rika_denryu.json"
+      }
+    },
+    {
+      "id": "kiso_rika_denryu-115",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "静電気と電流",
+      "prompt": "静電気が起きやすい天候は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "湿度が低いと摩擦帯電が起きやすくなります。冬の室内など。",
+      "choices": [
+        {
+          "value": "高温多湿",
+          "display": "高温多湿"
+        },
+        {
+          "value": "乾燥した日",
+          "display": "乾燥した日"
+        },
+        {
+          "value": "必ず雨天",
+          "display": "必ず雨天"
+        }
+      ],
+      "answer": "乾燥した日",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科・電流と電圧（下書きNSU3）",
+        "sourceFile": "kiso_rika_denryu.json"
+      }
+    },
+    {
+      "id": "kiso_rika_denryu-116",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "静電気と電流",
+      "prompt": "中性原子の電荷の和は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "正負の電荷が等しく打ち消し合います。電子と陽子の数が同じです。",
+      "choices": [
+        {
+          "value": "常に＋",
+          "display": "常に＋"
+        },
+        {
+          "value": "常に−",
+          "display": "常に−"
+        },
+        {
+          "value": "ゼロ",
+          "display": "ゼロ"
+        }
+      ],
+      "answer": "ゼロ",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科・電流と電圧（下書きNSU3）",
+        "sourceFile": "kiso_rika_denryu.json"
+      }
+    },
+    {
+      "id": "kiso_rika_denryu-117",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "静電気と電流",
+      "prompt": "電流の大きさは単位時間の？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "I=Q/t で定義されます。1Aは1秒に1Cです。",
+      "choices": [
+        {
+          "value": "抵抗の積",
+          "display": "抵抗の積"
+        },
+        {
+          "value": "電圧の積",
+          "display": "電圧の積"
+        },
+        {
+          "value": "通る電気量",
+          "display": "通る電気量"
+        }
+      ],
+      "answer": "通る電気量",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科・電流と電圧（下書きNSU3）",
+        "sourceFile": "kiso_rika_denryu.json"
+      }
+    },
+    {
+      "id": "kiso_rika_denryu-118",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "静電気と電流",
+      "prompt": "電圧は電気力を受けるときの？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "電位差が電圧です。単位はボルトです。",
+      "choices": [
+        {
+          "value": "電荷の総量",
+          "display": "電荷の総量"
+        },
+        {
+          "value": "抵抗の逆数",
+          "display": "抵抗の逆数"
+        },
+        {
+          "value": "電位の差",
+          "display": "電位の差"
+        }
+      ],
+      "answer": "電位の差",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科・電流と電圧（下書きNSU3）",
+        "sourceFile": "kiso_rika_denryu.json"
+      }
+    },
+    {
+      "id": "kiso_rika_denryu-119",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "静電気と電流",
+      "prompt": "乾電池は主に何の電流を作る？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "電池は一定方向に電流を流します。交流は向きが周期的に反転。",
+      "choices": [
+        {
+          "value": "交流",
+          "display": "交流"
+        },
+        {
+          "value": "どちらでも",
+          "display": "どちらでも"
+        },
+        {
+          "value": "直流",
+          "display": "直流"
+        }
+      ],
+      "answer": "直流",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科・電流と電圧（下書きNSU3）",
+        "sourceFile": "kiso_rika_denryu.json"
+      }
+    },
+    {
+      "id": "kiso_rika_denryu-120",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "静電気と電流",
+      "prompt": "感電では、体に流れる電流が大きいほど危険性は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "体に流れる電流が大きいほど危険性が高まります。",
+      "choices": [
+        {
+          "value": "低くなる",
+          "display": "低くなる"
+        },
+        {
+          "value": "高くなる",
+          "display": "高くなる"
+        },
+        {
+          "value": "変わらない",
+          "display": "変わらない"
+        }
+      ],
+      "answer": "高くなる",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科・電流と電圧（下書きNSU3）",
+        "sourceFile": "kiso_rika_denryu.json"
+      }
+    },
+    {
+      "id": "kiso_rika_denryu-121",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "静電気と電流",
+      "prompt": "ヒューズが切れるのは電流が？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "規定以上の電流で溶断します。電気火災を防ぎます。",
+      "choices": [
+        {
+          "value": "電圧が低いとき",
+          "display": "電圧が低いとき"
+        },
+        {
+          "value": "過大なとき",
+          "display": "過大なとき"
+        },
+        {
+          "value": "抵抗が小さいときだけ",
+          "display": "抵抗が小さいときだけ"
+        }
+      ],
+      "answer": "過大なとき",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科・電流と電圧（下書きNSU3）",
+        "sourceFile": "kiso_rika_denryu.json"
+      }
+    },
+    {
+      "id": "kiso_rika_denryu-122",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "静電気と電流",
+      "prompt": "建物の避雷針は雷電荷を？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "尖った導体で誘導し接地します。建物を雷から守ります。",
+      "choices": [
+        {
+          "value": "電圧を上げる",
+          "display": "電圧を上げる"
+        },
+        {
+          "value": "空中にためる",
+          "display": "空中にためる"
+        },
+        {
+          "value": "大地へ逃がす",
+          "display": "大地へ逃がす"
+        }
+      ],
+      "answer": "大地へ逃がす",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科・電流と電圧（下書きNSU3）",
+        "sourceFile": "kiso_rika_denryu.json"
+      }
+    },
+    {
+      "id": "kiso_rika_denryu-123",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "静電気と電流",
+      "prompt": "静電気の実験でよく使う摩擦素材は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "乾燥した絹やウールで摩擦帯電します。湿度が高いと帯電しにくい。",
+      "choices": [
+        {
+          "value": "油だけ",
+          "display": "油だけ"
+        },
+        {
+          "value": "水だけ",
+          "display": "水だけ"
+        },
+        {
+          "value": "乾いた布",
+          "display": "乾いた布"
+        }
+      ],
+      "answer": "乾いた布",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科・電流と電圧（下書きNSU3）",
+        "sourceFile": "kiso_rika_denryu.json"
+      }
+    },
+    {
+      "id": "kiso_rika_denryu-124",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "静電気と電流",
+      "prompt": "帯電体に触れて電荷が移る現象は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "接触で電荷が移動します。導体同士で起きやすいです。",
+      "choices": [
+        {
+          "value": "静電誘導",
+          "display": "静電誘導"
+        },
+        {
+          "value": "接触帯電",
+          "display": "接触帯電"
+        },
+        {
+          "value": "放電",
+          "display": "放電"
+        }
+      ],
+      "answer": "接触帯電",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科・電流と電圧（下書きNSU3）",
+        "sourceFile": "kiso_rika_denryu.json"
+      }
+    },
+    {
+      "id": "kiso_rika_denryu-125",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "静電気と電流",
+      "prompt": "金属の導線で電流が運ぶものは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "金属では自由電子が電荷を運びます。電子の向きと電流の向きは逆です。",
+      "choices": [
+        {
+          "value": "陽子だけ",
+          "display": "陽子だけ"
+        },
+        {
+          "value": "自由電子",
+          "display": "自由電子"
+        },
+        {
+          "value": "原子核",
+          "display": "原子核"
+        }
+      ],
+      "answer": "自由電子",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科・電流と電圧（下書きNSU3）",
+        "sourceFile": "kiso_rika_denryu.json"
+      }
+    },
+    {
+      "id": "kiso_rika_denryu-126",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "電流と磁界",
+      "prompt": "直線導線に電流を流すと周りに？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "電流はまわりに磁界を作ります。アンペールの法則の基礎です。",
+      "choices": [
+        {
+          "value": "圧力だけ",
+          "display": "圧力だけ"
+        },
+        {
+          "value": "磁界ができる",
+          "display": "磁界ができる"
+        },
+        {
+          "value": "光が出る",
+          "display": "光が出る"
+        }
+      ],
+      "answer": "磁界ができる",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科・電流と電圧（下書きNSU3）",
+        "sourceFile": "kiso_rika_denryu.json"
+      }
+    },
+    {
+      "id": "kiso_rika_denryu-127",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "電流と磁界",
+      "prompt": "右ねじの法則で親指は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "直線導線では親指を電流、曲げた指が磁界の向きです。",
+      "choices": [
+        {
+          "value": "導線の長さ",
+          "display": "導線の長さ"
+        },
+        {
+          "value": "磁界の向き",
+          "display": "磁界の向き"
+        },
+        {
+          "value": "電流の向き",
+          "display": "電流の向き"
+        }
+      ],
+      "answer": "電流の向き",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科・電流と電圧（下書きNSU3）",
+        "sourceFile": "kiso_rika_denryu.json"
+      }
+    },
+    {
+      "id": "kiso_rika_denryu-128",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "電流と磁界",
+      "prompt": "コイルに電流を流すと内部に？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "コイルは磁界をまとめて強めます。電磁石の原理です。",
+      "choices": [
+        {
+          "value": "圧力だけ",
+          "display": "圧力だけ"
+        },
+        {
+          "value": "強い磁界",
+          "display": "強い磁界"
+        },
+        {
+          "value": "電場だけ",
+          "display": "電場だけ"
+        }
+      ],
+      "answer": "強い磁界",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科・電流と電圧（下書きNSU3）",
+        "sourceFile": "kiso_rika_denryu.json"
+      }
+    },
+    {
+      "id": "kiso_rika_denryu-129",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "電流と磁界",
+      "prompt": "コイルの巻き数を2倍にすると磁界は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "巻き数が多いほど磁界が強くなります。鉄心でさらに強化。",
+      "choices": [
+        {
+          "value": "強くなる",
+          "display": "強くなる"
+        },
+        {
+          "value": "変わらない",
+          "display": "変わらない"
+        },
+        {
+          "value": "弱くなる",
+          "display": "弱くなる"
+        }
+      ],
+      "answer": "強くなる",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科・電流と電圧（下書きNSU3）",
+        "sourceFile": "kiso_rika_denryu.json"
+      }
+    },
+    {
+      "id": "kiso_rika_denryu-130",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "電流と磁界",
+      "prompt": "棒磁石のN極同士を近づけると？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "同じ極同士は反発します。異極は引き合います。",
+      "choices": [
+        {
+          "value": "変化しない",
+          "display": "変化しない"
+        },
+        {
+          "value": "引き合う",
+          "display": "引き合う"
+        },
+        {
+          "value": "反発する",
+          "display": "反発する"
+        }
+      ],
+      "answer": "反発する",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科・電流と電圧（下書きNSU3）",
+        "sourceFile": "kiso_rika_denryu.json"
+      }
+    },
+    {
+      "id": "kiso_rika_denryu-131",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "電流と磁界",
+      "prompt": "磁石の外側の磁力線の向きは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "外部ではNからSへ磁力線が向かいます。内部はSからNへ戻ります。",
+      "choices": [
+        {
+          "value": "N極からS極へ",
+          "display": "N極からS極へ"
+        },
+        {
+          "value": "閉じない",
+          "display": "閉じない"
+        },
+        {
+          "value": "S極からN極へ",
+          "display": "S極からN極へ"
+        }
+      ],
+      "answer": "N極からS極へ",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科・電流と電圧（下書きNSU3）",
+        "sourceFile": "kiso_rika_denryu.json"
+      }
+    },
+    {
+      "id": "kiso_rika_denryu-132",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "電流と磁界",
+      "prompt": "電磁石に鉄のコアを入れると磁力は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "鉄は磁化され磁界が強まります。ソレノイドに用います。",
+      "choices": [
+        {
+          "value": "弱くなる",
+          "display": "弱くなる"
+        },
+        {
+          "value": "強くなる",
+          "display": "強くなる"
+        },
+        {
+          "value": "消える",
+          "display": "消える"
+        }
+      ],
+      "answer": "強くなる",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科・電流と電圧（下書きNSU3）",
+        "sourceFile": "kiso_rika_denryu.json"
+      }
+    },
+    {
+      "id": "kiso_rika_denryu-133",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "電流と磁界",
+      "prompt": "コイルで右手の指を電流の向きに合わせたとき親指が指す極は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "電流の向きに右手の指を合わせると、親指がコイルのN極を指します。",
+      "choices": [
+        {
+          "value": "コイルのN極",
+          "display": "コイルのN極"
+        },
+        {
+          "value": "コイルのS極",
+          "display": "コイルのS極"
+        },
+        {
+          "value": "導線の長さ",
+          "display": "導線の長さ"
+        }
+      ],
+      "answer": "コイルのN極",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科・電流と電圧（下書きNSU3）",
+        "sourceFile": "kiso_rika_denryu.json"
+      }
+    },
+    {
+      "id": "kiso_rika_denryu-134",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "電流と磁界",
+      "prompt": "磁界を左手の人差し指、電流を中指の向きに合わせたとき、親指が示すものは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "左手の法則では親指が電流の受ける力の向きを示します。",
+      "choices": [
+        {
+          "value": "電流の大きさ",
+          "display": "電流の大きさ"
+        },
+        {
+          "value": "磁界の強さ",
+          "display": "磁界の強さ"
+        },
+        {
+          "value": "力の向き",
+          "display": "力の向き"
+        }
+      ],
+      "answer": "力の向き",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科・電流と電圧（下書きNSU3）",
+        "sourceFile": "kiso_rika_denryu.json"
+      }
+    },
+    {
+      "id": "kiso_rika_denryu-135",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "電流と磁界",
+      "prompt": "電流と磁界の向きを両方逆にすると力は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "両方同時に逆にすると力の向きは元に戻ります。片方だけ逆で力は反転。",
+      "choices": [
+        {
+          "value": "逆だけ",
+          "display": "逆だけ"
+        },
+        {
+          "value": "変わらない",
+          "display": "変わらない"
+        },
+        {
+          "value": "ゼロ",
+          "display": "ゼロ"
+        }
+      ],
+      "answer": "変わらない",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科・電流と電圧（下書きNSU3）",
+        "sourceFile": "kiso_rika_denryu.json"
+      }
+    },
+    {
+      "id": "kiso_rika_denryu-136",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "電流と磁界",
+      "prompt": "モーターでコイルに電流を流す理由は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "磁界中の電流に力が働き回転します。電磁誘導とは別現象。",
+      "choices": [
+        {
+          "value": "磁界で力を受ける",
+          "display": "磁界で力を受ける"
+        },
+        {
+          "value": "光を出す",
+          "display": "光を出す"
+        },
+        {
+          "value": "発熱だけ",
+          "display": "発熱だけ"
+        }
+      ],
+      "answer": "磁界で力を受ける",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科・電流と電圧（下書きNSU3）",
+        "sourceFile": "kiso_rika_denryu.json"
+      }
+    },
+    {
+      "id": "kiso_rika_denryu-137",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "電流と磁界",
+      "prompt": "発電機でコイルを回す理由は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "磁束変化で誘導起電力が生じます。電磁誘導の利用。",
+      "choices": [
+        {
+          "value": "抵抗を増やす",
+          "display": "抵抗を増やす"
+        },
+        {
+          "value": "消費電力を増やす",
+          "display": "消費電力を増やす"
+        },
+        {
+          "value": "誘導電流を作る",
+          "display": "誘導電流を作る"
+        }
+      ],
+      "answer": "誘導電流を作る",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科・電流と電圧（下書きNSU3）",
+        "sourceFile": "kiso_rika_denryu.json"
+      }
+    },
+    {
+      "id": "kiso_rika_denryu-138",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "電流と磁界",
+      "prompt": "誘導電流を大きくする方法は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "磁束変化が速いほど大きい誘導電流。コイルの巻き数増も有効。",
+      "choices": [
+        {
+          "value": "導線を細く",
+          "display": "導線を細く"
+        },
+        {
+          "value": "磁石を速く動かす",
+          "display": "磁石を速く動かす"
+        },
+        {
+          "value": "ゆっくり動かす",
+          "display": "ゆっくり動かす"
+        }
+      ],
+      "answer": "磁石を速く動かす",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科・電流と電圧（下書きNSU3）",
+        "sourceFile": "kiso_rika_denryu.json"
+      }
+    },
+    {
+      "id": "kiso_rika_denryu-139",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "電流と磁界",
+      "prompt": "磁石の上にまいて磁力線を見る粉は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "鉄粉は磁力線の様子を示します。磁界の可視化に使います。",
+      "choices": [
+        {
+          "value": "鉄粉",
+          "display": "鉄粉"
+        },
+        {
+          "value": "砂だけ",
+          "display": "砂だけ"
+        },
+        {
+          "value": "石灰",
+          "display": "石灰"
+        }
+      ],
+      "answer": "鉄粉",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科・電流と電圧（下書きNSU3）",
+        "sourceFile": "kiso_rika_denryu.json"
+      }
+    },
+    {
+      "id": "kiso_rika_denryu-140",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "電流と磁界",
+      "prompt": "地球の磁界で針のN極が指す方向は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "地球は大きな磁石のような磁界です。羅針盤の原理。",
+      "choices": [
+        {
+          "value": "南の方",
+          "display": "南の方"
+        },
+        {
+          "value": "北の方",
+          "display": "北の方"
+        },
+        {
+          "value": "東の方",
+          "display": "東の方"
+        }
+      ],
+      "answer": "北の方",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科・電流と電圧（下書きNSU3）",
+        "sourceFile": "kiso_rika_denryu.json"
+      }
+    },
+    {
+      "id": "kiso_rika_denryu-141",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "電流と磁界",
+      "prompt": "リレーは何を利用して接点を切り替える？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "小電流の電磁石で大電流を制御。遠隔制御に使います。",
+      "choices": [
+        {
+          "value": "光電池",
+          "display": "光電池"
+        },
+        {
+          "value": "静電気",
+          "display": "静電気"
+        },
+        {
+          "value": "電磁石",
+          "display": "電磁石"
+        }
+      ],
+      "answer": "電磁石",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科・電流と電圧（下書きNSU3）",
+        "sourceFile": "kiso_rika_denryu.json"
+      }
+    },
+    {
+      "id": "kiso_rika_denryu-142",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "電流と磁界",
+      "prompt": "検流計のゼロ点は電流が？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "針が0なら電流の釣り合いです。ブリッジ測定などに。",
+      "choices": [
+        {
+          "value": "交互",
+          "display": "交互"
+        },
+        {
+          "value": "最大",
+          "display": "最大"
+        },
+        {
+          "value": "流れない",
+          "display": "流れない"
+        }
+      ],
+      "answer": "流れない",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科・電流と電圧（下書きNSU3）",
+        "sourceFile": "kiso_rika_denryu.json"
+      }
+    },
+    {
+      "id": "kiso_rika_denryu-143",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "電流と磁界",
+      "prompt": "直流モーターの回転を速くするには？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "電圧上がれば電流・力が増え回転が速く。負荷にも依存。",
+      "choices": [
+        {
+          "value": "抵抗を増やす",
+          "display": "抵抗を増やす"
+        },
+        {
+          "value": "コイルを外す",
+          "display": "コイルを外す"
+        },
+        {
+          "value": "電圧を上げる",
+          "display": "電圧を上げる"
+        }
+      ],
+      "answer": "電圧を上げる",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科・電流と電圧（下書きNSU3）",
+        "sourceFile": "kiso_rika_denryu.json"
+      }
+    },
+    {
+      "id": "kiso_rika_denryu-144",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "電流と磁界",
+      "prompt": "永久磁石と電磁石の違いは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "永久磁石は電流なしで磁界を保ちます。電磁石は電源が必要。",
+      "choices": [
+        {
+          "value": "必ず鉄か",
+          "display": "必ず鉄か"
+        },
+        {
+          "value": "必ずコイルか",
+          "display": "必ずコイルか"
+        },
+        {
+          "value": "電流不要か",
+          "display": "電流不要か"
+        }
+      ],
+      "answer": "電流不要か",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科・電流と電圧（下書きNSU3）",
+        "sourceFile": "kiso_rika_denryu.json"
+      }
+    },
+    {
+      "id": "kiso_rika_denryu-145",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "電流と磁界",
+      "prompt": "磁石のN極をコイルに近づけると、コイルに生じる電圧は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "磁石をコイルに近づけると磁界が変化し、誘導起電力が生じます。",
+      "choices": [
+        {
+          "value": "抵抗だけ",
+          "display": "抵抗だけ"
+        },
+        {
+          "value": "電圧は生じない",
+          "display": "電圧は生じない"
+        },
+        {
+          "value": "誘導起電力",
+          "display": "誘導起電力"
+        }
+      ],
+      "answer": "誘導起電力",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科・電流と電圧（下書きNSU3）",
+        "sourceFile": "kiso_rika_denryu.json"
+      }
+    },
+    {
+      "id": "kiso_rika_denryu-146",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "電流と磁界",
+      "prompt": "ブレーカーは過電流で？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "大電流を検出して遮断します。ヒューズの再利用型に近い。",
+      "choices": [
+        {
+          "value": "電圧を上げる",
+          "display": "電圧を上げる"
+        },
+        {
+          "value": "回路を開く",
+          "display": "回路を開く"
+        },
+        {
+          "value": "抵抗を下げる",
+          "display": "抵抗を下げる"
+        }
+      ],
+      "answer": "回路を開く",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科・電流と電圧（下書きNSU3）",
+        "sourceFile": "kiso_rika_denryu.json"
+      }
+    },
+    {
+      "id": "kiso_rika_denryu-147",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "電流と磁界",
+      "prompt": "コイルの向きを変えず電流だけ逆にすると磁界は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "電流の向きで磁界の向きが決まります。右手のルールで確認。",
+      "choices": [
+        {
+          "value": "消える",
+          "display": "消える"
+        },
+        {
+          "value": "2倍",
+          "display": "2倍"
+        },
+        {
+          "value": "向きが逆",
+          "display": "向きが逆"
+        }
+      ],
+      "answer": "向きが逆",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科・電流と電圧（下書きNSU3）",
+        "sourceFile": "kiso_rika_denryu.json"
+      }
+    },
+    {
+      "id": "kiso_rika_denryu-148",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "電流と磁界",
+      "prompt": "直線導線の磁界は導線の周りで？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "導線まわりに円状の磁力線。距離が遠いほど弱い。",
+      "choices": [
+        {
+          "value": "同心円状",
+          "display": "同心円状"
+        },
+        {
+          "value": "平行直線",
+          "display": "平行直線"
+        },
+        {
+          "value": "放射状だけ",
+          "display": "放射状だけ"
+        }
+      ],
+      "answer": "同心円状",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科・電流と電圧（下書きNSU3）",
+        "sourceFile": "kiso_rika_denryu.json"
+      }
+    },
+    {
+      "id": "kiso_rika_denryu-149",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "電流と磁界",
+      "prompt": "軟鉄を使った電磁石は、電流を止めると磁力が？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "軟鉄は電流を止めると磁力が弱くなります。",
+      "choices": [
+        {
+          "value": "強くなる",
+          "display": "強くなる"
+        },
+        {
+          "value": "変わらない",
+          "display": "変わらない"
+        },
+        {
+          "value": "弱くなる",
+          "display": "弱くなる"
+        }
+      ],
+      "answer": "弱くなる",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科・電流と電圧（下書きNSU3）",
+        "sourceFile": "kiso_rika_denryu.json"
+      }
+    },
+    {
+      "id": "kiso_rika_denryu-150",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "電流と磁界",
+      "prompt": "電流が流れていない導線のまわりの磁界は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "電流がなければ磁界はありません。静磁界は別問題。",
+      "choices": [
+        {
+          "value": "常にN極",
+          "display": "常にN極"
+        },
+        {
+          "value": "ほぼゼロ",
+          "display": "ほぼゼロ"
+        },
+        {
+          "value": "常に強い",
+          "display": "常に強い"
+        }
+      ],
+      "answer": "ほぼゼロ",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2理科・電流と電圧（下書きNSU3）",
+        "sourceFile": "kiso_rika_denryu.json"
+      }
+    }
+  ]
+}

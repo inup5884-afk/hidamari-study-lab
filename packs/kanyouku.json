@@ -1,0 +1,3000 @@
+{
+  "schemaVersion": 1,
+  "pack": {
+    "id": "study.content.kanyouku",
+    "version": 1,
+    "title": "慣用句",
+    "mode": "single",
+    "gradeBand": [
+      "中2",
+      "中3",
+      "高1"
+    ],
+    "settings": {
+      "choiceCount": 3,
+      "shuffleEachPresentation": true
+    },
+    "source": {
+      "path": "content/kanyouku.json",
+      "adoptionStatus": "DONE"
+    }
+  },
+  "items": [
+    {
+      "id": "kanyouku-001",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "体",
+      "prompt": "【手を焼く】の意味は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「手を焼く」は、火を扱うと手を焼いて困ることから、手に負えず扱いに困ることを表します。",
+      "choices": [
+        {
+          "value": "扱いに困って持て余す",
+          "display": "扱いに困って持て余す"
+        },
+        {
+          "value": "面倒な仕事をほかの人に任せる",
+          "display": "面倒な仕事をほかの人に任せる"
+        },
+        {
+          "value": "熱い物に触れてやけどをする",
+          "display": "熱い物に触れてやけどをする"
+        }
+      ],
+      "answer": "扱いに困って持て余す",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学国語教科書・一般的な国語辞典（『明鏡国語辞典』など）",
+        "sourceFile": "kanyouku.json"
+      }
+    },
+    {
+      "id": "kanyouku-002",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "体",
+      "prompt": "「当然すべき手間を省いていいかげんにする」を表す慣用句は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「手を抜く」は、力を入れるべき作業の工程を省いて雑に済ませることを指します。「手をこまねく」は傍観して何もしないことです。",
+      "choices": [
+        {
+          "value": "手をこまねく",
+          "display": "手をこまねく"
+        },
+        {
+          "value": "手を抜く",
+          "display": "手を抜く"
+        },
+        {
+          "value": "手を切る",
+          "display": "手を切る"
+        }
+      ],
+      "answer": "手を抜く",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学国語教科書・一般的な国語辞典（『明鏡国語辞典』など）",
+        "sourceFile": "kanyouku.json"
+      }
+    },
+    {
+      "id": "kanyouku-003",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "体",
+      "prompt": "【足を引っ張る】の意味は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「足を引っ張る」は、進もうとする相手の足を後ろから引くように、他人の努力や成功を妨害することを表します。",
+      "choices": [
+        {
+          "value": "疲れて動けなくなった人を助ける",
+          "display": "疲れて動けなくなった人を助ける"
+        },
+        {
+          "value": "後ろから急いで追いかける",
+          "display": "後ろから急いで追いかける"
+        },
+        {
+          "value": "他人の行動や成功を邪魔する",
+          "display": "他人の行動や成功を邪魔する"
+        }
+      ],
+      "answer": "他人の行動や成功を邪魔する",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学国語教科書・一般的な国語辞典（『明鏡国語辞典』など）",
+        "sourceFile": "kanyouku.json"
+      }
+    },
+    {
+      "id": "kanyouku-004",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "体",
+      "prompt": "「誇らしくて得意な気持ちになる」を表す慣用句は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「鼻が高い」は、自分や身内の活躍などを誇らしく思い、得意になる様子を表します。「鼻につく」は飽きて嫌になることです。",
+      "choices": [
+        {
+          "value": "鼻が高い",
+          "display": "鼻が高い"
+        },
+        {
+          "value": "鼻につく",
+          "display": "鼻につく"
+        },
+        {
+          "value": "鼻にかける",
+          "display": "鼻にかける"
+        }
+      ],
+      "answer": "鼻が高い",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学国語教科書・一般的な国語辞典（『明鏡国語辞典』など）",
+        "sourceFile": "kanyouku.json"
+      }
+    },
+    {
+      "id": "kanyouku-005",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "体",
+      "prompt": "【頭が固い】の意味は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「頭が固い」は、自分の考え方や常識にとらわれて、新しい意見や状況に柔軟に合わせられない様子を指します。",
+      "choices": [
+        {
+          "value": "計算や暗記をすばやくこなす",
+          "display": "計算や暗記をすばやくこなす"
+        },
+        {
+          "value": "考えに柔軟性がなく融通がきかない",
+          "display": "考えに柔軟性がなく融通がきかない"
+        },
+        {
+          "value": "物事を忘れにくくしっかり覚えている",
+          "display": "物事を忘れにくくしっかり覚えている"
+        }
+      ],
+      "answer": "考えに柔軟性がなく融通がきかない",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学国語教科書・一般的な国語辞典（『明鏡国語辞典』など）",
+        "sourceFile": "kanyouku.json"
+      }
+    },
+    {
+      "id": "kanyouku-006",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "体",
+      "prompt": "「秘密や人のうわさなどをすぐしゃべってしまう」を表す慣用句は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「口が軽い」は秘密などをすぐ人に話す性質です。「口を挟む」は会話に割り込むこと、「口を揃える」は複数人が同じことを言うことです。",
+      "choices": [
+        {
+          "value": "口を挟む",
+          "display": "口を挟む"
+        },
+        {
+          "value": "口を揃える",
+          "display": "口を揃える"
+        },
+        {
+          "value": "口が軽い",
+          "display": "口が軽い"
+        }
+      ],
+      "answer": "口が軽い",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学国語教科書・一般的な国語辞典（『明鏡国語辞典』など）",
+        "sourceFile": "kanyouku.json"
+      }
+    },
+    {
+      "id": "kanyouku-007",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "体",
+      "prompt": "【顔が利く】の意味は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「顔が利く」は、その人の信用や発言力によって頼みごとが聞き入れられたり、融通がきいたりすることを指します。",
+      "choices": [
+        {
+          "value": "信用や影響力があり物事が思いどおりに通る",
+          "display": "信用や影響力があり物事が思いどおりに通る"
+        },
+        {
+          "value": "人の顔と名前を一度で覚えられる",
+          "display": "人の顔と名前を一度で覚えられる"
+        },
+        {
+          "value": "笑顔が多く誰とでもすぐ打ち解ける",
+          "display": "笑顔が多く誰とでもすぐ打ち解ける"
+        }
+      ],
+      "answer": "信用や影響力があり物事が思いどおりに通る",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学国語教科書・一般的な国語辞典（『明鏡国語辞典』など）",
+        "sourceFile": "kanyouku.json"
+      }
+    },
+    {
+      "id": "kanyouku-008",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "体",
+      "prompt": "「まだかまだかと心待ちにして待つ」を表す慣用句は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「首を長くする」は、待ち遠しくて首を伸ばして遠くを見るように、期待して待ちわびる様子を表します。",
+      "choices": [
+        {
+          "value": "首をかしげる",
+          "display": "首をかしげる"
+        },
+        {
+          "value": "首を長くする",
+          "display": "首を長くする"
+        },
+        {
+          "value": "首が回らない",
+          "display": "首が回らない"
+        }
+      ],
+      "answer": "首を長くする",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学国語教科書・一般的な国語辞典（『明鏡国語辞典』など）",
+        "sourceFile": "kanyouku.json"
+      }
+    },
+    {
+      "id": "kanyouku-009",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "動物",
+      "prompt": "【猫をかぶる】の意味は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「猫をかぶる」は、本当の性格を隠して、猫のようにおとなしく無害そうなふりをする様子を表します。",
+      "choices": [
+        {
+          "value": "寒さを防ぐために頭から布をかぶる",
+          "display": "寒さを防ぐために頭から布をかぶる"
+        },
+        {
+          "value": "本性を隠しておとなしく上品そうに振る舞う",
+          "display": "本性を隠しておとなしく上品そうに振る舞う"
+        },
+        {
+          "value": "気まぐれに態度をころころ変える",
+          "display": "気まぐれに態度をころころ変える"
+        }
+      ],
+      "answer": "本性を隠しておとなしく上品そうに振る舞う",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学国語教科書・一般的な国語辞典（『明鏡国語辞典』など）",
+        "sourceFile": "kanyouku.json"
+      }
+    },
+    {
+      "id": "kanyouku-010",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "動物",
+      "prompt": "「本当は起きているのに、寝ているふりをすること」を表す慣用句は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「狸寝入り」は、タヌキが驚いたときに動かなくなり死んだふりをすることから、実際は起きているのに寝たふりをすることをいいます。",
+      "choices": [
+        {
+          "value": "犬の遠吠え",
+          "display": "犬の遠吠え"
+        },
+        {
+          "value": "蛙の面に水",
+          "display": "蛙の面に水"
+        },
+        {
+          "value": "狸寝入り",
+          "display": "狸寝入り"
+        }
+      ],
+      "answer": "狸寝入り",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学国語教科書・一般的な国語辞典（『明鏡国語辞典』など）",
+        "sourceFile": "kanyouku.json"
+      }
+    },
+    {
+      "id": "kanyouku-011",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "動物",
+      "prompt": "【羽を伸ばす】の意味は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「羽を伸ばす」は、かごの中の鳥が外に出て羽を広げるように、厳しい決まりや気遣いから解放されて自由にくつろぐ様子です。",
+      "choices": [
+        {
+          "value": "窮屈な束縛から離れてのびのびと過ごす",
+          "display": "窮屈な束縛から離れてのびのびと過ごす"
+        },
+        {
+          "value": "高い場所から勢いよく飛び立つ",
+          "display": "高い場所から勢いよく飛び立つ"
+        },
+        {
+          "value": "調子に乗って周囲に迷惑をかける",
+          "display": "調子に乗って周囲に迷惑をかける"
+        }
+      ],
+      "answer": "窮屈な束縛から離れてのびのびと過ごす",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学国語教科書・一般的な国語辞典（『明鏡国語辞典』など）",
+        "sourceFile": "kanyouku.json"
+      }
+    },
+    {
+      "id": "kanyouku-012",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "動物",
+      "prompt": "「隠していた本性や秘密をうっかり表に出す」を表す慣用句は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「尻尾を出す」は、化けそこねた動物がしっぽを見せてしまうように、隠していた正体や悪事がうっかり露見することを指します。",
+      "choices": [
+        {
+          "value": "尻尾を巻く",
+          "display": "尻尾を巻く"
+        },
+        {
+          "value": "尻尾を出す",
+          "display": "尻尾を出す"
+        },
+        {
+          "value": "尻馬に乗る",
+          "display": "尻馬に乗る"
+        }
+      ],
+      "answer": "尻尾を出す",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学国語教科書・一般的な国語辞典（『明鏡国語辞典』など）",
+        "sourceFile": "kanyouku.json"
+      }
+    },
+    {
+      "id": "kanyouku-013",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "動物",
+      "prompt": "【尻尾を巻く】の意味は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「尻尾を巻く」は、犬などが負けて恐れをなし、しっぽを足のあいだに丸め込んで逃げ出す様子から、降参して引き下がることを表します。",
+      "choices": [
+        {
+          "value": "相手に喜ばれてしっぽを振る",
+          "display": "相手に喜ばれてしっぽを振る"
+        },
+        {
+          "value": "後ろを振り返らずに全力で追う",
+          "display": "後ろを振り返らずに全力で追う"
+        },
+        {
+          "value": "負けたことを認めて引き下がる・逃げ出す",
+          "display": "負けたことを認めて引き下がる・逃げ出す"
+        }
+      ],
+      "answer": "負けたことを認めて引き下がる・逃げ出す",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学国語教科書・一般的な国語辞典（『明鏡国語辞典』など）",
+        "sourceFile": "kanyouku.json"
+      }
+    },
+    {
+      "id": "kanyouku-014",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "動物",
+      "prompt": "「いまにも絶えそうなほどかすかで弱りきった状態」を表す慣用句は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「虫の息」は、小さな虫の呼吸のように極めて弱々しく、いまにも命や勢いが尽きそうな状態を指します。",
+      "choices": [
+        {
+          "value": "虫の息",
+          "display": "虫の息"
+        },
+        {
+          "value": "虫の知らせ",
+          "display": "虫の知らせ"
+        },
+        {
+          "value": "虫のいい",
+          "display": "虫のいい"
+        }
+      ],
+      "answer": "虫の息",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学国語教科書・一般的な国語辞典（『明鏡国語辞典』など）",
+        "sourceFile": "kanyouku.json"
+      }
+    },
+    {
+      "id": "kanyouku-015",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "動物",
+      "prompt": "【虫が好かない】の意味は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "昔の人は心の中の感情を「虫」の働きととらえたため、「虫が好かない」で明確な理由はなくとも生理的に嫌いだという意味になります。",
+      "choices": [
+        {
+          "value": "小さな生き物をこわがって避ける",
+          "display": "小さな生き物をこわがって避ける"
+        },
+        {
+          "value": "はっきりした理由はないがなんとなく嫌いだ",
+          "display": "はっきりした理由はないがなんとなく嫌いだ"
+        },
+        {
+          "value": "思いどおりにならずイライラしている",
+          "display": "思いどおりにならずイライラしている"
+        }
+      ],
+      "answer": "はっきりした理由はないがなんとなく嫌いだ",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学国語教科書・一般的な国語辞典（『明鏡国語辞典』など）",
+        "sourceFile": "kanyouku.json"
+      }
+    },
+    {
+      "id": "kanyouku-016",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "動物",
+      "prompt": "「何か普段と違うことや不吉な出来事が起きそうな予感」を表す慣用句は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「虫の知らせ」は、体の中にいるとされる虫が何かを知らせてくれるように、根拠はなくても異変を感じ取る予感のことです。",
+      "choices": [
+        {
+          "value": "虫が好かない",
+          "display": "虫が好かない"
+        },
+        {
+          "value": "虫の居所が悪い",
+          "display": "虫の居所が悪い"
+        },
+        {
+          "value": "虫の知らせ",
+          "display": "虫の知らせ"
+        }
+      ],
+      "answer": "虫の知らせ",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学国語教科書・一般的な国語辞典（『明鏡国語辞典』など）",
+        "sourceFile": "kanyouku.json"
+      }
+    },
+    {
+      "id": "kanyouku-017",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "気持ち",
+      "prompt": "【胸をなで下ろす】の意味は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「胸をなで下ろす」は、不安や緊張で張りつめていた胸をなでて落ち着けることから、気がかりが消えて安心する様子を表します。",
+      "choices": [
+        {
+          "value": "心配事がなくなってほっと安心する",
+          "display": "心配事がなくなってほっと安心する"
+        },
+        {
+          "value": "悲しみをこらえて胸を押さえる",
+          "display": "悲しみをこらえて胸を押さえる"
+        },
+        {
+          "value": "緊張して鼓動が速くなる",
+          "display": "緊張して鼓動が速くなる"
+        }
+      ],
+      "answer": "心配事がなくなってほっと安心する",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学国語教科書・一般的な国語辞典（『明鏡国語辞典』など）",
+        "sourceFile": "kanyouku.json"
+      }
+    },
+    {
+      "id": "kanyouku-018",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "気持ち",
+      "prompt": "「悲しみや同情などで心が苦しくなる」を表す慣用句は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「胸が痛む」は、人の不幸を知ったり自分の失敗を悔やんだりして、心が締めつけられるように苦しく感じることをいいます。",
+      "choices": [
+        {
+          "value": "胸を張る",
+          "display": "胸を張る"
+        },
+        {
+          "value": "胸が痛む",
+          "display": "胸が痛む"
+        },
+        {
+          "value": "胸が躍る",
+          "display": "胸が躍る"
+        }
+      ],
+      "answer": "胸が痛む",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学国語教科書・一般的な国語辞典（『明鏡国語辞典』など）",
+        "sourceFile": "kanyouku.json"
+      }
+    },
+    {
+      "id": "kanyouku-019",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "気持ち",
+      "prompt": "【胸を張る】の意味は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「胸を張る」は、後ろめたいところがなく自分の行いに自信をもって堂々と振る舞う様子を表します。",
+      "choices": [
+        {
+          "value": "深呼吸をして気持ちを落ち着ける",
+          "display": "深呼吸をして気持ちを落ち着ける"
+        },
+        {
+          "value": "相手に対して威嚇するような態度をとる",
+          "display": "相手に対して威嚇するような態度をとる"
+        },
+        {
+          "value": "誇りや自信をもって堂々とする",
+          "display": "誇りや自信をもって堂々とする"
+        }
+      ],
+      "answer": "誇りや自信をもって堂々とする",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学国語教科書・一般的な国語辞典（『明鏡国語辞典』など）",
+        "sourceFile": "kanyouku.json"
+      }
+    },
+    {
+      "id": "kanyouku-020",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "気持ち",
+      "prompt": "「心配や不安で心が落ち着かないようす」を表す慣用句は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「気が気でない」は、心配事が頭から離れず、生きた心地がしないほどそわそわして落ち着かない状態を表します。",
+      "choices": [
+        {
+          "value": "気が気でない",
+          "display": "気が気でない"
+        },
+        {
+          "value": "気が重い",
+          "display": "気が重い"
+        },
+        {
+          "value": "気が長い",
+          "display": "気が長い"
+        }
+      ],
+      "answer": "気が気でない",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学国語教科書・一般的な国語辞典（『明鏡国語辞典』など）",
+        "sourceFile": "kanyouku.json"
+      }
+    },
+    {
+      "id": "kanyouku-021",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "気持ち",
+      "prompt": "【気が重い】の意味は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「気が重い」は、気がかりな用事や気乗りのしない仕事を前にして、心が沈み気持ちが乗らない様子を指します。",
+      "choices": [
+        {
+          "value": "物事を決めるのが遅くて優柔不断だ",
+          "display": "物事を決めるのが遅くて優柔不断だ"
+        },
+        {
+          "value": "嫌なことや心配事があり気分が晴れない",
+          "display": "嫌なことや心配事があり気分が晴れない"
+        },
+        {
+          "value": "疲れすぎて眠りたくなっている",
+          "display": "疲れすぎて眠りたくなっている"
+        }
+      ],
+      "answer": "嫌なことや心配事があり気分が晴れない",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学国語教科書・一般的な国語辞典（『明鏡国語辞典』など）",
+        "sourceFile": "kanyouku.json"
+      }
+    },
+    {
+      "id": "kanyouku-022",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "気持ち",
+      "prompt": "「あまりの美しさや魅力に強く引きつけられる」を表す慣用句は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「心を奪われる」は、すばらしい作品や景色などにすっかり見とれて夢中になることを表します。",
+      "choices": [
+        {
+          "value": "心を入れ替える",
+          "display": "心を入れ替える"
+        },
+        {
+          "value": "心を砕く",
+          "display": "心を砕く"
+        },
+        {
+          "value": "心を奪われる",
+          "display": "心を奪われる"
+        }
+      ],
+      "answer": "心を奪われる",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学国語教科書・一般的な国語辞典（『明鏡国語辞典』など）",
+        "sourceFile": "kanyouku.json"
+      }
+    },
+    {
+      "id": "kanyouku-023",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "気持ち",
+      "prompt": "【腹をくくる】の意味は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「腹をくくる」は、どんな結果になっても受け入れると心を固め、迷いを捨てて覚悟を決めることを表します。",
+      "choices": [
+        {
+          "value": "どうなっても構わないと覚悟を決める",
+          "display": "どうなっても構わないと覚悟を決める"
+        },
+        {
+          "value": "おなかが空いて力が抜ける",
+          "display": "おなかが空いて力が抜ける"
+        },
+        {
+          "value": "怒りを我慢して黙り込む",
+          "display": "怒りを我慢して黙り込む"
+        }
+      ],
+      "answer": "どうなっても構わないと覚悟を決める",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学国語教科書・一般的な国語辞典（『明鏡国語辞典』など）",
+        "sourceFile": "kanyouku.json"
+      }
+    },
+    {
+      "id": "kanyouku-024",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "気持ち",
+      "prompt": "「期待や興奮で気持ちがわくわくと高ぶる」を表す慣用句は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「血が騒ぐ」は、勝負や冒険などを前にして気持ちが高ぶり、じっとしていられないほどわくわくする様子を表します。",
+      "choices": [
+        {
+          "value": "血の気が引く",
+          "display": "血の気が引く"
+        },
+        {
+          "value": "血が騒ぐ",
+          "display": "血が騒ぐ"
+        },
+        {
+          "value": "血も涙もない",
+          "display": "血も涙もない"
+        }
+      ],
+      "answer": "血が騒ぐ",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学国語教科書・一般的な国語辞典（『明鏡国語辞典』など）",
+        "sourceFile": "kanyouku.json"
+      }
+    },
+    {
+      "id": "kanyouku-025",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "ふるまい",
+      "prompt": "【羽目を外す】の意味は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「羽目を外す」は、節度を守る範囲から外れて、行動や言動が度を越すことです。",
+      "choices": [
+        {
+          "value": "調子に乗って度を越した言動をする",
+          "display": "調子に乗って度を越した言動をする"
+        },
+        {
+          "value": "約束の時間をうっかり忘れる",
+          "display": "約束の時間をうっかり忘れる"
+        },
+        {
+          "value": "失敗を恐れて引きこもる",
+          "display": "失敗を恐れて引きこもる"
+        }
+      ],
+      "answer": "調子に乗って度を越した言動をする",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学国語教科書・一般的な国語辞典（『明鏡国語辞典』など）",
+        "sourceFile": "kanyouku.json"
+      }
+    },
+    {
+      "id": "kanyouku-026",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "ふるまい",
+      "prompt": "「目的地へ行く途中で、ほかのことに気を取られて時間を費やす」を表す慣用句は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「道草を食う」は、馬が道端の草を食べて進まなくなる様子から、寄り道などをして時間を無駄にすることを表します。",
+      "choices": [
+        {
+          "value": "足元を見る",
+          "display": "足元を見る"
+        },
+        {
+          "value": "道草を食う",
+          "display": "道草を食う"
+        },
+        {
+          "value": "水を差す",
+          "display": "水を差す"
+        }
+      ],
+      "answer": "道草を食う",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学国語教科書・一般的な国語辞典（『明鏡国語辞典』など）",
+        "sourceFile": "kanyouku.json"
+      }
+    },
+    {
+      "id": "kanyouku-027",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "ふるまい",
+      "prompt": "【油を売る】の意味は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「油を売る」は、仕事を怠けてむだに時間を過ごすことです。油を量るのに時間がかかったことに由来するともいわれます。",
+      "choices": [
+        {
+          "value": "商売がうまくいって利益を上げる",
+          "display": "商売がうまくいって利益を上げる"
+        },
+        {
+          "value": "人の機嫌をとるために贈り物をする",
+          "display": "人の機嫌をとるために贈り物をする"
+        },
+        {
+          "value": "仕事の途中で無駄話をして時間を費やす",
+          "display": "仕事の途中で無駄話をして時間を費やす"
+        }
+      ],
+      "answer": "仕事の途中で無駄話をして時間を費やす",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学国語教科書・一般的な国語辞典（『明鏡国語辞典』など）",
+        "sourceFile": "kanyouku.json"
+      }
+    },
+    {
+      "id": "kanyouku-028",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "ふるまい",
+      "prompt": "「相手の話に合わせてうなずいたり受け答えしたりする」を表す慣用句は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「相槌を打つ」は、鍛冶職人が二人で交互に槌を打つように、相手の話に調子を合わせて返事やうなずきをすることです。",
+      "choices": [
+        {
+          "value": "相槌を打つ",
+          "display": "相槌を打つ"
+        },
+        {
+          "value": "先手を打つ",
+          "display": "先手を打つ"
+        },
+        {
+          "value": "太鼓判を押す",
+          "display": "太鼓判を押す"
+        }
+      ],
+      "answer": "相槌を打つ",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学国語教科書・一般的な国語辞典（『明鏡国語辞典』など）",
+        "sourceFile": "kanyouku.json"
+      }
+    },
+    {
+      "id": "kanyouku-029",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "ふるまい",
+      "prompt": "【先手を打つ】の意味は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「先手を打つ」は、囲碁や将棋で先に打つことから、相手より先に手配や行動を起こして主導権を握ることを表します。",
+      "choices": [
+        {
+          "value": "勝負のあとで相手に握手を求める",
+          "display": "勝負のあとで相手に握手を求める"
+        },
+        {
+          "value": "相手が動く前にこちらから仕掛けて有利にする",
+          "display": "相手が動く前にこちらから仕掛けて有利にする"
+        },
+        {
+          "value": "順番をゆずって後から行動する",
+          "display": "順番をゆずって後から行動する"
+        }
+      ],
+      "answer": "相手が動く前にこちらから仕掛けて有利にする",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学国語教科書・一般的な国語辞典（『明鏡国語辞典』など）",
+        "sourceFile": "kanyouku.json"
+      }
+    },
+    {
+      "id": "kanyouku-030",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "ふるまい",
+      "prompt": "「落ち着いてじっくりと物事に取り組む」を表す慣用句は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「腰を据える」は、腰をどっしり落ち着けて、あわてず本格的に物事に取りかかる様子を表します。",
+      "choices": [
+        {
+          "value": "腰を折る",
+          "display": "腰を折る"
+        },
+        {
+          "value": "腰が軽い",
+          "display": "腰が軽い"
+        },
+        {
+          "value": "腰を据える",
+          "display": "腰を据える"
+        }
+      ],
+      "answer": "腰を据える",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学国語教科書・一般的な国語辞典（『明鏡国語辞典』など）",
+        "sourceFile": "kanyouku.json"
+      }
+    },
+    {
+      "id": "kanyouku-031",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "ふるまい",
+      "prompt": "【口を挟む】の意味は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「口を挟む」は、話し手の言葉に自分の言葉を差し入れるように、会話へ横から割り込むことです。",
+      "choices": [
+        {
+          "value": "人が話している途中に横から割り込んで意見を言う",
+          "display": "人が話している途中に横から割り込んで意見を言う"
+        },
+        {
+          "value": "言いたいことを我慢して黙り込む",
+          "display": "言いたいことを我慢して黙り込む"
+        },
+        {
+          "value": "おいしい物を一口だけ味見する",
+          "display": "おいしい物を一口だけ味見する"
+        }
+      ],
+      "answer": "人が話している途中に横から割り込んで意見を言う",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学国語教科書・一般的な国語辞典（『明鏡国語辞典』など）",
+        "sourceFile": "kanyouku.json"
+      }
+    },
+    {
+      "id": "kanyouku-032",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "ふるまい",
+      "prompt": "「その場にいるみんなが同じ意見や言葉を言う」を表す慣用句は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「口を揃える」は、大勢の人がまるで声を合わせたかのように、同じ意見や感想を述べる様子を表します。",
+      "choices": [
+        {
+          "value": "口を酸っぱくする",
+          "display": "口を酸っぱくする"
+        },
+        {
+          "value": "口を揃える",
+          "display": "口を揃える"
+        },
+        {
+          "value": "口を閉ざす",
+          "display": "口を閉ざす"
+        }
+      ],
+      "answer": "口を揃える",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学国語教科書・一般的な国語辞典（『明鏡国語辞典』など）",
+        "sourceFile": "kanyouku.json"
+      }
+    },
+    {
+      "id": "kanyouku-033",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "体",
+      "prompt": "【耳が痛い】の意味は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「耳が痛い」は、相手から指摘されたことがまさに自分の短所や落ち度に当たっていて、聞いているのがつらく感じる様子を表します。",
+      "choices": [
+        {
+          "value": "自分の欠点や弱点を突かれて聞くのがつらい",
+          "display": "自分の欠点や弱点を突かれて聞くのがつらい"
+        },
+        {
+          "value": "大音量の音楽を聞きすぎて耳を傷める",
+          "display": "大音量の音楽を聞きすぎて耳を傷める"
+        },
+        {
+          "value": "おもしろくない長話に退屈する",
+          "display": "おもしろくない長話に退屈する"
+        }
+      ],
+      "answer": "自分の欠点や弱点を突かれて聞くのがつらい",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学国語教科書・一般的な国語辞典（『明鏡国語辞典』など）",
+        "sourceFile": "kanyouku.json"
+      }
+    },
+    {
+      "id": "kanyouku-034",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "体",
+      "prompt": "「相手のりっぱな行いや態度に深く感心する」を表す慣用句は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「頭が下がる」は、相手の誠実さや努力に敬意をいだき、思わずお辞儀をしたくなるほど感心することを指します。",
+      "choices": [
+        {
+          "value": "頭が上がらない",
+          "display": "頭が上がらない"
+        },
+        {
+          "value": "頭が下がる",
+          "display": "頭が下がる"
+        },
+        {
+          "value": "頭を悩ます",
+          "display": "頭を悩ます"
+        }
+      ],
+      "answer": "頭が下がる",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学国語教科書・一般的な国語辞典（『明鏡国語辞典』など）",
+        "sourceFile": "kanyouku.json"
+      }
+    },
+    {
+      "id": "kanyouku-035",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "体",
+      "prompt": "【口を酸っぱくする】の意味は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「口を酸っぱくする」は、口の中が酸っぱくなるほど何度も同じ注意や忠告を繰り返す様子を表します。",
+      "choices": [
+        {
+          "value": "酸っぱい食べ物を食べて顔をしかめる",
+          "display": "酸っぱい食べ物を食べて顔をしかめる"
+        },
+        {
+          "value": "相手に対してきつい悪口を言う",
+          "display": "相手に対してきつい悪口を言う"
+        },
+        {
+          "value": "同じことを何度も繰り返し注意する",
+          "display": "同じことを何度も繰り返し注意する"
+        }
+      ],
+      "answer": "同じことを何度も繰り返し注意する",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学国語教科書・一般的な国語辞典（『明鏡国語辞典』など）",
+        "sourceFile": "kanyouku.json"
+      }
+    },
+    {
+      "id": "kanyouku-036",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "体",
+      "prompt": "「実力や地位などが相手と同じ程度になる」を表す慣用句は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「肩を並べる」は、隣り合って同じ高さで並ぶように、能力や実績などが相手と同等になることを表します。",
+      "choices": [
+        {
+          "value": "肩を並べる",
+          "display": "肩を並べる"
+        },
+        {
+          "value": "肩を持つ",
+          "display": "肩を持つ"
+        },
+        {
+          "value": "肩を落とす",
+          "display": "肩を落とす"
+        }
+      ],
+      "answer": "肩を並べる",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学国語教科書・一般的な国語辞典（『明鏡国語辞典』など）",
+        "sourceFile": "kanyouku.json"
+      }
+    },
+    {
+      "id": "kanyouku-037",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "体",
+      "prompt": "【肩を持つ】の意味は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「肩を持つ」は、一方の味方をしてかばうことです。荷物を運ぶ意味ではなく、争いなどで特定の側を支持する表現です。",
+      "choices": [
+        {
+          "value": "重い荷物を代わりに運んであげる",
+          "display": "重い荷物を代わりに運んであげる"
+        },
+        {
+          "value": "一方の側に味方をしてひいきにする",
+          "display": "一方の側に味方をしてひいきにする"
+        },
+        {
+          "value": "相手と対等な立場で競争する",
+          "display": "相手と対等な立場で競争する"
+        }
+      ],
+      "answer": "一方の側に味方をしてひいきにする",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学国語教科書・一般的な国語辞典（『明鏡国語辞典』など）",
+        "sourceFile": "kanyouku.json"
+      }
+    },
+    {
+      "id": "kanyouku-038",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "体",
+      "prompt": "「相手の力が強すぎてまったくかなわない」を表す慣用句は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「歯が立たない」は、固い食べ物に歯が食い込まないように、相手が強大で太刀打ちできない様子を表します。",
+      "choices": [
+        {
+          "value": "歯に衣着せぬ",
+          "display": "歯に衣着せぬ"
+        },
+        {
+          "value": "歯を食いしばる",
+          "display": "歯を食いしばる"
+        },
+        {
+          "value": "歯が立たない",
+          "display": "歯が立たない"
+        }
+      ],
+      "answer": "歯が立たない",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学国語教科書・一般的な国語辞典（『明鏡国語辞典』など）",
+        "sourceFile": "kanyouku.json"
+      }
+    },
+    {
+      "id": "kanyouku-039",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "体",
+      "prompt": "【骨を折る】の意味は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「骨を折る」は、骨が折れるほどの思いをして一生懸命に努力する、苦労して取り組むという意味です。",
+      "choices": [
+        {
+          "value": "目標のために苦労して力を尽くす",
+          "display": "目標のために苦労して力を尽くす"
+        },
+        {
+          "value": "無茶な運動をしてけがをする",
+          "display": "無茶な運動をしてけがをする"
+        },
+        {
+          "value": "面倒な作業を途中で投げ出す",
+          "display": "面倒な作業を途中で投げ出す"
+        }
+      ],
+      "answer": "目標のために苦労して力を尽くす",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学国語教科書・一般的な国語辞典（『明鏡国語辞典』など）",
+        "sourceFile": "kanyouku.json"
+      }
+    },
+    {
+      "id": "kanyouku-040",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "体",
+      "prompt": "「うらやましく思いながら何もできずに見ている」を表す慣用句は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「指をくわえる」は、子どもが欲しそうに指を口にくわえて見ている様子から、手が出せずうらやましそうに見ているだけであることを表します。",
+      "choices": [
+        {
+          "value": "指を折る",
+          "display": "指を折る"
+        },
+        {
+          "value": "指をくわえる",
+          "display": "指をくわえる"
+        },
+        {
+          "value": "指をさす",
+          "display": "指をさす"
+        }
+      ],
+      "answer": "指をくわえる",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学国語教科書・一般的な国語辞典（『明鏡国語辞典』など）",
+        "sourceFile": "kanyouku.json"
+      }
+    },
+    {
+      "id": "kanyouku-041",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "動物",
+      "prompt": "【飼い犬に手を噛まれる】の意味は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「飼い犬に手を噛まれる」は、大切に育てたり面倒を見たりしていた部下や身近な人に裏切られて、かえって被害を受けることです。",
+      "choices": [
+        {
+          "value": "注意不足で小さな事故に巻き込まれる",
+          "display": "注意不足で小さな事故に巻き込まれる"
+        },
+        {
+          "value": "見知らぬ相手から突然攻撃される",
+          "display": "見知らぬ相手から突然攻撃される"
+        },
+        {
+          "value": "日ごろ世話をしていた相手に裏切られる",
+          "display": "日ごろ世話をしていた相手に裏切られる"
+        }
+      ],
+      "answer": "日ごろ世話をしていた相手に裏切られる",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学国語教科書・一般的な国語辞典（『明鏡国語辞典』など）",
+        "sourceFile": "kanyouku.json"
+      }
+    },
+    {
+      "id": "kanyouku-042",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "動物",
+      "prompt": "「人の意見や行動に自分でよく考えず便乗する」を表す慣用句は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「尻馬に乗る」は、他人が乗っている馬の後ろに相乗りすることから、他人の言動に安易に調子を合わせて乗っかることをいいます。",
+      "choices": [
+        {
+          "value": "尻馬に乗る",
+          "display": "尻馬に乗る"
+        },
+        {
+          "value": "尻尾を振る",
+          "display": "尻尾を振る"
+        },
+        {
+          "value": "尻に火がつく",
+          "display": "尻に火がつく"
+        }
+      ],
+      "answer": "尻馬に乗る",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学国語教科書・一般的な国語辞典（『明鏡国語辞典』など）",
+        "sourceFile": "kanyouku.json"
+      }
+    },
+    {
+      "id": "kanyouku-043",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "動物",
+      "prompt": "【鶴の一声】の意味は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「鶴の一声」は、他の鳥の声をおさえるツルの一鳴きのように、権威のある人物が下す決定的なひとことを指します。",
+      "choices": [
+        {
+          "value": "遠くまで響きわたる美しい歌声",
+          "display": "遠くまで響きわたる美しい歌声"
+        },
+        {
+          "value": "多くの議論をひとことで決める権威ある人の言葉",
+          "display": "多くの議論をひとことで決める権威ある人の言葉"
+        },
+        {
+          "value": "めったに聞けない珍しいうわさ話",
+          "display": "めったに聞けない珍しいうわさ話"
+        }
+      ],
+      "answer": "多くの議論をひとことで決める権威ある人の言葉",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学国語教科書・一般的な国語辞典（『明鏡国語辞典』など）",
+        "sourceFile": "kanyouku.json"
+      }
+    },
+    {
+      "id": "kanyouku-044",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "動物",
+      "prompt": "「失わないように大切にしまっておく秘蔵の金品や宝物」を表す慣用句は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「虎の子」は、トラが自分の子どもを非常に大切にして離さないことから、大事に取っておく貴重なお金や品物を指します。",
+      "choices": [
+        {
+          "value": "猿知恵",
+          "display": "猿知恵"
+        },
+        {
+          "value": "虎の子",
+          "display": "虎の子"
+        },
+        {
+          "value": "犬の遠吠え",
+          "display": "犬の遠吠え"
+        }
+      ],
+      "answer": "虎の子",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学国語教科書・一般的な国語辞典（『明鏡国語辞典』など）",
+        "sourceFile": "kanyouku.json"
+      }
+    },
+    {
+      "id": "kanyouku-045",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "動物",
+      "prompt": "【牙をむく】の意味は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「牙をむく」は、獣が獲物や敵に向かって牙をあらわにするように、相手に対する敵意や反抗心をはっきり表に出すことです。",
+      "choices": [
+        {
+          "value": "恐れを感じて身構えながら後ずさりする",
+          "display": "恐れを感じて身構えながら後ずさりする"
+        },
+        {
+          "value": "大きな口を開けて豪快に笑う",
+          "display": "大きな口を開けて豪快に笑う"
+        },
+        {
+          "value": "隠していた敵意や攻撃的な態度をむき出しにする",
+          "display": "隠していた敵意や攻撃的な態度をむき出しにする"
+        }
+      ],
+      "answer": "隠していた敵意や攻撃的な態度をむき出しにする",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学国語教科書・一般的な国語辞典（『明鏡国語辞典』など）",
+        "sourceFile": "kanyouku.json"
+      }
+    },
+    {
+      "id": "kanyouku-046",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "動物",
+      "prompt": "「恐ろしさにすくんでまったく動けないようす」を表す慣用句は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「蛇に睨まれた蛙」は、天敵であるヘビににらまれて動けなくなったカエルのように、恐怖や威圧感で身動きがとれない様子を表します。",
+      "choices": [
+        {
+          "value": "蛇に睨まれた蛙",
+          "display": "蛇に睨まれた蛙"
+        },
+        {
+          "value": "蛙の面に水",
+          "display": "蛙の面に水"
+        },
+        {
+          "value": "馬の耳に念仏",
+          "display": "馬の耳に念仏"
+        }
+      ],
+      "answer": "蛇に睨まれた蛙",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学国語教科書・一般的な国語辞典（『明鏡国語辞典』など）",
+        "sourceFile": "kanyouku.json"
+      }
+    },
+    {
+      "id": "kanyouku-047",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "動物",
+      "prompt": "【泣きっ面に蜂】の意味は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「泣きっ面に蜂」は、泣いている顔をさらにハチに刺されるように、不運や弱り目に重ねて災難が起きることを表します。",
+      "choices": [
+        {
+          "value": "痛みをこらえてじっと耐え続ける",
+          "display": "痛みをこらえてじっと耐え続ける"
+        },
+        {
+          "value": "困っているところへさらに悪いことや災難が重なる",
+          "display": "困っているところへさらに悪いことや災難が重なる"
+        },
+        {
+          "value": "思わぬ助けが来て危機を乗り切る",
+          "display": "思わぬ助けが来て危機を乗り切る"
+        }
+      ],
+      "answer": "困っているところへさらに悪いことや災難が重なる",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学国語教科書・一般的な国語辞典（『明鏡国語辞典』など）",
+        "sourceFile": "kanyouku.json"
+      }
+    },
+    {
+      "id": "kanyouku-048",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "動物",
+      "prompt": "「群れや組織に頼らず自分の力だけで行動する人」を表す慣用句は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「一匹狼」は、群れから離れて単独で生きるオオカミのように、組織や仲間に頼らず独立して行動する人を指します。",
+      "choices": [
+        {
+          "value": "一匹狼",
+          "display": "一匹狼"
+        },
+        {
+          "value": "獅子の子",
+          "display": "獅子の子"
+        },
+        {
+          "value": "烏合の衆",
+          "display": "烏合の衆"
+        }
+      ],
+      "answer": "一匹狼",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学国語教科書・一般的な国語辞典（『明鏡国語辞典』など）",
+        "sourceFile": "kanyouku.json"
+      }
+    },
+    {
+      "id": "kanyouku-049",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "気持ち",
+      "prompt": "【肝を冷やす】の意味は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「肝を冷やす」は、危ない目に遭ったり驚くような出来事に直面したりして、背筋がぞっとするほど恐ろしく感じることを表します。",
+      "choices": [
+        {
+          "value": "あまりの恐ろしさや危うさにひやりとする",
+          "display": "あまりの恐ろしさや危うさにひやりとする"
+        },
+        {
+          "value": "冷静さを保って落ち着いて判断する",
+          "display": "冷静さを保って落ち着いて判断する"
+        },
+        {
+          "value": "相手の冷たい態度に深く傷つく",
+          "display": "相手の冷たい態度に深く傷つく"
+        }
+      ],
+      "answer": "あまりの恐ろしさや危うさにひやりとする",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学国語教科書・一般的な国語辞典（『明鏡国語辞典』など）",
+        "sourceFile": "kanyouku.json"
+      }
+    },
+    {
+      "id": "kanyouku-050",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "気持ち",
+      "prompt": "「言われたことや教訓を心に深く刻みつけて忘れない」を表す慣用句は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「肝に銘じる」は、金石に文字を刻むように、大切な教えや戒めを心の奥にしっかり刻み込んで忘れないようにすることをいいます。",
+      "choices": [
+        {
+          "value": "肝を冷やす",
+          "display": "肝を冷やす"
+        },
+        {
+          "value": "肝に銘じる",
+          "display": "肝に銘じる"
+        },
+        {
+          "value": "肝が据わる",
+          "display": "肝が据わる"
+        }
+      ],
+      "answer": "肝に銘じる",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学国語教科書・一般的な国語辞典（『明鏡国語辞典』など）",
+        "sourceFile": "kanyouku.json"
+      }
+    },
+    {
+      "id": "kanyouku-051",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "気持ち",
+      "prompt": "【肩の荷が下りる】の意味は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「肩の荷が下りる」は、担いでいた重い荷物を下ろしたときのように、大きな役目や責任から解放されて安心する様子を表します。",
+      "choices": [
+        {
+          "value": "やる気を失って無気力になる",
+          "display": "やる気を失って無気力になる"
+        },
+        {
+          "value": "重い荷物をほかの人に押しつける",
+          "display": "重い荷物をほかの人に押しつける"
+        },
+        {
+          "value": "重い責任や務めを果たし終えてほっとする",
+          "display": "重い責任や務めを果たし終えてほっとする"
+        }
+      ],
+      "answer": "重い責任や務めを果たし終えてほっとする",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学国語教科書・一般的な国語辞典（『明鏡国語辞典』など）",
+        "sourceFile": "kanyouku.json"
+      }
+    },
+    {
+      "id": "kanyouku-052",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "気持ち",
+      "prompt": "「後ろめたく思ったり遠慮したりしてためらう」を表す慣用句は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「気が引ける」は、遠慮や申し訳なさから気後れすることです。「気が散る」は注意がそれること、「気が利く」は状況に応じて適切に行動することです。",
+      "choices": [
+        {
+          "value": "気が引ける",
+          "display": "気が引ける"
+        },
+        {
+          "value": "気が散る",
+          "display": "気が散る"
+        },
+        {
+          "value": "気が利く",
+          "display": "気が利く"
+        }
+      ],
+      "answer": "気が引ける",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学国語教科書・一般的な国語辞典（『明鏡国語辞典』など）",
+        "sourceFile": "kanyouku.json"
+      }
+    },
+    {
+      "id": "kanyouku-053",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "気持ち",
+      "prompt": "【気が滅入る】の意味は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「気が滅入る」は、嫌な出来事や心配事が続いて気力が衰え、心が暗く沈んでしまう様子を表します。",
+      "choices": [
+        {
+          "value": "集中力が切れて注意散漫になる",
+          "display": "集中力が切れて注意散漫になる"
+        },
+        {
+          "value": "悩みや疲れで気持ちが沈み込み元気がなくなる",
+          "display": "悩みや疲れで気持ちが沈み込み元気がなくなる"
+        },
+        {
+          "value": "緊張して頭の中が真っ白になる",
+          "display": "緊張して頭の中が真っ白になる"
+        }
+      ],
+      "answer": "悩みや疲れで気持ちが沈み込み元気がなくなる",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学国語教科書・一般的な国語辞典（『明鏡国語辞典』など）",
+        "sourceFile": "kanyouku.json"
+      }
+    },
+    {
+      "id": "kanyouku-054",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "気持ち",
+      "prompt": "「忘れないように注意して覚えておく」を表す慣用句は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「心に留める」は、忘れないよう心にとどめておくことです。「心に決める」は決意すること、「心を鬼にする」は情に流されず厳しくすることです。",
+      "choices": [
+        {
+          "value": "心に決める",
+          "display": "心に決める"
+        },
+        {
+          "value": "心に留める",
+          "display": "心に留める"
+        },
+        {
+          "value": "心を鬼にする",
+          "display": "心を鬼にする"
+        }
+      ],
+      "answer": "心に留める",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学国語教科書・一般的な国語辞典（『明鏡国語辞典』など）",
+        "sourceFile": "kanyouku.json"
+      }
+    },
+    {
+      "id": "kanyouku-055",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "気持ち",
+      "prompt": "【後ろ髪を引かれる】の意味は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「後ろ髪を引かれる」は、その場や人への思いが残って、後ろから髪を引っ張られるように離れがたく感じる心情を表します。",
+      "choices": [
+        {
+          "value": "後ろから誰かに呼び止められて振り返る",
+          "display": "後ろから誰かに呼び止められて振り返る"
+        },
+        {
+          "value": "過去の失敗を思い出して後悔する",
+          "display": "過去の失敗を思い出して後悔する"
+        },
+        {
+          "value": "立ち去りがたく未練が残って名残惜しい",
+          "display": "立ち去りがたく未練が残って名残惜しい"
+        }
+      ],
+      "answer": "立ち去りがたく未練が残って名残惜しい",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学国語教科書・一般的な国語辞典（『明鏡国語辞典』など）",
+        "sourceFile": "kanyouku.json"
+      }
+    },
+    {
+      "id": "kanyouku-056",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "気持ち",
+      "prompt": "「強い驚きや恐怖で顔が青ざめるようす」を表す慣用句は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「血の気が引く」は、恐怖やショックを受けたときに顔から血の気が失せて真っ青になり、ひやりとすることを表します。",
+      "choices": [
+        {
+          "value": "血の気が引く",
+          "display": "血の気が引く"
+        },
+        {
+          "value": "血が上る",
+          "display": "血が上る"
+        },
+        {
+          "value": "血眼になる",
+          "display": "血眼になる"
+        }
+      ],
+      "answer": "血の気が引く",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学国語教科書・一般的な国語辞典（『明鏡国語辞典』など）",
+        "sourceFile": "kanyouku.json"
+      }
+    },
+    {
+      "id": "kanyouku-057",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "ふるまい",
+      "prompt": "【腰が低い】の意味は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「腰が低い」は、相手に対して威張ったり高ぶったりせず、腰を低くかがめるように礼儀正しく謙虚に接する態度を表します。",
+      "choices": [
+        {
+          "value": "人に対する態度が丁寧で謙虚である",
+          "display": "人に対する態度が丁寧で謙虚である"
+        },
+        {
+          "value": "自信がなくていつもおどおどしている",
+          "display": "自信がなくていつもおどおどしている"
+        },
+        {
+          "value": "姿勢が悪く元気がなさそうに見える",
+          "display": "姿勢が悪く元気がなさそうに見える"
+        }
+      ],
+      "answer": "人に対する態度が丁寧で謙虚である",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学国語教科書・一般的な国語辞典（『明鏡国語辞典』など）",
+        "sourceFile": "kanyouku.json"
+      }
+    },
+    {
+      "id": "kanyouku-058",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "ふるまい",
+      "prompt": "「お互いに隠し立てせず本音を打ち明けて話し合う」を表す慣用句は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「腹を割る」は、お腹の中を見せるように隠し事を一切やめて、ありのままの本心で相手と向き合い話し合うことを指します。",
+      "choices": [
+        {
+          "value": "腹を痛める",
+          "display": "腹を痛める"
+        },
+        {
+          "value": "腹を割る",
+          "display": "腹を割る"
+        },
+        {
+          "value": "腹に収める",
+          "display": "腹に収める"
+        }
+      ],
+      "answer": "腹を割る",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学国語教科書・一般的な国語辞典（『明鏡国語辞典』など）",
+        "sourceFile": "kanyouku.json"
+      }
+    },
+    {
+      "id": "kanyouku-059",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "ふるまい",
+      "prompt": "【高を括る】の意味は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「高を括る」は、おおよその見当をつけて「この程度だろう」と相手や物事を見くびり、油断する様子を表します。",
+      "choices": [
+        {
+          "value": "大きな目標を立てて気合いを入れる",
+          "display": "大きな目標を立てて気合いを入れる"
+        },
+        {
+          "value": "細かい部分までていねいに計算する",
+          "display": "細かい部分までていねいに計算する"
+        },
+        {
+          "value": "大したことはないだろうと甘く見て軽く扱う",
+          "display": "大したことはないだろうと甘く見て軽く扱う"
+        }
+      ],
+      "answer": "大したことはないだろうと甘く見て軽く扱う",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学国語教科書・一般的な国語辞典（『明鏡国語辞典』など）",
+        "sourceFile": "kanyouku.json"
+      }
+    },
+    {
+      "id": "kanyouku-060",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "ふるまい",
+      "prompt": "相手の言い間違いをとらえて責める慣用句は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「揚げ足を取る」は、相手が足を上げた瞬間にすくって倒す相撲などの技から、言い間違いや小さな失言をとがめ立てすることをいいます。",
+      "choices": [
+        {
+          "value": "揚げ足を取る",
+          "display": "揚げ足を取る"
+        },
+        {
+          "value": "足並みを揃える",
+          "display": "足並みを揃える"
+        },
+        {
+          "value": "足が地に着かない",
+          "display": "足が地に着かない"
+        }
+      ],
+      "answer": "揚げ足を取る",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学国語教科書・一般的な国語辞典（『明鏡国語辞典』など）",
+        "sourceFile": "kanyouku.json"
+      }
+    },
+    {
+      "id": "kanyouku-061",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "ふるまい",
+      "prompt": "【太鼓判を押す】の意味は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「太鼓判を押す」は、大きな判子を押して証明するように、品質や人物の確かさを自信をもって保証することを表します。",
+      "choices": [
+        {
+          "value": "祭りや舞台の始まりを盛大に祝う",
+          "display": "祭りや舞台の始まりを盛大に祝う"
+        },
+        {
+          "value": "間違いなく確かだと強く保証する",
+          "display": "間違いなく確かだと強く保証する"
+        },
+        {
+          "value": "人の意見に黙って従う",
+          "display": "人の意見に黙って従う"
+        }
+      ],
+      "answer": "間違いなく確かだと強く保証する",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学国語教科書・一般的な国語辞典（『明鏡国語辞典』など）",
+        "sourceFile": "kanyouku.json"
+      }
+    },
+    {
+      "id": "kanyouku-062",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "ふるまい",
+      "prompt": "「競争相手を大きく引き離して差をつける」を表す慣用句は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「水を開ける」は、ボート競技などで先行する艇と後続の艇との間に大きな水面の間隔ができることから、相手を大きく引き離すことを表します。",
+      "choices": [
+        {
+          "value": "水を差す",
+          "display": "水を差す"
+        },
+        {
+          "value": "水に流す",
+          "display": "水に流す"
+        },
+        {
+          "value": "水を開ける",
+          "display": "水を開ける"
+        }
+      ],
+      "answer": "水を開ける",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学国語教科書・一般的な国語辞典（『明鏡国語辞典』など）",
+        "sourceFile": "kanyouku.json"
+      }
+    },
+    {
+      "id": "kanyouku-063",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "ふるまい",
+      "prompt": "【一肌脱ぐ】の意味は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「一肌脱ぐ」は、作業や戦いのために片袖を脱いで身構える様子から、進んで力を貸し助太刀することを表します。",
+      "choices": [
+        {
+          "value": "人のためや物事の成功のために力を貸して協力する",
+          "display": "人のためや物事の成功のために力を貸して協力する"
+        },
+        {
+          "value": "暑い場所で服を脱いで休む",
+          "display": "暑い場所で服を脱いで休む"
+        },
+        {
+          "value": "人前で恥ずかしい思いをする",
+          "display": "人前で恥ずかしい思いをする"
+        }
+      ],
+      "answer": "人のためや物事の成功のために力を貸して協力する",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学国語教科書・一般的な国語辞典（『明鏡国語辞典』など）",
+        "sourceFile": "kanyouku.json"
+      }
+    },
+    {
+      "id": "kanyouku-064",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "ふるまい",
+      "prompt": "「人の話や行動をからかったり、ふざけて邪魔をしたりする」を表す慣用句は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「茶々を入れる」は、人が真面目に話したり取り組んだりしている横から、冗談やちゃかしを挟んで邪魔をすることを指します。",
+      "choices": [
+        {
+          "value": "水を向ける",
+          "display": "水を向ける"
+        },
+        {
+          "value": "茶々を入れる",
+          "display": "茶々を入れる"
+        },
+        {
+          "value": "花を持たせる",
+          "display": "花を持たせる"
+        }
+      ],
+      "answer": "茶々を入れる",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学国語教科書・一般的な国語辞典（『明鏡国語辞典』など）",
+        "sourceFile": "kanyouku.json"
+      }
+    },
+    {
+      "id": "kanyouku-065",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "体",
+      "prompt": "【手をこまねく】の意味は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「手をこまねく（拱く）」は、胸の前で両手を組んでじっとしている動作から、解決のために動かず傍観している様子を表します。",
+      "choices": [
+        {
+          "value": "腕を組んだまま何も手出しせず見ている",
+          "display": "腕を組んだまま何も手出しせず見ている"
+        },
+        {
+          "value": "両手を広げて相手を歓迎する",
+          "display": "両手を広げて相手を歓迎する"
+        },
+        {
+          "value": "困ったときに助けを呼び集める",
+          "display": "困ったときに助けを呼び集める"
+        }
+      ],
+      "answer": "腕を組んだまま何も手出しせず見ている",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校国語・一般的な国語辞典（『明鏡国語辞典』『広辞苑』など）",
+        "sourceFile": "kanyouku.json"
+      }
+    },
+    {
+      "id": "kanyouku-066",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "体",
+      "prompt": "「恩義や負い目があり対等に振る舞えない」を表す慣用句は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「頭が上がらない」は、恩義や負い目があって相手に強く出られないことです。「頭が切れる」は頭脳明晰なこと、「頭を冷やす」は冷静になることです。",
+      "choices": [
+        {
+          "value": "頭が切れる",
+          "display": "頭が切れる"
+        },
+        {
+          "value": "頭が上がらない",
+          "display": "頭が上がらない"
+        },
+        {
+          "value": "頭を冷やす",
+          "display": "頭を冷やす"
+        }
+      ],
+      "answer": "頭が上がらない",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校国語・一般的な国語辞典（『明鏡国語辞典』『広辞苑』など）",
+        "sourceFile": "kanyouku.json"
+      }
+    },
+    {
+      "id": "kanyouku-067",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "体",
+      "prompt": "【目の上のたんこぶ】の意味は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「目の上のたんこぶ」は、目のすぐ上にできたこぶが視界を遮って気になるように、自分の思うままに振る舞うのを妨げる邪魔な相手を指します。",
+      "choices": [
+        {
+          "value": "思いがけない幸運に恵まれること",
+          "display": "思いがけない幸運に恵まれること"
+        },
+        {
+          "value": "遠くまでよく見渡せる高い場所",
+          "display": "遠くまでよく見渡せる高い場所"
+        },
+        {
+          "value": "自分にとって邪魔になり煙たい存在",
+          "display": "自分にとって邪魔になり煙たい存在"
+        }
+      ],
+      "answer": "自分にとって邪魔になり煙たい存在",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校国語・一般的な国語辞典（『明鏡国語辞典』『広辞苑』など）",
+        "sourceFile": "kanyouku.json"
+      }
+    },
+    {
+      "id": "kanyouku-068",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "体",
+      "prompt": "「優れたものを多く見て、よしあしを見抜く力がつく」を表す慣用句は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「目が肥える」は、美術品や料理など質の高いものに繰り返し触れることで、真価を見極める鑑賞眼が養われることをいいます。",
+      "choices": [
+        {
+          "value": "目が肥える",
+          "display": "目が肥える"
+        },
+        {
+          "value": "目が覚める",
+          "display": "目が覚める"
+        },
+        {
+          "value": "目が回る",
+          "display": "目が回る"
+        }
+      ],
+      "answer": "目が肥える",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校国語・一般的な国語辞典（『明鏡国語辞典』『広辞苑』など）",
+        "sourceFile": "kanyouku.json"
+      }
+    },
+    {
+      "id": "kanyouku-069",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "体",
+      "prompt": "【顔を立てる】の意味は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「顔を立てる」は、相手の立場や面目を重んじ、恥をかかせないように譲ったり取り計らったりすることを指します。",
+      "choices": [
+        {
+          "value": "相手を厳しく批判して正論を突きつける",
+          "display": "相手を厳しく批判して正論を突きつける"
+        },
+        {
+          "value": "相手の体面や名誉が保たれるように配慮する",
+          "display": "相手の体面や名誉が保たれるように配慮する"
+        },
+        {
+          "value": "初対面の人に礼儀正しくあいさつする",
+          "display": "初対面の人に礼儀正しくあいさつする"
+        }
+      ],
+      "answer": "相手の体面や名誉が保たれるように配慮する",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校国語・一般的な国語辞典（『明鏡国語辞典』『広辞苑』など）",
+        "sourceFile": "kanyouku.json"
+      }
+    },
+    {
+      "id": "kanyouku-070",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "体",
+      "prompt": "「思ったことを遠慮や飾りをせずに率直に言う」を表す慣用句は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「歯に衣着せぬ」は、言葉を発する歯に布をかぶせて和らげたりしないという意味から、ずばりと遠慮なく本音を言う様子を表します。",
+      "choices": [
+        {
+          "value": "歯がゆい思いをする",
+          "display": "歯がゆい思いをする"
+        },
+        {
+          "value": "歯止めをかける",
+          "display": "歯止めをかける"
+        },
+        {
+          "value": "歯に衣着せぬ",
+          "display": "歯に衣着せぬ"
+        }
+      ],
+      "answer": "歯に衣着せぬ",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校国語・一般的な国語辞典（『明鏡国語辞典』『広辞苑』など）",
+        "sourceFile": "kanyouku.json"
+      }
+    },
+    {
+      "id": "kanyouku-071",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "体",
+      "prompt": "【舌を巻く】の意味は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「舌を巻く」は、あまりの凄さに言葉を失って口の中で舌を丸めることから、非常に感心し驚嘆する様子を表します。",
+      "choices": [
+        {
+          "value": "あまりの見事さや素晴らしさに深く感心する",
+          "display": "あまりの見事さや素晴らしさに深く感心する"
+        },
+        {
+          "value": "うまく話せず口ごもってしまう",
+          "display": "うまく話せず口ごもってしまう"
+        },
+        {
+          "value": "うそをついて人を巧みにだます",
+          "display": "うそをついて人を巧みにだます"
+        }
+      ],
+      "answer": "あまりの見事さや素晴らしさに深く感心する",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校国語・一般的な国語辞典（『明鏡国語辞典』『広辞苑』など）",
+        "sourceFile": "kanyouku.json"
+      }
+    },
+    {
+      "id": "kanyouku-072",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "体",
+      "prompt": "「世間の注目を浴びて華々しく活躍する」を表す慣用句は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「脚光を浴びる」は、劇場の舞台のふちにある照明（フットライト＝脚光）に照らされることから、世間の強い関心や賞賛を受けることをいいます。",
+      "choices": [
+        {
+          "value": "足元をすくわれる",
+          "display": "足元をすくわれる"
+        },
+        {
+          "value": "脚光を浴びる",
+          "display": "脚光を浴びる"
+        },
+        {
+          "value": "足を洗う",
+          "display": "足を洗う"
+        }
+      ],
+      "answer": "脚光を浴びる",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校国語・一般的な国語辞典（『明鏡国語辞典』『広辞苑』など）",
+        "sourceFile": "kanyouku.json"
+      }
+    },
+    {
+      "id": "kanyouku-073",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "動物",
+      "prompt": "【馬脚を現す】の意味は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「馬脚を現す」は、芝居で馬の役を演じる役者の脚がうっかり見えてしまうことから、偽りや隠し事が露見する意味になりました。",
+      "choices": [
+        {
+          "value": "隠していた悪事や本当の正体がばれてしまう",
+          "display": "隠していた悪事や本当の正体がばれてしまう"
+        },
+        {
+          "value": "長い道のりを休まず走り抜ける",
+          "display": "長い道のりを休まず走り抜ける"
+        },
+        {
+          "value": "すぐれた才能を一気に発揮する",
+          "display": "すぐれた才能を一気に発揮する"
+        }
+      ],
+      "answer": "隠していた悪事や本当の正体がばれてしまう",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校国語・一般的な国語辞典（『明鏡国語辞典』『広辞苑』など）",
+        "sourceFile": "kanyouku.json"
+      }
+    },
+    {
+      "id": "kanyouku-074",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "動物",
+      "prompt": "「団体や集団の主導権を握って思いどおりに動かす」を表す慣用句は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「牛耳を執る」は、古代中国の同盟の儀式で代表者が牛の耳を切って血をすすった故事から、組織の主導権を握ることを意味します。",
+      "choices": [
+        {
+          "value": "馬の耳に念仏",
+          "display": "馬の耳に念仏"
+        },
+        {
+          "value": "牛耳を執る",
+          "display": "牛耳を執る"
+        },
+        {
+          "value": "虎の威を借る狐",
+          "display": "虎の威を借る狐"
+        }
+      ],
+      "answer": "牛耳を執る",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校国語・一般的な国語辞典（『明鏡国語辞典』『広辞苑』など）",
+        "sourceFile": "kanyouku.json"
+      }
+    },
+    {
+      "id": "kanyouku-075",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "動物",
+      "prompt": "【烏合の衆】の意味は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「烏合の衆」は、カラスの群れのようにまとまりや規律がなく、ただわっと集まっただけの人々の集まりを指します。",
+      "choices": [
+        {
+          "value": "お互いに助け合う息の合った仲間",
+          "display": "お互いに助け合う息の合った仲間"
+        },
+        {
+          "value": "少人数でも実力のある精鋭の集まり",
+          "display": "少人数でも実力のある精鋭の集まり"
+        },
+        {
+          "value": "規律も統制もなくただ集まっただけの集団",
+          "display": "規律も統制もなくただ集まっただけの集団"
+        }
+      ],
+      "answer": "規律も統制もなくただ集まっただけの集団",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校国語・一般的な国語辞典（『明鏡国語辞典』『広辞苑』など）",
+        "sourceFile": "kanyouku.json"
+      }
+    },
+    {
+      "id": "kanyouku-076",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "動物",
+      "prompt": "「組織や味方の内部にいながら、それに害を与える者」を表す慣用句は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「獅子身中の虫」は、百獣の王であるライオンの体内に寄生して命を奪う虫のたとえから、内側から組織を害する裏切り者や災いの種を指します。",
+      "choices": [
+        {
+          "value": "獅子身中の虫",
+          "display": "獅子身中の虫"
+        },
+        {
+          "value": "飛んで火に入る夏の虫",
+          "display": "飛んで火に入る夏の虫"
+        },
+        {
+          "value": "一寸の虫にも五分の魂",
+          "display": "一寸の虫にも五分の魂"
+        }
+      ],
+      "answer": "獅子身中の虫",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校国語・一般的な国語辞典（『明鏡国語辞典』『広辞苑』など）",
+        "sourceFile": "kanyouku.json"
+      }
+    },
+    {
+      "id": "kanyouku-077",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "動物",
+      "prompt": "【生き馬の目を抜く】の意味は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「生き馬の目を抜く」は、生きている馬の目をすばやく抜き取るほど素早く油断ならないという意味で、変化や競争が激しい世間の形容に使われます。",
+      "choices": [
+        {
+          "value": "思いやりがなく残酷な仕打ちをする",
+          "display": "思いやりがなく残酷な仕打ちをする"
+        },
+        {
+          "value": "少しも油断できないほど動きや競争が激しく抜かりない",
+          "display": "少しも油断できないほど動きや競争が激しく抜かりない"
+        },
+        {
+          "value": "相手の考えを先読みして親切に助ける",
+          "display": "相手の考えを先読みして親切に助ける"
+        }
+      ],
+      "answer": "少しも油断できないほど動きや競争が激しく抜かりない",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校国語・一般的な国語辞典（『明鏡国語辞典』『広辞苑』など）",
+        "sourceFile": "kanyouku.json"
+      }
+    },
+    {
+      "id": "kanyouku-078",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "動物",
+      "prompt": "「目上の人や主君のために力の限り尽くして働くこと」を表す慣用句は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「犬馬の労」は、犬や馬のように力を尽くして仕え働くという意味で、自分の働きをへりくだって表すときにも使われます。",
+      "choices": [
+        {
+          "value": "虎の威を借る狐",
+          "display": "虎の威を借る狐"
+        },
+        {
+          "value": "犬の遠吠え",
+          "display": "犬の遠吠え"
+        },
+        {
+          "value": "犬馬の労",
+          "display": "犬馬の労"
+        }
+      ],
+      "answer": "犬馬の労",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校国語・一般的な国語辞典（『明鏡国語辞典』『広辞苑』など）",
+        "sourceFile": "kanyouku.json"
+      }
+    },
+    {
+      "id": "kanyouku-079",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "動物",
+      "prompt": "【蟻の這い出る隙もない】の意味は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「蟻の這い出る隙もない」は、小さなアリ一匹さえ通れないほど周囲を厳重に囲み、警備や警戒にまったく抜け目がない様子を表します。",
+      "choices": [
+        {
+          "value": "見張りや警備が非常に厳しく少しのすきもない",
+          "display": "見張りや警備が非常に厳しく少しのすきもない"
+        },
+        {
+          "value": "小さな努力を毎日積み重ねていく",
+          "display": "小さな努力を毎日積み重ねていく"
+        },
+        {
+          "value": "部屋が狭くて動くことができない",
+          "display": "部屋が狭くて動くことができない"
+        }
+      ],
+      "answer": "見張りや警備が非常に厳しく少しのすきもない",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校国語・一般的な国語辞典（『明鏡国語辞典』『広辞苑』など）",
+        "sourceFile": "kanyouku.json"
+      }
+    },
+    {
+      "id": "kanyouku-080",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "動物",
+      "prompt": "「大勢の人が慌てて四方八方に逃げ散るようす」を表す慣用句は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「蜘蛛の子を散らす」は、クモの巣を突いたときに子グモが一斉に八方へ散っていく様子から、人が慌ててばらばらに逃げ散ることを表します。",
+      "choices": [
+        {
+          "value": "飛ぶ鳥を落とす",
+          "display": "飛ぶ鳥を落とす"
+        },
+        {
+          "value": "蜘蛛の子を散らす",
+          "display": "蜘蛛の子を散らす"
+        },
+        {
+          "value": "蛇の道は蛇",
+          "display": "蛇の道は蛇"
+        }
+      ],
+      "answer": "蜘蛛の子を散らす",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校国語・一般的な国語辞典（『明鏡国語辞典』『広辞苑』など）",
+        "sourceFile": "kanyouku.json"
+      }
+    },
+    {
+      "id": "kanyouku-081",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "気持ち",
+      "prompt": "【胸が張り裂ける】の意味は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「胸が張り裂ける」は、胸が押し広げられて裂けそうなほど、どうしようもない悲しみや苦痛に襲われる心情を表します。",
+      "choices": [
+        {
+          "value": "耐えられないほどの深い悲しみや苦しみを感じる",
+          "display": "耐えられないほどの深い悲しみや苦しみを感じる"
+        },
+        {
+          "value": "激しい運動をして息が苦しくなる",
+          "display": "激しい運動をして息が苦しくなる"
+        },
+        {
+          "value": "うれしさのあまり大声で叫びたくなる",
+          "display": "うれしさのあまり大声で叫びたくなる"
+        }
+      ],
+      "answer": "耐えられないほどの深い悲しみや苦しみを感じる",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校国語・一般的な国語辞典（『明鏡国語辞典』『広辞苑』など）",
+        "sourceFile": "kanyouku.json"
+      }
+    },
+    {
+      "id": "kanyouku-082",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "気持ち",
+      "prompt": "「あまりのことに我慢できなくなって怒りがこみ上げる」を表す慣用句は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「腹に据えかねる」は、おなかの中に納めて我慢しようとしても抑えきれないほど、強い怒りがこみ上げることを表します。",
+      "choices": [
+        {
+          "value": "腹をくくる",
+          "display": "腹をくくる"
+        },
+        {
+          "value": "腹に据えかねる",
+          "display": "腹に据えかねる"
+        },
+        {
+          "value": "腹が黒い",
+          "display": "腹が黒い"
+        }
+      ],
+      "answer": "腹に据えかねる",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校国語・一般的な国語辞典（『明鏡国語辞典』『広辞苑』など）",
+        "sourceFile": "kanyouku.json"
+      }
+    },
+    {
+      "id": "kanyouku-083",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "気持ち",
+      "prompt": "【断腸の思い】の意味は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「断腸の思い」は、子を奪われた母ザルが悲しみのあまり息絶え、その腹を裂いてみると腸が寸々にちぎれていたという中国の故事から、非常に深い悲痛の思いを指します。",
+      "choices": [
+        {
+          "value": "これまでのやり方を思い切って改める決意",
+          "display": "これまでのやり方を思い切って改める決意"
+        },
+        {
+          "value": "自分の意見が通って満足する気持ち",
+          "display": "自分の意見が通って満足する気持ち"
+        },
+        {
+          "value": "はらわたがちぎれるほどのこのうえなくつらく悲しい思い",
+          "display": "はらわたがちぎれるほどのこのうえなくつらく悲しい思い"
+        }
+      ],
+      "answer": "はらわたがちぎれるほどのこのうえなくつらく悲しい思い",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校国語・一般的な国語辞典（『明鏡国語辞典』『広辞苑』など）",
+        "sourceFile": "kanyouku.json"
+      }
+    },
+    {
+      "id": "kanyouku-084",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "気持ち",
+      "prompt": "「同情や情愛を抑えて、あえて厳しい態度をとる決心をする」を表す慣用句は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「心を鬼にする」は、相手のためを思いつつも情に流されないように、あえて冷たく厳しい態度で接しようと決めることをいいます。",
+      "choices": [
+        {
+          "value": "心を鬼にする",
+          "display": "心を鬼にする"
+        },
+        {
+          "value": "心を砕く",
+          "display": "心を砕く"
+        },
+        {
+          "value": "心を開く",
+          "display": "心を開く"
+        }
+      ],
+      "answer": "心を鬼にする",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校国語・一般的な国語辞典（『明鏡国語辞典』『広辞苑』など）",
+        "sourceFile": "kanyouku.json"
+      }
+    },
+    {
+      "id": "kanyouku-085",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "気持ち",
+      "prompt": "【腑に落ちない】の意味は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「腑」は内臓や心の奥を指し、「腑に落ちない」は心の底から納得できず、どこか引っかかる気持ちが残ることを表します。",
+      "choices": [
+        {
+          "value": "食べすぎておなかの調子が悪くなる",
+          "display": "食べすぎておなかの調子が悪くなる"
+        },
+        {
+          "value": "せっかくの計画が途中でだめになる",
+          "display": "せっかくの計画が途中でだめになる"
+        },
+        {
+          "value": "どうしても納得がいかず合点がいかない",
+          "display": "どうしても納得がいかず合点がいかない"
+        }
+      ],
+      "answer": "どうしても納得がいかず合点がいかない",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校国語・一般的な国語辞典（『明鏡国語辞典』『広辞苑』など）",
+        "sourceFile": "kanyouku.json"
+      }
+    },
+    {
+      "id": "kanyouku-086",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "気持ち",
+      "prompt": "「全身全霊を込めて物事に打ち込む」を表す慣用句は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「心血を注ぐ」は、心の働きと血液という命のすべてを注ぎ込むように、持てる精神と体力の限りを尽くして打ち込むことをいいます。",
+      "choices": [
+        {
+          "value": "心を痛める",
+          "display": "心を痛める"
+        },
+        {
+          "value": "心血を注ぐ",
+          "display": "心血を注ぐ"
+        },
+        {
+          "value": "心を許す",
+          "display": "心を許す"
+        }
+      ],
+      "answer": "心血を注ぐ",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校国語・一般的な国語辞典（『明鏡国語辞典』『広辞苑』など）",
+        "sourceFile": "kanyouku.json"
+      }
+    },
+    {
+      "id": "kanyouku-087",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "気持ち",
+      "prompt": "【気後れがする】の意味は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「気後れがする」は、相手の勢いや場の雰囲気に押されて気持ちがしり込みし、普段どおりに振る舞えなくなる様子を表します。",
+      "choices": [
+        {
+          "value": "相手や場に圧倒されて自信を失いひるむ",
+          "display": "相手や場に圧倒されて自信を失いひるむ"
+        },
+        {
+          "value": "やる気がありすぎて先走ってしまう",
+          "display": "やる気がありすぎて先走ってしまう"
+        },
+        {
+          "value": "約束の時間に遅れそうで焦る",
+          "display": "約束の時間に遅れそうで焦る"
+        }
+      ],
+      "answer": "相手や場に圧倒されて自信を失いひるむ",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校国語・一般的な国語辞典（『明鏡国語辞典』『広辞苑』など）",
+        "sourceFile": "kanyouku.json"
+      }
+    },
+    {
+      "id": "kanyouku-088",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "気持ち",
+      "prompt": "「心の中に何かたくらみや隠れた考えをもっていること」を表す慣用句は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「胸に一物」は、心の中に隠れた考えやたくらみを持つことです。「胸を焦がす」は恋しさなどに苦しむこと、「胸がすく」は気分が晴れることです。",
+      "choices": [
+        {
+          "value": "胸を焦がす",
+          "display": "胸を焦がす"
+        },
+        {
+          "value": "胸に一物",
+          "display": "胸に一物"
+        },
+        {
+          "value": "胸がすく",
+          "display": "胸がすく"
+        }
+      ],
+      "answer": "胸に一物",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校国語・一般的な国語辞典（『明鏡国語辞典』『広辞苑』など）",
+        "sourceFile": "kanyouku.json"
+      }
+    },
+    {
+      "id": "kanyouku-089",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "ふるまい",
+      "prompt": "【二の足を踏む】の意味は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「二の足を踏む」は、一歩目を踏み出したあと二歩目が出ない様子から、決断がつかずに行動をためらうことを表します。",
+      "choices": [
+        {
+          "value": "迷いや恐れから思い切って行動に出られずためらう",
+          "display": "迷いや恐れから思い切って行動に出られずためらう"
+        },
+        {
+          "value": "同じ間違いを二度もくり返す",
+          "display": "同じ間違いを二度もくり返す"
+        },
+        {
+          "value": "人のあとから遅れてついて行く",
+          "display": "人のあとから遅れてついて行く"
+        }
+      ],
+      "answer": "迷いや恐れから思い切って行動に出られずためらう",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校国語・一般的な国語辞典（『明鏡国語辞典』『広辞苑』など）",
+        "sourceFile": "kanyouku.json"
+      }
+    },
+    {
+      "id": "kanyouku-090",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "ふるまい",
+      "prompt": "「ほかのものと明確に区別をつけて違う立場をとる」を表す慣用句は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「一線を画す」は、一本の境界線をはっきりと引くことから、別の考え方や従来のやり方と明確に区別することを表します。",
+      "choices": [
+        {
+          "value": "一泡吹かせる",
+          "display": "一泡吹かせる"
+        },
+        {
+          "value": "一線を画す",
+          "display": "一線を画す"
+        },
+        {
+          "value": "一石を投じる",
+          "display": "一石を投じる"
+        }
+      ],
+      "answer": "一線を画す",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校国語・一般的な国語辞典（『明鏡国語辞典』『広辞苑』など）",
+        "sourceFile": "kanyouku.json"
+      }
+    },
+    {
+      "id": "kanyouku-091",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "ふるまい",
+      "prompt": "【お茶を濁す】の意味は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「お茶を濁す」は、茶道の作法を知らない人が抹茶を泡立てて見た目だけごまかしたという説などから、いいかげんにその場をしのぐことをいいます。",
+      "choices": [
+        {
+          "value": "来客をもてなすために急いで茶をいれる",
+          "display": "来客をもてなすために急いで茶をいれる"
+        },
+        {
+          "value": "はっきりした態度をとって相手を説得する",
+          "display": "はっきりした態度をとって相手を説得する"
+        },
+        {
+          "value": "その場をごまかして適当にやり過ごす",
+          "display": "その場をごまかして適当にやり過ごす"
+        }
+      ],
+      "answer": "その場をごまかして適当にやり過ごす",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校国語・一般的な国語辞典（『明鏡国語辞典』『広辞苑』など）",
+        "sourceFile": "kanyouku.json"
+      }
+    },
+    {
+      "id": "kanyouku-092",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "ふるまい",
+      "prompt": "「大勢からの非難や質問などを正面から受け止める立場に立つ」を表す慣用句は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「矢面に立つ」は、戦場で敵の矢が飛んでくる正面に立つように、批判や責任追及などをまっ先に受ける立場に立つことを表します。",
+      "choices": [
+        {
+          "value": "矢面に立つ",
+          "display": "矢面に立つ"
+        },
+        {
+          "value": "白羽の矢が立つ",
+          "display": "白羽の矢が立つ"
+        },
+        {
+          "value": "矢も楯もたまらない",
+          "display": "矢も楯もたまらない"
+        }
+      ],
+      "answer": "矢面に立つ",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校国語・一般的な国語辞典（『明鏡国語辞典』『広辞苑』など）",
+        "sourceFile": "kanyouku.json"
+      }
+    },
+    {
+      "id": "kanyouku-093",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "ふるまい",
+      "prompt": "【舌先三寸】の意味は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「舌先三寸」は、舌の先わずか三寸（約9センチ）だけを器用に動かすという意味から、誠意のない巧みな弁舌で相手を丸め込むことを指します。",
+      "choices": [
+        {
+          "value": "少し味わっただけで料理の質を見抜くこと",
+          "display": "少し味わっただけで料理の質を見抜くこと"
+        },
+        {
+          "value": "短い言葉で核心をわかりやすく伝えること",
+          "display": "短い言葉で核心をわかりやすく伝えること"
+        },
+        {
+          "value": "心にもないうまい言葉や口先だけで人を言いくるめること",
+          "display": "心にもないうまい言葉や口先だけで人を言いくるめること"
+        }
+      ],
+      "answer": "心にもないうまい言葉や口先だけで人を言いくるめること",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校国語・一般的な国語辞典（『明鏡国語辞典』『広辞苑』など）",
+        "sourceFile": "kanyouku.json"
+      }
+    },
+    {
+      "id": "kanyouku-094",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "ふるまい",
+      "prompt": "「問い詰められて、隠していた罪や悪事を白状する」を表す慣用句は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「泥を吐く」は、問い詰められて隠していた悪事などを白状することです。「泥をかぶる」は他人の責任を引き受けること、「泥にまみれる」は泥で汚れることです。",
+      "choices": [
+        {
+          "value": "泥を被る",
+          "display": "泥を被る"
+        },
+        {
+          "value": "泥を吐く",
+          "display": "泥を吐く"
+        },
+        {
+          "value": "泥にまみれる",
+          "display": "泥にまみれる"
+        }
+      ],
+      "answer": "泥を吐く",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校国語・一般的な国語辞典（『明鏡国語辞典』『広辞苑』など）",
+        "sourceFile": "kanyouku.json"
+      }
+    },
+    {
+      "id": "kanyouku-095",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "ふるまい",
+      "prompt": "【板につく】の意味は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「板につく」は、役者が舞台の板（床）にしっくりなじんで立派に演じるようになることから、仕事や態度が様になって似合うことを表します。",
+      "choices": [
+        {
+          "value": "経験を重ねてその役割や振る舞いがしっくり似合うようになる",
+          "display": "経験を重ねてその役割や振る舞いがしっくり似合うようになる"
+        },
+        {
+          "value": "頑固になって周囲の意見を聞かなくなる",
+          "display": "頑固になって周囲の意見を聞かなくなる"
+        },
+        {
+          "value": "舞台の上で緊張して動きが固くなる",
+          "display": "舞台の上で緊張して動きが固くなる"
+        }
+      ],
+      "answer": "経験を重ねてその役割や振る舞いがしっくり似合うようになる",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校国語・一般的な国語辞典（『明鏡国語辞典』『広辞苑』など）",
+        "sourceFile": "kanyouku.json"
+      }
+    },
+    {
+      "id": "kanyouku-096",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "ふるまい",
+      "prompt": "「相手の弱みや事情につけ込んで有利な条件を要求する」を表す慣用句は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「足元を見る」は、昔の駕籠かきが旅人の足元の疲れ具合を見て高い運賃をふっかけたことから、相手の弱点や事情を見抜いてつけ込むことを表します。",
+      "choices": [
+        {
+          "value": "足元にも及ばない",
+          "display": "足元にも及ばない"
+        },
+        {
+          "value": "足元を固める",
+          "display": "足元を固める"
+        },
+        {
+          "value": "足元を見る",
+          "display": "足元を見る"
+        }
+      ],
+      "answer": "足元を見る",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校国語・一般的な国語辞典（『明鏡国語辞典』『広辞苑』など）",
+        "sourceFile": "kanyouku.json"
+      }
+    }
+  ]
+}

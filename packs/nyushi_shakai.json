@@ -1,0 +1,6222 @@
+{
+  "schemaVersion": 1,
+  "pack": {
+    "id": "study.content.nyushi_shakai",
+    "version": 1,
+    "title": "高校入試 社会",
+    "mode": "single",
+    "gradeBand": [
+      "中3"
+    ],
+    "settings": {
+      "choiceCount": 3,
+      "shuffleEachPresentation": true
+    },
+    "source": {
+      "path": "content/nyushi_shakai.json",
+      "adoptionStatus": "DONE"
+    }
+  },
+  "items": [
+    {
+      "id": "nyushi_shakai-001",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "北海道の気候",
+      "prompt": "北海道で梅雨の影響が本州より小さい理由は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "梅雨前線は北海道まで北上して長く停滞することが少ないです。",
+      "choices": [
+        {
+          "value": "初夏はどの前線も日本に近づかない",
+          "display": "初夏はどの前線も日本に近づかない"
+        },
+        {
+          "value": "前線が長く停滞しにくい",
+          "display": "前線が長く停滞しにくい"
+        },
+        {
+          "value": "北海道の海岸はすべて暖流に面す",
+          "display": "北海道の海岸はすべて暖流に面す"
+        }
+      ],
+      "answer": "前線が長く停滞しにくい",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・北海道の気候",
+        "sourceFile": "nyushi_shakai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai-002",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "北海道の農業",
+      "prompt": "十勝平野で畑作の機械化が進みやすい理由は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "広い畑では大型機械を使い、広い面積を一度に耕作できます。",
+      "choices": [
+        {
+          "value": "棚田が多く農地が細かく分かれる",
+          "display": "棚田が多く農地が細かく分かれる"
+        },
+        {
+          "value": "山地の斜面だけに農地がある",
+          "display": "山地の斜面だけに農地がある"
+        },
+        {
+          "value": "広く平らな農地を確保しやすい",
+          "display": "広く平らな農地を確保しやすい"
+        }
+      ],
+      "answer": "広く平らな農地を確保しやすい",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・北海道の農業",
+        "sourceFile": "nyushi_shakai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai-003",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "北海道と海流",
+      "prompt": "北海道東部の夏に海霧が発生しやすい理由は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "親潮の冷たい海面上で空気が冷やされて霧が生じます。",
+      "choices": [
+        {
+          "value": "湿った空気が寒流の上で冷える",
+          "display": "湿った空気が寒流の上で冷える"
+        },
+        {
+          "value": "乾いた空気が暖流の上で暖まる",
+          "display": "乾いた空気が暖流の上で暖まる"
+        },
+        {
+          "value": "海面を渡る空気から水蒸気がなくなる",
+          "display": "海面を渡る空気から水蒸気がなくなる"
+        }
+      ],
+      "answer": "湿った空気が寒流の上で冷える",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・北海道と海流",
+        "sourceFile": "nyushi_shakai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai-004",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "根釧台地の気候",
+      "prompt": "根釧台地で稲作が難しい主な理由は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "冷涼な気候では稲の生育に必要な積算温度が得にくいことがあります。",
+      "choices": [
+        {
+          "value": "冷涼で生育期間が短い",
+          "display": "冷涼で生育期間が短い"
+        },
+        {
+          "value": "年中高温で乾燥する",
+          "display": "年中高温で乾燥する"
+        },
+        {
+          "value": "海岸がなく塩害が強い",
+          "display": "海岸がなく塩害が強い"
+        }
+      ],
+      "answer": "冷涼で生育期間が短い",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・根釧台地の気候",
+        "sourceFile": "nyushi_shakai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai-005",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "東北の気候と稲作",
+      "prompt": "東北の太平洋側でやませが長く吹くと稲作にどんな影響がある？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "やませは冷たく湿っており、低温や日照不足が稲の生育を妨げます。",
+      "choices": [
+        {
+          "value": "水田の水温が上がって豊作になる",
+          "display": "水田の水温が上がって豊作になる"
+        },
+        {
+          "value": "冷害が起きやすくなる",
+          "display": "冷害が起きやすくなる"
+        },
+        {
+          "value": "気温が上昇し高温障害が起きる",
+          "display": "気温が上昇し高温障害が起きる"
+        }
+      ],
+      "answer": "冷害が起きやすくなる",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・東北の気候と稲作",
+        "sourceFile": "nyushi_shakai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai-006",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "三陸の水産業",
+      "prompt": "三陸海岸の奥まった湾が養殖に適する理由は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "入り組んだ湾内は比較的波が穏やかで、養殖施設を置きやすいです。",
+      "choices": [
+        {
+          "value": "外海の波が入りにくい",
+          "display": "外海の波が入りにくい"
+        },
+        {
+          "value": "外海より波が常に高い",
+          "display": "外海より波が常に高い"
+        },
+        {
+          "value": "満潮時にも湾に海水が入らない",
+          "display": "満潮時にも湾に海水が入らない"
+        }
+      ],
+      "answer": "外海の波が入りにくい",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・三陸の水産業",
+        "sourceFile": "nyushi_shakai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai-007",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "海流と漁場",
+      "prompt": "親潮と黒潮が出会う三陸沖で魚が多い理由は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "潮目付近ではプランクトンが多く、多くの魚が集まります。",
+      "choices": [
+        {
+          "value": "海底まで太陽光が必ず届く",
+          "display": "海底まで太陽光が必ず届く"
+        },
+        {
+          "value": "餌となるプランクトンが多い",
+          "display": "餌となるプランクトンが多い"
+        },
+        {
+          "value": "海水が動かず海流がない",
+          "display": "海水が動かず海流がない"
+        }
+      ],
+      "answer": "餌となるプランクトンが多い",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・海流と漁場",
+        "sourceFile": "nyushi_shakai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai-008",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "農業用水",
+      "prompt": "東北で雪どけ水を夏の水田に利用しやすくする方法は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "雪どけの時期と水が多く必要な時期のずれを貯水で補えます。",
+      "choices": [
+        {
+          "value": "ダムなどで水をためて供給する",
+          "display": "ダムなどで水をためて供給する"
+        },
+        {
+          "value": "冬のうちに水路の水を全て流し切る",
+          "display": "冬のうちに水路の水を全て流し切る"
+        },
+        {
+          "value": "水田に水が入らないよう閉じる",
+          "display": "水田に水が入らないよう閉じる"
+        }
+      ],
+      "answer": "ダムなどで水をためて供給する",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・農業用水",
+        "sourceFile": "nyushi_shakai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai-009",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "近郊農業",
+      "prompt": "東京近郊で葉物野菜を作ると鮮度を保って売りやすい理由は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "収穫から店頭に並ぶまでの時間を短くしやすいからです。",
+      "choices": [
+        {
+          "value": "近くでは収穫した野菜を長く保管する",
+          "display": "近くでは収穫した野菜を長く保管する"
+        },
+        {
+          "value": "出荷は必ず海外の市場を経由する",
+          "display": "出荷は必ず海外の市場を経由する"
+        },
+        {
+          "value": "消費地まで短時間で運べる",
+          "display": "消費地まで短時間で運べる"
+        }
+      ],
+      "answer": "消費地まで短時間で運べる",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・近郊農業",
+        "sourceFile": "nyushi_shakai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai-010",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "大都市の人口",
+      "prompt": "東京の昼間人口が夜間人口より増える地区がある理由は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "事業所などが集中する地区に、他の地区から人が移動します。",
+      "choices": [
+        {
+          "value": "周辺から通勤・通学者が入る",
+          "display": "周辺から通勤・通学者が入る"
+        },
+        {
+          "value": "昼間だけ住宅が郊外に移る",
+          "display": "昼間だけ住宅が郊外に移る"
+        },
+        {
+          "value": "夜になると郊外から通勤者が集まる",
+          "display": "夜になると郊外から通勤者が集まる"
+        }
+      ],
+      "answer": "周辺から通勤・通学者が入る",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・大都市の人口",
+        "sourceFile": "nyushi_shakai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai-011",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "ヒートアイランド",
+      "prompt": "都心で地面が舗装され緑地が減ると、夏の気温はどうなりやすい？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "舗装面は熱をため、緑地の減少は蒸散による冷却を弱めます。",
+      "choices": [
+        {
+          "value": "蒸発が増えて低くなりやすい",
+          "display": "蒸発が増えて低くなりやすい"
+        },
+        {
+          "value": "都市の緑地の量とは無関係になる",
+          "display": "都市の緑地の量とは無関係になる"
+        },
+        {
+          "value": "熱がたまり高くなりやすい",
+          "display": "熱がたまり高くなりやすい"
+        }
+      ],
+      "answer": "熱がたまり高くなりやすい",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・ヒートアイランド",
+        "sourceFile": "nyushi_shakai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai-012",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "都市の水害",
+      "prompt": "大都市で舗装面が増えると、大雨のとき浸水しやすい理由は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "雨水が短時間に水路や低い土地へ流れ込むためです。",
+      "choices": [
+        {
+          "value": "都市に降る雨が必ず雪に変わる",
+          "display": "都市に降る雨が必ず雪に変わる"
+        },
+        {
+          "value": "雨水が地面にしみ込みにくい",
+          "display": "雨水が地面にしみ込みにくい"
+        },
+        {
+          "value": "雨水が地面に速くしみ込む",
+          "display": "雨水が地面に速くしみ込む"
+        }
+      ],
+      "answer": "雨水が地面にしみ込みにくい",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・都市の水害",
+        "sourceFile": "nyushi_shakai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai-013",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "京葉工業地域",
+      "prompt": "千葉の東京湾岸に製鉄所を置く利点は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "海沿いの工場は重い原料を大量に船で受け入れられます。",
+      "choices": [
+        {
+          "value": "県内で全ての鉄鉱石を採掘できる",
+          "display": "県内で全ての鉄鉱石を採掘できる"
+        },
+        {
+          "value": "内陸まで原料を人力で運ぶ距離が伸びる",
+          "display": "内陸まで原料を人力で運ぶ距離が伸びる"
+        },
+        {
+          "value": "輸入する原料を大型船で直接運べる",
+          "display": "輸入する原料を大型船で直接運べる"
+        }
+      ],
+      "answer": "輸入する原料を大型船で直接運べる",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・京葉工業地域",
+        "sourceFile": "nyushi_shakai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai-014",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "関東の河川と治水",
+      "prompt": "利根川流域の低地で堤防が果たす役割は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "堤防は川岸を高くして洪水による浸水を防ぎます。",
+      "choices": [
+        {
+          "value": "川の水をわざと低地へ流す",
+          "display": "川の水をわざと低地へ流す"
+        },
+        {
+          "value": "増水時に川の水が低地へあふれるのを抑える",
+          "display": "増水時に川の水が低地へあふれるのを抑える"
+        },
+        {
+          "value": "降水量そのものを減らす",
+          "display": "降水量そのものを減らす"
+        }
+      ],
+      "answer": "増水時に川の水が低地へあふれるのを抑える",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・関東の河川と治水",
+        "sourceFile": "nyushi_shakai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai-015",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "高冷地農業",
+      "prompt": "信州の高原でレタスを夏に出荷しやすい理由は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "冷涼な気候を利用し、低地での栽培が難しい暑い時期に出荷できます。",
+      "choices": [
+        {
+          "value": "標高が高く夏も比較的涼しい",
+          "display": "標高が高く夏も比較的涼しい"
+        },
+        {
+          "value": "夏は低地より高温の日が長く続く",
+          "display": "夏は低地より高温の日が長く続く"
+        },
+        {
+          "value": "夏に地下水が海水に入れ替わる",
+          "display": "夏に地下水が海水に入れ替わる"
+        }
+      ],
+      "answer": "標高が高く夏も比較的涼しい",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・高冷地農業",
+        "sourceFile": "nyushi_shakai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai-016",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "瀬戸内の果樹栽培",
+      "prompt": "瀬戸内地方で果樹栽培が盛んな理由の一つは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "晴れの日が多く果実の生育に適した環境が広がっています。",
+      "choices": [
+        {
+          "value": "一年を通して積雪が深い",
+          "display": "一年を通して積雪が深い"
+        },
+        {
+          "value": "日照時間が比較的長い",
+          "display": "日照時間が比較的長い"
+        },
+        {
+          "value": "夏に寒流の影響が強い",
+          "display": "夏に寒流の影響が強い"
+        }
+      ],
+      "answer": "日照時間が比較的長い",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・瀬戸内の果樹栽培",
+        "sourceFile": "nyushi_shakai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai-017",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "北陸の雪への対策",
+      "prompt": "北陸の市街地で道路に地下水をまく消雪設備の役割は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "冬でも雪より温かい地下水を使い、道路への積雪を抑えます。",
+      "choices": [
+        {
+          "value": "地下水を路面で凍らせて雪を固定する",
+          "display": "地下水を路面で凍らせて雪を固定する"
+        },
+        {
+          "value": "道路脇の水田に雪を集める",
+          "display": "道路脇の水田に雪を集める"
+        },
+        {
+          "value": "路面の雪を融かして通行しやすくする",
+          "display": "路面の雪を融かして通行しやすくする"
+        }
+      ],
+      "answer": "路面の雪を融かして通行しやすくする",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・北陸の雪への対策",
+        "sourceFile": "nyushi_shakai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai-018",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "北陸の水資源",
+      "prompt": "富山県で河川の急な流れを産業に利用するしくみは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "水力発電では、山地から流れる水の位置エネルギーを利用します。",
+      "choices": [
+        {
+          "value": "水の落差で発電する",
+          "display": "水の落差で発電する"
+        },
+        {
+          "value": "川の水をそのまま燃料として燃やす",
+          "display": "川の水をそのまま燃料として燃やす"
+        },
+        {
+          "value": "川の流れを利用して石炭を作る",
+          "display": "川の流れを利用して石炭を作る"
+        }
+      ],
+      "answer": "水の落差で発電する",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・北陸の水資源",
+        "sourceFile": "nyushi_shakai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai-019",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "中京工業地帯",
+      "prompt": "愛知で自動車の組立工場の近くに部品工場が集まる利点は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "組立工場と部品工場が近いと、納入しやすく輸送費も抑えられます。",
+      "choices": [
+        {
+          "value": "必要な部品を短時間で届けられる",
+          "display": "必要な部品を短時間で届けられる"
+        },
+        {
+          "value": "部品の全量を海外へ先に運べる",
+          "display": "部品の全量を海外へ先に運べる"
+        },
+        {
+          "value": "組み立て前の部品を輸送する必要が増える",
+          "display": "組み立て前の部品を輸送する必要が増える"
+        }
+      ],
+      "answer": "必要な部品を短時間で届けられる",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・中京工業地帯",
+        "sourceFile": "nyushi_shakai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai-020",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "静岡の茶栽培",
+      "prompt": "静岡の牧之原台地で茶を育てるのに斜面が向く理由は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "日当たりと水はけのよい丘陵・台地は茶の栽培に利用されます。",
+      "choices": [
+        {
+          "value": "水田のように一年中水を張りやすい",
+          "display": "水田のように一年中水を張りやすい"
+        },
+        {
+          "value": "どの斜面にも日光がまったく届かない",
+          "display": "どの斜面にも日光がまったく届かない"
+        },
+        {
+          "value": "日当たりや水はけを確保しやすい",
+          "display": "日当たりや水はけを確保しやすい"
+        }
+      ],
+      "answer": "日当たりや水はけを確保しやすい",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・静岡の茶栽培",
+        "sourceFile": "nyushi_shakai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai-021",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "近畿の水利用",
+      "prompt": "琵琶湖の水質悪化が京都や大阪にも関係する理由は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "琵琶湖は近畿の重要な水源で、淀川流域で水道などに利用されます。",
+      "choices": [
+        {
+          "value": "湖の水が下流に出ないため汚れが移る",
+          "display": "湖の水が下流に出ないため汚れが移る"
+        },
+        {
+          "value": "湖の水が淀川を通じて下流で使われる",
+          "display": "湖の水が淀川を通じて下流で使われる"
+        },
+        {
+          "value": "京都や大阪の雨が地下で全て湖へ上る",
+          "display": "京都や大阪の雨が地下で全て湖へ上る"
+        }
+      ],
+      "answer": "湖の水が淀川を通じて下流で使われる",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・近畿の水利用",
+        "sourceFile": "nyushi_shakai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai-022",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "阪神工業地帯",
+      "prompt": "阪神の沿岸部で埋立地を工業に使う利点は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "大規模な工場や倉庫を建てやすく、船で原料や製品を運べます。",
+      "choices": [
+        {
+          "value": "海から離れて船の出入りを止められる",
+          "display": "海から離れて船の出入りを止められる"
+        },
+        {
+          "value": "工場に使える土地が狭くなる",
+          "display": "工場に使える土地が狭くなる"
+        },
+        {
+          "value": "広い用地と港湾を近くに確保できる",
+          "display": "広い用地と港湾を近くに確保できる"
+        }
+      ],
+      "answer": "広い用地と港湾を近くに確保できる",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・阪神工業地帯",
+        "sourceFile": "nyushi_shakai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai-023",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "京都の景観保全",
+      "prompt": "京都の歴史的景観を守るために用いられるまちづくりは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "周囲の町並みや寺社との調和を図るため、高さや外観に基準を設けます。",
+      "choices": [
+        {
+          "value": "建物の高さや外観を規制する",
+          "display": "建物の高さや外観を規制する"
+        },
+        {
+          "value": "歴史的建造物をすべて郊外に移す",
+          "display": "歴史的建造物をすべて郊外に移す"
+        },
+        {
+          "value": "中心部の建物を一律に高層化する",
+          "display": "中心部の建物を一律に高層化する"
+        }
+      ],
+      "answer": "建物の高さや外観を規制する",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・京都の景観保全",
+        "sourceFile": "nyushi_shakai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai-024",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "瀬戸内の気候",
+      "prompt": "瀬戸内沿岸で降水量が少ない理由は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "南北の山地を越えるまでに雨や雪が降り、沿岸へ湿った風が届きにくくなります。",
+      "choices": [
+        {
+          "value": "冬も夏も海から湿った風が直接吹き込む",
+          "display": "冬も夏も海から湿った風が直接吹き込む"
+        },
+        {
+          "value": "中国山地と四国山地が湿った風をさえぎる",
+          "display": "中国山地と四国山地が湿った風をさえぎる"
+        },
+        {
+          "value": "一年中梅雨前線が停滞している",
+          "display": "一年中梅雨前線が停滞している"
+        }
+      ],
+      "answer": "中国山地と四国山地が湿った風をさえぎる",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・瀬戸内の気候",
+        "sourceFile": "nyushi_shakai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai-025",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "讃岐平野の水利",
+      "prompt": "雨の少ない讃岐平野でため池が多く作られた理由は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "降水が少ない地域では、雨水などをためて必要な時期の農業用水にします。",
+      "choices": [
+        {
+          "value": "少ない雨を平野からすべて排水する",
+          "display": "少ない雨を平野からすべて排水する"
+        },
+        {
+          "value": "稲作などに使う水を確保する",
+          "display": "稲作などに使う水を確保する"
+        },
+        {
+          "value": "川の水を飲用に使えなくする",
+          "display": "川の水を飲用に使えなくする"
+        }
+      ],
+      "answer": "稲作などに使う水を確保する",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・讃岐平野の水利",
+        "sourceFile": "nyushi_shakai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai-026",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "本州四国連絡橋",
+      "prompt": "本州と四国を結ぶ橋ができると、地域間の物流はどう変わる？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "橋によって道路がつながり、フェリーを使わない運搬が可能になります。",
+      "choices": [
+        {
+          "value": "トラックの荷物は全て必ず船に載せ替える",
+          "display": "トラックの荷物は全て必ず船に載せ替える"
+        },
+        {
+          "value": "本州と四国の間の道路交通ができなくなる",
+          "display": "本州と四国の間の道路交通ができなくなる"
+        },
+        {
+          "value": "車が海を越えて直接移動しやすくなる",
+          "display": "車が海を越えて直接移動しやすくなる"
+        }
+      ],
+      "answer": "車が海を越えて直接移動しやすくなる",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・本州四国連絡橋",
+        "sourceFile": "nyushi_shakai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai-027",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "瀬戸内工業地域",
+      "prompt": "瀬戸内の沿岸に石油化学工場が集まった理由の一つは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "臨海部は輸入原油をタンカーで受け入れるのに適します。",
+      "choices": [
+        {
+          "value": "船で大量の原油を運び込みやすい",
+          "display": "船で大量の原油を運び込みやすい"
+        },
+        {
+          "value": "工場の敷地内に大油田が広がる",
+          "display": "工場の敷地内に大油田が広がる"
+        },
+        {
+          "value": "海に面することで工場への原料輸送を止められる",
+          "display": "海に面することで工場への原料輸送を止められる"
+        }
+      ],
+      "answer": "船で大量の原油を運び込みやすい",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・瀬戸内工業地域",
+        "sourceFile": "nyushi_shakai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai-028",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "宮崎の促成栽培",
+      "prompt": "宮崎平野でビニールハウスを使う促成栽培の利点は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "温暖な気候に加え、施設で温度を保つと出荷を早められます。",
+      "choices": [
+        {
+          "value": "冬の地温を下げ野菜の成長を止める",
+          "display": "冬の地温を下げ野菜の成長を止める"
+        },
+        {
+          "value": "野菜を実る前に長期間倉庫へ入れられる",
+          "display": "野菜を実る前に長期間倉庫へ入れられる"
+        },
+        {
+          "value": "気温を保ち普通より早い時期に出荷できる",
+          "display": "気温を保ち普通より早い時期に出荷できる"
+        }
+      ],
+      "answer": "気温を保ち普通より早い時期に出荷できる",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・宮崎の促成栽培",
+        "sourceFile": "nyushi_shakai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai-029",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "南九州の台地と農業",
+      "prompt": "南九州のシラス台地に水田が広がりにくかった理由は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "火山噴出物が積もったシラス台地では、水の確保が難しいため畑などに利用されてきました。",
+      "choices": [
+        {
+          "value": "水がしみ込みやすく農業用水を得にくかった",
+          "display": "水がしみ込みやすく農業用水を得にくかった"
+        },
+        {
+          "value": "海水が平地全体を一年中覆っていた",
+          "display": "海水が平地全体を一年中覆っていた"
+        },
+        {
+          "value": "土が水を通しにくく水田から水があふれ続けた",
+          "display": "土が水を通しにくく水田から水があふれ続けた"
+        }
+      ],
+      "answer": "水がしみ込みやすく農業用水を得にくかった",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・南九州の台地と農業",
+        "sourceFile": "nyushi_shakai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai-030",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "九州の火山と地熱",
+      "prompt": "九州の火山地域で地熱発電が行われる理由は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "地下の熱でできた蒸気などでタービンを回して発電します。",
+      "choices": [
+        {
+          "value": "地表の冷たい風だけで水が沸騰する",
+          "display": "地表の冷たい風だけで水が沸騰する"
+        },
+        {
+          "value": "地下の熱で生じる蒸気などを利用できる",
+          "display": "地下の熱で生じる蒸気などを利用できる"
+        },
+        {
+          "value": "山の頂上で太陽光が必ず一年中得られる",
+          "display": "山の頂上で太陽光が必ず一年中得られる"
+        }
+      ],
+      "answer": "地下の熱で生じる蒸気などを利用できる",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・九州の火山と地熱",
+        "sourceFile": "nyushi_shakai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai-031",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "南西諸島の農業",
+      "prompt": "沖縄でサトウキビの栽培が盛んな理由は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "サトウキビは高温を好み、沖縄の温暖さを生かして栽培されます。",
+      "choices": [
+        {
+          "value": "冬も温暖な気候が栽培に向く",
+          "display": "冬も温暖な気候が栽培に向く"
+        },
+        {
+          "value": "冬の厳しい霜が毎日必要である",
+          "display": "冬の厳しい霜が毎日必要である"
+        },
+        {
+          "value": "雪解けの低温で最も育つ",
+          "display": "雪解けの低温で最も育つ"
+        }
+      ],
+      "answer": "冬も温暖な気候が栽培に向く",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・南西諸島の農業",
+        "sourceFile": "nyushi_shakai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai-032",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "沖縄の気候と暮らし",
+      "prompt": "沖縄の住宅で低い石垣や屋根瓦の固定が見られる理由は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "伝統的な住宅には、台風が多い地域で風に備える工夫があります。",
+      "choices": [
+        {
+          "value": "大雪で屋根が埋まるのを防ぐ",
+          "display": "大雪で屋根が埋まるのを防ぐ"
+        },
+        {
+          "value": "台風の強風による被害を抑える",
+          "display": "台風の強風による被害を抑える"
+        },
+        {
+          "value": "低温で井戸水が凍るのを防ぐ",
+          "display": "低温で井戸水が凍るのを防ぐ"
+        }
+      ],
+      "answer": "台風の強風による被害を抑える",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・沖縄の気候と暮らし",
+        "sourceFile": "nyushi_shakai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai-033",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "縮尺の利用",
+      "prompt": "紙の地図を拡大コピーするとき、距離を測るのに使えるのは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "地図と同じ割合で縮尺の棒も拡大されるので、拡大後も実際の距離を求められます。",
+      "choices": [
+        {
+          "value": "元の地図に記された分数の縮尺の値",
+          "display": "元の地図に記された分数の縮尺の値"
+        },
+        {
+          "value": "紙の端に印刷された経度の数字",
+          "display": "紙の端に印刷された経度の数字"
+        },
+        {
+          "value": "元の地図と一緒に拡大された棒状の縮尺",
+          "display": "元の地図と一緒に拡大された棒状の縮尺"
+        }
+      ],
+      "answer": "元の地図と一緒に拡大された棒状の縮尺",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・縮尺の利用",
+        "sourceFile": "nyushi_shakai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai-034",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "地形図と道の勾配",
+      "prompt": "二つの坂道はともに標高差50m。水平距離が長い方の平均の傾斜は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "同じ高さを上るには、水平距離が長いほど平均の傾斜が緩くなります。",
+      "choices": [
+        {
+          "value": "短い方より緩い",
+          "display": "短い方より緩い"
+        },
+        {
+          "value": "短い方より急",
+          "display": "短い方より急"
+        },
+        {
+          "value": "短い方と等しい",
+          "display": "短い方と等しい"
+        }
+      ],
+      "answer": "短い方より緩い",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・地形図と道の勾配",
+        "sourceFile": "nyushi_shakai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai-035",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "経度と時差",
+      "prompt": "東経135度が正午のとき、東経150度の地方時は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "経度15度の差は1時間で、東の地点の方が地方時は進みます。",
+      "choices": [
+        {
+          "value": "午前11時",
+          "display": "午前11時"
+        },
+        {
+          "value": "正午",
+          "display": "正午"
+        },
+        {
+          "value": "午後1時",
+          "display": "午後1時"
+        }
+      ],
+      "answer": "午後1時",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・経度と時差",
+        "sourceFile": "nyushi_shakai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai-036",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "世界地図の図法",
+      "prompt": "メルカトル図法で高緯度の地域が実際より大きく見える理由は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "角度を正しく表すための拡大が、極に近づくほど大きくなります。",
+      "choices": [
+        {
+          "value": "高緯度ほど地表の面積が縮小される",
+          "display": "高緯度ほど地表の面積が縮小される"
+        },
+        {
+          "value": "地図上で高緯度ほど面積が大きく描かれる",
+          "display": "地図上で高緯度ほど面積が大きく描かれる"
+        },
+        {
+          "value": "緯度に関係なくすべての面積が等しく描かれる",
+          "display": "緯度に関係なくすべての面積が等しく描かれる"
+        }
+      ],
+      "answer": "地図上で高緯度ほど面積が大きく描かれる",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・世界地図の図法",
+        "sourceFile": "nyushi_shakai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai-037",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "熱帯雨林気候",
+      "prompt": "赤道近くの熱帯雨林で木が一年を通して育ちやすい理由は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "気温が高く水分も豊富なため、植物の生育が盛んです。",
+      "choices": [
+        {
+          "value": "乾季に長く霜が降り続く",
+          "display": "乾季に長く霜が降り続く"
+        },
+        {
+          "value": "高温で雨の多い月が続く",
+          "display": "高温で雨の多い月が続く"
+        },
+        {
+          "value": "日照が年中なく気温は低い",
+          "display": "日照が年中なく気温は低い"
+        }
+      ],
+      "answer": "高温で雨の多い月が続く",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・熱帯雨林気候",
+        "sourceFile": "nyushi_shakai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai-038",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "サバナ気候",
+      "prompt": "サバナで乾季に草が枯れやすい理由は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "サバナ気候では雨季と乾季があり、乾季には水分が不足します。",
+      "choices": [
+        {
+          "value": "降水が少なく土の水分が減る",
+          "display": "降水が少なく土の水分が減る"
+        },
+        {
+          "value": "気温が毎日氷点下になる",
+          "display": "気温が毎日氷点下になる"
+        },
+        {
+          "value": "洪水で草原が海水に覆われ続ける",
+          "display": "洪水で草原が海水に覆われ続ける"
+        }
+      ],
+      "answer": "降水が少なく土の水分が減る",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・サバナ気候",
+        "sourceFile": "nyushi_shakai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai-039",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "乾燥地域の生活",
+      "prompt": "サハラのオアシスに集落ができる理由は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "乾燥地域でも水が得られる所では農業や定住が可能になります。",
+      "choices": [
+        {
+          "value": "砂漠全体に年間を通じて雨が多い",
+          "display": "砂漠全体に年間を通じて雨が多い"
+        },
+        {
+          "value": "雪が積もって水を確保できる",
+          "display": "雪が積もって水を確保できる"
+        },
+        {
+          "value": "湧き水や地下水を利用できる",
+          "display": "湧き水や地下水を利用できる"
+        }
+      ],
+      "answer": "湧き水や地下水を利用できる",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・乾燥地域の生活",
+        "sourceFile": "nyushi_shakai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai-040",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "灌漑と塩害",
+      "prompt": "乾燥地域で灌漑を続けると、排水が悪い畑で塩害が起きる理由は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "灌漑水などに含まれる塩類が、強い蒸発と排水不足で地表近くに集まります。",
+      "choices": [
+        {
+          "value": "水が蒸発して塩分が土に残る",
+          "display": "水が蒸発して塩分が土に残る"
+        },
+        {
+          "value": "水の蒸発で土の塩分がすべて失われる",
+          "display": "水の蒸発で土の塩分がすべて失われる"
+        },
+        {
+          "value": "水がたまるたびに土が凍る",
+          "display": "水がたまるたびに土が凍る"
+        }
+      ],
+      "answer": "水が蒸発して塩分が土に残る",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・灌漑と塩害",
+        "sourceFile": "nyushi_shakai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai-041",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "地中海式農業",
+      "prompt": "地中海沿岸でオリーブ栽培が広がった理由は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "地中海性気候の夏は乾燥し、乾燥に強いオリーブなどの栽培に向きます。",
+      "choices": [
+        {
+          "value": "夏に多雨で冠水を好む作物だから",
+          "display": "夏に多雨で冠水を好む作物だから"
+        },
+        {
+          "value": "冬の厳しい凍結が必要な作物だから",
+          "display": "冬の厳しい凍結が必要な作物だから"
+        },
+        {
+          "value": "夏の乾燥に比較的強い作物だから",
+          "display": "夏の乾燥に比較的強い作物だから"
+        }
+      ],
+      "answer": "夏の乾燥に比較的強い作物だから",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・地中海式農業",
+        "sourceFile": "nyushi_shakai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai-042",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "西ヨーロッパの気候",
+      "prompt": "西ヨーロッパが同緯度の内陸より冬に温暖な理由は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "北大西洋海流と偏西風の影響で海から比較的暖かい空気が届きます。",
+      "choices": [
+        {
+          "value": "寒流の上を通る東風が吹く",
+          "display": "寒流の上を通る東風が吹く"
+        },
+        {
+          "value": "暖流の上を通る偏西風が吹く",
+          "display": "暖流の上を通る偏西風が吹く"
+        },
+        {
+          "value": "冬は太陽が西だけで一日中沈まない",
+          "display": "冬は太陽が西だけで一日中沈まない"
+        }
+      ],
+      "answer": "暖流の上を通る偏西風が吹く",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・西ヨーロッパの気候",
+        "sourceFile": "nyushi_shakai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai-043",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "EUの経済統合",
+      "prompt": "EUの加盟国間で完成品を輸出入しやすい理由は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "EUでは域内で物が自由に移動できるよう関税をなくしています。",
+      "choices": [
+        {
+          "value": "域内の関税が原則かからない",
+          "display": "域内の関税が原則かからない"
+        },
+        {
+          "value": "国境を越えるたび関税が増える",
+          "display": "国境を越えるたび関税が増える"
+        },
+        {
+          "value": "どの加盟国も貿易を禁止している",
+          "display": "どの加盟国も貿易を禁止している"
+        }
+      ],
+      "answer": "域内の関税が原則かからない",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・EUの経済統合",
+        "sourceFile": "nyushi_shakai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai-044",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "オランダの干拓",
+      "prompt": "オランダで干拓地を維持するために必要な工夫は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "干拓地は低地にあることが多く、海水を防ぎ雨水などを排水します。",
+      "choices": [
+        {
+          "value": "海水を入れて土地を常に水没させる",
+          "display": "海水を入れて土地を常に水没させる"
+        },
+        {
+          "value": "堤防を築き水をくみ出す",
+          "display": "堤防を築き水をくみ出す"
+        },
+        {
+          "value": "堤防を切って高潮を引き入れる",
+          "display": "堤防を切って高潮を引き入れる"
+        }
+      ],
+      "answer": "堤防を築き水をくみ出す",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・オランダの干拓",
+        "sourceFile": "nyushi_shakai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai-045",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "アルプスの観光",
+      "prompt": "アルプスで山地の斜面を冬の観光に利用する例は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "冬の積雪と標高差を利用するスポーツが、観光を支えています。",
+      "choices": [
+        {
+          "value": "雪どけ前に水田へ田植えをする",
+          "display": "雪どけ前に水田へ田植えをする"
+        },
+        {
+          "value": "冬の斜面で熱帯の果実を屋外栽培する",
+          "display": "冬の斜面で熱帯の果実を屋外栽培する"
+        },
+        {
+          "value": "積雪のある斜面でスキー場を運営する",
+          "display": "積雪のある斜面でスキー場を運営する"
+        }
+      ],
+      "answer": "積雪のある斜面でスキー場を運営する",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・アルプスの観光",
+        "sourceFile": "nyushi_shakai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai-046",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "寒冷地域の住居",
+      "prompt": "シベリアの永久凍土の上で建物を地面から離す理由は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "床下に空間を設けると、建物から地面へ熱が伝わりにくくなります。",
+      "choices": [
+        {
+          "value": "建物の熱で地面が解けて沈むのを抑える",
+          "display": "建物の熱で地面が解けて沈むのを抑える"
+        },
+        {
+          "value": "地面を暖めて凍土を早く解かす",
+          "display": "地面を暖めて凍土を早く解かす"
+        },
+        {
+          "value": "積雪を増やして建物を埋める",
+          "display": "積雪を増やして建物を埋める"
+        }
+      ],
+      "answer": "建物の熱で地面が解けて沈むのを抑える",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・寒冷地域の住居",
+        "sourceFile": "nyushi_shakai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai-047",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "南アジアの季節風",
+      "prompt": "南アジアで夏の季節風が弱いと、雨に頼る農業はどうなる？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "海からの夏の季節風は多くの雨をもたらすため、弱い年は雨が少なくなりがちです。",
+      "choices": [
+        {
+          "value": "雨量が増えて洪水が起きやすくなる",
+          "display": "雨量が増えて洪水が起きやすくなる"
+        },
+        {
+          "value": "水の供給は変化しない",
+          "display": "水の供給は変化しない"
+        },
+        {
+          "value": "水不足が起きやすくなる",
+          "display": "水不足が起きやすくなる"
+        }
+      ],
+      "answer": "水不足が起きやすくなる",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・南アジアの季節風",
+        "sourceFile": "nyushi_shakai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai-048",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "東南アジアの稲作",
+      "prompt": "東南アジア諸国連合（ASEAN）の目的の一つは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "ASEANは東南アジアの国々が経済・社会などで協力し、地域の安定を図る枠組みです。",
+      "choices": [
+        {
+          "value": "加盟国間の経済協力や地域の安定を進める",
+          "display": "加盟国間の経済協力や地域の安定を進める"
+        },
+        {
+          "value": "加盟国の国境をなくし一つの政府を置く",
+          "display": "加盟国の国境をなくし一つの政府を置く"
+        },
+        {
+          "value": "域内の農業や貿易を禁止する",
+          "display": "域内の農業や貿易を禁止する"
+        }
+      ],
+      "answer": "加盟国間の経済協力や地域の安定を進める",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・東南アジアの稲作",
+        "sourceFile": "nyushi_shakai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai-049",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "東南アジアの多期作",
+      "prompt": "東南アジアで同じ水田から年に複数回収穫できる条件は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "一年を通して暖かく、用水が確保できれば収穫後に再び稲を育てられます。",
+      "choices": [
+        {
+          "value": "毎年数か月の凍結期間がある",
+          "display": "毎年数か月の凍結期間がある"
+        },
+        {
+          "value": "雨季にしか水を使えず乾季は低温になる",
+          "display": "雨季にしか水を使えず乾季は低温になる"
+        },
+        {
+          "value": "高温が続き乾季にも農業用水を得られる",
+          "display": "高温が続き乾季にも農業用水を得られる"
+        }
+      ],
+      "answer": "高温が続き乾季にも農業用水を得られる",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・東南アジアの多期作",
+        "sourceFile": "nyushi_shakai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai-050",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "中国の工業化",
+      "prompt": "工場が中国の沿海部に集まると輸出に有利な理由は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "港湾に近い工業地域は、輸出入のための輸送を効率化できます。",
+      "choices": [
+        {
+          "value": "港に近く製品を海外へ運びやすい",
+          "display": "港に近く製品を海外へ運びやすい"
+        },
+        {
+          "value": "沿海部の港では貿易ができない",
+          "display": "沿海部の港では貿易ができない"
+        },
+        {
+          "value": "製品を内陸へ遠回りさせる必要がある",
+          "display": "製品を内陸へ遠回りさせる必要がある"
+        }
+      ],
+      "answer": "港に近く製品を海外へ運びやすい",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・中国の工業化",
+        "sourceFile": "nyushi_shakai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai-051",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "中国の農業",
+      "prompt": "中国南部の稲作が北部より盛んな理由は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "南部は比較的気温が高く水が得やすいため水稲栽培に適します。",
+      "choices": [
+        {
+          "value": "北部より寒く降水量が少ない",
+          "display": "北部より寒く降水量が少ない"
+        },
+        {
+          "value": "比較的温暖で降水量が多い",
+          "display": "比較的温暖で降水量が多い"
+        },
+        {
+          "value": "雨が少なく小麦しか育たない",
+          "display": "雨が少なく小麦しか育たない"
+        }
+      ],
+      "answer": "比較的温暖で降水量が多い",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・中国の農業",
+        "sourceFile": "nyushi_shakai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai-052",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "韓国の工業と貿易",
+      "prompt": "韓国で電子機器を輸出する企業が航空便を使うと有利なのは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "航空便は輸送費が高くても速さが必要な高付加価値の製品に向きます。",
+      "choices": [
+        {
+          "value": "小型で高価な部品を急いで納入するとき",
+          "display": "小型で高価な部品を急いで納入するとき"
+        },
+        {
+          "value": "重量のある原料を輸送費優先で運ぶとき",
+          "display": "重量のある原料を輸送費優先で運ぶとき"
+        },
+        {
+          "value": "大量の大型製品を一便にまとめて運ぶとき",
+          "display": "大量の大型製品を一便にまとめて運ぶとき"
+        }
+      ],
+      "answer": "小型で高価な部品を急いで納入するとき",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・韓国の工業と貿易",
+        "sourceFile": "nyushi_shakai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai-053",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "西アジアの石油",
+      "prompt": "西アジアの産油国で原油価格が下がると、原油頼みの財政は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "原油の輸出に頼る国では、同じ輸出量でも価格の下落で収入が減ります。",
+      "choices": [
+        {
+          "value": "輸出量が同じでも収入が増える",
+          "display": "輸出量が同じでも収入が増える"
+        },
+        {
+          "value": "原油が主な輸出品でも財政に影響しない",
+          "display": "原油が主な輸出品でも財政に影響しない"
+        },
+        {
+          "value": "輸出収入が減り打撃を受けやすい",
+          "display": "輸出収入が減り打撃を受けやすい"
+        }
+      ],
+      "answer": "輸出収入が減り打撃を受けやすい",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・西アジアの石油",
+        "sourceFile": "nyushi_shakai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai-054",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "モノカルチャー経済",
+      "prompt": "アフリカの国がカカオだけの輸出に頼ると問題になりやすい点は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "少数の品目に頼る経済は、価格変動や不作の影響を受けやすいです。",
+      "choices": [
+        {
+          "value": "他の作物の輸出で下落分を必ず補える",
+          "display": "他の作物の輸出で下落分を必ず補える"
+        },
+        {
+          "value": "価格が下がると国の収入が減りやすい",
+          "display": "価格が下がると国の収入が減りやすい"
+        },
+        {
+          "value": "世界市場の価格が変動しなくなる",
+          "display": "世界市場の価格が変動しなくなる"
+        }
+      ],
+      "answer": "価格が下がると国の収入が減りやすい",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・モノカルチャー経済",
+        "sourceFile": "nyushi_shakai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai-055",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "サヘルと砂漠化",
+      "prompt": "サヘルで過放牧が続くと砂漠化につながる理由は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "草が再生するより速く食べられると、土を保護する植生が失われます。",
+      "choices": [
+        {
+          "value": "植生が茂り土をおおう面積が増える",
+          "display": "植生が茂り土をおおう面積が増える"
+        },
+        {
+          "value": "土が草の根でより強く固定される",
+          "display": "土が草の根でより強く固定される"
+        },
+        {
+          "value": "草が減り表土が流されたり飛ばされたりしやすい",
+          "display": "草が減り表土が流されたり飛ばされたりしやすい"
+        }
+      ],
+      "answer": "草が減り表土が流されたり飛ばされたりしやすい",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・サヘルと砂漠化",
+        "sourceFile": "nyushi_shakai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai-056",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "ナイル川と生活",
+      "prompt": "ナイル川沿いに農地が集中する理由は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "エジプトでは、雨の少ない土地でもナイル川の水で灌漑できます。",
+      "choices": [
+        {
+          "value": "乾燥した地域で河川の水を使える",
+          "display": "乾燥した地域で河川の水を使える"
+        },
+        {
+          "value": "川から離れるほど降水量が急増する",
+          "display": "川から離れるほど降水量が急増する"
+        },
+        {
+          "value": "川沿いは農業に必要な水が不足する",
+          "display": "川沿いは農業に必要な水が不足する"
+        }
+      ],
+      "answer": "乾燥した地域で河川の水を使える",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・ナイル川と生活",
+        "sourceFile": "nyushi_shakai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai-057",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "世界の海上交通",
+      "prompt": "スエズ運河を通ると欧州とアジアの航路が短くなる理由は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "運河により、アフリカ大陸を南側から回る必要がなくなります。",
+      "choices": [
+        {
+          "value": "大西洋と太平洋を南米の中央で結ぶ",
+          "display": "大西洋と太平洋を南米の中央で結ぶ"
+        },
+        {
+          "value": "アフリカ南端を回らず地中海と紅海を行き来できる",
+          "display": "アフリカ南端を回らず地中海と紅海を行き来できる"
+        },
+        {
+          "value": "地中海を通らず北極海を一年中進める",
+          "display": "地中海を通らず北極海を一年中進める"
+        }
+      ],
+      "answer": "アフリカ南端を回らず地中海と紅海を行き来できる",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・世界の海上交通",
+        "sourceFile": "nyushi_shakai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai-058",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "アメリカの大規模農業",
+      "prompt": "アメリカの大平原で大規模な小麦栽培がしやすい理由は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "広い農地を使うと、機械化によって効率のよい農業ができます。",
+      "choices": [
+        {
+          "value": "狭い棚田を人手だけで耕せる",
+          "display": "狭い棚田を人手だけで耕せる"
+        },
+        {
+          "value": "広く平らな土地で大型機械を使える",
+          "display": "広く平らな土地で大型機械を使える"
+        },
+        {
+          "value": "深い谷が多く大型機械を使えない",
+          "display": "深い谷が多く大型機械を使えない"
+        }
+      ],
+      "answer": "広く平らな土地で大型機械を使える",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・アメリカの大規模農業",
+        "sourceFile": "nyushi_shakai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai-059",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "五大湖周辺の工業",
+      "prompt": "北米の五大湖沿岸に製造業が発達した理由の一つは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "五大湖を利用した水運は鉄鉱石などを運ぶのに適していました。",
+      "choices": [
+        {
+          "value": "原料や製品の船による輸送が禁じられた",
+          "display": "原料や製品の船による輸送が禁じられた"
+        },
+        {
+          "value": "工業に必要な原料を輸送できなかった",
+          "display": "工業に必要な原料を輸送できなかった"
+        },
+        {
+          "value": "湖や水路で原料を大量輸送できた",
+          "display": "湖や水路で原料を大量輸送できた"
+        }
+      ],
+      "answer": "湖や水路で原料を大量輸送できた",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・五大湖周辺の工業",
+        "sourceFile": "nyushi_shakai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai-060",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "北米の先端技術産業",
+      "prompt": "シリコンバレーに先端企業が集まるとどんな利点がある？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "大学や企業が近いと、人材の確保や研究開発の協力が進みやすくなります。",
+      "choices": [
+        {
+          "value": "研究者や技術者と連携しやすくなる",
+          "display": "研究者や技術者と連携しやすくなる"
+        },
+        {
+          "value": "大学や他の企業と接点を持てなくなる",
+          "display": "大学や他の企業と接点を持てなくなる"
+        },
+        {
+          "value": "企業間で技術に関する情報を得にくくなる",
+          "display": "企業間で技術に関する情報を得にくくなる"
+        }
+      ],
+      "answer": "研究者や技術者と連携しやすくなる",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・北米の先端技術産業",
+        "sourceFile": "nyushi_shakai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai-061",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "北米の地域経済",
+      "prompt": "メキシコ北部で米国向け製品の組立工場が立地する利点は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "国境の近くに工場を置けば、米国向け輸送の時間や費用を抑えられます。",
+      "choices": [
+        {
+          "value": "米国へ運ぶには南米を遠回りする",
+          "display": "米国へ運ぶには南米を遠回りする"
+        },
+        {
+          "value": "米国と直接の陸上交通がない",
+          "display": "米国と直接の陸上交通がない"
+        },
+        {
+          "value": "国境に近く米国市場への輸送距離が短い",
+          "display": "国境に近く米国市場への輸送距離が短い"
+        }
+      ],
+      "answer": "国境に近く米国市場への輸送距離が短い",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・北米の地域経済",
+        "sourceFile": "nyushi_shakai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai-062",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "ブラジルの農業と燃料",
+      "prompt": "ブラジルでサトウキビを自動車利用につなげるしくみは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "サトウキビから得た糖を用いるバイオエタノールは自動車の燃料に使えます。",
+      "choices": [
+        {
+          "value": "葉を精製して石油に変える",
+          "display": "葉を精製して石油に変える"
+        },
+        {
+          "value": "糖を発酵させて燃料のエタノールを作る",
+          "display": "糖を発酵させて燃料のエタノールを作る"
+        },
+        {
+          "value": "砂糖を固めて自動車のバッテリーに入れる",
+          "display": "砂糖を固めて自動車のバッテリーに入れる"
+        }
+      ],
+      "answer": "糖を発酵させて燃料のエタノールを作る",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・ブラジルの農業と燃料",
+        "sourceFile": "nyushi_shakai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai-063",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "熱帯林の開発",
+      "prompt": "アマゾンの森林を伐採して牧場が広がると、生物のすみかは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "森林が草地に変わると、森林環境を必要とする生物の生息地が失われます。",
+      "choices": [
+        {
+          "value": "森林に依存する生物のすみかが減る",
+          "display": "森林に依存する生物のすみかが減る"
+        },
+        {
+          "value": "森林に依存する生物のすみかが増える",
+          "display": "森林に依存する生物のすみかが増える"
+        },
+        {
+          "value": "森林の面積が減ってもすみかは変わらない",
+          "display": "森林の面積が減ってもすみかは変わらない"
+        }
+      ],
+      "answer": "森林に依存する生物のすみかが減る",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・熱帯林の開発",
+        "sourceFile": "nyushi_shakai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai-064",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "アンデスの高度と農業",
+      "prompt": "アンデスの山地で高さに応じて作る作物が変わる理由は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "標高によって気温が違い、育てやすい作物も異なります。",
+      "choices": [
+        {
+          "value": "標高が高いほど気温が必ず上がる",
+          "display": "標高が高いほど気温が必ず上がる"
+        },
+        {
+          "value": "標高差があっても気温は変わらない",
+          "display": "標高差があっても気温は変わらない"
+        },
+        {
+          "value": "標高が高くなるほど気温が下がる",
+          "display": "標高が高くなるほど気温が下がる"
+        }
+      ],
+      "answer": "標高が高くなるほど気温が下がる",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・アンデスの高度と農業",
+        "sourceFile": "nyushi_shakai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai-065",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "オーストラリアの人口分布",
+      "prompt": "オーストラリア内陸で沿岸部より都市が少ない理由は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "乾燥した内陸より、水を得やすく港もある沿岸部に都市が発達しました。",
+      "choices": [
+        {
+          "value": "乾燥して生活用水などを得にくい",
+          "display": "乾燥して生活用水などを得にくい"
+        },
+        {
+          "value": "内陸には一年中雨が多すぎる",
+          "display": "内陸には一年中雨が多すぎる"
+        },
+        {
+          "value": "沿岸部には港がなく国内交通がない",
+          "display": "沿岸部には港がなく国内交通がない"
+        }
+      ],
+      "answer": "乾燥して生活用水などを得にくい",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・オーストラリアの人口分布",
+        "sourceFile": "nyushi_shakai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai-066",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "オーストラリアの鉱産資源",
+      "prompt": "豪州西部の鉄鉱石を日本へ輸送するとき船が使われる理由は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "単価に比べて重い鉱石は、一度に大量に積める貨物船での輸送に向きます。",
+      "choices": [
+        {
+          "value": "両国を結ぶ道路で小口配送できる",
+          "display": "両国を結ぶ道路で小口配送できる"
+        },
+        {
+          "value": "重い資源を大量に運べる",
+          "display": "重い資源を大量に運べる"
+        },
+        {
+          "value": "航空機の方が積載量が大きい",
+          "display": "航空機の方が積載量が大きい"
+        }
+      ],
+      "answer": "重い資源を大量に運べる",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・オーストラリアの鉱産資源",
+        "sourceFile": "nyushi_shakai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai-067",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "太平洋の島々と環境問題",
+      "prompt": "太平洋の低いサンゴ礁の島で海面が上がると、飲み水はどうなる？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "海水が陸に入りやすくなると、限られた淡水の地下水に塩分が入りこみます。",
+      "choices": [
+        {
+          "value": "地下水から塩分が消え確保しやすくなる",
+          "display": "地下水から塩分が消え確保しやすくなる"
+        },
+        {
+          "value": "海面の上昇は島の地下水に影響しない",
+          "display": "海面の上昇は島の地下水に影響しない"
+        },
+        {
+          "value": "地下水に海水が混じり確保しにくくなる",
+          "display": "地下水に海水が混じり確保しにくくなる"
+        }
+      ],
+      "answer": "地下水に海水が混じり確保しにくくなる",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・太平洋の島々と環境問題",
+        "sourceFile": "nyushi_shakai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai-068",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "縄文時代の暮らし",
+      "prompt": "縄文時代に同じ場所に住み続けやすくなった理由の一つは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "採集・漁労・狩猟を組み合わせ、定住する集落ができました。",
+      "choices": [
+        {
+          "value": "大型の獲物だけに頼り移動を続けた",
+          "display": "大型の獲物だけに頼り移動を続けた"
+        },
+        {
+          "value": "全国で水田稲作が普及し米だけを食べた",
+          "display": "全国で水田稲作が普及し米だけを食べた"
+        },
+        {
+          "value": "周囲で季節ごとに木の実や魚などを得られた",
+          "display": "周囲で季節ごとに木の実や魚などを得られた"
+        }
+      ],
+      "answer": "周囲で季節ごとに木の実や魚などを得られた",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・縄文時代の暮らし",
+        "sourceFile": "nyushi_shakai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai-069",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "弥生時代の稲作",
+      "prompt": "弥生時代の稲作で、収穫した米を高床倉庫に入れた理由は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "床を高くして地面の湿気を避け、ねずみ返しなどで害を防ぎました。",
+      "choices": [
+        {
+          "value": "湿気やねずみの害を防ぎやすい",
+          "display": "湿気やねずみの害を防ぎやすい"
+        },
+        {
+          "value": "川の水で米を常に湿らせやすい",
+          "display": "川の水で米を常に湿らせやすい"
+        },
+        {
+          "value": "床下の土から米に栄養を送れる",
+          "display": "床下の土から米に栄養を送れる"
+        }
+      ],
+      "answer": "湿気やねずみの害を防ぎやすい",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・弥生時代の稲作",
+        "sourceFile": "nyushi_shakai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai-070",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "弥生時代の集落",
+      "prompt": "弥生時代に集落の周囲へ堀が造られた理由として適切なのは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "米や耕地・水をめぐる争いがあり、堀などで集落を囲む例が見られます。",
+      "choices": [
+        {
+          "value": "米を堀の底に長期間保管する",
+          "display": "米を堀の底に長期間保管する"
+        },
+        {
+          "value": "集落を外からの攻撃から守る",
+          "display": "集落を外からの攻撃から守る"
+        },
+        {
+          "value": "海の漁船を郡ごとに管理する",
+          "display": "海の漁船を郡ごとに管理する"
+        }
+      ],
+      "answer": "集落を外からの攻撃から守る",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・弥生時代の集落",
+        "sourceFile": "nyushi_shakai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai-071",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "古墳と大和政権",
+      "prompt": "広い地域に似た形の前方後円墳があることから分かるのは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "共通の形式の墓は、大和政権と各地の豪族の政治的なつながりを示します。",
+      "choices": [
+        {
+          "value": "大和政権と各地の豪族が関係を持った",
+          "display": "大和政権と各地の豪族が関係を持った"
+        },
+        {
+          "value": "各地の間に交流が全くなかった",
+          "display": "各地の間に交流が全くなかった"
+        },
+        {
+          "value": "各地の古墳がすべて同じ王一人の墓だった",
+          "display": "各地の古墳がすべて同じ王一人の墓だった"
+        }
+      ],
+      "answer": "大和政権と各地の豪族が関係を持った",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・古墳と大和政権",
+        "sourceFile": "nyushi_shakai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai-072",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "遣隋使の目的",
+      "prompt": "遣隋使は大国の隋との外交を通して何を学ぼうとした？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "中国の進んだ制度や文化は、国内の国づくりに役立ちました。",
+      "choices": [
+        {
+          "value": "ヨーロッパの議会制度",
+          "display": "ヨーロッパの議会制度"
+        },
+        {
+          "value": "日本の幕府による大名の統制",
+          "display": "日本の幕府による大名の統制"
+        },
+        {
+          "value": "先進的な政治の制度や文化",
+          "display": "先進的な政治の制度や文化"
+        }
+      ],
+      "answer": "先進的な政治の制度や文化",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・遣隋使の目的",
+        "sourceFile": "nyushi_shakai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai-073",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "律令国家と戸籍",
+      "prompt": "律令国家が戸籍を作ったのは、口分田の支給や何のため？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "戸籍で人数や身分を把握し、口分田の支給や課税の基礎としました。",
+      "choices": [
+        {
+          "value": "荘園を全て豪族に寄進するため",
+          "display": "荘園を全て豪族に寄進するため"
+        },
+        {
+          "value": "人々に税などを負担させるため",
+          "display": "人々に税などを負担させるため"
+        },
+        {
+          "value": "全国の人を武士として城下町に集めるため",
+          "display": "全国の人を武士として城下町に集めるため"
+        }
+      ],
+      "answer": "人々に税などを負担させるため",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・律令国家と戸籍",
+        "sourceFile": "nyushi_shakai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai-074",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "奈良時代の税の負担",
+      "prompt": "奈良時代の調で、品物の用意以外に農民が負うことのあった負担は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "調などを運ぶ人々は、往復の旅の費用も負担しました。",
+      "choices": [
+        {
+          "value": "農民自身が都で品物を売る負担",
+          "display": "農民自身が都で品物を売る負担"
+        },
+        {
+          "value": "国から都まで品物を運ぶ負担",
+          "display": "国から都まで品物を運ぶ負担"
+        },
+        {
+          "value": "調を租に換算して米に交換する負担",
+          "display": "調を租に換算して米に交換する負担"
+        }
+      ],
+      "answer": "国から都まで品物を運ぶ負担",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・奈良時代の税の負担",
+        "sourceFile": "nyushi_shakai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai-075",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "開墾と墾田永年私財法",
+      "prompt": "奈良時代に墾田の永久私有を認めたことで期待された効果は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "新しく開いた田を私有できれば、開墾に取り組む利益が大きくなります。",
+      "choices": [
+        {
+          "value": "すでにある田の耕作をすべてやめる",
+          "display": "すでにある田の耕作をすべてやめる"
+        },
+        {
+          "value": "農民全員が都へ移り住む",
+          "display": "農民全員が都へ移り住む"
+        },
+        {
+          "value": "人々が新しい田の開墾を進める",
+          "display": "人々が新しい田の開墾を進める"
+        }
+      ],
+      "answer": "人々が新しい田の開墾を進める",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・開墾と墾田永年私財法",
+        "sourceFile": "nyushi_shakai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai-076",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "天平文化と仏教",
+      "prompt": "聖武天皇が各地に国分寺を置いたのは、何による国の安定を願ったから？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "疫病や社会不安の中で、仏教の力によって国を守ろうとしました。",
+      "choices": [
+        {
+          "value": "仏教の力",
+          "display": "仏教の力"
+        },
+        {
+          "value": "荘園領主の軍事力",
+          "display": "荘園領主の軍事力"
+        },
+        {
+          "value": "外国商人の資金",
+          "display": "外国商人の資金"
+        }
+      ],
+      "answer": "仏教の力",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・天平文化と仏教",
+        "sourceFile": "nyushi_shakai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai-077",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "摂関政治の基盤",
+      "prompt": "藤原氏が娘を天皇の后としたことが政治に有利だった理由は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "母方の親族として天皇に近い立場を得て、政治の実権を握りました。",
+      "choices": [
+        {
+          "value": "藤原氏が全員皇位を継げる",
+          "display": "藤原氏が全員皇位を継げる"
+        },
+        {
+          "value": "天皇の外戚として摂政や関白になりやすい",
+          "display": "天皇の外戚として摂政や関白になりやすい"
+        },
+        {
+          "value": "天皇の親族は地方にしか住めなくなる",
+          "display": "天皇の親族は地方にしか住めなくなる"
+        }
+      ],
+      "answer": "天皇の外戚として摂政や関白になりやすい",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・摂関政治の基盤",
+        "sourceFile": "nyushi_shakai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai-078",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "国風文化と仮名",
+      "prompt": "平安時代の仮名の普及が文学に与えた影響は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "仮名で日本語を表しやすくなり、物語や日記文学が発達しました。",
+      "choices": [
+        {
+          "value": "日本語の文章が禁止された",
+          "display": "日本語の文章が禁止された"
+        },
+        {
+          "value": "物語が漢文でしか書けなくなった",
+          "display": "物語が漢文でしか書けなくなった"
+        },
+        {
+          "value": "日本語の文章で物語や日記が書きやすくなった",
+          "display": "日本語の文章で物語や日記が書きやすくなった"
+        }
+      ],
+      "answer": "日本語の文章で物語や日記が書きやすくなった",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・国風文化と仮名",
+        "sourceFile": "nyushi_shakai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai-079",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "鎌倉幕府の主従関係",
+      "prompt": "鎌倉幕府が御家人の所領を保証すると、御家人は何をした？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "所領の保証などの御恩に対し、御家人は奉公で応えました。",
+      "choices": [
+        {
+          "value": "年貢をすべて朝廷へ運ぶ役だけを務めた",
+          "display": "年貢をすべて朝廷へ運ぶ役だけを務めた"
+        },
+        {
+          "value": "戦いへの参加や警備で将軍に仕えた",
+          "display": "戦いへの参加や警備で将軍に仕えた"
+        },
+        {
+          "value": "将軍への軍役を免除される代わりに出家した",
+          "display": "将軍への軍役を免除される代わりに出家した"
+        }
+      ],
+      "answer": "戦いへの参加や警備で将軍に仕えた",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・鎌倉幕府の主従関係",
+        "sourceFile": "nyushi_shakai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai-080",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "承久の乱の影響",
+      "prompt": "承久の乱の後、幕府が京都に六波羅探題を置いた理由は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "幕府は朝廷に勝った後、京都に拠点を置いて支配を強めました。",
+      "choices": [
+        {
+          "value": "貿易船が博多へ来るのを監視する",
+          "display": "貿易船が博多へ来るのを監視する"
+        },
+        {
+          "value": "明との勘合貿易の窓口になる",
+          "display": "明との勘合貿易の窓口になる"
+        },
+        {
+          "value": "朝廷を監視し西日本の武士を取りしきる",
+          "display": "朝廷を監視し西日本の武士を取りしきる"
+        }
+      ],
+      "answer": "朝廷を監視し西日本の武士を取りしきる",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・承久の乱の影響",
+        "sourceFile": "nyushi_shakai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai-081",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "元寇後の幕府と御家人",
+      "prompt": "元軍の再来に備え、幕府が九州北部の海岸に築かせた防塁は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "幕府は博多湾岸などに石築地を築かせ、元軍の上陸を防ごうとしました。",
+      "choices": [
+        {
+          "value": "石築地（元寇防塁）",
+          "display": "石築地（元寇防塁）"
+        },
+        {
+          "value": "土塁",
+          "display": "土塁"
+        },
+        {
+          "value": "関所",
+          "display": "関所"
+        }
+      ],
+      "answer": "石築地（元寇防塁）",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・元寇後の幕府と御家人",
+        "sourceFile": "nyushi_shakai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai-082",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "建武の新政",
+      "prompt": "建武の新政に武士の不満が高まった理由の一つは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "天皇中心の政治のもとで武士の要求が十分には満たされませんでした。",
+      "choices": [
+        {
+          "value": "天皇が幕府の制度を一切変えず武士を優遇した",
+          "display": "天皇が幕府の制度を一切変えず武士を優遇した"
+        },
+        {
+          "value": "武士の働きに見合う恩賞を得にくかった",
+          "display": "武士の働きに見合う恩賞を得にくかった"
+        },
+        {
+          "value": "明との貿易で武士だけが利益を得た",
+          "display": "明との貿易で武士だけが利益を得た"
+        }
+      ],
+      "answer": "武士の働きに見合う恩賞を得にくかった",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・建武の新政",
+        "sourceFile": "nyushi_shakai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai-083",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "応仁の乱と戦国時代",
+      "prompt": "応仁の乱が長引くと、地方で幕府の力はどうなった？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "幕府の権威が弱まり、各地で領国を自ら支配する戦国大名が現れました。",
+      "choices": [
+        {
+          "value": "弱まり有力な武士が自立しやすくなった",
+          "display": "弱まり有力な武士が自立しやすくなった"
+        },
+        {
+          "value": "強まり全国の大名を直接統制した",
+          "display": "強まり全国の大名を直接統制した"
+        },
+        {
+          "value": "朝廷の領地のすべてを征服し統治した",
+          "display": "朝廷の領地のすべてを征服し統治した"
+        }
+      ],
+      "answer": "弱まり有力な武士が自立しやすくなった",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・応仁の乱と戦国時代",
+        "sourceFile": "nyushi_shakai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai-084",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "戦国大名の領国支配",
+      "prompt": "戦国大名が分国法を定めた目的は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "戦国大名は領国独自の法で、争いの処理や家臣の統制を行いました。",
+      "choices": [
+        {
+          "value": "全国の天皇の後継者を選ぶ",
+          "display": "全国の天皇の後継者を選ぶ"
+        },
+        {
+          "value": "外国の通商条約を一律に結ぶ",
+          "display": "外国の通商条約を一律に結ぶ"
+        },
+        {
+          "value": "領国内の家臣や領民を統制する",
+          "display": "領国内の家臣や領民を統制する"
+        }
+      ],
+      "answer": "領国内の家臣や領民を統制する",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・戦国大名の領国支配",
+        "sourceFile": "nyushi_shakai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai-085",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "楽市・楽座の効果",
+      "prompt": "織田信長が楽市・楽座を進めると、新しく来た商人に何が起きた？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "座の独占的な特権を廃止するなどして、商業を活発にしました。",
+      "choices": [
+        {
+          "value": "古い座の特権が強まり市場に入れなくなった",
+          "display": "古い座の特権が強まり市場に入れなくなった"
+        },
+        {
+          "value": "特定の座に入らなくても取引しやすくなった",
+          "display": "特定の座に入らなくても取引しやすくなった"
+        },
+        {
+          "value": "商人は商品を城下で売ることを禁止された",
+          "display": "商人は商品を城下で売ることを禁止された"
+        }
+      ],
+      "answer": "特定の座に入らなくても取引しやすくなった",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・楽市・楽座の効果",
+        "sourceFile": "nyushi_shakai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai-086",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "太閤検地",
+      "prompt": "太閤検地で土地ごとの面積や耕作者を調べた目的の一つは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "土地と耕作者を把握し、石高を基準に年貢を負担するしくみを整えました。",
+      "choices": [
+        {
+          "value": "年貢の負担者を明らかにする",
+          "display": "年貢の負担者を明らかにする"
+        },
+        {
+          "value": "武士の家柄を決める",
+          "display": "武士の家柄を決める"
+        },
+        {
+          "value": "港の関税を決める",
+          "display": "港の関税を決める"
+        }
+      ],
+      "answer": "年貢の負担者を明らかにする",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・太閤検地",
+        "sourceFile": "nyushi_shakai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai-087",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "刀狩と兵農分離",
+      "prompt": "兵農分離が進むなかで、武士が住む場所として発達したのは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "武士や商工業者が城の周辺に集まり、城下町が発達しました。",
+      "choices": [
+        {
+          "value": "城下町",
+          "display": "城下町"
+        },
+        {
+          "value": "宿場町",
+          "display": "宿場町"
+        },
+        {
+          "value": "門前町",
+          "display": "門前町"
+        }
+      ],
+      "answer": "城下町",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・刀狩と兵農分離",
+        "sourceFile": "nyushi_shakai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai-088",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "参勤交代の影響",
+      "prompt": "江戸幕府が参勤交代を課すと、大名の財政はどうなりやすい？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "大名行列の旅費や江戸の屋敷の維持費が大きな負担になりました。",
+      "choices": [
+        {
+          "value": "江戸へ行くたび領地の税が全て免除される",
+          "display": "江戸へ行くたび領地の税が全て免除される"
+        },
+        {
+          "value": "旅や江戸屋敷の維持に費用がかかる",
+          "display": "旅や江戸屋敷の維持に費用がかかる"
+        },
+        {
+          "value": "屋敷を持たなくてよくなり支出がなくなる",
+          "display": "屋敷を持たなくてよくなり支出がなくなる"
+        }
+      ],
+      "answer": "旅や江戸屋敷の維持に費用がかかる",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・参勤交代の影響",
+        "sourceFile": "nyushi_shakai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai-089",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "武家諸法度と統制",
+      "prompt": "江戸幕府が大名に城を修理するときの届け出を求めた理由は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "武家諸法度には城の新築を禁じ、修理にも届け出を求める規定がありました。",
+      "choices": [
+        {
+          "value": "大名の城をできるだけ増やす",
+          "display": "大名の城をできるだけ増やす"
+        },
+        {
+          "value": "城下町の商人に年貢の徴収を任せる",
+          "display": "城下町の商人に年貢の徴収を任せる"
+        },
+        {
+          "value": "大名が勝手に軍事力を強めるのを防ぐ",
+          "display": "大名が勝手に軍事力を強めるのを防ぐ"
+        }
+      ],
+      "answer": "大名が勝手に軍事力を強めるのを防ぐ",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・武家諸法度と統制",
+        "sourceFile": "nyushi_shakai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai-090",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "キリスト教の禁制",
+      "prompt": "江戸幕府が絵踏をさせた目的は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "キリストなどをかたどった絵を踏ませ、信者を摘発しようとしました。",
+      "choices": [
+        {
+          "value": "キリスト教の信者を見つける",
+          "display": "キリスト教の信者を見つける"
+        },
+        {
+          "value": "オランダ商館の船員数を確認する",
+          "display": "オランダ商館の船員数を確認する"
+        },
+        {
+          "value": "寺社に納める年貢の額を決める",
+          "display": "寺社に納める年貢の額を決める"
+        }
+      ],
+      "answer": "キリスト教の信者を見つける",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・キリスト教の禁制",
+        "sourceFile": "nyushi_shakai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai-091",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "江戸幕府と朝鮮",
+      "prompt": "江戸時代の対馬藩が朝鮮との外交を担当しやすかった理由は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "地理的な近さと長い交流を背景に、対馬藩は幕府と朝鮮の仲介役を担いました。",
+      "choices": [
+        {
+          "value": "中国との貿易を出島で一手に担っていた",
+          "display": "中国との貿易を出島で一手に担っていた"
+        },
+        {
+          "value": "ロシアとの交易窓口を蝦夷地に持っていた",
+          "display": "ロシアとの交易窓口を蝦夷地に持っていた"
+        },
+        {
+          "value": "朝鮮半島に近く以前から交易関係があった",
+          "display": "朝鮮半島に近く以前から交易関係があった"
+        }
+      ],
+      "answer": "朝鮮半島に近く以前から交易関係があった",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・江戸幕府と朝鮮",
+        "sourceFile": "nyushi_shakai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai-092",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "大阪と蔵屋敷",
+      "prompt": "江戸時代の大阪に各藩が蔵屋敷を置いた理由は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "物資が集まる大阪で年貢米などを売って現金を得ました。",
+      "choices": [
+        {
+          "value": "年貢米などを保管して売り資金にする",
+          "display": "年貢米などを保管して売り資金にする"
+        },
+        {
+          "value": "参勤交代で江戸へ行くのをやめる",
+          "display": "参勤交代で江戸へ行くのをやめる"
+        },
+        {
+          "value": "海外との貿易を藩ごとに直接行う",
+          "display": "海外との貿易を藩ごとに直接行う"
+        }
+      ],
+      "answer": "年貢米などを保管して売り資金にする",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・大阪と蔵屋敷",
+        "sourceFile": "nyushi_shakai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai-093",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "江戸時代の新田開発",
+      "prompt": "江戸時代に新田が増えると、幕府や藩の年貢収入は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "耕地が増えると米の生産が増え、年貢収入の増加が見込めます。",
+      "choices": [
+        {
+          "value": "耕地が増えるほど収入が必ず減る",
+          "display": "耕地が増えるほど収入が必ず減る"
+        },
+        {
+          "value": "耕地と収穫が増え収入も増えやすい",
+          "display": "耕地と収穫が増え収入も増えやすい"
+        },
+        {
+          "value": "土木工事の後は新田から年貢を取れない",
+          "display": "土木工事の後は新田から年貢を取れない"
+        }
+      ],
+      "answer": "耕地と収穫が増え収入も増えやすい",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・江戸時代の新田開発",
+        "sourceFile": "nyushi_shakai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai-094",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "五街道と宿場",
+      "prompt": "江戸時代に五街道と宿場が整うと、交通はどう変わった？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "宿場は宿泊や荷物・人の輸送の中継を担いました。",
+      "choices": [
+        {
+          "value": "人を泊めたり荷を継いだりしやすくなった",
+          "display": "人を泊めたり荷を継いだりしやすくなった"
+        },
+        {
+          "value": "街道沿いで荷物の輸送ができなくなった",
+          "display": "街道沿いで荷物の輸送ができなくなった"
+        },
+        {
+          "value": "大名も庶民も全て海路だけを使った",
+          "display": "大名も庶民も全て海路だけを使った"
+        }
+      ],
+      "answer": "人を泊めたり荷を継いだりしやすくなった",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・五街道と宿場",
+        "sourceFile": "nyushi_shakai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai-095",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "享保の改革",
+      "prompt": "上米の制では、大名から幕府への米の献上と引き換えに何をした？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "大名の江戸滞在を短縮する代わりに米を献上させ、幕府の財政を補いました。",
+      "choices": [
+        {
+          "value": "大名の参勤のたびに領地を増やした",
+          "display": "大名の参勤のたびに領地を増やした"
+        },
+        {
+          "value": "大名が江戸に滞在する期間を短くした",
+          "display": "大名が江戸に滞在する期間を短くした"
+        },
+        {
+          "value": "大名の領国での年貢を免除した",
+          "display": "大名の領国での年貢を免除した"
+        }
+      ],
+      "answer": "大名が江戸に滞在する期間を短くした",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・享保の改革",
+        "sourceFile": "nyushi_shakai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai-096",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "田沼の政治",
+      "prompt": "田沼意次が株仲間を奨励したことは、幕府の財政にどう関わった？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "商業を公認する代わりに運上・冥加などを納めさせました。",
+      "choices": [
+        {
+          "value": "商人の税を全てなくす",
+          "display": "商人の税を全てなくす"
+        },
+        {
+          "value": "全国の年貢を貨幣から米へ統一する",
+          "display": "全国の年貢を貨幣から米へ統一する"
+        },
+        {
+          "value": "商工業者の組合から税を取る",
+          "display": "商工業者の組合から税を取る"
+        }
+      ],
+      "answer": "商工業者の組合から税を取る",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・田沼の政治",
+        "sourceFile": "nyushi_shakai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai-097",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "天保の改革と上知令",
+      "prompt": "天保の改革で江戸周辺の領地を幕府直轄にしにくかった理由は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "上知令は大名や旗本などの反対を受けて撤回されました。",
+      "choices": [
+        {
+          "value": "領地を取り上げられる大名や旗本が反対した",
+          "display": "領地を取り上げられる大名や旗本が反対した"
+        },
+        {
+          "value": "幕府の領地が当初から全くなかった",
+          "display": "幕府の領地が当初から全くなかった"
+        },
+        {
+          "value": "朝廷が参勤交代を更に強化した",
+          "display": "朝廷が参勤交代を更に強化した"
+        }
+      ],
+      "answer": "領地を取り上げられる大名や旗本が反対した",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・天保の改革と上知令",
+        "sourceFile": "nyushi_shakai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai-098",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "ペリー来航の背景",
+      "prompt": "ペリーが日本の港を求めた理由の一つは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "アメリカは太平洋を航行する船の寄港・補給地を求めていました。",
+      "choices": [
+        {
+          "value": "アジアを通らず大西洋の航路を開く",
+          "display": "アジアを通らず大西洋の航路を開く"
+        },
+        {
+          "value": "欧州向けの陸上鉄道を日本に通す",
+          "display": "欧州向けの陸上鉄道を日本に通す"
+        },
+        {
+          "value": "太平洋を航行する船の燃料や水を補給する",
+          "display": "太平洋を航行する船の燃料や水を補給する"
+        }
+      ],
+      "answer": "太平洋を航行する船の燃料や水を補給する",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・ペリー来航の背景",
+        "sourceFile": "nyushi_shakai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai-099",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "不平等条約の影響",
+      "prompt": "日米修好通商条約で日本が輸入品の関税を自由に決められなかった影響は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "関税自主権がなく、国内産業に合わせて税率を改めにくい状態でした。",
+      "choices": [
+        {
+          "value": "日本が任意に関税を上げて輸入を抑えられた",
+          "display": "日本が任意に関税を上げて輸入を抑えられた"
+        },
+        {
+          "value": "関税を使った国内産業の保護が難しかった",
+          "display": "関税を使った国内産業の保護が難しかった"
+        },
+        {
+          "value": "外国の全ての輸出品に日本が課税できた",
+          "display": "外国の全ての輸出品に日本が課税できた"
+        }
+      ],
+      "answer": "関税を使った国内産業の保護が難しかった",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・不平等条約の影響",
+        "sourceFile": "nyushi_shakai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai-100",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "廃藩置県と中央集権",
+      "prompt": "廃藩置県で、地方を治めるしくみはどう変わった？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "藩が廃止され、府・県は政府が任命する長官に治められました。",
+      "choices": [
+        {
+          "value": "中央政府が県令などを任命した",
+          "display": "中央政府が県令などを任命した"
+        },
+        {
+          "value": "藩主の家が県の長官を代々継いだ",
+          "display": "藩主の家が県の長官を代々継いだ"
+        },
+        {
+          "value": "藩ごとに独自の外交を始めた",
+          "display": "藩ごとに独自の外交を始めた"
+        }
+      ],
+      "answer": "中央政府が県令などを任命した",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・廃藩置県と中央集権",
+        "sourceFile": "nyushi_shakai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai-101",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "地租改正の効果",
+      "prompt": "地租改正で政府の税収が以前より安定しやすくなった理由は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "税額は地価を基準とし、その年の収穫量に直接は左右されなくなりました。",
+      "choices": [
+        {
+          "value": "収穫した量の一定割合を米だけで納めた",
+          "display": "収穫した量の一定割合を米だけで納めた"
+        },
+        {
+          "value": "収穫量ではなく地価をもとに現金で納めた",
+          "display": "収穫量ではなく地価をもとに現金で納めた"
+        },
+        {
+          "value": "農民が毎年自分で税率を自由に決めた",
+          "display": "農民が毎年自分で税率を自由に決めた"
+        }
+      ],
+      "answer": "収穫量ではなく地価をもとに現金で納めた",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・地租改正の効果",
+        "sourceFile": "nyushi_shakai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai-102",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "徴兵令と近代の軍隊",
+      "prompt": "徴兵令で従来の武士中心の軍事はどう変わった？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "政府は国民から兵士を集めましたが、当初は免除規定もありました。",
+      "choices": [
+        {
+          "value": "旧武士だけが軍に入ることを許された",
+          "display": "旧武士だけが軍に入ることを許された"
+        },
+        {
+          "value": "農民だけで軍をつくり旧武士を一律に除いた",
+          "display": "農民だけで軍をつくり旧武士を一律に除いた"
+        },
+        {
+          "value": "士族以外の平民も兵役の対象になった",
+          "display": "士族以外の平民も兵役の対象になった"
+        }
+      ],
+      "answer": "士族以外の平民も兵役の対象になった",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・徴兵令と近代の軍隊",
+        "sourceFile": "nyushi_shakai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai-103",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "殖産興業と製糸業",
+      "prompt": "政府が富岡製糸場をつくったことは、輸出にどう役立った？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "官営模範工場で機械を用いる製糸技術を伝え、輸出品の生産を進めました。",
+      "choices": [
+        {
+          "value": "機械製糸の技術を広め良質な生糸を生産した",
+          "display": "機械製糸の技術を広め良質な生糸を生産した"
+        },
+        {
+          "value": "輸出用の石炭を工場で掘り出した",
+          "display": "輸出用の石炭を工場で掘り出した"
+        },
+        {
+          "value": "海外産の生糸の輸入だけを増やした",
+          "display": "海外産の生糸の輸入だけを増やした"
+        }
+      ],
+      "answer": "機械製糸の技術を広め良質な生糸を生産した",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・殖産興業と製糸業",
+        "sourceFile": "nyushi_shakai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai-104",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "自由民権運動の要求",
+      "prompt": "民撰議院設立の建白で、政治をどう変えることを求めた？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "一部の指導者中心の政治を批判し、国民の意見を政治に反映させようとしました。",
+      "choices": [
+        {
+          "value": "少数の政府指導者だけの政治を強める",
+          "display": "少数の政府指導者だけの政治を強める"
+        },
+        {
+          "value": "藩を復活させて各藩に政治を任せる",
+          "display": "藩を復活させて各藩に政治を任せる"
+        },
+        {
+          "value": "国民が選んだ議員の議会をつくる",
+          "display": "国民が選んだ議員の議会をつくる"
+        }
+      ],
+      "answer": "国民が選んだ議員の議会をつくる",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・自由民権運動の要求",
+        "sourceFile": "nyushi_shakai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai-105",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "明治憲法と内閣",
+      "prompt": "大日本帝国憲法の下で内閣の大臣は、主に誰に責任を負った？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "大臣は天皇を補佐して責任を負い、議会に対して内閣が連帯責任を負う制度ではありませんでした。",
+      "choices": [
+        {
+          "value": "天皇",
+          "display": "天皇"
+        },
+        {
+          "value": "衆議院",
+          "display": "衆議院"
+        },
+        {
+          "value": "各府県の知事",
+          "display": "各府県の知事"
+        }
+      ],
+      "answer": "天皇",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・明治憲法と内閣",
+        "sourceFile": "nyushi_shakai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai-106",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "日清戦争の背景",
+      "prompt": "日清戦争が始まる前、日本と清が朝鮮に出兵したきっかけは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "甲午農民戦争を機に清が出兵し、日本も軍を送って対立が深まりました。",
+      "choices": [
+        {
+          "value": "朝鮮がロシアと日露戦争を始めた",
+          "display": "朝鮮がロシアと日露戦争を始めた"
+        },
+        {
+          "value": "朝鮮で農民の反乱が起こった",
+          "display": "朝鮮で農民の反乱が起こった"
+        },
+        {
+          "value": "清がポーツマス条約を結んだ",
+          "display": "清がポーツマス条約を結んだ"
+        }
+      ],
+      "answer": "朝鮮で農民の反乱が起こった",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・日清戦争の背景",
+        "sourceFile": "nyushi_shakai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai-107",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "ポーツマス条約への反発",
+      "prompt": "ポーツマス条約で日本がロシアから得た権益は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "条約で樺太南部を割譲され、遼東半島南部の租借権などを得ましたが、賠償金はありませんでした。",
+      "choices": [
+        {
+          "value": "樺太南部の割譲と遼東半島南部の租借権",
+          "display": "樺太南部の割譲と遼東半島南部の租借権"
+        },
+        {
+          "value": "台湾と澎湖諸島",
+          "display": "台湾と澎湖諸島"
+        },
+        {
+          "value": "満州全土の領有権",
+          "display": "満州全土の領有権"
+        }
+      ],
+      "answer": "樺太南部の割譲と遼東半島南部の租借権",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・ポーツマス条約への反発",
+        "sourceFile": "nyushi_shakai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai-108",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "産業革命と労働問題",
+      "prompt": "近代の製糸・紡績工場の長時間労働が社会問題となったのはなぜ？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "産業が発展する一方、労働者には長時間労働などの厳しい環境がありました。",
+      "choices": [
+        {
+          "value": "女性や年少の労働者の健康が損なわれた",
+          "display": "女性や年少の労働者の健康が損なわれた"
+        },
+        {
+          "value": "工場の操業が短すぎ製品が売れなくなった",
+          "display": "工場の操業が短すぎ製品が売れなくなった"
+        },
+        {
+          "value": "工場で働く人全員に早くから十分な保護があった",
+          "display": "工場で働く人全員に早くから十分な保護があった"
+        }
+      ],
+      "answer": "女性や年少の労働者の健康が損なわれた",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・産業革命と労働問題",
+        "sourceFile": "nyushi_shakai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai-109",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "第一次世界大戦と日本経済",
+      "prompt": "第一次世界大戦中に日本の貿易が伸びた理由は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "戦争で欧州の輸出が減り、日本はアジアなどへ輸出を拡大しました。",
+      "choices": [
+        {
+          "value": "日本が全面的に輸出を禁止した",
+          "display": "日本が全面的に輸出を禁止した"
+        },
+        {
+          "value": "欧州からアジアへの工業品の輸出が急増した",
+          "display": "欧州からアジアへの工業品の輸出が急増した"
+        },
+        {
+          "value": "欧州の供給が減り日本製品の需要が増えた",
+          "display": "欧州の供給が減り日本製品の需要が増えた"
+        }
+      ],
+      "answer": "欧州の供給が減り日本製品の需要が増えた",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・第一次世界大戦と日本経済",
+        "sourceFile": "nyushi_shakai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai-110",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "米騒動の背景",
+      "prompt": "シベリア出兵の見通しなどから米の買い占めが起こると、米価は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "米を先に買い集める動きで供給が絞られ、米価上昇への抗議が広がりました。",
+      "choices": [
+        {
+          "value": "急落し農民の軍役が廃止された",
+          "display": "急落し農民の軍役が廃止された"
+        },
+        {
+          "value": "上昇し米騒動の背景になった",
+          "display": "上昇し米騒動の背景になった"
+        },
+        {
+          "value": "全ての地域で一定に保たれた",
+          "display": "全ての地域で一定に保たれた"
+        }
+      ],
+      "answer": "上昇し米騒動の背景になった",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・米騒動の背景",
+        "sourceFile": "nyushi_shakai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai-111",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "男子普通選挙の成立",
+      "prompt": "1925年の普通選挙法で、衆議院選挙はどう変わった？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "納税額による制限はなくなりましたが、女性には選挙権がありませんでした。",
+      "choices": [
+        {
+          "value": "満25歳以上の男子の納税要件がなくなった",
+          "display": "満25歳以上の男子の納税要件がなくなった"
+        },
+        {
+          "value": "満25歳以上なら男女ともに投票できた",
+          "display": "満25歳以上なら男女ともに投票できた"
+        },
+        {
+          "value": "有権者となるための納税額が増えた",
+          "display": "有権者となるための納税額が増えた"
+        }
+      ],
+      "answer": "満25歳以上の男子の納税要件がなくなった",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・男子普通選挙の成立",
+        "sourceFile": "nyushi_shakai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai-112",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "昭和恐慌と農村",
+      "prompt": "世界恐慌のとき日本の養蚕農家が打撃を受けた理由は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "米国の不況で生糸の輸出が減り、繭の価格も下がりました。",
+      "choices": [
+        {
+          "value": "生糸の輸出価格が上がり続けた",
+          "display": "生糸の輸出価格が上がり続けた"
+        },
+        {
+          "value": "米国向け生糸の需要や価格が落ちた",
+          "display": "米国向け生糸の需要や価格が落ちた"
+        },
+        {
+          "value": "日本が米国からの生糸輸入にだけ依存した",
+          "display": "日本が米国からの生糸輸入にだけ依存した"
+        }
+      ],
+      "answer": "米国向け生糸の需要や価格が落ちた",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・昭和恐慌と農村",
+        "sourceFile": "nyushi_shakai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai-113",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "満州事変後の国際関係",
+      "prompt": "満州国をめぐる国際連盟の勧告に日本はどう対応した？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "国際連盟が満州国を認めず、日本はこれに反発して脱退を表明しました。",
+      "choices": [
+        {
+          "value": "勧告に従い満州国の承認を直ちに撤回した",
+          "display": "勧告に従い満州国の承認を直ちに撤回した"
+        },
+        {
+          "value": "勧告を理由に新たに国際連盟へ加盟した",
+          "display": "勧告を理由に新たに国際連盟へ加盟した"
+        },
+        {
+          "value": "勧告を受け入れず国際連盟の脱退を表明した",
+          "display": "勧告を受け入れず国際連盟の脱退を表明した"
+        }
+      ],
+      "answer": "勧告を受け入れず国際連盟の脱退を表明した",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・満州事変後の国際関係",
+        "sourceFile": "nyushi_shakai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai-114",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "戦時体制と統制",
+      "prompt": "国家総動員法の下で、戦時の経済はどう変わった？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "戦争を続けるために、人や物を政府が広く動員・管理できるようになりました。",
+      "choices": [
+        {
+          "value": "政府が労働力や物資を統制しやすくなった",
+          "display": "政府が労働力や物資を統制しやすくなった"
+        },
+        {
+          "value": "市場への政府の関与がすべてなくなった",
+          "display": "市場への政府の関与がすべてなくなった"
+        },
+        {
+          "value": "物資の配分を外国政府だけが決めた",
+          "display": "物資の配分を外国政府だけが決めた"
+        }
+      ],
+      "answer": "政府が労働力や物資を統制しやすくなった",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・戦時体制と統制",
+        "sourceFile": "nyushi_shakai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai-115",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "戦後の農地改革",
+      "prompt": "戦後の農地改革で、小作農の多くはどうなった？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "政府が地主から買い上げた農地を小作農に売り渡しました。",
+      "choices": [
+        {
+          "value": "田畑を全て地主に返すことになった",
+          "display": "田畑を全て地主に返すことになった"
+        },
+        {
+          "value": "所有地を無条件で外国の会社に売った",
+          "display": "所有地を無条件で外国の会社に売った"
+        },
+        {
+          "value": "土地を買い受け自作農になった",
+          "display": "土地を買い受け自作農になった"
+        }
+      ],
+      "answer": "土地を買い受け自作農になった",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・戦後の農地改革",
+        "sourceFile": "nyushi_shakai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai-116",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "戦後民主化と参政権",
+      "prompt": "戦後初の衆議院選挙で、戦前と異なり新たに実現したことは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "戦後の選挙法改正で女性にも参政権が認められました。",
+      "choices": [
+        {
+          "value": "女性の投票は認めたが立候補は禁止した",
+          "display": "女性の投票は認めたが立候補は禁止した"
+        },
+        {
+          "value": "女性が投票し女性議員も誕生した",
+          "display": "女性が投票し女性議員も誕生した"
+        },
+        {
+          "value": "納税した男性だけが投票できた",
+          "display": "納税した男性だけが投票できた"
+        }
+      ],
+      "answer": "女性が投票し女性議員も誕生した",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・戦後民主化と参政権",
+        "sourceFile": "nyushi_shakai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai-117",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "講和と独立の回復",
+      "prompt": "サンフランシスコ平和条約が発効すると、日本の主権はどうなった？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "条約の発効によって占領が終わり、日本は独立を回復しました。",
+      "choices": [
+        {
+          "value": "日本は独立を回復した",
+          "display": "日本は独立を回復した"
+        },
+        {
+          "value": "日本は国際連合の統治下に移った",
+          "display": "日本は国際連合の統治下に移った"
+        },
+        {
+          "value": "日本で連合国による占領が新たに始まった",
+          "display": "日本で連合国による占領が新たに始まった"
+        }
+      ],
+      "answer": "日本は独立を回復した",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・講和と独立の回復",
+        "sourceFile": "nyushi_shakai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai-118",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "朝鮮戦争と特需",
+      "prompt": "朝鮮戦争が日本の経済の回復を後押しした理由は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "朝鮮戦争に伴う特需で日本の企業の生産が増えました。",
+      "choices": [
+        {
+          "value": "日本が全ての工場を閉め国外からの注文を断った",
+          "display": "日本が全ての工場を閉め国外からの注文を断った"
+        },
+        {
+          "value": "米軍から物資やサービスの注文が増えた",
+          "display": "米軍から物資やサービスの注文が増えた"
+        },
+        {
+          "value": "アメリカが日本からの物資調達を禁止した",
+          "display": "アメリカが日本からの物資調達を禁止した"
+        }
+      ],
+      "answer": "米軍から物資やサービスの注文が増えた",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・朝鮮戦争と特需",
+        "sourceFile": "nyushi_shakai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai-119",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "高度経済成長と人口移動",
+      "prompt": "高度経済成長で工場が増えた都市に人口が集まった理由は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "都市の雇用の増加は、農村から都市への人口移動を促しました。",
+      "choices": [
+        {
+          "value": "都市の工場が全て農村へ移転した",
+          "display": "都市の工場が全て農村へ移転した"
+        },
+        {
+          "value": "工業の発展で都市の仕事がなくなった",
+          "display": "工業の発展で都市の仕事がなくなった"
+        },
+        {
+          "value": "職を求める人が農村から移動した",
+          "display": "職を求める人が農村から移動した"
+        }
+      ],
+      "answer": "職を求める人が農村から移動した",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・高度経済成長と人口移動",
+        "sourceFile": "nyushi_shakai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai-120",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "石油危機の影響",
+      "prompt": "石油危機で原油価格が上がった後、日本の産業はどう対応した？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "輸入原油の値上がりを受け、より少ないエネルギーで生産する工夫が進みました。",
+      "choices": [
+        {
+          "value": "省エネルギー化を進めた",
+          "display": "省エネルギー化を進めた"
+        },
+        {
+          "value": "単位生産量当たりの石油消費を増やした",
+          "display": "単位生産量当たりの石油消費を増やした"
+        },
+        {
+          "value": "石油だけでなく電力の使用も全面的に禁止した",
+          "display": "石油だけでなく電力の使用も全面的に禁止した"
+        }
+      ],
+      "answer": "省エネルギー化を進めた",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・石油危機の影響",
+        "sourceFile": "nyushi_shakai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai-121",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "古代エジプトと暦",
+      "prompt": "古代エジプトで太陽暦が農業に役立った理由は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "季節と増水のおおよその時期を知ることは、農作業の準備に役立ちました。",
+      "choices": [
+        {
+          "value": "一年を通して川が増水しなくなった",
+          "display": "一年を通して川が増水しなくなった"
+        },
+        {
+          "value": "ナイル川の増水の時期を見通せた",
+          "display": "ナイル川の増水の時期を見通せた"
+        },
+        {
+          "value": "降水量を毎日増やすことができた",
+          "display": "降水量を毎日増やすことができた"
+        }
+      ],
+      "answer": "ナイル川の増水の時期を見通せた",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・古代エジプトと暦",
+        "sourceFile": "nyushi_shakai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai-122",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "シルクロードの文化交流",
+      "prompt": "シルクロードが絹の取引以外の交流にもつながった理由は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "商人や僧の移動によって、商品とともに仏教などの文化が伝わりました。",
+      "choices": [
+        {
+          "value": "交易品以外の全ての情報が各地で遮断された",
+          "display": "交易品以外の全ての情報が各地で遮断された"
+        },
+        {
+          "value": "各地の人の往来で宗教や技術も伝わった",
+          "display": "各地の人の往来で宗教や技術も伝わった"
+        },
+        {
+          "value": "商人の移動なしに絹だけが自動で運ばれた",
+          "display": "商人の移動なしに絹だけが自動で運ばれた"
+        }
+      ],
+      "answer": "各地の人の往来で宗教や技術も伝わった",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・シルクロードの文化交流",
+        "sourceFile": "nyushi_shakai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai-123",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "イスラム世界の交易",
+      "prompt": "イスラム世界の商人がインド洋で活躍すると、交易港では何が広がった？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "商人の活動は、東南アジアなどへのイスラム教の伝来にもつながりました。",
+      "choices": [
+        {
+          "value": "商人の交流を通じてイスラム教が伝わった",
+          "display": "商人の交流を通じてイスラム教が伝わった"
+        },
+        {
+          "value": "港での往来が止まり信仰の交流がなくなった",
+          "display": "港での往来が止まり信仰の交流がなくなった"
+        },
+        {
+          "value": "全ての港がローマ帝国の支配に戻った",
+          "display": "全ての港がローマ帝国の支配に戻った"
+        }
+      ],
+      "answer": "商人の交流を通じてイスラム教が伝わった",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・イスラム世界の交易",
+        "sourceFile": "nyushi_shakai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai-124",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "大航海時代の背景",
+      "prompt": "ヨーロッパ諸国がアジアへの海路を開こうとした理由は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "既存の交易ルートの仲介を避け、アジアの産物を直接求めました。",
+      "choices": [
+        {
+          "value": "香辛料の貿易を自ら一切禁止しようとした",
+          "display": "香辛料の貿易を自ら一切禁止しようとした"
+        },
+        {
+          "value": "香辛料などを直接手に入れようとした",
+          "display": "香辛料などを直接手に入れようとした"
+        },
+        {
+          "value": "地中海交易を続けるため新航路をすべて閉じた",
+          "display": "地中海交易を続けるため新航路をすべて閉じた"
+        }
+      ],
+      "answer": "香辛料などを直接手に入れようとした",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・大航海時代の背景",
+        "sourceFile": "nyushi_shakai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai-125",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "産業革命と蒸気機関",
+      "prompt": "イギリスの産業革命で蒸気機関が普及すると、工場の立地は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "蒸気機関は石炭などの燃料を使うため、工場は流水だけに頼らなくなりました。",
+      "choices": [
+        {
+          "value": "川の水力だけに頼らず立地を選びやすくなった",
+          "display": "川の水力だけに頼らず立地を選びやすくなった"
+        },
+        {
+          "value": "水車が必須となり川沿いにしか建てられなくなった",
+          "display": "水車が必須となり川沿いにしか建てられなくなった"
+        },
+        {
+          "value": "熱源がなくなり機械を動かせなくなった",
+          "display": "熱源がなくなり機械を動かせなくなった"
+        }
+      ],
+      "answer": "川の水力だけに頼らず立地を選びやすくなった",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・産業革命と蒸気機関",
+        "sourceFile": "nyushi_shakai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai-126",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "アメリカ独立革命の背景",
+      "prompt": "アメリカ独立前に植民地の人が課税に反発した理由は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "代表を選べない議会が課す税に、植民地の人々は反対しました。",
+      "choices": [
+        {
+          "value": "植民地の代表だけがイギリス議会で税を決めた",
+          "display": "植民地の代表だけがイギリス議会で税を決めた"
+        },
+        {
+          "value": "イギリスが植民地への課税を一切やめた",
+          "display": "イギリスが植民地への課税を一切やめた"
+        },
+        {
+          "value": "イギリス議会に代表を送れなかった",
+          "display": "イギリス議会に代表を送れなかった"
+        }
+      ],
+      "answer": "イギリス議会に代表を送れなかった",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・アメリカ独立革命の背景",
+        "sourceFile": "nyushi_shakai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai-127",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "フランス革命の背景",
+      "prompt": "フランス革命直前に第三身分が財政負担に不満を持った理由は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "旧制度のもとでは特権身分が優遇され、負担が不公平でした。",
+      "choices": [
+        {
+          "value": "聖職者や貴族の特権の一方で重い税を負った",
+          "display": "聖職者や貴族の特権の一方で重い税を負った"
+        },
+        {
+          "value": "聖職者や貴族だけが間接税を負担した",
+          "display": "聖職者や貴族だけが間接税を負担した"
+        },
+        {
+          "value": "第三身分だけが税の免除を受けた",
+          "display": "第三身分だけが税の免除を受けた"
+        }
+      ],
+      "answer": "聖職者や貴族の特権の一方で重い税を負った",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・フランス革命の背景",
+        "sourceFile": "nyushi_shakai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai-128",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "南京条約の影響",
+      "prompt": "アヘン戦争で清が敗れた結果、広州などの貿易はどうなった？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "南京条約で清は広州など五つの港を開きました。",
+      "choices": [
+        {
+          "value": "すべての貿易港が閉鎖された",
+          "display": "すべての貿易港が閉鎖された"
+        },
+        {
+          "value": "清がイギリス本土の港を開港させた",
+          "display": "清がイギリス本土の港を開港させた"
+        },
+        {
+          "value": "複数の港が開かれイギリスとの貿易が広がった",
+          "display": "複数の港が開かれイギリスとの貿易が広がった"
+        }
+      ],
+      "answer": "複数の港が開かれイギリスとの貿易が広がった",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・南京条約の影響",
+        "sourceFile": "nyushi_shakai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai-129",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "南北戦争と奴隷制",
+      "prompt": "米国の南北戦争で北部が勝つと、奴隷制はどうなった？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "戦争の終結した年に憲法が改正され、奴隷制が廃止されました。",
+      "choices": [
+        {
+          "value": "奴隷制が北部にも新たに広がった",
+          "display": "奴隷制が北部にも新たに広がった"
+        },
+        {
+          "value": "奴隷制が全国的に廃止された",
+          "display": "奴隷制が全国的に廃止された"
+        },
+        {
+          "value": "州を問わず奴隷制を新たに義務づけた",
+          "display": "州を問わず奴隷制を新たに義務づけた"
+        }
+      ],
+      "answer": "奴隷制が全国的に廃止された",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・南北戦争と奴隷制",
+        "sourceFile": "nyushi_shakai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai-130",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "帝国主義の経済的背景",
+      "prompt": "帝国主義の時代、欧米諸国が植民地を求めた経済上の理由は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "工業が発達した国々は、原料の供給地や製品の販売先を海外に求めました。",
+      "choices": [
+        {
+          "value": "工業原料や製品の市場を確保する",
+          "display": "工業原料や製品の市場を確保する"
+        },
+        {
+          "value": "工業製品の売り先を国内だけに狭める",
+          "display": "工業製品の売り先を国内だけに狭める"
+        },
+        {
+          "value": "工業の原料をすべて手放す",
+          "display": "工業の原料をすべて手放す"
+        }
+      ],
+      "answer": "工業原料や製品の市場を確保する",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・帝国主義の経済的背景",
+        "sourceFile": "nyushi_shakai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai-131",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "第一次世界大戦の拡大",
+      "prompt": "バルカン半島の事件が第一次世界大戦へ広がった理由は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "オーストリアがセルビアと開戦し、同盟関係などから大国が次々に参戦しました。",
+      "choices": [
+        {
+          "value": "全ての大国が中立を守り続けた",
+          "display": "全ての大国が中立を守り続けた"
+        },
+        {
+          "value": "対立する国々が同盟関係を通じて参戦した",
+          "display": "対立する国々が同盟関係を通じて参戦した"
+        },
+        {
+          "value": "半島内の国だけで講和が成立した",
+          "display": "半島内の国だけで講和が成立した"
+        }
+      ],
+      "answer": "対立する国々が同盟関係を通じて参戦した",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・第一次世界大戦の拡大",
+        "sourceFile": "nyushi_shakai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai-132",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "ロシア革命と第一次世界大戦",
+      "prompt": "ロシア革命の後、新政権は第一次世界大戦にどう対応した？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "新政権はブレスト＝リトフスク条約を結び、戦争から離脱しました。",
+      "choices": [
+        {
+          "value": "合衆国に宣戦し新たに戦線を広げた",
+          "display": "合衆国に宣戦し新たに戦線を広げた"
+        },
+        {
+          "value": "戦争に最後まで参戦し続けた",
+          "display": "戦争に最後まで参戦し続けた"
+        },
+        {
+          "value": "ドイツなどと講和して戦争から離脱した",
+          "display": "ドイツなどと講和して戦争から離脱した"
+        }
+      ],
+      "answer": "ドイツなどと講和して戦争から離脱した",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・ロシア革命と第一次世界大戦",
+        "sourceFile": "nyushi_shakai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai-133",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "世界恐慌とブロック経済",
+      "prompt": "世界恐慌に対するブロック経済で、域外との貿易はどうなった？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "本国と植民地などの取引を優先し、外部との貿易を制限しました。",
+      "choices": [
+        {
+          "value": "高い関税などで制限されやすくなった",
+          "display": "高い関税などで制限されやすくなった"
+        },
+        {
+          "value": "全ての国との自由貿易が広がった",
+          "display": "全ての国との自由貿易が広がった"
+        },
+        {
+          "value": "域外の製品だけが優遇された",
+          "display": "域外の製品だけが優遇された"
+        }
+      ],
+      "answer": "高い関税などで制限されやすくなった",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・世界恐慌とブロック経済",
+        "sourceFile": "nyushi_shakai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai-134",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "冷戦とベルリン",
+      "prompt": "ベルリンの壁が造られた目的の一つは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "東ドイツは西ベルリンを通じた人の流出を防ぐため、壁を建設しました。",
+      "choices": [
+        {
+          "value": "東西の往来を自由にする",
+          "display": "東西の往来を自由にする"
+        },
+        {
+          "value": "東西を一つの政府に直ちに統一する",
+          "display": "東西を一つの政府に直ちに統一する"
+        },
+        {
+          "value": "東側から西側への人の流出を抑える",
+          "display": "東側から西側への人の流出を抑える"
+        }
+      ],
+      "answer": "東側から西側への人の流出を抑える",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・冷戦とベルリン",
+        "sourceFile": "nyushi_shakai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai-135",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "立憲主義",
+      "prompt": "憲法が政治権力を制限するのは何を守るため？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "立憲主義では、憲法で権力のはたらきに歯止めをかけます。",
+      "choices": [
+        {
+          "value": "国民の権利や自由",
+          "display": "国民の権利や自由"
+        },
+        {
+          "value": "政府が何でも自由に命令する権限",
+          "display": "政府が何でも自由に命令する権限"
+        },
+        {
+          "value": "多数派が少数派の自由を奪う権限",
+          "display": "多数派が少数派の自由を奪う権限"
+        }
+      ],
+      "answer": "国民の権利や自由",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・立憲主義",
+        "sourceFile": "nyushi_shakai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai-136",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "合意形成と多数決",
+      "prompt": "少数意見を聞いてから多数決を行うことが大切な理由は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "十分な話し合いがあれば、多数派が見落とした問題も考慮できます。",
+      "choices": [
+        {
+          "value": "多数の側が理由を述べる必要がなくなる",
+          "display": "多数の側が理由を述べる必要がなくなる"
+        },
+        {
+          "value": "少数の側には必ず決定を拒否する権利がある",
+          "display": "少数の側には必ず決定を拒否する権利がある"
+        },
+        {
+          "value": "異なる立場の問題点を知り、案を見直せる",
+          "display": "異なる立場の問題点を知り、案を見直せる"
+        }
+      ],
+      "answer": "異なる立場の問題点を知り、案を見直せる",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・合意形成と多数決",
+        "sourceFile": "nyushi_shakai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai-137",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "信教の自由と政教分離",
+      "prompt": "国がある宗教を特別に援助しないのは何を守るため？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "政教分離は、特定の宗教を国が優遇して信教の自由を損なうのを防ぎます。",
+      "choices": [
+        {
+          "value": "国が全員の信仰を指定する権限",
+          "display": "国が全員の信仰を指定する権限"
+        },
+        {
+          "value": "一人ひとりが信仰するかどうかを選ぶ自由",
+          "display": "一人ひとりが信仰するかどうかを選ぶ自由"
+        },
+        {
+          "value": "宗教団体だけに投票を認めるしくみ",
+          "display": "宗教団体だけに投票を認めるしくみ"
+        }
+      ],
+      "answer": "一人ひとりが信仰するかどうかを選ぶ自由",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・信教の自由と政教分離",
+        "sourceFile": "nyushi_shakai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai-138",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "生存権と生活保護",
+      "prompt": "国や自治体が生活に困った人に保護を行う憲法上の根拠は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "憲法第25条の生存権に基づき、法律で生活保護などの制度が設けられています。",
+      "choices": [
+        {
+          "value": "健康で文化的な最低限度の生活を営む権利",
+          "display": "健康で文化的な最低限度の生活を営む権利"
+        },
+        {
+          "value": "居住や移転の自由",
+          "display": "居住や移転の自由"
+        },
+        {
+          "value": "裁判を受ける権利",
+          "display": "裁判を受ける権利"
+        }
+      ],
+      "answer": "健康で文化的な最低限度の生活を営む権利",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・生存権と生活保護",
+        "sourceFile": "nyushi_shakai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai-139",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "バリアフリーと共生",
+      "prompt": "町で段差をなくし誰もが施設を使いやすくする理由は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "バリアフリーは、移動や利用を妨げる物理的な障壁などを取り除く取組です。",
+      "choices": [
+        {
+          "value": "利用者の年齢を一律に制限する",
+          "display": "利用者の年齢を一律に制限する"
+        },
+        {
+          "value": "施設を使える人を少数に限る",
+          "display": "施設を使える人を少数に限る"
+        },
+        {
+          "value": "利用を妨げる障壁を取り除く",
+          "display": "利用を妨げる障壁を取り除く"
+        }
+      ],
+      "answer": "利用を妨げる障壁を取り除く",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・バリアフリーと共生",
+        "sourceFile": "nyushi_shakai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai-140",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "情報公開と知る権利",
+      "prompt": "行政の資料を市民が見られる制度は、政治の監視にどう役立つ？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "情報公開により、市民は行政がどう判断しているかを確かめやすくなります。",
+      "choices": [
+        {
+          "value": "判断の根拠を知り、行政の活動を検討できる",
+          "display": "判断の根拠を知り、行政の活動を検討できる"
+        },
+        {
+          "value": "資料を見ればすべての行政処分を取り消せる",
+          "display": "資料を見ればすべての行政処分を取り消せる"
+        },
+        {
+          "value": "行政の資料を議員以外は読めなくなる",
+          "display": "行政の資料を議員以外は読めなくなる"
+        }
+      ],
+      "answer": "判断の根拠を知り、行政の活動を検討できる",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・情報公開と知る権利",
+        "sourceFile": "nyushi_shakai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai-141",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "プライバシーと個人情報",
+      "prompt": "個人情報の扱いに制限を設けるのは何を防ぐため？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "個人情報を適切に扱うことは、プライバシーの保護につながります。",
+      "choices": [
+        {
+          "value": "公開された統計を市民が読むこと",
+          "display": "公開された統計を市民が読むこと"
+        },
+        {
+          "value": "私生活の情報が不当に広められること",
+          "display": "私生活の情報が不当に広められること"
+        },
+        {
+          "value": "本人が自分の情報を確かめること",
+          "display": "本人が自分の情報を確かめること"
+        }
+      ],
+      "answer": "私生活の情報が不当に広められること",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・プライバシーと個人情報",
+        "sourceFile": "nyushi_shakai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai-142",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "労働基本権",
+      "prompt": "勤労者が労働組合を結成すると、雇用主との交渉は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "労働者には団結権があり、組合を通して労働条件などを交渉できます。",
+      "choices": [
+        {
+          "value": "労働者が集団で交渉することを禁止される",
+          "display": "労働者が集団で交渉することを禁止される"
+        },
+        {
+          "value": "雇用主が組合員の投票権を取り上げられる",
+          "display": "雇用主が組合員の投票権を取り上げられる"
+        },
+        {
+          "value": "個人で交渉するより意見を伝えやすくなる",
+          "display": "個人で交渉するより意見を伝えやすくなる"
+        }
+      ],
+      "answer": "個人で交渉するより意見を伝えやすくなる",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・労働基本権",
+        "sourceFile": "nyushi_shakai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai-143",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "教育を受ける権利",
+      "prompt": "義務教育を無償とするのは、子どもの何を保障するため？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "保護者に普通教育を受けさせる義務を課す一方、授業料を取らず就学を保障します。",
+      "choices": [
+        {
+          "value": "就学した子どもが授業に参加しなくてよい権利",
+          "display": "就学した子どもが授業に参加しなくてよい権利"
+        },
+        {
+          "value": "家庭の経済状況にかかわらず教育を受ける機会",
+          "display": "家庭の経済状況にかかわらず教育を受ける機会"
+        },
+        {
+          "value": "一部の家庭の子どもだけが学校を選ぶ権利",
+          "display": "一部の家庭の子どもだけが学校を選ぶ権利"
+        }
+      ],
+      "answer": "家庭の経済状況にかかわらず教育を受ける機会",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・教育を受ける権利",
+        "sourceFile": "nyushi_shakai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai-144",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "二院制の役割",
+      "prompt": "国会が二院制であることで、法案審議にどんな利点がある？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "二つの議院で審議することは、議論を慎重に進めるのに役立ちます。",
+      "choices": [
+        {
+          "value": "同じ議員だけで全ての審議が終わる",
+          "display": "同じ議員だけで全ての審議が終わる"
+        },
+        {
+          "value": "一つの議院だけなら必要な審議もなくなる",
+          "display": "一つの議院だけなら必要な審議もなくなる"
+        },
+        {
+          "value": "別の議院でも審議して見落としを補える",
+          "display": "別の議院でも審議して見落としを補える"
+        }
+      ],
+      "answer": "別の議院でも審議して見落としを補える",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・二院制の役割",
+        "sourceFile": "nyushi_shakai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai-145",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "衆議院と参議院",
+      "prompt": "衆議院が解散すると、参議院議員の任期はどうなる？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "解散は衆議院だけにあり、参議院議員の任期はそれには左右されません。",
+      "choices": [
+        {
+          "value": "任期は解散によっては終了しない",
+          "display": "任期は解散によっては終了しない"
+        },
+        {
+          "value": "参議院の全議員の任期も終了する",
+          "display": "参議院の全議員の任期も終了する"
+        },
+        {
+          "value": "参議院議員の任期はその日から6年延長される",
+          "display": "参議院議員の任期はその日から6年延長される"
+        }
+      ],
+      "answer": "任期は解散によっては終了しない",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・衆議院と参議院",
+        "sourceFile": "nyushi_shakai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai-146",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "予算の議決と衆議院の優越",
+      "prompt": "両院で予算の議決が異なり協議会でも一致しないときは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "予算の議決については衆議院の優越が定められています。",
+      "choices": [
+        {
+          "value": "参議院の議決が国会の議決となる",
+          "display": "参議院の議決が国会の議決となる"
+        },
+        {
+          "value": "衆議院の議決が国会の議決となる",
+          "display": "衆議院の議決が国会の議決となる"
+        },
+        {
+          "value": "内閣の案が自動的に国会の議決となる",
+          "display": "内閣の案が自動的に国会の議決となる"
+        }
+      ],
+      "answer": "衆議院の議決が国会の議決となる",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・予算の議決と衆議院の優越",
+        "sourceFile": "nyushi_shakai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai-147",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "衆議院の法律案再可決",
+      "prompt": "国会議員が法律案を提出することを何という？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "国会議員が国会に出す法律案は議員立法と呼ばれます。",
+      "choices": [
+        {
+          "value": "議員立法",
+          "display": "議員立法"
+        },
+        {
+          "value": "条例制定",
+          "display": "条例制定"
+        },
+        {
+          "value": "違憲審査",
+          "display": "違憲審査"
+        }
+      ],
+      "answer": "議員立法",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・衆議院の法律案再可決",
+        "sourceFile": "nyushi_shakai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai-148",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "内閣",
+      "prompt": "内閣を組織するとき、国務大臣の過半数が満たす必要のある条件は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "憲法第68条により、国務大臣の過半数は国会議員の中から選ばれます。",
+      "choices": [
+        {
+          "value": "国会議員であること",
+          "display": "国会議員であること"
+        },
+        {
+          "value": "都道府県知事であること",
+          "display": "都道府県知事であること"
+        },
+        {
+          "value": "裁判官であること",
+          "display": "裁判官であること"
+        }
+      ],
+      "answer": "国会議員であること",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・内閣の組織",
+        "sourceFile": "nyushi_shakai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai-149",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "内閣不信任と総辞職",
+      "prompt": "衆議院が内閣不信任を可決し、内閣が10日以内に解散しないと？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "内閣は衆議院の信任を失った場合、解散しなければ総辞職しなければなりません。",
+      "choices": [
+        {
+          "value": "内閣が総辞職する",
+          "display": "内閣が総辞職する"
+        },
+        {
+          "value": "参議院が解散する",
+          "display": "参議院が解散する"
+        },
+        {
+          "value": "内閣がそのまま任期を延長できる",
+          "display": "内閣がそのまま任期を延長できる"
+        }
+      ],
+      "answer": "内閣が総辞職する",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・内閣不信任と総辞職",
+        "sourceFile": "nyushi_shakai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai-150",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "内閣の構成",
+      "prompt": "首相が国務大臣を選ぶとき、国会議員を何人含める必要がある？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "内閣総理大臣は国務大臣の過半数を国会議員から選ばなければなりません。",
+      "choices": [
+        {
+          "value": "一人でも国会議員がいればよい",
+          "display": "一人でも国会議員がいればよい"
+        },
+        {
+          "value": "全員を国会議員から選ぶ",
+          "display": "全員を国会議員から選ぶ"
+        },
+        {
+          "value": "過半数を国会議員から選ぶ",
+          "display": "過半数を国会議員から選ぶ"
+        }
+      ],
+      "answer": "過半数を国会議員から選ぶ",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・内閣の構成",
+        "sourceFile": "nyushi_shakai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai-151",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "内閣と国会の財政権限",
+      "prompt": "政府が支出に使う予算案は、作成後にどんな手続きを経る？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "国の財政は国会の議決に基づいて運営されます。",
+      "choices": [
+        {
+          "value": "国会に出さず内閣だけで決定する",
+          "display": "国会に出さず内閣だけで決定する"
+        },
+        {
+          "value": "内閣から国会に提出し議決を受ける",
+          "display": "内閣から国会に提出し議決を受ける"
+        },
+        {
+          "value": "最高裁判所が議決する",
+          "display": "最高裁判所が議決する"
+        }
+      ],
+      "answer": "内閣から国会に提出し議決を受ける",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・内閣と国会の財政権限",
+        "sourceFile": "nyushi_shakai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai-152",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "条約の締結と承認",
+      "prompt": "内閣が結んだ外国との条約について、国会は何をする？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "条約を結ぶのは内閣ですが、国会の承認が必要です。",
+      "choices": [
+        {
+          "value": "条約に関与することはできない",
+          "display": "条約に関与することはできない"
+        },
+        {
+          "value": "条約の交渉だけを担当し承認しない",
+          "display": "条約の交渉だけを担当し承認しない"
+        },
+        {
+          "value": "事前または事後に承認する",
+          "display": "事前または事後に承認する"
+        }
+      ],
+      "answer": "事前または事後に承認する",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・条約の締結と承認",
+        "sourceFile": "nyushi_shakai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai-153",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "国政調査権の活用",
+      "prompt": "国会の委員会が行政の経緯を調べるため、証人を呼べる根拠は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "各議院は国政について調査し、証人の出頭や記録の提出を求められます。",
+      "choices": [
+        {
+          "value": "議院の国政調査権",
+          "display": "議院の国政調査権"
+        },
+        {
+          "value": "内閣の条約締結権",
+          "display": "内閣の条約締結権"
+        },
+        {
+          "value": "裁判所の違憲審査権",
+          "display": "裁判所の違憲審査権"
+        }
+      ],
+      "answer": "議院の国政調査権",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・国政調査権の活用",
+        "sourceFile": "nyushi_shakai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai-154",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "国会の委員会",
+      "prompt": "法案を本会議の前に委員会で審査する理由は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "委員会では各分野の法案を詳しく審査して、その結果を本会議に報告します。",
+      "choices": [
+        {
+          "value": "本会議が採決できないようにする",
+          "display": "本会議が採決できないようにする"
+        },
+        {
+          "value": "分野ごとに内容を詳しく検討する",
+          "display": "分野ごとに内容を詳しく検討する"
+        },
+        {
+          "value": "法案を必ず国民投票にかける準備をする",
+          "display": "法案を必ず国民投票にかける準備をする"
+        }
+      ],
+      "answer": "分野ごとに内容を詳しく検討する",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・国会の委員会",
+        "sourceFile": "nyushi_shakai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai-155",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "象徴天皇と国事行為",
+      "prompt": "天皇が国事行為を行うとき、内閣はどんな責任を持つ？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "天皇は国政に関する権能をもたず、国事行為には内閣の助言と承認が必要です。",
+      "choices": [
+        {
+          "value": "助言と承認を行い責任を負う",
+          "display": "助言と承認を行い責任を負う"
+        },
+        {
+          "value": "天皇が自分で決めた政治方針に必ず従う",
+          "display": "天皇が自分で決めた政治方針に必ず従う"
+        },
+        {
+          "value": "憲法上、国事行為には一切関与しない",
+          "display": "憲法上、国事行為には一切関与しない"
+        }
+      ],
+      "answer": "助言と承認を行い責任を負う",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・象徴天皇と国事行為",
+        "sourceFile": "nyushi_shakai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai-156",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "小選挙区制のしくみ",
+      "prompt": "衆議院の小選挙区で、要件を満たす首位と2位が1票差なら？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "小選挙区では、有効投票の一定割合を満たした最多得票者一人が当選します。",
+      "choices": [
+        {
+          "value": "その区では上位二人とも当選",
+          "display": "その区では上位二人とも当選"
+        },
+        {
+          "value": "その区では二人の決選投票を行う",
+          "display": "その区では二人の決選投票を行う"
+        },
+        {
+          "value": "その区で当選するのは首位だけ",
+          "display": "その区で当選するのは首位だけ"
+        }
+      ],
+      "answer": "その区で当選するのは首位だけ",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・小選挙区制のしくみ",
+        "sourceFile": "nyushi_shakai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai-157",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "比例代表制と民意",
+      "prompt": "比例代表制で、議席を政党の得票に応じて配分する利点は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "票が議席に反映されやすくなり、少数の意見も代表されやすくなります。",
+      "choices": [
+        {
+          "value": "全選挙区で首位の政党しか議席を取れない",
+          "display": "全選挙区で首位の政党しか議席を取れない"
+        },
+        {
+          "value": "少数の支持を受ける政党も議席を得やすい",
+          "display": "少数の支持を受ける政党も議席を得やすい"
+        },
+        {
+          "value": "得票を調べず政党の議席数を決められる",
+          "display": "得票を調べず政党の議席数を決められる"
+        }
+      ],
+      "answer": "少数の支持を受ける政党も議席を得やすい",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・比例代表制と民意",
+        "sourceFile": "nyushi_shakai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai-158",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "秘密選挙の意義",
+      "prompt": "国民が代表者を選び、その代表者が政治を行うしくみは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "国民が選挙で代表者を選び、代表者が政治を進めるしくみを間接民主制といいます。",
+      "choices": [
+        {
+          "value": "間接民主制",
+          "display": "間接民主制"
+        },
+        {
+          "value": "直接民主制",
+          "display": "直接民主制"
+        },
+        {
+          "value": "独裁政治",
+          "display": "独裁政治"
+        }
+      ],
+      "answer": "間接民主制",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・秘密選挙の意義",
+        "sourceFile": "nyushi_shakai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai-159",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "一票の格差",
+      "prompt": "選挙区ごとの議席が同じで有権者数が大きく違うと何が問題？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "有権者の少ない区では、同じ一議席に対する一人分の影響力が大きくなります。",
+      "choices": [
+        {
+          "value": "投票用紙の内容が全員に公開される",
+          "display": "投票用紙の内容が全員に公開される"
+        },
+        {
+          "value": "一票が議席に与える重みが異なる",
+          "display": "一票が議席に与える重みが異なる"
+        },
+        {
+          "value": "全員の票の価値が必ず等しくなる",
+          "display": "全員の票の価値が必ず等しくなる"
+        }
+      ],
+      "answer": "一票が議席に与える重みが異なる",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・一票の格差",
+        "sourceFile": "nyushi_shakai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai-160",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "司法権の独立",
+      "prompt": "裁判官が内閣の命令で判決を変えないことは、何を守る？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "裁判官は独立して職権を行い、憲法と法律に従います。",
+      "choices": [
+        {
+          "value": "司法の独立",
+          "display": "司法の独立"
+        },
+        {
+          "value": "内閣の連帯責任",
+          "display": "内閣の連帯責任"
+        },
+        {
+          "value": "衆議院の優越",
+          "display": "衆議院の優越"
+        }
+      ],
+      "answer": "司法の独立",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・司法権の独立",
+        "sourceFile": "nyushi_shakai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai-161",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "違憲審査の意義",
+      "prompt": "裁判所が法律を違憲と判断できるのは何を守るため？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "違憲審査は、憲法に反する法律などの適用から人々の権利を守ります。",
+      "choices": [
+        {
+          "value": "裁判所が自由に憲法の内容を書き換える",
+          "display": "裁判所が自由に憲法の内容を書き換える"
+        },
+        {
+          "value": "法律を憲法より優先できるようにする",
+          "display": "法律を憲法より優先できるようにする"
+        },
+        {
+          "value": "国会の作る法律が憲法に反しないようにする",
+          "display": "国会の作る法律が憲法に反しないようにする"
+        }
+      ],
+      "answer": "国会の作る法律が憲法に反しないようにする",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・違憲審査の意義",
+        "sourceFile": "nyushi_shakai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai-162",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "三審制と上訴",
+      "prompt": "上級の裁判所で再審理を受けられるしくみの利点は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "三審制では、原則として上級の裁判所に不服を申し立てられます。",
+      "choices": [
+        {
+          "value": "最初の裁判が必ず省略される",
+          "display": "最初の裁判が必ず省略される"
+        },
+        {
+          "value": "裁判の誤りを正す機会が増える",
+          "display": "裁判の誤りを正す機会が増える"
+        },
+        {
+          "value": "どの事件も同じ裁判官だけが判断する",
+          "display": "どの事件も同じ裁判官だけが判断する"
+        }
+      ],
+      "answer": "裁判の誤りを正す機会が増える",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・三審制と上訴",
+        "sourceFile": "nyushi_shakai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai-163",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "刑事裁判と弁護人",
+      "prompt": "刑事裁判で被告人が弁護人を依頼できるのは何のため？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "弁護人は被告人の利益を守り、証拠や主張を裁判に出すのを助けます。",
+      "choices": [
+        {
+          "value": "被告人の権利を守り公正な裁判を受けるため",
+          "display": "被告人の権利を守り公正な裁判を受けるため"
+        },
+        {
+          "value": "被告人の有罪を裁判の前に確定するため",
+          "display": "被告人の有罪を裁判の前に確定するため"
+        },
+        {
+          "value": "検察官の意見だけで判決を決めるため",
+          "display": "検察官の意見だけで判決を決めるため"
+        }
+      ],
+      "answer": "被告人の権利を守り公正な裁判を受けるため",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・刑事裁判と弁護人",
+        "sourceFile": "nyushi_shakai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai-164",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "裁判員制度のねらい",
+      "prompt": "裁判員が重大な刑事事件の審理に参加する目的の一つは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "裁判員は裁判官とともに有罪・無罪や刑の内容などを判断します。",
+      "choices": [
+        {
+          "value": "全ての民事の争いを裁判官抜きで判断する",
+          "display": "全ての民事の争いを裁判官抜きで判断する"
+        },
+        {
+          "value": "検察の起訴の判断を裁判員だけに任せる",
+          "display": "検察の起訴の判断を裁判員だけに任せる"
+        },
+        {
+          "value": "裁判に市民の視点を取り入れる",
+          "display": "裁判に市民の視点を取り入れる"
+        }
+      ],
+      "answer": "裁判に市民の視点を取り入れる",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・裁判員制度のねらい",
+        "sourceFile": "nyushi_shakai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai-165",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "地方自治の二元代表制",
+      "prompt": "地方議会が首長に対して行える議決の一つは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "地方議会は首長への不信任決議を行え、可決後は首長に議会解散か失職の選択が生じます。",
+      "choices": [
+        {
+          "value": "不信任決議",
+          "display": "不信任決議"
+        },
+        {
+          "value": "首長の任命",
+          "display": "首長の任命"
+        },
+        {
+          "value": "住民投票の結果の取消し",
+          "display": "住民投票の結果の取消し"
+        }
+      ],
+      "answer": "不信任決議",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・地方自治の二元代表制",
+        "sourceFile": "nyushi_shakai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai-166",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "条例と自治",
+      "prompt": "自治体ごとに条例を作れると、地域にどんな利点がある？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "地方公共団体には、法律に反しない範囲で条例を制定する権限があります。",
+      "choices": [
+        {
+          "value": "全国の法律を自治体だけで変更できる",
+          "display": "全国の法律を自治体だけで変更できる"
+        },
+        {
+          "value": "法律の範囲内で地域の実情に合う決まりを作れる",
+          "display": "法律の範囲内で地域の実情に合う決まりを作れる"
+        },
+        {
+          "value": "他の自治体の条例を一方的に廃止できる",
+          "display": "他の自治体の条例を一方的に廃止できる"
+        }
+      ],
+      "answer": "法律の範囲内で地域の実情に合う決まりを作れる",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・条例と自治",
+        "sourceFile": "nyushi_shakai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai-167",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "直接請求と解職",
+      "prompt": "住民が首長の解職を求める署名を集め正式に請求すると？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "解職請求が成立すると住民投票で賛否を問います。",
+      "choices": [
+        {
+          "value": "署名を一人分出せば直ちに首長が失職する",
+          "display": "署名を一人分出せば直ちに首長が失職する"
+        },
+        {
+          "value": "署名数にかかわらず憲法改正の国民投票が行われる",
+          "display": "署名数にかかわらず憲法改正の国民投票が行われる"
+        },
+        {
+          "value": "必要な署名数などを満たせば住民投票が行われる",
+          "display": "必要な署名数などを満たせば住民投票が行われる"
+        }
+      ],
+      "answer": "必要な署名数などを満たせば住民投票が行われる",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・直接請求と解職",
+        "sourceFile": "nyushi_shakai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai-168",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "地方財政と地方交付税",
+      "prompt": "地方交付税が自治体の間にある財源の差を補うのはなぜ？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "税収の少ない自治体も必要な行政サービスを行えるよう財源を調整します。",
+      "choices": [
+        {
+          "value": "財政力の大きい自治体だけに行政サービスを集中するため",
+          "display": "財政力の大きい自治体だけに行政サービスを集中するため"
+        },
+        {
+          "value": "財政力に差があっても一定の行政サービスを提供するため",
+          "display": "財政力に差があっても一定の行政サービスを提供するため"
+        },
+        {
+          "value": "住民の税を全て国に回し地方の仕事をなくすため",
+          "display": "住民の税を全て国に回し地方の仕事をなくすため"
+        }
+      ],
+      "answer": "財政力に差があっても一定の行政サービスを提供するため",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・地方財政と地方交付税",
+        "sourceFile": "nyushi_shakai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai-169",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "需要と価格",
+      "prompt": "商品の価格が上がると、ほかの条件が同じなら需要量はどうなりやすい？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "通常、価格が上がると買いたい人や量が減る方向に動きます。",
+      "choices": [
+        {
+          "value": "減る",
+          "display": "減る"
+        },
+        {
+          "value": "増える",
+          "display": "増える"
+        },
+        {
+          "value": "変わらない",
+          "display": "変わらない"
+        }
+      ],
+      "answer": "減る",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・需要と価格",
+        "sourceFile": "nyushi_shakai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai-170",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "企業の売上高と利益",
+      "prompt": "原材料費が増え、売上高や他の費用が同じなら利益は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "利益は売上高から費用を差し引いたものなので、費用が増えれば減ります。",
+      "choices": [
+        {
+          "value": "増える",
+          "display": "増える"
+        },
+        {
+          "value": "減る",
+          "display": "減る"
+        },
+        {
+          "value": "同じになる",
+          "display": "同じになる"
+        }
+      ],
+      "answer": "減る",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・企業の売上高と利益",
+        "sourceFile": "nyushi_shakai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai-171",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "独占と市場",
+      "prompt": "一社だけが商品を売り競争相手がいないと価格はどうなりやすい？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "競争が弱いと、他社に客を奪われるおそれが少なく、価格が下がりにくくなります。",
+      "choices": [
+        {
+          "value": "値下げの必要が小さく高止まりしやすい",
+          "display": "値下げの必要が小さく高止まりしやすい"
+        },
+        {
+          "value": "競争が強まり必ず安くなる",
+          "display": "競争が強まり必ず安くなる"
+        },
+        {
+          "value": "法律によりあらゆる商品の価格が同じになる",
+          "display": "法律によりあらゆる商品の価格が同じになる"
+        }
+      ],
+      "answer": "値下げの必要が小さく高止まりしやすい",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・独占と市場",
+        "sourceFile": "nyushi_shakai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai-172",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "カルテルと独占禁止法",
+      "prompt": "競争する企業が価格を相談してそろえると消費者はなぜ困る？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "価格カルテルは公正な競争を妨げるため、独占禁止法で禁止されています。",
+      "choices": [
+        {
+          "value": "価格競争が強まって品物を安く買える",
+          "display": "価格競争が強まって品物を安く買える"
+        },
+        {
+          "value": "全ての企業が無料で商品を配ることになる",
+          "display": "全ての企業が無料で商品を配ることになる"
+        },
+        {
+          "value": "価格競争がなくなり安く買う機会が減る",
+          "display": "価格競争がなくなり安く買う機会が減る"
+        }
+      ],
+      "answer": "価格競争がなくなり安く買う機会が減る",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・カルテルと独占禁止法",
+        "sourceFile": "nyushi_shakai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai-173",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "株式会社の資金調達",
+      "prompt": "株式会社が株式を発行すると、設備投資にはどう役立つ？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "多くの人から出資を受け、事業に必要な資金を調達できます。",
+      "choices": [
+        {
+          "value": "税金をすべて払わずに済む",
+          "display": "税金をすべて払わずに済む"
+        },
+        {
+          "value": "投資家から資金を集められる",
+          "display": "投資家から資金を集められる"
+        },
+        {
+          "value": "商品の需要が必ず増える",
+          "display": "商品の需要が必ず増える"
+        }
+      ],
+      "answer": "投資家から資金を集められる",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・株式会社の資金調達",
+        "sourceFile": "nyushi_shakai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai-174",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "株主と配当",
+      "prompt": "企業に利益が出たとき、株主への還元の例は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "株式会社は事業で得た利益を株主へ配当することがあります。",
+      "choices": [
+        {
+          "value": "株主に法人税を会社の代わりに全額払わせる",
+          "display": "株主に法人税を会社の代わりに全額払わせる"
+        },
+        {
+          "value": "株主に別の企業の利益も全て渡す",
+          "display": "株主に別の企業の利益も全て渡す"
+        },
+        {
+          "value": "利益の一部を配当する",
+          "display": "利益の一部を配当する"
+        }
+      ],
+      "answer": "利益の一部を配当する",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・株主と配当",
+        "sourceFile": "nyushi_shakai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai-175",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "間接金融のしくみ",
+      "prompt": "銀行が預金を集めると、企業の事業資金とどうつながる？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "銀行は家計などから預かった資金を、必要とする企業などに貸し出します。",
+      "choices": [
+        {
+          "value": "銀行が企業へ資金を貸し付ける",
+          "display": "銀行が企業へ資金を貸し付ける"
+        },
+        {
+          "value": "銀行は預金を全て現金のまま保管する",
+          "display": "銀行は預金を全て現金のまま保管する"
+        },
+        {
+          "value": "預金の全額が企業への税金に変わる",
+          "display": "預金の全額が企業への税金に変わる"
+        }
+      ],
+      "answer": "銀行が企業へ資金を貸し付ける",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・間接金融のしくみ",
+        "sourceFile": "nyushi_shakai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai-176",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "金利と景気",
+      "prompt": "借入金利が下がると、企業の設備投資はどうなりやすい？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "金利が下がると融資を利用した事業への投資がしやすくなります。",
+      "choices": [
+        {
+          "value": "借入れの負担が増えて減りやすい",
+          "display": "借入れの負担が増えて減りやすい"
+        },
+        {
+          "value": "借入れの負担が減って増えやすい",
+          "display": "借入れの負担が減って増えやすい"
+        },
+        {
+          "value": "利子が変わっても投資には影響しない",
+          "display": "利子が変わっても投資には影響しない"
+        }
+      ],
+      "answer": "借入れの負担が減って増えやすい",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・金利と景気",
+        "sourceFile": "nyushi_shakai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai-177",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "インフレーションと購買力",
+      "prompt": "一般的な物価が上がって賃金が変わらないと、同じ額で買える量は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "物価が上がれば、一つの商品を買うのにより多くのお金が必要になります。",
+      "choices": [
+        {
+          "value": "増える",
+          "display": "増える"
+        },
+        {
+          "value": "物価は買える量に影響しない",
+          "display": "物価は買える量に影響しない"
+        },
+        {
+          "value": "減る",
+          "display": "減る"
+        }
+      ],
+      "answer": "減る",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・インフレーションと購買力",
+        "sourceFile": "nyushi_shakai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai-178",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "累進課税と所得の再分配",
+      "prompt": "所得税の累進課税が所得格差を小さくするしくみは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "負担能力が大きい人により重い負担を求め、所得を再分配します。",
+      "choices": [
+        {
+          "value": "所得が高い部分ほど高い税率を適用する",
+          "display": "所得が高い部分ほど高い税率を適用する"
+        },
+        {
+          "value": "全員に同じ額の税を課す",
+          "display": "全員に同じ額の税を課す"
+        },
+        {
+          "value": "所得の低い部分にだけ一番高い税率を適用する",
+          "display": "所得の低い部分にだけ一番高い税率を適用する"
+        }
+      ],
+      "answer": "所得が高い部分ほど高い税率を適用する",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・累進課税と所得の再分配",
+        "sourceFile": "nyushi_shakai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai-179",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "消費税と間接税",
+      "prompt": "消費税を店で商品の代金とともに払うと、国などに納めるのは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "消費者が負担し、事業者が納税する間接税です。",
+      "choices": [
+        {
+          "value": "消費者が購入のたびに直接納める",
+          "display": "消費者が購入のたびに直接納める"
+        },
+        {
+          "value": "原則として事業者",
+          "display": "原則として事業者"
+        },
+        {
+          "value": "全額を商品の運送会社が納める",
+          "display": "全額を商品の運送会社が納める"
+        }
+      ],
+      "answer": "原則として事業者",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・消費税と間接税",
+        "sourceFile": "nyushi_shakai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai-180",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "財政政策と景気",
+      "prompt": "不景気のとき公共事業を増やすことで期待される効果は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "政府の支出による発注や雇用の増加が、景気を下支えすることがあります。",
+      "choices": [
+        {
+          "value": "仕事や所得が増え需要を支える",
+          "display": "仕事や所得が増え需要を支える"
+        },
+        {
+          "value": "企業の受注が必ず減る",
+          "display": "企業の受注が必ず減る"
+        },
+        {
+          "value": "家計の収入が一律に減る",
+          "display": "家計の収入が一律に減る"
+        }
+      ],
+      "answer": "仕事や所得が増え需要を支える",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・財政政策と景気",
+        "sourceFile": "nyushi_shakai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai-181",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "医療保険の支え合い",
+      "prompt": "公的医療保険に加入する多くの人が保険料を納める理由は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "保険料や公費を財源とし、医療費の一部を保険でまかないます。",
+      "choices": [
+        {
+          "value": "各自が納めた額を上限に本人の医療費を払う",
+          "display": "各自が納めた額を上限に本人の医療費を払う"
+        },
+        {
+          "value": "病気のときの医療費を社会で分担する",
+          "display": "病気のときの医療費を社会で分担する"
+        },
+        {
+          "value": "医療を受けた人だけが保険料を納める",
+          "display": "医療を受けた人だけが保険料を納める"
+        }
+      ],
+      "answer": "病気のときの医療費を社会で分担する",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・医療保険の支え合い",
+        "sourceFile": "nyushi_shakai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai-182",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "少子高齢化と公的年金",
+      "prompt": "少子高齢化が進むと、現役世代が支える年金制度では何が課題？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "現役世代の保険料などで高齢者の給付を支えるため、人口構成の変化が財政に影響します。",
+      "choices": [
+        {
+          "value": "受給者がいなくなり給付が不要になる",
+          "display": "受給者がいなくなり給付が不要になる"
+        },
+        {
+          "value": "支え手の割合が増え続ける",
+          "display": "支え手の割合が増え続ける"
+        },
+        {
+          "value": "受給者に対し支え手の割合が小さくなる",
+          "display": "受給者に対し支え手の割合が小さくなる"
+        }
+      ],
+      "answer": "受給者に対し支え手の割合が小さくなる",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・少子高齢化と公的年金",
+        "sourceFile": "nyushi_shakai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai-183",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "雇用保険と社会保障",
+      "prompt": "失業時に雇用保険から給付を行う目的の一つは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "一定の条件で基本手当などが支給され、次の仕事を探す間の生活を支えます。",
+      "choices": [
+        {
+          "value": "生活を支えながら再就職を後押しする",
+          "display": "生活を支えながら再就職を後押しする"
+        },
+        {
+          "value": "就職活動そのものを禁止する",
+          "display": "就職活動そのものを禁止する"
+        },
+        {
+          "value": "失業中に必ず同じ会社へ戻るよう命令する",
+          "display": "失業中に必ず同じ会社へ戻るよう命令する"
+        }
+      ],
+      "answer": "生活を支えながら再就職を後押しする",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・雇用保険と社会保障",
+        "sourceFile": "nyushi_shakai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai-184",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "クーリング・オフの意義",
+      "prompt": "訪問販売で不意に結んだ契約を一定期間解除できるのはなぜ？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "一定の取引では、定められた期間内にクーリング・オフができます。",
+      "choices": [
+        {
+          "value": "一度結んだ契約をいつまでも自由に解除するため",
+          "display": "一度結んだ契約をいつまでも自由に解除するため"
+        },
+        {
+          "value": "消費者に冷静に考え直す機会を保障するため",
+          "display": "消費者に冷静に考え直す機会を保障するため"
+        },
+        {
+          "value": "販売した商品を事業者が無条件に取り戻すため",
+          "display": "販売した商品を事業者が無条件に取り戻すため"
+        }
+      ],
+      "answer": "消費者に冷静に考え直す機会を保障するため",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・クーリング・オフの意義",
+        "sourceFile": "nyushi_shakai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai-185",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "消費者の契約と自立",
+      "prompt": "商品を買う前に、総額や解約条件を確認する理由は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "商品の価格だけでなく手数料や契約条件も知ると、納得して取引できます。",
+      "choices": [
+        {
+          "value": "想定外の支払いや契約トラブルを防ぎやすい",
+          "display": "想定外の支払いや契約トラブルを防ぎやすい"
+        },
+        {
+          "value": "契約書を読めば事業者の説明はすべて無効になる",
+          "display": "契約書を読めば事業者の説明はすべて無効になる"
+        },
+        {
+          "value": "契約後はどの取引でも期限なく無条件で解約できる",
+          "display": "契約後はどの取引でも期限なく無条件で解約できる"
+        }
+      ],
+      "answer": "想定外の支払いや契約トラブルを防ぎやすい",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・消費者の契約と自立",
+        "sourceFile": "nyushi_shakai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai-186",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "円安と輸入価格",
+      "prompt": "1ドル100円が130円になると、同じドル価格の輸入品の円価格は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "円安になると、同じドル額を支払うのにより多くの円が必要です。",
+      "choices": [
+        {
+          "value": "安くなりやすい",
+          "display": "安くなりやすい"
+        },
+        {
+          "value": "高くなりやすい",
+          "display": "高くなりやすい"
+        },
+        {
+          "value": "為替が変わっても必ず同じ",
+          "display": "為替が変わっても必ず同じ"
+        }
+      ],
+      "answer": "高くなりやすい",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・円安と輸入価格",
+        "sourceFile": "nyushi_shakai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai-187",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "円高と外国通貨",
+      "prompt": "円高になると、同じドル額を現地で使う海外旅行の負担は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "円高では一定の外国通貨を手に入れるために必要な円が少なくなります。",
+      "choices": [
+        {
+          "value": "円で換算した負担が小さくなる",
+          "display": "円で換算した負担が小さくなる"
+        },
+        {
+          "value": "円で換算した負担が大きくなる",
+          "display": "円で換算した負担が大きくなる"
+        },
+        {
+          "value": "円で換算した負担は必ず同じ",
+          "display": "円で換算した負担は必ず同じ"
+        }
+      ],
+      "answer": "円で換算した負担が小さくなる",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・円高と外国通貨",
+        "sourceFile": "nyushi_shakai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai-188",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "自由貿易と関税",
+      "prompt": "外国から輸入する品物にかける税を何という？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "関税は輸入品にかける税で、国内産業を保護する目的などで用いられます。",
+      "choices": [
+        {
+          "value": "関税",
+          "display": "関税"
+        },
+        {
+          "value": "所得税",
+          "display": "所得税"
+        },
+        {
+          "value": "固定資産税",
+          "display": "固定資産税"
+        }
+      ],
+      "answer": "関税",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・自由貿易と関税",
+        "sourceFile": "nyushi_shakai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai-189",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "多国籍企業と国際分業",
+      "prompt": "複数の国に工場を持つ企業で、国境を越える分業が進むのはなぜ？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "国ごとの条件に合わせて工程を分け、部品などをやりとりする場合があります。",
+      "choices": [
+        {
+          "value": "どの国の工場も部品を必ず自給する",
+          "display": "どの国の工場も部品を必ず自給する"
+        },
+        {
+          "value": "部品の製造と組み立てを各国の工場で分担する",
+          "display": "部品の製造と組み立てを各国の工場で分担する"
+        },
+        {
+          "value": "一つの国にすべての取引先を集めるから",
+          "display": "一つの国にすべての取引先を集めるから"
+        }
+      ],
+      "answer": "部品の製造と組み立てを各国の工場で分担する",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・多国籍企業と国際分業",
+        "sourceFile": "nyushi_shakai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai-190",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "WTOの役割",
+      "prompt": "自由な貿易のためにWTOが共通ルールを設ける理由は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "WTOは貿易のルールを運用し、加盟国間の紛争解決の手続きを設けています。",
+      "choices": [
+        {
+          "value": "差別的な取引を抑え通商上の紛争に対処する",
+          "display": "差別的な取引を抑え通商上の紛争に対処する"
+        },
+        {
+          "value": "加盟国同士の輸入を一律に禁止する",
+          "display": "加盟国同士の輸入を一律に禁止する"
+        },
+        {
+          "value": "世界中の小売価格をすべて同じにする",
+          "display": "世界中の小売価格をすべて同じにする"
+        }
+      ],
+      "answer": "差別的な取引を抑え通商上の紛争に対処する",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・WTOの役割",
+        "sourceFile": "nyushi_shakai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai-191",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "国連総会と主権平等",
+      "prompt": "国連総会で国の大きさにかかわらず一票を持つのはなぜ？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "国連総会ではすべての加盟国が一票を持ちます。",
+      "choices": [
+        {
+          "value": "人口の多い国ほど票を増やすため",
+          "display": "人口の多い国ほど票を増やすため"
+        },
+        {
+          "value": "常任理事国だけに表決を認めるため",
+          "display": "常任理事国だけに表決を認めるため"
+        },
+        {
+          "value": "加盟国は主権国家として対等だから",
+          "display": "加盟国は主権国家として対等だから"
+        }
+      ],
+      "answer": "加盟国は主権国家として対等だから",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・国連総会と主権平等",
+        "sourceFile": "nyushi_shakai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai-192",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "安全保障理事会の拒否権",
+      "prompt": "安保理の実質事項で常任理事国が反対票を投じると決議は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "常任理事国の反対票は、実質事項に対する拒否権となります。",
+      "choices": [
+        {
+          "value": "賛成国が一国でもあれば採択される",
+          "display": "賛成国が一国でもあれば採択される"
+        },
+        {
+          "value": "採択されない",
+          "display": "採択されない"
+        },
+        {
+          "value": "国連総会で直ちに採択されたことになる",
+          "display": "国連総会で直ちに採択されたことになる"
+        }
+      ],
+      "answer": "採択されない",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・安全保障理事会の拒否権",
+        "sourceFile": "nyushi_shakai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai-193",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "国連の平和維持活動",
+      "prompt": "国連の平和維持活動が停戦後に監視をする目的は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "停戦監視などの活動は、平和を維持するために行われます。",
+      "choices": [
+        {
+          "value": "停戦を守らせ紛争の再発を防ぐ",
+          "display": "停戦を守らせ紛争の再発を防ぐ"
+        },
+        {
+          "value": "新たな戦闘を始めるよう当事者に求める",
+          "display": "新たな戦闘を始めるよう当事者に求める"
+        },
+        {
+          "value": "停戦合意を解除する",
+          "display": "停戦合意を解除する"
+        }
+      ],
+      "answer": "停戦を守らせ紛争の再発を防ぐ",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・国連の平和維持活動",
+        "sourceFile": "nyushi_shakai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai-194",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "NGOと国際協力",
+      "prompt": "NGOが国境を越えて問題の解決に取り組めるのはなぜ？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "非政府組織は、政府の機関ではない立場から国際的な協力を行います。",
+      "choices": [
+        {
+          "value": "国連の常任理事国として各国に命令できる",
+          "display": "国連の常任理事国として各国に命令できる"
+        },
+        {
+          "value": "民間の団体として各地の市民と協力できる",
+          "display": "民間の団体として各地の市民と協力できる"
+        },
+        {
+          "value": "世界のすべての政府を指揮する権限がある",
+          "display": "世界のすべての政府を指揮する権限がある"
+        }
+      ],
+      "answer": "民間の団体として各地の市民と協力できる",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・NGOと国際協力",
+        "sourceFile": "nyushi_shakai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai-195",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "政府開発援助",
+      "prompt": "日本のODAで水道整備に技術協力をする目的は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "政府開発援助では資金の提供だけでなく、技術を伝える支援も行われます。",
+      "choices": [
+        {
+          "value": "相手国の水の利用を全面的に禁止する",
+          "display": "相手国の水の利用を全面的に禁止する"
+        },
+        {
+          "value": "相手国の水道を日本国内へ移す",
+          "display": "相手国の水道を日本国内へ移す"
+        },
+        {
+          "value": "相手国の生活環境の改善と開発を支える",
+          "display": "相手国の生活環境の改善と開発を支える"
+        }
+      ],
+      "answer": "相手国の生活環境の改善と開発を支える",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・政府開発援助",
+        "sourceFile": "nyushi_shakai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai-196",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "難民の保護",
+      "prompt": "難民を迫害のおそれがある国に送り返さない原則の目的は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "難民条約には、生命や自由が脅かされる領域への送還を原則として禁じる規定があります。",
+      "choices": [
+        {
+          "value": "生命や自由を脅かされることを防ぐ",
+          "display": "生命や自由を脅かされることを防ぐ"
+        },
+        {
+          "value": "迫害を受けている国へ戻ることを義務づける",
+          "display": "迫害を受けている国へ戻ることを義務づける"
+        },
+        {
+          "value": "どの国でもすべての外国人に投票権を与える",
+          "display": "どの国でもすべての外国人に投票権を与える"
+        }
+      ],
+      "answer": "生命や自由を脅かされることを防ぐ",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・難民の保護",
+        "sourceFile": "nyushi_shakai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai-197",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "気候変動と国際協力",
+      "prompt": "温室効果ガス対策を一国だけでなく各国で進める理由は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "気候変動は一国で完結しないため、各国が排出削減に取り組む必要があります。",
+      "choices": [
+        {
+          "value": "排出の影響は国境線で完全に止まる",
+          "display": "排出の影響は国境線で完全に止まる"
+        },
+        {
+          "value": "一国の排出を減らすと他国の排出も自動的にゼロになる",
+          "display": "一国の排出を減らすと他国の排出も自動的にゼロになる"
+        },
+        {
+          "value": "どこで排出されても地球全体の気候に影響する",
+          "display": "どこで排出されても地球全体の気候に影響する"
+        }
+      ],
+      "answer": "どこで排出されても地球全体の気候に影響する",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・気候変動と国際協力",
+        "sourceFile": "nyushi_shakai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai-198",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "持続可能な開発",
+      "prompt": "SDGsで環境保全と貧困対策を同時に進めるのはなぜ？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "持続可能な開発では、経済・社会・環境の三つの側面を一体として考えます。",
+      "choices": [
+        {
+          "value": "環境対策は人々の生活とは無関係だから",
+          "display": "環境対策は人々の生活とは無関係だから"
+        },
+        {
+          "value": "環境・経済・社会の課題が互いに関係している",
+          "display": "環境・経済・社会の課題が互いに関係している"
+        },
+        {
+          "value": "貧困対策が終わるまで環境対策を禁止するから",
+          "display": "貧困対策が終わるまで環境対策を禁止するから"
+        }
+      ],
+      "answer": "環境・経済・社会の課題が互いに関係している",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・持続可能な開発",
+        "sourceFile": "nyushi_shakai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai-199",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "海の国際ルール",
+      "prompt": "国の領海内と排他的経済水域で、沿岸国の権限はどう違う？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "沿岸国の主権が及ぶ領海と異なり、排他的経済水域では資源の探査・利用などに関する権利を持ちます。",
+      "choices": [
+        {
+          "value": "排他的経済水域でも領海と同じ全面的な主権を持つ",
+          "display": "排他的経済水域でも領海と同じ全面的な主権を持つ"
+        },
+        {
+          "value": "排他的経済水域には海洋資源に関する権利がない",
+          "display": "排他的経済水域には海洋資源に関する権利がない"
+        },
+        {
+          "value": "排他的経済水域では資源に関する権利などを持つ",
+          "display": "排他的経済水域では資源に関する権利などを持つ"
+        }
+      ],
+      "answer": "排他的経済水域では資源に関する権利などを持つ",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・海の国際ルール",
+        "sourceFile": "nyushi_shakai.json"
+      }
+    },
+    {
+      "id": "nyushi_shakai-200",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "国際紛争の平和的解決",
+      "prompt": "外交交渉で互いに譲れる点を探すことが重要な理由は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "考えの異なる国どうしも、立場を確認し合って平和的な解決を目指します。",
+      "choices": [
+        {
+          "value": "双方が受け入れられる解決に近づける",
+          "display": "双方が受け入れられる解決に近づける"
+        },
+        {
+          "value": "話し合いで他国の主権を無条件に取り上げられる",
+          "display": "話し合いで他国の主権を無条件に取り上げられる"
+        },
+        {
+          "value": "相手国の意見を一切聞かずに合意できる",
+          "display": "相手国の意見を一切聞かずに合意できる"
+        }
+      ],
+      "answer": "双方が受け入れられる解決に近づける",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・国際紛争の平和的解決",
+        "sourceFile": "nyushi_shakai.json"
+      }
+    }
+  ]
+}

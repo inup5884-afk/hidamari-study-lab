@@ -1,0 +1,3427 @@
+{
+  "schemaVersion": 1,
+  "pack": {
+    "id": "study.en.idioms",
+    "version": 1,
+    "title": "英熟語・連語",
+    "mode": "single",
+    "gradeBand": [
+      "中2",
+      "中3",
+      "高1"
+    ],
+    "settings": {
+      "choiceCount": 3,
+      "shuffleEachPresentation": true
+    },
+    "source": {
+      "path": "content/idioms_en.json",
+      "sourcePack": "idioms_en",
+      "sourceVersion": 1,
+      "adoptionStatus": "DONE",
+      "review": "docs/auto/out/STC1_r1_review.md"
+    }
+  },
+  "items": [
+    {
+      "id": "idioms_en-001",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "句動詞",
+      "prompt": "look ___（〜の世話をする）",
+      "meaning": "look after で「〜の世話をする・面倒を見る」という意味です。後ろ（after）から見守るイメージで覚えましょう。",
+      "hint": null,
+      "explanation": "look after で「〜の世話をする・面倒を見る」という意味です。後ろ（after）から見守るイメージで覚えましょう。",
+      "choices": [
+        {
+          "value": "for",
+          "display": "for"
+        },
+        {
+          "value": "after",
+          "display": "after"
+        },
+        {
+          "value": "up",
+          "display": "up"
+        }
+      ],
+      "answer": "after",
+      "source": {
+        "sourceId": "idioms_en-001",
+        "sourceNote": "中2教科書・基本熟語",
+        "gradeRaw": "中2",
+        "difficultyRaw": null,
+        "rawPack": "idioms_en",
+        "rawVersion": 1
+      }
+    },
+    {
+      "id": "idioms_en-002",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "句動詞",
+      "prompt": "look ___（〜を探す）",
+      "meaning": "look for で「〜を探す」という意味になります。目的を表す for に向かって目を向けるイメージです。",
+      "hint": null,
+      "explanation": "look for で「〜を探す」という意味になります。目的を表す for に向かって目を向けるイメージです。",
+      "choices": [
+        {
+          "value": "for",
+          "display": "for"
+        },
+        {
+          "value": "at",
+          "display": "at"
+        },
+        {
+          "value": "after",
+          "display": "after"
+        }
+      ],
+      "answer": "for",
+      "source": {
+        "sourceId": "idioms_en-002",
+        "sourceNote": "中2教科書・基本熟語",
+        "gradeRaw": "中2",
+        "difficultyRaw": null,
+        "rawPack": "idioms_en",
+        "rawVersion": 1
+      }
+    },
+    {
+      "id": "idioms_en-003",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "句動詞",
+      "prompt": "wait ___（〜を待つ）",
+      "meaning": "wait for 〜 で「〜を待つ」を表します。英語では何を待つかを言うとき前置詞 for を添えるのがポイントです。",
+      "hint": null,
+      "explanation": "wait for 〜 で「〜を待つ」を表します。英語では何を待つかを言うとき前置詞 for を添えるのがポイントです。",
+      "choices": [
+        {
+          "value": "to",
+          "display": "to"
+        },
+        {
+          "value": "at",
+          "display": "at"
+        },
+        {
+          "value": "for",
+          "display": "for"
+        }
+      ],
+      "answer": "for",
+      "source": {
+        "sourceId": "idioms_en-003",
+        "sourceNote": "中2教科書・基本熟語",
+        "gradeRaw": "中2",
+        "difficultyRaw": null,
+        "rawPack": "idioms_en",
+        "rawVersion": 1
+      }
+    },
+    {
+      "id": "idioms_en-004",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "句動詞",
+      "prompt": "listen ___（〈音楽など〉を聴く）",
+      "meaning": "listen to 〜 で「〜に耳を傾ける・を聴く」という意味です。対象に向けて意識を届ける to とセットで使います。",
+      "hint": null,
+      "explanation": "listen to 〜 で「〜に耳を傾ける・を聴く」という意味です。対象に向けて意識を届ける to とセットで使います。",
+      "choices": [
+        {
+          "value": "at",
+          "display": "at"
+        },
+        {
+          "value": "to",
+          "display": "to"
+        },
+        {
+          "value": "for",
+          "display": "for"
+        }
+      ],
+      "answer": "to",
+      "source": {
+        "sourceId": "idioms_en-004",
+        "sourceNote": "中2教科書・基本熟語",
+        "gradeRaw": "中2",
+        "difficultyRaw": null,
+        "rawPack": "idioms_en",
+        "rawVersion": 1
+      }
+    },
+    {
+      "id": "idioms_en-005",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "句動詞",
+      "prompt": "turn ___（〈電気など〉をつける）",
+      "meaning": "turn on でスイッチや電気などを「つける」という意味です。つながっている状態の on と結びつけて覚えましょう。",
+      "hint": null,
+      "explanation": "turn on でスイッチや電気などを「つける」という意味です。つながっている状態の on と結びつけて覚えましょう。",
+      "choices": [
+        {
+          "value": "on",
+          "display": "on"
+        },
+        {
+          "value": "in",
+          "display": "in"
+        },
+        {
+          "value": "up",
+          "display": "up"
+        }
+      ],
+      "answer": "on",
+      "source": {
+        "sourceId": "idioms_en-005",
+        "sourceNote": "中2教科書・日常表現",
+        "gradeRaw": "中2",
+        "difficultyRaw": null,
+        "rawPack": "idioms_en",
+        "rawVersion": 1
+      }
+    },
+    {
+      "id": "idioms_en-006",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "句動詞",
+      "prompt": "turn ___（〈電気など〉を消す）",
+      "meaning": "turn off でスイッチや電気などを「消す・切る」を表します。離れる・切れるイメージの off を使います。",
+      "hint": null,
+      "explanation": "turn off でスイッチや電気などを「消す・切る」を表します。離れる・切れるイメージの off を使います。",
+      "choices": [
+        {
+          "value": "down",
+          "display": "down"
+        },
+        {
+          "value": "off",
+          "display": "off"
+        },
+        {
+          "value": "away",
+          "display": "away"
+        }
+      ],
+      "answer": "off",
+      "source": {
+        "sourceId": "idioms_en-006",
+        "sourceNote": "中2教科書・日常表現",
+        "gradeRaw": "中2",
+        "difficultyRaw": null,
+        "rawPack": "idioms_en",
+        "rawVersion": 1
+      }
+    },
+    {
+      "id": "idioms_en-007",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "句動詞",
+      "prompt": "put ___（〈服・帽子〉を身につける）",
+      "meaning": "put on で服や帽子、靴などを「身につける・着る」という意味です。体の上に載せる on の感覚がヒントになります。",
+      "hint": null,
+      "explanation": "put on で服や帽子、靴などを「身につける・着る」という意味です。体の上に載せる on の感覚がヒントになります。",
+      "choices": [
+        {
+          "value": "in",
+          "display": "in"
+        },
+        {
+          "value": "at",
+          "display": "at"
+        },
+        {
+          "value": "on",
+          "display": "on"
+        }
+      ],
+      "answer": "on",
+      "source": {
+        "sourceId": "idioms_en-007",
+        "sourceNote": "中2教科書・日常表現",
+        "gradeRaw": "中2",
+        "difficultyRaw": null,
+        "rawPack": "idioms_en",
+        "rawVersion": 1
+      }
+    },
+    {
+      "id": "idioms_en-008",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "句動詞",
+      "prompt": "take ___（〈服・靴〉を脱ぐ）",
+      "meaning": "take off で身につけていた服や靴を「脱ぐ」という意味になります。飛行機が地面から離れて「離陸する」にも使います。",
+      "hint": null,
+      "explanation": "take off で身につけていた服や靴を「脱ぐ」という意味になります。飛行機が地面から離れて「離陸する」にも使います。",
+      "choices": [
+        {
+          "value": "off",
+          "display": "off"
+        },
+        {
+          "value": "out",
+          "display": "out"
+        },
+        {
+          "value": "down",
+          "display": "down"
+        }
+      ],
+      "answer": "off",
+      "source": {
+        "sourceId": "idioms_en-008",
+        "sourceNote": "中2教科書・日常表現",
+        "gradeRaw": "中2",
+        "difficultyRaw": null,
+        "rawPack": "idioms_en",
+        "rawVersion": 1
+      }
+    },
+    {
+      "id": "idioms_en-009",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "句動詞",
+      "prompt": "give ___（あきらめる）",
+      "meaning": "give up で「あきらめる・やめる」という意味です。完全に手放して上げる up のイメージとあわせて覚えられます。",
+      "hint": null,
+      "explanation": "give up で「あきらめる・やめる」という意味です。完全に手放して上げる up のイメージとあわせて覚えられます。",
+      "choices": [
+        {
+          "value": "out",
+          "display": "out"
+        },
+        {
+          "value": "up",
+          "display": "up"
+        },
+        {
+          "value": "away",
+          "display": "away"
+        }
+      ],
+      "answer": "up",
+      "source": {
+        "sourceId": "idioms_en-009",
+        "sourceNote": "中2教科書・基本熟語",
+        "gradeRaw": "中2",
+        "difficultyRaw": null,
+        "rawPack": "idioms_en",
+        "rawVersion": 1
+      }
+    },
+    {
+      "id": "idioms_en-010",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "句動詞",
+      "prompt": "pick ___（〜を拾う・迎えに行く）",
+      "meaning": "pick up で「〜を拾い上げる」「車で迎えに行く」を表します。下から持ち上げる up がそのまま意味につながります。",
+      "hint": null,
+      "explanation": "pick up で「〜を拾い上げる」「車で迎えに行く」を表します。下から持ち上げる up がそのまま意味につながります。",
+      "choices": [
+        {
+          "value": "on",
+          "display": "on"
+        },
+        {
+          "value": "out",
+          "display": "out"
+        },
+        {
+          "value": "up",
+          "display": "up"
+        }
+      ],
+      "answer": "up",
+      "source": {
+        "sourceId": "idioms_en-010",
+        "sourceNote": "中2教科書・基本熟語",
+        "gradeRaw": "中2",
+        "difficultyRaw": null,
+        "rawPack": "idioms_en",
+        "rawVersion": 1
+      }
+    },
+    {
+      "id": "idioms_en-011",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "句動詞",
+      "prompt": "write ___（〜を書き留める）",
+      "meaning": "write down で大事なことなどを「書き留める・メモする」という意味です。紙の上にペンを下ろすイメージです。",
+      "hint": null,
+      "explanation": "write down で大事なことなどを「書き留める・メモする」という意味です。紙の上にペンを下ろすイメージです。",
+      "choices": [
+        {
+          "value": "down",
+          "display": "down"
+        },
+        {
+          "value": "at",
+          "display": "at"
+        },
+        {
+          "value": "on",
+          "display": "on"
+        }
+      ],
+      "answer": "down",
+      "source": {
+        "sourceId": "idioms_en-011",
+        "sourceNote": "中2教科書・日常表現",
+        "gradeRaw": "中2",
+        "difficultyRaw": null,
+        "rawPack": "idioms_en",
+        "rawVersion": 1
+      }
+    },
+    {
+      "id": "idioms_en-012",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "句動詞",
+      "prompt": "find ___（〜を見つけ出す・知る）",
+      "meaning": "find out で調べて「〜を見つけ出す・真相を知る」という意味になります。隠れていたものを外へ出す out が目印です。",
+      "hint": null,
+      "explanation": "find out で調べて「〜を見つけ出す・真相を知る」という意味になります。隠れていたものを外へ出す out が目印です。",
+      "choices": [
+        {
+          "value": "up",
+          "display": "up"
+        },
+        {
+          "value": "out",
+          "display": "out"
+        },
+        {
+          "value": "in",
+          "display": "in"
+        }
+      ],
+      "answer": "out",
+      "source": {
+        "sourceId": "idioms_en-012",
+        "sourceNote": "中2教科書・基本熟語",
+        "gradeRaw": "中2",
+        "difficultyRaw": null,
+        "rawPack": "idioms_en",
+        "rawVersion": 1
+      }
+    },
+    {
+      "id": "idioms_en-013",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "句動詞",
+      "prompt": "grow ___（成長する・大人になる）",
+      "meaning": "grow up で「成長する・大人になる」を表します。背や年齢が上へ伸びていく up で覚えやすい熟語です。",
+      "hint": null,
+      "explanation": "grow up で「成長する・大人になる」を表します。背や年齢が上へ伸びていく up で覚えやすい熟語です。",
+      "choices": [
+        {
+          "value": "out",
+          "display": "out"
+        },
+        {
+          "value": "on",
+          "display": "on"
+        },
+        {
+          "value": "up",
+          "display": "up"
+        }
+      ],
+      "answer": "up",
+      "source": {
+        "sourceId": "idioms_en-013",
+        "sourceNote": "中2教科書・基本熟語",
+        "gradeRaw": "中2",
+        "difficultyRaw": null,
+        "rawPack": "idioms_en",
+        "rawVersion": 1
+      }
+    },
+    {
+      "id": "idioms_en-014",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "句動詞",
+      "prompt": "hurry ___（急ぐ）",
+      "meaning": "hurry up で「急ぐ」という意味になります。気持ちをぐっと持ち上げてスピードを上げるイメージです。",
+      "hint": null,
+      "explanation": "hurry up で「急ぐ」という意味になります。気持ちをぐっと持ち上げてスピードを上げるイメージです。",
+      "choices": [
+        {
+          "value": "up",
+          "display": "up"
+        },
+        {
+          "value": "on",
+          "display": "on"
+        },
+        {
+          "value": "out",
+          "display": "out"
+        }
+      ],
+      "answer": "up",
+      "source": {
+        "sourceId": "idioms_en-014",
+        "sourceNote": "中2教科書・日常表現",
+        "gradeRaw": "中2",
+        "difficultyRaw": null,
+        "rawPack": "idioms_en",
+        "rawVersion": 1
+      }
+    },
+    {
+      "id": "idioms_en-015",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "句動詞",
+      "prompt": "come ___（戻ってくる・帰ってくる）",
+      "meaning": "come back で「戻ってくる・帰ってくる」という意味です。元の場所へ戻る back と組み合わせて使います。",
+      "hint": null,
+      "explanation": "come back で「戻ってくる・帰ってくる」という意味です。元の場所へ戻る back と組み合わせて使います。",
+      "choices": [
+        {
+          "value": "out",
+          "display": "out"
+        },
+        {
+          "value": "back",
+          "display": "back"
+        },
+        {
+          "value": "off",
+          "display": "off"
+        }
+      ],
+      "answer": "back",
+      "source": {
+        "sourceId": "idioms_en-015",
+        "sourceNote": "中2教科書・基本熟語",
+        "gradeRaw": "中2",
+        "difficultyRaw": null,
+        "rawPack": "idioms_en",
+        "rawVersion": 1
+      }
+    },
+    {
+      "id": "idioms_en-016",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "be動詞の熟語",
+      "prompt": "be good ___（〜が得意だ）",
+      "meaning": "be good at 〜 で「〜が得意だ」を表します。特定の点（分野）を指す at を使うのが特徴です。",
+      "hint": null,
+      "explanation": "be good at 〜 で「〜が得意だ」を表します。特定の点（分野）を指す at を使うのが特徴です。",
+      "choices": [
+        {
+          "value": "in",
+          "display": "in"
+        },
+        {
+          "value": "for",
+          "display": "for"
+        },
+        {
+          "value": "at",
+          "display": "at"
+        }
+      ],
+      "answer": "at",
+      "source": {
+        "sourceId": "idioms_en-016",
+        "sourceNote": "中2教科書・基本熟語",
+        "gradeRaw": "中2",
+        "difficultyRaw": null,
+        "rawPack": "idioms_en",
+        "rawVersion": 1
+      }
+    },
+    {
+      "id": "idioms_en-017",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "be動詞の熟語",
+      "prompt": "be interested ___（〜に興味がある）",
+      "meaning": "be interested in 〜 で「〜に興味がある」という意味です。興味の中に入り込むイメージで前置詞は in を使います。",
+      "hint": null,
+      "explanation": "be interested in 〜 で「〜に興味がある」という意味です。興味の中に入り込むイメージで前置詞は in を使います。",
+      "choices": [
+        {
+          "value": "in",
+          "display": "in"
+        },
+        {
+          "value": "at",
+          "display": "at"
+        },
+        {
+          "value": "on",
+          "display": "on"
+        }
+      ],
+      "answer": "in",
+      "source": {
+        "sourceId": "idioms_en-017",
+        "sourceNote": "中2教科書・基本熟語",
+        "gradeRaw": "中2",
+        "difficultyRaw": null,
+        "rawPack": "idioms_en",
+        "rawVersion": 1
+      }
+    },
+    {
+      "id": "idioms_en-018",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "be動詞の熟語",
+      "prompt": "be famous ___（〈名物など〉で有名だ）",
+      "meaning": "be famous for 〜 で「〜（理由・名産など）で有名だ」を表します。理由を示す for と一緒に覚えましょう。",
+      "hint": null,
+      "explanation": "be famous for 〜 で「〜（理由・名産など）で有名だ」を表します。理由を示す for と一緒に覚えましょう。",
+      "choices": [
+        {
+          "value": "at",
+          "display": "at"
+        },
+        {
+          "value": "for",
+          "display": "for"
+        },
+        {
+          "value": "to",
+          "display": "to"
+        }
+      ],
+      "answer": "for",
+      "source": {
+        "sourceId": "idioms_en-018",
+        "sourceNote": "中2教科書・基本熟語",
+        "gradeRaw": "中2",
+        "difficultyRaw": null,
+        "rawPack": "idioms_en",
+        "rawVersion": 1
+      }
+    },
+    {
+      "id": "idioms_en-019",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "be動詞の熟語",
+      "prompt": "be afraid ___（〜を怖がる）",
+      "meaning": "be afraid of 〜 で「〜を怖がる・恐れる」という意味です。名詞の前につけて何が怖いかを表します。",
+      "hint": null,
+      "explanation": "be afraid of 〜 で「〜を怖がる・恐れる」という意味です。名詞の前につけて何が怖いかを表します。",
+      "choices": [
+        {
+          "value": "for",
+          "display": "for"
+        },
+        {
+          "value": "at",
+          "display": "at"
+        },
+        {
+          "value": "of",
+          "display": "of"
+        }
+      ],
+      "answer": "of",
+      "source": {
+        "sourceId": "idioms_en-019",
+        "sourceNote": "中2教科書・基本熟語",
+        "gradeRaw": "中2",
+        "difficultyRaw": null,
+        "rawPack": "idioms_en",
+        "rawVersion": 1
+      }
+    },
+    {
+      "id": "idioms_en-020",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "be動詞の熟語",
+      "prompt": "be late ___（〜に遅刻する）",
+      "meaning": "be late for 〜 で「〜（学校や電車など）に遅れる」という意味になります。目標に向かうはずの for に間に合わない感覚です。",
+      "hint": null,
+      "explanation": "be late for 〜 で「〜（学校や電車など）に遅れる」という意味になります。目標に向かうはずの for に間に合わない感覚です。",
+      "choices": [
+        {
+          "value": "for",
+          "display": "for"
+        },
+        {
+          "value": "to",
+          "display": "to"
+        },
+        {
+          "value": "at",
+          "display": "at"
+        }
+      ],
+      "answer": "for",
+      "source": {
+        "sourceId": "idioms_en-020",
+        "sourceNote": "中2教科書・日常表現",
+        "gradeRaw": "中2",
+        "difficultyRaw": null,
+        "rawPack": "idioms_en",
+        "rawVersion": 1
+      }
+    },
+    {
+      "id": "idioms_en-021",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "be動詞の熟語",
+      "prompt": "be full ___（〜でいっぱいだ）",
+      "meaning": "be full of 〜 で「〜でいっぱいだ」を表します。be filled with と混同しやすいですが、full の後ろは of を使います。",
+      "hint": null,
+      "explanation": "be full of 〜 で「〜でいっぱいだ」を表します。be filled with と混同しやすいですが、full の後ろは of を使います。",
+      "choices": [
+        {
+          "value": "with",
+          "display": "with"
+        },
+        {
+          "value": "of",
+          "display": "of"
+        },
+        {
+          "value": "in",
+          "display": "in"
+        }
+      ],
+      "answer": "of",
+      "source": {
+        "sourceId": "idioms_en-021",
+        "sourceNote": "中2教科書・基本熟語",
+        "gradeRaw": "中2",
+        "difficultyRaw": null,
+        "rawPack": "idioms_en",
+        "rawVersion": 1
+      }
+    },
+    {
+      "id": "idioms_en-022",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "be動詞の熟語",
+      "prompt": "be different ___（〜と異なっている）",
+      "meaning": "be different from 〜 で「〜と違っている」という意味です。基準から離れているイメージの前置詞 from と結びつきます。",
+      "hint": null,
+      "explanation": "be different from 〜 で「〜と違っている」という意味です。基準から離れているイメージの前置詞 from と結びつきます。",
+      "choices": [
+        {
+          "value": "with",
+          "display": "with"
+        },
+        {
+          "value": "of",
+          "display": "of"
+        },
+        {
+          "value": "from",
+          "display": "from"
+        }
+      ],
+      "answer": "from",
+      "source": {
+        "sourceId": "idioms_en-022",
+        "sourceNote": "中2教科書・基本熟語",
+        "gradeRaw": "中2",
+        "difficultyRaw": null,
+        "rawPack": "idioms_en",
+        "rawVersion": 1
+      }
+    },
+    {
+      "id": "idioms_en-023",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "be動詞の熟語",
+      "prompt": "be excited ___（〈予定など〉にわくわくする）",
+      "meaning": "be excited about 〜 で「〜にわくわくしている」を表します。話題を表す about を添えて気持ちの対象を示します。",
+      "hint": null,
+      "explanation": "be excited about 〜 で「〜にわくわくしている」を表します。話題を表す about を添えて気持ちの対象を示します。",
+      "choices": [
+        {
+          "value": "about",
+          "display": "about"
+        },
+        {
+          "value": "with",
+          "display": "with"
+        },
+        {
+          "value": "of",
+          "display": "of"
+        }
+      ],
+      "answer": "about",
+      "source": {
+        "sourceId": "idioms_en-023",
+        "sourceNote": "中2教科書・日常表現",
+        "gradeRaw": "中2",
+        "difficultyRaw": null,
+        "rawPack": "idioms_en",
+        "rawVersion": 1
+      }
+    },
+    {
+      "id": "idioms_en-024",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "be動詞の熟語",
+      "prompt": "be ready ___（〈試合など〉の準備ができている）",
+      "meaning": "be ready for 〜 で「〜の準備ができている」という意味です。これから向かう先を表す for を使います。",
+      "hint": null,
+      "explanation": "be ready for 〜 で「〜の準備ができている」という意味です。これから向かう先を表す for を使います。",
+      "choices": [
+        {
+          "value": "of",
+          "display": "of"
+        },
+        {
+          "value": "for",
+          "display": "for"
+        },
+        {
+          "value": "at",
+          "display": "at"
+        }
+      ],
+      "answer": "for",
+      "source": {
+        "sourceId": "idioms_en-024",
+        "sourceNote": "中2教科書・基本熟語",
+        "gradeRaw": "中2",
+        "difficultyRaw": null,
+        "rawPack": "idioms_en",
+        "rawVersion": 1
+      }
+    },
+    {
+      "id": "idioms_en-025",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "前置詞の連語",
+      "prompt": "in front ___（〜の前に）",
+      "meaning": "in front of 〜 で「〜の前に」という位置を表します。3語ひとまとまりの前置詞としてそのまま覚えましょう。",
+      "hint": null,
+      "explanation": "in front of 〜 で「〜の前に」という位置を表します。3語ひとまとまりの前置詞としてそのまま覚えましょう。",
+      "choices": [
+        {
+          "value": "to",
+          "display": "to"
+        },
+        {
+          "value": "at",
+          "display": "at"
+        },
+        {
+          "value": "of",
+          "display": "of"
+        }
+      ],
+      "answer": "of",
+      "source": {
+        "sourceId": "idioms_en-025",
+        "sourceNote": "中2教科書・基本表現",
+        "gradeRaw": "中2",
+        "difficultyRaw": null,
+        "rawPack": "idioms_en",
+        "rawVersion": 1
+      }
+    },
+    {
+      "id": "idioms_en-026",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "前置詞の連語",
+      "prompt": "next ___（〜の隣に）",
+      "meaning": "next to 〜 で「〜のすぐ隣に」という意味です。ぴったり接するイメージの to が後ろに続きます。",
+      "hint": null,
+      "explanation": "next to 〜 で「〜のすぐ隣に」という意味です。ぴったり接するイメージの to が後ろに続きます。",
+      "choices": [
+        {
+          "value": "to",
+          "display": "to"
+        },
+        {
+          "value": "at",
+          "display": "at"
+        },
+        {
+          "value": "by",
+          "display": "by"
+        }
+      ],
+      "answer": "to",
+      "source": {
+        "sourceId": "idioms_en-026",
+        "sourceNote": "中2教科書・基本表現",
+        "gradeRaw": "中2",
+        "difficultyRaw": null,
+        "rawPack": "idioms_en",
+        "rawVersion": 1
+      }
+    },
+    {
+      "id": "idioms_en-027",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "前置詞の連語",
+      "prompt": "at ___（最初は）",
+      "meaning": "at first で「最初は・はじめのうちは」を表します。あとから状況が変わる話とセットでよく使われます。",
+      "hint": null,
+      "explanation": "at first で「最初は・はじめのうちは」を表します。あとから状況が変わる話とセットでよく使われます。",
+      "choices": [
+        {
+          "value": "last",
+          "display": "last"
+        },
+        {
+          "value": "first",
+          "display": "first"
+        },
+        {
+          "value": "once",
+          "display": "once"
+        }
+      ],
+      "answer": "first",
+      "source": {
+        "sourceId": "idioms_en-027",
+        "sourceNote": "中2教科書・基本熟語",
+        "gradeRaw": "中2",
+        "difficultyRaw": null,
+        "rawPack": "idioms_en",
+        "rawVersion": 1
+      }
+    },
+    {
+      "id": "idioms_en-028",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "前置詞の連語",
+      "prompt": "at ___（ついに・とうとう）",
+      "meaning": "at last で「ついに・とうとう」という意味になります。待ち望んだ末にやっと達成できた場面でよく出てきます。",
+      "hint": null,
+      "explanation": "at last で「ついに・とうとう」という意味になります。待ち望んだ末にやっと達成できた場面でよく出てきます。",
+      "choices": [
+        {
+          "value": "first",
+          "display": "first"
+        },
+        {
+          "value": "least",
+          "display": "least"
+        },
+        {
+          "value": "last",
+          "display": "last"
+        }
+      ],
+      "answer": "last",
+      "source": {
+        "sourceId": "idioms_en-028",
+        "sourceNote": "中2教科書・基本熟語",
+        "gradeRaw": "中2",
+        "difficultyRaw": null,
+        "rawPack": "idioms_en",
+        "rawVersion": 1
+      }
+    },
+    {
+      "id": "idioms_en-029",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "前置詞の連語",
+      "prompt": "___ the way（ところで）",
+      "meaning": "by the way で話題を変えるときの「ところで」を表します。on the way（途中で）との違いを意識すると覚えやすいです。",
+      "hint": null,
+      "explanation": "by the way で話題を変えるときの「ところで」を表します。on the way（途中で）との違いを意識すると覚えやすいです。",
+      "choices": [
+        {
+          "value": "by",
+          "display": "by"
+        },
+        {
+          "value": "on",
+          "display": "on"
+        },
+        {
+          "value": "in",
+          "display": "in"
+        }
+      ],
+      "answer": "by",
+      "source": {
+        "sourceId": "idioms_en-029",
+        "sourceNote": "中2教科書・会話表現",
+        "gradeRaw": "中2",
+        "difficultyRaw": null,
+        "rawPack": "idioms_en",
+        "rawVersion": 1
+      }
+    },
+    {
+      "id": "idioms_en-030",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "前置詞の連語",
+      "prompt": "___ the way（〈目的地へ行く〉途中で）",
+      "meaning": "on the way で「（向かう）途中で」という意味になります。道の上を進んでいるイメージで前置詞 on を使います。",
+      "hint": null,
+      "explanation": "on the way で「（向かう）途中で」という意味になります。道の上を進んでいるイメージで前置詞 on を使います。",
+      "choices": [
+        {
+          "value": "by",
+          "display": "by"
+        },
+        {
+          "value": "on",
+          "display": "on"
+        },
+        {
+          "value": "at",
+          "display": "at"
+        }
+      ],
+      "answer": "on",
+      "source": {
+        "sourceId": "idioms_en-030",
+        "sourceNote": "中2教科書・基本熟語",
+        "gradeRaw": "中2",
+        "difficultyRaw": null,
+        "rawPack": "idioms_en",
+        "rawVersion": 1
+      }
+    },
+    {
+      "id": "idioms_en-031",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "その他",
+      "prompt": "take care ___（〜の世話をする）",
+      "meaning": "take care of 〜 で「〜の世話をする・大切にする」という意味です。look after と同じ意味で言い換えにもよく出ます。",
+      "hint": null,
+      "explanation": "take care of 〜 で「〜の世話をする・大切にする」という意味です。look after と同じ意味で言い換えにもよく出ます。",
+      "choices": [
+        {
+          "value": "for",
+          "display": "for"
+        },
+        {
+          "value": "at",
+          "display": "at"
+        },
+        {
+          "value": "of",
+          "display": "of"
+        }
+      ],
+      "answer": "of",
+      "source": {
+        "sourceId": "idioms_en-031",
+        "sourceNote": "中2教科書・基本熟語",
+        "gradeRaw": "中2",
+        "difficultyRaw": null,
+        "rawPack": "idioms_en",
+        "rawVersion": 1
+      }
+    },
+    {
+      "id": "idioms_en-032",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "その他",
+      "prompt": "make friends ___（〜と友だちになる）",
+      "meaning": "make friends with 〜 で「〜と友だちになる」を表します。friends が複数形になり、相手を表す with が続くのがポイントです。",
+      "hint": null,
+      "explanation": "make friends with 〜 で「〜と友だちになる」を表します。friends が複数形になり、相手を表す with が続くのがポイントです。",
+      "choices": [
+        {
+          "value": "with",
+          "display": "with"
+        },
+        {
+          "value": "to",
+          "display": "to"
+        },
+        {
+          "value": "for",
+          "display": "for"
+        }
+      ],
+      "answer": "with",
+      "source": {
+        "sourceId": "idioms_en-032",
+        "sourceNote": "中2教科書・日常表現",
+        "gradeRaw": "中2",
+        "difficultyRaw": null,
+        "rawPack": "idioms_en",
+        "rawVersion": 1
+      }
+    },
+    {
+      "id": "idioms_en-033",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "その他",
+      "prompt": "each ___（お互いに）",
+      "meaning": "each other で「お互いに」という意味になります。会話でも長文でもよく登場する定番の表現です。",
+      "hint": null,
+      "explanation": "each other で「お互いに」という意味になります。会話でも長文でもよく登場する定番の表現です。",
+      "choices": [
+        {
+          "value": "one",
+          "display": "one"
+        },
+        {
+          "value": "other",
+          "display": "other"
+        },
+        {
+          "value": "another",
+          "display": "another"
+        }
+      ],
+      "answer": "other",
+      "source": {
+        "sourceId": "idioms_en-033",
+        "sourceNote": "中2教科書・基本熟語",
+        "gradeRaw": "中2",
+        "difficultyRaw": null,
+        "rawPack": "idioms_en",
+        "rawVersion": 1
+      }
+    },
+    {
+      "id": "idioms_en-034",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "その他",
+      "prompt": "all ___ the world（世界中で）",
+      "meaning": "all over the world で「世界中で」という意味です。世界全体をおおうイメージの over を使います。",
+      "hint": null,
+      "explanation": "all over the world で「世界中で」という意味です。世界全体をおおうイメージの over を使います。",
+      "choices": [
+        {
+          "value": "at",
+          "display": "at"
+        },
+        {
+          "value": "for",
+          "display": "for"
+        },
+        {
+          "value": "over",
+          "display": "over"
+        }
+      ],
+      "answer": "over",
+      "source": {
+        "sourceId": "idioms_en-034",
+        "sourceNote": "中2教科書・基本表現",
+        "gradeRaw": "中2",
+        "difficultyRaw": null,
+        "rawPack": "idioms_en",
+        "rawVersion": 1
+      }
+    },
+    {
+      "id": "idioms_en-035",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "句動詞",
+      "prompt": "look forward ___（〜を楽しみに待つ）",
+      "meaning": "look forward to 〜 で「〜を楽しみに待つ」という意味です。この to は前置詞なので、後ろに動詞を置くときは -ing 形にします。",
+      "hint": null,
+      "explanation": "look forward to 〜 で「〜を楽しみに待つ」という意味です。この to は前置詞なので、後ろに動詞を置くときは -ing 形にします。",
+      "choices": [
+        {
+          "value": "to",
+          "display": "to"
+        },
+        {
+          "value": "for",
+          "display": "for"
+        },
+        {
+          "value": "at",
+          "display": "at"
+        }
+      ],
+      "answer": "to",
+      "source": {
+        "sourceId": "idioms_en-035",
+        "sourceNote": "中3教科書・頻出熟語",
+        "gradeRaw": "中3",
+        "difficultyRaw": null,
+        "rawPack": "idioms_en",
+        "rawVersion": 1
+      }
+    },
+    {
+      "id": "idioms_en-036",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "句動詞",
+      "prompt": "depend ___（〜に頼る・〜次第である）",
+      "meaning": "depend on 〜 で「〜に頼る」「〜次第だ」を表します。土台の上にどっしり乗るイメージで前置詞 on を使います。",
+      "hint": null,
+      "explanation": "depend on 〜 で「〜に頼る」「〜次第だ」を表します。土台の上にどっしり乗るイメージで前置詞 on を使います。",
+      "choices": [
+        {
+          "value": "in",
+          "display": "in"
+        },
+        {
+          "value": "on",
+          "display": "on"
+        },
+        {
+          "value": "at",
+          "display": "at"
+        }
+      ],
+      "answer": "on",
+      "source": {
+        "sourceId": "idioms_en-036",
+        "sourceNote": "高校入試定番",
+        "gradeRaw": "中3",
+        "difficultyRaw": null,
+        "rawPack": "idioms_en",
+        "rawVersion": 1
+      }
+    },
+    {
+      "id": "idioms_en-037",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "句動詞",
+      "prompt": "belong ___（〜に所属している）",
+      "meaning": "belong to 〜 で「〜に所属している・〜のものだ」という意味です。部活やグループに入っていることを表すときに使えます。",
+      "hint": null,
+      "explanation": "belong to 〜 で「〜に所属している・〜のものだ」という意味です。部活やグループに入っていることを表すときに使えます。",
+      "choices": [
+        {
+          "value": "at",
+          "display": "at"
+        },
+        {
+          "value": "for",
+          "display": "for"
+        },
+        {
+          "value": "to",
+          "display": "to"
+        }
+      ],
+      "answer": "to",
+      "source": {
+        "sourceId": "idioms_en-037",
+        "sourceNote": "中3教科書・頻出熟語",
+        "gradeRaw": "中3",
+        "difficultyRaw": null,
+        "rawPack": "idioms_en",
+        "rawVersion": 1
+      }
+    },
+    {
+      "id": "idioms_en-038",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "句動詞",
+      "prompt": "hear ___（〜から便りを受け取る）",
+      "meaning": "hear from 〜 で「〜から手紙や連絡をもらう」という意味です。相手から届く起点のイメージで from を選びます。",
+      "hint": null,
+      "explanation": "hear from 〜 で「〜から手紙や連絡をもらう」という意味です。相手から届く起点のイメージで from を選びます。",
+      "choices": [
+        {
+          "value": "from",
+          "display": "from"
+        },
+        {
+          "value": "at",
+          "display": "at"
+        },
+        {
+          "value": "to",
+          "display": "to"
+        }
+      ],
+      "answer": "from",
+      "source": {
+        "sourceId": "idioms_en-038",
+        "sourceNote": "高校入試定番",
+        "gradeRaw": "中3",
+        "difficultyRaw": null,
+        "rawPack": "idioms_en",
+        "rawVersion": 1
+      }
+    },
+    {
+      "id": "idioms_en-039",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "句動詞",
+      "prompt": "agree ___（〈人〉に賛成する）",
+      "meaning": "agree with 〜 で「〈人・意見〉に賛成する」という意味になります。相手と気持ちを合わせるイメージの with を使います。",
+      "hint": null,
+      "explanation": "agree with 〜 で「〈人・意見〉に賛成する」という意味になります。相手と気持ちを合わせるイメージの with を使います。",
+      "choices": [
+        {
+          "value": "at",
+          "display": "at"
+        },
+        {
+          "value": "with",
+          "display": "with"
+        },
+        {
+          "value": "for",
+          "display": "for"
+        }
+      ],
+      "answer": "with",
+      "source": {
+        "sourceId": "idioms_en-039",
+        "sourceNote": "中3教科書・頻出熟語",
+        "gradeRaw": "中3",
+        "difficultyRaw": null,
+        "rawPack": "idioms_en",
+        "rawVersion": 1
+      }
+    },
+    {
+      "id": "idioms_en-040",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "句動詞",
+      "prompt": "laugh ___（〜を見て笑う・あざ笑う）",
+      "meaning": "laugh at 〜 で「〜を見て笑う・からかう」を表します。一点に向けて笑い声を飛ばす at のイメージです。",
+      "hint": null,
+      "explanation": "laugh at 〜 で「〜を見て笑う・からかう」を表します。一点に向けて笑い声を飛ばす at のイメージです。",
+      "choices": [
+        {
+          "value": "to",
+          "display": "to"
+        },
+        {
+          "value": "on",
+          "display": "on"
+        },
+        {
+          "value": "at",
+          "display": "at"
+        }
+      ],
+      "answer": "at",
+      "source": {
+        "sourceId": "idioms_en-040",
+        "sourceNote": "中3教科書・基本熟語",
+        "gradeRaw": "中3",
+        "difficultyRaw": null,
+        "rawPack": "idioms_en",
+        "rawVersion": 1
+      }
+    },
+    {
+      "id": "idioms_en-041",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "句動詞",
+      "prompt": "run ___（逃げ出す）",
+      "meaning": "run away で「逃げ出す・走り去る」という意味です。離れたところへ去っていく away と組み合わせて使います。",
+      "hint": null,
+      "explanation": "run away で「逃げ出す・走り去る」という意味です。離れたところへ去っていく away と組み合わせて使います。",
+      "choices": [
+        {
+          "value": "away",
+          "display": "away"
+        },
+        {
+          "value": "down",
+          "display": "down"
+        },
+        {
+          "value": "on",
+          "display": "on"
+        }
+      ],
+      "answer": "away",
+      "source": {
+        "sourceId": "idioms_en-041",
+        "sourceNote": "中3教科書・基本熟語",
+        "gradeRaw": "中3",
+        "difficultyRaw": null,
+        "rawPack": "idioms_en",
+        "rawVersion": 1
+      }
+    },
+    {
+      "id": "idioms_en-042",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "句動詞",
+      "prompt": "throw ___（〜を捨てる）",
+      "meaning": "throw away で「〜を捨てる」という意味になります。要らないものを遠くへ放り出す away の感覚がぴったりです。",
+      "hint": null,
+      "explanation": "throw away で「〜を捨てる」という意味になります。要らないものを遠くへ放り出す away の感覚がぴったりです。",
+      "choices": [
+        {
+          "value": "in",
+          "display": "in"
+        },
+        {
+          "value": "away",
+          "display": "away"
+        },
+        {
+          "value": "on",
+          "display": "on"
+        }
+      ],
+      "answer": "away",
+      "source": {
+        "sourceId": "idioms_en-042",
+        "sourceNote": "中3教科書・日常表現",
+        "gradeRaw": "中3",
+        "difficultyRaw": null,
+        "rawPack": "idioms_en",
+        "rawVersion": 1
+      }
+    },
+    {
+      "id": "idioms_en-043",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "句動詞",
+      "prompt": "try ___（〈服など〉を試着する）",
+      "meaning": "try on で服や靴などを「試着してみる」を表します。put on と同じく、体につけてみる on を使います。",
+      "hint": null,
+      "explanation": "try on で服や靴などを「試着してみる」を表します。put on と同じく、体につけてみる on を使います。",
+      "choices": [
+        {
+          "value": "in",
+          "display": "in"
+        },
+        {
+          "value": "at",
+          "display": "at"
+        },
+        {
+          "value": "on",
+          "display": "on"
+        }
+      ],
+      "answer": "on",
+      "source": {
+        "sourceId": "idioms_en-043",
+        "sourceNote": "中3教科書・日常表現",
+        "gradeRaw": "中3",
+        "difficultyRaw": null,
+        "rawPack": "idioms_en",
+        "rawVersion": 1
+      }
+    },
+    {
+      "id": "idioms_en-044",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "句動詞",
+      "prompt": "stay ___（〈夜遅くまで〉起きている）",
+      "meaning": "stay up で「寝ずに起きている」という意味です。夜でも体を起こしたまま（up）でいるイメージで覚えられます。",
+      "hint": null,
+      "explanation": "stay up で「寝ずに起きている」という意味です。夜でも体を起こしたまま（up）でいるイメージで覚えられます。",
+      "choices": [
+        {
+          "value": "up",
+          "display": "up"
+        },
+        {
+          "value": "on",
+          "display": "on"
+        },
+        {
+          "value": "out",
+          "display": "out"
+        }
+      ],
+      "answer": "up",
+      "source": {
+        "sourceId": "idioms_en-044",
+        "sourceNote": "高校入試定番",
+        "gradeRaw": "中3",
+        "difficultyRaw": null,
+        "rawPack": "idioms_en",
+        "rawVersion": 1
+      }
+    },
+    {
+      "id": "idioms_en-045",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "句動詞",
+      "prompt": "arrive ___（〈駅などの地点〉に到着する）",
+      "meaning": "arrive at 〜 で駅や空港など比較的狭い地点に「到着する」を表します。国や大きな都市なら in、狭い地点なら at を使います。",
+      "hint": null,
+      "explanation": "arrive at 〜 で駅や空港など比較的狭い地点に「到着する」を表します。国や大きな都市なら in、狭い地点なら at を使います。",
+      "choices": [
+        {
+          "value": "to",
+          "display": "to"
+        },
+        {
+          "value": "at",
+          "display": "at"
+        },
+        {
+          "value": "for",
+          "display": "for"
+        }
+      ],
+      "answer": "at",
+      "source": {
+        "sourceId": "idioms_en-045",
+        "sourceNote": "高校入試定番",
+        "gradeRaw": "中3",
+        "difficultyRaw": null,
+        "rawPack": "idioms_en",
+        "rawVersion": 1
+      }
+    },
+    {
+      "id": "idioms_en-046",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "句動詞",
+      "prompt": "get ___（〈バス・電車〉に乗る）",
+      "meaning": "get on 〜 でバスや電車など歩いて乗り降りできる乗り物に「乗る」という意味です。降りるときは get off を使います。",
+      "hint": null,
+      "explanation": "get on 〜 でバスや電車など歩いて乗り降りできる乗り物に「乗る」という意味です。降りるときは get off を使います。",
+      "choices": [
+        {
+          "value": "in",
+          "display": "in"
+        },
+        {
+          "value": "at",
+          "display": "at"
+        },
+        {
+          "value": "on",
+          "display": "on"
+        }
+      ],
+      "answer": "on",
+      "source": {
+        "sourceId": "idioms_en-046",
+        "sourceNote": "中3教科書・日常表現",
+        "gradeRaw": "中3",
+        "difficultyRaw": null,
+        "rawPack": "idioms_en",
+        "rawVersion": 1
+      }
+    },
+    {
+      "id": "idioms_en-047",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "be動詞の熟語",
+      "prompt": "be proud ___（〜を誇りに思う）",
+      "meaning": "be proud of 〜 で「〜を誇りに思っている」を表します。家族や友だちの活躍を喜ぶ場面でよく登場します。",
+      "hint": null,
+      "explanation": "be proud of 〜 で「〜を誇りに思っている」を表します。家族や友だちの活躍を喜ぶ場面でよく登場します。",
+      "choices": [
+        {
+          "value": "of",
+          "display": "of"
+        },
+        {
+          "value": "for",
+          "display": "for"
+        },
+        {
+          "value": "with",
+          "display": "with"
+        }
+      ],
+      "answer": "of",
+      "source": {
+        "sourceId": "idioms_en-047",
+        "sourceNote": "高校入試定番",
+        "gradeRaw": "中3",
+        "difficultyRaw": null,
+        "rawPack": "idioms_en",
+        "rawVersion": 1
+      }
+    },
+    {
+      "id": "idioms_en-048",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "be動詞の熟語",
+      "prompt": "be surprised ___（〈知らせなど〉に驚く）",
+      "meaning": "be surprised at 〜 で「〜に驚く」という意味です。出来事や知らせにハッと目を向けるイメージで at を使います。",
+      "hint": null,
+      "explanation": "be surprised at 〜 で「〜に驚く」という意味です。出来事や知らせにハッと目を向けるイメージで at を使います。",
+      "choices": [
+        {
+          "value": "for",
+          "display": "for"
+        },
+        {
+          "value": "at",
+          "display": "at"
+        },
+        {
+          "value": "of",
+          "display": "of"
+        }
+      ],
+      "answer": "at",
+      "source": {
+        "sourceId": "idioms_en-048",
+        "sourceNote": "中3教科書・頻出熟語",
+        "gradeRaw": "中3",
+        "difficultyRaw": null,
+        "rawPack": "idioms_en",
+        "rawVersion": 1
+      }
+    },
+    {
+      "id": "idioms_en-049",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "be動詞の熟語",
+      "prompt": "be covered ___（〜でおおわれている）",
+      "meaning": "be covered with 〜 で「〜でおおわれている」を表します。雪や落ち葉などの道具・素材で包まれる様子に with を使います。",
+      "hint": null,
+      "explanation": "be covered with 〜 で「〜でおおわれている」を表します。雪や落ち葉などの道具・素材で包まれる様子に with を使います。",
+      "choices": [
+        {
+          "value": "of",
+          "display": "of"
+        },
+        {
+          "value": "from",
+          "display": "from"
+        },
+        {
+          "value": "with",
+          "display": "with"
+        }
+      ],
+      "answer": "with",
+      "source": {
+        "sourceId": "idioms_en-049",
+        "sourceNote": "高校入試定番",
+        "gradeRaw": "中3",
+        "difficultyRaw": null,
+        "rawPack": "idioms_en",
+        "rawVersion": 1
+      }
+    },
+    {
+      "id": "idioms_en-050",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "be動詞の熟語",
+      "prompt": "be filled ___（〜で満たされている）",
+      "meaning": "be filled with 〜 で「〜でいっぱいだ・満たされている」という意味です。be full of と意味は同じでも前置詞が異なります。",
+      "hint": null,
+      "explanation": "be filled with 〜 で「〜でいっぱいだ・満たされている」という意味です。be full of と意味は同じでも前置詞が異なります。",
+      "choices": [
+        {
+          "value": "with",
+          "display": "with"
+        },
+        {
+          "value": "of",
+          "display": "of"
+        },
+        {
+          "value": "from",
+          "display": "from"
+        }
+      ],
+      "answer": "with",
+      "source": {
+        "sourceId": "idioms_en-050",
+        "sourceNote": "高校入試定番",
+        "gradeRaw": "中3",
+        "difficultyRaw": null,
+        "rawPack": "idioms_en",
+        "rawVersion": 1
+      }
+    },
+    {
+      "id": "idioms_en-051",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "be動詞の熟語",
+      "prompt": "be known ___（〜として知られている）",
+      "meaning": "be known as 〜 で「〜（肩書や名前）として知られている」を表します。for なら「理由」、to なら「知っている相手」になります。",
+      "hint": null,
+      "explanation": "be known as 〜 で「〜（肩書や名前）として知られている」を表します。for なら「理由」、to なら「知っている相手」になります。",
+      "choices": [
+        {
+          "value": "for",
+          "display": "for"
+        },
+        {
+          "value": "as",
+          "display": "as"
+        },
+        {
+          "value": "to",
+          "display": "to"
+        }
+      ],
+      "answer": "as",
+      "source": {
+        "sourceId": "idioms_en-051",
+        "sourceNote": "高校入試定番",
+        "gradeRaw": "中3",
+        "difficultyRaw": null,
+        "rawPack": "idioms_en",
+        "rawVersion": 1
+      }
+    },
+    {
+      "id": "idioms_en-052",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "be動詞の熟語",
+      "prompt": "be worried ___（〜を心配している）",
+      "meaning": "be worried about 〜 で「〜について心配している」という意味です。心配の種となる話題を示す about を使います。",
+      "hint": null,
+      "explanation": "be worried about 〜 で「〜について心配している」という意味です。心配の種となる話題を示す about を使います。",
+      "choices": [
+        {
+          "value": "of",
+          "display": "of"
+        },
+        {
+          "value": "at",
+          "display": "at"
+        },
+        {
+          "value": "about",
+          "display": "about"
+        }
+      ],
+      "answer": "about",
+      "source": {
+        "sourceId": "idioms_en-052",
+        "sourceNote": "中3教科書・頻出熟語",
+        "gradeRaw": "中3",
+        "difficultyRaw": null,
+        "rawPack": "idioms_en",
+        "rawVersion": 1
+      }
+    },
+    {
+      "id": "idioms_en-053",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "be動詞の熟語",
+      "prompt": "be pleased ___（〜に満足している・喜んでいる）",
+      "meaning": "be pleased with 〜 で「〜を喜んでいる・満足している」という意味です。結果や贈り物への満足を表すときに便利です。",
+      "hint": null,
+      "explanation": "be pleased with 〜 で「〜を喜んでいる・満足している」という意味です。結果や贈り物への満足を表すときに便利です。",
+      "choices": [
+        {
+          "value": "with",
+          "display": "with"
+        },
+        {
+          "value": "of",
+          "display": "of"
+        },
+        {
+          "value": "for",
+          "display": "for"
+        }
+      ],
+      "answer": "with",
+      "source": {
+        "sourceId": "idioms_en-053",
+        "sourceNote": "高校入試定番",
+        "gradeRaw": "中3",
+        "difficultyRaw": null,
+        "rawPack": "idioms_en",
+        "rawVersion": 1
+      }
+    },
+    {
+      "id": "idioms_en-054",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "be動詞の熟語",
+      "prompt": "be popular ___（〈人〉に人気がある）",
+      "meaning": "be popular with 〜 で「〈人々・若者など〉に人気がある」を表します。人々の間で親しまれているイメージの with です。",
+      "hint": null,
+      "explanation": "be popular with 〜 で「〈人々・若者など〉に人気がある」を表します。人々の間で親しまれているイメージの with です。",
+      "choices": [
+        {
+          "value": "at",
+          "display": "at"
+        },
+        {
+          "value": "with",
+          "display": "with"
+        },
+        {
+          "value": "of",
+          "display": "of"
+        }
+      ],
+      "answer": "with",
+      "source": {
+        "sourceId": "idioms_en-054",
+        "sourceNote": "高校入試定番",
+        "gradeRaw": "中3",
+        "difficultyRaw": null,
+        "rawPack": "idioms_en",
+        "rawVersion": 1
+      }
+    },
+    {
+      "id": "idioms_en-055",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "前置詞の連語",
+      "prompt": "according ___（〜によると）",
+      "meaning": "according to 〜 で「〜によると・〜によれば」という意味になります。情報源やルールを示すときの定番表現です。",
+      "hint": null,
+      "explanation": "according to 〜 で「〜によると・〜によれば」という意味になります。情報源やルールを示すときの定番表現です。",
+      "choices": [
+        {
+          "value": "with",
+          "display": "with"
+        },
+        {
+          "value": "for",
+          "display": "for"
+        },
+        {
+          "value": "to",
+          "display": "to"
+        }
+      ],
+      "answer": "to",
+      "source": {
+        "sourceId": "idioms_en-055",
+        "sourceNote": "高校入試定番",
+        "gradeRaw": "中3",
+        "difficultyRaw": null,
+        "rawPack": "idioms_en",
+        "rawVersion": 1
+      }
+    },
+    {
+      "id": "idioms_en-056",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "前置詞の連語",
+      "prompt": "instead ___（〜の代わりに）",
+      "meaning": "instead of 〜 で「〜の代わりに」という前置詞の働きをします。後ろに名詞や動名詞（-ing）を置いて使います。",
+      "hint": null,
+      "explanation": "instead of 〜 で「〜の代わりに」という前置詞の働きをします。後ろに名詞や動名詞（-ing）を置いて使います。",
+      "choices": [
+        {
+          "value": "of",
+          "display": "of"
+        },
+        {
+          "value": "for",
+          "display": "for"
+        },
+        {
+          "value": "to",
+          "display": "to"
+        }
+      ],
+      "answer": "of",
+      "source": {
+        "sourceId": "idioms_en-056",
+        "sourceNote": "高校入試定番",
+        "gradeRaw": "中3",
+        "difficultyRaw": null,
+        "rawPack": "idioms_en",
+        "rawVersion": 1
+      }
+    },
+    {
+      "id": "idioms_en-057",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "前置詞の連語",
+      "prompt": "because ___（〈名詞〉のために・が原因で）",
+      "meaning": "because of 〜 で後ろに名詞を置き「〜のために・〜が原因で」を表します。文（主語＋動詞）をつなぐときは because だけを使います。",
+      "hint": null,
+      "explanation": "because of 〜 で後ろに名詞を置き「〜のために・〜が原因で」を表します。文（主語＋動詞）をつなぐときは because だけを使います。",
+      "choices": [
+        {
+          "value": "for",
+          "display": "for"
+        },
+        {
+          "value": "of",
+          "display": "of"
+        },
+        {
+          "value": "from",
+          "display": "from"
+        }
+      ],
+      "answer": "of",
+      "source": {
+        "sourceId": "idioms_en-057",
+        "sourceNote": "高校入試定番",
+        "gradeRaw": "中3",
+        "difficultyRaw": null,
+        "rawPack": "idioms_en",
+        "rawVersion": 1
+      }
+    },
+    {
+      "id": "idioms_en-058",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "前置詞の連語",
+      "prompt": "for ___（例えば）",
+      "meaning": "for example で「例えば」という意味です。具体例を挙げて話をわかりやすくしたいときに文頭や文中で使われます。",
+      "hint": null,
+      "explanation": "for example で「例えば」という意味です。具体例を挙げて話をわかりやすくしたいときに文頭や文中で使われます。",
+      "choices": [
+        {
+          "value": "free",
+          "display": "free"
+        },
+        {
+          "value": "sure",
+          "display": "sure"
+        },
+        {
+          "value": "example",
+          "display": "example"
+        }
+      ],
+      "answer": "example",
+      "source": {
+        "sourceId": "idioms_en-058",
+        "sourceNote": "中3教科書・頻出熟語",
+        "gradeRaw": "中3",
+        "difficultyRaw": null,
+        "rawPack": "idioms_en",
+        "rawVersion": 1
+      }
+    },
+    {
+      "id": "idioms_en-059",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "前置詞の連語",
+      "prompt": "___ fact（実は・実際は）",
+      "meaning": "in fact で「実は・実際には」という意味になります。前の文の内容をさらに強調したり補足したりするときに活躍します。",
+      "hint": null,
+      "explanation": "in fact で「実は・実際には」という意味になります。前の文の内容をさらに強調したり補足したりするときに活躍します。",
+      "choices": [
+        {
+          "value": "in",
+          "display": "in"
+        },
+        {
+          "value": "on",
+          "display": "on"
+        },
+        {
+          "value": "at",
+          "display": "at"
+        }
+      ],
+      "answer": "in",
+      "source": {
+        "sourceId": "idioms_en-059",
+        "sourceNote": "中3教科書・頻出熟語",
+        "gradeRaw": "中3",
+        "difficultyRaw": null,
+        "rawPack": "idioms_en",
+        "rawVersion": 1
+      }
+    },
+    {
+      "id": "idioms_en-060",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "前置詞の連語",
+      "prompt": "at ___（少なくとも）",
+      "meaning": "at least で「少なくとも」を表します。いちばん少ない（little の最上級 least）ラインを示す表現です。",
+      "hint": null,
+      "explanation": "at least で「少なくとも」を表します。いちばん少ない（little の最上級 least）ラインを示す表現です。",
+      "choices": [
+        {
+          "value": "last",
+          "display": "last"
+        },
+        {
+          "value": "least",
+          "display": "least"
+        },
+        {
+          "value": "most",
+          "display": "most"
+        }
+      ],
+      "answer": "least",
+      "source": {
+        "sourceId": "idioms_en-060",
+        "sourceNote": "高校入試定番",
+        "gradeRaw": "中3",
+        "difficultyRaw": null,
+        "rawPack": "idioms_en",
+        "rawVersion": 1
+      }
+    },
+    {
+      "id": "idioms_en-061",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "前置詞の連語",
+      "prompt": "thanks ___（〜のおかげで）",
+      "meaning": "thanks to 〜 で「〜のおかげで」という理由を表します。お礼を言うときの thanks for 〜 とは用途が違うので区別しましょう。",
+      "hint": null,
+      "explanation": "thanks to 〜 で「〜のおかげで」という理由を表します。お礼を言うときの thanks for 〜 とは用途が違うので区別しましょう。",
+      "choices": [
+        {
+          "value": "for",
+          "display": "for"
+        },
+        {
+          "value": "of",
+          "display": "of"
+        },
+        {
+          "value": "to",
+          "display": "to"
+        }
+      ],
+      "answer": "to",
+      "source": {
+        "sourceId": "idioms_en-061",
+        "sourceNote": "高校入試定番",
+        "gradeRaw": "中3",
+        "difficultyRaw": null,
+        "rawPack": "idioms_en",
+        "rawVersion": 1
+      }
+    },
+    {
+      "id": "idioms_en-062",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "その他",
+      "prompt": "take part ___（〜に参加する）",
+      "meaning": "take part in 〜 でイベントや試合などに「参加する」という意味です。join と同じように長文でもよく使われます。",
+      "hint": null,
+      "explanation": "take part in 〜 でイベントや試合などに「参加する」という意味です。join と同じように長文でもよく使われます。",
+      "choices": [
+        {
+          "value": "in",
+          "display": "in"
+        },
+        {
+          "value": "on",
+          "display": "on"
+        },
+        {
+          "value": "at",
+          "display": "at"
+        }
+      ],
+      "answer": "in",
+      "source": {
+        "sourceId": "idioms_en-062",
+        "sourceNote": "高校入試定番",
+        "gradeRaw": "中3",
+        "difficultyRaw": null,
+        "rawPack": "idioms_en",
+        "rawVersion": 1
+      }
+    },
+    {
+      "id": "idioms_en-063",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "その他",
+      "prompt": "such ___（たとえば〜のような）",
+      "meaning": "such as 〜 で「たとえば〜のような」と具体例を挙げるときに使います。fruits such as apples のような語順でよく出ます。",
+      "hint": null,
+      "explanation": "such as 〜 で「たとえば〜のような」と具体例を挙げるときに使います。fruits such as apples のような語順でよく出ます。",
+      "choices": [
+        {
+          "value": "like",
+          "display": "like"
+        },
+        {
+          "value": "as",
+          "display": "as"
+        },
+        {
+          "value": "for",
+          "display": "for"
+        }
+      ],
+      "answer": "as",
+      "source": {
+        "sourceId": "idioms_en-063",
+        "sourceNote": "高校入試定番",
+        "gradeRaw": "中3",
+        "difficultyRaw": null,
+        "rawPack": "idioms_en",
+        "rawVersion": 1
+      }
+    },
+    {
+      "id": "idioms_en-064",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "その他",
+      "prompt": "not ___ all（まったく〜ない）",
+      "meaning": "not ... at all で「まったく〜ない」と否定を強める表現です。You're welcome の代わりになる Not at all.（どういたしまして）も有名です。",
+      "hint": null,
+      "explanation": "not ... at all で「まったく〜ない」と否定を強める表現です。You're welcome の代わりになる Not at all.（どういたしまして）も有名です。",
+      "choices": [
+        {
+          "value": "in",
+          "display": "in"
+        },
+        {
+          "value": "by",
+          "display": "by"
+        },
+        {
+          "value": "at",
+          "display": "at"
+        }
+      ],
+      "answer": "at",
+      "source": {
+        "sourceId": "idioms_en-064",
+        "sourceNote": "中3教科書・頻出熟語",
+        "gradeRaw": "中3",
+        "difficultyRaw": null,
+        "rawPack": "idioms_en",
+        "rawVersion": 1
+      }
+    },
+    {
+      "id": "idioms_en-065",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "その他",
+      "prompt": "used ___（以前はよく〜したものだ）",
+      "meaning": "used to ＋動詞の原形で「以前はよく〜したものだ（今は違う）」という過去の習慣や状態を表します。",
+      "hint": null,
+      "explanation": "used to ＋動詞の原形で「以前はよく〜したものだ（今は違う）」という過去の習慣や状態を表します。",
+      "choices": [
+        {
+          "value": "to",
+          "display": "to"
+        },
+        {
+          "value": "for",
+          "display": "for"
+        },
+        {
+          "value": "at",
+          "display": "at"
+        }
+      ],
+      "answer": "to",
+      "source": {
+        "sourceId": "idioms_en-065",
+        "sourceNote": "高校入試定番",
+        "gradeRaw": "中3",
+        "difficultyRaw": null,
+        "rawPack": "idioms_en",
+        "rawVersion": 1
+      }
+    },
+    {
+      "id": "idioms_en-066",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "その他",
+      "prompt": "had ___（〜したほうがよい）",
+      "meaning": "had better ＋動詞の原形で「〜したほうがよい」と助言するときに使います。少し強めのアドバイスを伝える表現です。",
+      "hint": null,
+      "explanation": "had better ＋動詞の原形で「〜したほうがよい」と助言するときに使います。少し強めのアドバイスを伝える表現です。",
+      "choices": [
+        {
+          "value": "best",
+          "display": "best"
+        },
+        {
+          "value": "better",
+          "display": "better"
+        },
+        {
+          "value": "good",
+          "display": "good"
+        }
+      ],
+      "answer": "better",
+      "source": {
+        "sourceId": "idioms_en-066",
+        "sourceNote": "高校入試定番",
+        "gradeRaw": "中3",
+        "difficultyRaw": null,
+        "rawPack": "idioms_en",
+        "rawVersion": 1
+      }
+    },
+    {
+      "id": "idioms_en-067",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "その他",
+      "prompt": "one ___（〜のうちの1つ）",
+      "meaning": "one of ＋複数名詞で「〜のうちの1つ（1人）」を表します。後ろの名詞が複数形になるのが大切なポイントです。",
+      "hint": null,
+      "explanation": "one of ＋複数名詞で「〜のうちの1つ（1人）」を表します。後ろの名詞が複数形になるのが大切なポイントです。",
+      "choices": [
+        {
+          "value": "for",
+          "display": "for"
+        },
+        {
+          "value": "at",
+          "display": "at"
+        },
+        {
+          "value": "of",
+          "display": "of"
+        }
+      ],
+      "answer": "of",
+      "source": {
+        "sourceId": "idioms_en-067",
+        "sourceNote": "中3教科書・頻出熟語",
+        "gradeRaw": "中3",
+        "difficultyRaw": null,
+        "rawPack": "idioms_en",
+        "rawVersion": 1
+      }
+    },
+    {
+      "id": "idioms_en-068",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "句動詞",
+      "prompt": "put ___（〜を延期する）",
+      "meaning": "put off で予定や会議などを「延期する・先延ばしにする」という意味です。手元から少し先へ離す off の感覚です。",
+      "hint": null,
+      "explanation": "put off で予定や会議などを「延期する・先延ばしにする」という意味です。手元から少し先へ離す off の感覚です。",
+      "choices": [
+        {
+          "value": "off",
+          "display": "off"
+        },
+        {
+          "value": "out",
+          "display": "out"
+        },
+        {
+          "value": "on",
+          "display": "on"
+        }
+      ],
+      "answer": "off",
+      "source": {
+        "sourceId": "idioms_en-068",
+        "sourceNote": "高1教科書・重要熟語",
+        "gradeRaw": "高1",
+        "difficultyRaw": null,
+        "rawPack": "idioms_en",
+        "rawVersion": 1
+      }
+    },
+    {
+      "id": "idioms_en-069",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "句動詞",
+      "prompt": "put ___ with（〜を我慢する）",
+      "meaning": "put up with 〜 で不快なことや騒音などを「我慢する・耐える」という意味になります。3語の句動詞としてよく出題されます。",
+      "hint": null,
+      "explanation": "put up with 〜 で不快なことや騒音などを「我慢する・耐える」という意味になります。3語の句動詞としてよく出題されます。",
+      "choices": [
+        {
+          "value": "on",
+          "display": "on"
+        },
+        {
+          "value": "up",
+          "display": "up"
+        },
+        {
+          "value": "out",
+          "display": "out"
+        }
+      ],
+      "answer": "up",
+      "source": {
+        "sourceId": "idioms_en-069",
+        "sourceNote": "高1教科書・重要熟語",
+        "gradeRaw": "高1",
+        "difficultyRaw": null,
+        "rawPack": "idioms_en",
+        "rawVersion": 1
+      }
+    },
+    {
+      "id": "idioms_en-070",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "句動詞",
+      "prompt": "run ___ of（〜を使い果たす・切らす）",
+      "meaning": "run out of 〜 で時間や電池、お金などを「使い果たす・切らす」を表します。中身が空になって外へ出てしまうイメージです。",
+      "hint": null,
+      "explanation": "run out of 〜 で時間や電池、お金などを「使い果たす・切らす」を表します。中身が空になって外へ出てしまうイメージです。",
+      "choices": [
+        {
+          "value": "off",
+          "display": "off"
+        },
+        {
+          "value": "over",
+          "display": "over"
+        },
+        {
+          "value": "out",
+          "display": "out"
+        }
+      ],
+      "answer": "out",
+      "source": {
+        "sourceId": "idioms_en-070",
+        "sourceNote": "高1教科書・重要熟語",
+        "gradeRaw": "高1",
+        "difficultyRaw": null,
+        "rawPack": "idioms_en",
+        "rawVersion": 1
+      }
+    },
+    {
+      "id": "idioms_en-071",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "句動詞",
+      "prompt": "call ___（〈行事や試合〉を中止する）",
+      "meaning": "call off で予定されていた試合やイベントを「中止する」という意味です。延期する put off とのペアで覚えると便利です。",
+      "hint": null,
+      "explanation": "call off で予定されていた試合やイベントを「中止する」という意味です。延期する put off とのペアで覚えると便利です。",
+      "choices": [
+        {
+          "value": "off",
+          "display": "off"
+        },
+        {
+          "value": "out",
+          "display": "out"
+        },
+        {
+          "value": "up",
+          "display": "up"
+        }
+      ],
+      "answer": "off",
+      "source": {
+        "sourceId": "idioms_en-071",
+        "sourceNote": "高1教科書・重要熟語",
+        "gradeRaw": "高1",
+        "difficultyRaw": null,
+        "rawPack": "idioms_en",
+        "rawVersion": 1
+      }
+    },
+    {
+      "id": "idioms_en-072",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "句動詞",
+      "prompt": "show ___（姿を見せる・現れる）",
+      "meaning": "show up で待ち合わせ場所などに「現れる・姿を見せる」という意味になります。show off（自慢する）との違いに気をつけましょう。",
+      "hint": null,
+      "explanation": "show up で待ち合わせ場所などに「現れる・姿を見せる」という意味になります。show off（自慢する）との違いに気をつけましょう。",
+      "choices": [
+        {
+          "value": "off",
+          "display": "off"
+        },
+        {
+          "value": "up",
+          "display": "up"
+        },
+        {
+          "value": "out",
+          "display": "out"
+        }
+      ],
+      "answer": "up",
+      "source": {
+        "sourceId": "idioms_en-072",
+        "sourceNote": "高1教科書・重要熟語",
+        "gradeRaw": "高1",
+        "difficultyRaw": null,
+        "rawPack": "idioms_en",
+        "rawVersion": 1
+      }
+    },
+    {
+      "id": "idioms_en-073",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "句動詞",
+      "prompt": "break ___（〈機械などが〉故障する）",
+      "meaning": "break down で車や機械などが「故障する・動かなくなる」を表します。壊れて機能がダウンするイメージで覚えやすいです。",
+      "hint": null,
+      "explanation": "break down で車や機械などが「故障する・動かなくなる」を表します。壊れて機能がダウンするイメージで覚えやすいです。",
+      "choices": [
+        {
+          "value": "out",
+          "display": "out"
+        },
+        {
+          "value": "up",
+          "display": "up"
+        },
+        {
+          "value": "down",
+          "display": "down"
+        }
+      ],
+      "answer": "down",
+      "source": {
+        "sourceId": "idioms_en-073",
+        "sourceNote": "高1教科書・重要熟語",
+        "gradeRaw": "高1",
+        "difficultyRaw": null,
+        "rawPack": "idioms_en",
+        "rawVersion": 1
+      }
+    },
+    {
+      "id": "idioms_en-074",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "句動詞",
+      "prompt": "carry ___（〈計画など〉を実行する）",
+      "meaning": "carry out で計画や実験などを「実行する・やり遂げる」という意味です。最後までやり切る out のニュアンスがあります。",
+      "hint": null,
+      "explanation": "carry out で計画や実験などを「実行する・やり遂げる」という意味です。最後までやり切る out のニュアンスがあります。",
+      "choices": [
+        {
+          "value": "out",
+          "display": "out"
+        },
+        {
+          "value": "on",
+          "display": "on"
+        },
+        {
+          "value": "in",
+          "display": "in"
+        }
+      ],
+      "answer": "out",
+      "source": {
+        "sourceId": "idioms_en-074",
+        "sourceNote": "共通テスト基礎",
+        "gradeRaw": "高1",
+        "difficultyRaw": null,
+        "rawPack": "idioms_en",
+        "rawVersion": 1
+      }
+    },
+    {
+      "id": "idioms_en-075",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "句動詞",
+      "prompt": "catch ___ with（〜に追いつく）",
+      "meaning": "catch up with 〜 で前の人や遅れていた勉強などに「追いつく」を表します。水準まで上っていく up を使います。",
+      "hint": null,
+      "explanation": "catch up with 〜 で前の人や遅れていた勉強などに「追いつく」を表します。水準まで上っていく up を使います。",
+      "choices": [
+        {
+          "value": "on",
+          "display": "on"
+        },
+        {
+          "value": "up",
+          "display": "up"
+        },
+        {
+          "value": "in",
+          "display": "in"
+        }
+      ],
+      "answer": "up",
+      "source": {
+        "sourceId": "idioms_en-075",
+        "sourceNote": "高1教科書・重要熟語",
+        "gradeRaw": "高1",
+        "difficultyRaw": null,
+        "rawPack": "idioms_en",
+        "rawVersion": 1
+      }
+    },
+    {
+      "id": "idioms_en-076",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "句動詞",
+      "prompt": "come ___（〈物や人〉に偶然出会う）",
+      "meaning": "come across 〜 で「〜に偶然出会う・たまたま見つける」という意味です。道を横切って（across）ばったり会うイメージです。",
+      "hint": null,
+      "explanation": "come across 〜 で「〜に偶然出会う・たまたま見つける」という意味です。道を横切って（across）ばったり会うイメージです。",
+      "choices": [
+        {
+          "value": "around",
+          "display": "around"
+        },
+        {
+          "value": "over",
+          "display": "over"
+        },
+        {
+          "value": "across",
+          "display": "across"
+        }
+      ],
+      "answer": "across",
+      "source": {
+        "sourceId": "idioms_en-076",
+        "sourceNote": "共通テスト基礎",
+        "gradeRaw": "高1",
+        "difficultyRaw": null,
+        "rawPack": "idioms_en",
+        "rawVersion": 1
+      }
+    },
+    {
+      "id": "idioms_en-077",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "句動詞",
+      "prompt": "get ___（〈困難や病気〉を乗り越える）",
+      "meaning": "get over 〜 で病気やショック、困難などを「乗り越える・立ち直る」を表します。壁の上を越えて向こうへ行く over が目印です。",
+      "hint": null,
+      "explanation": "get over 〜 で病気やショック、困難などを「乗り越える・立ち直る」を表します。壁の上を越えて向こうへ行く over が目印です。",
+      "choices": [
+        {
+          "value": "over",
+          "display": "over"
+        },
+        {
+          "value": "out",
+          "display": "out"
+        },
+        {
+          "value": "off",
+          "display": "off"
+        }
+      ],
+      "answer": "over",
+      "source": {
+        "sourceId": "idioms_en-077",
+        "sourceNote": "高1教科書・重要熟語",
+        "gradeRaw": "高1",
+        "difficultyRaw": null,
+        "rawPack": "idioms_en",
+        "rawVersion": 1
+      }
+    },
+    {
+      "id": "idioms_en-078",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "句動詞",
+      "prompt": "look ___ to（〜を尊敬する）",
+      "meaning": "look up to 〜 で「〜を尊敬する・見上げる」という意味です。反対に「見下す」は look down on 〜 と言います。",
+      "hint": null,
+      "explanation": "look up to 〜 で「〜を尊敬する・見上げる」という意味です。反対に「見下す」は look down on 〜 と言います。",
+      "choices": [
+        {
+          "value": "down",
+          "display": "down"
+        },
+        {
+          "value": "up",
+          "display": "up"
+        },
+        {
+          "value": "forward",
+          "display": "forward"
+        }
+      ],
+      "answer": "up",
+      "source": {
+        "sourceId": "idioms_en-078",
+        "sourceNote": "高1教科書・重要熟語",
+        "gradeRaw": "高1",
+        "difficultyRaw": null,
+        "rawPack": "idioms_en",
+        "rawVersion": 1
+      }
+    },
+    {
+      "id": "idioms_en-079",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "句動詞",
+      "prompt": "turn ___（〈申し出や誘い〉を断る）",
+      "meaning": "turn down で提案や申し出を「断る」、音量を「下げる」を表します。話を下に置いて受け取らないイメージです。",
+      "hint": null,
+      "explanation": "turn down で提案や申し出を「断る」、音量を「下げる」を表します。話を下に置いて受け取らないイメージです。",
+      "choices": [
+        {
+          "value": "off",
+          "display": "off"
+        },
+        {
+          "value": "out",
+          "display": "out"
+        },
+        {
+          "value": "down",
+          "display": "down"
+        }
+      ],
+      "answer": "down",
+      "source": {
+        "sourceId": "idioms_en-079",
+        "sourceNote": "共通テスト基礎",
+        "gradeRaw": "高1",
+        "difficultyRaw": null,
+        "rawPack": "idioms_en",
+        "rawVersion": 1
+      }
+    },
+    {
+      "id": "idioms_en-080",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "句動詞",
+      "prompt": "consist ___（〜から成り立っている）",
+      "meaning": "consist of 〜 で「〜から成り立っている・構成されている」という意味です。受け身にせず能動態で使うのが特徴です。",
+      "hint": null,
+      "explanation": "consist of 〜 で「〜から成り立っている・構成されている」という意味です。受け身にせず能動態で使うのが特徴です。",
+      "choices": [
+        {
+          "value": "of",
+          "display": "of"
+        },
+        {
+          "value": "from",
+          "display": "from"
+        },
+        {
+          "value": "with",
+          "display": "with"
+        }
+      ],
+      "answer": "of",
+      "source": {
+        "sourceId": "idioms_en-080",
+        "sourceNote": "共通テスト基礎",
+        "gradeRaw": "高1",
+        "difficultyRaw": null,
+        "rawPack": "idioms_en",
+        "rawVersion": 1
+      }
+    },
+    {
+      "id": "idioms_en-081",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "句動詞",
+      "prompt": "result ___（〜という結果になる）",
+      "meaning": "result in 〜 で「（原因が）〜という結果になる」を表します。逆に「〜が原因で起きる」と言いたいときは result from を使います。",
+      "hint": null,
+      "explanation": "result in 〜 で「（原因が）〜という結果になる」を表します。逆に「〜が原因で起きる」と言いたいときは result from を使います。",
+      "choices": [
+        {
+          "value": "from",
+          "display": "from"
+        },
+        {
+          "value": "in",
+          "display": "in"
+        },
+        {
+          "value": "to",
+          "display": "to"
+        }
+      ],
+      "answer": "in",
+      "source": {
+        "sourceId": "idioms_en-081",
+        "sourceNote": "共通テスト基礎",
+        "gradeRaw": "高1",
+        "difficultyRaw": null,
+        "rawPack": "idioms_en",
+        "rawVersion": 1
+      }
+    },
+    {
+      "id": "idioms_en-082",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "句動詞",
+      "prompt": "suffer ___（〈病気など〉に苦しむ）",
+      "meaning": "suffer from 〜 で病気や災害、痛みなどに「苦しむ」という意味です。苦しみの原因・出どころを表す from とセットで使います。",
+      "hint": null,
+      "explanation": "suffer from 〜 で病気や災害、痛みなどに「苦しむ」という意味です。苦しみの原因・出どころを表す from とセットで使います。",
+      "choices": [
+        {
+          "value": "of",
+          "display": "of"
+        },
+        {
+          "value": "with",
+          "display": "with"
+        },
+        {
+          "value": "from",
+          "display": "from"
+        }
+      ],
+      "answer": "from",
+      "source": {
+        "sourceId": "idioms_en-082",
+        "sourceNote": "共通テスト基礎",
+        "gradeRaw": "高1",
+        "difficultyRaw": null,
+        "rawPack": "idioms_en",
+        "rawVersion": 1
+      }
+    },
+    {
+      "id": "idioms_en-083",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "be動詞の熟語",
+      "prompt": "be used ___（〜に慣れている）",
+      "meaning": "be used to 〜 で「〜に慣れている」という意味です。to は前置詞なので、後ろに名詞や動名詞（-ing）が続きます。",
+      "hint": null,
+      "explanation": "be used to 〜 で「〜に慣れている」という意味です。to は前置詞なので、後ろに名詞や動名詞（-ing）が続きます。",
+      "choices": [
+        {
+          "value": "to",
+          "display": "to"
+        },
+        {
+          "value": "for",
+          "display": "for"
+        },
+        {
+          "value": "with",
+          "display": "with"
+        }
+      ],
+      "answer": "to",
+      "source": {
+        "sourceId": "idioms_en-083",
+        "sourceNote": "高1教科書・重要熟語",
+        "gradeRaw": "高1",
+        "difficultyRaw": null,
+        "rawPack": "idioms_en",
+        "rawVersion": 1
+      }
+    },
+    {
+      "id": "idioms_en-084",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "be動詞の熟語",
+      "prompt": "be accustomed ___（〜に慣れている）",
+      "meaning": "be accustomed to 〜 も「〜に慣れている」という重要な表現です。be used to と同じく、to の後ろには名詞や -ing 形を置きます。",
+      "hint": null,
+      "explanation": "be accustomed to 〜 も「〜に慣れている」という重要な表現です。be used to と同じく、to の後ろには名詞や -ing 形を置きます。",
+      "choices": [
+        {
+          "value": "with",
+          "display": "with"
+        },
+        {
+          "value": "to",
+          "display": "to"
+        },
+        {
+          "value": "for",
+          "display": "for"
+        }
+      ],
+      "answer": "to",
+      "source": {
+        "sourceId": "idioms_en-084",
+        "sourceNote": "共通テスト基礎",
+        "gradeRaw": "高1",
+        "difficultyRaw": null,
+        "rawPack": "idioms_en",
+        "rawVersion": 1
+      }
+    },
+    {
+      "id": "idioms_en-085",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "be動詞の熟語",
+      "prompt": "be responsible ___（〈仕事や結果〉に責任がある）",
+      "meaning": "be responsible for 〜 で「〜に対して責任がある・〜の原因である」という意味です。対象となる事柄には for を使います。",
+      "hint": null,
+      "explanation": "be responsible for 〜 で「〜に対して責任がある・〜の原因である」という意味です。対象となる事柄には for を使います。",
+      "choices": [
+        {
+          "value": "of",
+          "display": "of"
+        },
+        {
+          "value": "at",
+          "display": "at"
+        },
+        {
+          "value": "for",
+          "display": "for"
+        }
+      ],
+      "answer": "for",
+      "source": {
+        "sourceId": "idioms_en-085",
+        "sourceNote": "高1教科書・重要熟語",
+        "gradeRaw": "高1",
+        "difficultyRaw": null,
+        "rawPack": "idioms_en",
+        "rawVersion": 1
+      }
+    },
+    {
+      "id": "idioms_en-086",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "be動詞の熟語",
+      "prompt": "be aware ___（〜に気づいている）",
+      "meaning": "be aware of 〜 で「〜に気づいている・〜を知っている」を表します。状況や問題点をしっかり意識しているイメージです。",
+      "hint": null,
+      "explanation": "be aware of 〜 で「〜に気づいている・〜を知っている」を表します。状況や問題点をしっかり意識しているイメージです。",
+      "choices": [
+        {
+          "value": "of",
+          "display": "of"
+        },
+        {
+          "value": "to",
+          "display": "to"
+        },
+        {
+          "value": "for",
+          "display": "for"
+        }
+      ],
+      "answer": "of",
+      "source": {
+        "sourceId": "idioms_en-086",
+        "sourceNote": "共通テスト基礎",
+        "gradeRaw": "高1",
+        "difficultyRaw": null,
+        "rawPack": "idioms_en",
+        "rawVersion": 1
+      }
+    },
+    {
+      "id": "idioms_en-087",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "be動詞の熟語",
+      "prompt": "be familiar ___（〈物事〉をよく知っている）",
+      "meaning": "be familiar with 〜 で「〈人が物事〉をよく知っている」という意味です。主語が物事なら be familiar to 〈人〉の形になります。",
+      "hint": null,
+      "explanation": "be familiar with 〜 で「〈人が物事〉をよく知っている」という意味です。主語が物事なら be familiar to 〈人〉の形になります。",
+      "choices": [
+        {
+          "value": "to",
+          "display": "to"
+        },
+        {
+          "value": "with",
+          "display": "with"
+        },
+        {
+          "value": "for",
+          "display": "for"
+        }
+      ],
+      "answer": "with",
+      "source": {
+        "sourceId": "idioms_en-087",
+        "sourceNote": "共通テスト基礎",
+        "gradeRaw": "高1",
+        "difficultyRaw": null,
+        "rawPack": "idioms_en",
+        "rawVersion": 1
+      }
+    },
+    {
+      "id": "idioms_en-088",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "be動詞の熟語",
+      "prompt": "be likely ___（〜しそうだ）",
+      "meaning": "be likely to ＋動詞の原形で「〜しそうだ・〜する可能性が高い」を表します。天気予報や予想を述べるときによく登場します。",
+      "hint": null,
+      "explanation": "be likely to ＋動詞の原形で「〜しそうだ・〜する可能性が高い」を表します。天気予報や予想を述べるときによく登場します。",
+      "choices": [
+        {
+          "value": "for",
+          "display": "for"
+        },
+        {
+          "value": "of",
+          "display": "of"
+        },
+        {
+          "value": "to",
+          "display": "to"
+        }
+      ],
+      "answer": "to",
+      "source": {
+        "sourceId": "idioms_en-088",
+        "sourceNote": "高1教科書・重要熟語",
+        "gradeRaw": "高1",
+        "difficultyRaw": null,
+        "rawPack": "idioms_en",
+        "rawVersion": 1
+      }
+    },
+    {
+      "id": "idioms_en-089",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "be動詞の熟語",
+      "prompt": "be willing ___（すすんで〜する）",
+      "meaning": "be willing to ＋動詞の原形で「よろこんで〜する・すすんで〜する」という意味です。前向きな気持ちを表す定番表現です。",
+      "hint": null,
+      "explanation": "be willing to ＋動詞の原形で「よろこんで〜する・すすんで〜する」という意味です。前向きな気持ちを表す定番表現です。",
+      "choices": [
+        {
+          "value": "to",
+          "display": "to"
+        },
+        {
+          "value": "for",
+          "display": "for"
+        },
+        {
+          "value": "of",
+          "display": "of"
+        }
+      ],
+      "answer": "to",
+      "source": {
+        "sourceId": "idioms_en-089",
+        "sourceNote": "共通テスト基礎",
+        "gradeRaw": "高1",
+        "difficultyRaw": null,
+        "rawPack": "idioms_en",
+        "rawVersion": 1
+      }
+    },
+    {
+      "id": "idioms_en-090",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "be動詞の熟語",
+      "prompt": "be absorbed ___（〜に没頭している）",
+      "meaning": "be absorbed in 〜 で「〜に夢中になっている・没頭している」を表します。何かの中にぐっと吸い込まれるイメージで in を使います。",
+      "hint": null,
+      "explanation": "be absorbed in 〜 で「〜に夢中になっている・没頭している」を表します。何かの中にぐっと吸い込まれるイメージで in を使います。",
+      "choices": [
+        {
+          "value": "at",
+          "display": "at"
+        },
+        {
+          "value": "in",
+          "display": "in"
+        },
+        {
+          "value": "on",
+          "display": "on"
+        }
+      ],
+      "answer": "in",
+      "source": {
+        "sourceId": "idioms_en-090",
+        "sourceNote": "共通テスト基礎",
+        "gradeRaw": "高1",
+        "difficultyRaw": null,
+        "rawPack": "idioms_en",
+        "rawVersion": 1
+      }
+    },
+    {
+      "id": "idioms_en-091",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "前置詞の連語",
+      "prompt": "in ___ of（〜にもかかわらず）",
+      "meaning": "in spite of 〜 で「〜にもかかわらず」という意味です。although とは違い、後ろには名詞や動名詞を置きます。",
+      "hint": null,
+      "explanation": "in spite of 〜 で「〜にもかかわらず」という意味です。although とは違い、後ろには名詞や動名詞を置きます。",
+      "choices": [
+        {
+          "value": "case",
+          "display": "case"
+        },
+        {
+          "value": "front",
+          "display": "front"
+        },
+        {
+          "value": "spite",
+          "display": "spite"
+        }
+      ],
+      "answer": "spite",
+      "source": {
+        "sourceId": "idioms_en-091",
+        "sourceNote": "高1教科書・重要熟語",
+        "gradeRaw": "高1",
+        "difficultyRaw": null,
+        "rawPack": "idioms_en",
+        "rawVersion": 1
+      }
+    },
+    {
+      "id": "idioms_en-092",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "前置詞の連語",
+      "prompt": "in ___ of（〜の場合には）",
+      "meaning": "in case of 〜 で「〜の場合には・〜に備えて」を表します。非常時の案内表示などでもよく見かける表現です。",
+      "hint": null,
+      "explanation": "in case of 〜 で「〜の場合には・〜に備えて」を表します。非常時の案内表示などでもよく見かける表現です。",
+      "choices": [
+        {
+          "value": "case",
+          "display": "case"
+        },
+        {
+          "value": "spite",
+          "display": "spite"
+        },
+        {
+          "value": "charge",
+          "display": "charge"
+        }
+      ],
+      "answer": "case",
+      "source": {
+        "sourceId": "idioms_en-092",
+        "sourceNote": "高1教科書・重要熟語",
+        "gradeRaw": "高1",
+        "difficultyRaw": null,
+        "rawPack": "idioms_en",
+        "rawVersion": 1
+      }
+    },
+    {
+      "id": "idioms_en-093",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "前置詞の連語",
+      "prompt": "on ___（わざと・故意に）",
+      "meaning": "on purpose で「わざと・意図的に」という意味になります。目的を表す purpose を使い、by chance（偶然に）と対比して覚えられます。",
+      "hint": null,
+      "explanation": "on purpose で「わざと・意図的に」という意味になります。目的を表す purpose を使い、by chance（偶然に）と対比して覚えられます。",
+      "choices": [
+        {
+          "value": "time",
+          "display": "time"
+        },
+        {
+          "value": "purpose",
+          "display": "purpose"
+        },
+        {
+          "value": "average",
+          "display": "average"
+        }
+      ],
+      "answer": "purpose",
+      "source": {
+        "sourceId": "idioms_en-093",
+        "sourceNote": "共通テスト基礎",
+        "gradeRaw": "高1",
+        "difficultyRaw": null,
+        "rawPack": "idioms_en",
+        "rawVersion": 1
+      }
+    },
+    {
+      "id": "idioms_en-094",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "前置詞の連語",
+      "prompt": "by ___（偶然に）",
+      "meaning": "by chance で「偶然に・たまたま」という意味です。on purpose（わざと）の反対語として覚えておくと便利です。",
+      "hint": null,
+      "explanation": "by chance で「偶然に・たまたま」という意味です。on purpose（わざと）の反対語として覚えておくと便利です。",
+      "choices": [
+        {
+          "value": "hand",
+          "display": "hand"
+        },
+        {
+          "value": "mistake",
+          "display": "mistake"
+        },
+        {
+          "value": "chance",
+          "display": "chance"
+        }
+      ],
+      "answer": "chance",
+      "source": {
+        "sourceId": "idioms_en-094",
+        "sourceNote": "共通テスト基礎",
+        "gradeRaw": "高1",
+        "difficultyRaw": null,
+        "rawPack": "idioms_en",
+        "rawVersion": 1
+      }
+    },
+    {
+      "id": "idioms_en-095",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "前置詞の連語",
+      "prompt": "at ___（多くても・せいぜい）",
+      "meaning": "at most で「多くても・せいぜい」を表します。「少なくとも」の at least とセットで覚えると忘れにくいです。",
+      "hint": null,
+      "explanation": "at most で「多くても・せいぜい」を表します。「少なくとも」の at least とセットで覚えると忘れにくいです。",
+      "choices": [
+        {
+          "value": "most",
+          "display": "most"
+        },
+        {
+          "value": "least",
+          "display": "least"
+        },
+        {
+          "value": "last",
+          "display": "last"
+        }
+      ],
+      "answer": "most",
+      "source": {
+        "sourceId": "idioms_en-095",
+        "sourceNote": "共通テスト基礎",
+        "gradeRaw": "高1",
+        "difficultyRaw": null,
+        "rawPack": "idioms_en",
+        "rawVersion": 1
+      }
+    },
+    {
+      "id": "idioms_en-096",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "前置詞の連語",
+      "prompt": "in ___（要するに・手短に言うと）",
+      "meaning": "in short で「要するに・短く言えば」という意味です。長い説明の最後にまとめを切り出すときによく使われます。",
+      "hint": null,
+      "explanation": "in short で「要するに・短く言えば」という意味です。長い説明の最後にまとめを切り出すときによく使われます。",
+      "choices": [
+        {
+          "value": "general",
+          "display": "general"
+        },
+        {
+          "value": "short",
+          "display": "short"
+        },
+        {
+          "value": "fact",
+          "display": "fact"
+        }
+      ],
+      "answer": "short",
+      "source": {
+        "sourceId": "idioms_en-096",
+        "sourceNote": "共通テスト基礎",
+        "gradeRaw": "高1",
+        "difficultyRaw": null,
+        "rawPack": "idioms_en",
+        "rawVersion": 1
+      }
+    },
+    {
+      "id": "idioms_en-097",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "その他",
+      "prompt": "as a ___（その結果）",
+      "meaning": "as a result で「その結果」という意味になります。原因となる文のあとに続いて、結果を説明するつなぎ言葉として使われます。",
+      "hint": null,
+      "explanation": "as a result で「その結果」という意味になります。原因となる文のあとに続いて、結果を説明するつなぎ言葉として使われます。",
+      "choices": [
+        {
+          "value": "rule",
+          "display": "rule"
+        },
+        {
+          "value": "whole",
+          "display": "whole"
+        },
+        {
+          "value": "result",
+          "display": "result"
+        }
+      ],
+      "answer": "result",
+      "source": {
+        "sourceId": "idioms_en-097",
+        "sourceNote": "高1教科書・重要熟語",
+        "gradeRaw": "高1",
+        "difficultyRaw": null,
+        "rawPack": "idioms_en",
+        "rawVersion": 1
+      }
+    },
+    {
+      "id": "idioms_en-098",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "その他",
+      "prompt": "take advantage ___（〜を利用する・活かす）",
+      "meaning": "take advantage of 〜 で機会や長所などを「うまく利用する・活かす」を表します。長文読解でとてもよく出会う熟語です。",
+      "hint": null,
+      "explanation": "take advantage of 〜 で機会や長所などを「うまく利用する・活かす」を表します。長文読解でとてもよく出会う熟語です。",
+      "choices": [
+        {
+          "value": "of",
+          "display": "of"
+        },
+        {
+          "value": "for",
+          "display": "for"
+        },
+        {
+          "value": "with",
+          "display": "with"
+        }
+      ],
+      "answer": "of",
+      "source": {
+        "sourceId": "idioms_en-098",
+        "sourceNote": "共通テスト基礎",
+        "gradeRaw": "高1",
+        "difficultyRaw": null,
+        "rawPack": "idioms_en",
+        "rawVersion": 1
+      }
+    },
+    {
+      "id": "idioms_en-099",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "その他",
+      "prompt": "pay attention ___（〜に注意を払う）",
+      "meaning": "pay attention to 〜 で「〜に注意を払う・注目する」という意味です。注意の矢印を向けるイメージで to を使います。",
+      "hint": null,
+      "explanation": "pay attention to 〜 で「〜に注意を払う・注目する」という意味です。注意の矢印を向けるイメージで to を使います。",
+      "choices": [
+        {
+          "value": "for",
+          "display": "for"
+        },
+        {
+          "value": "to",
+          "display": "to"
+        },
+        {
+          "value": "at",
+          "display": "at"
+        }
+      ],
+      "answer": "to",
+      "source": {
+        "sourceId": "idioms_en-099",
+        "sourceNote": "高1教科書・重要熟語",
+        "gradeRaw": "高1",
+        "difficultyRaw": null,
+        "rawPack": "idioms_en",
+        "rawVersion": 1
+      }
+    },
+    {
+      "id": "idioms_en-100",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "その他",
+      "prompt": "have nothing to ___ with（〜とまったく関係がない）",
+      "meaning": "have nothing to do with 〜 で「〜と何の関係もない」を表します。something に変えると「何か関係がある」という意味になります。",
+      "hint": null,
+      "explanation": "have nothing to do with 〜 で「〜と何の関係もない」を表します。something に変えると「何か関係がある」という意味になります。",
+      "choices": [
+        {
+          "value": "make",
+          "display": "make"
+        },
+        {
+          "value": "have",
+          "display": "have"
+        },
+        {
+          "value": "do",
+          "display": "do"
+        }
+      ],
+      "answer": "do",
+      "source": {
+        "sourceId": "idioms_en-100",
+        "sourceNote": "共通テスト基礎",
+        "gradeRaw": "高1",
+        "difficultyRaw": null,
+        "rawPack": "idioms_en",
+        "rawVersion": 1
+      }
+    }
+  ]
+}

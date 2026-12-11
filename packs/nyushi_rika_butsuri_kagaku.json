@@ -1,0 +1,6222 @@
+{
+  "schemaVersion": 1,
+  "pack": {
+    "id": "study.content.nyushi_rika_butsuri_kagaku",
+    "version": 1,
+    "title": "高校入試 物理・化学",
+    "mode": "single",
+    "gradeBand": [
+      "中3"
+    ],
+    "settings": {
+      "choiceCount": 3,
+      "shuffleEachPresentation": true
+    },
+    "source": {
+      "path": "content/nyushi_rika_butsuri_kagaku.json",
+      "adoptionStatus": "DONE"
+    }
+  },
+  "items": [
+    {
+      "id": "nyushi_rika_butsuri_kagaku-001",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "光",
+      "prompt": "近視の人は、遠くの物体の像が網膜のどこにできる？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "近視では、遠くの物体の像が網膜より手前にできるため、凹レンズで矯正します。",
+      "choices": [
+        {
+          "value": "網膜の手前",
+          "display": "網膜の手前"
+        },
+        {
+          "value": "網膜上",
+          "display": "網膜上"
+        },
+        {
+          "value": "網膜の後ろ",
+          "display": "網膜の後ろ"
+        }
+      ],
+      "answer": "網膜の手前",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・差し替え問題",
+        "sourceFile": "nyushi_rika_butsuri_kagaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_butsuri_kagaku-002",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "光",
+      "prompt": "光の直進で影ができる理由は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "光は直進するので物の後ろに影ができます。",
+      "choices": [
+        {
+          "value": "光が曲がる",
+          "display": "光が曲がる"
+        },
+        {
+          "value": "光が物を通らない",
+          "display": "光が物を通らない"
+        },
+        {
+          "value": "光が消える",
+          "display": "光が消える"
+        }
+      ],
+      "answer": "光が物を通らない",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・光",
+        "sourceFile": "nyushi_rika_butsuri_kagaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_butsuri_kagaku-003",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "光",
+      "prompt": "平面鏡の像が反転するのはどの方向？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "平面鏡では鏡面に垂直な方向（前後）が反転します。鏡面に平行な上下左右は反転しません。",
+      "choices": [
+        {
+          "value": "鏡面に垂直な方向",
+          "display": "鏡面に垂直な方向"
+        },
+        {
+          "value": "鏡面に平行な左右方向",
+          "display": "鏡面に平行な左右方向"
+        },
+        {
+          "value": "鏡面に平行な上下方向",
+          "display": "鏡面に平行な上下方向"
+        }
+      ],
+      "answer": "鏡面に垂直な方向",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・光",
+        "sourceFile": "nyushi_rika_butsuri_kagaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_butsuri_kagaku-004",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "光",
+      "prompt": "凸レンズで実像ができるのは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "焦点の外側では実像がスクリーンに映せます。",
+      "choices": [
+        {
+          "value": "焦点の外側の物",
+          "display": "焦点の外側の物"
+        },
+        {
+          "value": "焦点の内側だけ",
+          "display": "焦点の内側だけ"
+        },
+        {
+          "value": "すべての位置",
+          "display": "すべての位置"
+        }
+      ],
+      "answer": "焦点の外側の物",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・光",
+        "sourceFile": "nyushi_rika_butsuri_kagaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_butsuri_kagaku-005",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "光",
+      "prompt": "虹ができる主な仕組みは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "雨滴内で光が屈折・反射して色に分かれます。",
+      "choices": [
+        {
+          "value": "空気の圧力",
+          "display": "空気の圧力"
+        },
+        {
+          "value": "雨滴で光が屈折",
+          "display": "雨滴で光が屈折"
+        },
+        {
+          "value": "月の光",
+          "display": "月の光"
+        }
+      ],
+      "answer": "雨滴で光が屈折",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・光",
+        "sourceFile": "nyushi_rika_butsuri_kagaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_butsuri_kagaku-006",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "光",
+      "prompt": "赤色光の性質は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "色によって屈折のしかたが異なり赤は屈折しにくいです。",
+      "choices": [
+        {
+          "value": "最も屈折しやすい",
+          "display": "最も屈折しやすい"
+        },
+        {
+          "value": "電流を通す",
+          "display": "電流を通す"
+        },
+        {
+          "value": "屈折しにくい",
+          "display": "屈折しにくい"
+        }
+      ],
+      "answer": "屈折しにくい",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・光",
+        "sourceFile": "nyushi_rika_butsuri_kagaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_butsuri_kagaku-007",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "光",
+      "prompt": "青色光の性質は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "青は赤より屈折しやすくプリズムでは内側に曲がります。",
+      "choices": [
+        {
+          "value": "屈折しやすい",
+          "display": "屈折しやすい"
+        },
+        {
+          "value": "全く屈折しない",
+          "display": "全く屈折しない"
+        },
+        {
+          "value": "赤より屈折しにくい",
+          "display": "赤より屈折しにくい"
+        }
+      ],
+      "answer": "屈折しやすい",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・光",
+        "sourceFile": "nyushi_rika_butsuri_kagaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_butsuri_kagaku-008",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "光",
+      "prompt": "実像の特徴は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "実像は光が実際に集まりスクリーンに映せます。",
+      "choices": [
+        {
+          "value": "鏡越しに見えるだけ",
+          "display": "鏡越しに見えるだけ"
+        },
+        {
+          "value": "スクリーンに映る",
+          "display": "スクリーンに映る"
+        },
+        {
+          "value": "見えない",
+          "display": "見えない"
+        }
+      ],
+      "answer": "スクリーンに映る",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・光",
+        "sourceFile": "nyushi_rika_butsuri_kagaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_butsuri_kagaku-009",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "光",
+      "prompt": "虚像の例は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "虚像は光が集まらない見かけの像です。",
+      "choices": [
+        {
+          "value": "映画のスクリーン",
+          "display": "映画のスクリーン"
+        },
+        {
+          "value": "凸レンズの実像",
+          "display": "凸レンズの実像"
+        },
+        {
+          "value": "平面鏡の像",
+          "display": "平面鏡の像"
+        }
+      ],
+      "answer": "平面鏡の像",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・光",
+        "sourceFile": "nyushi_rika_butsuri_kagaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_butsuri_kagaku-010",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "光",
+      "prompt": "平面鏡から30 cmの位置に物体を置くと、像は鏡の後ろ何 cmにできる？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "平面鏡では、像は鏡から物体までの距離と同じ距離だけ鏡の後ろにできます。",
+      "choices": [
+        {
+          "value": "15 cm",
+          "display": "15 cm"
+        },
+        {
+          "value": "30 cm",
+          "display": "30 cm"
+        },
+        {
+          "value": "60 cm",
+          "display": "60 cm"
+        }
+      ],
+      "answer": "30 cm",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・差し替え問題",
+        "sourceFile": "nyushi_rika_butsuri_kagaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_butsuri_kagaku-011",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "光",
+      "prompt": "光ファイバーの原理は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "コアとクラッドで光が全反射して伝わります。",
+      "choices": [
+        {
+          "value": "吸収",
+          "display": "吸収"
+        },
+        {
+          "value": "全反射",
+          "display": "全反射"
+        },
+        {
+          "value": "発光のみ",
+          "display": "発光のみ"
+        }
+      ],
+      "answer": "全反射",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・光",
+        "sourceFile": "nyushi_rika_butsuri_kagaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_butsuri_kagaku-012",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "光",
+      "prompt": "近視眼の矯正レンズは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "凹レンズで焦点を網膜上に合わせます。",
+      "choices": [
+        {
+          "value": "凸レンズ",
+          "display": "凸レンズ"
+        },
+        {
+          "value": "平面鏡",
+          "display": "平面鏡"
+        },
+        {
+          "value": "凹レンズ",
+          "display": "凹レンズ"
+        }
+      ],
+      "answer": "凹レンズ",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・光",
+        "sourceFile": "nyushi_rika_butsuri_kagaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_butsuri_kagaku-013",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "光",
+      "prompt": "遠視眼の矯正レンズは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "凸レンズで網膜に像を合わせます。",
+      "choices": [
+        {
+          "value": "凸レンズ",
+          "display": "凸レンズ"
+        },
+        {
+          "value": "凹レンズ",
+          "display": "凹レンズ"
+        },
+        {
+          "value": "偏光板",
+          "display": "偏光板"
+        }
+      ],
+      "answer": "凸レンズ",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・光",
+        "sourceFile": "nyushi_rika_butsuri_kagaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_butsuri_kagaku-014",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "光の性質",
+      "prompt": "凸レンズの中心を通る光は、レンズを通った後どう進む？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "凸レンズの中心を通る光は、向きを変えずにそのまま直進します。",
+      "choices": [
+        {
+          "value": "そのまま直進する",
+          "display": "そのまま直進する"
+        },
+        {
+          "value": "必ず焦点を通る",
+          "display": "必ず焦点を通る"
+        },
+        {
+          "value": "レンズの手前へ戻る",
+          "display": "レンズの手前へ戻る"
+        }
+      ],
+      "answer": "そのまま直進する",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・差し替え問題",
+        "sourceFile": "nyushi_rika_butsuri_kagaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_butsuri_kagaku-015",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "光",
+      "prompt": "月食のとき月は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "地球と太陽の位置で月が地球の影に入ります。",
+      "choices": [
+        {
+          "value": "太陽の影",
+          "display": "太陽の影"
+        },
+        {
+          "value": "消えるだけ",
+          "display": "消えるだけ"
+        },
+        {
+          "value": "地球の影に入る",
+          "display": "地球の影に入る"
+        }
+      ],
+      "answer": "地球の影に入る",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・光",
+        "sourceFile": "nyushi_rika_butsuri_kagaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_butsuri_kagaku-016",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "光",
+      "prompt": "日食で主に隠れるのは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "月が太陽の前を通り光が遮られます。",
+      "choices": [
+        {
+          "value": "太陽",
+          "display": "太陽"
+        },
+        {
+          "value": "月全体",
+          "display": "月全体"
+        },
+        {
+          "value": "地球",
+          "display": "地球"
+        }
+      ],
+      "answer": "太陽",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・光",
+        "sourceFile": "nyushi_rika_butsuri_kagaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_butsuri_kagaku-017",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "光",
+      "prompt": "色光の三原色は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "色光の三原色は赤・緑・青です。",
+      "choices": [
+        {
+          "value": "赤・黄・青",
+          "display": "赤・黄・青"
+        },
+        {
+          "value": "赤・青・緑",
+          "display": "赤・青・緑"
+        },
+        {
+          "value": "黒・白・灰",
+          "display": "黒・白・灰"
+        }
+      ],
+      "answer": "赤・青・緑",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・光",
+        "sourceFile": "nyushi_rika_butsuri_kagaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_butsuri_kagaku-018",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "光",
+      "prompt": "焦点距離が長いレンズは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "焦点距離が長いほど屈折の強さは弱くなります。",
+      "choices": [
+        {
+          "value": "屈折が強い",
+          "display": "屈折が強い"
+        },
+        {
+          "value": "像が必ず実像",
+          "display": "像が必ず実像"
+        },
+        {
+          "value": "屈折が弱い",
+          "display": "屈折が弱い"
+        }
+      ],
+      "answer": "屈折が弱い",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・光",
+        "sourceFile": "nyushi_rika_butsuri_kagaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_butsuri_kagaku-019",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "光",
+      "prompt": "光電池がうけるエネルギーは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "光電池は光エネルギーを電気に変えます。",
+      "choices": [
+        {
+          "value": "光",
+          "display": "光"
+        },
+        {
+          "value": "音",
+          "display": "音"
+        },
+        {
+          "value": "圧力",
+          "display": "圧力"
+        }
+      ],
+      "answer": "光",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・光",
+        "sourceFile": "nyushi_rika_butsuri_kagaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_butsuri_kagaku-020",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "光",
+      "prompt": "黒い物体が黒く見えるのは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "黒は光を多く吸収し反射が少ないです。",
+      "choices": [
+        {
+          "value": "全反射",
+          "display": "全反射"
+        },
+        {
+          "value": "光を吸収",
+          "display": "光を吸収"
+        },
+        {
+          "value": "自ら発光",
+          "display": "自ら発光"
+        }
+      ],
+      "answer": "光を吸収",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・光",
+        "sourceFile": "nyushi_rika_butsuri_kagaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_butsuri_kagaku-021",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "光",
+      "prompt": "生物発光の例は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "ホタルは化学反応で光を発します。",
+      "choices": [
+        {
+          "value": "虹",
+          "display": "虹"
+        },
+        {
+          "value": "月食",
+          "display": "月食"
+        },
+        {
+          "value": "ホタル",
+          "display": "ホタル"
+        }
+      ],
+      "answer": "ホタル",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・光",
+        "sourceFile": "nyushi_rika_butsuri_kagaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_butsuri_kagaku-022",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "光",
+      "prompt": "望遠鏡の役割は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "レンズで光を集め天体を大きく見ます。",
+      "choices": [
+        {
+          "value": "光を集め拡大",
+          "display": "光を集め拡大"
+        },
+        {
+          "value": "色だけ変える",
+          "display": "色だけ変える"
+        },
+        {
+          "value": "音を増幅",
+          "display": "音を増幅"
+        }
+      ],
+      "answer": "光を集め拡大",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・光",
+        "sourceFile": "nyushi_rika_butsuri_kagaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_butsuri_kagaku-023",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "音",
+      "prompt": "音波は、空気中で空気の粒子を主にどの向きに振動させながら進む？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "空気中の音波では、空気の粒子は音波が進む向きと平行に振動します。",
+      "choices": [
+        {
+          "value": "進む向きと平行",
+          "display": "進む向きと平行"
+        },
+        {
+          "value": "進む向きと垂直",
+          "display": "進む向きと垂直"
+        },
+        {
+          "value": "粒子を振動させない",
+          "display": "粒子を振動させない"
+        }
+      ],
+      "answer": "進む向きと平行",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・差し替え問題",
+        "sourceFile": "nyushi_rika_butsuri_kagaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_butsuri_kagaku-024",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "音",
+      "prompt": "音が伝わるために必要なのは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "音は媒質の振動として伝わります。",
+      "choices": [
+        {
+          "value": "真空",
+          "display": "真空"
+        },
+        {
+          "value": "光だけ",
+          "display": "光だけ"
+        },
+        {
+          "value": "物質の振動",
+          "display": "物質の振動"
+        }
+      ],
+      "answer": "物質の振動",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・音",
+        "sourceFile": "nyushi_rika_butsuri_kagaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_butsuri_kagaku-025",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "音",
+      "prompt": "壁などで反射した音が、少し遅れて再び聞こえる現象は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "音が壁や山で反射して戻り、遅れて聞こえる現象をやまびこといいます。",
+      "choices": [
+        {
+          "value": "やまびこ",
+          "display": "やまびこ"
+        },
+        {
+          "value": "うなり",
+          "display": "うなり"
+        },
+        {
+          "value": "共鳴",
+          "display": "共鳴"
+        }
+      ],
+      "answer": "やまびこ",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・差し替え問題",
+        "sourceFile": "nyushi_rika_butsuri_kagaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_butsuri_kagaku-026",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "音",
+      "prompt": "音を出している音叉の先を水に入れると、水面はどうなる？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "振動している音叉が水に振動を伝えるため、水滴が飛び散ります。",
+      "choices": [
+        {
+          "value": "水滴が飛び散る",
+          "display": "水滴が飛び散る"
+        },
+        {
+          "value": "水が凍る",
+          "display": "水が凍る"
+        },
+        {
+          "value": "水面が静止する",
+          "display": "水面が静止する"
+        }
+      ],
+      "answer": "水滴が飛び散る",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・差し替え問題",
+        "sourceFile": "nyushi_rika_butsuri_kagaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_butsuri_kagaku-027",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "音",
+      "prompt": "反響板は、音を遠くまで伝えやすくするために何をする？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "反響板は音を反射し、音を遠くまで届けやすくします。",
+      "choices": [
+        {
+          "value": "音を吸収する",
+          "display": "音を吸収する"
+        },
+        {
+          "value": "光を反射する",
+          "display": "光を反射する"
+        },
+        {
+          "value": "音を反射する",
+          "display": "音を反射する"
+        }
+      ],
+      "answer": "音を反射する",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・音",
+        "sourceFile": "nyushi_rika_butsuri_kagaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_butsuri_kagaku-028",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "目のしくみ",
+      "prompt": "遠視の人は、近くの物体の像が網膜のどこにできる？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "遠視では、近くの物体の像が網膜より後ろにできるため、凸レンズで矯正します。",
+      "choices": [
+        {
+          "value": "網膜の手前",
+          "display": "網膜の手前"
+        },
+        {
+          "value": "網膜上",
+          "display": "網膜上"
+        },
+        {
+          "value": "網膜の後ろ",
+          "display": "網膜の後ろ"
+        }
+      ],
+      "answer": "網膜の後ろ",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・差し替え問題",
+        "sourceFile": "nyushi_rika_butsuri_kagaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_butsuri_kagaku-029",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "音",
+      "prompt": "音叉を手で触ると？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "手が振動を吸収して音がやみます。",
+      "choices": [
+        {
+          "value": "空気がなくなる",
+          "display": "空気がなくなる"
+        },
+        {
+          "value": "振動が止まる",
+          "display": "振動が止まる"
+        },
+        {
+          "value": "温度だけ下がる",
+          "display": "温度だけ下がる"
+        }
+      ],
+      "answer": "振動が止まる",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・音",
+        "sourceFile": "nyushi_rika_butsuri_kagaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_butsuri_kagaku-030",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "音",
+      "prompt": "音叉が振動していることを確かめる方法は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "振動している音叉に紙片を軽く触れさせると、紙片がはねます。",
+      "choices": [
+        {
+          "value": "軽く触れた紙片がはねる",
+          "display": "軽く触れた紙片がはねる"
+        },
+        {
+          "value": "音叉が冷たくなる",
+          "display": "音叉が冷たくなる"
+        },
+        {
+          "value": "音叉の色が変わる",
+          "display": "音叉の色が変わる"
+        }
+      ],
+      "answer": "軽く触れた紙片がはねる",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・差し替え問題",
+        "sourceFile": "nyushi_rika_butsuri_kagaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_butsuri_kagaku-031",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "音",
+      "prompt": "長さ・張力・材質が同じ弦では、細い弦ほど？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "長さ・張力・材質が同じなら、細い弦ほど高い音が出ます。",
+      "choices": [
+        {
+          "value": "高い音",
+          "display": "高い音"
+        },
+        {
+          "value": "低い音だけ",
+          "display": "低い音だけ"
+        },
+        {
+          "value": "音なし",
+          "display": "音なし"
+        }
+      ],
+      "answer": "高い音",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・音",
+        "sourceFile": "nyushi_rika_butsuri_kagaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_butsuri_kagaku-032",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "音",
+      "prompt": "空気中と水中では、音が速いのは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "通常、音は水中の方が空気中より速く伝わります。",
+      "choices": [
+        {
+          "value": "水中",
+          "display": "水中"
+        },
+        {
+          "value": "空気中",
+          "display": "空気中"
+        },
+        {
+          "value": "同じ速さ",
+          "display": "同じ速さ"
+        }
+      ],
+      "answer": "水中",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・音",
+        "sourceFile": "nyushi_rika_butsuri_kagaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_butsuri_kagaku-033",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "音",
+      "prompt": "防音の基本は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "吸音などで振動を抑えます。",
+      "choices": [
+        {
+          "value": "音を増幅",
+          "display": "音を増幅"
+        },
+        {
+          "value": "真空を作る",
+          "display": "真空を作る"
+        },
+        {
+          "value": "振動を減らす",
+          "display": "振動を減らす"
+        }
+      ],
+      "answer": "振動を減らす",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・音",
+        "sourceFile": "nyushi_rika_butsuri_kagaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_butsuri_kagaku-034",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "音",
+      "prompt": "雷の光と音に差が出るのは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "光は音速よりはるかに速いです。",
+      "choices": [
+        {
+          "value": "光が速い",
+          "display": "光が速い"
+        },
+        {
+          "value": "音が速い",
+          "display": "音が速い"
+        },
+        {
+          "value": "雷が遅い",
+          "display": "雷が遅い"
+        }
+      ],
+      "answer": "光が速い",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・音",
+        "sourceFile": "nyushi_rika_butsuri_kagaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_butsuri_kagaku-035",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "音",
+      "prompt": "骨伝導の例は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "振動を骨で内耳へ伝えます。",
+      "choices": [
+        {
+          "value": "耳をふさぐだけ",
+          "display": "耳をふさぐだけ"
+        },
+        {
+          "value": "歯で音叉",
+          "display": "歯で音叉"
+        },
+        {
+          "value": "真空",
+          "display": "真空"
+        }
+      ],
+      "answer": "歯で音叉",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・音",
+        "sourceFile": "nyushi_rika_butsuri_kagaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_butsuri_kagaku-036",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "音",
+      "prompt": "こだまが返るのは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "山などで反射した音が戻ります。",
+      "choices": [
+        {
+          "value": "無風だけ",
+          "display": "無風だけ"
+        },
+        {
+          "value": "夜だけ",
+          "display": "夜だけ"
+        },
+        {
+          "value": "音が反射する",
+          "display": "音が反射する"
+        }
+      ],
+      "answer": "音が反射する",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・音",
+        "sourceFile": "nyushi_rika_butsuri_kagaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_butsuri_kagaku-037",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "音",
+      "prompt": "音の高さの単位は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "振動数の単位はHzです。",
+      "choices": [
+        {
+          "value": "ヘルツ",
+          "display": "ヘルツ"
+        },
+        {
+          "value": "デシベル",
+          "display": "デシベル"
+        },
+        {
+          "value": "パスカル",
+          "display": "パスカル"
+        }
+      ],
+      "answer": "ヘルツ",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・音",
+        "sourceFile": "nyushi_rika_butsuri_kagaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_butsuri_kagaku-038",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "音",
+      "prompt": "騒音の単位は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "騒音レベルはdBで表します。",
+      "choices": [
+        {
+          "value": "ヘルツ",
+          "display": "ヘルツ"
+        },
+        {
+          "value": "デシベル",
+          "display": "デシベル"
+        },
+        {
+          "value": "ニュートン",
+          "display": "ニュートン"
+        }
+      ],
+      "answer": "デシベル",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・音",
+        "sourceFile": "nyushi_rika_butsuri_kagaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_butsuri_kagaku-039",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "音",
+      "prompt": "波長とは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "波長はおなじ位相の点の間隔です。",
+      "choices": [
+        {
+          "value": "振幅",
+          "display": "振幅"
+        },
+        {
+          "value": "力",
+          "display": "力"
+        },
+        {
+          "value": "同位相点の間隔",
+          "display": "同位相点の間隔"
+        }
+      ],
+      "answer": "同位相点の間隔",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・音",
+        "sourceFile": "nyushi_rika_butsuri_kagaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_butsuri_kagaku-040",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "音",
+      "prompt": "電話が声を送る仕組みは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "マイクが振動を電気信号に変えます。",
+      "choices": [
+        {
+          "value": "振動を電気に",
+          "display": "振動を電気に"
+        },
+        {
+          "value": "光のみ",
+          "display": "光のみ"
+        },
+        {
+          "value": "圧縮だけ",
+          "display": "圧縮だけ"
+        }
+      ],
+      "answer": "振動を電気に",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・音",
+        "sourceFile": "nyushi_rika_butsuri_kagaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_butsuri_kagaku-041",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "音",
+      "prompt": "補聴器の目的は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "増幅して聞き取りやすくします。",
+      "choices": [
+        {
+          "value": "消す",
+          "display": "消す"
+        },
+        {
+          "value": "小さな音を増幅",
+          "display": "小さな音を増幅"
+        },
+        {
+          "value": "光を集める",
+          "display": "光を集める"
+        }
+      ],
+      "answer": "小さな音を増幅",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・音",
+        "sourceFile": "nyushi_rika_butsuri_kagaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_butsuri_kagaku-042",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "音",
+      "prompt": "管楽器で管が短いと？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "空気柱の振動数が高くなります。",
+      "choices": [
+        {
+          "value": "低い音",
+          "display": "低い音"
+        },
+        {
+          "value": "音なし",
+          "display": "音なし"
+        },
+        {
+          "value": "高い音",
+          "display": "高い音"
+        }
+      ],
+      "answer": "高い音",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・音",
+        "sourceFile": "nyushi_rika_butsuri_kagaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_butsuri_kagaku-043",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "音",
+      "prompt": "音の三要素に含まれるのは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "音には大きさ・高さ・音色があります。",
+      "choices": [
+        {
+          "value": "大きさ",
+          "display": "大きさ"
+        },
+        {
+          "value": "色",
+          "display": "色"
+        },
+        {
+          "value": "電流",
+          "display": "電流"
+        }
+      ],
+      "answer": "大きさ",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・音",
+        "sourceFile": "nyushi_rika_butsuri_kagaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_butsuri_kagaku-044",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "音",
+      "prompt": "内耳のはたらきは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "内耳で振動が神経へ伝わります。",
+      "choices": [
+        {
+          "value": "音だけ増幅",
+          "display": "音だけ増幅"
+        },
+        {
+          "value": "神経信号に変える",
+          "display": "神経信号に変える"
+        },
+        {
+          "value": "外耳のみ",
+          "display": "外耳のみ"
+        }
+      ],
+      "answer": "神経信号に変える",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・音",
+        "sourceFile": "nyushi_rika_butsuri_kagaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_butsuri_kagaku-045",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "力",
+      "prompt": "力の単位は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "力の単位はNです。",
+      "choices": [
+        {
+          "value": "ジュール",
+          "display": "ジュール"
+        },
+        {
+          "value": "ワット",
+          "display": "ワット"
+        },
+        {
+          "value": "ニュートン",
+          "display": "ニュートン"
+        }
+      ],
+      "answer": "ニュートン",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・力",
+        "sourceFile": "nyushi_rika_butsuri_kagaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_butsuri_kagaku-046",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "力",
+      "prompt": "ばねばかりが示すのは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "はたらく力や重さを示します。",
+      "choices": [
+        {
+          "value": "はたらく力",
+          "display": "はたらく力"
+        },
+        {
+          "value": "質量",
+          "display": "質量"
+        },
+        {
+          "value": "速度",
+          "display": "速度"
+        }
+      ],
+      "answer": "はたらく力",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・力",
+        "sourceFile": "nyushi_rika_butsuri_kagaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_butsuri_kagaku-047",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "力",
+      "prompt": "摩擦の向きは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "摩擦は相対運動を妨げる向きです。",
+      "choices": [
+        {
+          "value": "進行方向",
+          "display": "進行方向"
+        },
+        {
+          "value": "動きを妨げる",
+          "display": "動きを妨げる"
+        },
+        {
+          "value": "上だけ",
+          "display": "上だけ"
+        }
+      ],
+      "answer": "動きを妨げる",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・力",
+        "sourceFile": "nyushi_rika_butsuri_kagaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_butsuri_kagaku-048",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "力",
+      "prompt": "圧力は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "圧力は面積あたりの力です。",
+      "choices": [
+        {
+          "value": "質量÷体積",
+          "display": "質量÷体積"
+        },
+        {
+          "value": "電流×電圧",
+          "display": "電流×電圧"
+        },
+        {
+          "value": "力÷面積",
+          "display": "力÷面積"
+        }
+      ],
+      "answer": "力÷面積",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・力",
+        "sourceFile": "nyushi_rika_butsuri_kagaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_butsuri_kagaku-049",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "力",
+      "prompt": "水中に沈めた物体にはたらく浮力の大きさは、何の重さに等しい？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "浮力の大きさは、物体が押しのけた液体の重さに等しくなります。",
+      "choices": [
+        {
+          "value": "物体が押しのけた水",
+          "display": "物体が押しのけた水"
+        },
+        {
+          "value": "物体そのもの",
+          "display": "物体そのもの"
+        },
+        {
+          "value": "水面より上の空気",
+          "display": "水面より上の空気"
+        }
+      ],
+      "answer": "物体が押しのけた水",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・差し替え問題",
+        "sourceFile": "nyushi_rika_butsuri_kagaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_butsuri_kagaku-050",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "力",
+      "prompt": "浮力の向きは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "浮力は常に上向きです。",
+      "choices": [
+        {
+          "value": "下向き",
+          "display": "下向き"
+        },
+        {
+          "value": "上向き",
+          "display": "上向き"
+        },
+        {
+          "value": "横だけ",
+          "display": "横だけ"
+        }
+      ],
+      "answer": "上向き",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・力",
+        "sourceFile": "nyushi_rika_butsuri_kagaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_butsuri_kagaku-051",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "力",
+      "prompt": "上面と下面を水平にして沈めた直方体の浮力は、どの力から生じる？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "上下面は水平で同じ面積です。下面は上面より水圧が大きく、下面を上向きに押す力が上面を下向きに押す力を上回ります。その力の差が浮力です。",
+      "choices": [
+        {
+          "value": "上面と下面に水が及ぼす力の差",
+          "display": "上面と下面に水が及ぼす力の差"
+        },
+        {
+          "value": "直方体の重さ",
+          "display": "直方体の重さ"
+        },
+        {
+          "value": "水の温度差",
+          "display": "水の温度差"
+        }
+      ],
+      "answer": "上面と下面に水が及ぼす力の差",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・力",
+        "sourceFile": "nyushi_rika_butsuri_kagaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_butsuri_kagaku-052",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "力",
+      "prompt": "てこの釣り合いは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "回転のつり合いで力とうで長さの積が関係します。",
+      "choices": [
+        {
+          "value": "力×うで長さ",
+          "display": "力×うで長さ"
+        },
+        {
+          "value": "質量だけ",
+          "display": "質量だけ"
+        },
+        {
+          "value": "電流",
+          "display": "電流"
+        }
+      ],
+      "answer": "力×うで長さ",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・力",
+        "sourceFile": "nyushi_rika_butsuri_kagaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_butsuri_kagaku-053",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "力",
+      "prompt": "重心が低いと？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "重心が低いほど、物体は倒れにくく安定します。",
+      "choices": [
+        {
+          "value": "倒れやすい",
+          "display": "倒れやすい"
+        },
+        {
+          "value": "安定",
+          "display": "安定"
+        },
+        {
+          "value": "軽い",
+          "display": "軽い"
+        }
+      ],
+      "answer": "安定",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・力",
+        "sourceFile": "nyushi_rika_butsuri_kagaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_butsuri_kagaku-054",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "力",
+      "prompt": "合力が0の物体の運動は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "合力が0なら、静止または等速直線運動を続けます。",
+      "choices": [
+        {
+          "value": "必ず加速する",
+          "display": "必ず加速する"
+        },
+        {
+          "value": "静止または等速直線運動",
+          "display": "静止または等速直線運動"
+        },
+        {
+          "value": "必ず停止する",
+          "display": "必ず停止する"
+        }
+      ],
+      "answer": "静止または等速直線運動",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・力",
+        "sourceFile": "nyushi_rika_butsuri_kagaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_butsuri_kagaku-055",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "力",
+      "prompt": "作用反作用は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "2力は大きさが等しく向きが反対です。",
+      "choices": [
+        {
+          "value": "大きさ等・向き反対",
+          "display": "大きさ等・向き反対"
+        },
+        {
+          "value": "向き同じ",
+          "display": "向き同じ"
+        },
+        {
+          "value": "力ゼロ",
+          "display": "力ゼロ"
+        }
+      ],
+      "answer": "大きさ等・向き反対",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・力",
+        "sourceFile": "nyushi_rika_butsuri_kagaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_butsuri_kagaku-056",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "力",
+      "prompt": "フックの法則は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "弾性限界内ではのびに比例します。",
+      "choices": [
+        {
+          "value": "力一定",
+          "display": "力一定"
+        },
+        {
+          "value": "のびと力が比例",
+          "display": "のびと力が比例"
+        },
+        {
+          "value": "温度のみ",
+          "display": "温度のみ"
+        }
+      ],
+      "answer": "のびと力が比例",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・力",
+        "sourceFile": "nyushi_rika_butsuri_kagaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_butsuri_kagaku-057",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "力",
+      "prompt": "動滑車の効果は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "距離と引き換えに力を小さくできます。",
+      "choices": [
+        {
+          "value": "質量減",
+          "display": "質量減"
+        },
+        {
+          "value": "摩擦消去",
+          "display": "摩擦消去"
+        },
+        {
+          "value": "力を小さく",
+          "display": "力を小さく"
+        }
+      ],
+      "answer": "力を小さく",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・力",
+        "sourceFile": "nyushi_rika_butsuri_kagaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_butsuri_kagaku-058",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "力",
+      "prompt": "エアバッグの効果は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "時間をかけて平均の力を小さくします。",
+      "choices": [
+        {
+          "value": "止める時間を延ばす",
+          "display": "止める時間を延ばす"
+        },
+        {
+          "value": "重さ減",
+          "display": "重さ減"
+        },
+        {
+          "value": "摩擦増",
+          "display": "摩擦増"
+        }
+      ],
+      "answer": "止める時間を延ばす",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・力",
+        "sourceFile": "nyushi_rika_butsuri_kagaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_butsuri_kagaku-059",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "力",
+      "prompt": "圧力を下げるには？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "同じ力なら面積を広げると圧力は下がります。",
+      "choices": [
+        {
+          "value": "力を大きく",
+          "display": "力を大きく"
+        },
+        {
+          "value": "面積を大きく",
+          "display": "面積を大きく"
+        },
+        {
+          "value": "深くする",
+          "display": "深くする"
+        }
+      ],
+      "answer": "面積を大きく",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・力",
+        "sourceFile": "nyushi_rika_butsuri_kagaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_butsuri_kagaku-060",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "力",
+      "prompt": "くさびで石を割るのは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "細い先で力を集中させます。",
+      "choices": [
+        {
+          "value": "摩擦消去",
+          "display": "摩擦消去"
+        },
+        {
+          "value": "浮力",
+          "display": "浮力"
+        },
+        {
+          "value": "圧力集中",
+          "display": "圧力集中"
+        }
+      ],
+      "answer": "圧力集中",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・力",
+        "sourceFile": "nyushi_rika_butsuri_kagaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_butsuri_kagaku-061",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "力",
+      "prompt": "真空に近い落下は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "空気抵抗がなければ同時に落ちます。",
+      "choices": [
+        {
+          "value": "同時に落ちる",
+          "display": "同時に落ちる"
+        },
+        {
+          "value": "重い方だけ",
+          "display": "重い方だけ"
+        },
+        {
+          "value": "軽い方だけ",
+          "display": "軽い方だけ"
+        }
+      ],
+      "answer": "同時に落ちる",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・力",
+        "sourceFile": "nyushi_rika_butsuri_kagaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_butsuri_kagaku-062",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "力",
+      "prompt": "つり合いの条件は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "はたらく力の合力がゼロならつり合いです。",
+      "choices": [
+        {
+          "value": "速度ゼロだけ",
+          "display": "速度ゼロだけ"
+        },
+        {
+          "value": "合力ゼロ",
+          "display": "合力ゼロ"
+        },
+        {
+          "value": "熱平衡",
+          "display": "熱平衡"
+        }
+      ],
+      "answer": "合力ゼロ",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・力",
+        "sourceFile": "nyushi_rika_butsuri_kagaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_butsuri_kagaku-063",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "力",
+      "prompt": "非接触力の例は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "重力や磁力は離れていてもはたらきます。",
+      "choices": [
+        {
+          "value": "手の力",
+          "display": "手の力"
+        },
+        {
+          "value": "支持力",
+          "display": "支持力"
+        },
+        {
+          "value": "重力",
+          "display": "重力"
+        }
+      ],
+      "answer": "重力",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・力",
+        "sourceFile": "nyushi_rika_butsuri_kagaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_butsuri_kagaku-064",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "力",
+      "prompt": "接触力の例は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "物体が触れ合うときの力です。",
+      "choices": [
+        {
+          "value": "支持力",
+          "display": "支持力"
+        },
+        {
+          "value": "重力だけ",
+          "display": "重力だけ"
+        },
+        {
+          "value": "地球引力のみ",
+          "display": "地球引力のみ"
+        }
+      ],
+      "answer": "支持力",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・力",
+        "sourceFile": "nyushi_rika_butsuri_kagaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_butsuri_kagaku-065",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "力",
+      "prompt": "密度とは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "1cm³あたりの質量です。",
+      "choices": [
+        {
+          "value": "体積÷質量",
+          "display": "体積÷質量"
+        },
+        {
+          "value": "単位体積の質量",
+          "display": "単位体積の質量"
+        },
+        {
+          "value": "力÷面積",
+          "display": "力÷面積"
+        }
+      ],
+      "answer": "単位体積の質量",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・力",
+        "sourceFile": "nyushi_rika_butsuri_kagaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_butsuri_kagaku-066",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "力",
+      "prompt": "沈む条件は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "物体の密度が水より大きいと沈みます。",
+      "choices": [
+        {
+          "value": "常に沈む",
+          "display": "常に沈む"
+        },
+        {
+          "value": "軽いから",
+          "display": "軽いから"
+        },
+        {
+          "value": "物体密度>水",
+          "display": "物体密度>水"
+        }
+      ],
+      "answer": "物体密度>水",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・力",
+        "sourceFile": "nyushi_rika_butsuri_kagaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_butsuri_kagaku-067",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "電流と磁界",
+      "prompt": "電流の単位は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "電流の単位はAです。",
+      "choices": [
+        {
+          "value": "アンペア",
+          "display": "アンペア"
+        },
+        {
+          "value": "ボルト",
+          "display": "ボルト"
+        },
+        {
+          "value": "オーム",
+          "display": "オーム"
+        }
+      ],
+      "answer": "アンペア",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・電流と磁界",
+        "sourceFile": "nyushi_rika_butsuri_kagaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_butsuri_kagaku-068",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "電流と磁界",
+      "prompt": "電圧の単位は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "電圧の単位はVです。",
+      "choices": [
+        {
+          "value": "アンペア",
+          "display": "アンペア"
+        },
+        {
+          "value": "ボルト",
+          "display": "ボルト"
+        },
+        {
+          "value": "ワット",
+          "display": "ワット"
+        }
+      ],
+      "answer": "ボルト",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・電流と磁界",
+        "sourceFile": "nyushi_rika_butsuri_kagaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_butsuri_kagaku-069",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "電流と磁界",
+      "prompt": "抵抗の単位は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "抵抗の単位はΩです。",
+      "choices": [
+        {
+          "value": "ジュール",
+          "display": "ジュール"
+        },
+        {
+          "value": "ヘルツ",
+          "display": "ヘルツ"
+        },
+        {
+          "value": "オーム",
+          "display": "オーム"
+        }
+      ],
+      "answer": "オーム",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・電流と磁界",
+        "sourceFile": "nyushi_rika_butsuri_kagaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_butsuri_kagaku-070",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "電流と磁界",
+      "prompt": "オームの法則は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "電圧は電流×抵抗です。",
+      "choices": [
+        {
+          "value": "V=IR",
+          "display": "V=IR"
+        },
+        {
+          "value": "I=PR",
+          "display": "I=PR"
+        },
+        {
+          "value": "R=VI",
+          "display": "R=VI"
+        }
+      ],
+      "answer": "V=IR",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・電流と磁界",
+        "sourceFile": "nyushi_rika_butsuri_kagaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_butsuri_kagaku-071",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "電流と磁界",
+      "prompt": "直列回路で各抵抗器に加わる電圧を足すと、何に等しい？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "直列回路では、各部分の電圧を足すと電源の電圧になります。",
+      "choices": [
+        {
+          "value": "電源の電圧",
+          "display": "電源の電圧"
+        },
+        {
+          "value": "常に0 V",
+          "display": "常に0 V"
+        },
+        {
+          "value": "最大の抵抗器の電圧だけ",
+          "display": "最大の抵抗器の電圧だけ"
+        }
+      ],
+      "answer": "電源の電圧",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・差し替え問題",
+        "sourceFile": "nyushi_rika_butsuri_kagaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_butsuri_kagaku-072",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "電流と磁界",
+      "prompt": "並列回路で、電源を流れる電流は枝の電流とどうなる？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "並列回路では、電源を流れる電流は枝分かれした各電流の和です。",
+      "choices": [
+        {
+          "value": "枝の電流を足した大きさ",
+          "display": "枝の電流を足した大きさ"
+        },
+        {
+          "value": "どの枝の電流よりも必ず小さい",
+          "display": "どの枝の電流よりも必ず小さい"
+        },
+        {
+          "value": "どの枝の電流とも無関係",
+          "display": "どの枝の電流とも無関係"
+        }
+      ],
+      "answer": "枝の電流を足した大きさ",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・差し替え問題",
+        "sourceFile": "nyushi_rika_butsuri_kagaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_butsuri_kagaku-073",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "電流と磁界",
+      "prompt": "金属の中で電流を運ぶ粒子は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "金属中では自由電子が移動して電流を運びます。",
+      "choices": [
+        {
+          "value": "自由電子",
+          "display": "自由電子"
+        },
+        {
+          "value": "陽子",
+          "display": "陽子"
+        },
+        {
+          "value": "中性子",
+          "display": "中性子"
+        }
+      ],
+      "answer": "自由電子",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・電流と磁界",
+        "sourceFile": "nyushi_rika_butsuri_kagaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_butsuri_kagaku-074",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "電流と磁界",
+      "prompt": "電池の外の導線では、電流はどちら向きに流れる？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "導線では、電流は電池の＋極から－極へ流れます。",
+      "choices": [
+        {
+          "value": "－から＋へ",
+          "display": "－から＋へ"
+        },
+        {
+          "value": "＋から－へ",
+          "display": "＋から－へ"
+        },
+        {
+          "value": "向き不定",
+          "display": "向き不定"
+        }
+      ],
+      "answer": "＋から－へ",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・電流と磁界",
+        "sourceFile": "nyushi_rika_butsuri_kagaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_butsuri_kagaku-075",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "電流と磁界",
+      "prompt": "電磁石の強さを上げるには？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "コイルの巻き数や電流で強くできます。",
+      "choices": [
+        {
+          "value": "線を細く",
+          "display": "線を細く"
+        },
+        {
+          "value": "電流を減らす",
+          "display": "電流を減らす"
+        },
+        {
+          "value": "巻き数を増やす",
+          "display": "巻き数を増やす"
+        }
+      ],
+      "answer": "巻き数を増やす",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・電流と磁界",
+        "sourceFile": "nyushi_rika_butsuri_kagaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_butsuri_kagaku-076",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "電流と磁界",
+      "prompt": "モーターでコイルが回るのは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "磁界の中で電流が力を受けるためです。",
+      "choices": [
+        {
+          "value": "磁界と電流",
+          "display": "磁界と電流"
+        },
+        {
+          "value": "摩擦のみ",
+          "display": "摩擦のみ"
+        },
+        {
+          "value": "重力",
+          "display": "重力"
+        }
+      ],
+      "answer": "磁界と電流",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・電流と磁界",
+        "sourceFile": "nyushi_rika_butsuri_kagaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_butsuri_kagaku-077",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "電流と磁界",
+      "prompt": "発電機の原理は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "コイルと磁界の相対運動で電流が生じます。",
+      "choices": [
+        {
+          "value": "化学変化だけ",
+          "display": "化学変化だけ"
+        },
+        {
+          "value": "電磁誘導",
+          "display": "電磁誘導"
+        },
+        {
+          "value": "摩擦",
+          "display": "摩擦"
+        }
+      ],
+      "answer": "電磁誘導",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・電流と磁界",
+        "sourceFile": "nyushi_rika_butsuri_kagaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_butsuri_kagaku-078",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "電流と磁界",
+      "prompt": "変圧器で変えるのは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "コイル比で電圧を変えます。",
+      "choices": [
+        {
+          "value": "電荷",
+          "display": "電荷"
+        },
+        {
+          "value": "質量",
+          "display": "質量"
+        },
+        {
+          "value": "電圧",
+          "display": "電圧"
+        }
+      ],
+      "answer": "電圧",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・電流と磁界",
+        "sourceFile": "nyushi_rika_butsuri_kagaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_butsuri_kagaku-079",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "電流と磁界",
+      "prompt": "交流の特徴は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "家庭用コンセントは交流です。",
+      "choices": [
+        {
+          "value": "向きが周期的に変わる",
+          "display": "向きが周期的に変わる"
+        },
+        {
+          "value": "常に一定",
+          "display": "常に一定"
+        },
+        {
+          "value": "直流のみ",
+          "display": "直流のみ"
+        }
+      ],
+      "answer": "向きが周期的に変わる",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・電流と磁界",
+        "sourceFile": "nyushi_rika_butsuri_kagaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_butsuri_kagaku-080",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "電流と磁界",
+      "prompt": "直流の例は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "乾電池は向きが変わらない直流です。",
+      "choices": [
+        {
+          "value": "家庭コンセント",
+          "display": "家庭コンセント"
+        },
+        {
+          "value": "乾電池",
+          "display": "乾電池"
+        },
+        {
+          "value": "変電所出力",
+          "display": "変電所出力"
+        }
+      ],
+      "answer": "乾電池",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・電流と磁界",
+        "sourceFile": "nyushi_rika_butsuri_kagaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_butsuri_kagaku-081",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "電流と磁界",
+      "prompt": "ヒューズの役割は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "電流が大きすぎると溶けて回路を切ります。",
+      "choices": [
+        {
+          "value": "電圧上げ",
+          "display": "電圧上げ"
+        },
+        {
+          "value": "発光",
+          "display": "発光"
+        },
+        {
+          "value": "過電流で切る",
+          "display": "過電流で切る"
+        }
+      ],
+      "answer": "過電流で切る",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・電流と磁界",
+        "sourceFile": "nyushi_rika_butsuri_kagaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_butsuri_kagaku-082",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "電流と磁界",
+      "prompt": "導体の特徴は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "導体は電気を通しやすい物質です。",
+      "choices": [
+        {
+          "value": "電気を通しやすい",
+          "display": "電気を通しやすい"
+        },
+        {
+          "value": "通さない",
+          "display": "通さない"
+        },
+        {
+          "value": "常に磁石",
+          "display": "常に磁石"
+        }
+      ],
+      "answer": "電気を通しやすい",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・電流と磁界",
+        "sourceFile": "nyushi_rika_butsuri_kagaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_butsuri_kagaku-083",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "電流と磁界",
+      "prompt": "絶縁体の例は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "ゴムやガラスは絶縁体です。",
+      "choices": [
+        {
+          "value": "銅",
+          "display": "銅"
+        },
+        {
+          "value": "ゴム",
+          "display": "ゴム"
+        },
+        {
+          "value": "鉄",
+          "display": "鉄"
+        }
+      ],
+      "answer": "ゴム",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・電流と磁界",
+        "sourceFile": "nyushi_rika_butsuri_kagaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_butsuri_kagaku-084",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "電流と磁界",
+      "prompt": "避雷針の役割は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "高い所から大地へ電荷を逃がします。",
+      "choices": [
+        {
+          "value": "雷を増やす",
+          "display": "雷を増やす"
+        },
+        {
+          "value": "光る",
+          "display": "光る"
+        },
+        {
+          "value": "電気を逃がす",
+          "display": "電気を逃がす"
+        }
+      ],
+      "answer": "電気を逃がす",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・電流と磁界",
+        "sourceFile": "nyushi_rika_butsuri_kagaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_butsuri_kagaku-085",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "電流と磁界",
+      "prompt": "電流が磁界をつくる実験は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "コイルに電流を流すと磁界ができます。",
+      "choices": [
+        {
+          "value": "コイルとコンパス",
+          "display": "コイルとコンパス"
+        },
+        {
+          "value": "比重",
+          "display": "比重"
+        },
+        {
+          "value": "蒸散",
+          "display": "蒸散"
+        }
+      ],
+      "answer": "コイルとコンパス",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・電流と磁界",
+        "sourceFile": "nyushi_rika_butsuri_kagaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_butsuri_kagaku-086",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "電流と磁界",
+      "prompt": "右ねじの法則は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "コイルの電流と磁界の向きの関係です。",
+      "choices": [
+        {
+          "value": "電圧と電流",
+          "display": "電圧と電流"
+        },
+        {
+          "value": "電流と磁界の向き",
+          "display": "電流と磁界の向き"
+        },
+        {
+          "value": "力と距離",
+          "display": "力と距離"
+        }
+      ],
+      "answer": "電流と磁界の向き",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・電流と磁界",
+        "sourceFile": "nyushi_rika_butsuri_kagaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_butsuri_kagaku-087",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "電流と磁界",
+      "prompt": "LEDが光る条件は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "ダイオードなので向きに注意します。",
+      "choices": [
+        {
+          "value": "交流のみ",
+          "display": "交流のみ"
+        },
+        {
+          "value": "電流ゼロ",
+          "display": "電流ゼロ"
+        },
+        {
+          "value": "正しい向きに電流",
+          "display": "正しい向きに電流"
+        }
+      ],
+      "answer": "正しい向きに電流",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・電流と磁界",
+        "sourceFile": "nyushi_rika_butsuri_kagaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_butsuri_kagaku-088",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "電流と磁界",
+      "prompt": "省エネ照明の例は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "LEDは効率が高く省エネです。",
+      "choices": [
+        {
+          "value": "LED",
+          "display": "LED"
+        },
+        {
+          "value": "白熱電球のみ",
+          "display": "白熱電球のみ"
+        },
+        {
+          "value": "ロウソク",
+          "display": "ロウソク"
+        }
+      ],
+      "answer": "LED",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・電流と磁界",
+        "sourceFile": "nyushi_rika_butsuri_kagaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_butsuri_kagaku-089",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "運動とエネルギー",
+      "prompt": "仕事の単位は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "仕事の単位はJです。",
+      "choices": [
+        {
+          "value": "ニュートン",
+          "display": "ニュートン"
+        },
+        {
+          "value": "ジュール",
+          "display": "ジュール"
+        },
+        {
+          "value": "パスカル",
+          "display": "パスカル"
+        }
+      ],
+      "answer": "ジュール",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・運動とエネルギー",
+        "sourceFile": "nyushi_rika_butsuri_kagaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_butsuri_kagaku-090",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "運動とエネルギー",
+      "prompt": "物体に加えた力の向きに移動したとき、力は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "力の向きに物体が移動すると、その力は物体に仕事をします。",
+      "choices": [
+        {
+          "value": "物体に仕事をした",
+          "display": "物体に仕事をした"
+        },
+        {
+          "value": "仕事は0",
+          "display": "仕事は0"
+        },
+        {
+          "value": "物体の質量を増やした",
+          "display": "物体の質量を増やした"
+        }
+      ],
+      "answer": "物体に仕事をした",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・運動とエネルギー",
+        "sourceFile": "nyushi_rika_butsuri_kagaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_butsuri_kagaku-091",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "運動とエネルギー",
+      "prompt": "運動エネルギーは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "質量と速さに関わるエネルギーです。",
+      "choices": [
+        {
+          "value": "動く物のエネルギー",
+          "display": "動く物のエネルギー"
+        },
+        {
+          "value": "高さのエネルギー",
+          "display": "高さのエネルギー"
+        },
+        {
+          "value": "熱だけ",
+          "display": "熱だけ"
+        }
+      ],
+      "answer": "動く物のエネルギー",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・運動とエネルギー",
+        "sourceFile": "nyushi_rika_butsuri_kagaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_butsuri_kagaku-092",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "運動とエネルギー",
+      "prompt": "位置エネルギーは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "高い所にある物体のエネルギーです。",
+      "choices": [
+        {
+          "value": "速さのみ",
+          "display": "速さのみ"
+        },
+        {
+          "value": "高さのエネルギー",
+          "display": "高さのエネルギー"
+        },
+        {
+          "value": "電気",
+          "display": "電気"
+        }
+      ],
+      "answer": "高さのエネルギー",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・運動とエネルギー",
+        "sourceFile": "nyushi_rika_butsuri_kagaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_butsuri_kagaku-093",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "運動とエネルギー",
+      "prompt": "摩擦がなく、重力やばねの力だけが仕事をするとき、力学的エネルギーは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "重力やばねの力だけが仕事をする場合、運動エネルギーと位置エネルギーの和は一定です。",
+      "choices": [
+        {
+          "value": "一定に保たれる",
+          "display": "一定に保たれる"
+        },
+        {
+          "value": "時間とともに必ず減る",
+          "display": "時間とともに必ず減る"
+        },
+        {
+          "value": "時間とともに必ず増える",
+          "display": "時間とともに必ず増える"
+        }
+      ],
+      "answer": "一定に保たれる",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・運動とエネルギー",
+        "sourceFile": "nyushi_rika_butsuri_kagaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_butsuri_kagaku-094",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "運動とエネルギー",
+      "prompt": "単振り子が最低点で最大なのは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "速さ最大で運動エネルギーが最大です。",
+      "choices": [
+        {
+          "value": "運動エネルギー",
+          "display": "運動エネルギー"
+        },
+        {
+          "value": "位置エネルギー",
+          "display": "位置エネルギー"
+        },
+        {
+          "value": "摩擦",
+          "display": "摩擦"
+        }
+      ],
+      "answer": "運動エネルギー",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・運動とエネルギー",
+        "sourceFile": "nyushi_rika_butsuri_kagaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_butsuri_kagaku-095",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "運動とエネルギー",
+      "prompt": "高低差のあるコースでは、最高点での重力による位置エネルギーはコース内で？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "同じ物体なら、重力による位置エネルギーは高さが高いほど大きくなります。高低差のあるコースの最高点で最大です。",
+      "choices": [
+        {
+          "value": "最大",
+          "display": "最大"
+        },
+        {
+          "value": "最小",
+          "display": "最小"
+        },
+        {
+          "value": "一定",
+          "display": "一定"
+        }
+      ],
+      "answer": "最大",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・運動とエネルギー",
+        "sourceFile": "nyushi_rika_butsuri_kagaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_butsuri_kagaku-096",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "運動とエネルギー",
+      "prompt": "記録タイマーの打点間隔が短いのは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "テープ上で間隔が短いほどゆっくり進んでいます。",
+      "choices": [
+        {
+          "value": "速い運動",
+          "display": "速い運動"
+        },
+        {
+          "value": "停止",
+          "display": "停止"
+        },
+        {
+          "value": "遅い運動",
+          "display": "遅い運動"
+        }
+      ],
+      "answer": "遅い運動",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・運動とエネルギー",
+        "sourceFile": "nyushi_rika_butsuri_kagaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_butsuri_kagaku-097",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "運動とエネルギー",
+      "prompt": "等速直線運動は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "速さと向きが変わらない運動です。",
+      "choices": [
+        {
+          "value": "速さ一定",
+          "display": "速さ一定"
+        },
+        {
+          "value": "加速",
+          "display": "加速"
+        },
+        {
+          "value": "停止のみ",
+          "display": "停止のみ"
+        }
+      ],
+      "answer": "速さ一定",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・運動とエネルギー",
+        "sourceFile": "nyushi_rika_butsuri_kagaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_butsuri_kagaku-098",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "運動とエネルギー",
+      "prompt": "加速度とは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "加速度は単位時間あたりの速度の変化です。速さだけでなく、向きだけが変わる場合も含みます。",
+      "choices": [
+        {
+          "value": "単位時間あたりの速度の変化",
+          "display": "単位時間あたりの速度の変化"
+        },
+        {
+          "value": "物体にはたらく力の大きさ",
+          "display": "物体にはたらく力の大きさ"
+        },
+        {
+          "value": "物体の質量",
+          "display": "物体の質量"
+        }
+      ],
+      "answer": "単位時間あたりの速度の変化",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・運動とエネルギー",
+        "sourceFile": "nyushi_rika_butsuri_kagaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_butsuri_kagaku-099",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "運動とエネルギー",
+      "prompt": "自由落下で増えるのは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "落下中は速さが増えます。",
+      "choices": [
+        {
+          "value": "質量",
+          "display": "質量"
+        },
+        {
+          "value": "密度",
+          "display": "密度"
+        },
+        {
+          "value": "速さ",
+          "display": "速さ"
+        }
+      ],
+      "answer": "速さ",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・運動とエネルギー",
+        "sourceFile": "nyushi_rika_butsuri_kagaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_butsuri_kagaku-100",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "運動とエネルギー",
+      "prompt": "水平面上を動く物体に水平な力がないときは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "水平方向の合力が0なら、水平方向の速度は変わりません。",
+      "choices": [
+        {
+          "value": "等速直線運動",
+          "display": "等速直線運動"
+        },
+        {
+          "value": "必ず加速する",
+          "display": "必ず加速する"
+        },
+        {
+          "value": "必ず停止する",
+          "display": "必ず停止する"
+        }
+      ],
+      "answer": "等速直線運動",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・運動とエネルギー",
+        "sourceFile": "nyushi_rika_butsuri_kagaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_butsuri_kagaku-101",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "運動とエネルギー",
+      "prompt": "エネルギー変換の例は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "電池の化学エネルギーが光になります。",
+      "choices": [
+        {
+          "value": "質量→体積",
+          "display": "質量→体積"
+        },
+        {
+          "value": "電池→光",
+          "display": "電池→光"
+        },
+        {
+          "value": "圧力→面積",
+          "display": "圧力→面積"
+        }
+      ],
+      "answer": "電池→光",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・運動とエネルギー",
+        "sourceFile": "nyushi_rika_butsuri_kagaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_butsuri_kagaku-102",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "運動とエネルギー",
+      "prompt": "水力発電は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "水の位置エネルギーが電気になります。",
+      "choices": [
+        {
+          "value": "熱→音",
+          "display": "熱→音"
+        },
+        {
+          "value": "磁→光",
+          "display": "磁→光"
+        },
+        {
+          "value": "位置→電気",
+          "display": "位置→電気"
+        }
+      ],
+      "answer": "位置→電気",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・運動とエネルギー",
+        "sourceFile": "nyushi_rika_butsuri_kagaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_butsuri_kagaku-103",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "運動とエネルギー",
+      "prompt": "摩擦で失われるのは主に？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "摩擦で熱となり運動エネルギーが減ります。",
+      "choices": [
+        {
+          "value": "運動エネルギー",
+          "display": "運動エネルギー"
+        },
+        {
+          "value": "質量",
+          "display": "質量"
+        },
+        {
+          "value": "電荷",
+          "display": "電荷"
+        }
+      ],
+      "answer": "運動エネルギー",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・運動とエネルギー",
+        "sourceFile": "nyushi_rika_butsuri_kagaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_butsuri_kagaku-104",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "運動とエネルギー",
+      "prompt": "パワーの単位は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "仕事の率はWです。",
+      "choices": [
+        {
+          "value": "ジュール",
+          "display": "ジュール"
+        },
+        {
+          "value": "ワット",
+          "display": "ワット"
+        },
+        {
+          "value": "ボルト",
+          "display": "ボルト"
+        }
+      ],
+      "answer": "ワット",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・運動とエネルギー",
+        "sourceFile": "nyushi_rika_butsuri_kagaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_butsuri_kagaku-105",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "運動とエネルギー",
+      "prompt": "仕事率が大きいとは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "単位時間の仕事が大きいです。",
+      "choices": [
+        {
+          "value": "仕事ゼロ",
+          "display": "仕事ゼロ"
+        },
+        {
+          "value": "力ゼロ",
+          "display": "力ゼロ"
+        },
+        {
+          "value": "短時間で多くの仕事",
+          "display": "短時間で多くの仕事"
+        }
+      ],
+      "answer": "短時間で多くの仕事",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・運動とエネルギー",
+        "sourceFile": "nyushi_rika_butsuri_kagaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_butsuri_kagaku-106",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "運動とエネルギー",
+      "prompt": "リンゴが落ちるのは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "重力が下向きにはたらきます。",
+      "choices": [
+        {
+          "value": "重力",
+          "display": "重力"
+        },
+        {
+          "value": "磁力のみ",
+          "display": "磁力のみ"
+        },
+        {
+          "value": "浮力",
+          "display": "浮力"
+        }
+      ],
+      "answer": "重力",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・運動とエネルギー",
+        "sourceFile": "nyushi_rika_butsuri_kagaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_butsuri_kagaku-107",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "運動とエネルギー",
+      "prompt": "エレベーター上昇で増えるのは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "高さが増え位置エネルギーが増えます。",
+      "choices": [
+        {
+          "value": "速さのみ",
+          "display": "速さのみ"
+        },
+        {
+          "value": "位置エネルギー",
+          "display": "位置エネルギー"
+        },
+        {
+          "value": "電流",
+          "display": "電流"
+        }
+      ],
+      "answer": "位置エネルギー",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・運動とエネルギー",
+        "sourceFile": "nyushi_rika_butsuri_kagaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_butsuri_kagaku-108",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "運動とエネルギー",
+      "prompt": "風力発電は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "風の運動エネルギーが電気に変わります。",
+      "choices": [
+        {
+          "value": "光→熱",
+          "display": "光→熱"
+        },
+        {
+          "value": "音→電気",
+          "display": "音→電気"
+        },
+        {
+          "value": "運動→電気",
+          "display": "運動→電気"
+        }
+      ],
+      "answer": "運動→電気",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・運動とエネルギー",
+        "sourceFile": "nyushi_rika_butsuri_kagaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_butsuri_kagaku-109",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "運動とエネルギー",
+      "prompt": "止まった球を押すと？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "仕事が運動エネルギーになります。",
+      "choices": [
+        {
+          "value": "運動エネルギー増",
+          "display": "運動エネルギー増"
+        },
+        {
+          "value": "位置のみ増",
+          "display": "位置のみ増"
+        },
+        {
+          "value": "電荷増",
+          "display": "電荷増"
+        }
+      ],
+      "answer": "運動エネルギー増",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・運動とエネルギー",
+        "sourceFile": "nyushi_rika_butsuri_kagaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_butsuri_kagaku-110",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "運動とエネルギー",
+      "prompt": "振り子が高い点で止まるのは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "最高点で一瞬速さはゼロです。",
+      "choices": [
+        {
+          "value": "力ゼロ",
+          "display": "力ゼロ"
+        },
+        {
+          "value": "速さゼロ",
+          "display": "速さゼロ"
+        },
+        {
+          "value": "圧力ゼロ",
+          "display": "圧力ゼロ"
+        }
+      ],
+      "answer": "速さゼロ",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・運動とエネルギー",
+        "sourceFile": "nyushi_rika_butsuri_kagaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_butsuri_kagaku-111",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "物質の性質",
+      "prompt": "同じ温度で比べると、最も自由に動き回る分子はどの状態？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "同じ温度なら平均運動エネルギーは同じですが、気体の分子は最も自由に動き回れます。",
+      "choices": [
+        {
+          "value": "固体",
+          "display": "固体"
+        },
+        {
+          "value": "液体",
+          "display": "液体"
+        },
+        {
+          "value": "気体",
+          "display": "気体"
+        }
+      ],
+      "answer": "気体",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・物質の性質",
+        "sourceFile": "nyushi_rika_butsuri_kagaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_butsuri_kagaku-112",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "物質の性質",
+      "prompt": "固体の特徴は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "固体は形と体積が一定です。",
+      "choices": [
+        {
+          "value": "形と体積一定",
+          "display": "形と体積一定"
+        },
+        {
+          "value": "体積だけ変わる",
+          "display": "体積だけ変わる"
+        },
+        {
+          "value": "流れやすい",
+          "display": "流れやすい"
+        }
+      ],
+      "answer": "形と体積一定",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・物質の性質",
+        "sourceFile": "nyushi_rika_butsuri_kagaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_butsuri_kagaku-113",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "物質の性質",
+      "prompt": "液体の特徴は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "液体は容器の形に合わせますが体積はほぼ一定です。",
+      "choices": [
+        {
+          "value": "形も体積も一定",
+          "display": "形も体積も一定"
+        },
+        {
+          "value": "体積一定で形変わる",
+          "display": "体積一定で形変わる"
+        },
+        {
+          "value": "分子が離れる",
+          "display": "分子が離れる"
+        }
+      ],
+      "answer": "体積一定で形変わる",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・物質の性質",
+        "sourceFile": "nyushi_rika_butsuri_kagaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_butsuri_kagaku-114",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "物質の性質",
+      "prompt": "気体の特徴は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "気体は広がり形も体積も変わりやすいです。",
+      "choices": [
+        {
+          "value": "固体と同じ",
+          "display": "固体と同じ"
+        },
+        {
+          "value": "液体と同じ",
+          "display": "液体と同じ"
+        },
+        {
+          "value": "形も体積も変わる",
+          "display": "形も体積も変わる"
+        }
+      ],
+      "answer": "形も体積も変わる",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・物質の性質",
+        "sourceFile": "nyushi_rika_butsuri_kagaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_butsuri_kagaku-115",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "物質の性質",
+      "prompt": "融点とは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "固体が液体になる温度です。",
+      "choices": [
+        {
+          "value": "固体→液体",
+          "display": "固体→液体"
+        },
+        {
+          "value": "液体→気体",
+          "display": "液体→気体"
+        },
+        {
+          "value": "固体→気体",
+          "display": "固体→気体"
+        }
+      ],
+      "answer": "固体→液体",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・物質の性質",
+        "sourceFile": "nyushi_rika_butsuri_kagaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_butsuri_kagaku-116",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "物質の性質",
+      "prompt": "沸点とは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "液体が全面的に気体になる温度です。",
+      "choices": [
+        {
+          "value": "固体→液体",
+          "display": "固体→液体"
+        },
+        {
+          "value": "液体→気体",
+          "display": "液体→気体"
+        },
+        {
+          "value": "気体→固体",
+          "display": "気体→固体"
+        }
+      ],
+      "answer": "液体→気体",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・物質の性質",
+        "sourceFile": "nyushi_rika_butsuri_kagaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_butsuri_kagaku-117",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "物質の性質",
+      "prompt": "凝縮とは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "気体が液体になる変化です。",
+      "choices": [
+        {
+          "value": "液体→固体",
+          "display": "液体→固体"
+        },
+        {
+          "value": "固体→気体",
+          "display": "固体→気体"
+        },
+        {
+          "value": "気体→液体",
+          "display": "気体→液体"
+        }
+      ],
+      "answer": "気体→液体",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・物質の性質",
+        "sourceFile": "nyushi_rika_butsuri_kagaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_butsuri_kagaku-118",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "物質の性質",
+      "prompt": "昇華とは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "液体を通らず固体と気体の間で変化します。ドライアイスは固体から気体になります。",
+      "choices": [
+        {
+          "value": "固体→気体",
+          "display": "固体→気体"
+        },
+        {
+          "value": "液体→気体",
+          "display": "液体→気体"
+        },
+        {
+          "value": "液体→固体",
+          "display": "液体→固体"
+        }
+      ],
+      "answer": "固体→気体",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・物質の性質",
+        "sourceFile": "nyushi_rika_butsuri_kagaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_butsuri_kagaku-119",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "物質の性質",
+      "prompt": "周期表の縦の列は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "縦の列は似た性質の元素の族です。",
+      "choices": [
+        {
+          "value": "質量順",
+          "display": "質量順"
+        },
+        {
+          "value": "同じ族",
+          "display": "同じ族"
+        },
+        {
+          "value": "年代順",
+          "display": "年代順"
+        }
+      ],
+      "answer": "同じ族",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・物質の性質",
+        "sourceFile": "nyushi_rika_butsuri_kagaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_butsuri_kagaku-120",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "物質の性質",
+      "prompt": "周期表の横の行は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "周期表では、横の行を周期、縦の列を族と呼びます。",
+      "choices": [
+        {
+          "value": "族",
+          "display": "族"
+        },
+        {
+          "value": "列",
+          "display": "列"
+        },
+        {
+          "value": "周期",
+          "display": "周期"
+        }
+      ],
+      "answer": "周期",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・物質の性質",
+        "sourceFile": "nyushi_rika_butsuri_kagaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_butsuri_kagaku-121",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "物質の性質",
+      "prompt": "希ガスの特徴は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "希ガスは安定で反応しにくいです。",
+      "choices": [
+        {
+          "value": "反応しにくい",
+          "display": "反応しにくい"
+        },
+        {
+          "value": "常に燃える",
+          "display": "常に燃える"
+        },
+        {
+          "value": "金属",
+          "display": "金属"
+        }
+      ],
+      "answer": "反応しにくい",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・物質の性質",
+        "sourceFile": "nyushi_rika_butsuri_kagaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_butsuri_kagaku-122",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "物質の性質",
+      "prompt": "アルカリ金属の特徴は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "ナトリウムなどは水と激しく反応します。",
+      "choices": [
+        {
+          "value": "不活性",
+          "display": "不活性"
+        },
+        {
+          "value": "水と激しく反応",
+          "display": "水と激しく反応"
+        },
+        {
+          "value": "気体",
+          "display": "気体"
+        }
+      ],
+      "answer": "水と激しく反応",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・物質の性質",
+        "sourceFile": "nyushi_rika_butsuri_kagaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_butsuri_kagaku-123",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "物質の性質",
+      "prompt": "ハロゲンの特徴は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "フッ素などは反応性の高い非金属です。",
+      "choices": [
+        {
+          "value": "常に固体",
+          "display": "常に固体"
+        },
+        {
+          "value": "金属",
+          "display": "金属"
+        },
+        {
+          "value": "非金属で反応性高い",
+          "display": "非金属で反応性高い"
+        }
+      ],
+      "answer": "非金属で反応性高い",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・物質の性質",
+        "sourceFile": "nyushi_rika_butsuri_kagaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_butsuri_kagaku-124",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "物質の性質",
+      "prompt": "金属の共通点は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "金属は電気と熱をよく通します。",
+      "choices": [
+        {
+          "value": "電気・熱を通す",
+          "display": "電気・熱を通す"
+        },
+        {
+          "value": "すべて液体",
+          "display": "すべて液体"
+        },
+        {
+          "value": "透明",
+          "display": "透明"
+        }
+      ],
+      "answer": "電気・熱を通す",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・物質の性質",
+        "sourceFile": "nyushi_rika_butsuri_kagaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_butsuri_kagaku-125",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "物質の性質",
+      "prompt": "非金属の例は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "硫黄や酸素は非金属です。",
+      "choices": [
+        {
+          "value": "鉄",
+          "display": "鉄"
+        },
+        {
+          "value": "硫黄",
+          "display": "硫黄"
+        },
+        {
+          "value": "銅",
+          "display": "銅"
+        }
+      ],
+      "answer": "硫黄",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・物質の性質",
+        "sourceFile": "nyushi_rika_butsuri_kagaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_butsuri_kagaku-126",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "物質の性質",
+      "prompt": "混合物の例は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "空気は酸素と窒素などの混合物です。",
+      "choices": [
+        {
+          "value": "水",
+          "display": "水"
+        },
+        {
+          "value": "塩化ナトリウム",
+          "display": "塩化ナトリウム"
+        },
+        {
+          "value": "空気",
+          "display": "空気"
+        }
+      ],
+      "answer": "空気",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・物質の性質",
+        "sourceFile": "nyushi_rika_butsuri_kagaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_butsuri_kagaku-127",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "物質の性質",
+      "prompt": "純物質の例は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "組成が一定な蒸留水は純物質です。",
+      "choices": [
+        {
+          "value": "蒸留水",
+          "display": "蒸留水"
+        },
+        {
+          "value": "牛乳",
+          "display": "牛乳"
+        },
+        {
+          "value": "土",
+          "display": "土"
+        }
+      ],
+      "answer": "蒸留水",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・物質の性質",
+        "sourceFile": "nyushi_rika_butsuri_kagaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_butsuri_kagaku-128",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "物質の性質",
+      "prompt": "気体を密閉容器に入れ、体積一定で温度を上げると圧力は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "密閉容器で体積が一定なら、温度上昇で分子の運動が激しくなり圧力が増します。",
+      "choices": [
+        {
+          "value": "小さくなる",
+          "display": "小さくなる"
+        },
+        {
+          "value": "大きくなる",
+          "display": "大きくなる"
+        },
+        {
+          "value": "変わらない",
+          "display": "変わらない"
+        }
+      ],
+      "answer": "大きくなる",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・物質の性質",
+        "sourceFile": "nyushi_rika_butsuri_kagaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_butsuri_kagaku-129",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "物質の性質",
+      "prompt": "ドライアイスの変化は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "固体の二酸化炭素は昇華します。",
+      "choices": [
+        {
+          "value": "融解",
+          "display": "融解"
+        },
+        {
+          "value": "凝固",
+          "display": "凝固"
+        },
+        {
+          "value": "昇華",
+          "display": "昇華"
+        }
+      ],
+      "answer": "昇華",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・物質の性質",
+        "sourceFile": "nyushi_rika_butsuri_kagaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_butsuri_kagaku-130",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "物質の性質",
+      "prompt": "圧力一定で相変化がないとき、同じ体積の固体・液体・気体を同じ温度幅だけ上げると、体積変化が最も大きいのは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "同じ体積を同じ温度幅だけ上げると、圧力一定では一般に気体の体積変化が最も大きくなります。",
+      "choices": [
+        {
+          "value": "気体",
+          "display": "気体"
+        },
+        {
+          "value": "固体",
+          "display": "固体"
+        },
+        {
+          "value": "液体",
+          "display": "液体"
+        }
+      ],
+      "answer": "気体",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・物質の性質",
+        "sourceFile": "nyushi_rika_butsuri_kagaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_butsuri_kagaku-131",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "物質の性質",
+      "prompt": "状態変化で温度が一定なのは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "融解や沸騰中は温度が一定です。",
+      "choices": [
+        {
+          "value": "単純加熱",
+          "display": "単純加熱"
+        },
+        {
+          "value": "融解中",
+          "display": "融解中"
+        },
+        {
+          "value": "圧縮だけ",
+          "display": "圧縮だけ"
+        }
+      ],
+      "answer": "融解中",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・物質の性質",
+        "sourceFile": "nyushi_rika_butsuri_kagaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_butsuri_kagaku-132",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "物質の性質",
+      "prompt": "霧箱で見るのは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "過飽和蒸気中でイオンの道筋が見えます。",
+      "choices": [
+        {
+          "value": "星",
+          "display": "星"
+        },
+        {
+          "value": "地震波",
+          "display": "地震波"
+        },
+        {
+          "value": "イオンの道筋",
+          "display": "イオンの道筋"
+        }
+      ],
+      "answer": "イオンの道筋",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・物質の性質",
+        "sourceFile": "nyushi_rika_butsuri_kagaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_butsuri_kagaku-133",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "物質の性質",
+      "prompt": "放射線のうち最も透過力が弱いのは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "α線は紙で止まります。",
+      "choices": [
+        {
+          "value": "α線",
+          "display": "α線"
+        },
+        {
+          "value": "γ線",
+          "display": "γ線"
+        },
+        {
+          "value": "中性子",
+          "display": "中性子"
+        }
+      ],
+      "answer": "α線",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・物質の性質",
+        "sourceFile": "nyushi_rika_butsuri_kagaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_butsuri_kagaku-134",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "水溶液",
+      "prompt": "水の溶媒の役割は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "水は多くの物質を溶かす溶媒です。",
+      "choices": [
+        {
+          "value": "燃やす",
+          "display": "燃やす"
+        },
+        {
+          "value": "物質を溶かす",
+          "display": "物質を溶かす"
+        },
+        {
+          "value": "凍らせる",
+          "display": "凍らせる"
+        }
+      ],
+      "answer": "物質を溶かす",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・水溶液",
+        "sourceFile": "nyushi_rika_butsuri_kagaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_butsuri_kagaku-135",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "水溶液",
+      "prompt": "食塩水の溶質は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "食塩水は塩化ナトリウムを溶かしたものです。",
+      "choices": [
+        {
+          "value": "水",
+          "display": "水"
+        },
+        {
+          "value": "酸素",
+          "display": "酸素"
+        },
+        {
+          "value": "塩化ナトリウム",
+          "display": "塩化ナトリウム"
+        }
+      ],
+      "answer": "塩化ナトリウム",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・水溶液",
+        "sourceFile": "nyushi_rika_butsuri_kagaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_butsuri_kagaku-136",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "水溶液",
+      "prompt": "ある温度で、溶質がそれ以上溶けない水溶液は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "飽和水溶液は、その温度で溶質がそれ以上溶けない状態の水溶液です。",
+      "choices": [
+        {
+          "value": "飽和水溶液",
+          "display": "飽和水溶液"
+        },
+        {
+          "value": "不飽和水溶液",
+          "display": "不飽和水溶液"
+        },
+        {
+          "value": "蒸留水",
+          "display": "蒸留水"
+        }
+      ],
+      "answer": "飽和水溶液",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・水溶液",
+        "sourceFile": "nyushi_rika_butsuri_kagaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_butsuri_kagaku-137",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "水溶液",
+      "prompt": "温度を上げると多くの固体の溶解度は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "多くの固体は高温ほど溶けやすくなります。",
+      "choices": [
+        {
+          "value": "必ず減る",
+          "display": "必ず減る"
+        },
+        {
+          "value": "増える",
+          "display": "増える"
+        },
+        {
+          "value": "変わらない",
+          "display": "変わらない"
+        }
+      ],
+      "answer": "増える",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・水溶液",
+        "sourceFile": "nyushi_rika_butsuri_kagaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_butsuri_kagaku-138",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "水溶液",
+      "prompt": "再結晶の目的は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "溶媒を減らし純度を高めます。",
+      "choices": [
+        {
+          "value": "液体化",
+          "display": "液体化"
+        },
+        {
+          "value": "蒸発だけ",
+          "display": "蒸発だけ"
+        },
+        {
+          "value": "純粋な結晶",
+          "display": "純粋な結晶"
+        }
+      ],
+      "answer": "純粋な結晶",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・水溶液",
+        "sourceFile": "nyushi_rika_butsuri_kagaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_butsuri_kagaku-139",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "水溶液",
+      "prompt": "硫酸銅水溶液の色は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "水中の銅(II)イオンが青色の原因です。",
+      "choices": [
+        {
+          "value": "青",
+          "display": "青"
+        },
+        {
+          "value": "赤",
+          "display": "赤"
+        },
+        {
+          "value": "無色",
+          "display": "無色"
+        }
+      ],
+      "answer": "青",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・水溶液",
+        "sourceFile": "nyushi_rika_butsuri_kagaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_butsuri_kagaku-140",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "水溶液",
+      "prompt": "フェノールフタレイン溶液が赤色（赤紫色）になるのは何性？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "フェノールフタレイン溶液は塩基性で赤色から赤紫色になります。",
+      "choices": [
+        {
+          "value": "酸性",
+          "display": "酸性"
+        },
+        {
+          "value": "塩基性",
+          "display": "塩基性"
+        },
+        {
+          "value": "中性",
+          "display": "中性"
+        }
+      ],
+      "answer": "塩基性",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・水溶液",
+        "sourceFile": "nyushi_rika_butsuri_kagaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_butsuri_kagaku-141",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "水溶液",
+      "prompt": "リトマス紙が青→赤になるのは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "酸性で青リトマスが赤に変わります。",
+      "choices": [
+        {
+          "value": "塩基性",
+          "display": "塩基性"
+        },
+        {
+          "value": "中性",
+          "display": "中性"
+        },
+        {
+          "value": "酸性",
+          "display": "酸性"
+        }
+      ],
+      "answer": "酸性",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・水溶液",
+        "sourceFile": "nyushi_rika_butsuri_kagaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_butsuri_kagaku-142",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "水溶液",
+      "prompt": "塩基性の例は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "石灰水は水酸化カルシウムの水溶液です。",
+      "choices": [
+        {
+          "value": "石灰水",
+          "display": "石灰水"
+        },
+        {
+          "value": "塩酸",
+          "display": "塩酸"
+        },
+        {
+          "value": "硫酸",
+          "display": "硫酸"
+        }
+      ],
+      "answer": "石灰水",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・水溶液",
+        "sourceFile": "nyushi_rika_butsuri_kagaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_butsuri_kagaku-143",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "水溶液",
+      "prompt": "酸性の例は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "酢には酢酸が溶けています。",
+      "choices": [
+        {
+          "value": "石灰水",
+          "display": "石灰水"
+        },
+        {
+          "value": "酢酸",
+          "display": "酢酸"
+        },
+        {
+          "value": "水酸化ナトリウム",
+          "display": "水酸化ナトリウム"
+        }
+      ],
+      "answer": "酢酸",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・水溶液",
+        "sourceFile": "nyushi_rika_butsuri_kagaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_butsuri_kagaku-144",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "水溶液",
+      "prompt": "pH7に近いのは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "純水はほぼ中性です。",
+      "choices": [
+        {
+          "value": "強酸",
+          "display": "強酸"
+        },
+        {
+          "value": "強塩基",
+          "display": "強塩基"
+        },
+        {
+          "value": "純水",
+          "display": "純水"
+        }
+      ],
+      "answer": "純水",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・水溶液",
+        "sourceFile": "nyushi_rika_butsuri_kagaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_butsuri_kagaku-145",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "水溶液",
+      "prompt": "混ざらない液体を重ねると、密度が大きい方は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "混ざらない液体では、密度が大きい方が下に沈みます。",
+      "choices": [
+        {
+          "value": "上に浮く",
+          "display": "上に浮く"
+        },
+        {
+          "value": "下に沈む",
+          "display": "下に沈む"
+        },
+        {
+          "value": "必ず蒸発する",
+          "display": "必ず蒸発する"
+        }
+      ],
+      "answer": "下に沈む",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・水溶液",
+        "sourceFile": "nyushi_rika_butsuri_kagaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_butsuri_kagaku-146",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "水溶液",
+      "prompt": "結晶水がある塩の例は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "石膏は結晶水を含みます。",
+      "choices": [
+        {
+          "value": "食塩",
+          "display": "食塩"
+        },
+        {
+          "value": "石膏",
+          "display": "石膏"
+        },
+        {
+          "value": "砂糖",
+          "display": "砂糖"
+        }
+      ],
+      "answer": "石膏",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・水溶液",
+        "sourceFile": "nyushi_rika_butsuri_kagaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_butsuri_kagaku-147",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "水溶液",
+      "prompt": "ろ過で取り除くのは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "不溶物をろ紙で取り除きます。",
+      "choices": [
+        {
+          "value": "溶解したイオン",
+          "display": "溶解したイオン"
+        },
+        {
+          "value": "水そのもの",
+          "display": "水そのもの"
+        },
+        {
+          "value": "不溶性の固体",
+          "display": "不溶性の固体"
+        }
+      ],
+      "answer": "不溶性の固体",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・水溶液",
+        "sourceFile": "nyushi_rika_butsuri_kagaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_butsuri_kagaku-148",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "水溶液",
+      "prompt": "蒸発皿で行うのは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "加熱して溶媒を蒸発させます。",
+      "choices": [
+        {
+          "value": "溶媒を除く",
+          "display": "溶媒を除く"
+        },
+        {
+          "value": "ろ過",
+          "display": "ろ過"
+        },
+        {
+          "value": "冷却",
+          "display": "冷却"
+        }
+      ],
+      "answer": "溶媒を除く",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・水溶液",
+        "sourceFile": "nyushi_rika_butsuri_kagaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_butsuri_kagaku-149",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "水溶液",
+      "prompt": "デシケーターの役割は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "乾燥剤で湿気を防ぎます。",
+      "choices": [
+        {
+          "value": "加熱",
+          "display": "加熱"
+        },
+        {
+          "value": "乾燥保持",
+          "display": "乾燥保持"
+        },
+        {
+          "value": "攪拌",
+          "display": "攪拌"
+        }
+      ],
+      "answer": "乾燥保持",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・水溶液",
+        "sourceFile": "nyushi_rika_butsuri_kagaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_butsuri_kagaku-150",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "水溶液",
+      "prompt": "塩化物イオンを検出するのは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "白い塩化銀の沈殿ができます。",
+      "choices": [
+        {
+          "value": "石灰水",
+          "display": "石灰水"
+        },
+        {
+          "value": "塩酸",
+          "display": "塩酸"
+        },
+        {
+          "value": "硝酸銀水溶液",
+          "display": "硝酸銀水溶液"
+        }
+      ],
+      "answer": "硝酸銀水溶液",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・水溶液",
+        "sourceFile": "nyushi_rika_butsuri_kagaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_butsuri_kagaku-151",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "水溶液",
+      "prompt": "蒸留水の特徴は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "蒸留で不純物を除きます。",
+      "choices": [
+        {
+          "value": "不純物が少ない",
+          "display": "不純物が少ない"
+        },
+        {
+          "value": "塩分多い",
+          "display": "塩分多い"
+        },
+        {
+          "value": "酸性",
+          "display": "酸性"
+        }
+      ],
+      "answer": "不純物が少ない",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・水溶液",
+        "sourceFile": "nyushi_rika_butsuri_kagaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_butsuri_kagaku-152",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "水溶液",
+      "prompt": "塩化銀の沈殿色は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "塩素イオンで白い塩化銀ができます。",
+      "choices": [
+        {
+          "value": "青",
+          "display": "青"
+        },
+        {
+          "value": "白",
+          "display": "白"
+        },
+        {
+          "value": "黒",
+          "display": "黒"
+        }
+      ],
+      "answer": "白",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・水溶液",
+        "sourceFile": "nyushi_rika_butsuri_kagaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_butsuri_kagaku-153",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "水溶液",
+      "prompt": "塩基性の水溶液を見分ける指示薬は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "フェノールフタレインは塩基性の水溶液で赤紫色になります。",
+      "choices": [
+        {
+          "value": "塩酸",
+          "display": "塩酸"
+        },
+        {
+          "value": "酸素",
+          "display": "酸素"
+        },
+        {
+          "value": "フェノールフタレイン",
+          "display": "フェノールフタレイン"
+        }
+      ],
+      "answer": "フェノールフタレイン",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・水溶液",
+        "sourceFile": "nyushi_rika_butsuri_kagaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_butsuri_kagaku-154",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "水溶液",
+      "prompt": "飽和食塩水に塩を入れると？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "飽和なのでこれ以上溶けにくいです。",
+      "choices": [
+        {
+          "value": "溶けにくい",
+          "display": "溶けにくい"
+        },
+        {
+          "value": "すべて溶ける",
+          "display": "すべて溶ける"
+        },
+        {
+          "value": "色が変わる",
+          "display": "色が変わる"
+        }
+      ],
+      "answer": "溶けにくい",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・水溶液",
+        "sourceFile": "nyushi_rika_butsuri_kagaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_butsuri_kagaku-155",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "水溶液",
+      "prompt": "薄い塩酸に青色リトマス紙をつけると？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "酸性の水溶液では青色リトマス紙が赤色になります。",
+      "choices": [
+        {
+          "value": "青色のまま",
+          "display": "青色のまま"
+        },
+        {
+          "value": "赤色になる",
+          "display": "赤色になる"
+        },
+        {
+          "value": "緑色になる",
+          "display": "緑色になる"
+        }
+      ],
+      "answer": "赤色になる",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・水溶液",
+        "sourceFile": "nyushi_rika_butsuri_kagaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_butsuri_kagaku-156",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "水溶液",
+      "prompt": "コロイドの例は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "粒子が中くらいでチンダル現象があります。",
+      "choices": [
+        {
+          "value": "食塩水",
+          "display": "食塩水"
+        },
+        {
+          "value": "砂糖水",
+          "display": "砂糖水"
+        },
+        {
+          "value": "牛乳",
+          "display": "牛乳"
+        }
+      ],
+      "answer": "牛乳",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・水溶液",
+        "sourceFile": "nyushi_rika_butsuri_kagaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_butsuri_kagaku-157",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "化学変化",
+      "prompt": "化学変化の特徴は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "反応して新しい物質ができます。",
+      "choices": [
+        {
+          "value": "新物質ができる",
+          "display": "新物質ができる"
+        },
+        {
+          "value": "形だけ変わる",
+          "display": "形だけ変わる"
+        },
+        {
+          "value": "温度変化なし",
+          "display": "温度変化なし"
+        }
+      ],
+      "answer": "新物質ができる",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・化学変化",
+        "sourceFile": "nyushi_rika_butsuri_kagaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_butsuri_kagaku-158",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "化学変化",
+      "prompt": "物理変化の例は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "状態が変わるだけの変化です。",
+      "choices": [
+        {
+          "value": "鉄のさび",
+          "display": "鉄のさび"
+        },
+        {
+          "value": "氷の融解",
+          "display": "氷の融解"
+        },
+        {
+          "value": "燃焼",
+          "display": "燃焼"
+        }
+      ],
+      "answer": "氷の融解",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・化学変化",
+        "sourceFile": "nyushi_rika_butsuri_kagaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_butsuri_kagaku-159",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "化学変化",
+      "prompt": "燃焼の必要なものは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "多くの燃焼には酸素が必要です。",
+      "choices": [
+        {
+          "value": "窒素のみ",
+          "display": "窒素のみ"
+        },
+        {
+          "value": "希ガスだけ",
+          "display": "希ガスだけ"
+        },
+        {
+          "value": "酸素",
+          "display": "酸素"
+        }
+      ],
+      "answer": "酸素",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・化学変化",
+        "sourceFile": "nyushi_rika_butsuri_kagaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_butsuri_kagaku-160",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "化学変化",
+      "prompt": "酸化とは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "物質が酸素と結びつく変化です。",
+      "choices": [
+        {
+          "value": "酸素と結びつく",
+          "display": "酸素と結びつく"
+        },
+        {
+          "value": "水のみ",
+          "display": "水のみ"
+        },
+        {
+          "value": "塩化",
+          "display": "塩化"
+        }
+      ],
+      "answer": "酸素と結びつく",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・化学変化",
+        "sourceFile": "nyushi_rika_butsuri_kagaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_butsuri_kagaku-161",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "化学変化",
+      "prompt": "還元とは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "酸化の逆で酸素を失います。",
+      "choices": [
+        {
+          "value": "酸素を得る",
+          "display": "酸素を得る"
+        },
+        {
+          "value": "酸素を失う",
+          "display": "酸素を失う"
+        },
+        {
+          "value": "固体化",
+          "display": "固体化"
+        }
+      ],
+      "answer": "酸素を失う",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・化学変化",
+        "sourceFile": "nyushi_rika_butsuri_kagaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_butsuri_kagaku-162",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "化学変化",
+      "prompt": "触媒は化学反応の速さをどうする？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "触媒は、それ自体は反応の前後で変化せず、化学反応を速くします。",
+      "choices": [
+        {
+          "value": "速くする",
+          "display": "速くする"
+        },
+        {
+          "value": "遅くする",
+          "display": "遅くする"
+        },
+        {
+          "value": "変えない",
+          "display": "変えない"
+        }
+      ],
+      "answer": "速くする",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・化学変化",
+        "sourceFile": "nyushi_rika_butsuri_kagaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_butsuri_kagaku-163",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "化学変化",
+      "prompt": "発熱反応の例は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "燃焼は熱を出します。",
+      "choices": [
+        {
+          "value": "燃焼",
+          "display": "燃焼"
+        },
+        {
+          "value": "吸熱のみ",
+          "display": "吸熱のみ"
+        },
+        {
+          "value": "昇華だけ",
+          "display": "昇華だけ"
+        }
+      ],
+      "answer": "燃焼",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・化学変化",
+        "sourceFile": "nyushi_rika_butsuri_kagaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_butsuri_kagaku-164",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "化学変化",
+      "prompt": "吸熱反応の例は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "加熱で吸収する反応です。",
+      "choices": [
+        {
+          "value": "燃焼",
+          "display": "燃焼"
+        },
+        {
+          "value": "炭酸水素ナトリウムの分解",
+          "display": "炭酸水素ナトリウムの分解"
+        },
+        {
+          "value": "中和",
+          "display": "中和"
+        }
+      ],
+      "answer": "炭酸水素ナトリウムの分解",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・化学変化",
+        "sourceFile": "nyushi_rika_butsuri_kagaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_butsuri_kagaku-165",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "化学変化",
+      "prompt": "分解反応の例は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "1つの物質が2つ以上に分かれます。",
+      "choices": [
+        {
+          "value": "化合のみ",
+          "display": "化合のみ"
+        },
+        {
+          "value": "酸化のみ",
+          "display": "酸化のみ"
+        },
+        {
+          "value": "水電気分解",
+          "display": "水電気分解"
+        }
+      ],
+      "answer": "水電気分解",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・化学変化",
+        "sourceFile": "nyushi_rika_butsuri_kagaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_butsuri_kagaku-166",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "化学変化",
+      "prompt": "鉄と硫黄を混ぜて加熱し、硫化鉄をつくる反応は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "鉄と硫黄が結びついて硫化鉄という1種類の物質ができるので、化合反応です。",
+      "choices": [
+        {
+          "value": "化合反応",
+          "display": "化合反応"
+        },
+        {
+          "value": "分解反応",
+          "display": "分解反応"
+        },
+        {
+          "value": "置換反応",
+          "display": "置換反応"
+        }
+      ],
+      "answer": "化合反応",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・化学変化",
+        "sourceFile": "nyushi_rika_butsuri_kagaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_butsuri_kagaku-167",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "化学変化",
+      "prompt": "置換反応の例は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "イオン化傾向の強い金属が置き換わります。",
+      "choices": [
+        {
+          "value": "化合のみ",
+          "display": "化合のみ"
+        },
+        {
+          "value": "亜鉛と銅イオン",
+          "display": "亜鉛と銅イオン"
+        },
+        {
+          "value": "分解のみ",
+          "display": "分解のみ"
+        }
+      ],
+      "answer": "亜鉛と銅イオン",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・化学変化",
+        "sourceFile": "nyushi_rika_butsuri_kagaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_butsuri_kagaku-168",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "化学変化",
+      "prompt": "密閉容器内で化学反応をすると、反応前後の全体の質量は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "密閉容器では物質が出入りしないため、反応前後で全体の質量は一定です。",
+      "choices": [
+        {
+          "value": "質量減る",
+          "display": "質量減る"
+        },
+        {
+          "value": "増える",
+          "display": "増える"
+        },
+        {
+          "value": "反応前後で質量一定",
+          "display": "反応前後で質量一定"
+        }
+      ],
+      "answer": "反応前後で質量一定",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・化学変化",
+        "sourceFile": "nyushi_rika_butsuri_kagaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_butsuri_kagaku-169",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "化学変化",
+      "prompt": "化学方程式の係数は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "係数は反応する粒子数の比を表します。",
+      "choices": [
+        {
+          "value": "粒子数の比",
+          "display": "粒子数の比"
+        },
+        {
+          "value": "体積のみ",
+          "display": "体積のみ"
+        },
+        {
+          "value": "色",
+          "display": "色"
+        }
+      ],
+      "answer": "粒子数の比",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・化学変化",
+        "sourceFile": "nyushi_rika_butsuri_kagaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_butsuri_kagaku-170",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "化学変化",
+      "prompt": "二酸化炭素の検出は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "二酸化炭素で石灰水が白濁します。",
+      "choices": [
+        {
+          "value": "リトマスだけ",
+          "display": "リトマスだけ"
+        },
+        {
+          "value": "石灰水で白濁",
+          "display": "石灰水で白濁"
+        },
+        {
+          "value": "金属の光沢",
+          "display": "金属の光沢"
+        }
+      ],
+      "answer": "石灰水で白濁",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・化学変化",
+        "sourceFile": "nyushi_rika_butsuri_kagaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_butsuri_kagaku-171",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "化学変化",
+      "prompt": "酸素中に火の消えかけた線香を入れると？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "酸素にはものを燃やすはたらきがあり、線香が再び激しく燃えます。",
+      "choices": [
+        {
+          "value": "再び激しく燃える",
+          "display": "再び激しく燃える"
+        },
+        {
+          "value": "白くにごる",
+          "display": "白くにごる"
+        },
+        {
+          "value": "音を立てて燃える",
+          "display": "音を立てて燃える"
+        }
+      ],
+      "answer": "再び激しく燃える",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・化学変化",
+        "sourceFile": "nyushi_rika_butsuri_kagaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_butsuri_kagaku-172",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "化学変化",
+      "prompt": "水素と空気が混ざった気体を集め、試験管の口に火を近づけると？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "水素と空気の混合気体に火を近づけると、音を立てて燃えます。",
+      "choices": [
+        {
+          "value": "ポンという音",
+          "display": "ポンという音"
+        },
+        {
+          "value": "白くにごる",
+          "display": "白くにごる"
+        },
+        {
+          "value": "青紫色に変わる",
+          "display": "青紫色に変わる"
+        }
+      ],
+      "answer": "ポンという音",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・化学変化",
+        "sourceFile": "nyushi_rika_butsuri_kagaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_butsuri_kagaku-173",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "化学変化",
+      "prompt": "ナトリウムを水に入れると？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "ナトリウムは水と激しく反応し、水素を発生させます。",
+      "choices": [
+        {
+          "value": "変化しない",
+          "display": "変化しない"
+        },
+        {
+          "value": "激しく反応し水素が出る",
+          "display": "激しく反応し水素が出る"
+        },
+        {
+          "value": "酸素が発生する",
+          "display": "酸素が発生する"
+        }
+      ],
+      "answer": "激しく反応し水素が出る",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・化学変化",
+        "sourceFile": "nyushi_rika_butsuri_kagaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_butsuri_kagaku-174",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "化学変化",
+      "prompt": "鉄のさびは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "鉄が酸素と結びついた酸化物です。",
+      "choices": [
+        {
+          "value": "昇華",
+          "display": "昇華"
+        },
+        {
+          "value": "融解",
+          "display": "融解"
+        },
+        {
+          "value": "酸化",
+          "display": "酸化"
+        }
+      ],
+      "answer": "酸化",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・化学変化",
+        "sourceFile": "nyushi_rika_butsuri_kagaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_butsuri_kagaku-175",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "化学変化",
+      "prompt": "防錆の方法は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "金属を空気から隔てます。",
+      "choices": [
+        {
+          "value": "塗装",
+          "display": "塗装"
+        },
+        {
+          "value": "水をかける",
+          "display": "水をかける"
+        },
+        {
+          "value": "加熱",
+          "display": "加熱"
+        }
+      ],
+      "answer": "塗装",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・化学変化",
+        "sourceFile": "nyushi_rika_butsuri_kagaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_butsuri_kagaku-176",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "化学変化",
+      "prompt": "石けんの主成分は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "油脂を塩基で分解したものです。",
+      "choices": [
+        {
+          "value": "塩化ナトリウムのみ",
+          "display": "塩化ナトリウムのみ"
+        },
+        {
+          "value": "脂肪酸塩",
+          "display": "脂肪酸塩"
+        },
+        {
+          "value": "酸",
+          "display": "酸"
+        }
+      ],
+      "answer": "脂肪酸塩",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・化学変化",
+        "sourceFile": "nyushi_rika_butsuri_kagaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_butsuri_kagaku-177",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "化学変化",
+      "prompt": "中和の生成物は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "酸と塩基が水と塩を作ります。",
+      "choices": [
+        {
+          "value": "酸素",
+          "display": "酸素"
+        },
+        {
+          "value": "水素のみ",
+          "display": "水素のみ"
+        },
+        {
+          "value": "水と塩",
+          "display": "水と塩"
+        }
+      ],
+      "answer": "水と塩",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・化学変化",
+        "sourceFile": "nyushi_rika_butsuri_kagaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_butsuri_kagaku-178",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "化学変化",
+      "prompt": "炭酸ガス消火器の原理は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "二酸化炭素で酸素を薄めます。",
+      "choices": [
+        {
+          "value": "酸素を排除",
+          "display": "酸素を排除"
+        },
+        {
+          "value": "水だけ",
+          "display": "水だけ"
+        },
+        {
+          "value": "光",
+          "display": "光"
+        }
+      ],
+      "answer": "酸素を排除",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・化学変化",
+        "sourceFile": "nyushi_rika_butsuri_kagaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_butsuri_kagaku-179",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "イオン",
+      "prompt": "イオンとは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "電子を失ったり得て電荷をもちます。",
+      "choices": [
+        {
+          "value": "中性のみ",
+          "display": "中性のみ"
+        },
+        {
+          "value": "電荷をもつ原子・分子",
+          "display": "電荷をもつ原子・分子"
+        },
+        {
+          "value": "電子なし",
+          "display": "電子なし"
+        }
+      ],
+      "answer": "電荷をもつ原子・分子",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・イオン",
+        "sourceFile": "nyushi_rika_butsuri_kagaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_butsuri_kagaku-180",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "イオン",
+      "prompt": "陽イオンの例は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "電子を失って＋の電荷になります。",
+      "choices": [
+        {
+          "value": "塩化物イオン",
+          "display": "塩化物イオン"
+        },
+        {
+          "value": "電子",
+          "display": "電子"
+        },
+        {
+          "value": "ナトリウムイオン",
+          "display": "ナトリウムイオン"
+        }
+      ],
+      "answer": "ナトリウムイオン",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・イオン",
+        "sourceFile": "nyushi_rika_butsuri_kagaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_butsuri_kagaku-181",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "イオン",
+      "prompt": "陰イオンの例は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "電子を得て－の電荷になります。",
+      "choices": [
+        {
+          "value": "塩化物イオン",
+          "display": "塩化物イオン"
+        },
+        {
+          "value": "ナトリウムイオン",
+          "display": "ナトリウムイオン"
+        },
+        {
+          "value": "陽子",
+          "display": "陽子"
+        }
+      ],
+      "answer": "塩化物イオン",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・イオン",
+        "sourceFile": "nyushi_rika_butsuri_kagaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_butsuri_kagaku-182",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "イオン",
+      "prompt": "陽イオンになりやすいのは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "金属原子は電子を失いやすく、陽イオンになりやすいです。",
+      "choices": [
+        {
+          "value": "金属原子",
+          "display": "金属原子"
+        },
+        {
+          "value": "非金属原子",
+          "display": "非金属原子"
+        },
+        {
+          "value": "希ガス原子",
+          "display": "希ガス原子"
+        }
+      ],
+      "answer": "金属原子",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・イオン",
+        "sourceFile": "nyushi_rika_butsuri_kagaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_butsuri_kagaku-183",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "イオン",
+      "prompt": "電解質の例は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "水溶液でイオンになり伝導します。",
+      "choices": [
+        {
+          "value": "砂糖",
+          "display": "砂糖"
+        },
+        {
+          "value": "油",
+          "display": "油"
+        },
+        {
+          "value": "塩化ナトリウム",
+          "display": "塩化ナトリウム"
+        }
+      ],
+      "answer": "塩化ナトリウム",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・イオン",
+        "sourceFile": "nyushi_rika_butsuri_kagaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_butsuri_kagaku-184",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "イオン",
+      "prompt": "非電解質の例は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "水溶液でもほとんどイオン化しません。",
+      "choices": [
+        {
+          "value": "エタノール",
+          "display": "エタノール"
+        },
+        {
+          "value": "食塩",
+          "display": "食塩"
+        },
+        {
+          "value": "塩酸",
+          "display": "塩酸"
+        }
+      ],
+      "answer": "エタノール",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・イオン",
+        "sourceFile": "nyushi_rika_butsuri_kagaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_butsuri_kagaku-185",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "イオン",
+      "prompt": "塩化銅水溶液の電気分解で、陽極の塩化物イオンはどうなる？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "塩化物イオンは陽極で電子を失います。2Cl⁻→Cl₂＋2e⁻です。",
+      "choices": [
+        {
+          "value": "電子を失い塩素分子になる",
+          "display": "電子を失い塩素分子になる"
+        },
+        {
+          "value": "電子を受け取る",
+          "display": "電子を受け取る"
+        },
+        {
+          "value": "変化しない",
+          "display": "変化しない"
+        }
+      ],
+      "answer": "電子を失い塩素分子になる",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・イオン",
+        "sourceFile": "nyushi_rika_butsuri_kagaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_butsuri_kagaku-186",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "イオン",
+      "prompt": "電気分解で陰極で起きるのは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "陽イオンが電子を得て中性化します。",
+      "choices": [
+        {
+          "value": "陰イオンのみ失う",
+          "display": "陰イオンのみ失う"
+        },
+        {
+          "value": "水の蒸発",
+          "display": "水の蒸発"
+        },
+        {
+          "value": "陽イオンが電子を得る",
+          "display": "陽イオンが電子を得る"
+        }
+      ],
+      "answer": "陽イオンが電子を得る",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・イオン",
+        "sourceFile": "nyushi_rika_butsuri_kagaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_butsuri_kagaku-187",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "イオン",
+      "prompt": "塩化銅水溶液の電解で陰極に析出するのは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "銅イオンが還元され銅が出ます。",
+      "choices": [
+        {
+          "value": "銅",
+          "display": "銅"
+        },
+        {
+          "value": "酸素",
+          "display": "酸素"
+        },
+        {
+          "value": "水素のみ",
+          "display": "水素のみ"
+        }
+      ],
+      "answer": "銅",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・イオン",
+        "sourceFile": "nyushi_rika_butsuri_kagaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_butsuri_kagaku-188",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "イオン",
+      "prompt": "硫酸水溶液の電気分解で得られるのは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "水が分解して水素と酸素が出ます。",
+      "choices": [
+        {
+          "value": "銅",
+          "display": "銅"
+        },
+        {
+          "value": "水素と酸素",
+          "display": "水素と酸素"
+        },
+        {
+          "value": "塩素のみ",
+          "display": "塩素のみ"
+        }
+      ],
+      "answer": "水素と酸素",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・イオン",
+        "sourceFile": "nyushi_rika_butsuri_kagaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_butsuri_kagaku-189",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "イオン",
+      "prompt": "イオン結晶の例は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "イオンが静電気で結びつきます。",
+      "choices": [
+        {
+          "value": "ダイヤモンド",
+          "display": "ダイヤモンド"
+        },
+        {
+          "value": "水",
+          "display": "水"
+        },
+        {
+          "value": "塩化ナトリウム",
+          "display": "塩化ナトリウム"
+        }
+      ],
+      "answer": "塩化ナトリウム",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・イオン",
+        "sourceFile": "nyushi_rika_butsuri_kagaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_butsuri_kagaku-190",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "イオン",
+      "prompt": "イオン結晶の特徴は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "強いイオン結合で硬く融点が高いです。",
+      "choices": [
+        {
+          "value": "融点が高い",
+          "display": "融点が高い"
+        },
+        {
+          "value": "軟らかい",
+          "display": "軟らかい"
+        },
+        {
+          "value": "電気を通す固体",
+          "display": "電気を通す固体"
+        }
+      ],
+      "answer": "融点が高い",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・イオン",
+        "sourceFile": "nyushi_rika_butsuri_kagaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_butsuri_kagaku-191",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "イオン",
+      "prompt": "水溶液が電気を通すのは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "イオンが電極へ移動して電流になります。",
+      "choices": [
+        {
+          "value": "電子だけ",
+          "display": "電子だけ"
+        },
+        {
+          "value": "イオンが動く",
+          "display": "イオンが動く"
+        },
+        {
+          "value": "分子のみ",
+          "display": "分子のみ"
+        }
+      ],
+      "answer": "イオンが動く",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・イオン",
+        "sourceFile": "nyushi_rika_butsuri_kagaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_butsuri_kagaku-192",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "イオン",
+      "prompt": "電解質水溶液中で陽イオンが移動する先は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "陽イオンは負極である陰極に引かれて移動します。",
+      "choices": [
+        {
+          "value": "陰極",
+          "display": "陰極"
+        },
+        {
+          "value": "陽極",
+          "display": "陽極"
+        },
+        {
+          "value": "電極間を移動しない",
+          "display": "電極間を移動しない"
+        }
+      ],
+      "answer": "陰極",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・イオン",
+        "sourceFile": "nyushi_rika_butsuri_kagaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_butsuri_kagaku-193",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "イオン",
+      "prompt": "イオン化しにくいのは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "希ガスは電子を失いにくくイオン化しにくいです。",
+      "choices": [
+        {
+          "value": "希ガス",
+          "display": "希ガス"
+        },
+        {
+          "value": "ナトリウム",
+          "display": "ナトリウム"
+        },
+        {
+          "value": "カリウム",
+          "display": "カリウム"
+        }
+      ],
+      "answer": "希ガス",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・イオン",
+        "sourceFile": "nyushi_rika_butsuri_kagaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_butsuri_kagaku-194",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "イオン",
+      "prompt": "塩化銅水溶液の電解で陽極から出る気体は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "塩素イオンが酸化され塩素ガスになります。",
+      "choices": [
+        {
+          "value": "酸素",
+          "display": "酸素"
+        },
+        {
+          "value": "塩素",
+          "display": "塩素"
+        },
+        {
+          "value": "水素",
+          "display": "水素"
+        }
+      ],
+      "answer": "塩素",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・イオン",
+        "sourceFile": "nyushi_rika_butsuri_kagaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_butsuri_kagaku-195",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "イオン",
+      "prompt": "水のイオン化は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "水もごくわずかにH⁺とOH⁻にイオン化します。",
+      "choices": [
+        {
+          "value": "完全",
+          "display": "完全"
+        },
+        {
+          "value": "なし",
+          "display": "なし"
+        },
+        {
+          "value": "ごくわずか",
+          "display": "ごくわずか"
+        }
+      ],
+      "answer": "ごくわずか",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・イオン",
+        "sourceFile": "nyushi_rika_butsuri_kagaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_butsuri_kagaku-196",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "イオン",
+      "prompt": "酸の水溶液に多いのは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "酸は水溶液で水素イオンを出します。",
+      "choices": [
+        {
+          "value": "水素イオン",
+          "display": "水素イオン"
+        },
+        {
+          "value": "水酸化物イオン",
+          "display": "水酸化物イオン"
+        },
+        {
+          "value": "金属",
+          "display": "金属"
+        }
+      ],
+      "answer": "水素イオン",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・イオン",
+        "sourceFile": "nyushi_rika_butsuri_kagaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_butsuri_kagaku-197",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "イオン",
+      "prompt": "塩基の水溶液に多いのは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "塩基は水酸化物イオンを出します。",
+      "choices": [
+        {
+          "value": "水素イオン",
+          "display": "水素イオン"
+        },
+        {
+          "value": "水酸化物イオン",
+          "display": "水酸化物イオン"
+        },
+        {
+          "value": "塩素",
+          "display": "塩素"
+        }
+      ],
+      "answer": "水酸化物イオン",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・イオン",
+        "sourceFile": "nyushi_rika_butsuri_kagaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_butsuri_kagaku-198",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "イオン",
+      "prompt": "イオン式で＋を書くのは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "ナトリウムイオンはNa⁺と書きます。",
+      "choices": [
+        {
+          "value": "陰イオン",
+          "display": "陰イオン"
+        },
+        {
+          "value": "中性",
+          "display": "中性"
+        },
+        {
+          "value": "陽イオン",
+          "display": "陽イオン"
+        }
+      ],
+      "answer": "陽イオン",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・イオン",
+        "sourceFile": "nyushi_rika_butsuri_kagaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_butsuri_kagaku-199",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "イオン",
+      "prompt": "電気泳動で動くのは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "電場でイオンが移動します。",
+      "choices": [
+        {
+          "value": "帯電粒子",
+          "display": "帯電粒子"
+        },
+        {
+          "value": "中性分子のみ",
+          "display": "中性分子のみ"
+        },
+        {
+          "value": "固体だけ",
+          "display": "固体だけ"
+        }
+      ],
+      "answer": "帯電粒子",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・イオン",
+        "sourceFile": "nyushi_rika_butsuri_kagaku.json"
+      }
+    },
+    {
+      "id": "nyushi_rika_butsuri_kagaku-200",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "イオン",
+      "prompt": "炎色反応でナトリウムは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "ナトリウム化合物の炎色は黄色です。",
+      "choices": [
+        {
+          "value": "緑",
+          "display": "緑"
+        },
+        {
+          "value": "黄",
+          "display": "黄"
+        },
+        {
+          "value": "赤",
+          "display": "赤"
+        }
+      ],
+      "answer": "黄",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・イオン",
+        "sourceFile": "nyushi_rika_butsuri_kagaku.json"
+      }
+    }
+  ]
+}

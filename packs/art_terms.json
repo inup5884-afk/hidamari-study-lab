@@ -1,0 +1,3000 @@
+{
+  "schemaVersion": 1,
+  "pack": {
+    "id": "study.content.art_terms",
+    "version": 1,
+    "title": "美術用語",
+    "mode": "single",
+    "gradeBand": [
+      "中2",
+      "中3",
+      "高1"
+    ],
+    "settings": {
+      "choiceCount": 3,
+      "shuffleEachPresentation": true
+    },
+    "source": {
+      "path": "content/art_terms.json",
+      "adoptionStatus": "DONE"
+    }
+  },
+  "items": [
+    {
+      "id": "art_terms-001",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "色",
+      "prompt": "色相環で向かい合う位置にある色の組み合わせは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "補色は、色相環で向かい合う位置にある色の組み合わせです。類似色は色相環で隣り合う近い色、同系色は同じ色相で明度や彩度を変えた色をさします。",
+      "choices": [
+        {
+          "value": "補色",
+          "display": "補色"
+        },
+        {
+          "value": "類似色",
+          "display": "類似色"
+        },
+        {
+          "value": "同系色",
+          "display": "同系色"
+        }
+      ],
+      "answer": "補色",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学美術教科書・色彩と配色（日本文教出版・光村図書・開隆堂）",
+        "sourceFile": "art_terms.json"
+      }
+    },
+    {
+      "id": "art_terms-002",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "色",
+      "prompt": "色の三要素のうち、赤・黄・青などの「色み（色合い）」の違いを表すものは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "色相は、赤・黄・緑・青・紫などの色みの違いを表します。明度は色の明るさの度合い、彩度は色の鮮やかさの度合いを表します。",
+      "choices": [
+        {
+          "value": "明度",
+          "display": "明度"
+        },
+        {
+          "value": "色相",
+          "display": "色相"
+        },
+        {
+          "value": "彩度",
+          "display": "彩度"
+        }
+      ],
+      "answer": "色相",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学美術教科書・色の三要素（日本文教出版・光村図書・開隆堂）",
+        "sourceFile": "art_terms.json"
+      }
+    },
+    {
+      "id": "art_terms-003",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "色",
+      "prompt": "色の三要素のうち、色の「明るさの度合い」を表すものは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "明度は色の明るさの度合いを表し、白に近づくほど高く、黒に近づくほど低くなります。色相は色みの違い、彩度は鮮やかさの度合いをさします。",
+      "choices": [
+        {
+          "value": "彩度",
+          "display": "彩度"
+        },
+        {
+          "value": "色相",
+          "display": "色相"
+        },
+        {
+          "value": "明度",
+          "display": "明度"
+        }
+      ],
+      "answer": "明度",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学美術教科書・色の三要素（日本文教出版・光村図書・開隆堂）",
+        "sourceFile": "art_terms.json"
+      }
+    },
+    {
+      "id": "art_terms-004",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "色",
+      "prompt": "色の三要素のうち、色の「鮮やかさの度合い」を表すものは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "彩度は色の鮮やかさの度合いを表し、混ざりけのない純色が最も高くなります。明度は明るさの度合い、色相は色みの違いを表します。",
+      "choices": [
+        {
+          "value": "彩度",
+          "display": "彩度"
+        },
+        {
+          "value": "明度",
+          "display": "明度"
+        },
+        {
+          "value": "色相",
+          "display": "色相"
+        }
+      ],
+      "answer": "彩度",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学美術教科書・色の三要素（日本文教出版・光村図書・開隆堂）",
+        "sourceFile": "art_terms.json"
+      }
+    },
+    {
+      "id": "art_terms-005",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "色",
+      "prompt": "白・灰色・黒のように、色みをもたず明度だけで表される色の総称は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "無彩色は白・灰色・黒のように色相と彩度をもたない色です。少しでも色みをもつ色は有彩色と呼ばれ、緑や紫のように暖色にも寒色にも属さない有彩色を中性色といいます。",
+      "choices": [
+        {
+          "value": "有彩色",
+          "display": "有彩色"
+        },
+        {
+          "value": "無彩色",
+          "display": "無彩色"
+        },
+        {
+          "value": "中性色",
+          "display": "中性色"
+        }
+      ],
+      "answer": "無彩色",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学美術教科書・有彩色と無彩色（日本文教出版・光村図書・開隆堂）",
+        "sourceFile": "art_terms.json"
+      }
+    },
+    {
+      "id": "art_terms-006",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "色",
+      "prompt": "赤や橙、黄など、見る人に暖かさを感じさせる色のグループは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "暖色は赤・橙・黄など太陽や火を連想させ、暖かさを感じさせる色です。寒色は青など冷たさを感じさせる色、無彩色は色みのない白・灰色・黒をさします。",
+      "choices": [
+        {
+          "value": "寒色",
+          "display": "寒色"
+        },
+        {
+          "value": "無彩色",
+          "display": "無彩色"
+        },
+        {
+          "value": "暖色",
+          "display": "暖色"
+        }
+      ],
+      "answer": "暖色",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学美術教科書・色のイメージ（日本文教出版・光村図書・開隆堂）",
+        "sourceFile": "art_terms.json"
+      }
+    },
+    {
+      "id": "art_terms-007",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "色",
+      "prompt": "青や青緑など、見る人に涼しさや冷たさを感じさせる色のグループは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "寒色は青や青緑など、水や氷を連想させて冷たさや涼しさを感じさせる色です。暖色は赤や橙など暖かさを感じさせる色、補色は色相環で向かい合う色をさします。",
+      "choices": [
+        {
+          "value": "寒色",
+          "display": "寒色"
+        },
+        {
+          "value": "暖色",
+          "display": "暖色"
+        },
+        {
+          "value": "補色",
+          "display": "補色"
+        }
+      ],
+      "answer": "寒色",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学美術教科書・色のイメージ（日本文教出版・光村図書・開隆堂）",
+        "sourceFile": "art_terms.json"
+      }
+    },
+    {
+      "id": "art_terms-008",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "色",
+      "prompt": "緑や紫のように、暖色にも寒色にも属さない有彩色のグループは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "中性色は緑や紫など、温度の印象が暖色と寒色の中間にあたる有彩色です。無彩色は色みをもたない白・灰色・黒をさし、純色は各色相で最も彩度が高い色をさします。",
+      "choices": [
+        {
+          "value": "無彩色",
+          "display": "無彩色"
+        },
+        {
+          "value": "中性色",
+          "display": "中性色"
+        },
+        {
+          "value": "純色",
+          "display": "純色"
+        }
+      ],
+      "answer": "中性色",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学美術教科書・色のイメージ（日本文教出版・光村図書・開隆堂）",
+        "sourceFile": "art_terms.json"
+      }
+    },
+    {
+      "id": "art_terms-009",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "色",
+      "prompt": "色相環で隣り合う位置にあり、共通した色みでまとまりやすい色の組み合わせは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "類似色は色相環で近くに位置する色の組み合わせで、調和のとれた落ち着いた印象になりやすいです。補色は色相環で向かい合う色、無彩色は白・灰色・黒をさします。",
+      "choices": [
+        {
+          "value": "補色",
+          "display": "補色"
+        },
+        {
+          "value": "無彩色",
+          "display": "無彩色"
+        },
+        {
+          "value": "類似色",
+          "display": "類似色"
+        }
+      ],
+      "answer": "類似色",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学美術教科書・色彩と配色（日本文教出版・光村図書・開隆堂）",
+        "sourceFile": "art_terms.json"
+      }
+    },
+    {
+      "id": "art_terms-010",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "色",
+      "prompt": "絵の具やインクなどを混ぜ合わせるほど暗くなり、黒に近づいていく混色は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "減法混色は、色料（絵の具やインク）を混ぜることで反射する光が減り、暗くなっていく混色です。加法混色は光を混ぜて明るくなる混色、並置混色は細かい点を並べて離れて見たときに混ざって見える現象をさします。",
+      "choices": [
+        {
+          "value": "減法混色",
+          "display": "減法混色"
+        },
+        {
+          "value": "加法混色",
+          "display": "加法混色"
+        },
+        {
+          "value": "並置混色",
+          "display": "並置混色"
+        }
+      ],
+      "answer": "減法混色",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学美術教科書・混色のしくみ（日本文教出版・光村図書・開隆堂）",
+        "sourceFile": "art_terms.json"
+      }
+    },
+    {
+      "id": "art_terms-011",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "色",
+      "prompt": "赤・緑・青などの色光を重ね合わせるほど明るくなり、白に近づく混色は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "加法混色は、光を重ねるほど明るさが増していく混色です。減法混色は絵の具などを混ぜて暗くなる混色、明度対比は周囲の明るさによって中の色の明るさが変わって見える現象です。",
+      "choices": [
+        {
+          "value": "減法混色",
+          "display": "減法混色"
+        },
+        {
+          "value": "加法混色",
+          "display": "加法混色"
+        },
+        {
+          "value": "明度対比",
+          "display": "明度対比"
+        }
+      ],
+      "answer": "加法混色",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学美術教科書・混色のしくみ（日本文教出版・光村図書・開隆堂）",
+        "sourceFile": "art_terms.json"
+      }
+    },
+    {
+      "id": "art_terms-012",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "色",
+      "prompt": "絵の具やカラー印刷などで使われる「シアン・マゼンタ・イエロー」の3つの基本色は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "シアン（青緑）・マゼンタ（赤紫）・イエロー（黄）は色料の三原色と呼ばれ、減法混色によってさまざまな色をつくれます。光の三原色は赤・緑・青、色の三要素は色相・明度・彩度をさします。",
+      "choices": [
+        {
+          "value": "光の三原色",
+          "display": "光の三原色"
+        },
+        {
+          "value": "色の三要素",
+          "display": "色の三要素"
+        },
+        {
+          "value": "色料の三原色",
+          "display": "色料の三原色"
+        }
+      ],
+      "answer": "色料の三原色",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学美術教科書・混色と三原色（日本文教出版・光村図書・開隆堂）",
+        "sourceFile": "art_terms.json"
+      }
+    },
+    {
+      "id": "art_terms-013",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "色",
+      "prompt": "補色の関係にある2つの色を隣り合わせると、それぞれの色がより鮮やかに見える現象は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "補色対比は、色相環で向かい合う補色どうしを並べたときにそれぞれの鮮やかさが強調されて見える現象です。明度対比は周囲との明るさの差による見え方の変化、回転混色は色面を高速で回したときに混ざって見える現象です。",
+      "choices": [
+        {
+          "value": "補色対比",
+          "display": "補色対比"
+        },
+        {
+          "value": "明度対比",
+          "display": "明度対比"
+        },
+        {
+          "value": "回転混色",
+          "display": "回転混色"
+        }
+      ],
+      "answer": "補色対比",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学美術教科書・色彩の対比（日本文教出版・光村図書・開隆堂）",
+        "sourceFile": "art_terms.json"
+      }
+    },
+    {
+      "id": "art_terms-014",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "色",
+      "prompt": "黒い背景の中では明るく、白い背景の中では暗く見えるように、周囲の明るさで対象の見え方が変わる現象は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "明度対比は、周囲の色の明度が高いと中の色が暗く見え、周囲の明度が低いと中の色が明るく見える現象です。補色対比は色相の対比、並置混色は点や線を並べて色が混ざって見える現象をさします。",
+      "choices": [
+        {
+          "value": "補色対比",
+          "display": "補色対比"
+        },
+        {
+          "value": "明度対比",
+          "display": "明度対比"
+        },
+        {
+          "value": "並置混色",
+          "display": "並置混色"
+        }
+      ],
+      "answer": "明度対比",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学美術教科書・色彩の対比（日本文教出版・光村図書・開隆堂）",
+        "sourceFile": "art_terms.json"
+      }
+    },
+    {
+      "id": "art_terms-015",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "色",
+      "prompt": "色や明るさ、濃さを段階的に少しずつ変化させていく表現は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "グラデーションは、色相や明度・彩度をなめらかに、または段階的に変化させる表現です。コントラストは明暗や色などの強い対比、モノトーンは単一の色相や無彩色だけでまとめる配色をさします。",
+      "choices": [
+        {
+          "value": "コントラスト",
+          "display": "コントラスト"
+        },
+        {
+          "value": "モノトーン",
+          "display": "モノトーン"
+        },
+        {
+          "value": "グラデーション",
+          "display": "グラデーション"
+        }
+      ],
+      "answer": "グラデーション",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学美術教科書・色彩の構成（日本文教出版・光村図書・開隆堂）",
+        "sourceFile": "art_terms.json"
+      }
+    },
+    {
+      "id": "art_terms-016",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "色",
+      "prompt": "明度と彩度を合わせてとらえた「明るい」「くすんだ」などの色の調子のことは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "トーン（色調）は、明度と彩度の組み合わせによる色の調子（鮮やかな、淡い、暗いなど）を表します。色相環は色相を輪状に並べた図、原色はほかの色を混ぜても作れない基本的な色をさします。",
+      "choices": [
+        {
+          "value": "トーン",
+          "display": "トーン"
+        },
+        {
+          "value": "色相環",
+          "display": "色相環"
+        },
+        {
+          "value": "原色",
+          "display": "原色"
+        }
+      ],
+      "answer": "トーン",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学美術教科書・色調と配色（日本文教出版・光村図書・開隆堂）",
+        "sourceFile": "art_terms.json"
+      }
+    },
+    {
+      "id": "art_terms-017",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "色",
+      "prompt": "白や黒を含まず、その色相の中で最も彩度が高い色のことは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "純色は、色相の中で最も鮮やかで白や黒を含まない色です。暗清色は純色に黒を混ぜた暗い色、中間色は純色に灰色（白と黒）を混ぜた穏やかな色をさします。",
+      "choices": [
+        {
+          "value": "中間色",
+          "display": "中間色"
+        },
+        {
+          "value": "純色",
+          "display": "純色"
+        },
+        {
+          "value": "暗清色",
+          "display": "暗清色"
+        }
+      ],
+      "answer": "純色",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校美術I・色彩の系統とトーン",
+        "sourceFile": "art_terms.json"
+      }
+    },
+    {
+      "id": "art_terms-018",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "色",
+      "prompt": "純色に白だけを混ぜてつくられる、明るく澄んだ色のグループは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "明清色は、純色に白を加えることで明度が高くなり、澄んだ印象になる色です。暗清色は純色に黒を加えた暗い色、中間色は純色に灰色を加えた穏やかな色をさします。",
+      "choices": [
+        {
+          "value": "暗清色",
+          "display": "暗清色"
+        },
+        {
+          "value": "中間色",
+          "display": "中間色"
+        },
+        {
+          "value": "明清色",
+          "display": "明清色"
+        }
+      ],
+      "answer": "明清色",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校美術I・色彩の系統とトーン",
+        "sourceFile": "art_terms.json"
+      }
+    },
+    {
+      "id": "art_terms-019",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "色",
+      "prompt": "赤などの暖色や明るい色が、実際の位置よりも手前に飛び出して見える性質は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "進出色は、暖色や明るい色などが鑑賞者の手前に近づいて見える色の性質をさします。後退色は寒色や暗い色が奥に引っ込んで見える性質、収縮色は暗い色が小さく引き締まって見える性質です。",
+      "choices": [
+        {
+          "value": "進出色",
+          "display": "進出色"
+        },
+        {
+          "value": "後退色",
+          "display": "後退色"
+        },
+        {
+          "value": "収縮色",
+          "display": "収縮色"
+        }
+      ],
+      "answer": "進出色",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校美術I・色彩の心理的効果",
+        "sourceFile": "art_terms.json"
+      }
+    },
+    {
+      "id": "art_terms-020",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "色",
+      "prompt": "白などの明度が高い色が、同じ大きさの暗い色よりも大きく広がって見える性質は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "膨張色は、明度の高い色が実寸より大きくふくらんで見える性質です。収縮色は明度の低い色が小さく引き締まって見える性質、後退色は寒色などが遠くに引っ込んで見える性質をさします。",
+      "choices": [
+        {
+          "value": "収縮色",
+          "display": "収縮色"
+        },
+        {
+          "value": "膨張色",
+          "display": "膨張色"
+        },
+        {
+          "value": "後退色",
+          "display": "後退色"
+        }
+      ],
+      "answer": "膨張色",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校美術I・色彩の心理的効果",
+        "sourceFile": "art_terms.json"
+      }
+    },
+    {
+      "id": "art_terms-021",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "色",
+      "prompt": "背景との明るさや色の違いによって、対象の形や文字が見分けやすい度合いのことは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "視認性は、背景との明度差などによって文字や図形がはっきり見分けられる度合いです。誘目性は意識していなくても自然と目を引きやすい性質、面積効果は塗る面積の大きさによって色の明るさや鮮やかさの感じ方が変わる現象をさします。",
+      "choices": [
+        {
+          "value": "誘目性",
+          "display": "誘目性"
+        },
+        {
+          "value": "面積効果",
+          "display": "面積効果"
+        },
+        {
+          "value": "視認性",
+          "display": "視認性"
+        }
+      ],
+      "answer": "視認性",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校美術I・視覚伝達と色彩",
+        "sourceFile": "art_terms.json"
+      }
+    },
+    {
+      "id": "art_terms-022",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "色",
+      "prompt": "特に探していなくても、自然と人の目を引きつけやすい色の性質は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "誘目性は、鮮やかな赤や黄のように、意識しなくても自然と視線を集めやすい性質です。視認性は見分けやすさ、明度対比は周囲の明るさで対象の明度が異なって見える現象をさします。",
+      "choices": [
+        {
+          "value": "誘目性",
+          "display": "誘目性"
+        },
+        {
+          "value": "視認性",
+          "display": "視認性"
+        },
+        {
+          "value": "明度対比",
+          "display": "明度対比"
+        }
+      ],
+      "answer": "誘目性",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校美術I・視覚伝達と色彩",
+        "sourceFile": "art_terms.json"
+      }
+    },
+    {
+      "id": "art_terms-023",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "色",
+      "prompt": "細かい色点や色線を並べて描き、離れた位置から見ることで目が色を混ぜて感じ取る混色は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "並置混色（視覚混合）は、並べた小さな色の点が網膜上で混ざって別の色に見える現象で、点描などに生かされます。回転混色は色円盤の回転で混ざる現象、減法混色は絵の具などを混ぜ合わせて暗くなる混色です。",
+      "choices": [
+        {
+          "value": "回転混色",
+          "display": "回転混色"
+        },
+        {
+          "value": "並置混色",
+          "display": "並置混色"
+        },
+        {
+          "value": "減法混色",
+          "display": "減法混色"
+        }
+      ],
+      "answer": "並置混色",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校美術I・混色と点描表現",
+        "sourceFile": "art_terms.json"
+      }
+    },
+    {
+      "id": "art_terms-024",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "色",
+      "prompt": "全体の配色の中に少ない面積で加え、画面を引き締めたり変化をつけたりする色の役割は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "アクセントカラー（強調色）は、配色のアクセントとして少ない面積で使い、画面に引き締めや変化を与える色です。ベースカラーは最も広い面積を占める基調色、アソートカラーはベースカラーを引き立てて全体をまとめる配合色です。",
+      "choices": [
+        {
+          "value": "ベースカラー",
+          "display": "ベースカラー"
+        },
+        {
+          "value": "アソートカラー",
+          "display": "アソートカラー"
+        },
+        {
+          "value": "アクセントカラー",
+          "display": "アクセントカラー"
+        }
+      ],
+      "answer": "アクセントカラー",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校美術I・配色の構成",
+        "sourceFile": "art_terms.json"
+      }
+    },
+    {
+      "id": "art_terms-025",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "構図と遠近法",
+      "prompt": "遠くのものほど小さく、近くのものほど大きく描いて平面に奥行きを表す方法の総称は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "遠近法は、二次元の画面に奥行きや立体感を生み出す表現方法の総称です。点描は色の点を並べて描く技法、版画は版を作って紙などに写し取る表現をさします。",
+      "choices": [
+        {
+          "value": "遠近法",
+          "display": "遠近法"
+        },
+        {
+          "value": "点描",
+          "display": "点描"
+        },
+        {
+          "value": "版画",
+          "display": "版画"
+        }
+      ],
+      "answer": "遠近法",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学美術教科書・空間と奥行きの表現（日本文教出版・光村図書・開隆堂）",
+        "sourceFile": "art_terms.json"
+      }
+    },
+    {
+      "id": "art_terms-026",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "構図と遠近法",
+      "prompt": "絵やデザインで、画面の中に描く対象の大きさや位置、バランスなどを組み立てることは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "構図は、画面全体のまとまりや見やすさ、伝えたい印象を考えてモチーフの配置や大きさを組み立てることです。輪郭は形のふちどりの線、陰影は光と影による明暗を表します。",
+      "choices": [
+        {
+          "value": "輪郭",
+          "display": "輪郭"
+        },
+        {
+          "value": "構図",
+          "display": "構図"
+        },
+        {
+          "value": "陰影",
+          "display": "陰影"
+        }
+      ],
+      "answer": "構図",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学美術教科書・画面の構成と構図（日本文教出版・光村図書・開隆堂）",
+        "sourceFile": "art_terms.json"
+      }
+    },
+    {
+      "id": "art_terms-027",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "構図と遠近法",
+      "prompt": "透視図法において、奥に向かって延びる平行な線が画面上で1か所に集まる点は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "消失点は、透視図法で奥行き方向の平行線が遠くで交わるように見える点です。視点は見る人の目の位置、アイレベルは目の高さを示す基準の水平線をさします。",
+      "choices": [
+        {
+          "value": "視点",
+          "display": "視点"
+        },
+        {
+          "value": "アイレベル",
+          "display": "アイレベル"
+        },
+        {
+          "value": "消失点",
+          "display": "消失点"
+        }
+      ],
+      "answer": "消失点",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学美術教科書・透視図法（日本文教出版・光村図書・開隆堂）",
+        "sourceFile": "art_terms.json"
+      }
+    },
+    {
+      "id": "art_terms-028",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "構図と遠近法",
+      "prompt": "画面の奥に消失点を1つだけ設定し、道や部屋の奥行きなどを表す透視図法は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "一点透視図法は、目の高さの線（アイレベル）上に1つの消失点を置いて奥行きを表す方法です。二点透視図法は2つの消失点を用いる図法、空気遠近法は大気によるかすみや色の変化で遠くを表す方法です。",
+      "choices": [
+        {
+          "value": "一点透視図法",
+          "display": "一点透視図法"
+        },
+        {
+          "value": "二点透視図法",
+          "display": "二点透視図法"
+        },
+        {
+          "value": "空気遠近法",
+          "display": "空気遠近法"
+        }
+      ],
+      "answer": "一点透視図法",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学美術教科書・透視図法（日本文教出版・光村図書・開隆堂）",
+        "sourceFile": "art_terms.json"
+      }
+    },
+    {
+      "id": "art_terms-029",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "構図と遠近法",
+      "prompt": "手前のものが奥のものを一部隠すことで奥行きを表す遠近表現は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "手前のモチーフが後ろのモチーフを一部隠す「重なり」を使うと、前後関係や空間の奥行きを分かりやすく表せます。明暗の対比は明るさの差による表現、彩度の統一は鮮やかさをそろえる配色方法です。",
+      "choices": [
+        {
+          "value": "ものの重なり",
+          "display": "ものの重なり"
+        },
+        {
+          "value": "明暗の対比",
+          "display": "明暗の対比"
+        },
+        {
+          "value": "大きさの差",
+          "display": "大きさの差"
+        }
+      ],
+      "answer": "ものの重なり",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学美術教科書・奥行きの表し方（日本文教出版・光村図書・開隆堂）",
+        "sourceFile": "art_terms.json"
+      }
+    },
+    {
+      "id": "art_terms-030",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "構図と遠近法",
+      "prompt": "写真や絵などの一部を必要な範囲だけ切り取って、構図を整えたり主題を際立たせたりすることは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "トリミングは、写真や絵画などの周辺を省いて一部を切り取り、見栄えや構図を整える手法です。デフォルメは形を強調・誇張すること、モーフィングはある形から別の形へ連続的に変化させる表現をさします。",
+      "choices": [
+        {
+          "value": "デフォルメ",
+          "display": "デフォルメ"
+        },
+        {
+          "value": "モーフィング",
+          "display": "モーフィング"
+        },
+        {
+          "value": "トリミング",
+          "display": "トリミング"
+        }
+      ],
+      "answer": "トリミング",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学美術教科書・写真やデザインの構図（日本文教出版・光村図書・開隆堂）",
+        "sourceFile": "art_terms.json"
+      }
+    },
+    {
+      "id": "art_terms-031",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "構図と遠近法",
+      "prompt": "中心線を境に、左右がほぼ同じ形や配置でつり合っている構図や形の特徴は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "シンメトリー（左右対称）は、中心を軸に左右が同じように配置され、整った安定感を与える構成です。アシンメトリーは左右非対称の構成、グラデーションは色や明暗の段階的な変化をさします。",
+      "choices": [
+        {
+          "value": "シンメトリー",
+          "display": "シンメトリー"
+        },
+        {
+          "value": "アシンメトリー",
+          "display": "アシンメトリー"
+        },
+        {
+          "value": "グラデーション",
+          "display": "グラデーション"
+        }
+      ],
+      "answer": "シンメトリー",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学美術教科書・構成の美しさ（日本文教出版・光村図書・開隆堂）",
+        "sourceFile": "art_terms.json"
+      }
+    },
+    {
+      "id": "art_terms-032",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "構図と遠近法",
+      "prompt": "対象を低い位置から見上げるようにとらえ、高さや迫力を感じさせる視点は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "あおりは、見上げる視点で対象を描くことで高さや力強さを強調できる構図の視点です。俯瞰（ふかん）は高い位置から見下ろす視点、水平視点は対象と同じくらいの高さから見る視点をさします。",
+      "choices": [
+        {
+          "value": "俯瞰（ふかん）",
+          "display": "俯瞰（ふかん）"
+        },
+        {
+          "value": "あおり",
+          "display": "あおり"
+        },
+        {
+          "value": "水平視点",
+          "display": "水平視点"
+        }
+      ],
+      "answer": "あおり",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学美術教科書・視点と構図（日本文教出版・光村図書・開隆堂）",
+        "sourceFile": "art_terms.json"
+      }
+    },
+    {
+      "id": "art_terms-033",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "構図と遠近法",
+      "prompt": "遠くの山や景色ほど輪郭をぼかし、青みがかった薄い色調にして奥行きを表す遠近法は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "空気遠近法は、遠くのものほど間の空気や水蒸気の影響で色があせたり青っぽくかすんだりして見える現象を生かす遠近法です。一点透視図法は1つの消失点を用いる図法、二点透視図法は2つの消失点を用いる図法です。",
+      "choices": [
+        {
+          "value": "一点透視図法",
+          "display": "一点透視図法"
+        },
+        {
+          "value": "二点透視図法",
+          "display": "二点透視図法"
+        },
+        {
+          "value": "空気遠近法",
+          "display": "空気遠近法"
+        }
+      ],
+      "answer": "空気遠近法",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学美術教科書・空間と遠近法（日本文教出版・光村図書・開隆堂）",
+        "sourceFile": "art_terms.json"
+      }
+    },
+    {
+      "id": "art_terms-034",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "構図と遠近法",
+      "prompt": "目の高さの線上に消失点を2つ置き、建物の角を手前に見せて描くなどする透視図法は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "二点透視図法は、左右2つの消失点に向かって平行線を集めることで、立体を斜めから見た奥行きを表せます。一点透視図法は消失点が1つの図法、逆遠近法は遠くほど大きく開くように描く表現です。",
+      "choices": [
+        {
+          "value": "二点透視図法",
+          "display": "二点透視図法"
+        },
+        {
+          "value": "一点透視図法",
+          "display": "一点透視図法"
+        },
+        {
+          "value": "逆遠近法",
+          "display": "逆遠近法"
+        }
+      ],
+      "answer": "二点透視図法",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学美術教科書・透視図法（日本文教出版・光村図書・開隆堂）",
+        "sourceFile": "art_terms.json"
+      }
+    },
+    {
+      "id": "art_terms-035",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "構図と遠近法",
+      "prompt": "透視図法で基準となる、見る人の「目の高さ」を示す水平な線は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "アイレベル（水平線・地平線）は鑑賞者の目の高さを表す基準線で、通常この線上に消失点が置かれます。垂直線は上下にまっすぐな線、対角線は四角形の向かい合う角を結ぶ線です。",
+      "choices": [
+        {
+          "value": "垂直線",
+          "display": "垂直線"
+        },
+        {
+          "value": "アイレベル",
+          "display": "アイレベル"
+        },
+        {
+          "value": "対角線",
+          "display": "対角線"
+        }
+      ],
+      "answer": "アイレベル",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学美術教科書・透視図法（日本文教出版・光村図書・開隆堂）",
+        "sourceFile": "art_terms.json"
+      }
+    },
+    {
+      "id": "art_terms-036",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "構図と遠近法",
+      "prompt": "画面の角と角を結ぶ斜めの線に沿って対象を配置し、動きや奥行きを生み出す構図は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "対角線構図は斜めの流れを画面につくることで、躍動感や奥行きを感じさせやすい構図です。水平線構図は横の線で安定感を表す構図、日の丸構図は中央に主役を置く構図をさします。",
+      "choices": [
+        {
+          "value": "水平線構図",
+          "display": "水平線構図"
+        },
+        {
+          "value": "日の丸構図",
+          "display": "日の丸構図"
+        },
+        {
+          "value": "対角線構図",
+          "display": "対角線構図"
+        }
+      ],
+      "answer": "対角線構図",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学美術教科書・構図の種類（日本文教出版・光村図書・開隆堂）",
+        "sourceFile": "art_terms.json"
+      }
+    },
+    {
+      "id": "art_terms-037",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "構図と遠近法",
+      "prompt": "モチーフ全体を底辺が広い三角形のかたまりにまとめ、画面に安定感や落ち着きを与える構図は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "三角形構図（三角構図）は、下が広く上が狭い形にまとめることでどっしりとした安定感が出ます。逆三角形構図は下が細く不安定さや緊張感が出る構図、対角線構図は斜めの線で動きを表す構図です。",
+      "choices": [
+        {
+          "value": "三角形構図",
+          "display": "三角形構図"
+        },
+        {
+          "value": "逆三角形構図",
+          "display": "逆三角形構図"
+        },
+        {
+          "value": "対角線構図",
+          "display": "対角線構図"
+        }
+      ],
+      "answer": "三角形構図",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学美術教科書・構図の種類（日本文教出版・光村図書・開隆堂）",
+        "sourceFile": "art_terms.json"
+      }
+    },
+    {
+      "id": "art_terms-038",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "構図と遠近法",
+      "prompt": "横方向の線を強調して、静けさや雄大な広がり、安定感を表す構図は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "水平線構図は海や地平線のような横の線を主役にすることで、穏やかさや広がりを感じさせる構図です。垂直線構図は縦の線で高さや荘厳さを表す構図、逆三角形構図は上が広く緊張感などを表す構図です。",
+      "choices": [
+        {
+          "value": "垂直線構図",
+          "display": "垂直線構図"
+        },
+        {
+          "value": "水平線構図",
+          "display": "水平線構図"
+        },
+        {
+          "value": "逆三角形構図",
+          "display": "逆三角形構図"
+        }
+      ],
+      "answer": "水平線構図",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学美術教科書・構図の種類（日本文教出版・光村図書・開隆堂）",
+        "sourceFile": "art_terms.json"
+      }
+    },
+    {
+      "id": "art_terms-039",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "構図と遠近法",
+      "prompt": "高い位置から下を見下ろす視点で描き、全体の配置や空間の広がりをとらえやすくする見方は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "俯瞰（ふかん）は上から見下ろす視点で、景色や場面の全体像を把握しやすい特徴があります。あおりは下から見上げる視点、クローズアップは対象の一部に近づいて大きく写す表現をさします。",
+      "choices": [
+        {
+          "value": "あおり",
+          "display": "あおり"
+        },
+        {
+          "value": "クローズアップ",
+          "display": "クローズアップ"
+        },
+        {
+          "value": "俯瞰（ふかん）",
+          "display": "俯瞰（ふかん）"
+        }
+      ],
+      "answer": "俯瞰（ふかん）",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学美術教科書・視点と構図（日本文教出版・光村図書・開隆堂）",
+        "sourceFile": "art_terms.json"
+      }
+    },
+    {
+      "id": "art_terms-040",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "構図と遠近法",
+      "prompt": "画面のほぼ中央に主役となる対象を1つ大きく配置し、視線をまっすぐ集める構図は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "日の丸構図は主役を画面の真ん中に置いて存在感を強調できる構図です。三分割構図は画面を縦横に3等分した線の交点付近に主役を置く構図、対角線構図は斜めの軸で動きを表す構図です。",
+      "choices": [
+        {
+          "value": "日の丸構図",
+          "display": "日の丸構図"
+        },
+        {
+          "value": "三分割構図",
+          "display": "三分割構図"
+        },
+        {
+          "value": "対角線構図",
+          "display": "対角線構図"
+        }
+      ],
+      "answer": "日の丸構図",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学美術教科書・構図の工夫（日本文教出版・光村図書・開隆堂）",
+        "sourceFile": "art_terms.json"
+      }
+    },
+    {
+      "id": "art_terms-041",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "構図と遠近法",
+      "prompt": "左右を同じ形にそろえず、大きさや色・位置の変化によって画面全体のつり合いを取る構成は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "アシンメトリー（非対称）は、左右が異なる要素でありながら全体のバランスが取れた、動きと変化のある構成です。シンメトリーは左右対称の構成、パターンは同じモチーフを繰り返してできる模様や型をさします。",
+      "choices": [
+        {
+          "value": "シンメトリー",
+          "display": "シンメトリー"
+        },
+        {
+          "value": "アシンメトリー",
+          "display": "アシンメトリー"
+        },
+        {
+          "value": "パターン",
+          "display": "パターン"
+        }
+      ],
+      "answer": "アシンメトリー",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校美術I・平面構成の原理",
+        "sourceFile": "art_terms.json"
+      }
+    },
+    {
+      "id": "art_terms-042",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "構図と遠近法",
+      "prompt": "画面を縦横に3等分した線の交点や線上に主役を配置し、バランスよく見せる構図法は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "三分割法（三分割構図）は、画面を3×3に分けた交点に主役を置くことで、視線が自然に流れて安定しやすい構図法です。日の丸構図は中央に主役を置く構図、一点透視図法は1つの消失点で奥行きを表す図法です。",
+      "choices": [
+        {
+          "value": "日の丸構図",
+          "display": "日の丸構図"
+        },
+        {
+          "value": "一点透視図法",
+          "display": "一点透視図法"
+        },
+        {
+          "value": "三分割法",
+          "display": "三分割法"
+        }
+      ],
+      "answer": "三分割法",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校美術I・画面構成と構図",
+        "sourceFile": "art_terms.json"
+      }
+    },
+    {
+      "id": "art_terms-043",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "構図と遠近法",
+      "prompt": "およそ「1 : 1.618」の割合で表され、建築や美術の構図・比率に古くから使われてきた比率は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "黄金比は約1:1.618、白銀比は約1:1.414、等倍比は1:1です。美術や建築の構図・比率に使われます。",
+      "choices": [
+        {
+          "value": "黄金比",
+          "display": "黄金比"
+        },
+        {
+          "value": "白銀比",
+          "display": "白銀比"
+        },
+        {
+          "value": "等倍比",
+          "display": "等倍比"
+        }
+      ],
+      "answer": "黄金比",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校美術I・比例と調和の美",
+        "sourceFile": "art_terms.json"
+      }
+    },
+    {
+      "id": "art_terms-044",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "構図と遠近法",
+      "prompt": "およそ「1 : 1.414」の割合で表され、日本の伝統建築やA判・B判の用紙サイズにも見られる比率は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "白銀比は 1 : √2（約 1 : 1.414）の比率で、半分に折っても同じ縦横比を保てるため日本の紙の規格などに使われます。黄金比は約 1 : 1.618 の比率、円周率は円の直径に対する円周の長さの比です。",
+      "choices": [
+        {
+          "value": "黄金比",
+          "display": "黄金比"
+        },
+        {
+          "value": "白銀比",
+          "display": "白銀比"
+        },
+        {
+          "value": "円周率",
+          "display": "円周率"
+        }
+      ],
+      "answer": "白銀比",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校美術I・比例と調和の美",
+        "sourceFile": "art_terms.json"
+      }
+    },
+    {
+      "id": "art_terms-045",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "構図と遠近法",
+      "prompt": "人物の腕や馬の体などが手前に突き出しているように、奥行き方向の長さを短くつめて描く表現法は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "短縮法（フォーショートニング）は、見る人の方へ斜めに向いた腕や胴体などを実際より短く詰めて描き、強い奥行きと立体感を表す方法です。空気遠近法は色の霞みで距離を表す方法、逆遠近法は奥ほど開くように描く方法です。",
+      "choices": [
+        {
+          "value": "空気遠近法",
+          "display": "空気遠近法"
+        },
+        {
+          "value": "逆遠近法",
+          "display": "逆遠近法"
+        },
+        {
+          "value": "短縮法",
+          "display": "短縮法"
+        }
+      ],
+      "answer": "短縮法",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校美術I・絵画の空間表現",
+        "sourceFile": "art_terms.json"
+      }
+    },
+    {
+      "id": "art_terms-046",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "構図と遠近法",
+      "prompt": "鳥が空から見下ろしたように、高い視点から街や地形などの広い範囲を見渡して描いた図は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "鳥瞰図（ちょうかんず）は、鳥の目のように上空から斜めに見下ろして立体感や広がりを表した図です。断面図は切り口を示した図、展開図は立体の面を切り開いて平面に広げた図です。",
+      "choices": [
+        {
+          "value": "鳥瞰図",
+          "display": "鳥瞰図"
+        },
+        {
+          "value": "断面図",
+          "display": "断面図"
+        },
+        {
+          "value": "展開図",
+          "display": "展開図"
+        }
+      ],
+      "answer": "鳥瞰図",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校美術I・空間の把握と視点",
+        "sourceFile": "art_terms.json"
+      }
+    },
+    {
+      "id": "art_terms-047",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "構図と遠近法",
+      "prompt": "同じ形や色・線などを規則的に、あるいは変化をつけて繰り返し配置し、画面に調子や動きを生む原理は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "リズム（律動）は、形や色の反復・強弱によって視線の流れや心地よい動きをつくり出す造形原理です。プロポーションは各部分の大きさの比率、コントラストは明暗や色・形などの強い対比をさします。",
+      "choices": [
+        {
+          "value": "プロポーション",
+          "display": "プロポーション"
+        },
+        {
+          "value": "リズム",
+          "display": "リズム"
+        },
+        {
+          "value": "コントラスト",
+          "display": "コントラスト"
+        }
+      ],
+      "answer": "リズム",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校美術I・構成の原理",
+        "sourceFile": "art_terms.json"
+      }
+    },
+    {
+      "id": "art_terms-048",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "構図と遠近法",
+      "prompt": "作品の中でモチーフが描かれていない空間（間）を生かし、広がりや静けさを引き出す要素は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "余白（ネガティブスペース）は、描かない空間をあえて残すことで主役を引き立てたり、想像の広がりや静けさを生んだりします。輪郭線は形の境界を示す線、ハイライトは光が最も強く当たって輝く部分です。",
+      "choices": [
+        {
+          "value": "輪郭線",
+          "display": "輪郭線"
+        },
+        {
+          "value": "ハイライト",
+          "display": "ハイライト"
+        },
+        {
+          "value": "余白",
+          "display": "余白"
+        }
+      ],
+      "answer": "余白",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校美術I・構図と空間表現",
+        "sourceFile": "art_terms.json"
+      }
+    },
+    {
+      "id": "art_terms-049",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "技法と材料",
+      "prompt": "木版画などを刷るときに、紙の裏に当ててこすり、圧力をかけてインクを写し取る円盤状の道具は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "バレンは竹の皮などで包まれた円盤状の道具で、版画用紙の裏から均一に力を加えて刷るために使います。ローラーは版面にインクをのせる道具、スパチュラは絵の具を混ぜたり盛ったりするへらです。",
+      "choices": [
+        {
+          "value": "バレン",
+          "display": "バレン"
+        },
+        {
+          "value": "ローラー",
+          "display": "ローラー"
+        },
+        {
+          "value": "スパチュラ",
+          "display": "スパチュラ"
+        }
+      ],
+      "answer": "バレン",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学美術教科書・版画の道具と刷り（日本文教出版・光村図書・開隆堂）",
+        "sourceFile": "art_terms.json"
+      }
+    },
+    {
+      "id": "art_terms-050",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "技法と材料",
+      "prompt": "木版画のように、インクを付ける部分を残し、白くしたい部分を彫り下げて出っ張った面で刷る版のしくみは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "凸版（とっぱん）は、出っ張った部分にインクを付けて紙に写し取る版画のしくみです。凹版は彫った溝にインクを詰めて刷るしくみ、孔版は版に開けた穴を通してインクを押し出すしくみです。",
+      "choices": [
+        {
+          "value": "凹版",
+          "display": "凹版"
+        },
+        {
+          "value": "凸版",
+          "display": "凸版"
+        },
+        {
+          "value": "孔版",
+          "display": "孔版"
+        }
+      ],
+      "answer": "凸版",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学美術教科書・版画の種類（日本文教出版・光村図書・開隆堂）",
+        "sourceFile": "art_terms.json"
+      }
+    },
+    {
+      "id": "art_terms-051",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "技法と材料",
+      "prompt": "水に溶かして薄く塗ると下の色や紙の白さが透けて見え、重ね塗りで豊かなにじみや重なりを出せる絵の具は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "透明水彩絵の具は、下地の白や先に塗った色が透けて見える性質を生かして明るい表現ができます。油絵の具は油で溶き厚塗りもしやすい絵の具、不透明水彩絵の具は下の色を覆い隠して塗りやすい絵の具です。",
+      "choices": [
+        {
+          "value": "油絵の具",
+          "display": "油絵の具"
+        },
+        {
+          "value": "不透明水彩絵の具",
+          "display": "不透明水彩絵の具"
+        },
+        {
+          "value": "透明水彩絵の具",
+          "display": "透明水彩絵の具"
+        }
+      ],
+      "answer": "透明水彩絵の具",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学美術教科書・絵の具の性質（日本文教出版・光村図書・開隆堂）",
+        "sourceFile": "art_terms.json"
+      }
+    },
+    {
+      "id": "art_terms-052",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "技法と材料",
+      "prompt": "顔料をわずかな接着剤で棒状に固めてあり、紙に描いたあと指や擦筆（さっぴつ）でこすってぼかしやすい画材は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "パステルは粉状の顔料を固めた画材で、柔らかな発色や指でこするぼかし表現に向いています。クレヨンはろうや油を多く含んで定着力が強い棒状の画材、アクリル絵の具は水で溶けて乾くと耐水性になる絵の具です。",
+      "choices": [
+        {
+          "value": "パステル",
+          "display": "パステル"
+        },
+        {
+          "value": "クレヨン",
+          "display": "クレヨン"
+        },
+        {
+          "value": "アクリル絵の具",
+          "display": "アクリル絵の具"
+        }
+      ],
+      "answer": "パステル",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学美術教科書・描画材料の特徴（日本文教出版・光村図書・開隆堂）",
+        "sourceFile": "art_terms.json"
+      }
+    },
+    {
+      "id": "art_terms-053",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "技法と材料",
+      "prompt": "ヤナギなどの木を蒸し焼きにして作った棒状の画材で、こすって明暗をつけやすくデッサンに用いられるものは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "木炭は柔らかい黒の調子が出やすく、押さえたり払ったりしながら大きな明暗をとらえるデッサンに向いています。岩絵の具は鉱物を砕いた日本画の顔料、オイルパステルは油分を含み粘りがある棒状の画材です。",
+      "choices": [
+        {
+          "value": "日本画用岩絵の具",
+          "display": "日本画用岩絵の具"
+        },
+        {
+          "value": "木炭",
+          "display": "木炭"
+        },
+        {
+          "value": "オイルパステル",
+          "display": "オイルパステル"
+        }
+      ],
+      "answer": "木炭",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学美術教科書・素描と画材（日本文教出版・光村図書・開隆堂）",
+        "sourceFile": "art_terms.json"
+      }
+    },
+    {
+      "id": "art_terms-054",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "技法と材料",
+      "prompt": "デッサンなどで使われ、粘土のように形を変えて鉛筆や木炭の線を弱めたり光を抜いたりできる道具は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "練り消しゴムは、紙を傷めずに木炭や鉛筆の黒鉛を吸い取り、細かなハイライトや柔らかな明暗を作るのに使います。フィキサチーフは粉を紙に定着させるスプレー、サンドペーパーは木や芯先を削るやすりです。",
+      "choices": [
+        {
+          "value": "フィキサチーフ",
+          "display": "フィキサチーフ"
+        },
+        {
+          "value": "サンドペーパー",
+          "display": "サンドペーパー"
+        },
+        {
+          "value": "練り消しゴム",
+          "display": "練り消しゴム"
+        }
+      ],
+      "answer": "練り消しゴム",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学美術教科書・素描の道具（日本文教出版・光村図書・開隆堂）",
+        "sourceFile": "art_terms.json"
+      }
+    },
+    {
+      "id": "art_terms-055",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "技法と材料",
+      "prompt": "粘土や石膏などを心棒の周りに盛り付けたり削ったりして立体作品をつくる方法は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "塑造（そぞう）は、粘土など柔らかい材料を付け足したり削ったりして形をつくる立体造形です。彫造は木や石などのかたまりを彫り刻んで形をつくる方法、鋳造は溶かした金属を型に流し込んで形をつくる方法です。",
+      "choices": [
+        {
+          "value": "塑造（そぞう）",
+          "display": "塑造（そぞう）"
+        },
+        {
+          "value": "彫造（ちょうぞう）",
+          "display": "彫造（ちょうぞう）"
+        },
+        {
+          "value": "鋳造（ちゅうぞう）",
+          "display": "鋳造（ちゅうぞう）"
+        }
+      ],
+      "answer": "塑造（そぞう）",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学美術教科書・彫刻と塑造（日本文教出版・光村図書・開隆堂）",
+        "sourceFile": "art_terms.json"
+      }
+    },
+    {
+      "id": "art_terms-056",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "技法と材料",
+      "prompt": "鉛筆の芯に使われ、粘土と混ぜて焼き固めることで濃さや硬さ（HBや2Bなど）が決まる黒色の鉱物は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "黒鉛（グラファイト）は滑りやすい黒色の鉱物で、粘土の割合が多いと硬く薄い芯になり、黒鉛が多いと柔らかく濃い芯になります。石膏は型取りや塑造に使う白い材料、石灰は漆喰などの原料になる材料です。",
+      "choices": [
+        {
+          "value": "石膏",
+          "display": "石膏"
+        },
+        {
+          "value": "黒鉛",
+          "display": "黒鉛"
+        },
+        {
+          "value": "石灰",
+          "display": "石灰"
+        }
+      ],
+      "answer": "黒鉛",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学美術教科書・鉛筆のしくみ（日本文教出版・光村図書・開隆堂）",
+        "sourceFile": "art_terms.json"
+      }
+    },
+    {
+      "id": "art_terms-057",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "技法と材料",
+      "prompt": "水で薄めて描くことができ、乾くと水に溶けなくなる耐水性の合成樹脂系絵の具は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "アクリル絵の具は水で溶ける扱いやすさがありながら、乾くと耐水性になって上に重ね塗りしやすい絵の具です。透明水彩絵の具は乾いたあとも水で溶けやすく、日本画の水干絵の具はにかわを混ぜて定着させます。",
+      "choices": [
+        {
+          "value": "透明水彩絵の具",
+          "display": "透明水彩絵の具"
+        },
+        {
+          "value": "水干絵の具",
+          "display": "水干絵の具"
+        },
+        {
+          "value": "アクリル絵の具",
+          "display": "アクリル絵の具"
+        }
+      ],
+      "answer": "アクリル絵の具",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学美術教科書・多様な絵の具（日本文教出版・光村図書・開隆堂）",
+        "sourceFile": "art_terms.json"
+      }
+    },
+    {
+      "id": "art_terms-058",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "技法と材料",
+      "prompt": "乾くのが遅く、色を重ねたり厚く盛り上げたりしやすい絵の具は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "油絵の具は油の酸化によってゆっくり固まるため、塗りながら色を混ぜたり厚く盛り上げたりする表現に適しています。ガッシュは不透明な水彩絵の具、テンペラは卵などを接着剤に使う古典的な絵の具です。",
+      "choices": [
+        {
+          "value": "油絵の具",
+          "display": "油絵の具"
+        },
+        {
+          "value": "ガッシュ",
+          "display": "ガッシュ"
+        },
+        {
+          "value": "テンペラ",
+          "display": "テンペラ"
+        }
+      ],
+      "answer": "油絵の具",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学美術教科書・油彩の特徴（日本文教出版・光村図書・開隆堂）",
+        "sourceFile": "art_terms.json"
+      }
+    },
+    {
+      "id": "art_terms-059",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "技法と材料",
+      "prompt": "木炭やパステル、鉛筆などで描いた画面の粉がこすれて落ちないように吹きかけて定着させる液体は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "フィキサチーフ（定着液）は、作品の表面に薄い膜をつくって木炭やパステルの粉を紙に留める保護剤です。ジェッソはキャンバスなどの下地剤、メディウムは絵の具に混ぜて質感や乾燥速度を変える画用液です。",
+      "choices": [
+        {
+          "value": "ジェッソ",
+          "display": "ジェッソ"
+        },
+        {
+          "value": "フィキサチーフ",
+          "display": "フィキサチーフ"
+        },
+        {
+          "value": "メディウム",
+          "display": "メディウム"
+        }
+      ],
+      "answer": "フィキサチーフ",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学美術教科書・素描と画材の扱い（日本文教出版・光村図書・開隆堂）",
+        "sourceFile": "art_terms.json"
+      }
+    },
+    {
+      "id": "art_terms-060",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "技法と材料",
+      "prompt": "版面に刻んだくぼみ（溝）にインクを詰め、表面を拭き取ってから強い圧力で紙に写し取る版画のしくみは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "凹版（おうはん）は、溝の深さや幅に応じた豊かな線の濃淡やマチエールを表現できる版画のしくみです。凸版は出っ張った部分にインクを付けるしくみ、平版は水と油の反発を利用した平らな版のしくみです。",
+      "choices": [
+        {
+          "value": "凸版",
+          "display": "凸版"
+        },
+        {
+          "value": "平版",
+          "display": "平版"
+        },
+        {
+          "value": "凹版",
+          "display": "凹版"
+        }
+      ],
+      "answer": "凹版",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学美術教科書・版画の4つの版種（日本文教出版・光村図書・開隆堂）",
+        "sourceFile": "art_terms.json"
+      }
+    },
+    {
+      "id": "art_terms-061",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "技法と材料",
+      "prompt": "版の表面に凹凸をつけず、水と油が反発し合う性質を利用して刷る版画のしくみは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "平版は平らな版面で水と油の反発を利用します。孔版は穴、凸版は盛り上がった面にインクを付けます。",
+      "choices": [
+        {
+          "value": "平版",
+          "display": "平版"
+        },
+        {
+          "value": "孔版",
+          "display": "孔版"
+        },
+        {
+          "value": "凸版",
+          "display": "凸版"
+        }
+      ],
+      "answer": "平版",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学美術教科書・版画の4つの版種（日本文教出版・光村図書・開隆堂）",
+        "sourceFile": "art_terms.json"
+      }
+    },
+    {
+      "id": "art_terms-062",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "技法と材料",
+      "prompt": "版に開けた細かい穴（メッシュ）を通してインクを押し出し、紙や布などに刷る版画のしくみは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "孔版（こうはん）は、シルクスクリーンやステンシルのようにインクを通す穴とふさぐ部分をつくって刷るしくみです。凹版は溝に詰めたインクを写すしくみ、平版は水と油の反発を利用するしくみです。",
+      "choices": [
+        {
+          "value": "凹版",
+          "display": "凹版"
+        },
+        {
+          "value": "孔版",
+          "display": "孔版"
+        },
+        {
+          "value": "平版",
+          "display": "平版"
+        }
+      ],
+      "answer": "孔版",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学美術教科書・版画の4つの版種（日本文教出版・光村図書・開隆堂）",
+        "sourceFile": "art_terms.json"
+      }
+    },
+    {
+      "id": "art_terms-063",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "技法と材料",
+      "prompt": "平らな背景から人物や模様などが立体的に浮かび上がるように作られた彫刻・造形の形式は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "レリーフ（浮き彫り）は、背景となる平面と一体になりながら手前に立体が浮き出ている表現です。モビールは吊り下げて動きを楽しむ立体、丸彫りは周囲360度どこからでも見られる立体彫刻をさします。",
+      "choices": [
+        {
+          "value": "モビール",
+          "display": "モビール"
+        },
+        {
+          "value": "丸彫り",
+          "display": "丸彫り"
+        },
+        {
+          "value": "レリーフ",
+          "display": "レリーフ"
+        }
+      ],
+      "answer": "レリーフ",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学美術教科書・立体造形の形式（日本文教出版・光村図書・開隆堂）",
+        "sourceFile": "art_terms.json"
+      }
+    },
+    {
+      "id": "art_terms-064",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "技法と材料",
+      "prompt": "凹凸のある葉や硬貨などの上に薄い紙を乗せ、鉛筆やクレヨンでこすって模様を写し取る技法は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "フロッタージュ（こすり出し）は、身近な物の表面の凹凸を紙に写し取って思いがけない質感や模様を生み出す技法です。デカルコマニーは絵の具を紙に挟んで開く合わせ絵、スパッタリングは絵の具を細かい霧状にして飛ばす技法です。",
+      "choices": [
+        {
+          "value": "フロッタージュ",
+          "display": "フロッタージュ"
+        },
+        {
+          "value": "デカルコマニー",
+          "display": "デカルコマニー"
+        },
+        {
+          "value": "スパッタリング",
+          "display": "スパッタリング"
+        }
+      ],
+      "answer": "フロッタージュ",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学美術教科書・多様な表現技法（日本文教出版・光村図書・開隆堂）",
+        "sourceFile": "art_terms.json"
+      }
+    },
+    {
+      "id": "art_terms-065",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "技法と材料",
+      "prompt": "塗りたての湿った漆喰（しっくい）の壁に水溶きの顔料で描き、乾燥とともに壁に定着させる壁画技法は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "フレスコ（フレスコ画）は、生乾きの漆喰の化学変化を利用して顔料を壁内部に定着させるため耐久性に優れています。テンペラは卵などを接着剤にする絵画技法、モザイクは石やガラスの小片を並べて貼る技法です。",
+      "choices": [
+        {
+          "value": "テンペラ",
+          "display": "テンペラ"
+        },
+        {
+          "value": "フレスコ",
+          "display": "フレスコ"
+        },
+        {
+          "value": "モザイク",
+          "display": "モザイク"
+        }
+      ],
+      "answer": "フレスコ",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校美術I・古典絵画の技法",
+        "sourceFile": "art_terms.json"
+      }
+    },
+    {
+      "id": "art_terms-066",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "技法と材料",
+      "prompt": "顔料を卵の黄身や全卵などの媒材で溶いて描き、透明感のある発色と緻密な表現ができる古典的技法は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "テンペラは、卵黄などの乳濁液を接着剤として顔料を定着させる技法で、乾きが早く細密な描写に適しています。フレスコは湿った漆喰に描く壁画技法、油彩は乾性油で顔料を溶いて描く技法です。",
+      "choices": [
+        {
+          "value": "フレスコ",
+          "display": "フレスコ"
+        },
+        {
+          "value": "油彩",
+          "display": "油彩"
+        },
+        {
+          "value": "テンペラ",
+          "display": "テンペラ"
+        }
+      ],
+      "answer": "テンペラ",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校美術I・古典絵画の技法",
+        "sourceFile": "art_terms.json"
+      }
+    },
+    {
+      "id": "art_terms-067",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "技法と材料",
+      "prompt": "小さな色石やガラス、タイルなどを並べて貼り合わせ、絵や装飾模様をつくり出す技法は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "モザイクは、多数の色石やガラス片を組み合わせて床や壁に絵を表す技法です。ステンドグラスは色ガラスを枠でつないで透過光を楽しむ技法、フレスコは湿った漆喰に描く壁画技法をさします。",
+      "choices": [
+        {
+          "value": "モザイク",
+          "display": "モザイク"
+        },
+        {
+          "value": "ステンドグラス",
+          "display": "ステンドグラス"
+        },
+        {
+          "value": "フレスコ",
+          "display": "フレスコ"
+        }
+      ],
+      "answer": "モザイク",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校美術I・壁画と装飾の技法",
+        "sourceFile": "art_terms.json"
+      }
+    },
+    {
+      "id": "art_terms-068",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "技法と材料",
+      "prompt": "銅板に塗った防食剤を針でひっかいて線を描き、酸で腐食させて溝をつくる凹版画の技法は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "エッチング（腐食銅版画）は、薬品の腐食作用によって銅板に繊細な溝を刻む凹版画の技法です。リトグラフは水と油の反発を使う平版画、シルクスクリーンは版の目を通してインクを刷る孔版画です。",
+      "choices": [
+        {
+          "value": "リトグラフ",
+          "display": "リトグラフ"
+        },
+        {
+          "value": "エッチング",
+          "display": "エッチング"
+        },
+        {
+          "value": "シルクスクリーン",
+          "display": "シルクスクリーン"
+        }
+      ],
+      "answer": "エッチング",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校美術I・銅版画の技法",
+        "sourceFile": "art_terms.json"
+      }
+    },
+    {
+      "id": "art_terms-069",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "技法と材料",
+      "prompt": "新聞紙や布、写真などの異質な素材を画面に貼り合わせ、新しいイメージを構成する技法は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "コラージュ（貼り絵・切り貼り）は、既成の紙片や写真、布など異なる素材を組み合わせて貼ることで独自の表現をつくる技法です。マーブリングは水面に浮かべた絵の具を紙に写す技法、フロッタージュは凹凸をこすり出す技法です。",
+      "choices": [
+        {
+          "value": "マーブリング",
+          "display": "マーブリング"
+        },
+        {
+          "value": "フロッタージュ",
+          "display": "フロッタージュ"
+        },
+        {
+          "value": "コラージュ",
+          "display": "コラージュ"
+        }
+      ],
+      "answer": "コラージュ",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校美術I・近代美術の技法",
+        "sourceFile": "art_terms.json"
+      }
+    },
+    {
+      "id": "art_terms-070",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "技法と材料",
+      "prompt": "日本画で岩絵の具を紙や絹に定着させるために混ぜて使う、動物の皮や骨からつくられる接着剤は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "にかわ（膠）は、岩絵の具や墨などの顔料を画面に結びつける日本画の基本的な接着剤です。漆（うるし）は樹液から作る伝統塗料・接着剤、ジェッソは西洋画のキャンバスなどに塗る白色の下地材です。",
+      "choices": [
+        {
+          "value": "にかわ",
+          "display": "にかわ"
+        },
+        {
+          "value": "漆",
+          "display": "漆"
+        },
+        {
+          "value": "ジェッソ",
+          "display": "ジェッソ"
+        }
+      ],
+      "answer": "にかわ",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校美術I・日本画の材料と技法",
+        "sourceFile": "art_terms.json"
+      }
+    },
+    {
+      "id": "art_terms-071",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "技法と材料",
+      "prompt": "漆器などに漆で模様を描き、乾く前に金や銀などの金属粉を蒔きつけて飾る日本の伝統技法は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "蒔絵（まきえ）は、漆の接着力を利用して金粉などを表面に定着させる日本の伝統的な漆芸技法です。螺鈿（らでん）は輝く貝殻片をはめ込む技法、友禅染は糊で防染しながら布を彩る染色技法です。",
+      "choices": [
+        {
+          "value": "螺鈿",
+          "display": "螺鈿"
+        },
+        {
+          "value": "蒔絵",
+          "display": "蒔絵"
+        },
+        {
+          "value": "友禅染",
+          "display": "友禅染"
+        }
+      ],
+      "answer": "蒔絵",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校美術I・日本の伝統工芸",
+        "sourceFile": "art_terms.json"
+      }
+    },
+    {
+      "id": "art_terms-072",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "技法と材料",
+      "prompt": "アワビや夜光貝などの貝殻の内側の虹色に光る部分を薄く切り出し、漆器や木工品にはめ込む装飾技法は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "螺鈿（らでん）は、貝殻の真珠層が放つ光の輝きを生かして文様を表す伝統的な工芸技法です。蒔絵は漆で描いた上に金粉などを蒔く技法、墨流しは水面に落とした墨や絵の具の模様を紙に写し取る技法をさします。",
+      "choices": [
+        {
+          "value": "蒔絵",
+          "display": "蒔絵"
+        },
+        {
+          "value": "墨流し",
+          "display": "墨流し"
+        },
+        {
+          "value": "螺鈿",
+          "display": "螺鈿"
+        }
+      ],
+      "answer": "螺鈿",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校美術I・日本の伝統工芸",
+        "sourceFile": "art_terms.json"
+      }
+    },
+    {
+      "id": "art_terms-073",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "鑑賞",
+      "prompt": "絵や彫刻などの作品をつくるときに、描く・表す対象やきっかけとなる具体的な事物は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "モチーフは、制作の動機や対象となる静物・人物・風景などのことです。マチエールは画面の表面の質感や絵肌、トリミングは構図を整えるために一部を切り取ることをさします。",
+      "choices": [
+        {
+          "value": "モチーフ",
+          "display": "モチーフ"
+        },
+        {
+          "value": "マチエール",
+          "display": "マチエール"
+        },
+        {
+          "value": "トリミング",
+          "display": "トリミング"
+        }
+      ],
+      "answer": "モチーフ",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学美術教科書・造形と鑑賞の用語（日本文教出版・光村図書・開隆堂）",
+        "sourceFile": "art_terms.json"
+      }
+    },
+    {
+      "id": "art_terms-074",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "鑑賞",
+      "prompt": "花や果物、器など、身の回りにある動かないものを組み合わせて描いた絵画のジャンルは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "静物画は、テーブルの上の果物や花瓶など動かない対象を配置して形や質感をとらえる絵画です。風景画は自然や街並みの景色を描く絵画、肖像画は実在の人物の姿や人柄を描いた絵画をさします。",
+      "choices": [
+        {
+          "value": "風景画",
+          "display": "風景画"
+        },
+        {
+          "value": "静物画",
+          "display": "静物画"
+        },
+        {
+          "value": "肖像画",
+          "display": "肖像画"
+        }
+      ],
+      "answer": "静物画",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学美術教科書・絵画の主題とジャンル（日本文教出版・光村図書・開隆堂）",
+        "sourceFile": "art_terms.json"
+      }
+    },
+    {
+      "id": "art_terms-075",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "鑑賞",
+      "prompt": "作者が鏡を見たり写真を参考にしたりして、自分自身の姿を描いた作品は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "自画像は、作者本人が自分自身の姿や内面と向き合って描いた作品です。風景画は自然や街並みを描くジャンル、風俗画は人々の日常の暮らしや行事の様子を描いたジャンルをさします。",
+      "choices": [
+        {
+          "value": "風景画",
+          "display": "風景画"
+        },
+        {
+          "value": "風俗画",
+          "display": "風俗画"
+        },
+        {
+          "value": "自画像",
+          "display": "自画像"
+        }
+      ],
+      "answer": "自画像",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学美術教科書・絵画の主題とジャンル（日本文教出版・光村図書・開隆堂）",
+        "sourceFile": "art_terms.json"
+      }
+    },
+    {
+      "id": "art_terms-076",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "鑑賞",
+      "prompt": "動く人物や動物などの形の特徴や動きを、ごく短い時間で素早く描きとめる練習・描写は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "クロッキー（速写）は、細部よりも全体の動きやプロポーションを短時間で一気にとらえる描き方です。レリーフは平面から浮かび上がる浮き彫り彫刻、エスキースは作品制作の前に構図などを練る下絵・試作図をさします。",
+      "choices": [
+        {
+          "value": "クロッキー",
+          "display": "クロッキー"
+        },
+        {
+          "value": "レリーフ",
+          "display": "レリーフ"
+        },
+        {
+          "value": "エスキース",
+          "display": "エスキース"
+        }
+      ],
+      "answer": "クロッキー",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学美術教科書・素描の種類（日本文教出版・光村図書・開隆堂）",
+        "sourceFile": "art_terms.json"
+      }
+    },
+    {
+      "id": "art_terms-077",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "鑑賞",
+      "prompt": "対象に光が当たって最も明るく輝き、白っぽく見える部分のことを何という？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "ハイライトは、丸い果物や金属の器などで光が強く反射して最も明るく見える部分です。シャドウは光が遮られて暗くなる影の部分、輪郭はものの外側のふちの線をさします。",
+      "choices": [
+        {
+          "value": "シャドウ",
+          "display": "シャドウ"
+        },
+        {
+          "value": "ハイライト",
+          "display": "ハイライト"
+        },
+        {
+          "value": "輪郭",
+          "display": "輪郭"
+        }
+      ],
+      "answer": "ハイライト",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学美術教科書・光と影の表現（日本文教出版・光村図書・開隆堂）",
+        "sourceFile": "art_terms.json"
+      }
+    },
+    {
+      "id": "art_terms-078",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "鑑賞",
+      "prompt": "江戸時代の町人文化の中で栄え、役者や美人、名所などを生き生きと描いた日本の絵画や木版画は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "浮世絵は、当時の人々の暮らしや流行（浮世）を題材に肉筆画や多色摺り木版画として広く親しまれました。水墨画は墨の濃淡で表す東洋の絵画、フレスコ画は西洋などの湿った漆喰壁に描く壁画です。",
+      "choices": [
+        {
+          "value": "水墨画",
+          "display": "水墨画"
+        },
+        {
+          "value": "フレスコ画",
+          "display": "フレスコ画"
+        },
+        {
+          "value": "浮世絵",
+          "display": "浮世絵"
+        }
+      ],
+      "answer": "浮世絵",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学美術教科書・日本の美術鑑賞（日本文教出版・光村図書・開隆堂）",
+        "sourceFile": "art_terms.json"
+      }
+    },
+    {
+      "id": "art_terms-079",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "鑑賞",
+      "prompt": "言葉が通じない人にも意味が直感的に伝わるよう、情報や案内を単純化した絵や記号で表したものは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "ピクトグラム（絵文字・絵単語）は、非常口やトイレの案内など、視認性を高めてひと目で意味を伝える図記号です。カリグラフィーは手書きで文字を美しく飾る技法、ステンドグラスは色ガラスをつないだ装飾をさします。",
+      "choices": [
+        {
+          "value": "ピクトグラム",
+          "display": "ピクトグラム"
+        },
+        {
+          "value": "カリグラフィー",
+          "display": "カリグラフィー"
+        },
+        {
+          "value": "ステンドグラス",
+          "display": "ステンドグラス"
+        }
+      ],
+      "answer": "ピクトグラム",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学美術教科書・伝えるデザイン（日本文教出版・光村図書・開隆堂）",
+        "sourceFile": "art_terms.json"
+      }
+    },
+    {
+      "id": "art_terms-080",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "鑑賞",
+      "prompt": "案内板などで言葉を使わず、絵で情報を伝える図記号は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "ピクトグラムは情報を簡潔な絵で表した図記号です。文字を読めない人にも伝わりやすい利点があります。",
+      "choices": [
+        {
+          "value": "バリアフリー",
+          "display": "バリアフリー"
+        },
+        {
+          "value": "ユニバーサルデザイン",
+          "display": "ユニバーサルデザイン"
+        },
+        {
+          "value": "ピクトグラム",
+          "display": "ピクトグラム"
+        }
+      ],
+      "answer": "ピクトグラム",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学美術教科書・くらしとデザイン（日本文教出版・光村図書・開隆堂）",
+        "sourceFile": "art_terms.json"
+      }
+    },
+    {
+      "id": "art_terms-081",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "鑑賞",
+      "prompt": "作品を通して作者が最も表現したい中心的な思いやメッセージ、主題のことは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "テーマ（主題）は、「何を伝えたいか」「何を表そうとしているか」という作品の中心になる考えです。マチエールは絵肌や素材の質感、フォルムは作品全体の形体や輪郭をさします。",
+      "choices": [
+        {
+          "value": "マチエール",
+          "display": "マチエール"
+        },
+        {
+          "value": "フォルム",
+          "display": "フォルム"
+        },
+        {
+          "value": "テーマ",
+          "display": "テーマ"
+        }
+      ],
+      "answer": "テーマ",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学美術教科書・作品の鑑賞（日本文教出版・光村図書・開隆堂）",
+        "sourceFile": "art_terms.json"
+      }
+    },
+    {
+      "id": "art_terms-082",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "鑑賞",
+      "prompt": "自然の景色や人物など、現実世界で目に見える具体的な形をもとに表す表現方法は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "具象表現（具象絵画など）は、見た人が「何を描いたか」を具体的な形から読み取れる表現方法です。抽象表現は具体的な形を離れて色や線・面そのもので表す方法、幾何学模様は図形の規則的な繰り返しによる模様をさします。",
+      "choices": [
+        {
+          "value": "具象表現",
+          "display": "具象表現"
+        },
+        {
+          "value": "抽象表現",
+          "display": "抽象表現"
+        },
+        {
+          "value": "幾何学模様",
+          "display": "幾何学模様"
+        }
+      ],
+      "answer": "具象表現",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学美術教科書・具象と抽象（日本文教出版・光村図書・開隆堂）",
+        "sourceFile": "art_terms.json"
+      }
+    },
+    {
+      "id": "art_terms-083",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "鑑賞",
+      "prompt": "具体的なものの姿をそのまま描かず、色・線・形などの純粋な要素の組み合わせで感情や考えを表す表現は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "抽象表現（抽象絵画など）は、現実の物の再現にとらわれず色や形の響き合いで表現する方法です。写実表現は対象を見たままに近く精細に表す方法、肖像表現は特定の人物を描く表現をさします。",
+      "choices": [
+        {
+          "value": "写実表現",
+          "display": "写実表現"
+        },
+        {
+          "value": "抽象表現",
+          "display": "抽象表現"
+        },
+        {
+          "value": "肖像表現",
+          "display": "肖像表現"
+        }
+      ],
+      "answer": "抽象表現",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学美術教科書・具象と抽象（日本文教出版・光村図書・開隆堂）",
+        "sourceFile": "art_terms.json"
+      }
+    },
+    {
+      "id": "art_terms-084",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "鑑賞",
+      "prompt": "表現したい特徴や感情を強めるために、対象の形や大きさの比率を意識的に変形・誇張・省略することは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "デフォルメは、首を長く描いたり形を単純化したりして表現力や個性を高める手法です。トリミングは画面の一部を切り取って構図を整えること、写実は対象をありのままに近く描写することをさします。",
+      "choices": [
+        {
+          "value": "トリミング",
+          "display": "トリミング"
+        },
+        {
+          "value": "写実",
+          "display": "写実"
+        },
+        {
+          "value": "デフォルメ",
+          "display": "デフォルメ"
+        }
+      ],
+      "answer": "デフォルメ",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学美術教科書・表現のくふう（日本文教出版・光村図書・開隆堂）",
+        "sourceFile": "art_terms.json"
+      }
+    },
+    {
+      "id": "art_terms-085",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "鑑賞",
+      "prompt": "絵の具の厚みや筆跡、材料のざらつきなどによって生まれる、画面の表面の質感や表情のことは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "マチエール（絵肌）は、絵画などの表面に表れる素材の質感や手触り感のことです。シルエットは逆光などで黒く浮かび上がる輪郭の姿、デッサンは形や明暗をとらえて描く素描をさします。",
+      "choices": [
+        {
+          "value": "マチエール",
+          "display": "マチエール"
+        },
+        {
+          "value": "シルエット",
+          "display": "シルエット"
+        },
+        {
+          "value": "デッサン",
+          "display": "デッサン"
+        }
+      ],
+      "answer": "マチエール",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学美術教科書・鑑賞の視点（日本文教出版・光村図書・開隆堂）",
+        "sourceFile": "art_terms.json"
+      }
+    },
+    {
+      "id": "art_terms-086",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "鑑賞",
+      "prompt": "墨の濃淡やにじみ、かすれ、余白の美しさを生かし、色彩を抑えて表現する東洋の絵画は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "水墨画は、墨一色の濃淡と筆さばきによって山や水などの気配や奥行きを表す伝統的な絵画です。濃彩画は顔料を厚く鮮やかに塗る絵画、油彩画は油絵の具で色を重ねて描く絵画をさします。",
+      "choices": [
+        {
+          "value": "濃彩画",
+          "display": "濃彩画"
+        },
+        {
+          "value": "水墨画",
+          "display": "水墨画"
+        },
+        {
+          "value": "油彩画",
+          "display": "油彩画"
+        }
+      ],
+      "answer": "水墨画",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学美術教科書・日本の美術鑑賞（日本文教出版・光村図書・開隆堂）",
+        "sourceFile": "art_terms.json"
+      }
+    },
+    {
+      "id": "art_terms-087",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "鑑賞",
+      "prompt": "細長い紙や絹を横に巻き広げながら、右から左へと物語や時間の流れに沿って鑑賞する日本の伝統的絵画形式は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "絵巻物（絵巻）は、手元で少しずつ巻き広げながら詞書（ことばがき）と絵を読み進める形式の絵画です。掛軸は壁や床の間に縦に掛けて鑑賞する形式、屏風は複数の面を折り曲げて立てて鑑賞する形式です。",
+      "choices": [
+        {
+          "value": "掛軸",
+          "display": "掛軸"
+        },
+        {
+          "value": "屏風",
+          "display": "屏風"
+        },
+        {
+          "value": "絵巻物",
+          "display": "絵巻物"
+        }
+      ],
+      "answer": "絵巻物",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学美術教科書・日本の美術鑑賞（日本文教出版・光村図書・開隆堂）",
+        "sourceFile": "art_terms.json"
+      }
+    },
+    {
+      "id": "art_terms-088",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "鑑賞",
+      "prompt": "書体や大きさ・配置を工夫し、文字を読みやすく美しく構成する技術は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "タイポグラフィは、印刷物や画面上で文字の配列や書体を整え、情報の伝わりやすさと造形の美しさを高めるデザイン分野です。モザイクは石やガラス片を貼る技法、フレスコは湿った漆喰に描く壁画技法をさします。",
+      "choices": [
+        {
+          "value": "タイポグラフィ",
+          "display": "タイポグラフィ"
+        },
+        {
+          "value": "ピクトグラム",
+          "display": "ピクトグラム"
+        },
+        {
+          "value": "カリグラフィー",
+          "display": "カリグラフィー"
+        }
+      ],
+      "answer": "タイポグラフィ",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学美術教科書・文字とデザイン（日本文教出版・光村図書・開隆堂）",
+        "sourceFile": "art_terms.json"
+      }
+    },
+    {
+      "id": "art_terms-089",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "鑑賞",
+      "prompt": "本制作に入る前に、全体の構図や配色、動きなどを検討するために描く小さな下絵や試作図は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "エスキースは、本作品の構想を練るために何枚も描き試す構想図・下絵のことです。クロッキーは対象の動きを短時間で描きとめる速写、フィニッシュは作品を最終的に仕上げる段階をさします。",
+      "choices": [
+        {
+          "value": "クロッキー",
+          "display": "クロッキー"
+        },
+        {
+          "value": "エスキース",
+          "display": "エスキース"
+        },
+        {
+          "value": "フィニッシュ",
+          "display": "フィニッシュ"
+        }
+      ],
+      "answer": "エスキース",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校美術I・制作のプロセス",
+        "sourceFile": "art_terms.json"
+      }
+    },
+    {
+      "id": "art_terms-090",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "鑑賞",
+      "prompt": "光と影の強い明暗の対比によって、立体感や劇的な緊張感を生み出す絵画の明暗表現法は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "キアロスクーロ（明暗法）は、明るい部分と暗い影のコントラストを際立たせて対象を立体的に浮かび上がらせる表現です。スフマートは輪郭を煙のようにぼかす技法、トロンプ・ルイユは実物と見紛うように描くだまし絵をさします。",
+      "choices": [
+        {
+          "value": "スフマート",
+          "display": "スフマート"
+        },
+        {
+          "value": "トロンプ・ルイユ",
+          "display": "トロンプ・ルイユ"
+        },
+        {
+          "value": "キアロスクーロ",
+          "display": "キアロスクーロ"
+        }
+      ],
+      "answer": "キアロスクーロ",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校美術I・西洋美術の表現と鑑賞",
+        "sourceFile": "art_terms.json"
+      }
+    },
+    {
+      "id": "art_terms-091",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "鑑賞",
+      "prompt": "対象のはっきりした輪郭線を描かず、光や影の移り変わりを煙のようになめらかにぼかして表す技法は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "スフマートは、色や明暗の境界を柔らかくぼかすことで自然な立体感や空気感を表す技法です。ハッチングは平行線を並べて明暗を表す技法、点描は小さな色の点を並べて描く技法をさします。",
+      "choices": [
+        {
+          "value": "スフマート",
+          "display": "スフマート"
+        },
+        {
+          "value": "ハッチング",
+          "display": "ハッチング"
+        },
+        {
+          "value": "点描",
+          "display": "点描"
+        }
+      ],
+      "answer": "スフマート",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校美術I・西洋美術の表現と鑑賞",
+        "sourceFile": "art_terms.json"
+      }
+    },
+    {
+      "id": "art_terms-092",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "鑑賞",
+      "prompt": "19世紀後半にフランスで起こり、光の移ろいを鮮やかな筆致で描いた様式は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "印象派は戸外の光や大気の変化を明るい色彩と筆触で表した近代美術の流れです。",
+      "choices": [
+        {
+          "value": "キュビスム",
+          "display": "キュビスム"
+        },
+        {
+          "value": "印象派",
+          "display": "印象派"
+        },
+        {
+          "value": "ポップアート",
+          "display": "ポップアート"
+        }
+      ],
+      "answer": "印象派",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校美術I・近代美術の歩み",
+        "sourceFile": "art_terms.json"
+      }
+    },
+    {
+      "id": "art_terms-093",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "鑑賞",
+      "prompt": "対象を幾何学的な面に分解し、複数の視点から再構成した美術様式は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "キュビスム（立体派）は、正面や側面など多角的な視点を1枚の画面に統合した様式です。",
+      "choices": [
+        {
+          "value": "印象派",
+          "display": "印象派"
+        },
+        {
+          "value": "シュルレアリスム",
+          "display": "シュルレアリスム"
+        },
+        {
+          "value": "キュビスム",
+          "display": "キュビスム"
+        }
+      ],
+      "answer": "キュビスム",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校美術I・20世紀美術の展開",
+        "sourceFile": "art_terms.json"
+      }
+    },
+    {
+      "id": "art_terms-094",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "鑑賞",
+      "prompt": "遠近法や精密な陰影などを用い、平面に描かれているのに実物がそこにあるかのように見せる絵画表現は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "トロンプ・ルイユ（だまし絵）は、目の錯覚を利用して壁や平面上に立体的な奥行きや物体が実在するように見せる表現です。デカルコマニーは合わせ絵の偶然性を生かす技法、インスタレーションは空間全体を使って表現する作品形式をさします。",
+      "choices": [
+        {
+          "value": "トロンプ・ルイユ",
+          "display": "トロンプ・ルイユ"
+        },
+        {
+          "value": "デカルコマニー",
+          "display": "デカルコマニー"
+        },
+        {
+          "value": "インスタレーション",
+          "display": "インスタレーション"
+        }
+      ],
+      "answer": "トロンプ・ルイユ",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校美術I・視覚と表現の面白さ",
+        "sourceFile": "art_terms.json"
+      }
+    },
+    {
+      "id": "art_terms-095",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "鑑賞",
+      "prompt": "部屋や空間全体を一つの作品として構成し体験させる表現形式は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "光や音・立体などを組み合わせて空間ごと体験させる現代美術の形式をインスタレーションといいます。",
+      "choices": [
+        {
+          "value": "レリーフ",
+          "display": "レリーフ"
+        },
+        {
+          "value": "インスタレーション",
+          "display": "インスタレーション"
+        },
+        {
+          "value": "フレスコ",
+          "display": "フレスコ"
+        }
+      ],
+      "answer": "インスタレーション",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校美術I・現代美術の表現",
+        "sourceFile": "art_terms.json"
+      }
+    },
+    {
+      "id": "art_terms-096",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "鑑賞",
+      "prompt": "美術館の展示室にとどまらず、公園や広場、駅などの公共空間に設置され、誰もが日常の中で触れられる美術作品は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "パブリックアートは、街の景観や人々の暮らしと調和し、開かれた場所で親しまれる美術作品です。ピクトグラムは意味を単純化して伝える案内記号、ポートレートは特定の人物を描いた肖像画をさします。",
+      "choices": [
+        {
+          "value": "ピクトグラム",
+          "display": "ピクトグラム"
+        },
+        {
+          "value": "ポートレート",
+          "display": "ポートレート"
+        },
+        {
+          "value": "パブリックアート",
+          "display": "パブリックアート"
+        }
+      ],
+      "answer": "パブリックアート",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校美術I・社会と美術",
+        "sourceFile": "art_terms.json"
+      }
+    }
+  ]
+}

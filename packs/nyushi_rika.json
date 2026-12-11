@@ -1,0 +1,6222 @@
+{
+  "schemaVersion": 1,
+  "pack": {
+    "id": "study.content.nyushi_rika",
+    "version": 1,
+    "title": "高校入試 理科",
+    "mode": "single",
+    "gradeBand": [
+      "中3"
+    ],
+    "settings": {
+      "choiceCount": 3,
+      "shuffleEachPresentation": true
+    },
+    "source": {
+      "path": "content/nyushi_rika.json",
+      "adoptionStatus": "DONE"
+    }
+  },
+  "items": [
+    {
+      "id": "nyushi_rika-001",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "力の合成",
+      "prompt": "右向き5Nと左向き3Nの力の合力は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "反対向きの力を引き算し、大きい5Nの向きに2Nの合力がはたらきます。",
+      "choices": [
+        {
+          "value": "左向き2N",
+          "display": "左向き2N"
+        },
+        {
+          "value": "右向き2N",
+          "display": "右向き2N"
+        },
+        {
+          "value": "右向き8N",
+          "display": "右向き8N"
+        }
+      ],
+      "answer": "右向き2N",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・力の合成",
+        "sourceFile": "nyushi_rika.json"
+      }
+    },
+    {
+      "id": "nyushi_rika-002",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "重力",
+      "prompt": "質量500gで重力の大きさ10N/kgのとき重さは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "重さ=質量(kg)×10で0.5×10=5Nです。",
+      "choices": [
+        {
+          "value": "5N",
+          "display": "5N"
+        },
+        {
+          "value": "50N",
+          "display": "50N"
+        },
+        {
+          "value": "0.5N",
+          "display": "0.5N"
+        }
+      ],
+      "answer": "5N",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・重力",
+        "sourceFile": "nyushi_rika.json"
+      }
+    },
+    {
+      "id": "nyushi_rika-003",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "斜面上の力",
+      "prompt": "30°の斜面で斜面に平行な分力は重力の何倍か？（sin30°=0.5）",
+      "meaning": null,
+      "hint": null,
+      "explanation": "30°では重力の半分が斜面に平行な分力になります。",
+      "choices": [
+        {
+          "value": "半分",
+          "display": "半分"
+        },
+        {
+          "value": "約0.87倍",
+          "display": "約0.87倍"
+        },
+        {
+          "value": "2倍",
+          "display": "2倍"
+        }
+      ],
+      "answer": "半分",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・斜面上の力",
+        "sourceFile": "nyushi_rika.json"
+      }
+    },
+    {
+      "id": "nyushi_rika-004",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "圧力",
+      "prompt": "面積4m²に12Nを垂直に加えたときの圧力は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "圧力=力÷面積で12÷4=3Paです。",
+      "choices": [
+        {
+          "value": "3Pa",
+          "display": "3Pa"
+        },
+        {
+          "value": "48Pa",
+          "display": "48Pa"
+        },
+        {
+          "value": "4Pa",
+          "display": "4Pa"
+        }
+      ],
+      "answer": "3Pa",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・圧力",
+        "sourceFile": "nyushi_rika.json"
+      }
+    },
+    {
+      "id": "nyushi_rika-005",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "水圧と面積",
+      "prompt": "同じ深さなら底面積を2倍にしても水圧はどうなる？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "水圧は深さと密度で決まり、底面積には依存しません。",
+      "choices": [
+        {
+          "value": "変わらない",
+          "display": "変わらない"
+        },
+        {
+          "value": "2倍になる",
+          "display": "2倍になる"
+        },
+        {
+          "value": "半分になる",
+          "display": "半分になる"
+        }
+      ],
+      "answer": "変わらない",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・水圧と面積",
+        "sourceFile": "nyushi_rika.json"
+      }
+    },
+    {
+      "id": "nyushi_rika-006",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "水圧",
+      "prompt": "水深が2倍になると水圧はどうなる？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "水圧は深さに比例するので2倍です。",
+      "choices": [
+        {
+          "value": "2倍になる",
+          "display": "2倍になる"
+        },
+        {
+          "value": "4倍になる",
+          "display": "4倍になる"
+        },
+        {
+          "value": "変わらない",
+          "display": "変わらない"
+        }
+      ],
+      "answer": "2倍になる",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・水圧",
+        "sourceFile": "nyushi_rika.json"
+      }
+    },
+    {
+      "id": "nyushi_rika-007",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "浮力",
+      "prompt": "水に浮かぶ物体で浮力と重力の関係は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "静止して浮いているので浮力と重力がつり合います。",
+      "choices": [
+        {
+          "value": "つり合う",
+          "display": "つり合う"
+        },
+        {
+          "value": "浮力だけ大きい",
+          "display": "浮力だけ大きい"
+        },
+        {
+          "value": "重力だけ大きい",
+          "display": "重力だけ大きい"
+        }
+      ],
+      "answer": "つり合う",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・浮力",
+        "sourceFile": "nyushi_rika.json"
+      }
+    },
+    {
+      "id": "nyushi_rika-008",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "記録タイマー",
+      "prompt": "記録タイマー50Hzの打点間隔は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "周期1÷50=0.02秒が打点間隔です。",
+      "choices": [
+        {
+          "value": "0.02秒",
+          "display": "0.02秒"
+        },
+        {
+          "value": "0.05秒",
+          "display": "0.05秒"
+        },
+        {
+          "value": "0.04秒",
+          "display": "0.04秒"
+        }
+      ],
+      "answer": "0.02秒",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・記録タイマー",
+        "sourceFile": "nyushi_rika.json"
+      }
+    },
+    {
+      "id": "nyushi_rika-009",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "仕事",
+      "prompt": "移動方向に一定の力を加え、15Jの仕事で5m進めた。力は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "移動方向の力なので、仕事=力×距離より力=15÷5=3Nです。",
+      "choices": [
+        {
+          "value": "3N",
+          "display": "3N"
+        },
+        {
+          "value": "75N",
+          "display": "75N"
+        },
+        {
+          "value": "10N",
+          "display": "10N"
+        }
+      ],
+      "answer": "3N",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・仕事",
+        "sourceFile": "nyushi_rika.json"
+      }
+    },
+    {
+      "id": "nyushi_rika-010",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "運動エネルギー",
+      "prompt": "摩擦のない斜面を台車が下るとき、位置エネルギーは主に何に変わる？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "摩擦がなければ、下るにつれて位置エネルギーが運動エネルギーに移ります。",
+      "choices": [
+        {
+          "value": "熱エネルギー",
+          "display": "熱エネルギー"
+        },
+        {
+          "value": "運動エネルギー",
+          "display": "運動エネルギー"
+        },
+        {
+          "value": "化学エネルギー",
+          "display": "化学エネルギー"
+        }
+      ],
+      "answer": "運動エネルギー",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・運動エネルギー",
+        "sourceFile": "nyushi_rika.json"
+      }
+    },
+    {
+      "id": "nyushi_rika-011",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "運動エネルギー",
+      "prompt": "同じ速さで動く物体では、質量が大きいほど運動エネルギーは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "同じ速さなら、質量が大きい物体ほど大きな運動エネルギーをもちます。",
+      "choices": [
+        {
+          "value": "大きい",
+          "display": "大きい"
+        },
+        {
+          "value": "小さい",
+          "display": "小さい"
+        },
+        {
+          "value": "変わらない",
+          "display": "変わらない"
+        }
+      ],
+      "answer": "大きい",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・運動エネルギー",
+        "sourceFile": "nyushi_rika.json"
+      }
+    },
+    {
+      "id": "nyushi_rika-012",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "直列回路",
+      "prompt": "6V電源に2Ωと4Ωを直列接続した電流は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "合成抵抗6Ωで電流6÷6=1Aです。",
+      "choices": [
+        {
+          "value": "1A",
+          "display": "1A"
+        },
+        {
+          "value": "2A",
+          "display": "2A"
+        },
+        {
+          "value": "3A",
+          "display": "3A"
+        }
+      ],
+      "answer": "1A",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・直列回路",
+        "sourceFile": "nyushi_rika.json"
+      }
+    },
+    {
+      "id": "nyushi_rika-013",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "並列回路",
+      "prompt": "6Ωと3Ωを並列接続した合成抵抗は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "1/R=1/6+1/3=1/2よりR=2Ωです。",
+      "choices": [
+        {
+          "value": "2Ω",
+          "display": "2Ω"
+        },
+        {
+          "value": "9Ω",
+          "display": "9Ω"
+        },
+        {
+          "value": "4.5Ω",
+          "display": "4.5Ω"
+        }
+      ],
+      "answer": "2Ω",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・並列回路",
+        "sourceFile": "nyushi_rika.json"
+      }
+    },
+    {
+      "id": "nyushi_rika-014",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "オームの法則",
+      "prompt": "10Ωに2A流れたときの両端電圧は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "オームの法則V=IRで20Vです。",
+      "choices": [
+        {
+          "value": "20V",
+          "display": "20V"
+        },
+        {
+          "value": "5V",
+          "display": "5V"
+        },
+        {
+          "value": "12V",
+          "display": "12V"
+        }
+      ],
+      "answer": "20V",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・オームの法則",
+        "sourceFile": "nyushi_rika.json"
+      }
+    },
+    {
+      "id": "nyushi_rika-015",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "電力量と単位",
+      "prompt": "電力量計に表示されるkWhは、何の量を表す単位？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "kWhは、電力と使用時間から決まる電力量を表す単位です。",
+      "choices": [
+        {
+          "value": "電力の大きさ",
+          "display": "電力の大きさ"
+        },
+        {
+          "value": "使った電力量",
+          "display": "使った電力量"
+        },
+        {
+          "value": "電流の大きさ",
+          "display": "電流の大きさ"
+        }
+      ],
+      "answer": "使った電力量",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・電力量と単位",
+        "sourceFile": "nyushi_rika.json"
+      }
+    },
+    {
+      "id": "nyushi_rika-016",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "ジュール熱",
+      "prompt": "5Ωに2Aを10秒流した発熱量は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "発熱量=I²Rt=4×5×10=200Jです。",
+      "choices": [
+        {
+          "value": "200J",
+          "display": "200J"
+        },
+        {
+          "value": "100J",
+          "display": "100J"
+        },
+        {
+          "value": "50J",
+          "display": "50J"
+        }
+      ],
+      "answer": "200J",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・ジュール熱",
+        "sourceFile": "nyushi_rika.json"
+      }
+    },
+    {
+      "id": "nyushi_rika-017",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "電磁石",
+      "prompt": "コイルの周りに電流を流すと磁界ができる理由は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "電流のまわりに磁界が生じる性質を電磁石が利用します。",
+      "choices": [
+        {
+          "value": "電流が磁界を作る",
+          "display": "電流が磁界を作る"
+        },
+        {
+          "value": "コイルが発電する",
+          "display": "コイルが発電する"
+        },
+        {
+          "value": "鉄芯が永久磁石だから",
+          "display": "鉄芯が永久磁石だから"
+        }
+      ],
+      "answer": "電流が磁界を作る",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・電磁石",
+        "sourceFile": "nyushi_rika.json"
+      }
+    },
+    {
+      "id": "nyushi_rika-018",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "電磁石の極",
+      "prompt": "電磁石のコイルに流す電流の向きを逆にすると、N極とS極は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "電流の向きが逆になるとコイルのまわりの磁界の向きも逆になり、極が入れ替わります。",
+      "choices": [
+        {
+          "value": "入れ替わる",
+          "display": "入れ替わる"
+        },
+        {
+          "value": "変わらない",
+          "display": "変わらない"
+        },
+        {
+          "value": "両方N極になる",
+          "display": "両方N極になる"
+        }
+      ],
+      "answer": "入れ替わる",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・電磁石の極",
+        "sourceFile": "nyushi_rika.json"
+      }
+    },
+    {
+      "id": "nyushi_rika-019",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "凸レンズ",
+      "prompt": "凸レンズの焦点距離とは、レンズの中心からどこまでの距離？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "焦点距離は、凸レンズの中心から焦点までの距離です。",
+      "choices": [
+        {
+          "value": "焦点まで",
+          "display": "焦点まで"
+        },
+        {
+          "value": "レンズの端まで",
+          "display": "レンズの端まで"
+        },
+        {
+          "value": "スクリーンまで",
+          "display": "スクリーンまで"
+        }
+      ],
+      "answer": "焦点まで",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・差し替え問題",
+        "sourceFile": "nyushi_rika.json"
+      }
+    },
+    {
+      "id": "nyushi_rika-020",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "光の色",
+      "prompt": "白い光を当てた赤い花が赤く見えるのはなぜ？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "花びらが赤く見えるのは、白色光のうち赤い光をよく反射するためです。",
+      "choices": [
+        {
+          "value": "青い光を反射する",
+          "display": "青い光を反射する"
+        },
+        {
+          "value": "赤い光を反射する",
+          "display": "赤い光を反射する"
+        },
+        {
+          "value": "緑の光を反射する",
+          "display": "緑の光を反射する"
+        }
+      ],
+      "answer": "赤い光を反射する",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・光の色",
+        "sourceFile": "nyushi_rika.json"
+      }
+    },
+    {
+      "id": "nyushi_rika-021",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "直列回路の明るさ",
+      "prompt": "同じ豆電球を直列で1個から2個にすると、1個の明るさは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "直列では電圧が分かれ、1個あたりの電力が小さくなるため暗くなります。",
+      "choices": [
+        {
+          "value": "暗くなる",
+          "display": "暗くなる"
+        },
+        {
+          "value": "変わらない",
+          "display": "変わらない"
+        },
+        {
+          "value": "明るくなる",
+          "display": "明るくなる"
+        }
+      ],
+      "answer": "暗くなる",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・直列回路の明るさ",
+        "sourceFile": "nyushi_rika.json"
+      }
+    },
+    {
+      "id": "nyushi_rika-022",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "磁石の極",
+      "prompt": "棒磁石の同じ極どうしを近づけると、互いにどうなる？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "磁石は同じ極どうしでは反発し、異なる極どうしでは引き合います。",
+      "choices": [
+        {
+          "value": "引き合う",
+          "display": "引き合う"
+        },
+        {
+          "value": "しりぞけ合う",
+          "display": "しりぞけ合う"
+        },
+        {
+          "value": "力ははたらかない",
+          "display": "力ははたらかない"
+        }
+      ],
+      "answer": "しりぞけ合う",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・磁石の極",
+        "sourceFile": "nyushi_rika.json"
+      }
+    },
+    {
+      "id": "nyushi_rika-023",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "電池の直列接続",
+      "prompt": "同じ乾電池2個を直列につなぐと、電圧は1個のときの何倍？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "同じ乾電池を直列につなぐと、それぞれの電圧が加わります。",
+      "choices": [
+        {
+          "value": "2倍",
+          "display": "2倍"
+        },
+        {
+          "value": "同じ",
+          "display": "同じ"
+        },
+        {
+          "value": "半分",
+          "display": "半分"
+        }
+      ],
+      "answer": "2倍",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・電池の直列接続",
+        "sourceFile": "nyushi_rika.json"
+      }
+    },
+    {
+      "id": "nyushi_rika-024",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "熱の伝わり方",
+      "prompt": "金属と木が手より低い同じ温度でも、金属が冷たく感じるのはなぜ？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "金属は木より熱を伝えやすく、手の熱が多く移るため冷たく感じます。",
+      "choices": [
+        {
+          "value": "手の熱が金属へ速く移る",
+          "display": "手の熱が金属へ速く移る"
+        },
+        {
+          "value": "金属の温度だけが低い",
+          "display": "金属の温度だけが低い"
+        },
+        {
+          "value": "木から手へ熱が速く移る",
+          "display": "木から手へ熱が速く移る"
+        }
+      ],
+      "answer": "手の熱が金属へ速く移る",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・熱の伝わり方",
+        "sourceFile": "nyushi_rika.json"
+      }
+    },
+    {
+      "id": "nyushi_rika-025",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "熱膨張",
+      "prompt": "ピストン内の一定量の空気を、一定圧力で温めると体積は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "空気は温めると膨張し、同じ圧力のもとでは体積が大きくなります。",
+      "choices": [
+        {
+          "value": "大きくなる",
+          "display": "大きくなる"
+        },
+        {
+          "value": "小さくなる",
+          "display": "小さくなる"
+        },
+        {
+          "value": "変わらない",
+          "display": "変わらない"
+        }
+      ],
+      "answer": "大きくなる",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・熱膨張",
+        "sourceFile": "nyushi_rika.json"
+      }
+    },
+    {
+      "id": "nyushi_rika-026",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "つり合い",
+      "prompt": "摩擦がある斜面で物体を等速運動させるには？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "等速運動では力のつり合いが必要です。",
+      "choices": [
+        {
+          "value": "つり合う力を加える",
+          "display": "つり合う力を加える"
+        },
+        {
+          "value": "力を加えない",
+          "display": "力を加えない"
+        },
+        {
+          "value": "重力だけでよい",
+          "display": "重力だけでよい"
+        }
+      ],
+      "answer": "つり合う力を加える",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・つり合い",
+        "sourceFile": "nyushi_rika.json"
+      }
+    },
+    {
+      "id": "nyushi_rika-027",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "落下運動",
+      "prompt": "自由落下の加速度(空気抵抗無視)は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "落下物体の加速度は空気抵抗を無視するとほぼ一定です。",
+      "choices": [
+        {
+          "value": "一定",
+          "display": "一定"
+        },
+        {
+          "value": "速度に比例",
+          "display": "速度に比例"
+        },
+        {
+          "value": "質量で変わる",
+          "display": "質量で変わる"
+        }
+      ],
+      "answer": "一定",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・落下運動",
+        "sourceFile": "nyushi_rika.json"
+      }
+    },
+    {
+      "id": "nyushi_rika-028",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "位置エネルギー",
+      "prompt": "位置エネルギーが大きいのは同質量で？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "位置エネルギーは高さに比例します。",
+      "choices": [
+        {
+          "value": "高い所",
+          "display": "高い所"
+        },
+        {
+          "value": "低い所",
+          "display": "低い所"
+        },
+        {
+          "value": "速い所",
+          "display": "速い所"
+        }
+      ],
+      "answer": "高い所",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・位置エネルギー",
+        "sourceFile": "nyushi_rika.json"
+      }
+    },
+    {
+      "id": "nyushi_rika-029",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "電力",
+      "prompt": "電気抵抗が2倍の導線に、同じ電流を同じ時間流すと発熱量は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "発熱量は電流の2乗×抵抗×時間。電流と時間が同じなら抵抗が2倍で発熱量も2倍です。",
+      "choices": [
+        {
+          "value": "2倍になる",
+          "display": "2倍になる"
+        },
+        {
+          "value": "半分になる",
+          "display": "半分になる"
+        },
+        {
+          "value": "4倍になる",
+          "display": "4倍になる"
+        }
+      ],
+      "answer": "2倍になる",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・電力",
+        "sourceFile": "nyushi_rika.json"
+      }
+    },
+    {
+      "id": "nyushi_rika-030",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "整流",
+      "prompt": "交流を直流に変換する装置は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "ダイオード等で整流し直流成分を得ます。",
+      "choices": [
+        {
+          "value": "整流器",
+          "display": "整流器"
+        },
+        {
+          "value": "変圧器",
+          "display": "変圧器"
+        },
+        {
+          "value": "蓄電池",
+          "display": "蓄電池"
+        }
+      ],
+      "answer": "整流器",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・整流",
+        "sourceFile": "nyushi_rika.json"
+      }
+    },
+    {
+      "id": "nyushi_rika-031",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "変圧器",
+      "prompt": "一次側の電圧と巻数を一定にした理想変圧器で、二次巻数を3倍にすると二次電圧は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "理想変圧器では電圧比は巻数比に等しいので、一次側を一定にすると二次巻数を3倍にしたとき二次電圧も3倍です。",
+      "choices": [
+        {
+          "value": "1/3倍",
+          "display": "1/3倍"
+        },
+        {
+          "value": "9倍",
+          "display": "9倍"
+        },
+        {
+          "value": "3倍(理想)",
+          "display": "3倍(理想)"
+        }
+      ],
+      "answer": "3倍(理想)",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・変圧器",
+        "sourceFile": "nyushi_rika.json"
+      }
+    },
+    {
+      "id": "nyushi_rika-032",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "電流と発熱",
+      "prompt": "白熱電球のフィラメントに電流を流すと光る主な理由は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "電流でフィラメントが高温になり、光を出します。",
+      "choices": [
+        {
+          "value": "高温になって光を出す",
+          "display": "高温になって光を出す"
+        },
+        {
+          "value": "水を分解して光る",
+          "display": "水を分解して光る"
+        },
+        {
+          "value": "磁石になって光る",
+          "display": "磁石になって光る"
+        }
+      ],
+      "answer": "高温になって光を出す",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・電流と発熱",
+        "sourceFile": "nyushi_rika.json"
+      }
+    },
+    {
+      "id": "nyushi_rika-033",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "音速比較",
+      "prompt": "雷鳴が光より遅れて聞こえる理由は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "光はほぼ瞬時に届き音は音速で伝わります。",
+      "choices": [
+        {
+          "value": "音速<光速",
+          "display": "音速<光速"
+        },
+        {
+          "value": "音が先に発生",
+          "display": "音が先に発生"
+        },
+        {
+          "value": "空気が音を吸収",
+          "display": "空気が音を吸収"
+        }
+      ],
+      "answer": "音速<光速",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・音速比較",
+        "sourceFile": "nyushi_rika.json"
+      }
+    },
+    {
+      "id": "nyushi_rika-034",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "超音波",
+      "prompt": "超音波が向けられた金属の内部のきずを調べるのは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "超音波の反射時間で内部構造を調べます。",
+      "choices": [
+        {
+          "value": "エコーによる反射",
+          "display": "エコーによる反射"
+        },
+        {
+          "value": "色の変化",
+          "display": "色の変化"
+        },
+        {
+          "value": "磁力の変化",
+          "display": "磁力の変化"
+        }
+      ],
+      "answer": "エコーによる反射",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・超音波",
+        "sourceFile": "nyushi_rika.json"
+      }
+    },
+    {
+      "id": "nyushi_rika-035",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "電流の向き",
+      "prompt": "乾電池で導線をつないだとき導線中の電子は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "電子は電池の外側で−極から＋極へと流れます。",
+      "choices": [
+        {
+          "value": "＋極から−極へ動く",
+          "display": "＋極から−極へ動く"
+        },
+        {
+          "value": "−極から＋極へ動く",
+          "display": "−極から＋極へ動く"
+        },
+        {
+          "value": "どちらの向きにも流れない",
+          "display": "どちらの向きにも流れない"
+        }
+      ],
+      "answer": "−極から＋極へ動く",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・電流の向き",
+        "sourceFile": "nyushi_rika.json"
+      }
+    },
+    {
+      "id": "nyushi_rika-036",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "直列の切れ",
+      "prompt": "直列回路で抵抗1つを外すと電流は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "直列は切れると回路が途切れて電流は流れません。",
+      "choices": [
+        {
+          "value": "流れなくなる",
+          "display": "流れなくなる"
+        },
+        {
+          "value": "より大きくなる",
+          "display": "より大きくなる"
+        },
+        {
+          "value": "変わらない",
+          "display": "変わらない"
+        }
+      ],
+      "answer": "流れなくなる",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・直列の切れ",
+        "sourceFile": "nyushi_rika.json"
+      }
+    },
+    {
+      "id": "nyushi_rika-037",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "並列の特徴",
+      "prompt": "並列回路で1本を外しても他が光る理由は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "並列は各支路が独立した経路を持ちます。",
+      "choices": [
+        {
+          "value": "別経路がある",
+          "display": "別経路がある"
+        },
+        {
+          "value": "電圧がゼロ",
+          "display": "電圧がゼロ"
+        },
+        {
+          "value": "抵抗がなくなる",
+          "display": "抵抗がなくなる"
+        }
+      ],
+      "answer": "別経路がある",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・並列の特徴",
+        "sourceFile": "nyushi_rika.json"
+      }
+    },
+    {
+      "id": "nyushi_rika-038",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "電流と発熱",
+      "prompt": "過電流を防ぐヒューズが回路を切る仕組みは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "大きな電流でヒューズの細い金属が熱くなって溶け、回路を切ります。",
+      "choices": [
+        {
+          "value": "磁石になって電流を止める",
+          "display": "磁石になって電流を止める"
+        },
+        {
+          "value": "発熱で金属が溶ける",
+          "display": "発熱で金属が溶ける"
+        },
+        {
+          "value": "電流を増やして電圧を下げる",
+          "display": "電流を増やして電圧を下げる"
+        }
+      ],
+      "answer": "発熱で金属が溶ける",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・電流と発熱",
+        "sourceFile": "nyushi_rika.json"
+      }
+    },
+    {
+      "id": "nyushi_rika-039",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "電磁石",
+      "prompt": "鉄の棒をコイルに挿し交流を流すと？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "コイルと鉄芯で強い交流電磁石になります。",
+      "choices": [
+        {
+          "value": "電磁石になる",
+          "display": "電磁石になる"
+        },
+        {
+          "value": "永久磁石だけになる",
+          "display": "永久磁石だけになる"
+        },
+        {
+          "value": "電流が消える",
+          "display": "電流が消える"
+        }
+      ],
+      "answer": "電磁石になる",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・電磁石",
+        "sourceFile": "nyushi_rika.json"
+      }
+    },
+    {
+      "id": "nyushi_rika-040",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "エネルギー変換",
+      "prompt": "風力発電のエネルギー変換は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "風の運動エネルギーを発電機で電気に変えます。",
+      "choices": [
+        {
+          "value": "運動→電気",
+          "display": "運動→電気"
+        },
+        {
+          "value": "化学→電気",
+          "display": "化学→電気"
+        },
+        {
+          "value": "熱→光",
+          "display": "熱→光"
+        }
+      ],
+      "answer": "運動→電気",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・エネルギー変換",
+        "sourceFile": "nyushi_rika.json"
+      }
+    },
+    {
+      "id": "nyushi_rika-041",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "状態変化",
+      "prompt": "サウナで湯気が見える主因は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "水蒸気が凝縮した細かい水滴が光を乱反射します。",
+      "choices": [
+        {
+          "value": "細かい水滴",
+          "display": "細かい水滴"
+        },
+        {
+          "value": "水素の気体",
+          "display": "水素の気体"
+        },
+        {
+          "value": "酸素の気体",
+          "display": "酸素の気体"
+        }
+      ],
+      "answer": "細かい水滴",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・状態変化",
+        "sourceFile": "nyushi_rika.json"
+      }
+    },
+    {
+      "id": "nyushi_rika-042",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "熱膨張",
+      "prompt": "熱した金属を冷ますと長さが縮む理由は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "温度低下で粒子の振動が小さく間隔が縮みます。",
+      "choices": [
+        {
+          "value": "粒子の間隔が狭まる",
+          "display": "粒子の間隔が狭まる"
+        },
+        {
+          "value": "質量が減る",
+          "display": "質量が減る"
+        },
+        {
+          "value": "密度がゼロになる",
+          "display": "密度がゼロになる"
+        }
+      ],
+      "answer": "粒子の間隔が狭まる",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・熱膨張",
+        "sourceFile": "nyushi_rika.json"
+      }
+    },
+    {
+      "id": "nyushi_rika-043",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "熱平衡",
+      "prompt": "熱い水と冷たい水を同じ質量ずつ、熱の出入りがない容器で混ぜると、混合後の温度は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "同じ質量の水どうしで熱の出入りがなければ、失う熱と受け取る熱が等しくなり、温度は中間になります。",
+      "choices": [
+        {
+          "value": "熱い水より高くなる",
+          "display": "熱い水より高くなる"
+        },
+        {
+          "value": "2つの温度の中間になる",
+          "display": "2つの温度の中間になる"
+        },
+        {
+          "value": "冷たい水より低くなる",
+          "display": "冷たい水より低くなる"
+        }
+      ],
+      "answer": "2つの温度の中間になる",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・熱平衡",
+        "sourceFile": "nyushi_rika.json"
+      }
+    },
+    {
+      "id": "nyushi_rika-044",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "光の吸収",
+      "prompt": "日光の下で黒い紙が白い紙より温まりやすい主な理由は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "黒い面は白い面より光を吸収しやすく、温まりやすくなります。",
+      "choices": [
+        {
+          "value": "光をより多く吸収する",
+          "display": "光をより多く吸収する"
+        },
+        {
+          "value": "光をすべて反射する",
+          "display": "光をすべて反射する"
+        },
+        {
+          "value": "空気を通さない",
+          "display": "空気を通さない"
+        }
+      ],
+      "answer": "光をより多く吸収する",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・光の吸収",
+        "sourceFile": "nyushi_rika.json"
+      }
+    },
+    {
+      "id": "nyushi_rika-045",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "熱の伝わり方",
+      "prompt": "太陽の熱が空気のない宇宙を通って地球に届く伝わり方は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "太陽の熱は、物質がなくても伝わる放射によって地球に届きます。",
+      "choices": [
+        {
+          "value": "熱伝導",
+          "display": "熱伝導"
+        },
+        {
+          "value": "対流",
+          "display": "対流"
+        },
+        {
+          "value": "放射",
+          "display": "放射"
+        }
+      ],
+      "answer": "放射",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・熱の伝わり方",
+        "sourceFile": "nyushi_rika.json"
+      }
+    },
+    {
+      "id": "nyushi_rika-046",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "抵抗の性質",
+      "prompt": "金属線の長さ2倍・断面積半分の抵抗は元の？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "Rは長さに比例し断面積に反比例します。",
+      "choices": [
+        {
+          "value": "4倍",
+          "display": "4倍"
+        },
+        {
+          "value": "2倍",
+          "display": "2倍"
+        },
+        {
+          "value": "半分",
+          "display": "半分"
+        }
+      ],
+      "answer": "4倍",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・抵抗の性質",
+        "sourceFile": "nyushi_rika.json"
+      }
+    },
+    {
+      "id": "nyushi_rika-047",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "電気の利用",
+      "prompt": "家庭用電気器具の漏電時に、電流を地面へ逃がすための線は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "アース線は漏電した電流を地面へ逃がし、感電を防ぐ役割があります。",
+      "choices": [
+        {
+          "value": "アース線",
+          "display": "アース線"
+        },
+        {
+          "value": "導線の被膜",
+          "display": "導線の被膜"
+        },
+        {
+          "value": "ヒューズ",
+          "display": "ヒューズ"
+        }
+      ],
+      "answer": "アース線",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・差し替え問題",
+        "sourceFile": "nyushi_rika.json"
+      }
+    },
+    {
+      "id": "nyushi_rika-048",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "電気測定",
+      "prompt": "電圧計を電球両端につなぐ理由は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "電圧計は並列接続で両端の電位差を測ります。",
+      "choices": [
+        {
+          "value": "電流を止める",
+          "display": "電流を止める"
+        },
+        {
+          "value": "電位差を測る",
+          "display": "電位差を測る"
+        },
+        {
+          "value": "抵抗を増やす",
+          "display": "抵抗を増やす"
+        }
+      ],
+      "answer": "電位差を測る",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・電気測定",
+        "sourceFile": "nyushi_rika.json"
+      }
+    },
+    {
+      "id": "nyushi_rika-049",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "エネルギー保存",
+      "prompt": "車のブレーキで減速するとき力学的エネルギーは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "摩擦で運動エネルギーが熱などに変わります。",
+      "choices": [
+        {
+          "value": "主に熱に変わる",
+          "display": "主に熱に変わる"
+        },
+        {
+          "value": "増え続ける",
+          "display": "増え続ける"
+        },
+        {
+          "value": "ゼロにならないが増える",
+          "display": "ゼロにならないが増える"
+        }
+      ],
+      "answer": "主に熱に変わる",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・エネルギー保存",
+        "sourceFile": "nyushi_rika.json"
+      }
+    },
+    {
+      "id": "nyushi_rika-050",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "熱の伝わり方",
+      "prompt": "保冷用の容器に発泡スチロールを使う主な理由は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "発泡スチロールは熱を伝えにくく、保冷容器内の温度変化を抑えます。",
+      "choices": [
+        {
+          "value": "熱を伝えにくい",
+          "display": "熱を伝えにくい"
+        },
+        {
+          "value": "電気を通す",
+          "display": "電気を通す"
+        },
+        {
+          "value": "音を増幅する",
+          "display": "音を増幅する"
+        }
+      ],
+      "answer": "熱を伝えにくい",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・熱の伝わり方",
+        "sourceFile": "nyushi_rika.json"
+      }
+    },
+    {
+      "id": "nyushi_rika-051",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "蒸留",
+      "prompt": "水で薄めたエタノールを蒸留すると、初めの留出液の組成は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "薄い水溶液では、沸点の低いエタノールは水より気体に移りやすいです。",
+      "choices": [
+        {
+          "value": "元の液より水の割合が高い",
+          "display": "元の液より水の割合が高い"
+        },
+        {
+          "value": "元の液と同じ割合になる",
+          "display": "元の液と同じ割合になる"
+        },
+        {
+          "value": "元の液よりエタノールの割合が高い",
+          "display": "元の液よりエタノールの割合が高い"
+        }
+      ],
+      "answer": "元の液よりエタノールの割合が高い",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・蒸留",
+        "sourceFile": "nyushi_rika.json"
+      }
+    },
+    {
+      "id": "nyushi_rika-052",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "ろ過",
+      "prompt": "食塩水をろ過しても食塩を取り除けない理由は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "ろ紙は水に溶けている物質と水を分けられません。",
+      "choices": [
+        {
+          "value": "溶けた食塩はろ紙を通り抜ける",
+          "display": "溶けた食塩はろ紙を通り抜ける"
+        },
+        {
+          "value": "食塩が水より先に蒸発する",
+          "display": "食塩が水より先に蒸発する"
+        },
+        {
+          "value": "食塩がろ紙に触れると水に変わる",
+          "display": "食塩がろ紙に触れると水に変わる"
+        }
+      ],
+      "answer": "溶けた食塩はろ紙を通り抜ける",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・ろ過",
+        "sourceFile": "nyushi_rika.json"
+      }
+    },
+    {
+      "id": "nyushi_rika-053",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "ろ過",
+      "prompt": "ろ過するとき液面をろ紙の縁より下に保つ理由は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "液が縁を越えると、固体を含む液がろ紙の外側を流れます。",
+      "choices": [
+        {
+          "value": "ろ液の溶質が結晶になるのを防ぐ",
+          "display": "ろ液の溶質が結晶になるのを防ぐ"
+        },
+        {
+          "value": "ろ紙を通らない液が混じるのを防ぐ",
+          "display": "ろ紙を通らない液が混じるのを防ぐ"
+        },
+        {
+          "value": "ろ紙に空気が触れるのを防ぐ",
+          "display": "ろ紙に空気が触れるのを防ぐ"
+        }
+      ],
+      "answer": "ろ紙を通らない液が混じるのを防ぐ",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・ろ過",
+        "sourceFile": "nyushi_rika.json"
+      }
+    },
+    {
+      "id": "nyushi_rika-054",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "再結晶",
+      "prompt": "温かい硝酸カリウム飽和水溶液を冷やすとどうなる？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "冷えると溶解度が小さくなり、溶けきれない分が出てきます。",
+      "choices": [
+        {
+          "value": "一部が結晶になる",
+          "display": "一部が結晶になる"
+        },
+        {
+          "value": "温かいときより多く溶ける",
+          "display": "温かいときより多く溶ける"
+        },
+        {
+          "value": "水だけが凍り始める",
+          "display": "水だけが凍り始める"
+        }
+      ],
+      "answer": "一部が結晶になる",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・再結晶",
+        "sourceFile": "nyushi_rika.json"
+      }
+    },
+    {
+      "id": "nyushi_rika-055",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "溶解度",
+      "prompt": "同じ量の水に砂糖を溶かし、1杯だけ温めたとき溶解度は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "一般的な実験温度では、砂糖は水温が高いほど多く溶けます。",
+      "choices": [
+        {
+          "value": "温めた方が小さい",
+          "display": "温めた方が小さい"
+        },
+        {
+          "value": "両方で等しい",
+          "display": "両方で等しい"
+        },
+        {
+          "value": "温めた方が大きい",
+          "display": "温めた方が大きい"
+        }
+      ],
+      "answer": "温めた方が大きい",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・溶解度",
+        "sourceFile": "nyushi_rika.json"
+      }
+    },
+    {
+      "id": "nyushi_rika-056",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "飽和水溶液",
+      "prompt": "飽和食塩水を一定温度で放置し水が蒸発すると、何が出る？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "水が減ると食塩の一部が溶けきれずに結晶になります。",
+      "choices": [
+        {
+          "value": "水だけの結晶",
+          "display": "水だけの結晶"
+        },
+        {
+          "value": "食塩の結晶",
+          "display": "食塩の結晶"
+        },
+        {
+          "value": "食塩と異なる物質の結晶",
+          "display": "食塩と異なる物質の結晶"
+        }
+      ],
+      "answer": "食塩の結晶",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・飽和水溶液",
+        "sourceFile": "nyushi_rika.json"
+      }
+    },
+    {
+      "id": "nyushi_rika-057",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "質量パーセント濃度",
+      "prompt": "10％の食塩水100gに水100gを加えると濃度は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "食塩10gは変わらず、水溶液の質量が200gになります。",
+      "choices": [
+        {
+          "value": "10％",
+          "display": "10％"
+        },
+        {
+          "value": "20％",
+          "display": "20％"
+        },
+        {
+          "value": "5％",
+          "display": "5％"
+        }
+      ],
+      "answer": "5％",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・質量パーセント濃度",
+        "sourceFile": "nyushi_rika.json"
+      }
+    },
+    {
+      "id": "nyushi_rika-058",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "水溶液",
+      "prompt": "食塩水200gから水だけが50g蒸発したとき、食塩の質量は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "蒸発したのは水だけなので、食塩の質量は変わりません。",
+      "choices": [
+        {
+          "value": "変わらない",
+          "display": "変わらない"
+        },
+        {
+          "value": "50g減る",
+          "display": "50g減る"
+        },
+        {
+          "value": "50g増える",
+          "display": "50g増える"
+        }
+      ],
+      "answer": "変わらない",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・水溶液",
+        "sourceFile": "nyushi_rika.json"
+      }
+    },
+    {
+      "id": "nyushi_rika-059",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "水溶液の性質",
+      "prompt": "砂糖を水に溶かして放置しても下層だけが甘くならない理由は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "水溶液では、溶質の粒子は液全体に均一に広がっています。",
+      "choices": [
+        {
+          "value": "砂糖が下層だけで蒸発する",
+          "display": "砂糖が下層だけで蒸発する"
+        },
+        {
+          "value": "溶けた砂糖が水全体に広がる",
+          "display": "溶けた砂糖が水全体に広がる"
+        },
+        {
+          "value": "水と砂糖が別の物質に変わる",
+          "display": "水と砂糖が別の物質に変わる"
+        }
+      ],
+      "answer": "溶けた砂糖が水全体に広がる",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・水溶液の性質",
+        "sourceFile": "nyushi_rika.json"
+      }
+    },
+    {
+      "id": "nyushi_rika-060",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "密度",
+      "prompt": "同じ質量の鉄とアルミニウムではどちらが大きな体積を占める？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "アルミニウムの方が密度が小さく、同じ質量なら体積が大きくなります。",
+      "choices": [
+        {
+          "value": "鉄",
+          "display": "鉄"
+        },
+        {
+          "value": "アルミニウム",
+          "display": "アルミニウム"
+        },
+        {
+          "value": "同じ体積を占める",
+          "display": "同じ体積を占める"
+        }
+      ],
+      "answer": "アルミニウム",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・密度",
+        "sourceFile": "nyushi_rika.json"
+      }
+    },
+    {
+      "id": "nyushi_rika-061",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "物質の密度",
+      "prompt": "同じ種類の金属を半分に切ると、密度はどうなる？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "質量と体積が同じ割合で減るため、その比である密度は変わりません。",
+      "choices": [
+        {
+          "value": "変わらない",
+          "display": "変わらない"
+        },
+        {
+          "value": "半分になる",
+          "display": "半分になる"
+        },
+        {
+          "value": "2倍になる",
+          "display": "2倍になる"
+        }
+      ],
+      "answer": "変わらない",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・物質の密度",
+        "sourceFile": "nyushi_rika.json"
+      }
+    },
+    {
+      "id": "nyushi_rika-062",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "水の状態変化",
+      "prompt": "氷がすべて融けるとき、密閉容器内の水の質量と体積は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "状態変化で質量は変わらず、水は氷より密度が大きくなります。",
+      "choices": [
+        {
+          "value": "質量も体積も小さくなる",
+          "display": "質量も体積も小さくなる"
+        },
+        {
+          "value": "質量は一定で体積は大きくなる",
+          "display": "質量は一定で体積は大きくなる"
+        },
+        {
+          "value": "質量は一定で体積は小さくなる",
+          "display": "質量は一定で体積は小さくなる"
+        }
+      ],
+      "answer": "質量は一定で体積は小さくなる",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・水の状態変化",
+        "sourceFile": "nyushi_rika.json"
+      }
+    },
+    {
+      "id": "nyushi_rika-063",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "沸騰",
+      "prompt": "純粋な水が沸騰している間、一定気圧で加熱すると水温は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "加えた熱は主に液体から気体への変化に使われます。",
+      "choices": [
+        {
+          "value": "上がり続ける",
+          "display": "上がり続ける"
+        },
+        {
+          "value": "ほぼ一定に保たれる",
+          "display": "ほぼ一定に保たれる"
+        },
+        {
+          "value": "下がり続ける",
+          "display": "下がり続ける"
+        }
+      ],
+      "answer": "ほぼ一定に保たれる",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・沸騰",
+        "sourceFile": "nyushi_rika.json"
+      }
+    },
+    {
+      "id": "nyushi_rika-064",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "気体の捕集",
+      "prompt": "水上置換で集気びんを水で満たしてから逆さにする理由は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "びんの水を気体で押し出して集めれば、空気の混入を抑えられます。",
+      "choices": [
+        {
+          "value": "集める気体を水に全部溶かす",
+          "display": "集める気体を水に全部溶かす"
+        },
+        {
+          "value": "気体を水で冷やして液化させる",
+          "display": "気体を水で冷やして液化させる"
+        },
+        {
+          "value": "初めからびんにある空気を除く",
+          "display": "初めからびんにある空気を除く"
+        }
+      ],
+      "answer": "初めからびんにある空気を除く",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・気体の捕集",
+        "sourceFile": "nyushi_rika.json"
+      }
+    },
+    {
+      "id": "nyushi_rika-065",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "アンモニアの性質",
+      "prompt": "アンモニアを水上置換で集めるのに向かない理由は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "気体のアンモニアは水に溶けやすいので、水上置換では集めにくくなります。",
+      "choices": [
+        {
+          "value": "水に非常によく溶ける",
+          "display": "水に非常によく溶ける"
+        },
+        {
+          "value": "水より密度が大きい",
+          "display": "水より密度が大きい"
+        },
+        {
+          "value": "水中で枝分かれした結晶になる",
+          "display": "水中で枝分かれした結晶になる"
+        }
+      ],
+      "answer": "水に非常によく溶ける",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・アンモニアの性質",
+        "sourceFile": "nyushi_rika.json"
+      }
+    },
+    {
+      "id": "nyushi_rika-066",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "気体と燃焼",
+      "prompt": "二酸化炭素を集めた容器に火のついた線香を入れると？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "二酸化炭素は燃焼を助けません。",
+      "choices": [
+        {
+          "value": "火が激しく燃える",
+          "display": "火が激しく燃える"
+        },
+        {
+          "value": "火の燃え方が変わらない",
+          "display": "火の燃え方が変わらない"
+        },
+        {
+          "value": "火が消える",
+          "display": "火が消える"
+        }
+      ],
+      "answer": "火が消える",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・気体と燃焼",
+        "sourceFile": "nyushi_rika.json"
+      }
+    },
+    {
+      "id": "nyushi_rika-067",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "気体の性質",
+      "prompt": "アンモニアの密度は空気と比べてどう？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "アンモニアの分子量は17で、空気の平均分子量約29より小さいため、空気より軽い気体です。",
+      "choices": [
+        {
+          "value": "大きい",
+          "display": "大きい"
+        },
+        {
+          "value": "ほぼ同じ",
+          "display": "ほぼ同じ"
+        },
+        {
+          "value": "小さい",
+          "display": "小さい"
+        }
+      ],
+      "answer": "小さい",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・気体の性質",
+        "sourceFile": "nyushi_rika.json"
+      }
+    },
+    {
+      "id": "nyushi_rika-068",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "気体の溶解",
+      "prompt": "炭酸水を温めると泡が出やすくなる理由は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "同じ圧力なら二酸化炭素は水温が高いほど溶けにくくなります。",
+      "choices": [
+        {
+          "value": "二酸化炭素が水に溶けにくくなる",
+          "display": "二酸化炭素が水に溶けにくくなる"
+        },
+        {
+          "value": "水が水素と酸素に分解し始める",
+          "display": "水が水素と酸素に分解し始める"
+        },
+        {
+          "value": "二酸化炭素が水にさらに溶けやすくなる",
+          "display": "二酸化炭素が水にさらに溶けやすくなる"
+        }
+      ],
+      "answer": "二酸化炭素が水に溶けにくくなる",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・気体の溶解",
+        "sourceFile": "nyushi_rika.json"
+      }
+    },
+    {
+      "id": "nyushi_rika-069",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "化合",
+      "prompt": "鉄粉と硫黄の混合物を加熱後、磁石につきにくくなった理由は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "鉄と硫黄が反応し、鉄とは性質の異なる硫化鉄ができます。",
+      "choices": [
+        {
+          "value": "鉄の温度が下がった",
+          "display": "鉄の温度が下がった"
+        },
+        {
+          "value": "硫化鉄ができた",
+          "display": "硫化鉄ができた"
+        },
+        {
+          "value": "硫黄だけが溶けて固まった",
+          "display": "硫黄だけが溶けて固まった"
+        }
+      ],
+      "answer": "硫化鉄ができた",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・化合",
+        "sourceFile": "nyushi_rika.json"
+      }
+    },
+    {
+      "id": "nyushi_rika-070",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "質量保存の法則",
+      "prompt": "鉄と硫黄を密閉容器内で反応させると、全体の質量は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "容器内で反応しても、原子の種類と数は変わりません。",
+      "choices": [
+        {
+          "value": "硫黄の分だけ減る",
+          "display": "硫黄の分だけ減る"
+        },
+        {
+          "value": "できた硫化鉄の分だけ増える",
+          "display": "できた硫化鉄の分だけ増える"
+        },
+        {
+          "value": "変わらない",
+          "display": "変わらない"
+        }
+      ],
+      "answer": "変わらない",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・質量保存の法則",
+        "sourceFile": "nyushi_rika.json"
+      }
+    },
+    {
+      "id": "nyushi_rika-071",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "金属の酸化",
+      "prompt": "銅粉を空気中で十分に加熱して黒くすると質量が増す理由は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "銅が空気中の酸素と化合して酸化銅になります。",
+      "choices": [
+        {
+          "value": "空気中の酸素が銅と結びつく",
+          "display": "空気中の酸素が銅と結びつく"
+        },
+        {
+          "value": "空気中の窒素が銅と結びつく",
+          "display": "空気中の窒素が銅と結びつく"
+        },
+        {
+          "value": "熱によって銅原子の数が増える",
+          "display": "熱によって銅原子の数が増える"
+        }
+      ],
+      "answer": "空気中の酸素が銅と結びつく",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・金属の酸化",
+        "sourceFile": "nyushi_rika.json"
+      }
+    },
+    {
+      "id": "nyushi_rika-072",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "化合する質量の割合",
+      "prompt": "銅2gの完全な酸化で0.5g増えたとき、銅6gでは何g増える？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "完全に酸化した銅に結びつく酸素の質量は銅の質量に比例します。",
+      "choices": [
+        {
+          "value": "1.5g",
+          "display": "1.5g"
+        },
+        {
+          "value": "0.5g",
+          "display": "0.5g"
+        },
+        {
+          "value": "6.5g",
+          "display": "6.5g"
+        }
+      ],
+      "answer": "1.5g",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・化合する質量の割合",
+        "sourceFile": "nyushi_rika.json"
+      }
+    },
+    {
+      "id": "nyushi_rika-073",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "金属の酸化実験",
+      "prompt": "銅粉を空気中で加熱し、途中でかき混ぜる理由は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "空気に触れにくい部分の銅も酸化できるようにします。",
+      "choices": [
+        {
+          "value": "酸化銅から酸素を取り除く",
+          "display": "酸化銅から酸素を取り除く"
+        },
+        {
+          "value": "銅を酸素から完全に隔てる",
+          "display": "銅を酸素から完全に隔てる"
+        },
+        {
+          "value": "内側の銅にも酸素を触れさせる",
+          "display": "内側の銅にも酸素を触れさせる"
+        }
+      ],
+      "answer": "内側の銅にも酸素を触れさせる",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・金属の酸化実験",
+        "sourceFile": "nyushi_rika.json"
+      }
+    },
+    {
+      "id": "nyushi_rika-074",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "酸化と還元",
+      "prompt": "酸化銅と炭素の反応で、銅を生じる側の変化は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "酸化銅から炭素に酸素が移り、銅が残ります。",
+      "choices": [
+        {
+          "value": "酸化銅が酸素を受け取る",
+          "display": "酸化銅が酸素を受け取る"
+        },
+        {
+          "value": "酸化銅が酸素を失う",
+          "display": "酸化銅が酸素を失う"
+        },
+        {
+          "value": "酸化銅が水素を受け取る",
+          "display": "酸化銅が水素を受け取る"
+        }
+      ],
+      "answer": "酸化銅が酸素を失う",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・酸化と還元",
+        "sourceFile": "nyushi_rika.json"
+      }
+    },
+    {
+      "id": "nyushi_rika-075",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "熱分解",
+      "prompt": "酸化銀を加熱して反応が完了すると、固体の質量はどうなる？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "酸化銀は銀と酸素に分解され、酸素が気体として出ていきます。",
+      "choices": [
+        {
+          "value": "酸素が加わって増える",
+          "display": "酸素が加わって増える"
+        },
+        {
+          "value": "気体は出ずに変わらない",
+          "display": "気体は出ずに変わらない"
+        },
+        {
+          "value": "酸素が出て減る",
+          "display": "酸素が出て減る"
+        }
+      ],
+      "answer": "酸素が出て減る",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・熱分解",
+        "sourceFile": "nyushi_rika.json"
+      }
+    },
+    {
+      "id": "nyushi_rika-076",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "熱分解の生成物",
+      "prompt": "炭酸水素ナトリウムを加熱して出た液体が水だと確かめる方法は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "青色の塩化コバルト紙は水に触れると桃色になります。",
+      "choices": [
+        {
+          "value": "青色の塩化コバルト紙が桃色になるか調べる",
+          "display": "青色の塩化コバルト紙が桃色になるか調べる"
+        },
+        {
+          "value": "赤色リトマス紙が青色になるか調べる",
+          "display": "赤色リトマス紙が青色になるか調べる"
+        },
+        {
+          "value": "線香を近づけて強く燃えるか調べる",
+          "display": "線香を近づけて強く燃えるか調べる"
+        }
+      ],
+      "answer": "青色の塩化コバルト紙が桃色になるか調べる",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・熱分解の生成物",
+        "sourceFile": "nyushi_rika.json"
+      }
+    },
+    {
+      "id": "nyushi_rika-077",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "加熱実験の操作",
+      "prompt": "固体の熱分解で水が出るとき、試験管の口を下げる理由は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "冷たい水滴が熱い底に触れると、試験管が割れることがあります。",
+      "choices": [
+        {
+          "value": "生成した気体が冷えるのを防ぐ",
+          "display": "生成した気体が冷えるのを防ぐ"
+        },
+        {
+          "value": "凝結した水が熱い底に戻るのを防ぐ",
+          "display": "凝結した水が熱い底に戻るのを防ぐ"
+        },
+        {
+          "value": "固体が試験管の底に寄るのを防ぐ",
+          "display": "固体が試験管の底に寄るのを防ぐ"
+        }
+      ],
+      "answer": "凝結した水が熱い底に戻るのを防ぐ",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・加熱実験の操作",
+        "sourceFile": "nyushi_rika.json"
+      }
+    },
+    {
+      "id": "nyushi_rika-078",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "気体発生と質量",
+      "prompt": "密閉びんで炭酸水素ナトリウムと薄い塩酸を混ぜると全質量は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "気体ができても密閉びんの中に残るため、全体の質量は一定です。",
+      "choices": [
+        {
+          "value": "出た気体の質量だけ減る",
+          "display": "出た気体の質量だけ減る"
+        },
+        {
+          "value": "出た気体の質量だけ増える",
+          "display": "出た気体の質量だけ増える"
+        },
+        {
+          "value": "変わらない",
+          "display": "変わらない"
+        }
+      ],
+      "answer": "変わらない",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・気体発生と質量",
+        "sourceFile": "nyushi_rika.json"
+      }
+    },
+    {
+      "id": "nyushi_rika-079",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "触媒",
+      "prompt": "過酸化水素水に二酸化マンガンを加えると酸素が出やすい理由は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "二酸化マンガンは触媒として過酸化水素の分解を速めます。",
+      "choices": [
+        {
+          "value": "二酸化マンガン自身が燃える",
+          "display": "二酸化マンガン自身が燃える"
+        },
+        {
+          "value": "過酸化水素の分解が速くなる",
+          "display": "過酸化水素の分解が速くなる"
+        },
+        {
+          "value": "水が電気分解される",
+          "display": "水が電気分解される"
+        }
+      ],
+      "answer": "過酸化水素の分解が速くなる",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・触媒",
+        "sourceFile": "nyushi_rika.json"
+      }
+    },
+    {
+      "id": "nyushi_rika-080",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "鉄のさび",
+      "prompt": "鉄が乾いた空気中よりぬれた空気中でさびやすい理由は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "鉄のさびは、水と酸素があると生じやすくなります。",
+      "choices": [
+        {
+          "value": "水と酸素がさびの生成に関わる",
+          "display": "水と酸素がさびの生成に関わる"
+        },
+        {
+          "value": "水が酸素を完全に追い出す",
+          "display": "水が酸素を完全に追い出す"
+        },
+        {
+          "value": "水が鉄を別の金属に変える",
+          "display": "水が鉄を別の金属に変える"
+        }
+      ],
+      "answer": "水と酸素がさびの生成に関わる",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・鉄のさび",
+        "sourceFile": "nyushi_rika.json"
+      }
+    },
+    {
+      "id": "nyushi_rika-081",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "酸化の防止",
+      "prompt": "鉄を塗装することがさびの防止になる理由は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "塗膜は鉄が周囲の水や酸素に直接触れるのを防ぎます。",
+      "choices": [
+        {
+          "value": "塗料が鉄の中の炭素を除く",
+          "display": "塗料が鉄の中の炭素を除く"
+        },
+        {
+          "value": "塗料が鉄の密度を小さくする",
+          "display": "塗料が鉄の密度を小さくする"
+        },
+        {
+          "value": "水や酸素が鉄に触れにくくなる",
+          "display": "水や酸素が鉄に触れにくくなる"
+        }
+      ],
+      "answer": "水や酸素が鉄に触れにくくなる",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・酸化の防止",
+        "sourceFile": "nyushi_rika.json"
+      }
+    },
+    {
+      "id": "nyushi_rika-082",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "発熱反応",
+      "prompt": "鉄粉を使う使い捨てカイロが袋から出すと温まる理由は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "鉄が酸化されるときに熱が放出されます。",
+      "choices": [
+        {
+          "value": "塩が空気中の水分に溶けて熱が出る",
+          "display": "塩が空気中の水分に溶けて熱が出る"
+        },
+        {
+          "value": "空気中の酸素と鉄の反応で熱が出る",
+          "display": "空気中の酸素と鉄の反応で熱が出る"
+        },
+        {
+          "value": "鉄粉が蒸発して熱が出る",
+          "display": "鉄粉が蒸発して熱が出る"
+        }
+      ],
+      "answer": "空気中の酸素と鉄の反応で熱が出る",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・発熱反応",
+        "sourceFile": "nyushi_rika.json"
+      }
+    },
+    {
+      "id": "nyushi_rika-083",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "原子と化学変化",
+      "prompt": "化学変化の前後で分子の種類が変わっても質量が保たれる理由は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "化学変化では原子の組み合わせが変わります。",
+      "choices": [
+        {
+          "value": "原子の種類と数は変わらない",
+          "display": "原子の種類と数は変わらない"
+        },
+        {
+          "value": "全ての分子の質量が同じ",
+          "display": "全ての分子の質量が同じ"
+        },
+        {
+          "value": "反応前後で分子の数が必ず同じ",
+          "display": "反応前後で分子の数が必ず同じ"
+        }
+      ],
+      "answer": "原子の種類と数は変わらない",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・原子と化学変化",
+        "sourceFile": "nyushi_rika.json"
+      }
+    },
+    {
+      "id": "nyushi_rika-084",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "水の電気分解",
+      "prompt": "水の電気分解で同条件の水素18mLを集めたとき、酸素は約何mL？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "水素と酸素の体積比は約2対1です。",
+      "choices": [
+        {
+          "value": "18mL",
+          "display": "18mL"
+        },
+        {
+          "value": "9mL",
+          "display": "9mL"
+        },
+        {
+          "value": "36mL",
+          "display": "36mL"
+        }
+      ],
+      "answer": "9mL",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・水の電気分解",
+        "sourceFile": "nyushi_rika.json"
+      }
+    },
+    {
+      "id": "nyushi_rika-085",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "水の電気分解と電極",
+      "prompt": "水の電気分解で電源の極を逆につなぎ直すと、気体の出る場所は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "水素は陰極、酸素は陽極から出るので、極を逆にすると発生する場所も入れ替わります。",
+      "choices": [
+        {
+          "value": "水素も酸素も同じ電極から出る",
+          "display": "水素も酸素も同じ電極から出る"
+        },
+        {
+          "value": "どちらの気体も最初と同じ電極から出る",
+          "display": "どちらの気体も最初と同じ電極から出る"
+        },
+        {
+          "value": "水素と酸素の出る電極が入れ替わる",
+          "display": "水素と酸素の出る電極が入れ替わる"
+        }
+      ],
+      "answer": "水素と酸素の出る電極が入れ替わる",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・水の電気分解と電極",
+        "sourceFile": "nyushi_rika.json"
+      }
+    },
+    {
+      "id": "nyushi_rika-086",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "電気分解とイオン",
+      "prompt": "電解質水溶液中で、陰イオンが移動する電極は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "負の電気を帯びた陰イオンは、正極につながった陽極へ移動します。",
+      "choices": [
+        {
+          "value": "陰極",
+          "display": "陰極"
+        },
+        {
+          "value": "陽極",
+          "display": "陽極"
+        },
+        {
+          "value": "両方の電極",
+          "display": "両方の電極"
+        }
+      ],
+      "answer": "陽極",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・電気分解とイオン",
+        "sourceFile": "nyushi_rika.json"
+      }
+    },
+    {
+      "id": "nyushi_rika-087",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "電極での変化",
+      "prompt": "塩化銅水溶液の電気分解が進むと、液の青色は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "青色のもとになる銅イオンが陰極で銅になり、溶液中で減るためです。",
+      "choices": [
+        {
+          "value": "濃くなる",
+          "display": "濃くなる"
+        },
+        {
+          "value": "うすくなる",
+          "display": "うすくなる"
+        },
+        {
+          "value": "変わらない",
+          "display": "変わらない"
+        }
+      ],
+      "answer": "うすくなる",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・電極での変化",
+        "sourceFile": "nyushi_rika.json"
+      }
+    },
+    {
+      "id": "nyushi_rika-088",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "電離",
+      "prompt": "砂糖水より食塩水の方が電流が流れやすい理由は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "食塩は水中で電離しますが、砂糖はほとんど電離しません。",
+      "choices": [
+        {
+          "value": "砂糖水では電子が液体から蒸発する",
+          "display": "砂糖水では電子が液体から蒸発する"
+        },
+        {
+          "value": "食塩水には移動できるイオンが多い",
+          "display": "食塩水には移動できるイオンが多い"
+        },
+        {
+          "value": "食塩水には金属ナトリウムの粒が浮く",
+          "display": "食塩水には金属ナトリウムの粒が浮く"
+        }
+      ],
+      "answer": "食塩水には移動できるイオンが多い",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・電離",
+        "sourceFile": "nyushi_rika.json"
+      }
+    },
+    {
+      "id": "nyushi_rika-089",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "塩とイオン",
+      "prompt": "乾いた食塩の結晶には電流が流れにくい理由は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "固体の食塩では、陽イオンと陰イオンが決まった位置に並んでいます。",
+      "choices": [
+        {
+          "value": "結晶中のイオンが自由に移動できない",
+          "display": "結晶中のイオンが自由に移動できない"
+        },
+        {
+          "value": "結晶中にイオンが存在しない",
+          "display": "結晶中にイオンが存在しない"
+        },
+        {
+          "value": "結晶中のイオンが全て負に帯電している",
+          "display": "結晶中のイオンが全て負に帯電している"
+        }
+      ],
+      "answer": "結晶中のイオンが自由に移動できない",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・塩とイオン",
+        "sourceFile": "nyushi_rika.json"
+      }
+    },
+    {
+      "id": "nyushi_rika-090",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "イオンの成り立ち",
+      "prompt": "マグネシウム原子が電子を2個失うと電気の性質は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "負の電気を帯びた電子を失うため、正の電気を帯びます。",
+      "choices": [
+        {
+          "value": "2個分の負の電気を帯びる",
+          "display": "2個分の負の電気を帯びる"
+        },
+        {
+          "value": "2個分の正の電気を帯びる",
+          "display": "2個分の正の電気を帯びる"
+        },
+        {
+          "value": "引き続き電気的に中性である",
+          "display": "引き続き電気的に中性である"
+        }
+      ],
+      "answer": "2個分の正の電気を帯びる",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・イオンの成り立ち",
+        "sourceFile": "nyushi_rika.json"
+      }
+    },
+    {
+      "id": "nyushi_rika-091",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "原子の構造とイオン",
+      "prompt": "塩素原子が塩化物イオンになるとき、電子と陽子の数の関係は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "塩素原子が電子を1個受け取り、陽子の数は変わりません。",
+      "choices": [
+        {
+          "value": "電子が陽子より1個少なくなる",
+          "display": "電子が陽子より1個少なくなる"
+        },
+        {
+          "value": "電子と陽子が同じ数のままになる",
+          "display": "電子と陽子が同じ数のままになる"
+        },
+        {
+          "value": "電子が陽子より1個多くなる",
+          "display": "電子が陽子より1個多くなる"
+        }
+      ],
+      "answer": "電子が陽子より1個多くなる",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・原子の構造とイオン",
+        "sourceFile": "nyushi_rika.json"
+      }
+    },
+    {
+      "id": "nyushi_rika-092",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "酸性とpH",
+      "prompt": "塩酸を水で薄めると、pHはどうなる？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "水で薄めると水素イオンの濃度が下がり、酸性が弱くなります。",
+      "choices": [
+        {
+          "value": "7に近づく",
+          "display": "7に近づく"
+        },
+        {
+          "value": "0に近づく",
+          "display": "0に近づく"
+        },
+        {
+          "value": "薄める前と同じになる",
+          "display": "薄める前と同じになる"
+        }
+      ],
+      "answer": "7に近づく",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・酸性とpH",
+        "sourceFile": "nyushi_rika.json"
+      }
+    },
+    {
+      "id": "nyushi_rika-093",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "酸と金属の反応",
+      "prompt": "うすい塩酸にマグネシウムを入れると発生する気体は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "マグネシウムが塩酸中の水素イオンと反応して水素が発生します。",
+      "choices": [
+        {
+          "value": "酸素",
+          "display": "酸素"
+        },
+        {
+          "value": "水素",
+          "display": "水素"
+        },
+        {
+          "value": "二酸化炭素",
+          "display": "二酸化炭素"
+        }
+      ],
+      "answer": "水素",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・酸と金属の反応",
+        "sourceFile": "nyushi_rika.json"
+      }
+    },
+    {
+      "id": "nyushi_rika-094",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "中和",
+      "prompt": "同濃度の塩酸と水酸化ナトリウム水溶液を等体積混ぜると？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "水素イオンと水酸化物イオンが同じ数だけ反応して水ができます。",
+      "choices": [
+        {
+          "value": "ほぼ中性になる",
+          "display": "ほぼ中性になる"
+        },
+        {
+          "value": "強い酸性になる",
+          "display": "強い酸性になる"
+        },
+        {
+          "value": "強いアルカリ性になる",
+          "display": "強いアルカリ性になる"
+        }
+      ],
+      "answer": "ほぼ中性になる",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・中和",
+        "sourceFile": "nyushi_rika.json"
+      }
+    },
+    {
+      "id": "nyushi_rika-095",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "中和後の水溶液",
+      "prompt": "塩酸と水酸化ナトリウム水溶液の中和後も電流が流れる理由は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "中和の前後でナトリウムイオンと塩化物イオンは溶液中に残ります。",
+      "choices": [
+        {
+          "value": "水素イオンと水酸化物イオンが増える",
+          "display": "水素イオンと水酸化物イオンが増える"
+        },
+        {
+          "value": "ナトリウムイオンと塩化物イオンが残る",
+          "display": "ナトリウムイオンと塩化物イオンが残る"
+        },
+        {
+          "value": "水に溶けた食塩が全て分子になる",
+          "display": "水に溶けた食塩が全て分子になる"
+        }
+      ],
+      "answer": "ナトリウムイオンと塩化物イオンが残る",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・中和後の水溶液",
+        "sourceFile": "nyushi_rika.json"
+      }
+    },
+    {
+      "id": "nyushi_rika-096",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "中和とイオン",
+      "prompt": "塩酸に水酸化ナトリウム水溶液を加え、中和点を過ぎると？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "酸の水素イオンが反応し終わった後に加えた分は、アルカリ性を示します。",
+      "choices": [
+        {
+          "value": "水素イオンがさらに増える",
+          "display": "水素イオンがさらに増える"
+        },
+        {
+          "value": "塩化物イオンがすべて消える",
+          "display": "塩化物イオンがすべて消える"
+        },
+        {
+          "value": "加えた水酸化物イオンが余る",
+          "display": "加えた水酸化物イオンが余る"
+        }
+      ],
+      "answer": "加えた水酸化物イオンが余る",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・中和とイオン",
+        "sourceFile": "nyushi_rika.json"
+      }
+    },
+    {
+      "id": "nyushi_rika-097",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "金属のイオンへのなりやすさ",
+      "prompt": "亜鉛板を硫酸銅水溶液に入れたとき、銅が析出する理由は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "亜鉛は銅よりイオンになりやすく、電子を渡します。",
+      "choices": [
+        {
+          "value": "銅イオンが電子を失い亜鉛になる",
+          "display": "銅イオンが電子を失い亜鉛になる"
+        },
+        {
+          "value": "亜鉛が失った電子を銅イオンが受け取る",
+          "display": "亜鉛が失った電子を銅イオンが受け取る"
+        },
+        {
+          "value": "硫酸イオンが亜鉛の電子をすべて受け取る",
+          "display": "硫酸イオンが亜鉛の電子をすべて受け取る"
+        }
+      ],
+      "answer": "亜鉛が失った電子を銅イオンが受け取る",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・金属のイオンへのなりやすさ",
+        "sourceFile": "nyushi_rika.json"
+      }
+    },
+    {
+      "id": "nyushi_rika-098",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "ダニエル電池",
+      "prompt": "ダニエル電池で亜鉛板が使ううちに減る理由は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "亜鉛原子が亜鉛イオンになり、水溶液に溶け出します。",
+      "choices": [
+        {
+          "value": "亜鉛が電子を失い水溶液に出る",
+          "display": "亜鉛が電子を失い水溶液に出る"
+        },
+        {
+          "value": "亜鉛が電子を受け取って銅になる",
+          "display": "亜鉛が電子を受け取って銅になる"
+        },
+        {
+          "value": "亜鉛が電流の熱で気体になる",
+          "display": "亜鉛が電流の熱で気体になる"
+        }
+      ],
+      "answer": "亜鉛が電子を失い水溶液に出る",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・ダニエル電池",
+        "sourceFile": "nyushi_rika.json"
+      }
+    },
+    {
+      "id": "nyushi_rika-099",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "化学電池の電子の移動",
+      "prompt": "ダニエル電池で亜鉛板から出た電子は導線をどう移動する？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "電子は負極の亜鉛板から正極の銅板へ外部回路を流れます。",
+      "choices": [
+        {
+          "value": "亜鉛板へ戻り続ける",
+          "display": "亜鉛板へ戻り続ける"
+        },
+        {
+          "value": "銅板へ向かう",
+          "display": "銅板へ向かう"
+        },
+        {
+          "value": "水溶液を避けて空気中へ逃げる",
+          "display": "水溶液を避けて空気中へ逃げる"
+        }
+      ],
+      "answer": "銅板へ向かう",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・化学電池の電子の移動",
+        "sourceFile": "nyushi_rika.json"
+      }
+    },
+    {
+      "id": "nyushi_rika-100",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "燃料電池",
+      "prompt": "燃料電池が発電するときに反応する気体は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "燃料電池は水素と酸素を反応させて電気をつくり、水が生じます。",
+      "choices": [
+        {
+          "value": "水素と酸素",
+          "display": "水素と酸素"
+        },
+        {
+          "value": "窒素と酸素",
+          "display": "窒素と酸素"
+        },
+        {
+          "value": "水素と窒素",
+          "display": "水素と窒素"
+        }
+      ],
+      "answer": "水素と酸素",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・燃料電池",
+        "sourceFile": "nyushi_rika.json"
+      }
+    },
+    {
+      "id": "nyushi_rika-101",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "光合成と光",
+      "prompt": "葉の一部をおおって日光に当てると、デンプンは主にどこにできる？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "明るい部分では光合成が行われ、作られた養分の一部がデンプンになります。",
+      "choices": [
+        {
+          "value": "おおった部分",
+          "display": "おおった部分"
+        },
+        {
+          "value": "おおっていない部分",
+          "display": "おおっていない部分"
+        },
+        {
+          "value": "おおいの境目だけ",
+          "display": "おおいの境目だけ"
+        }
+      ],
+      "answer": "おおっていない部分",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・光合成と光",
+        "sourceFile": "nyushi_rika.json"
+      }
+    },
+    {
+      "id": "nyushi_rika-102",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "葉緑体",
+      "prompt": "ふ入りの葉で、光合成によりデンプンができるのは主にどこ？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "葉緑体のある緑色の部分で光合成が行われ、デンプンができます。",
+      "choices": [
+        {
+          "value": "葉柄",
+          "display": "葉柄"
+        },
+        {
+          "value": "葉の表と裏",
+          "display": "葉の表と裏"
+        },
+        {
+          "value": "緑色の部分",
+          "display": "緑色の部分"
+        }
+      ],
+      "answer": "緑色の部分",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・葉緑体",
+        "sourceFile": "nyushi_rika.json"
+      }
+    },
+    {
+      "id": "nyushi_rika-103",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "光合成の実験",
+      "prompt": "葉のデンプンを調べる前にエタノールで脱色する理由は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "緑色の色素を除くと、デンプンとの反応で生じる青紫色が見やすくなります。",
+      "choices": [
+        {
+          "value": "ヨウ素液の色の変化を見やすくする",
+          "display": "ヨウ素液の色の変化を見やすくする"
+        },
+        {
+          "value": "葉にデンプンを補う",
+          "display": "葉にデンプンを補う"
+        },
+        {
+          "value": "葉に酸素を送りこむ",
+          "display": "葉に酸素を送りこむ"
+        }
+      ],
+      "answer": "ヨウ素液の色の変化を見やすくする",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・光合成の実験",
+        "sourceFile": "nyushi_rika.json"
+      }
+    },
+    {
+      "id": "nyushi_rika-104",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "光合成の生成物",
+      "prompt": "明るい場所でオオカナダモから出る気体が酸素か、火の消えかかった線香で調べるとどうなる？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "酸素には物が燃えるのを助ける性質があり、火の消えかかった線香を近づけると燃え方が強くなります。",
+      "choices": [
+        {
+          "value": "石灰水が白くにごる",
+          "display": "石灰水が白くにごる"
+        },
+        {
+          "value": "火が強く燃える",
+          "display": "火が強く燃える"
+        },
+        {
+          "value": "塩化コバルト紙が赤くなる",
+          "display": "塩化コバルト紙が赤くなる"
+        }
+      ],
+      "answer": "火が強く燃える",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・光合成の生成物",
+        "sourceFile": "nyushi_rika.json"
+      }
+    },
+    {
+      "id": "nyushi_rika-105",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "植物の呼吸",
+      "prompt": "植物を入れた密閉容器を暗所に置くと、二酸化炭素はどうなる？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "暗所では光合成が行われず、呼吸で二酸化炭素が放出されます。",
+      "choices": [
+        {
+          "value": "減る",
+          "display": "減る"
+        },
+        {
+          "value": "増える",
+          "display": "増える"
+        },
+        {
+          "value": "変わらない",
+          "display": "変わらない"
+        }
+      ],
+      "answer": "増える",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・植物の呼吸",
+        "sourceFile": "nyushi_rika.json"
+      }
+    },
+    {
+      "id": "nyushi_rika-106",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "光合成と呼吸",
+      "prompt": "明所の葉で酸素の放出量が取りこみ量を上回る理由は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "明所でも呼吸は続きますが、十分な光があると光合成で作る酸素の方が多くなります。",
+      "choices": [
+        {
+          "value": "光合成で作る酸素が呼吸で使う量より多い",
+          "display": "光合成で作る酸素が呼吸で使う量より多い"
+        },
+        {
+          "value": "呼吸でも光合成でも酸素を作る",
+          "display": "呼吸でも光合成でも酸素を作る"
+        },
+        {
+          "value": "光合成では酸素を使い呼吸では作る",
+          "display": "光合成では酸素を使い呼吸では作る"
+        }
+      ],
+      "answer": "光合成で作る酸素が呼吸で使う量より多い",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・光合成と呼吸",
+        "sourceFile": "nyushi_rika.json"
+      }
+    },
+    {
+      "id": "nyushi_rika-107",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "植物の水の通り道",
+      "prompt": "双子葉類の茎から色水を吸わせたとき、維管束のどこが染まる？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "根から吸い上げられた水が通る道管は、双子葉類の茎の維管束の内側にあります。",
+      "choices": [
+        {
+          "value": "外側の師管",
+          "display": "外側の師管"
+        },
+        {
+          "value": "内側の道管",
+          "display": "内側の道管"
+        },
+        {
+          "value": "維管束の間だけ",
+          "display": "維管束の間だけ"
+        }
+      ],
+      "answer": "内側の道管",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・植物の水の通り道",
+        "sourceFile": "nyushi_rika.json"
+      }
+    },
+    {
+      "id": "nyushi_rika-108",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "植物の養分の通り道",
+      "prompt": "葉で作られた養分が地下の根にも届くしくみは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "葉で作られた養分は、師管を通って根などに運ばれます。",
+      "choices": [
+        {
+          "value": "養分が師管を通って運ばれる",
+          "display": "養分が師管を通って運ばれる"
+        },
+        {
+          "value": "養分が気孔から出て根に入る",
+          "display": "養分が気孔から出て根に入る"
+        },
+        {
+          "value": "養分が道管だけを通って下る",
+          "display": "養分が道管だけを通って下る"
+        }
+      ],
+      "answer": "養分が師管を通って運ばれる",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・植物の養分の通り道",
+        "sourceFile": "nyushi_rika.json"
+      }
+    },
+    {
+      "id": "nyushi_rika-109",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "根毛と吸収",
+      "prompt": "根に根毛が多数あると、水の吸収に役立つ理由は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "細い根毛が多数あると、土の水分に触れる面積が増えます。",
+      "choices": [
+        {
+          "value": "根の内部の道管が閉じる",
+          "display": "根の内部の道管が閉じる"
+        },
+        {
+          "value": "土と接する部分が少なくなる",
+          "display": "土と接する部分が少なくなる"
+        },
+        {
+          "value": "土と接する面積が大きくなる",
+          "display": "土と接する面積が大きくなる"
+        }
+      ],
+      "answer": "土と接する面積が大きくなる",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・根毛と吸収",
+        "sourceFile": "nyushi_rika.json"
+      }
+    },
+    {
+      "id": "nyushi_rika-110",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "蒸散と気孔",
+      "prompt": "葉の裏側だけにワセリンを塗ると蒸散量が大きく減る理由は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "多くの陸上植物では葉の裏の気孔が多く、そこをふさぐと蒸散が減ります。",
+      "choices": [
+        {
+          "value": "裏側に気孔が多い葉だから",
+          "display": "裏側に気孔が多い葉だから"
+        },
+        {
+          "value": "裏側にだけ道管があるから",
+          "display": "裏側にだけ道管があるから"
+        },
+        {
+          "value": "裏側にだけ葉緑体があるから",
+          "display": "裏側にだけ葉緑体があるから"
+        }
+      ],
+      "answer": "裏側に気孔が多い葉だから",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・蒸散と気孔",
+        "sourceFile": "nyushi_rika.json"
+      }
+    },
+    {
+      "id": "nyushi_rika-111",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "蒸散の観察",
+      "prompt": "土をおおい葉だけを透明な袋に入れると、水滴がつく理由は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "葉の気孔などから出た水蒸気が、袋の内側で冷えて水滴になります。",
+      "choices": [
+        {
+          "value": "袋の中で葉の酸素が凝結する",
+          "display": "袋の中で葉の酸素が凝結する"
+        },
+        {
+          "value": "水が葉に吸収されず土から直接出る",
+          "display": "水が葉に吸収されず土から直接出る"
+        },
+        {
+          "value": "葉から出た水蒸気が凝結する",
+          "display": "葉から出た水蒸気が凝結する"
+        }
+      ],
+      "answer": "葉から出た水蒸気が凝結する",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・蒸散の観察",
+        "sourceFile": "nyushi_rika.json"
+      }
+    },
+    {
+      "id": "nyushi_rika-112",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "蒸散と湿度",
+      "prompt": "同じ明るさと温度で葉の周囲の湿度が高くなると、蒸散は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "周囲の空気が湿っていると、葉から水蒸気が出にくくなります。",
+      "choices": [
+        {
+          "value": "必ず速くなる",
+          "display": "必ず速くなる"
+        },
+        {
+          "value": "起こりにくくなる",
+          "display": "起こりにくくなる"
+        },
+        {
+          "value": "湿度とは無関係で変わらない",
+          "display": "湿度とは無関係で変わらない"
+        }
+      ],
+      "answer": "起こりにくくなる",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・蒸散と湿度",
+        "sourceFile": "nyushi_rika.json"
+      }
+    },
+    {
+      "id": "nyushi_rika-113",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "受粉と受精",
+      "prompt": "アブラナで受粉前におしべを取り、花粉をつけないと種子は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "受粉しないと花粉管が伸びず、胚珠内で受精できません。",
+      "choices": [
+        {
+          "value": "いつもより多くできる",
+          "display": "いつもより多くできる"
+        },
+        {
+          "value": "花粉がある場合と同じようにできる",
+          "display": "花粉がある場合と同じようにできる"
+        },
+        {
+          "value": "できにくくなる",
+          "display": "できにくくなる"
+        }
+      ],
+      "answer": "できにくくなる",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・受粉と受精",
+        "sourceFile": "nyushi_rika.json"
+      }
+    },
+    {
+      "id": "nyushi_rika-114",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "花粉管",
+      "prompt": "花粉管がめしべの中で胚珠まで伸びることにはどんな役割がある？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "花粉管を通って精細胞が運ばれ、卵細胞と受精します。",
+      "choices": [
+        {
+          "value": "種子を子房の外に押し出す",
+          "display": "種子を子房の外に押し出す"
+        },
+        {
+          "value": "精細胞を卵細胞の近くに届ける",
+          "display": "精細胞を卵細胞の近くに届ける"
+        },
+        {
+          "value": "花粉を同じ花のおしべに戻す",
+          "display": "花粉を同じ花のおしべに戻す"
+        }
+      ],
+      "answer": "精細胞を卵細胞の近くに届ける",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・花粉管",
+        "sourceFile": "nyushi_rika.json"
+      }
+    },
+    {
+      "id": "nyushi_rika-115",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "裸子植物の生殖",
+      "prompt": "マツでは、なぜ胚珠を包む果実ができない？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "マツでは胚珠がむき出しで、子房がないので被子植物のような果実はできません。",
+      "choices": [
+        {
+          "value": "胚珠を包む子房がない",
+          "display": "胚珠を包む子房がない"
+        },
+        {
+          "value": "花粉がつくられない",
+          "display": "花粉がつくられない"
+        },
+        {
+          "value": "胚珠が受精しても種子にならない",
+          "display": "胚珠が受精しても種子にならない"
+        }
+      ],
+      "answer": "胚珠を包む子房がない",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・裸子植物の生殖",
+        "sourceFile": "nyushi_rika.json"
+      }
+    },
+    {
+      "id": "nyushi_rika-116",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "発芽の条件",
+      "prompt": "同じ種子でも完全に水につけると発芽しにくいことがある理由は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "種子は発芽の際に呼吸するため、水に加えて酸素も必要です。",
+      "choices": [
+        {
+          "value": "発芽には水がまったく不要である",
+          "display": "発芽には水がまったく不要である"
+        },
+        {
+          "value": "呼吸に必要な酸素が不足しやすい",
+          "display": "呼吸に必要な酸素が不足しやすい"
+        },
+        {
+          "value": "水によって子葉の温度が必ず上がる",
+          "display": "水によって子葉の温度が必ず上がる"
+        }
+      ],
+      "answer": "呼吸に必要な酸素が不足しやすい",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・発芽の条件",
+        "sourceFile": "nyushi_rika.json"
+      }
+    },
+    {
+      "id": "nyushi_rika-117",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "胞子でふえる植物",
+      "prompt": "シダの葉の裏の胞子のうから出た胞子は、どんな役割を持つ？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "胞子は条件が合うと発芽し、新しい世代につながります。",
+      "choices": [
+        {
+          "value": "根が吸った水を葉へ運ぶ",
+          "display": "根が吸った水を葉へ運ぶ"
+        },
+        {
+          "value": "葉からの蒸散を止める",
+          "display": "葉からの蒸散を止める"
+        },
+        {
+          "value": "新しい世代へつなぐ",
+          "display": "新しい世代へつなぐ"
+        }
+      ],
+      "answer": "新しい世代へつなぐ",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・胞子でふえる植物",
+        "sourceFile": "nyushi_rika.json"
+      }
+    },
+    {
+      "id": "nyushi_rika-118",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "細胞の観察",
+      "prompt": "動物の細胞と葉の細胞でともに核を見やすくする方法は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "酢酸カーミン液などの染色液を使うと核が見分けやすくなります。",
+      "choices": [
+        {
+          "value": "酢酸カーミン液で染める",
+          "display": "酢酸カーミン液で染める"
+        },
+        {
+          "value": "ヨウ素液でデンプンを染める",
+          "display": "ヨウ素液でデンプンを染める"
+        },
+        {
+          "value": "BTB溶液で酸性かどうか調べる",
+          "display": "BTB溶液で酸性かどうか調べる"
+        }
+      ],
+      "answer": "酢酸カーミン液で染める",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・細胞の観察",
+        "sourceFile": "nyushi_rika.json"
+      }
+    },
+    {
+      "id": "nyushi_rika-119",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "体細胞分裂",
+      "prompt": "根の先の少し内側に分裂中の細胞が多い理由は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "根の先端近くで細胞分裂が盛んに行われ、細胞の数が増えます。",
+      "choices": [
+        {
+          "value": "根の伸長に必要な新しい細胞を作る",
+          "display": "根の伸長に必要な新しい細胞を作る"
+        },
+        {
+          "value": "葉の養分をデンプンに変える細胞だけがある",
+          "display": "葉の養分をデンプンに変える細胞だけがある"
+        },
+        {
+          "value": "根の先端全体がすでに成長を終えている",
+          "display": "根の先端全体がすでに成長を終えている"
+        }
+      ],
+      "answer": "根の伸長に必要な新しい細胞を作る",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・体細胞分裂",
+        "sourceFile": "nyushi_rika.json"
+      }
+    },
+    {
+      "id": "nyushi_rika-120",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "染色体の分配",
+      "prompt": "体細胞分裂で二つの細胞に同数の染色体が入るしくみは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "分裂前に複製された染色体が、分裂の際に二つの細胞に等しく分配されます。",
+      "choices": [
+        {
+          "value": "一方の細胞だけが染色体を受け取る",
+          "display": "一方の細胞だけが染色体を受け取る"
+        },
+        {
+          "value": "染色体の一部が細胞外へ出る",
+          "display": "染色体の一部が細胞外へ出る"
+        },
+        {
+          "value": "複製された染色体が二組に分かれる",
+          "display": "複製された染色体が二組に分かれる"
+        }
+      ],
+      "answer": "複製された染色体が二組に分かれる",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・染色体の分配",
+        "sourceFile": "nyushi_rika.json"
+      }
+    },
+    {
+      "id": "nyushi_rika-121",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "減数分裂と受精",
+      "prompt": "生殖細胞をつくるとき染色体数が半分になる意義は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "染色体が半数の精子と卵が合体すると、受精卵の染色体数が元に戻ります。",
+      "choices": [
+        {
+          "value": "受精するたび染色体数を倍にできる",
+          "display": "受精するたび染色体数を倍にできる"
+        },
+        {
+          "value": "受精で染色体数を体細胞と同じに戻せる",
+          "display": "受精で染色体数を体細胞と同じに戻せる"
+        },
+        {
+          "value": "受精卵に片方の親の染色体だけを伝えられる",
+          "display": "受精卵に片方の親の染色体だけを伝えられる"
+        }
+      ],
+      "answer": "受精で染色体数を体細胞と同じに戻せる",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・減数分裂と受精",
+        "sourceFile": "nyushi_rika.json"
+      }
+    },
+    {
+      "id": "nyushi_rika-122",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "生殖細胞の染色体数",
+      "prompt": "体細胞の染色体が16本の生物で、減数分裂後の生殖細胞は何本？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "減数分裂で染色体数は半分になります。",
+      "choices": [
+        {
+          "value": "16本",
+          "display": "16本"
+        },
+        {
+          "value": "32本",
+          "display": "32本"
+        },
+        {
+          "value": "8本",
+          "display": "8本"
+        }
+      ],
+      "answer": "8本",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・生殖細胞の染色体数",
+        "sourceFile": "nyushi_rika.json"
+      }
+    },
+    {
+      "id": "nyushi_rika-123",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "遺伝子の受け継がれ方",
+      "prompt": "AAとaaの親をかけ合わせると、子の遺伝子の組み合わせは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "子はそれぞれの親からAとaを一つずつ受け取ります。",
+      "choices": [
+        {
+          "value": "すべてAa",
+          "display": "すべてAa"
+        },
+        {
+          "value": "AAのみ",
+          "display": "AAのみ"
+        },
+        {
+          "value": "AAとaaが半数ずつ",
+          "display": "AAとaaが半数ずつ"
+        }
+      ],
+      "answer": "すべてAa",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・遺伝子の受け継がれ方",
+        "sourceFile": "nyushi_rika.json"
+      }
+    },
+    {
+      "id": "nyushi_rika-124",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "単性雑種の遺伝",
+      "prompt": "Aaどうしの交配でaの形質が現れる子の割合は？（Aが顕性）",
+      "meaning": null,
+      "hint": null,
+      "explanation": "AA、Aa、Aa、aaの四通りのうち、aの形質が現れるのはaaだけです。",
+      "choices": [
+        {
+          "value": "約2分の1",
+          "display": "約2分の1"
+        },
+        {
+          "value": "約4分の1",
+          "display": "約4分の1"
+        },
+        {
+          "value": "約4分の3",
+          "display": "約4分の3"
+        }
+      ],
+      "answer": "約4分の1",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・単性雑種の遺伝",
+        "sourceFile": "nyushi_rika.json"
+      }
+    },
+    {
+      "id": "nyushi_rika-125",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "栄養生殖",
+      "prompt": "ジャガイモをいもからふやすと親と同じ形質になりやすい理由は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "体の一部からふえる無性生殖では、基本的に親と同じ遺伝情報を受け継ぎます。",
+      "choices": [
+        {
+          "value": "いもが異なる個体の花粉を合体させる",
+          "display": "いもが異なる個体の花粉を合体させる"
+        },
+        {
+          "value": "親の体細胞と同じ遺伝子の組み合わせを持つ",
+          "display": "親の体細胞と同じ遺伝子の組み合わせを持つ"
+        },
+        {
+          "value": "いもを植えると遺伝子が半分に減る",
+          "display": "いもを植えると遺伝子が半分に減る"
+        }
+      ],
+      "answer": "親の体細胞と同じ遺伝子の組み合わせを持つ",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・栄養生殖",
+        "sourceFile": "nyushi_rika.json"
+      }
+    },
+    {
+      "id": "nyushi_rika-126",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "だ液のはたらき",
+      "prompt": "デンプン液にだ液を加え温めるとヨウ素液が青紫色にならない理由は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "だ液の消化酵素はデンプンをより小さな糖に分解します。",
+      "choices": [
+        {
+          "value": "タンパク質がデンプンに変わった",
+          "display": "タンパク質がデンプンに変わった"
+        },
+        {
+          "value": "デンプンが脂肪に変わった",
+          "display": "デンプンが脂肪に変わった"
+        },
+        {
+          "value": "デンプンが分解された",
+          "display": "デンプンが分解された"
+        }
+      ],
+      "answer": "デンプンが分解された",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・だ液のはたらき",
+        "sourceFile": "nyushi_rika.json"
+      }
+    },
+    {
+      "id": "nyushi_rika-127",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "対照実験",
+      "prompt": "だ液を使う消化実験で、対照のデンプン液に同量の水を加える理由は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "比べたい条件以外をできるだけそろえると、変化がだ液によるか判断できます。",
+      "choices": [
+        {
+          "value": "液量をそろえてだ液の有無だけを比べる",
+          "display": "液量をそろえてだ液の有無だけを比べる"
+        },
+        {
+          "value": "水でデンプンを先に分解する",
+          "display": "水でデンプンを先に分解する"
+        },
+        {
+          "value": "水を加えた方だけ温度を上げる",
+          "display": "水を加えた方だけ温度を上げる"
+        }
+      ],
+      "answer": "液量をそろえてだ液の有無だけを比べる",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・対照実験",
+        "sourceFile": "nyushi_rika.json"
+      }
+    },
+    {
+      "id": "nyushi_rika-128",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "小腸の吸収",
+      "prompt": "小腸の内壁に柔毛が多数あると吸収に有利な理由は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "柔毛によって表面積が増え、消化された養分を効率よく吸収できます。",
+      "choices": [
+        {
+          "value": "小腸の内壁が水を通さなくなる",
+          "display": "小腸の内壁が水を通さなくなる"
+        },
+        {
+          "value": "消化液が胃だけに戻りやすくなる",
+          "display": "消化液が胃だけに戻りやすくなる"
+        },
+        {
+          "value": "養分に触れる表面積が大きくなる",
+          "display": "養分に触れる表面積が大きくなる"
+        }
+      ],
+      "answer": "養分に触れる表面積が大きくなる",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・小腸の吸収",
+        "sourceFile": "nyushi_rika.json"
+      }
+    },
+    {
+      "id": "nyushi_rika-129",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "胆汁と脂肪の消化",
+      "prompt": "胆汁は消化酵素を含まないのに、脂肪の消化に役立つのはなぜ？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "胆汁が脂肪を細かい粒にすると、酵素に触れる面積が大きくなります。",
+      "choices": [
+        {
+          "value": "脂肪を細かい粒にして消化酵素が働きやすくする",
+          "display": "脂肪を細かい粒にして消化酵素が働きやすくする"
+        },
+        {
+          "value": "脂肪と酵素が触れないようにする",
+          "display": "脂肪と酵素が触れないようにする"
+        },
+        {
+          "value": "脂肪を胃に戻して胃液だけで分解させる",
+          "display": "脂肪を胃に戻して胃液だけで分解させる"
+        }
+      ],
+      "answer": "脂肪を細かい粒にして消化酵素が働きやすくする",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・胆汁と脂肪の消化",
+        "sourceFile": "nyushi_rika.json"
+      }
+    },
+    {
+      "id": "nyushi_rika-130",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "肺胞での気体交換",
+      "prompt": "肺胞の壁が薄く毛細血管が密にあると、どんな交換に有利？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "肺胞と毛細血管の間の距離が短く、酸素と二酸化炭素が移動しやすくなります。",
+      "choices": [
+        {
+          "value": "小腸と血液の間の養分の交換",
+          "display": "小腸と血液の間の養分の交換"
+        },
+        {
+          "value": "空気と血液の間の気体の交換",
+          "display": "空気と血液の間の気体の交換"
+        },
+        {
+          "value": "腎臓と血液の間の水分の交換",
+          "display": "腎臓と血液の間の水分の交換"
+        }
+      ],
+      "answer": "空気と血液の間の気体の交換",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・肺胞での気体交換",
+        "sourceFile": "nyushi_rika.json"
+      }
+    },
+    {
+      "id": "nyushi_rika-131",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "呼吸運動",
+      "prompt": "横隔膜が下がるとき、胸腔の体積と空気の動きは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "胸腔が広がると肺も広がり、外の空気が流れこみます。",
+      "choices": [
+        {
+          "value": "広がって空気が入る",
+          "display": "広がって空気が入る"
+        },
+        {
+          "value": "広がって空気が出る",
+          "display": "広がって空気が出る"
+        },
+        {
+          "value": "狭まって空気が入る",
+          "display": "狭まって空気が入る"
+        }
+      ],
+      "answer": "広がって空気が入る",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・呼吸運動",
+        "sourceFile": "nyushi_rika.json"
+      }
+    },
+    {
+      "id": "nyushi_rika-132",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "肺循環",
+      "prompt": "肺動脈の血液が、肺静脈の血液より酸素が少ない理由は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "心臓から肺へ向かう血液は、肺を通ってから酸素が多くなります。",
+      "choices": [
+        {
+          "value": "肺静脈は全身の細胞から直接血液を集める",
+          "display": "肺静脈は全身の細胞から直接血液を集める"
+        },
+        {
+          "value": "肺動脈は気体交換前の血液を運ぶ",
+          "display": "肺動脈は気体交換前の血液を運ぶ"
+        },
+        {
+          "value": "肺動脈の中だけで酸素を取りこむ",
+          "display": "肺動脈の中だけで酸素を取りこむ"
+        }
+      ],
+      "answer": "肺動脈は気体交換前の血液を運ぶ",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・肺循環",
+        "sourceFile": "nyushi_rika.json"
+      }
+    },
+    {
+      "id": "nyushi_rika-133",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "心臓の弁",
+      "prompt": "心臓の弁がうまく閉じないと、血液の流れはどうなる？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "弁は心臓を通る血液が逆向きに流れないように働きます。",
+      "choices": [
+        {
+          "value": "どの場合もすべての血流が止まる",
+          "display": "どの場合もすべての血流が止まる"
+        },
+        {
+          "value": "逆流がなくなり一方向に流れやすくなる",
+          "display": "逆流がなくなり一方向に流れやすくなる"
+        },
+        {
+          "value": "収縮時などに逆流しやすくなる",
+          "display": "収縮時などに逆流しやすくなる"
+        }
+      ],
+      "answer": "収縮時などに逆流しやすくなる",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・心臓の弁",
+        "sourceFile": "nyushi_rika.json"
+      }
+    },
+    {
+      "id": "nyushi_rika-134",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "運動と血液循環",
+      "prompt": "運動中に筋肉への酸素供給を増やすとき、心拍はどう変わる？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "心拍数が上がると単位時間に送る血液量が増え、酸素を運びやすくなります。",
+      "choices": [
+        {
+          "value": "回数が増える",
+          "display": "回数が増える"
+        },
+        {
+          "value": "回数が減る",
+          "display": "回数が減る"
+        },
+        {
+          "value": "回数は必ず変わらない",
+          "display": "回数は必ず変わらない"
+        }
+      ],
+      "answer": "回数が増える",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・運動と血液循環",
+        "sourceFile": "nyushi_rika.json"
+      }
+    },
+    {
+      "id": "nyushi_rika-135",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "ヘモグロビンの性質",
+      "prompt": "ヘモグロビンから酸素が離れやすいのは、肺と組織のどちら？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "ヘモグロビンは酸素が多い所で結びつき、少ない所で酸素を放します。",
+      "choices": [
+        {
+          "value": "酸素の多い肺",
+          "display": "酸素の多い肺"
+        },
+        {
+          "value": "どちらでも同じ",
+          "display": "どちらでも同じ"
+        },
+        {
+          "value": "酸素が少ない組織",
+          "display": "酸素が少ない組織"
+        }
+      ],
+      "answer": "酸素が少ない組織",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・ヘモグロビンの性質",
+        "sourceFile": "nyushi_rika.json"
+      }
+    },
+    {
+      "id": "nyushi_rika-136",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "腎臓と排出",
+      "prompt": "腎臓を通った血液で尿素が減る理由は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "腎臓は血液から不要な物質を取り除き、尿として排出します。",
+      "choices": [
+        {
+          "value": "尿素が肺胞で酸素に変わる",
+          "display": "尿素が肺胞で酸素に変わる"
+        },
+        {
+          "value": "尿素の一部が尿として排出される",
+          "display": "尿素の一部が尿として排出される"
+        },
+        {
+          "value": "尿素が赤血球の中で消化される",
+          "display": "尿素が赤血球の中で消化される"
+        }
+      ],
+      "answer": "尿素の一部が尿として排出される",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・腎臓と排出",
+        "sourceFile": "nyushi_rika.json"
+      }
+    },
+    {
+      "id": "nyushi_rika-137",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "肝臓のはたらき",
+      "prompt": "血糖濃度が下がると、肝臓は何を血液中に出す？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "肝臓は蓄えたグリコーゲンをブドウ糖に分解し、血糖濃度を保ちます。",
+      "choices": [
+        {
+          "value": "尿素",
+          "display": "尿素"
+        },
+        {
+          "value": "ブドウ糖",
+          "display": "ブドウ糖"
+        },
+        {
+          "value": "胆汁",
+          "display": "胆汁"
+        }
+      ],
+      "answer": "ブドウ糖",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・肝臓のはたらき",
+        "sourceFile": "nyushi_rika.json"
+      }
+    },
+    {
+      "id": "nyushi_rika-138",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "反射の経路",
+      "prompt": "熱いものに触れたとき、熱いと意識する前に手が引っ込む理由は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "反射の命令は大脳での意識的な判断を経ずに伝わります。",
+      "choices": [
+        {
+          "value": "せきずいから筋肉へ命令が伝わる",
+          "display": "せきずいから筋肉へ命令が伝わる"
+        },
+        {
+          "value": "刺激が感覚神経を通らず皮膚から筋肉に伝わる",
+          "display": "刺激が感覚神経を通らず皮膚から筋肉に伝わる"
+        },
+        {
+          "value": "脳が意識してから筋肉への命令が出る",
+          "display": "脳が意識してから筋肉への命令が出る"
+        }
+      ],
+      "answer": "せきずいから筋肉へ命令が伝わる",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・反射の経路",
+        "sourceFile": "nyushi_rika.json"
+      }
+    },
+    {
+      "id": "nyushi_rika-139",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "目と刺激への反応",
+      "prompt": "明るい所から暗い所へ移動すると、目のひとみはどうなる？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "ひとみが大きくなると、目に入る光の量が増えます。",
+      "choices": [
+        {
+          "value": "小さくなる",
+          "display": "小さくなる"
+        },
+        {
+          "value": "閉じたままになる",
+          "display": "閉じたままになる"
+        },
+        {
+          "value": "大きくなる",
+          "display": "大きくなる"
+        }
+      ],
+      "answer": "大きくなる",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・目と刺激への反応",
+        "sourceFile": "nyushi_rika.json"
+      }
+    },
+    {
+      "id": "nyushi_rika-140",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "筋肉のはたらき",
+      "prompt": "ひじを曲げるときに腕の内側の筋肉が縮むと、外側の筋肉は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "関節をはさんで向かい合う筋肉が、一方は縮み他方はゆるむことで骨を動かします。",
+      "choices": [
+        {
+          "value": "ゆるむ",
+          "display": "ゆるむ"
+        },
+        {
+          "value": "同時にさらに縮む",
+          "display": "同時にさらに縮む"
+        },
+        {
+          "value": "曲げている間に骨に変わる",
+          "display": "曲げている間に骨に変わる"
+        }
+      ],
+      "answer": "ゆるむ",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・筋肉のはたらき",
+        "sourceFile": "nyushi_rika.json"
+      }
+    },
+    {
+      "id": "nyushi_rika-141",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "魚類の呼吸",
+      "prompt": "水中で魚の口から入った水がえらを通るとき、血液は何を得る？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "魚はえらで水に溶けた酸素を取りこみ、二酸化炭素を出します。",
+      "choices": [
+        {
+          "value": "水に溶けた二酸化炭素",
+          "display": "水に溶けた二酸化炭素"
+        },
+        {
+          "value": "水に溶けた酸素",
+          "display": "水に溶けた酸素"
+        },
+        {
+          "value": "水をつくる酸素原子",
+          "display": "水をつくる酸素原子"
+        }
+      ],
+      "answer": "水に溶けた酸素",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・魚類の呼吸",
+        "sourceFile": "nyushi_rika.json"
+      }
+    },
+    {
+      "id": "nyushi_rika-142",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "節足動物の呼吸",
+      "prompt": "昆虫で空気が体の中へ直接届くしくみは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "昆虫は体表の気門と内部の気管を通して気体を交換します。",
+      "choices": [
+        {
+          "value": "口から入った空気がえらを通る",
+          "display": "口から入った空気がえらを通る"
+        },
+        {
+          "value": "肺胞から血液だけで運ばれる",
+          "display": "肺胞から血液だけで運ばれる"
+        },
+        {
+          "value": "気門から気管へ空気が入る",
+          "display": "気門から気管へ空気が入る"
+        }
+      ],
+      "answer": "気門から気管へ空気が入る",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・節足動物の呼吸",
+        "sourceFile": "nyushi_rika.json"
+      }
+    },
+    {
+      "id": "nyushi_rika-143",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "脊椎動物の生殖",
+      "prompt": "陸上で産卵する多くのは虫類で、卵の殻は何に役立つ？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "陸上では、殻が卵を乾燥から守る役割を果たします。",
+      "choices": [
+        {
+          "value": "卵に光を集めて光合成を行う",
+          "display": "卵に光を集めて光合成を行う"
+        },
+        {
+          "value": "卵から養分を外に出しやすくする",
+          "display": "卵から養分を外に出しやすくする"
+        },
+        {
+          "value": "卵の中の水分が失われるのを抑える",
+          "display": "卵の中の水分が失われるのを抑える"
+        }
+      ],
+      "answer": "卵の中の水分が失われるのを抑える",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・脊椎動物の生殖",
+        "sourceFile": "nyushi_rika.json"
+      }
+    },
+    {
+      "id": "nyushi_rika-144",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "哺乳類の呼吸",
+      "prompt": "クジラが海面に上がってくる必要がある理由は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "クジラは哺乳類で、肺呼吸のため海面に出て空気を吸います。",
+      "choices": [
+        {
+          "value": "えらに海水を送れなくなる",
+          "display": "えらに海水を送れなくなる"
+        },
+        {
+          "value": "肺で空気を呼吸する",
+          "display": "肺で空気を呼吸する"
+        },
+        {
+          "value": "海面だけで皮膚から酸素を取りこむ",
+          "display": "海面だけで皮膚から酸素を取りこむ"
+        }
+      ],
+      "answer": "肺で空気を呼吸する",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・哺乳類の呼吸",
+        "sourceFile": "nyushi_rika.json"
+      }
+    },
+    {
+      "id": "nyushi_rika-145",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "分解者",
+      "prompt": "落ち葉を分解する菌類が減ると、落ち葉はどうなりやすい？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "菌類は落ち葉に含まれる有機物を分解するはたらきがあります。",
+      "choices": [
+        {
+          "value": "分解が遅くなり残りやすい",
+          "display": "分解が遅くなり残りやすい"
+        },
+        {
+          "value": "光合成を始めて成長する",
+          "display": "光合成を始めて成長する"
+        },
+        {
+          "value": "分解が速くなり残りにくい",
+          "display": "分解が速くなり残りにくい"
+        }
+      ],
+      "answer": "分解が遅くなり残りやすい",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・分解者",
+        "sourceFile": "nyushi_rika.json"
+      }
+    },
+    {
+      "id": "nyushi_rika-146",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "食物連鎖",
+      "prompt": "草を食べるバッタが大幅に減ると、主にバッタを食べる動物は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "餌となる生物の減少は、それを主に食べる生物にも影響します。",
+      "choices": [
+        {
+          "value": "餌が増えて個体数が増えやすい",
+          "display": "餌が増えて個体数が増えやすい"
+        },
+        {
+          "value": "食物連鎖の影響は受けない",
+          "display": "食物連鎖の影響は受けない"
+        },
+        {
+          "value": "餌が減って個体数が減りやすい",
+          "display": "餌が減って個体数が減りやすい"
+        }
+      ],
+      "answer": "餌が減って個体数が減りやすい",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・食物連鎖",
+        "sourceFile": "nyushi_rika.json"
+      }
+    },
+    {
+      "id": "nyushi_rika-147",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "水中の食物連鎖",
+      "prompt": "池の植物プランクトンが作った有機物は、魚にどう伝わる？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "有機物は、食べる・食べられる関係を通して移動します。",
+      "choices": [
+        {
+          "value": "動物プランクトンなどを食べることで伝わる",
+          "display": "動物プランクトンなどを食べることで伝わる"
+        },
+        {
+          "value": "魚のえらの中で無機物から直接作られる",
+          "display": "魚のえらの中で無機物から直接作られる"
+        },
+        {
+          "value": "植物プランクトンが放つ光によって伝わる",
+          "display": "植物プランクトンが放つ光によって伝わる"
+        }
+      ],
+      "answer": "動物プランクトンなどを食べることで伝わる",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・水中の食物連鎖",
+        "sourceFile": "nyushi_rika.json"
+      }
+    },
+    {
+      "id": "nyushi_rika-148",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "炭素の循環",
+      "prompt": "生産者の活動で、大気中の炭素が生物の体に入るしくみは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "植物などは光合成で二酸化炭素中の炭素を有機物に取りこみます。",
+      "choices": [
+        {
+          "value": "呼吸で酸素から二酸化炭素を作って外に出す",
+          "display": "呼吸で酸素から二酸化炭素を作って外に出す"
+        },
+        {
+          "value": "光合成で二酸化炭素から有機物を作る",
+          "display": "光合成で二酸化炭素から有機物を作る"
+        },
+        {
+          "value": "蒸散で水蒸気を炭素に変える",
+          "display": "蒸散で水蒸気を炭素に変える"
+        }
+      ],
+      "answer": "光合成で二酸化炭素から有機物を作る",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・炭素の循環",
+        "sourceFile": "nyushi_rika.json"
+      }
+    },
+    {
+      "id": "nyushi_rika-149",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "土の中の微生物",
+      "prompt": "同じ土を加熱したものと未加熱のもので二酸化炭素の発生を比べる目的は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "土を十分に加熱してから冷ますと、生物のはたらきを抑えた比較用の土を用意できます。",
+      "choices": [
+        {
+          "value": "土中の生物の呼吸の影響を調べる",
+          "display": "土中の生物の呼吸の影響を調べる"
+        },
+        {
+          "value": "土に光合成が必要なことを調べる",
+          "display": "土に光合成が必要なことを調べる"
+        },
+        {
+          "value": "落ち葉の葉脈の違いを調べる",
+          "display": "落ち葉の葉脈の違いを調べる"
+        }
+      ],
+      "answer": "土中の生物の呼吸の影響を調べる",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・土の中の微生物",
+        "sourceFile": "nyushi_rika.json"
+      }
+    },
+    {
+      "id": "nyushi_rika-150",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "進化と相同器官",
+      "prompt": "コウモリの翼とヒトの腕の骨格が似ていることから考えられることは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "役割が違っても、基本的な骨格の共通性は共通の祖先をもつ根拠になります。",
+      "choices": [
+        {
+          "value": "同じ環境で両者が飛ぶための骨格になった",
+          "display": "同じ環境で両者が飛ぶための骨格になった"
+        },
+        {
+          "value": "共通の祖先から異なる役割の器官に変化した",
+          "display": "共通の祖先から異なる役割の器官に変化した"
+        },
+        {
+          "value": "似た骨格のため飛び方も同じになった",
+          "display": "似た骨格のため飛び方も同じになった"
+        }
+      ],
+      "answer": "共通の祖先から異なる役割の器官に変化した",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・進化と相同器官",
+        "sourceFile": "nyushi_rika.json"
+      }
+    },
+    {
+      "id": "nyushi_rika-151",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "川の運搬と堆積",
+      "prompt": "流れの速い川が平地で流れを弱めると、まずたまりやすい粒は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "流れが弱くなると、運ばれていた粒のうち大きく重い粒からたまりやすくなります。",
+      "choices": [
+        {
+          "value": "細かな泥",
+          "display": "細かな泥"
+        },
+        {
+          "value": "れきも泥も同時にすべてたまる",
+          "display": "れきも泥も同時にすべてたまる"
+        },
+        {
+          "value": "大きなれき",
+          "display": "大きなれき"
+        }
+      ],
+      "answer": "大きなれき",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・川の運搬と堆積",
+        "sourceFile": "nyushi_rika.json"
+      }
+    },
+    {
+      "id": "nyushi_rika-152",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "流水のはたらき",
+      "prompt": "川の上流から下流へれきが運ばれるとき、角が取れやすい理由は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "長い距離を運ばれる間に、衝突や摩擦で角が削られます。",
+      "choices": [
+        {
+          "value": "れき同士や川底にぶつかる",
+          "display": "れき同士や川底にぶつかる"
+        },
+        {
+          "value": "鉱物が日光で溶ける",
+          "display": "鉱物が日光で溶ける"
+        },
+        {
+          "value": "川の水がれきを押して球に変形させる",
+          "display": "川の水がれきを押して球に変形させる"
+        }
+      ],
+      "answer": "れき同士や川底にぶつかる",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・流水のはたらき",
+        "sourceFile": "nyushi_rika.json"
+      }
+    },
+    {
+      "id": "nyushi_rika-153",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "海での堆積",
+      "prompt": "れき・砂・泥が同じ河口から海に入ると、沖まで届きやすい粒は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "泥は粒が細かく沈むのに時間がかかるため、水の流れで沖まで運ばれやすくなります。",
+      "choices": [
+        {
+          "value": "れき",
+          "display": "れき"
+        },
+        {
+          "value": "泥",
+          "display": "泥"
+        },
+        {
+          "value": "砂",
+          "display": "砂"
+        }
+      ],
+      "answer": "泥",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・海での堆積",
+        "sourceFile": "nyushi_rika.json"
+      }
+    },
+    {
+      "id": "nyushi_rika-154",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "流水と地形",
+      "prompt": "川が山地から平地に出る場所に扇状地ができやすい理由は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "傾きが緩くなって流れが広がり、運ばれてきた土砂がたまります。",
+      "choices": [
+        {
+          "value": "海からの波で山の斜面が削られる",
+          "display": "海からの波で山の斜面が削られる"
+        },
+        {
+          "value": "流れが急に速まり土砂が深く削り取られる",
+          "display": "流れが急に速まり土砂が深く削り取られる"
+        },
+        {
+          "value": "流れが弱まり運ばれてきた土砂がたまる",
+          "display": "流れが弱まり運ばれてきた土砂がたまる"
+        }
+      ],
+      "answer": "流れが弱まり運ばれてきた土砂がたまる",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・流水と地形",
+        "sourceFile": "nyushi_rika.json"
+      }
+    },
+    {
+      "id": "nyushi_rika-155",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "堆積岩の粒の大きさ",
+      "prompt": "地層中の泥岩が上に向かって砂岩に変わるとき、粒の大きさは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "砂岩のもとになる砂は、泥岩のもとになる泥より粒が大きいです。",
+      "choices": [
+        {
+          "value": "大きくなる",
+          "display": "大きくなる"
+        },
+        {
+          "value": "小さくなる",
+          "display": "小さくなる"
+        },
+        {
+          "value": "大きさは変わらない",
+          "display": "大きさは変わらない"
+        }
+      ],
+      "answer": "大きくなる",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・堆積岩の粒の大きさ",
+        "sourceFile": "nyushi_rika.json"
+      }
+    },
+    {
+      "id": "nyushi_rika-156",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "鍵層",
+      "prompt": "離れた露頭で同じ噴火の火山灰層を見つけると、何を比べられる？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "一度の噴火で広く積もった火山灰は、離れた地層を対比する目印になります。",
+      "choices": [
+        {
+          "value": "地下のマグマの現在の温度",
+          "display": "地下のマグマの現在の温度"
+        },
+        {
+          "value": "ほぼ同じ時期の地層の位置",
+          "display": "ほぼ同じ時期の地層の位置"
+        },
+        {
+          "value": "両方の露頭の岩石の硬さ",
+          "display": "両方の露頭の岩石の硬さ"
+        }
+      ],
+      "answer": "ほぼ同じ時期の地層の位置",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・鍵層",
+        "sourceFile": "nyushi_rika.json"
+      }
+    },
+    {
+      "id": "nyushi_rika-157",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "化石と堆積環境",
+      "prompt": "砂岩に海の貝の化石があるとき、堆積当時の環境は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "海にすむ生物が砂に埋もれて化石になれば、当時の環境を推定できます。",
+      "choices": [
+        {
+          "value": "海だったと考えられる",
+          "display": "海だったと考えられる"
+        },
+        {
+          "value": "高山の山頂だったと考えられる",
+          "display": "高山の山頂だったと考えられる"
+        },
+        {
+          "value": "必ず氷河の上だったと考えられる",
+          "display": "必ず氷河の上だったと考えられる"
+        }
+      ],
+      "answer": "海だったと考えられる",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・化石と堆積環境",
+        "sourceFile": "nyushi_rika.json"
+      }
+    },
+    {
+      "id": "nyushi_rika-158",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "示準化石の条件",
+      "prompt": "化石で離れた地層の年代を比べるとき、どんな生物が役立つ？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "生存期間が短いと時代を絞りやすく、分布が広いと離れた場所でも比べられます。",
+      "choices": [
+        {
+          "value": "ごく狭い範囲に長くすんだ生物",
+          "display": "ごく狭い範囲に長くすんだ生物"
+        },
+        {
+          "value": "同じ姿のまま全時代にすんだ生物",
+          "display": "同じ姿のまま全時代にすんだ生物"
+        },
+        {
+          "value": "短い期間に広い範囲にすんだ生物",
+          "display": "短い期間に広い範囲にすんだ生物"
+        }
+      ],
+      "answer": "短い期間に広い範囲にすんだ生物",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・示準化石の条件",
+        "sourceFile": "nyushi_rika.json"
+      }
+    },
+    {
+      "id": "nyushi_rika-159",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "地層の重なり",
+      "prompt": "上下が逆転していない地層で、下ほど古いと分かる理由は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "ふつう土砂は、その時点で地表や海底にある層の上に堆積します。",
+      "choices": [
+        {
+          "value": "下の地層ほど速く新しい岩石に変わる",
+          "display": "下の地層ほど速く新しい岩石に変わる"
+        },
+        {
+          "value": "先にたまった層に後から別の層が重なる",
+          "display": "先にたまった層に後から別の層が重なる"
+        },
+        {
+          "value": "下の地層に新しい土砂がもぐりこむ",
+          "display": "下の地層に新しい土砂がもぐりこむ"
+        }
+      ],
+      "answer": "先にたまった層に後から別の層が重なる",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・地層の重なり",
+        "sourceFile": "nyushi_rika.json"
+      }
+    },
+    {
+      "id": "nyushi_rika-160",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "地層の不整合",
+      "prompt": "傾いた古い地層の上に水平な地層が重なるとき、その境目の成因は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "古い地層が変形・侵食された後で新しい地層が重なると不整合ができます。",
+      "choices": [
+        {
+          "value": "水平な地層だけが後から下へ沈みこむ",
+          "display": "水平な地層だけが後から下へ沈みこむ"
+        },
+        {
+          "value": "古い地層が傾き削られた後に土砂が積もる",
+          "display": "古い地層が傾き削られた後に土砂が積もる"
+        },
+        {
+          "value": "両方が一度に積もり水平な部分だけ風化する",
+          "display": "両方が一度に積もり水平な部分だけ風化する"
+        }
+      ],
+      "answer": "古い地層が傾き削られた後に土砂が積もる",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・地層の不整合",
+        "sourceFile": "nyushi_rika.json"
+      }
+    },
+    {
+      "id": "nyushi_rika-161",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "断層と地層の前後関係",
+      "prompt": "地層Aの断層を上の地層Bが覆い、Bがずれていないときの順番は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "断層に切られたAはずれより古く、ずれを覆うBはずれより新しいと分かります。",
+      "choices": [
+        {
+          "value": "Aの堆積→断層→Bの堆積",
+          "display": "Aの堆積→断層→Bの堆積"
+        },
+        {
+          "value": "断層→Aの堆積→Bの堆積",
+          "display": "断層→Aの堆積→Bの堆積"
+        },
+        {
+          "value": "Aの堆積→Bの堆積→断層",
+          "display": "Aの堆積→Bの堆積→断層"
+        }
+      ],
+      "answer": "Aの堆積→断層→Bの堆積",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・断層と地層の前後関係",
+        "sourceFile": "nyushi_rika.json"
+      }
+    },
+    {
+      "id": "nyushi_rika-162",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "地層に加わる力",
+      "prompt": "固い岩盤の地形にもひだのように曲がった地層ができる理由は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "地層に大きな力が加わり、折り曲げられるとしゅう曲ができます。",
+      "choices": [
+        {
+          "value": "土砂が必ず垂直に降り積もる",
+          "display": "土砂が必ず垂直に降り積もる"
+        },
+        {
+          "value": "全ての岩石が波で溶けてから固まる",
+          "display": "全ての岩石が波で溶けてから固まる"
+        },
+        {
+          "value": "岩盤が長い時間に強い力を受けて変形する",
+          "display": "岩盤が長い時間に強い力を受けて変形する"
+        }
+      ],
+      "answer": "岩盤が長い時間に強い力を受けて変形する",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・地層に加わる力",
+        "sourceFile": "nyushi_rika.json"
+      }
+    },
+    {
+      "id": "nyushi_rika-163",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "溶岩と火山の形",
+      "prompt": "粘りけが強い溶岩が火口近くにもり上がりやすい理由は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "粘りけの強い溶岩は流れにくく、火口付近にたまりやすくなります。",
+      "choices": [
+        {
+          "value": "遠くまで流れ広がりにくい",
+          "display": "遠くまで流れ広がりにくい"
+        },
+        {
+          "value": "地表で固まらずどこまでも流れる",
+          "display": "地表で固まらずどこまでも流れる"
+        },
+        {
+          "value": "噴出直後にすべてが気体になる",
+          "display": "噴出直後にすべてが気体になる"
+        }
+      ],
+      "answer": "遠くまで流れ広がりにくい",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・溶岩と火山の形",
+        "sourceFile": "nyushi_rika.json"
+      }
+    },
+    {
+      "id": "nyushi_rika-164",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "マグマの粘りけと噴火",
+      "prompt": "粘りけの強いマグマで爆発的な噴火が起こりやすい理由は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "マグマから気体が抜けにくいと、たまった気体が急に膨張することがあります。",
+      "choices": [
+        {
+          "value": "気体がすぐ抜けて内部の圧力が下がる",
+          "display": "気体がすぐ抜けて内部の圧力が下がる"
+        },
+        {
+          "value": "気体が抜けにくく内部の圧力が高まる",
+          "display": "気体が抜けにくく内部の圧力が高まる"
+        },
+        {
+          "value": "結晶ができずマグマの重さがなくなる",
+          "display": "結晶ができずマグマの重さがなくなる"
+        }
+      ],
+      "answer": "気体が抜けにくく内部の圧力が高まる",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・マグマの粘りけと噴火",
+        "sourceFile": "nyushi_rika.json"
+      }
+    },
+    {
+      "id": "nyushi_rika-165",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "火山灰の観察",
+      "prompt": "火山灰を水で洗ってからルーペで観察する理由は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "表面についていた細かい粒を洗い流すと、鉱物の形や色を見分けやすくなります。",
+      "choices": [
+        {
+          "value": "水で鉱物を新たに結晶させる",
+          "display": "水で鉱物を新たに結晶させる"
+        },
+        {
+          "value": "鉱物をその場でマグマに戻す",
+          "display": "鉱物をその場でマグマに戻す"
+        },
+        {
+          "value": "細かな泥状の粒を流して鉱物を見やすくする",
+          "display": "細かな泥状の粒を流して鉱物を見やすくする"
+        }
+      ],
+      "answer": "細かな泥状の粒を流して鉱物を見やすくする",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・火山灰の観察",
+        "sourceFile": "nyushi_rika.json"
+      }
+    },
+    {
+      "id": "nyushi_rika-166",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "深成岩のでき方",
+      "prompt": "地下深くでマグマがゆっくり冷えると、結晶はどう育つ？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "冷えて固まるのに時間がかかるため、鉱物の結晶が大きく成長します。",
+      "choices": [
+        {
+          "value": "粒にならずガラスだけになる",
+          "display": "粒にならずガラスだけになる"
+        },
+        {
+          "value": "粒が大きく成長する",
+          "display": "粒が大きく成長する"
+        },
+        {
+          "value": "地表で急冷する場合より粒が小さくなる",
+          "display": "地表で急冷する場合より粒が小さくなる"
+        }
+      ],
+      "answer": "粒が大きく成長する",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・深成岩のでき方",
+        "sourceFile": "nyushi_rika.json"
+      }
+    },
+    {
+      "id": "nyushi_rika-167",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "斑状組織",
+      "prompt": "火山岩の大きな斑晶は周囲の石基より先にできたといえる理由は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "斑晶は地下で育ち、周囲の石基は地表付近で急冷してできます。",
+      "choices": [
+        {
+          "value": "噴出前に地下で成長する時間があった",
+          "display": "噴出前に地下で成長する時間があった"
+        },
+        {
+          "value": "石基が固まった後に表面から鉱物が入った",
+          "display": "石基が固まった後に表面から鉱物が入った"
+        },
+        {
+          "value": "地表で急冷した方が十分な時間を得られた",
+          "display": "地表で急冷した方が十分な時間を得られた"
+        }
+      ],
+      "answer": "噴出前に地下で成長する時間があった",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・斑状組織",
+        "sourceFile": "nyushi_rika.json"
+      }
+    },
+    {
+      "id": "nyushi_rika-168",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "火山噴出物",
+      "prompt": "軽石に小さな穴がたくさん残る理由は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "噴火で気体が膨張してできた気泡が、急冷した岩石に穴を残します。",
+      "choices": [
+        {
+          "value": "溶岩の中の鉱物が全部海水に溶けた",
+          "display": "溶岩の中の鉱物が全部海水に溶けた"
+        },
+        {
+          "value": "岩石の周りに砂が隙間なく固まった",
+          "display": "岩石の周りに砂が隙間なく固まった"
+        },
+        {
+          "value": "マグマの中の気泡の跡が残った",
+          "display": "マグマの中の気泡の跡が残った"
+        }
+      ],
+      "answer": "マグマの中の気泡の跡が残った",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・火山噴出物",
+        "sourceFile": "nyushi_rika.json"
+      }
+    },
+    {
+      "id": "nyushi_rika-169",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "初期微動継続時間",
+      "prompt": "同じ地震で震源から遠い観測点ほど初期微動が長くなる理由は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "P波はS波より速いので、進む距離が長いほど到着時間の差が大きくなります。",
+      "choices": [
+        {
+          "value": "遠いほどP波とS波が同時に到着する",
+          "display": "遠いほどP波とS波が同時に到着する"
+        },
+        {
+          "value": "P波とS波の速さの差で到着の差が広がる",
+          "display": "P波とS波の速さの差で到着の差が広がる"
+        },
+        {
+          "value": "遠いほどP波がS波を追い越せなくなる",
+          "display": "遠いほどP波がS波を追い越せなくなる"
+        }
+      ],
+      "answer": "P波とS波の速さの差で到着の差が広がる",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・初期微動継続時間",
+        "sourceFile": "nyushi_rika.json"
+      }
+    },
+    {
+      "id": "nyushi_rika-170",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "地震波と緊急地震速報",
+      "prompt": "緊急地震速報が震源近くでは強い揺れに間に合いにくい理由は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "震源の近くではP波とS波の到着時刻の差が小さく、速報を出すまでの時間が足りないことがあります。",
+      "choices": [
+        {
+          "value": "震源の近くではP波を検知できない",
+          "display": "震源の近くではP波を検知できない"
+        },
+        {
+          "value": "速報を伝える信号はS波より遅く進む",
+          "display": "速報を伝える信号はS波より遅く進む"
+        },
+        {
+          "value": "強い揺れをもたらすS波がすぐ届く",
+          "display": "強い揺れをもたらすS波がすぐ届く"
+        }
+      ],
+      "answer": "強い揺れをもたらすS波がすぐ届く",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・地震波と緊急地震速報",
+        "sourceFile": "nyushi_rika.json"
+      }
+    },
+    {
+      "id": "nyushi_rika-171",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "震度とマグニチュード",
+      "prompt": "地震の規模が同じでも、観測地点によって震度が異なる理由は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "震度は観測地点の揺れを表し、震源までの距離や地盤の影響を受けます。",
+      "choices": [
+        {
+          "value": "震源からの距離や地盤が違う",
+          "display": "震源からの距離や地盤が違う"
+        },
+        {
+          "value": "地点ごとに地震そのものの規模が変わる",
+          "display": "地点ごとに地震そのものの規模が変わる"
+        },
+        {
+          "value": "震度が震源の深さだけで決まる",
+          "display": "震度が震源の深さだけで決まる"
+        }
+      ],
+      "answer": "震源からの距離や地盤が違う",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・震度とマグニチュード",
+        "sourceFile": "nyushi_rika.json"
+      }
+    },
+    {
+      "id": "nyushi_rika-172",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "地盤と揺れ",
+      "prompt": "軟らかい地盤は、近くの固い岩盤に比べて地震の揺れがどうなりやすい？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "地盤の性質によって地震の波が増幅され、軟らかい地盤ではより強く揺れることがあります。",
+      "choices": [
+        {
+          "value": "常に小さくなる",
+          "display": "常に小さくなる"
+        },
+        {
+          "value": "大きくなりやすい",
+          "display": "大きくなりやすい"
+        },
+        {
+          "value": "地盤が違っても同じになる",
+          "display": "地盤が違っても同じになる"
+        }
+      ],
+      "answer": "大きくなりやすい",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・地盤と揺れ",
+        "sourceFile": "nyushi_rika.json"
+      }
+    },
+    {
+      "id": "nyushi_rika-173",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "地震と津波",
+      "prompt": "海底で大きな地震が起きたとき、津波が生じるしくみは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "海底の急な変動が上の海水を動かし、その変動が波として伝わります。",
+      "choices": [
+        {
+          "value": "海底の上下のずれで海水が押し上げられるなどする",
+          "display": "海底の上下のずれで海水が押し上げられるなどする"
+        },
+        {
+          "value": "地震で吹く風によって海面だけが揺れる",
+          "display": "地震で吹く風によって海面だけが揺れる"
+        },
+        {
+          "value": "地震で海水の塩分が増えて海面が上がる",
+          "display": "地震で海水の塩分が増えて海面が上がる"
+        }
+      ],
+      "answer": "海底の上下のずれで海水が押し上げられるなどする",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・地震と津波",
+        "sourceFile": "nyushi_rika.json"
+      }
+    },
+    {
+      "id": "nyushi_rika-174",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "海溝とプレート",
+      "prompt": "日本の太平洋側沖に深い海溝ができるしくみは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "海洋プレートが沈みこみ始める境界付近に細長いくぼみができます。",
+      "choices": [
+        {
+          "value": "陸側プレートが海側から離れて海が浅くなる",
+          "display": "陸側プレートが海側から離れて海が浅くなる"
+        },
+        {
+          "value": "海底に積もる火山灰が海溝を押し広げる",
+          "display": "海底に積もる火山灰が海溝を押し広げる"
+        },
+        {
+          "value": "海洋プレートが陸側の下へ沈みこむ",
+          "display": "海洋プレートが陸側の下へ沈みこむ"
+        }
+      ],
+      "answer": "海洋プレートが陸側の下へ沈みこむ",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・海溝とプレート",
+        "sourceFile": "nyushi_rika.json"
+      }
+    },
+    {
+      "id": "nyushi_rika-175",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "プレート境界の地震",
+      "prompt": "沈みこむプレートに引きずられた陸側が急に戻るとき、何が起こる？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "陸側のプレートにたまったひずみが急に解放されると地震が起こります。",
+      "choices": [
+        {
+          "value": "プレートの移動が永久に止まる",
+          "display": "プレートの移動が永久に止まる"
+        },
+        {
+          "value": "海溝付近で地震が起こる",
+          "display": "海溝付近で地震が起こる"
+        },
+        {
+          "value": "付近の全ての火山が直ちに噴火する",
+          "display": "付近の全ての火山が直ちに噴火する"
+        }
+      ],
+      "answer": "海溝付近で地震が起こる",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・プレート境界の地震",
+        "sourceFile": "nyushi_rika.json"
+      }
+    },
+    {
+      "id": "nyushi_rika-176",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "低気圧と上昇気流",
+      "prompt": "低気圧の中心近くで雲ができやすい理由は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "上昇した空気は気圧が低い所で膨張して冷え、水滴ができやすくなります。",
+      "choices": [
+        {
+          "value": "集まった空気が上昇し、水蒸気が凝結する",
+          "display": "集まった空気が上昇し、水蒸気が凝結する"
+        },
+        {
+          "value": "空気が下降して地表で暖まる",
+          "display": "空気が下降して地表で暖まる"
+        },
+        {
+          "value": "中心の空気が地表の温度だけで乾く",
+          "display": "中心の空気が地表の温度だけで乾く"
+        }
+      ],
+      "answer": "集まった空気が上昇し、水蒸気が凝結する",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・低気圧と上昇気流",
+        "sourceFile": "nyushi_rika.json"
+      }
+    },
+    {
+      "id": "nyushi_rika-177",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "高気圧と下降気流",
+      "prompt": "高気圧の中心付近で雲ができにくい理由は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "下降する空気は圧縮されて温まり、凝結が起こりにくくなります。",
+      "choices": [
+        {
+          "value": "上昇する空気が冷え、水滴がすぐできる",
+          "display": "上昇する空気が冷え、水滴がすぐできる"
+        },
+        {
+          "value": "高気圧の空気にはいつも水蒸気がない",
+          "display": "高気圧の空気にはいつも水蒸気がない"
+        },
+        {
+          "value": "下降する空気が暖まり、水滴ができにくい",
+          "display": "下降する空気が暖まり、水滴ができにくい"
+        }
+      ],
+      "answer": "下降する空気が暖まり、水滴ができにくい",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・高気圧と下降気流",
+        "sourceFile": "nyushi_rika.json"
+      }
+    },
+    {
+      "id": "nyushi_rika-178",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "露点と湿度",
+      "prompt": "水蒸気の量を変えずに気温を露点まで下げると、湿度は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "空気が含める水蒸気の限界は低温ほど小さく、露点で飽和します。",
+      "choices": [
+        {
+          "value": "100％に達する",
+          "display": "100％に達する"
+        },
+        {
+          "value": "0％に達する",
+          "display": "0％に達する"
+        },
+        {
+          "value": "冷やす前より小さくなる",
+          "display": "冷やす前より小さくなる"
+        }
+      ],
+      "answer": "100％に達する",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・露点と湿度",
+        "sourceFile": "nyushi_rika.json"
+      }
+    },
+    {
+      "id": "nyushi_rika-179",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "凝結と露点",
+      "prompt": "冷たい飲み物を入れたコップの外側に水滴がつく理由は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "コップの表面付近の空気が露点に達すると、水滴ができます。",
+      "choices": [
+        {
+          "value": "コップの内側の液体がガラスを通る",
+          "display": "コップの内側の液体がガラスを通る"
+        },
+        {
+          "value": "周りの空気が冷え水蒸気の一部が凝結する",
+          "display": "周りの空気が冷え水蒸気の一部が凝結する"
+        },
+        {
+          "value": "コップの表面で酸素が液体の水に変わる",
+          "display": "コップの表面で酸素が液体の水に変わる"
+        }
+      ],
+      "answer": "周りの空気が冷え水蒸気の一部が凝結する",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・凝結と露点",
+        "sourceFile": "nyushi_rika.json"
+      }
+    },
+    {
+      "id": "nyushi_rika-180",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "湿度の計算",
+      "prompt": "ある空気の飽和水蒸気量が20g/m³で、実際に含まれる水蒸気量が10g/m³のとき、湿度は何％？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "湿度は、実際の水蒸気量÷飽和水蒸気量×100で求めます。10÷20×100＝50なので、湿度は50％です。",
+      "choices": [
+        {
+          "value": "40％",
+          "display": "40％"
+        },
+        {
+          "value": "50％",
+          "display": "50％"
+        },
+        {
+          "value": "60％",
+          "display": "60％"
+        }
+      ],
+      "answer": "50％",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・差し替え問題",
+        "sourceFile": "nyushi_rika.json"
+      }
+    },
+    {
+      "id": "nyushi_rika-181",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "寒冷前線",
+      "prompt": "前線をはさんで密度の大きい寒気が暖気に押し進むと、暖気は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "寒冷前線では、密度の大きい寒気が暖気の下にもぐりこみます。",
+      "choices": [
+        {
+          "value": "寒気の下にもぐりこむ",
+          "display": "寒気の下にもぐりこむ"
+        },
+        {
+          "value": "急に押し上げられやすい",
+          "display": "急に押し上げられやすい"
+        },
+        {
+          "value": "水平方向に動くだけで高度は変わらない",
+          "display": "水平方向に動くだけで高度は変わらない"
+        }
+      ],
+      "answer": "急に押し上げられやすい",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・寒冷前線",
+        "sourceFile": "nyushi_rika.json"
+      }
+    },
+    {
+      "id": "nyushi_rika-182",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "温暖前線と雲",
+      "prompt": "温暖前線の接近で弱い雨が長く降りやすい理由は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "温暖前線付近では暖気が寒気の上を緩やかに上昇するため、層状の雲が広がりやすくなります。",
+      "choices": [
+        {
+          "value": "暖気が寒気の上を緩やかに上り、広い範囲に雲ができる",
+          "display": "暖気が寒気の上を緩やかに上り、広い範囲に雲ができる"
+        },
+        {
+          "value": "寒気が暖気を急に押し上げ、狭い範囲にだけ雲ができる",
+          "display": "寒気が暖気を急に押し上げ、狭い範囲にだけ雲ができる"
+        },
+        {
+          "value": "前線の両側で空気が長く下降する",
+          "display": "前線の両側で空気が長く下降する"
+        }
+      ],
+      "answer": "暖気が寒気の上を緩やかに上り、広い範囲に雲ができる",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・温暖前線と雲",
+        "sourceFile": "nyushi_rika.json"
+      }
+    },
+    {
+      "id": "nyushi_rika-183",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "梅雨と停滞前線",
+      "prompt": "梅雨前線の移動が小さいと、前線近くの降水はどうなりやすい？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "性質の異なる気団が押し合って前線がほぼ同じ場所にとどまると、周辺で雨が続きやすくなります。",
+      "choices": [
+        {
+          "value": "空気が一日で乾き晴れ続ける",
+          "display": "空気が一日で乾き晴れ続ける"
+        },
+        {
+          "value": "どの地点も雨は数分で必ずやむ",
+          "display": "どの地点も雨は数分で必ずやむ"
+        },
+        {
+          "value": "曇りや雨の日が続く",
+          "display": "曇りや雨の日が続く"
+        }
+      ],
+      "answer": "曇りや雨の日が続く",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・梅雨と停滞前線",
+        "sourceFile": "nyushi_rika.json"
+      }
+    },
+    {
+      "id": "nyushi_rika-184",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "冬の季節風",
+      "prompt": "冬の日本海側で季節風が雪を降らせやすい理由は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "大陸からの冷たい風は日本海で水蒸気を含み、山地で上昇して雪雲をつくります。",
+      "choices": [
+        {
+          "value": "季節風が海を避けて乾いたまま山を下る",
+          "display": "季節風が海を避けて乾いたまま山を下る"
+        },
+        {
+          "value": "日本海で水蒸気を得た空気が山地で上昇する",
+          "display": "日本海で水蒸気を得た空気が山地で上昇する"
+        },
+        {
+          "value": "太平洋の暖かい空気が山を越えずにとどまる",
+          "display": "太平洋の暖かい空気が山を越えずにとどまる"
+        }
+      ],
+      "answer": "日本海で水蒸気を得た空気が山地で上昇する",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・冬の季節風",
+        "sourceFile": "nyushi_rika.json"
+      }
+    },
+    {
+      "id": "nyushi_rika-185",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "台風の発達",
+      "prompt": "台風が陸上に長くとどまると勢力が弱まりやすい理由は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "暖かい海からの水蒸気が台風の発達を支えるため、上陸後は弱まりやすくなります。",
+      "choices": [
+        {
+          "value": "暖かい海面からの水蒸気の供給が減る",
+          "display": "暖かい海面からの水蒸気の供給が減る"
+        },
+        {
+          "value": "地面からの水蒸気の供給が海より増える",
+          "display": "地面からの水蒸気の供給が海より増える"
+        },
+        {
+          "value": "上陸するたび中心の気圧がさらに下がる",
+          "display": "上陸するたび中心の気圧がさらに下がる"
+        }
+      ],
+      "answer": "暖かい海面からの水蒸気の供給が減る",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・台風の発達",
+        "sourceFile": "nyushi_rika.json"
+      }
+    },
+    {
+      "id": "nyushi_rika-186",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "気象観測の方法",
+      "prompt": "休み時間ごとに気温を測るとき、温度計を日陰に置く理由は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "直射日光が当たると温度計が暖まり、実際の気温より高い値を示すことがあります。",
+      "choices": [
+        {
+          "value": "日陰ほど地面が太陽光で暖められる",
+          "display": "日陰ほど地面が太陽光で暖められる"
+        },
+        {
+          "value": "風があると目盛りが下がるのを防ぐ",
+          "display": "風があると目盛りが下がるのを防ぐ"
+        },
+        {
+          "value": "日光で温度計自体が暖まるのを防ぐ",
+          "display": "日光で温度計自体が暖まるのを防ぐ"
+        }
+      ],
+      "answer": "日光で温度計自体が暖まるのを防ぐ",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・気象観測の方法",
+        "sourceFile": "nyushi_rika.json"
+      }
+    },
+    {
+      "id": "nyushi_rika-187",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "海陸風",
+      "prompt": "夜に陸が海より早く冷えると、海岸付近の地表では風はどちらへ吹く？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "夜は陸の空気が海上より冷えて下降し、地表付近では陸から海へ風が吹きます。",
+      "choices": [
+        {
+          "value": "陸から海へ",
+          "display": "陸から海へ"
+        },
+        {
+          "value": "海から陸へ",
+          "display": "海から陸へ"
+        },
+        {
+          "value": "風は吹かない",
+          "display": "風は吹かない"
+        }
+      ],
+      "answer": "陸から海へ",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・海陸風",
+        "sourceFile": "nyushi_rika.json"
+      }
+    },
+    {
+      "id": "nyushi_rika-188",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "天体の日周運動",
+      "prompt": "一日のうち太陽が東から西へ動いて見える理由は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "自転の向きと反対に、太陽が空を東から西へ移動するように見えます。",
+      "choices": [
+        {
+          "value": "地球が西から東へ自転する",
+          "display": "地球が西から東へ自転する"
+        },
+        {
+          "value": "地球が東から西へ自転する",
+          "display": "地球が東から西へ自転する"
+        },
+        {
+          "value": "太陽が一日で地球の周りを回る",
+          "display": "太陽が一日で地球の周りを回る"
+        }
+      ],
+      "answer": "地球が西から東へ自転する",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・天体の日周運動",
+        "sourceFile": "nyushi_rika.json"
+      }
+    },
+    {
+      "id": "nyushi_rika-189",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "太陽の高度と影",
+      "prompt": "日本で棒の影が昼ごろ最も短くなる理由は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "太陽が高い位置にあるほど光が真上に近い方向から当たり、影が短くなります。",
+      "choices": [
+        {
+          "value": "太陽と地球の距離が最も近くなる",
+          "display": "太陽と地球の距離が最も近くなる"
+        },
+        {
+          "value": "太陽が地平線近くに来る",
+          "display": "太陽が地平線近くに来る"
+        },
+        {
+          "value": "太陽の高度が最も高くなる",
+          "display": "太陽の高度が最も高くなる"
+        }
+      ],
+      "answer": "太陽の高度が最も高くなる",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・太陽の高度と影",
+        "sourceFile": "nyushi_rika.json"
+      }
+    },
+    {
+      "id": "nyushi_rika-190",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "南中高度の季節変化",
+      "prompt": "同じ地点で夏至に冬至より南中高度が高くなる理由は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "地軸の傾きのため、夏至ごろの北半球では太陽の光が上方から差します。",
+      "choices": [
+        {
+          "value": "地軸が傾いたまま地球が公転する",
+          "display": "地軸が傾いたまま地球が公転する"
+        },
+        {
+          "value": "夏至の日だけ地球が速く自転する",
+          "display": "夏至の日だけ地球が速く自転する"
+        },
+        {
+          "value": "夏至には太陽が地球の周りを狭く回る",
+          "display": "夏至には太陽が地球の周りを狭く回る"
+        }
+      ],
+      "answer": "地軸が傾いたまま地球が公転する",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・南中高度の季節変化",
+        "sourceFile": "nyushi_rika.json"
+      }
+    },
+    {
+      "id": "nyushi_rika-191",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "地軸の傾きと季節",
+      "prompt": "北半球が夏のとき南半球が冬になる理由は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "北半球側が太陽に傾く時期、南半球側は反対向きに傾きます。",
+      "choices": [
+        {
+          "value": "南半球だけ地球の自転が遅くなる",
+          "display": "南半球だけ地球の自転が遅くなる"
+        },
+        {
+          "value": "南半球では太陽が低く昼が短くなる",
+          "display": "南半球では太陽が低く昼が短くなる"
+        },
+        {
+          "value": "地球全体で昼が長く日差しが強くなる",
+          "display": "地球全体で昼が長く日差しが強くなる"
+        }
+      ],
+      "answer": "南半球では太陽が低く昼が短くなる",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・地軸の傾きと季節",
+        "sourceFile": "nyushi_rika.json"
+      }
+    },
+    {
+      "id": "nyushi_rika-192",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "星座の年周運動",
+      "prompt": "同じ時刻に見える星座が数か月で入れ替わる理由は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "地球が太陽の周りを回ると、夜に太陽の反対側に見える星座が変わります。",
+      "choices": [
+        {
+          "value": "星座が数か月で地球を一周する",
+          "display": "星座が数か月で地球を一周する"
+        },
+        {
+          "value": "夜になるたび地球の自転方向が変わる",
+          "display": "夜になるたび地球の自転方向が変わる"
+        },
+        {
+          "value": "公転で夜側が向く宇宙の方向が変わる",
+          "display": "公転で夜側が向く宇宙の方向が変わる"
+        }
+      ],
+      "answer": "公転で夜側が向く宇宙の方向が変わる",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・星座の年周運動",
+        "sourceFile": "nyushi_rika.json"
+      }
+    },
+    {
+      "id": "nyushi_rika-193",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "星の日周運動と公転",
+      "prompt": "日がたつと同じ星が少しずつ早く同じ位置に来る理由は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "地球は毎日公転で少し進むので、同じ星が同じ位置に見える間隔は約24時間より短くなります。",
+      "choices": [
+        {
+          "value": "毎日地球の自転が少しずつ速くなる",
+          "display": "毎日地球の自転が少しずつ速くなる"
+        },
+        {
+          "value": "星の位置が毎日太陽に近づく",
+          "display": "星の位置が毎日太陽に近づく"
+        },
+        {
+          "value": "地球が公転し、星に対する自転一周は24時間より短い",
+          "display": "地球が公転し、星に対する自転一周は24時間より短い"
+        }
+      ],
+      "answer": "地球が公転し、星に対する自転一周は24時間より短い",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・星の日周運動と公転",
+        "sourceFile": "nyushi_rika.json"
+      }
+    },
+    {
+      "id": "nyushi_rika-194",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "北の空と地軸",
+      "prompt": "北極星の位置が一晩でほとんど変わらない理由は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "星は地軸の延長方向を中心に回って見えるため、その近くの北極星はほぼ動きません。",
+      "choices": [
+        {
+          "value": "地軸を北へ延ばした方向の近くにある",
+          "display": "地軸を北へ延ばした方向の近くにある"
+        },
+        {
+          "value": "北極星だけ地球の自転と同じ速さで地球を回る",
+          "display": "北極星だけ地球の自転と同じ速さで地球を回る"
+        },
+        {
+          "value": "北極星は太陽と同じ方向にある",
+          "display": "北極星は太陽と同じ方向にある"
+        }
+      ],
+      "answer": "地軸を北へ延ばした方向の近くにある",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・北の空と地軸",
+        "sourceFile": "nyushi_rika.json"
+      }
+    },
+    {
+      "id": "nyushi_rika-195",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "北極星の高度と緯度",
+      "prompt": "日本で北へ移動すると、北極星の高度はどうなる？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "北極星の高度は観測地点の北緯とほぼ等しく、北へ行くほど高くなります。",
+      "choices": [
+        {
+          "value": "低くなる",
+          "display": "低くなる"
+        },
+        {
+          "value": "高くなる",
+          "display": "高くなる"
+        },
+        {
+          "value": "変わらない",
+          "display": "変わらない"
+        }
+      ],
+      "answer": "高くなる",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・北極星の高度と緯度",
+        "sourceFile": "nyushi_rika.json"
+      }
+    },
+    {
+      "id": "nyushi_rika-196",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "月の満ち欠け",
+      "prompt": "月食でない日に、地球から見た月の形が変わる理由は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "月の公転によって太陽・月・地球の位置関係が変わり、見える明るい部分の割合が変化します。",
+      "choices": [
+        {
+          "value": "地球の影が毎日月の違う部分にかかる",
+          "display": "地球の影が毎日月の違う部分にかかる"
+        },
+        {
+          "value": "地球から見える明るい部分の割合が変わる",
+          "display": "地球から見える明るい部分の割合が変わる"
+        },
+        {
+          "value": "月が公転すると光を出す面積が変わる",
+          "display": "月が公転すると光を出す面積が変わる"
+        }
+      ],
+      "answer": "地球から見える明るい部分の割合が変わる",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・月の満ち欠け",
+        "sourceFile": "nyushi_rika.json"
+      }
+    },
+    {
+      "id": "nyushi_rika-197",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "満月の位置",
+      "prompt": "満月が日没ごろ東からのぼる理由は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "満月のころは太陽が西に沈むとき、反対側の東から月がのぼります。",
+      "choices": [
+        {
+          "value": "満月のとき月は太陽とほぼ同じ方向にある",
+          "display": "満月のとき月は太陽とほぼ同じ方向にある"
+        },
+        {
+          "value": "満月のとき月は地上から見て太陽より西に沈む",
+          "display": "満月のとき月は地上から見て太陽より西に沈む"
+        },
+        {
+          "value": "地球から見て月は太陽とほぼ反対方向にある",
+          "display": "地球から見て月は太陽とほぼ反対方向にある"
+        }
+      ],
+      "answer": "地球から見て月は太陽とほぼ反対方向にある",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・満月の位置",
+        "sourceFile": "nyushi_rika.json"
+      }
+    },
+    {
+      "id": "nyushi_rika-198",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "日食と月の軌道",
+      "prompt": "新月のたびに日食が起きるわけではない理由は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "新月でも多くの場合、地球から見て月は太陽の少し上か下を通ります。",
+      "choices": [
+        {
+          "value": "月の軌道面が地球の公転軌道面から少し傾く",
+          "display": "月の軌道面が地球の公転軌道面から少し傾く"
+        },
+        {
+          "value": "新月のときは月が必ず地球の後ろにある",
+          "display": "新月のときは月が必ず地球の後ろにある"
+        },
+        {
+          "value": "新月のときは太陽が月をまったく照らさない",
+          "display": "新月のときは太陽が月をまったく照らさない"
+        }
+      ],
+      "answer": "月の軌道面が地球の公転軌道面から少し傾く",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・日食と月の軌道",
+        "sourceFile": "nyushi_rika.json"
+      }
+    },
+    {
+      "id": "nyushi_rika-199",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "月食のしくみ",
+      "prompt": "月食が起こるとき、太陽・地球・月はどう並ぶ？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "満月が地球の影に入ると月食が起こります。",
+      "choices": [
+        {
+          "value": "太陽―月―地球",
+          "display": "太陽―月―地球"
+        },
+        {
+          "value": "太陽―地球―月",
+          "display": "太陽―地球―月"
+        },
+        {
+          "value": "地球―太陽―月",
+          "display": "地球―太陽―月"
+        }
+      ],
+      "answer": "太陽―地球―月",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・月食のしくみ",
+        "sourceFile": "nyushi_rika.json"
+      }
+    },
+    {
+      "id": "nyushi_rika-200",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "太陽の黒点の観察",
+      "prompt": "太陽の黒点が縁に近づくほど細く見える理由は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "球形の太陽の縁では、表面の模様が横向きに近い角度から見えます。",
+      "choices": [
+        {
+          "value": "縁の近くでは黒点が速く移動し実際に縮むため",
+          "display": "縁の近くでは黒点が速く移動し実際に縮むため"
+        },
+        {
+          "value": "黒点が表面から遠ざかり暗くなるため",
+          "display": "黒点が表面から遠ざかり暗くなるため"
+        },
+        {
+          "value": "球面上の黒点を斜めから見るため",
+          "display": "球面上の黒点を斜めから見るため"
+        }
+      ],
+      "answer": "球面上の黒点を斜めから見るため",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "検定教科書・太陽の黒点の観察",
+        "sourceFile": "nyushi_rika.json"
+      }
+    }
+  ]
+}

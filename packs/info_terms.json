@@ -1,0 +1,3000 @@
+{
+  "schemaVersion": 1,
+  "pack": {
+    "id": "study.content.info_terms",
+    "version": 1,
+    "title": "情報用語",
+    "mode": "single",
+    "gradeBand": [
+      "中2",
+      "中3",
+      "高1"
+    ],
+    "settings": {
+      "choiceCount": 3,
+      "shuffleEachPresentation": true
+    },
+    "source": {
+      "path": "content/info_terms.json",
+      "adoptionStatus": "DONE"
+    }
+  },
+  "items": [
+    {
+      "id": "info_terms-001",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "情報とデータ",
+      "prompt": "コンピュータが扱う情報量の最小単位は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "ビット（bit）は、0と1の2通りで表す情報量の最小単位です。バイトは8ビットをまとめた単位で、ピクセルは画像を構成する最小の点（画素）を指します。",
+      "choices": [
+        {
+          "value": "ビット",
+          "display": "ビット"
+        },
+        {
+          "value": "バイト",
+          "display": "バイト"
+        },
+        {
+          "value": "ピクセル",
+          "display": "ピクセル"
+        }
+      ],
+      "answer": "ビット",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校技術・家庭（情報の技術）・情報の表現",
+        "sourceFile": "info_terms.json"
+      }
+    },
+    {
+      "id": "info_terms-002",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "情報とデータ",
+      "prompt": "8ビットをひとまとめにした情報量の単位は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "8ビットを1つにまとめた単位が1バイト（Byte）です。ヘルツは周波数の単位で、ドットは画面や印刷の点を表す単位です。",
+      "choices": [
+        {
+          "value": "ヘルツ",
+          "display": "ヘルツ"
+        },
+        {
+          "value": "バイト",
+          "display": "バイト"
+        },
+        {
+          "value": "ドット",
+          "display": "ドット"
+        }
+      ],
+      "answer": "バイト",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校技術・家庭（情報の技術）・情報のデジタル化",
+        "sourceFile": "info_terms.json"
+      }
+    },
+    {
+      "id": "info_terms-003",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "情報とデータ",
+      "prompt": "0と1の2種類の数字だけを使って数を表す方法は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "2進法は、0と1の2つの数字だけで数を表す記数法です。普段の生活で主に使うのは10進法、時計の分や秒などには60進法が使われています。",
+      "choices": [
+        {
+          "value": "10進法",
+          "display": "10進法"
+        },
+        {
+          "value": "60進法",
+          "display": "60進法"
+        },
+        {
+          "value": "2進法",
+          "display": "2進法"
+        }
+      ],
+      "answer": "2進法",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校技術・家庭（情報の技術）・情報のデジタル化",
+        "sourceFile": "info_terms.json"
+      }
+    },
+    {
+      "id": "info_terms-004",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "情報とデータ",
+      "prompt": "文字や画像などの情報を0と1の数値の列に変換することを何という？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "文字・音・画像などを0と1で表せる数値データに変換することをデジタル化といいます。暗号化は内容を秘匿する変換、圧縮はデータ量を小さくする処理です。",
+      "choices": [
+        {
+          "value": "デジタル化",
+          "display": "デジタル化"
+        },
+        {
+          "value": "暗号化",
+          "display": "暗号化"
+        },
+        {
+          "value": "圧縮",
+          "display": "圧縮"
+        }
+      ],
+      "answer": "デジタル化",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校技術・家庭（情報の技術）・情報のデジタル化",
+        "sourceFile": "info_terms.json"
+      }
+    },
+    {
+      "id": "info_terms-005",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "情報とデータ",
+      "prompt": "デジタル画像を構成する最小の点の単位を何という？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "画素（ピクセル）は、デジタル画像を細かく区切った1つひとつの点のことです。文字コードは文字と番号の対応表、サンプリングは音を一定間隔で測り取る作業を指します。",
+      "choices": [
+        {
+          "value": "文字コード",
+          "display": "文字コード"
+        },
+        {
+          "value": "画素",
+          "display": "画素"
+        },
+        {
+          "value": "サンプリング",
+          "display": "サンプリング"
+        }
+      ],
+      "answer": "画素",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校技術・家庭（情報の技術）・画像のデジタル化",
+        "sourceFile": "info_terms.json"
+      }
+    },
+    {
+      "id": "info_terms-006",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "情報とデータ",
+      "prompt": "光の三原色として組み合わせて使う3色は、赤・青と何？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "ディスプレイなどで色を表現する光の三原色は、赤（R）・緑（G）・青（B）の3色です。絵の具などの色の三原色ではシアン・マゼンタ・イエローが使われます。",
+      "choices": [
+        {
+          "value": "黄",
+          "display": "黄"
+        },
+        {
+          "value": "白",
+          "display": "白"
+        },
+        {
+          "value": "緑",
+          "display": "緑"
+        }
+      ],
+      "answer": "緑",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校技術・家庭（情報の技術）・光の三原色",
+        "sourceFile": "info_terms.json"
+      }
+    },
+    {
+      "id": "info_terms-007",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "情報とデータ",
+      "prompt": "情報の信ぴょう性を確かめるため、複数の情報源を見比べることを何という？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "複数の情報源や立場を照らし合わせて事実を確かめることをクロスチェックといいます。バックアップはデータの複製保存、ストリーミングは受信しながら再生する方式です。",
+      "choices": [
+        {
+          "value": "クロスチェック",
+          "display": "クロスチェック"
+        },
+        {
+          "value": "バックアップ",
+          "display": "バックアップ"
+        },
+        {
+          "value": "ストリーミング",
+          "display": "ストリーミング"
+        }
+      ],
+      "answer": "クロスチェック",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校技術・家庭（情報の技術）・情報の信ぴょう性",
+        "sourceFile": "info_terms.json"
+      }
+    },
+    {
+      "id": "info_terms-008",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "情報とデータ",
+      "prompt": "データが壊れたり消えたりしたときに備え、別の場所に複製を保存しておくことは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "大切なデータの控えを別の記録媒体などに保存しておくことをバックアップといいます。ダウンロードはデータの受信、インストールはソフトを使えるように組み込む作業です。",
+      "choices": [
+        {
+          "value": "ダウンロード",
+          "display": "ダウンロード"
+        },
+        {
+          "value": "バックアップ",
+          "display": "バックアップ"
+        },
+        {
+          "value": "インストール",
+          "display": "インストール"
+        }
+      ],
+      "answer": "バックアップ",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校技術・家庭（情報の技術）・データの管理",
+        "sourceFile": "info_terms.json"
+      }
+    },
+    {
+      "id": "info_terms-009",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "ネットワーク",
+      "prompt": "Webページを閲覧するために使うソフトウェアを何という？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "Webブラウザは、Webページのデータを受け取って画面に表示するソフトです。テキストエディタは文字の編集ソフト、ファイアウォールは不正な通信を防ぐ仕組みです。",
+      "choices": [
+        {
+          "value": "ファイアウォール",
+          "display": "ファイアウォール"
+        },
+        {
+          "value": "テキストエディタ",
+          "display": "テキストエディタ"
+        },
+        {
+          "value": "Webブラウザ",
+          "display": "Webブラウザ"
+        }
+      ],
+      "answer": "Webブラウザ",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校技術・家庭（情報の技術）・インターネットの利用",
+        "sourceFile": "info_terms.json"
+      }
+    },
+    {
+      "id": "info_terms-010",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "ネットワーク",
+      "prompt": "Webページの場所を示す「https://」などから始まる住所のような文字列を何という？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "URL（Uniform Resource Locator）は、インターネット上の情報やページの場所を示す表記です。CPUは演算や制御を行う部品、USBは周辺機器をつなぐ接続規格です。",
+      "choices": [
+        {
+          "value": "URL",
+          "display": "URL"
+        },
+        {
+          "value": "CPU",
+          "display": "CPU"
+        },
+        {
+          "value": "USB",
+          "display": "USB"
+        }
+      ],
+      "answer": "URL",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校技術・家庭（情報の技術）・Webの仕組み",
+        "sourceFile": "info_terms.json"
+      }
+    },
+    {
+      "id": "info_terms-011",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "ネットワーク",
+      "prompt": "建物内など限られた範囲のコンピュータ同士をつなぐネットワークは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "LAN（Local Area Network）は、教室や家庭、社内など限られた範囲でつなぐネットワークです。WANは離れた拠点間を結ぶ広域のネットワーク、RAMは主記憶装置のことです。",
+      "choices": [
+        {
+          "value": "WAN",
+          "display": "WAN"
+        },
+        {
+          "value": "LAN",
+          "display": "LAN"
+        },
+        {
+          "value": "RAM",
+          "display": "RAM"
+        }
+      ],
+      "answer": "LAN",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校技術・家庭（情報の技術）・情報通信ネットワーク",
+        "sourceFile": "info_terms.json"
+      }
+    },
+    {
+      "id": "info_terms-012",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "ネットワーク",
+      "prompt": "離れた地域にあるLAN同士を通信回線で結んだ広域ネットワークは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "WAN（Wide Area Network）は、離れた地点のネットワーク同士を広域に結ぶ仕組みです。LANは建物内などの狭い範囲の網、ROMは読み出し専用の記憶装置を指します。",
+      "choices": [
+        {
+          "value": "LAN",
+          "display": "LAN"
+        },
+        {
+          "value": "ROM",
+          "display": "ROM"
+        },
+        {
+          "value": "WAN",
+          "display": "WAN"
+        }
+      ],
+      "answer": "WAN",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校技術・家庭（情報の技術）・情報通信ネットワーク",
+        "sourceFile": "info_terms.json"
+      }
+    },
+    {
+      "id": "info_terms-013",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "ネットワーク",
+      "prompt": "ケーブルを使わず、電波などを使って建物内などの機器を接続するネットワークは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "無線LANは電波などを使って機器同士を接続する仕組みで、配線を減らして持ち運び端末をつなげられます。有線LANはケーブルで直接つなぐ方式、光ファイバーは光の信号を通す通信ケーブルのことです。",
+      "choices": [
+        {
+          "value": "無線LAN",
+          "display": "無線LAN"
+        },
+        {
+          "value": "有線LAN",
+          "display": "有線LAN"
+        },
+        {
+          "value": "光ファイバー",
+          "display": "光ファイバー"
+        }
+      ],
+      "answer": "無線LAN",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校技術・家庭（情報の技術）・無線通信",
+        "sourceFile": "info_terms.json"
+      }
+    },
+    {
+      "id": "info_terms-014",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "ネットワーク",
+      "prompt": "インターネットから自分の端末へデータやファイルを受信して取り込むことは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "サーバーなどから自分の端末へデータを受け取ることをダウンロードといいます。反対に自分の端末からサーバーへ送ることはアップロード、電源を切る操作はシャットダウンです。",
+      "choices": [
+        {
+          "value": "アップロード",
+          "display": "アップロード"
+        },
+        {
+          "value": "ダウンロード",
+          "display": "ダウンロード"
+        },
+        {
+          "value": "シャットダウン",
+          "display": "シャットダウン"
+        }
+      ],
+      "answer": "ダウンロード",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校技術・家庭（情報の技術）・通信の基本",
+        "sourceFile": "info_terms.json"
+      }
+    },
+    {
+      "id": "info_terms-015",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "ネットワーク",
+      "prompt": "Webページの文章構造や見出し、リンクなどを記述するための言語は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "HTML（HyperText Markup Language）は、Webページの文書構造やリンクをタグで記述する言語です。PDFは電子文書の形式、CSVはデータをカンマで区切って並べた形式です。",
+      "choices": [
+        {
+          "value": "PDF",
+          "display": "PDF"
+        },
+        {
+          "value": "CSV",
+          "display": "CSV"
+        },
+        {
+          "value": "HTML",
+          "display": "HTML"
+        }
+      ],
+      "answer": "HTML",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校技術・家庭（情報の技術）・Webページの作成",
+        "sourceFile": "info_terms.json"
+      }
+    },
+    {
+      "id": "info_terms-016",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "ネットワーク",
+      "prompt": "インターネット上で利用者にサービスや情報を提供する側のコンピュータは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "サーバーは、Webページやファイルなどのサービスをネットワーク経由で提供するコンピュータです。サービスを受け取る側の端末はクライアント、紙に印刷する機器はプリンタといいます。",
+      "choices": [
+        {
+          "value": "サーバー",
+          "display": "サーバー"
+        },
+        {
+          "value": "クライアント",
+          "display": "クライアント"
+        },
+        {
+          "value": "プリンタ",
+          "display": "プリンタ"
+        }
+      ],
+      "answer": "サーバー",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校技術・家庭（情報の技術）・ネットワークの構成",
+        "sourceFile": "info_terms.json"
+      }
+    },
+    {
+      "id": "info_terms-017",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "プログラミング",
+      "prompt": "問題を解決するための具体的な計算手順や処理の手順を何という？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "アルゴリズムは、目的の結果を得るための明確な処理手順のことです。コンパイラはプログラムを機械語に翻訳するソフト、ハードウェアはコンピュータの物理的な機器を指します。",
+      "choices": [
+        {
+          "value": "コンパイラ",
+          "display": "コンパイラ"
+        },
+        {
+          "value": "アルゴリズム",
+          "display": "アルゴリズム"
+        },
+        {
+          "value": "ハードウェア",
+          "display": "ハードウェア"
+        }
+      ],
+      "answer": "アルゴリズム",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校技術・家庭（情報の技術）・問題解決とアルゴリズム",
+        "sourceFile": "info_terms.json"
+      }
+    },
+    {
+      "id": "info_terms-018",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "プログラミング",
+      "prompt": "プログラムの基本制御構造のうち、命令を上から順に1つずつ実行するのは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "順次（順次処理）は、書かれた命令を上から順番に実行していく構造です。条件によって流れを分けるのは分岐、同じ処理を繰り返すのは反復といいます。",
+      "choices": [
+        {
+          "value": "分岐",
+          "display": "分岐"
+        },
+        {
+          "value": "反復",
+          "display": "反復"
+        },
+        {
+          "value": "順次",
+          "display": "順次"
+        }
+      ],
+      "answer": "順次",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校技術・家庭（情報の技術）・プログラムの制御構造",
+        "sourceFile": "info_terms.json"
+      }
+    },
+    {
+      "id": "info_terms-019",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "プログラミング",
+      "prompt": "プログラムの基本制御構造のうち、「もし〜なら」のように条件で処理を変えるのは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "分岐（条件分岐）は、条件が成り立つかどうかで次に実行する処理を変える構造です。順次は上から順に実行する構造で、変数はデータを入れておくための入れ物を指します。",
+      "choices": [
+        {
+          "value": "分岐",
+          "display": "分岐"
+        },
+        {
+          "value": "順次",
+          "display": "順次"
+        },
+        {
+          "value": "変数",
+          "display": "変数"
+        }
+      ],
+      "answer": "分岐",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校技術・家庭（情報の技術）・プログラムの制御構造",
+        "sourceFile": "info_terms.json"
+      }
+    },
+    {
+      "id": "info_terms-020",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "プログラミング",
+      "prompt": "プログラムの基本制御構造のうち、同じ処理をくり返し実行する構造は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "反復（ループ）は、決まった回数や条件を満たすあいだ同じ処理をくり返す構造です。順次は上から順に実行する構造で、分岐は条件によって処理先を切り替える構造です。",
+      "choices": [
+        {
+          "value": "順次",
+          "display": "順次"
+        },
+        {
+          "value": "反復",
+          "display": "反復"
+        },
+        {
+          "value": "分岐",
+          "display": "分岐"
+        }
+      ],
+      "answer": "反復",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校技術・家庭（情報の技術）・プログラムの制御構造",
+        "sourceFile": "info_terms.json"
+      }
+    },
+    {
+      "id": "info_terms-021",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "プログラミング",
+      "prompt": "プログラムの中で、数値や文字列などのデータを一時的に入れておく箱を何という？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "変数は、名前を付けて数値や文字を入れ、あとから中身を書き換えたり取り出したりできる仕組みです。定数は途中で値を変えないもの、配列は複数のデータを並べて管理する仕組みです。",
+      "choices": [
+        {
+          "value": "配列",
+          "display": "配列"
+        },
+        {
+          "value": "定数",
+          "display": "定数"
+        },
+        {
+          "value": "変数",
+          "display": "変数"
+        }
+      ],
+      "answer": "変数",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校技術・家庭（情報の技術）・変数",
+        "sourceFile": "info_terms.json"
+      }
+    },
+    {
+      "id": "info_terms-022",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "プログラミング",
+      "prompt": "プログラムの誤り（不具合）を見つけて取り除き、正しく動くように直す作業は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "プログラムの誤り（バグ）を探して修正する作業をデバッグといいます。リロードはページの再読み込み、フォーマットは記憶装置などの初期化や書式設定のことです。",
+      "choices": [
+        {
+          "value": "デバッグ",
+          "display": "デバッグ"
+        },
+        {
+          "value": "リロード",
+          "display": "リロード"
+        },
+        {
+          "value": "フォーマット",
+          "display": "フォーマット"
+        }
+      ],
+      "answer": "デバッグ",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校技術・家庭（情報の技術）・プログラミングの進め方",
+        "sourceFile": "info_terms.json"
+      }
+    },
+    {
+      "id": "info_terms-023",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "プログラミング",
+      "prompt": "処理の順序や条件分岐を図形と矢印でわかりやすく表した図を何という？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "フローチャート（流れ図）は、処理の流れや分岐を記号と矢印で図示したものです。ヒストグラムは度数の分布を表す柱状のグラフ、散布図は2つのデータの関係を点で表した図です。",
+      "choices": [
+        {
+          "value": "ヒストグラム",
+          "display": "ヒストグラム"
+        },
+        {
+          "value": "フローチャート",
+          "display": "フローチャート"
+        },
+        {
+          "value": "散布図",
+          "display": "散布図"
+        }
+      ],
+      "answer": "フローチャート",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校技術・家庭（情報の技術）・流れ図",
+        "sourceFile": "info_terms.json"
+      }
+    },
+    {
+      "id": "info_terms-024",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "プログラミング",
+      "prompt": "明るさや温度、距離など、まわりの状態の変化を測って電気信号に変える部品は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "センサは光や音、温度などの情報を測り、信号としてコンピュータへ伝える部品です。メモリは情報を記憶する部品、アクチュエータは電気信号を受けて動きを生み出す部品です。",
+      "choices": [
+        {
+          "value": "メモリ",
+          "display": "メモリ"
+        },
+        {
+          "value": "アクチュエータ",
+          "display": "アクチュエータ"
+        },
+        {
+          "value": "センサ",
+          "display": "センサ"
+        }
+      ],
+      "answer": "センサ",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校技術・家庭（情報の技術）・計測と制御",
+        "sourceFile": "info_terms.json"
+      }
+    },
+    {
+      "id": "info_terms-025",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "情報モラル",
+      "prompt": "ネットのサービスで本人確認のために使う、他人に教えてはいけない秘密の文字列は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "パスワードは本人確認のための秘密の情報であり、家族や友人であっても他人に教えないのが基本です。ニックネームは表示用の呼び名、ブックマークはお気に入りの登録機能です。",
+      "choices": [
+        {
+          "value": "パスワード",
+          "display": "パスワード"
+        },
+        {
+          "value": "ニックネーム",
+          "display": "ニックネーム"
+        },
+        {
+          "value": "ブックマーク",
+          "display": "ブックマーク"
+        }
+      ],
+      "answer": "パスワード",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校技術・家庭（情報の技術）・情報セキュリティ",
+        "sourceFile": "info_terms.json"
+      }
+    },
+    {
+      "id": "info_terms-026",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "情報モラル",
+      "prompt": "氏名や住所、生年月日など、特定の個人を見分けられる情報をまとめて何という？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "氏名や住所、写真など、特定の個人を識別できる情報を個人情報といいます。統計情報は全体を数値にまとめた情報、公開鍵は暗号通信で外部に渡す鍵のことです。",
+      "choices": [
+        {
+          "value": "統計情報",
+          "display": "統計情報"
+        },
+        {
+          "value": "個人情報",
+          "display": "個人情報"
+        },
+        {
+          "value": "公開鍵",
+          "display": "公開鍵"
+        }
+      ],
+      "answer": "個人情報",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校技術・家庭（情報の技術）・個人情報の保護",
+        "sourceFile": "info_terms.json"
+      }
+    },
+    {
+      "id": "info_terms-027",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "情報モラル",
+      "prompt": "自分の顔や姿を、本人の許可なく撮影・公開されないように主張できる権利は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "肖像権は、自分の姿や顔を無断で撮影されたり公開されたりしないよう主張できる権利です。特許権は新しい発明を守る権利、商標権は商品やサービスのマークを守る権利です。",
+      "choices": [
+        {
+          "value": "特許権",
+          "display": "特許権"
+        },
+        {
+          "value": "商標権",
+          "display": "商標権"
+        },
+        {
+          "value": "肖像権",
+          "display": "肖像権"
+        }
+      ],
+      "answer": "肖像権",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校技術・家庭（情報の技術）・情報モラル",
+        "sourceFile": "info_terms.json"
+      }
+    },
+    {
+      "id": "info_terms-028",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "情報モラル",
+      "prompt": "小説・音楽・イラストなど、人の考えや気持ちを表現した創作物を守る権利は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "著作権は、文章や音楽、絵などの著作物を創った人の権利を守る仕組みです。所有権は物そのものを持つ権利であり、作品を購入しても著作権までは自分のものになりません。",
+      "choices": [
+        {
+          "value": "著作権",
+          "display": "著作権"
+        },
+        {
+          "value": "所有権",
+          "display": "所有権"
+        },
+        {
+          "value": "閲覧権",
+          "display": "閲覧権"
+        }
+      ],
+      "answer": "著作権",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校技術・家庭（情報の技術）・知的財産権",
+        "sourceFile": "info_terms.json"
+      }
+    },
+    {
+      "id": "info_terms-029",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "情報モラル",
+      "prompt": "レポートなどで他人の文章を一部「引用」するとき、必ず書かなければならないことは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "引用を行うときは、自分の文章と引用部分を明確に分け、どこから引いたかの出典を明記する必要があります。感想や文字数の記載は引用の必須条件ではありません。",
+      "choices": [
+        {
+          "value": "感想",
+          "display": "感想"
+        },
+        {
+          "value": "出典",
+          "display": "出典"
+        },
+        {
+          "value": "文字数",
+          "display": "文字数"
+        }
+      ],
+      "answer": "出典",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校技術・家庭（情報の技術）・著作権と引用",
+        "sourceFile": "info_terms.json"
+      }
+    },
+    {
+      "id": "info_terms-030",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "情報モラル",
+      "prompt": "情報機器に悪影響を与えたり、情報を盗んだりする目的で作られた不正なプログラムの総称は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "ウイルスやワームなど、悪意を持って作られた不正プログラムをまとめてマルウェアといいます。フリーウェアは無料で利用できるソフトウェア、ドライバーは周辺機器を動かすためのソフトです。",
+      "choices": [
+        {
+          "value": "フリーウェア",
+          "display": "フリーウェア"
+        },
+        {
+          "value": "ドライバー",
+          "display": "ドライバー"
+        },
+        {
+          "value": "マルウェア",
+          "display": "マルウェア"
+        }
+      ],
+      "answer": "マルウェア",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校技術・家庭（情報の技術）・情報セキュリティ",
+        "sourceFile": "info_terms.json"
+      }
+    },
+    {
+      "id": "info_terms-031",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "情報モラル",
+      "prompt": "実在する企業や銀行などを装ったメールから偽サイトへ誘導し、パスワードなどを盗む手口は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "フィッシング詐欺は偽メールや偽サイトで信じ込ませ、IDやパスワードを盗む手口です。スクレイピングは情報収集技術です。",
+      "choices": [
+        {
+          "value": "フィッシング詐欺",
+          "display": "フィッシング詐欺"
+        },
+        {
+          "value": "クラッキング",
+          "display": "クラッキング"
+        },
+        {
+          "value": "スクレイピング",
+          "display": "スクレイピング"
+        }
+      ],
+      "answer": "フィッシング詐欺",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校技術・家庭（情報の技術）・ネット上の危険",
+        "sourceFile": "info_terms.json"
+      }
+    },
+    {
+      "id": "info_terms-032",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "情報モラル",
+      "prompt": "インターネット上でのマナーや倫理観、相手の立場を思いやって行動する考え方を何という？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "情報社会で適正に活動するための考え方と態度を情報モラルといいます。デジタルデバイドは情報機器の活用による格差、データマイニングは大量データから規則性を見つける手法です。",
+      "choices": [
+        {
+          "value": "デジタルデバイド",
+          "display": "デジタルデバイド"
+        },
+        {
+          "value": "情報モラル",
+          "display": "情報モラル"
+        },
+        {
+          "value": "データマイニング",
+          "display": "データマイニング"
+        }
+      ],
+      "answer": "情報モラル",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校技術・家庭（情報の技術）・情報モラル",
+        "sourceFile": "info_terms.json"
+      }
+    },
+    {
+      "id": "info_terms-033",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "情報とデータ",
+      "prompt": "2進数の「1010」を10進数で表すといくつ？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "2進数の「1010」は、左から8の位が1、4の位が0、2の位が1、1の位が0なので、8＋2＝10になります。",
+      "choices": [
+        {
+          "value": "8",
+          "display": "8"
+        },
+        {
+          "value": "12",
+          "display": "12"
+        },
+        {
+          "value": "10",
+          "display": "10"
+        }
+      ],
+      "answer": "10",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校技術・家庭（情報の技術）・2進法と10進法",
+        "sourceFile": "info_terms.json"
+      }
+    },
+    {
+      "id": "info_terms-034",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "情報とデータ",
+      "prompt": "10進数の「7」を4けたの2進数で表すとどれ？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "10進数の7は4＋2＋1なので、4けたの2進数では「0111」になります。0101は5、1001は9を表します。",
+      "choices": [
+        {
+          "value": "0111",
+          "display": "0111"
+        },
+        {
+          "value": "0101",
+          "display": "0101"
+        },
+        {
+          "value": "1001",
+          "display": "1001"
+        }
+      ],
+      "answer": "0111",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校技術・家庭（情報の技術）・2進法と10進法",
+        "sourceFile": "info_terms.json"
+      }
+    },
+    {
+      "id": "info_terms-035",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "情報とデータ",
+      "prompt": "写真などのデータ容量を小さくし、見た目への影響を抑えつつ一部データを省く圧縮方式は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "非可逆圧縮は人の目に気づきにくい部分などを省いて容量を大きく減らす方式で、完全には元に戻りません。可逆圧縮は展開すると元のデータに完全に戻せる方式で、暗号化はデータを秘匿する処理です。",
+      "choices": [
+        {
+          "value": "可逆圧縮",
+          "display": "可逆圧縮"
+        },
+        {
+          "value": "非可逆圧縮",
+          "display": "非可逆圧縮"
+        },
+        {
+          "value": "暗号化",
+          "display": "暗号化"
+        }
+      ],
+      "answer": "非可逆圧縮",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校情報I・データ圧縮",
+        "sourceFile": "info_terms.json"
+      }
+    },
+    {
+      "id": "info_terms-036",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "情報とデータ",
+      "prompt": "文書やプログラムなど、展開したときに元のデータと1ビットも違わず完全に戻せる圧縮方式は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "可逆圧縮は重複の整理などで容量を減らし、元通りに復元できる圧縮方式です。非可逆圧縮は一部を省くため完全には戻せず、量子化は数値を段階に丸める処理を指します。",
+      "choices": [
+        {
+          "value": "非可逆圧縮",
+          "display": "非可逆圧縮"
+        },
+        {
+          "value": "量子化",
+          "display": "量子化"
+        },
+        {
+          "value": "可逆圧縮",
+          "display": "可逆圧縮"
+        }
+      ],
+      "answer": "可逆圧縮",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校情報I・データ圧縮",
+        "sourceFile": "info_terms.json"
+      }
+    },
+    {
+      "id": "info_terms-037",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "情報とデータ",
+      "prompt": "データをカンマ（,）で区切って並べ、表計算ソフトなどでも読み込める文字データの形式は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "CSV（Comma-Separated Values）は値をカンマで区切って並べたテキスト形式です。WAVは音声データの形式、PNGは可逆圧縮の画像データ形式です。",
+      "choices": [
+        {
+          "value": "CSV",
+          "display": "CSV"
+        },
+        {
+          "value": "WAV",
+          "display": "WAV"
+        },
+        {
+          "value": "PNG",
+          "display": "PNG"
+        }
+      ],
+      "answer": "CSV",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校技術・家庭（情報の技術）・データ形式",
+        "sourceFile": "info_terms.json"
+      }
+    },
+    {
+      "id": "info_terms-038",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "情報とデータ",
+      "prompt": "文字と数値番号の対応を定めた表で、コンピュータが文字を扱う基準になるものは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "文字コードは、文字1つひとつに番号を割り当てた規則です。ソースコードは人間が書いたプログラムの文章、バーコードは線の太さなどで数値を表す記号です。",
+      "choices": [
+        {
+          "value": "ソースコード",
+          "display": "ソースコード"
+        },
+        {
+          "value": "文字コード",
+          "display": "文字コード"
+        },
+        {
+          "value": "バーコード",
+          "display": "バーコード"
+        }
+      ],
+      "answer": "文字コード",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校技術・家庭（情報の技術）・文字のデジタル化",
+        "sourceFile": "info_terms.json"
+      }
+    },
+    {
+      "id": "info_terms-039",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "情報とデータ",
+      "prompt": "コンピュータの頭脳にあたり、命令の解読や計算などの演算と制御を行う中心部品は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "CPU（中央処理装置）はプログラムの命令を取り出して計算や制御を行います。SSDはデータを長期保存する補助記憶装置、NICはネットワーク接続用の部品です。",
+      "choices": [
+        {
+          "value": "SSD",
+          "display": "SSD"
+        },
+        {
+          "value": "NIC",
+          "display": "NIC"
+        },
+        {
+          "value": "CPU",
+          "display": "CPU"
+        }
+      ],
+      "answer": "CPU",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校技術・家庭（情報の技術）・コンピュータの構成",
+        "sourceFile": "info_terms.json"
+      }
+    },
+    {
+      "id": "info_terms-040",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "情報とデータ",
+      "prompt": "電源を切っても記憶したデータが消えない、大容量の記録装置（HDDやSSDなど）の総称は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "HDDやSSDなど、電源を切ってもデータを保てる装置を補助記憶装置といいます。主記憶装置（RAM）は処理中のデータを置く高速なメモリで、電源を切ると内容が消えます。",
+      "choices": [
+        {
+          "value": "補助記憶装置",
+          "display": "補助記憶装置"
+        },
+        {
+          "value": "主記憶装置",
+          "display": "主記憶装置"
+        },
+        {
+          "value": "入力装置",
+          "display": "入力装置"
+        }
+      ],
+      "answer": "補助記憶装置",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校技術・家庭（情報の技術）・五大装置",
+        "sourceFile": "info_terms.json"
+      }
+    },
+    {
+      "id": "info_terms-041",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "ネットワーク",
+      "prompt": "インターネット上の各機器を見分けるために割り当てられる、住所のような識別番号は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "IPアドレスはネットワーク上の機器を識別し通信先を指定する番号です。ポート番号は機器内のどのアプリ宛てかを区別する番号、シリアル番号は製品個別の製造番号です。",
+      "choices": [
+        {
+          "value": "ポート番号",
+          "display": "ポート番号"
+        },
+        {
+          "value": "IPアドレス",
+          "display": "IPアドレス"
+        },
+        {
+          "value": "シリアル番号",
+          "display": "シリアル番号"
+        }
+      ],
+      "answer": "IPアドレス",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校技術・家庭（情報の技術）・通信の仕組み",
+        "sourceFile": "info_terms.json"
+      }
+    },
+    {
+      "id": "info_terms-042",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "ネットワーク",
+      "prompt": "ドメイン名とIPアドレスを対応づけて変換する仕組みを何という？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "DNS（Domain Name System）は、覚えやすいドメイン名をIPアドレスへ変換する仕組みです。GPSは位置を測るシステム、UPSは停電時に電力を補う無停電電源装置です。",
+      "choices": [
+        {
+          "value": "GPS",
+          "display": "GPS"
+        },
+        {
+          "value": "UPS",
+          "display": "UPS"
+        },
+        {
+          "value": "DNS",
+          "display": "DNS"
+        }
+      ],
+      "answer": "DNS",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校技術・家庭（情報の技術）・インターネットの仕組み",
+        "sourceFile": "info_terms.json"
+      }
+    },
+    {
+      "id": "info_terms-043",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "ネットワーク",
+      "prompt": "ネットワーク上で通信データを小さなまとまりに分割して送り、受け取り側で元に戻す単位は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "パケットは通信するデータを小さく分割したかたまりです。ピクセルは画像の最小単位の点、キャッシュはよく使うデータを一時的に蓄えて速く読み出す仕組みです。",
+      "choices": [
+        {
+          "value": "パケット",
+          "display": "パケット"
+        },
+        {
+          "value": "ピクセル",
+          "display": "ピクセル"
+        },
+        {
+          "value": "キャッシュ",
+          "display": "キャッシュ"
+        }
+      ],
+      "answer": "パケット",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校技術・家庭（情報の技術）・パケット通信",
+        "sourceFile": "info_terms.json"
+      }
+    },
+    {
+      "id": "info_terms-044",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "ネットワーク",
+      "prompt": "異なるネットワーク同士を結び、データの宛先を見て適切な経路へ送り出す機器は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "ルータはIPアドレスなどを参照して、データを別ネットワークの正しい経路へ中継する機器です。モデムは信号の種類を変換する装置、スキャナは紙の画像を取り込む入力装置です。",
+      "choices": [
+        {
+          "value": "モデム",
+          "display": "モデム"
+        },
+        {
+          "value": "ルータ",
+          "display": "ルータ"
+        },
+        {
+          "value": "スキャナ",
+          "display": "スキャナ"
+        }
+      ],
+      "answer": "ルータ",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校技術・家庭（情報の技術）・ネットワーク機器",
+        "sourceFile": "info_terms.json"
+      }
+    },
+    {
+      "id": "info_terms-045",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "ネットワーク",
+      "prompt": "コンピュータ同士が正しく通信するためにあらかじめ決めておく共通の約束事を何という？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "通信の送り方や手順を定めた共通ルールをプロトコル（通信規約）といいます。アルゴリズムは問題解決の手順、エミュレータは別の機器の動作を再現するソフトです。",
+      "choices": [
+        {
+          "value": "アルゴリズム",
+          "display": "アルゴリズム"
+        },
+        {
+          "value": "エミュレータ",
+          "display": "エミュレータ"
+        },
+        {
+          "value": "プロトコル",
+          "display": "プロトコル"
+        }
+      ],
+      "answer": "プロトコル",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校技術・家庭（情報の技術）・通信プロトコル",
+        "sourceFile": "info_terms.json"
+      }
+    },
+    {
+      "id": "info_terms-046",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "ネットワーク",
+      "prompt": "Web通信のデータのやり取りを暗号化して安全に送受信する仕組みが使われているURLの始まりは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "https:// で始まる通信では、TLSなどの仕組みで通信内容が暗号化されます。http:// は暗号化しない通常のWeb通信、ftp:// はファイル転送用の通信規格です。",
+      "choices": [
+        {
+          "value": "https://",
+          "display": "https://"
+        },
+        {
+          "value": "http://",
+          "display": "http://"
+        },
+        {
+          "value": "ftp://",
+          "display": "ftp://"
+        }
+      ],
+      "answer": "https://",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校技術・家庭（情報の技術）・安全な通信",
+        "sourceFile": "info_terms.json"
+      }
+    },
+    {
+      "id": "info_terms-047",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "ネットワーク",
+      "prompt": "ネットワークの境界に置き、許可されていない不正なアクセスを遮断する仕組みや機器は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "ファイアウォールは内部のネットワークと外部の境界で通信を監視し、不要や不正な通信を防ぎます。アクセスポイントは無線LANの接続点、リピータは弱まった信号を増幅して中継する機器です。",
+      "choices": [
+        {
+          "value": "アクセスポイント",
+          "display": "アクセスポイント"
+        },
+        {
+          "value": "ファイアウォール",
+          "display": "ファイアウォール"
+        },
+        {
+          "value": "リピータ",
+          "display": "リピータ"
+        }
+      ],
+      "answer": "ファイアウォール",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校技術・家庭（情報の技術）・ネットワークセキュリティ",
+        "sourceFile": "info_terms.json"
+      }
+    },
+    {
+      "id": "info_terms-048",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "ネットワーク",
+      "prompt": "インターネット上のサーバーにデータやソフトを置き、ネット経由で利用する仕組みは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "クラウドコンピューティングは、ネット上のサーバーの資源やソフトを必要なときに利用する形態です。スタンドアロンはネットにつながず単独で使う状態、ピアツーピアは端末同士が対等に通信する方式です。",
+      "choices": [
+        {
+          "value": "スタンドアロン",
+          "display": "スタンドアロン"
+        },
+        {
+          "value": "ピアツーピア",
+          "display": "ピアツーピア"
+        },
+        {
+          "value": "クラウドコンピューティング",
+          "display": "クラウドコンピューティング"
+        }
+      ],
+      "answer": "クラウドコンピューティング",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校技術・家庭（情報の技術）・クラウドの活用",
+        "sourceFile": "info_terms.json"
+      }
+    },
+    {
+      "id": "info_terms-049",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "プログラミング",
+      "prompt": "プログラムの中で、複数のデータを番号（添字）で管理してまとめて扱える仕組みは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "配列は同じ種類のデータなどを一列に並べ、番号を指定して出し入れできる仕組みです。関数はまとまった処理を部品化したもの、演算子は足し算や比較などの記号です。",
+      "choices": [
+        {
+          "value": "配列",
+          "display": "配列"
+        },
+        {
+          "value": "関数",
+          "display": "関数"
+        },
+        {
+          "value": "演算子",
+          "display": "演算子"
+        }
+      ],
+      "answer": "配列",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校情報I・配列",
+        "sourceFile": "info_terms.json"
+      }
+    },
+    {
+      "id": "info_terms-050",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "プログラミング",
+      "prompt": "よく使う一連の処理に名前を付けてまとめ、必要なときに呼び出せるようにした部品は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "関数（サブルーチン）は処理をひとまとめにして名前を付け、何度でも呼び出せるようにした仕組みです。変数は値を入れる入れ物、コメントは動きに影響しない人間向けのメモです。",
+      "choices": [
+        {
+          "value": "変数",
+          "display": "変数"
+        },
+        {
+          "value": "関数",
+          "display": "関数"
+        },
+        {
+          "value": "コメント",
+          "display": "コメント"
+        }
+      ],
+      "answer": "関数",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校情報I・関数とモジュール化",
+        "sourceFile": "info_terms.json"
+      }
+    },
+    {
+      "id": "info_terms-051",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "プログラミング",
+      "prompt": "プログラムの処理をわかりやすくするため、実行には影響せず人間に向けて書き残すメモは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "コメント（注釈）はプログラムの意図や説明を書き残す部分で、実行時には無視されます。リテラルはソースコードに直接書いた数値や文字列の値、エラーは実行や構文の誤りです。",
+      "choices": [
+        {
+          "value": "エラー",
+          "display": "エラー"
+        },
+        {
+          "value": "リテラル",
+          "display": "リテラル"
+        },
+        {
+          "value": "コメント",
+          "display": "コメント"
+        }
+      ],
+      "answer": "コメント",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校技術・家庭（情報の技術）・プログラムの保守性",
+        "sourceFile": "info_terms.json"
+      }
+    },
+    {
+      "id": "info_terms-052",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "プログラミング",
+      "prompt": "2つの入力がすべて「真（1）」のときだけ結果が「真（1）」になる論理演算はどれ？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "AND（論理積）は、入力条件がすべて真（1）のときにだけ真（1）を返します。OR（論理和）は少なくとも1つが真なら真になり、NOT（論理否定）は真と偽を反転させます。",
+      "choices": [
+        {
+          "value": "AND（論理積）",
+          "display": "AND（論理積）"
+        },
+        {
+          "value": "OR（論理和）",
+          "display": "OR（論理和）"
+        },
+        {
+          "value": "NOT（論理否定）",
+          "display": "NOT（論理否定）"
+        }
+      ],
+      "answer": "AND（論理積）",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校情報I・論理回路と論理演算",
+        "sourceFile": "info_terms.json"
+      }
+    },
+    {
+      "id": "info_terms-053",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "プログラミング",
+      "prompt": "2つの入力のうち、少なくとも一方が「真（1）」なら結果が「真（1）」になる論理演算は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "OR（論理和）は、2つの入力のうち少なくとも1つが真（1）のときに真（1）を返します。AND（論理積）はすべて真のときだけ真、NOT（論理否定）は入力を反転します。",
+      "choices": [
+        {
+          "value": "AND（論理積）",
+          "display": "AND（論理積）"
+        },
+        {
+          "value": "OR（論理和）",
+          "display": "OR（論理和）"
+        },
+        {
+          "value": "NOT（論理否定）",
+          "display": "NOT（論理否定）"
+        }
+      ],
+      "answer": "OR（論理和）",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校情報I・論理回路と論理演算",
+        "sourceFile": "info_terms.json"
+      }
+    },
+    {
+      "id": "info_terms-054",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "プログラミング",
+      "prompt": "入力が「真（1）」なら「偽（0）」に、「偽（0）」なら「真（1）」に反転する論理演算は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "NOT（論理否定）は、1つの入力の真と偽を反対に入れ替える演算です。ANDは入力がすべて真のときだけ真、XORは2つの入力が異なるときにだけ真になります。",
+      "choices": [
+        {
+          "value": "AND（論理積）",
+          "display": "AND（論理積）"
+        },
+        {
+          "value": "XOR（排他的論理和）",
+          "display": "XOR（排他的論理和）"
+        },
+        {
+          "value": "NOT（論理否定）",
+          "display": "NOT（論理否定）"
+        }
+      ],
+      "answer": "NOT（論理否定）",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校情報I・論理回路と論理演算",
+        "sourceFile": "info_terms.json"
+      }
+    },
+    {
+      "id": "info_terms-055",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "プログラミング",
+      "prompt": "自然現象や社会の仕組みなどをコンピュータ上のモデルで模擬的に再現して確かめることは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "現実では試すのが難しい現象を、数式やプログラムのモデルで再現し実験することをシミュレーションといいます。プレゼンテーションは人にわかりやすく伝える発表、アニメーションは絵を動かして見せる表現です。",
+      "choices": [
+        {
+          "value": "シミュレーション",
+          "display": "シミュレーション"
+        },
+        {
+          "value": "プレゼンテーション",
+          "display": "プレゼンテーション"
+        },
+        {
+          "value": "アニメーション",
+          "display": "アニメーション"
+        }
+      ],
+      "answer": "シミュレーション",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校技術・家庭（情報の技術）・モデル化とシミュレーション",
+        "sourceFile": "info_terms.json"
+      }
+    },
+    {
+      "id": "info_terms-056",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "プログラミング",
+      "prompt": "配列の先頭から1つずつ順番に目的の値を探す方法は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "線形探索（リニアサーチ）は先頭から1つずつ順番に調べる方法で、データが並んでいなくても使えます。二分探索は整列済みデータの範囲を半分ずつ絞る方法、バブルソートは並べ替えの手法です。",
+      "choices": [
+        {
+          "value": "二分探索",
+          "display": "二分探索"
+        },
+        {
+          "value": "線形探索",
+          "display": "線形探索"
+        },
+        {
+          "value": "バブルソート",
+          "display": "バブルソート"
+        }
+      ],
+      "answer": "線形探索",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校情報I・探索のアルゴリズム",
+        "sourceFile": "info_terms.json"
+      }
+    },
+    {
+      "id": "info_terms-057",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "情報モラル",
+      "prompt": "他人のIDとパスワードを盗み使い、許可なくネット上のシステムへ入り込む行為を禁止する法律は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "他人の識別符号を無断で入力したり、セキュリティの穴を突いたりして侵入する行為は不正アクセス禁止法で禁止されています。著作権法は創作物の権利を、特定商取引法は通信販売などの取引ルールを定めています。",
+      "choices": [
+        {
+          "value": "特定商取引法",
+          "display": "特定商取引法"
+        },
+        {
+          "value": "著作権法",
+          "display": "著作権法"
+        },
+        {
+          "value": "不正アクセス禁止法",
+          "display": "不正アクセス禁止法"
+        }
+      ],
+      "answer": "不正アクセス禁止法",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校技術・家庭・情報関連法規",
+        "sourceFile": "info_terms.json"
+      }
+    },
+    {
+      "id": "info_terms-058",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "情報モラル",
+      "prompt": "IDやパスワードに加えて、スマホに届く確認コードなど別の要素を組み合わせて行う認証は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "知識（パスワード）と所持（スマホの確認コード）や生体情報など、異なる2つの要素を組み合わせて確認する仕組みを二要素認証といいます。シングルサインオンは一度の認証で複数のサービスを使える仕組みです。",
+      "choices": [
+        {
+          "value": "二要素認証",
+          "display": "二要素認証"
+        },
+        {
+          "value": "シングルサインオン",
+          "display": "シングルサインオン"
+        },
+        {
+          "value": "自動ログイン",
+          "display": "自動ログイン"
+        }
+      ],
+      "answer": "二要素認証",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校情報I・認証技術",
+        "sourceFile": "info_terms.json"
+      }
+    },
+    {
+      "id": "info_terms-059",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "情報モラル",
+      "prompt": "流出したID・パスワードの一覧で別サイトへのログインを試す攻撃は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "使い回しのパスワードを狙うのがリスト型攻撃です。サービスごとに異なる設定にすることが対策になります。",
+      "choices": [
+        {
+          "value": "DDoS攻撃",
+          "display": "DDoS攻撃"
+        },
+        {
+          "value": "リスト型攻撃",
+          "display": "リスト型攻撃"
+        },
+        {
+          "value": "フィッシング詐欺",
+          "display": "フィッシング詐欺"
+        }
+      ],
+      "answer": "リスト型攻撃",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校情報I・情報セキュリティ対策",
+        "sourceFile": "info_terms.json"
+      }
+    },
+    {
+      "id": "info_terms-060",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "情報モラル",
+      "prompt": "自分のスマホで撮った写真をSNSに載せる前に消すか確認した方がよい、場所を示すデータは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "写真ファイルには撮影場所の緯度・経度などの位置情報（GPSデータ）が含まれることがあり、投稿前に確認することが大切です。画素数は画像の細かさ、ファイル形式はJPEGなどの保存形式のことです。",
+      "choices": [
+        {
+          "value": "画素数",
+          "display": "画素数"
+        },
+        {
+          "value": "ファイル形式",
+          "display": "ファイル形式"
+        },
+        {
+          "value": "位置情報",
+          "display": "位置情報"
+        }
+      ],
+      "answer": "位置情報",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校技術・家庭（情報の技術）・SNSとプライバシー",
+        "sourceFile": "info_terms.json"
+      }
+    },
+    {
+      "id": "info_terms-061",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "情報モラル",
+      "prompt": "元のデータを一定の規則で意味のわからない文字列に変え、鍵を持つ人だけが読めるようにする技術は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "第三者に内容を見られないようデータを変換する技術を暗号化といい、元に戻す操作を復号といいます。圧縮はデータ量を減らす処理、初期化は記憶領域を最初の状態に戻すことです。",
+      "choices": [
+        {
+          "value": "暗号化",
+          "display": "暗号化"
+        },
+        {
+          "value": "圧縮",
+          "display": "圧縮"
+        },
+        {
+          "value": "初期化",
+          "display": "初期化"
+        }
+      ],
+      "answer": "暗号化",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校技術・家庭（情報の技術）・暗号化",
+        "sourceFile": "info_terms.json"
+      }
+    },
+    {
+      "id": "info_terms-062",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "情報モラル",
+      "prompt": "インターネットに公開された情報に対して批判や非難のコメントが急激に殺到する状態を何という？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "SNSなどの投稿に批判や悪意のある拡散が急激に集まる状態を炎上といいます。デフラグは記憶領域の断片化を整理する作業、リダイレクトは別のURLへ自動で転送する仕組みです。",
+      "choices": [
+        {
+          "value": "デフラグ",
+          "display": "デフラグ"
+        },
+        {
+          "value": "炎上",
+          "display": "炎上"
+        },
+        {
+          "value": "リダイレクト",
+          "display": "リダイレクト"
+        }
+      ],
+      "answer": "炎上",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校技術・家庭（情報の技術）・SNSのトラブル",
+        "sourceFile": "info_terms.json"
+      }
+    },
+    {
+      "id": "info_terms-063",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "情報モラル",
+      "prompt": "情報機器やネットを使える人と使えない人のあいだに生まれる、機会や収入などの格差を何という？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "ICTを使いこなせる人とそうでない人のあいだに生じる格差をデジタルデバイド（情報格差）といいます。ユニバーサルデザインは多くの人が使いやすい設計、バリアフリーは障壁を取り除く対策を指します。",
+      "choices": [
+        {
+          "value": "ユニバーサルデザイン",
+          "display": "ユニバーサルデザイン"
+        },
+        {
+          "value": "バリアフリー",
+          "display": "バリアフリー"
+        },
+        {
+          "value": "デジタルデバイド",
+          "display": "デジタルデバイド"
+        }
+      ],
+      "answer": "デジタルデバイド",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校情報I・情報社会と格差",
+        "sourceFile": "info_terms.json"
+      }
+    },
+    {
+      "id": "info_terms-064",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "情報モラル",
+      "prompt": "一度インターネット上に拡散された画像や発言は完全に消し去ることが難しいことを何に例えて呼ぶ？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "ネット上に残った投稿や画像はコピーされて広がりやすく、後から消すのが難しいためデジタルタトゥーと呼ばれます。デジタルデバイドは情報格差、デジタル署名は送信者の証明と改ざん検知を行う技術です。",
+      "choices": [
+        {
+          "value": "デジタルタトゥー",
+          "display": "デジタルタトゥー"
+        },
+        {
+          "value": "デジタルデバイド",
+          "display": "デジタルデバイド"
+        },
+        {
+          "value": "デジタル署名",
+          "display": "デジタル署名"
+        }
+      ],
+      "answer": "デジタルタトゥー",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学校技術・家庭（情報の技術）・SNSの注意点",
+        "sourceFile": "info_terms.json"
+      }
+    },
+    {
+      "id": "info_terms-065",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "情報とデータ",
+      "prompt": "音のデジタル化で、一定の時間間隔ごとに値の大きさを測る処理は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "標本化（サンプリング）は連続した波を一定の時間間隔で切り取って値を読み取る処理です。次にその値を決められた段階の数値に当てはめるのが量子化、2進数に直すのが符号化です。",
+      "choices": [
+        {
+          "value": "量子化",
+          "display": "量子化"
+        },
+        {
+          "value": "標本化",
+          "display": "標本化"
+        },
+        {
+          "value": "符号化",
+          "display": "符号化"
+        }
+      ],
+      "answer": "標本化",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校情報I・音のデジタル化",
+        "sourceFile": "info_terms.json"
+      }
+    },
+    {
+      "id": "info_terms-066",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "情報とデータ",
+      "prompt": "標本化で読み取った値を、あらかじめ決めた段階（整数値など）の離散的な値に丸める処理は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "量子化は標本化で得た連続的な値を、決められた段階の近似値に当てはめる処理です。標本化は時間軸で区切る処理、符号化は数値を0と1の列に変換する処理を指します。",
+      "choices": [
+        {
+          "value": "標本化",
+          "display": "標本化"
+        },
+        {
+          "value": "符号化",
+          "display": "符号化"
+        },
+        {
+          "value": "量子化",
+          "display": "量子化"
+        }
+      ],
+      "answer": "量子化",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校情報I・音のデジタル化",
+        "sourceFile": "info_terms.json"
+      }
+    },
+    {
+      "id": "info_terms-067",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "情報とデータ",
+      "prompt": "量子化して得られた段階の数値を、0と1の2進数のビット列に変換する処理は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "符号化（エンコード）は量子化で整数にした値を0と1の並びへ変換する処理です。復号は暗号や符号から元の形へ戻す処理、標本化は一定間隔で値を読み取る処理です。",
+      "choices": [
+        {
+          "value": "符号化",
+          "display": "符号化"
+        },
+        {
+          "value": "復号",
+          "display": "復号"
+        },
+        {
+          "value": "標本化",
+          "display": "標本化"
+        }
+      ],
+      "answer": "符号化",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校情報I・情報のデジタル化",
+        "sourceFile": "info_terms.json"
+      }
+    },
+    {
+      "id": "info_terms-068",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "情報とデータ",
+      "prompt": "16進数では「10」から「15」までの値を、アルファベットの何から何までで表す？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "16進法は0〜9の10個に加えて、10をA、11をB、12をC、13をD、14をE、15をFの6文字で表します。16になるとけたが1つ上がり「10」と表記します。",
+      "choices": [
+        {
+          "value": "AからE",
+          "display": "AからE"
+        },
+        {
+          "value": "AからF",
+          "display": "AからF"
+        },
+        {
+          "value": "GからL",
+          "display": "GからL"
+        }
+      ],
+      "answer": "AからF",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校情報I・16進法",
+        "sourceFile": "info_terms.json"
+      }
+    },
+    {
+      "id": "info_terms-069",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "情報とデータ",
+      "prompt": "16進数の「1F」を10進数で表した値はどれ？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "16進数の「1F」は、16の位が1、1の位がF（＝15）なので、16×1＋15＝31になります。32は16進数で「20」と表されます。",
+      "choices": [
+        {
+          "value": "25",
+          "display": "25"
+        },
+        {
+          "value": "32",
+          "display": "32"
+        },
+        {
+          "value": "31",
+          "display": "31"
+        }
+      ],
+      "answer": "31",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校情報I・基数変換",
+        "sourceFile": "info_terms.json"
+      }
+    },
+    {
+      "id": "info_terms-070",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "情報とデータ",
+      "prompt": "負の整数を2進数で表すとき、各ビットを反転させて1を足す表現方法を何という？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "2の補数表現では、正の数のビットをすべて反転して1を足すことで負の数を表し、引き算を足し算で処理できます。浮動小数点数は小数を表す方式、パリティビットは誤り検出用のビットです。",
+      "choices": [
+        {
+          "value": "2の補数",
+          "display": "2の補数"
+        },
+        {
+          "value": "浮動小数点数",
+          "display": "浮動小数点数"
+        },
+        {
+          "value": "パリティビット",
+          "display": "パリティビット"
+        }
+      ],
+      "answer": "2の補数",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校情報I・負の数の表現",
+        "sourceFile": "info_terms.json"
+      }
+    },
+    {
+      "id": "info_terms-071",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "情報とデータ",
+      "prompt": "極端に大きい値や小さい値が混ざるデータで、平均値より影響を受けにくい代表値は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "中央値（メジアン）はデータを小さい順または大きい順に並べたとき中央に位置する値です。データが偶数個なら、中央に並ぶ2つの値の平均を中央値とします。平均値は合計を個数で割った値、最頻値は最も多く現れる値です。",
+      "choices": [
+        {
+          "value": "平均値",
+          "display": "平均値"
+        },
+        {
+          "value": "中央値",
+          "display": "中央値"
+        },
+        {
+          "value": "最頻値",
+          "display": "最頻値"
+        }
+      ],
+      "answer": "中央値",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校情報I・データの代表値",
+        "sourceFile": "info_terms.json"
+      }
+    },
+    {
+      "id": "info_terms-072",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "情報とデータ",
+      "prompt": "2つのデータの直線的な関係の強さと向きを表す指標は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "相関係数は-1から1までの値をとり、2つの変数の直線的な関係の強さと向きを表します。標準偏差は平均からの散らばり具合を、四分位範囲は中央50%の散らばり具合を測る指標です。",
+      "choices": [
+        {
+          "value": "標準偏差",
+          "display": "標準偏差"
+        },
+        {
+          "value": "四分位範囲",
+          "display": "四分位範囲"
+        },
+        {
+          "value": "相関係数",
+          "display": "相関係数"
+        }
+      ],
+      "answer": "相関係数",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校情報I・データの分析と相関",
+        "sourceFile": "info_terms.json"
+      }
+    },
+    {
+      "id": "info_terms-073",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "ネットワーク",
+      "prompt": "ネットワーク機器（NICなど）にあらかじめ割り当てられている、固有の物理アドレスは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "MACアドレスはネットワーク機器のハードウェアに固有に割り当てられた識別番号です。IPアドレスは接続先のネットワークに応じて割り振られる論理的な住所、メールアドレスはメール用の宛先です。",
+      "choices": [
+        {
+          "value": "MACアドレス",
+          "display": "MACアドレス"
+        },
+        {
+          "value": "IPアドレス",
+          "display": "IPアドレス"
+        },
+        {
+          "value": "メールアドレス",
+          "display": "メールアドレス"
+        }
+      ],
+      "answer": "MACアドレス",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校情報I・TCP/IPとMACアドレス",
+        "sourceFile": "info_terms.json"
+      }
+    },
+    {
+      "id": "info_terms-074",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "ネットワーク",
+      "prompt": "インターネットで標準的に使われる、通信の仕組みをまとめた代表的なプロトコル群の総称は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "インターネット通信の土台となるプロトコルの組み合わせをTCP/IPといいます。HTTPはWebの通信規約でHTMLはページ記述言語、RGBは光の三原色でCMYKは印刷の色の表現方法です。",
+      "choices": [
+        {
+          "value": "HTTP/HTML",
+          "display": "HTTP/HTML"
+        },
+        {
+          "value": "TCP/IP",
+          "display": "TCP/IP"
+        },
+        {
+          "value": "RGB/CMYK",
+          "display": "RGB/CMYK"
+        }
+      ],
+      "answer": "TCP/IP",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校情報I・通信プロトコル",
+        "sourceFile": "info_terms.json"
+      }
+    },
+    {
+      "id": "info_terms-075",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "ネットワーク",
+      "prompt": "通信相手の確認や欠けたデータの再送などを行い、信頼性の高い通信を実現するプロトコルは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "TCPは相手と接続を確かめながら、欠けたデータの再送や順序の並べ替えを行う信頼性重視のプロトコルです。UDPは確認を省いて速さを優先する方式、ARPはIPアドレスからMACアドレスを調べる手順です。",
+      "choices": [
+        {
+          "value": "UDP",
+          "display": "UDP"
+        },
+        {
+          "value": "ARP",
+          "display": "ARP"
+        },
+        {
+          "value": "TCP",
+          "display": "TCP"
+        }
+      ],
+      "answer": "TCP",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校情報I・トランスポート層",
+        "sourceFile": "info_terms.json"
+      }
+    },
+    {
+      "id": "info_terms-076",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "ネットワーク",
+      "prompt": "ネットワークに新しく接続した端末へ、IPアドレスなどの設定情報を自動で割り当てる仕組みは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "DHCPは端末がつながったときにIPアドレスなどを自動で貸し出す仕組みです。DNSはドメイン名とIPアドレスを対応づける仕組み、SMTPは電子メールの送信に使われるプロトコルです。",
+      "choices": [
+        {
+          "value": "DHCP",
+          "display": "DHCP"
+        },
+        {
+          "value": "DNS",
+          "display": "DNS"
+        },
+        {
+          "value": "SMTP",
+          "display": "SMTP"
+        }
+      ],
+      "answer": "DHCP",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校情報I・IPアドレスの自動割り当て",
+        "sourceFile": "info_terms.json"
+      }
+    },
+    {
+      "id": "info_terms-077",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "ネットワーク",
+      "prompt": "電子メールを送信したり、メールサーバー同士でメールを転送したりするときに使われるプロトコルは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "SMTP（Simple Mail Transfer Protocol）はメールを送信・転送する際の約束事です。POP3はメールを受信するときに使うプロトコル、HTTPはWebページのやり取りに使うプロトコルです。",
+      "choices": [
+        {
+          "value": "POP3",
+          "display": "POP3"
+        },
+        {
+          "value": "SMTP",
+          "display": "SMTP"
+        },
+        {
+          "value": "HTTP",
+          "display": "HTTP"
+        }
+      ],
+      "answer": "SMTP",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校情報I・電子メールの仕組み",
+        "sourceFile": "info_terms.json"
+      }
+    },
+    {
+      "id": "info_terms-078",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "ネットワーク",
+      "prompt": "メールをサーバーに残したまま複数端末で同期できる受信規約は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "IMAPはサーバー上でメールを管理するため複数端末で同期しやすい方式です。POP3は端末へ取り込んで管理します。",
+      "choices": [
+        {
+          "value": "POP3",
+          "display": "POP3"
+        },
+        {
+          "value": "SMTP",
+          "display": "SMTP"
+        },
+        {
+          "value": "IMAP",
+          "display": "IMAP"
+        }
+      ],
+      "answer": "IMAP",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校情報I・電子メールの受信プロトコル",
+        "sourceFile": "info_terms.json"
+      }
+    },
+    {
+      "id": "info_terms-079",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "ネットワーク",
+      "prompt": "暗号化と復号に同じ1つの鍵を使う暗号方式を何という？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "共通鍵暗号方式は、暗号化と復号で同じ鍵を使うため処理が速い一方、鍵を安全に受け渡す工夫が必要です。公開鍵暗号方式は暗号化と復号で異なる2つの鍵を使い、デジタル署名は本人性や非改ざんを確かめる仕組みです。",
+      "choices": [
+        {
+          "value": "共通鍵暗号方式",
+          "display": "共通鍵暗号方式"
+        },
+        {
+          "value": "公開鍵暗号方式",
+          "display": "公開鍵暗号方式"
+        },
+        {
+          "value": "デジタル署名",
+          "display": "デジタル署名"
+        }
+      ],
+      "answer": "共通鍵暗号方式",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校情報I・暗号技術",
+        "sourceFile": "info_terms.json"
+      }
+    },
+    {
+      "id": "info_terms-080",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "ネットワーク",
+      "prompt": "「公開鍵」で暗号化し、ペアになる「秘密鍵」でだけ復号できる暗号方式は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "公開鍵暗号方式では公開鍵を誰にでも渡せるため、事前の鍵共有が不要になります。共通鍵暗号方式は同じ鍵を使う方式、ハッシュ関数はデータから固定長の要約値を作る一方向の計算です。",
+      "choices": [
+        {
+          "value": "共通鍵暗号方式",
+          "display": "共通鍵暗号方式"
+        },
+        {
+          "value": "公開鍵暗号方式",
+          "display": "公開鍵暗号方式"
+        },
+        {
+          "value": "ハッシュ関数",
+          "display": "ハッシュ関数"
+        }
+      ],
+      "answer": "公開鍵暗号方式",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校情報I・暗号技術",
+        "sourceFile": "info_terms.json"
+      }
+    },
+    {
+      "id": "info_terms-081",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "プログラミング",
+      "prompt": "あらかじめ昇順または降順に並べ替えられたデータから、範囲を半分ずつ狭めて目的の値を探す方法は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "二分探索（バイナリサーチ）は整列済みデータの中央の値と比べながら範囲を半分に絞るため、大量データでも高速に探せます。線形探索は端から順に調べる方法、選択ソートは最小値などを選んで並べ替える手法です。",
+      "choices": [
+        {
+          "value": "線形探索",
+          "display": "線形探索"
+        },
+        {
+          "value": "選択ソート",
+          "display": "選択ソート"
+        },
+        {
+          "value": "二分探索",
+          "display": "二分探索"
+        }
+      ],
+      "answer": "二分探索",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校情報I・探索アルゴリズム",
+        "sourceFile": "info_terms.json"
+      }
+    },
+    {
+      "id": "info_terms-082",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "プログラミング",
+      "prompt": "隣り合う2つの要素を比べて順序が逆なら入れ替える作業を繰り返し、データを並べ替える手法は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "バブルソート（単純交換法）は隣り合う要素の比較と交換を繰り返し、大きい値や小さい値が端へ移動していく並べ替え法です。二分探索は整列済みデータからの検索法、線形探索は端から順に調べる検索法です。",
+      "choices": [
+        {
+          "value": "バブルソート",
+          "display": "バブルソート"
+        },
+        {
+          "value": "二分探索",
+          "display": "二分探索"
+        },
+        {
+          "value": "線形探索",
+          "display": "線形探索"
+        }
+      ],
+      "answer": "バブルソート",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校情報I・整列アルゴリズム",
+        "sourceFile": "info_terms.json"
+      }
+    },
+    {
+      "id": "info_terms-083",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "プログラミング",
+      "prompt": "プログラムを実行する前に、ソースコードをまとめて機械語などへ翻訳するソフトは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "コンパイラはソースコードを実行前にまとめて別の形式（機械語など）へ翻訳するソフトです。出力形式や実行方法は言語や処理系によって異なります。ブラウザはWeb閲覧ソフト、デバッガはプログラムの誤りを調べる支援ツールです。",
+      "choices": [
+        {
+          "value": "ブラウザ",
+          "display": "ブラウザ"
+        },
+        {
+          "value": "コンパイラ",
+          "display": "コンパイラ"
+        },
+        {
+          "value": "デバッガ",
+          "display": "デバッガ"
+        }
+      ],
+      "answer": "コンパイラ",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校情報I・プログラムの翻訳と実行",
+        "sourceFile": "info_terms.json"
+      }
+    },
+    {
+      "id": "info_terms-084",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "プログラミング",
+      "prompt": "実行時にソースコードを解釈しながらプログラムを動かすソフトウェアは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "インタプリタは実行時にコードを少しずつ解釈しながら動かす仕組みで、動作確認をすばやく行えます。コンパイラは事前にまとめて翻訳するソフト、アセンブラは低水準のアセンブリ言語を変換するソフトです。",
+      "choices": [
+        {
+          "value": "コンパイラ",
+          "display": "コンパイラ"
+        },
+        {
+          "value": "アセンブラ",
+          "display": "アセンブラ"
+        },
+        {
+          "value": "インタプリタ",
+          "display": "インタプリタ"
+        }
+      ],
+      "answer": "インタプリタ",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校情報I・プログラムの翻訳と実行",
+        "sourceFile": "info_terms.json"
+      }
+    },
+    {
+      "id": "info_terms-085",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "プログラミング",
+      "prompt": "最後に入れたデータから先に取り出す「後入れ先出し（LIFO）」のデータ構造は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "スタックは最後に積んだデータから先に取り出す（LIFO）構造で、操作の取り消し機能などに使われます。キューは先に入れたものを先に取り出す（FIFO）待ち行列の構造、配列は番号で位置を指定して扱う構造です。",
+      "choices": [
+        {
+          "value": "スタック",
+          "display": "スタック"
+        },
+        {
+          "value": "キュー",
+          "display": "キュー"
+        },
+        {
+          "value": "配列",
+          "display": "配列"
+        }
+      ],
+      "answer": "スタック",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校情報I・データ構造",
+        "sourceFile": "info_terms.json"
+      }
+    },
+    {
+      "id": "info_terms-086",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "プログラミング",
+      "prompt": "先に入れたデータから順に取り出す「先入れ先出し（FIFO）」の待ち行列を表すデータ構造は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "キュー（待ち行列）は最初に入ったデータから順に取り出す（FIFO）構造で、印刷待ちの管理などに使われます。スタックは後入れ先出しの構造、木構造は枝分かれの階層を表す構造です。",
+      "choices": [
+        {
+          "value": "スタック",
+          "display": "スタック"
+        },
+        {
+          "value": "キュー",
+          "display": "キュー"
+        },
+        {
+          "value": "木構造",
+          "display": "木構造"
+        }
+      ],
+      "answer": "キュー",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校情報I・データ構造",
+        "sourceFile": "info_terms.json"
+      }
+    },
+    {
+      "id": "info_terms-087",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "プログラミング",
+      "prompt": "関数を呼び出す際に外部から渡す値、またはそれを受け取る変数を何という？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "関数へ処理を依頼するときに渡す値や受け取る変数を引数（ひきすう）といいます。関数が処理を終えて呼び出し元へ返す結果は戻り値、値が変化しないものは定数といいます。",
+      "choices": [
+        {
+          "value": "戻り値",
+          "display": "戻り値"
+        },
+        {
+          "value": "定数",
+          "display": "定数"
+        },
+        {
+          "value": "引数",
+          "display": "引数"
+        }
+      ],
+      "answer": "引数",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校情報I・関数と引数・戻り値",
+        "sourceFile": "info_terms.json"
+      }
+    },
+    {
+      "id": "info_terms-088",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "プログラミング",
+      "prompt": "2つの入力が異なる（「0と1」または「1と0」）ときだけ結果が「1」になる論理演算は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "XOR（排他的論理和）は2つの入力が互いに異なるときだけ1を返し、同じ値のときは0を返します。ANDは入力がすべて1のときだけ1、ORは少なくとも1つが1なら1になります。",
+      "choices": [
+        {
+          "value": "XOR（排他的論理和）",
+          "display": "XOR（排他的論理和）"
+        },
+        {
+          "value": "AND（論理積）",
+          "display": "AND（論理積）"
+        },
+        {
+          "value": "OR（論理和）",
+          "display": "OR（論理和）"
+        }
+      ],
+      "answer": "XOR（排他的論理和）",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校情報I・論理演算",
+        "sourceFile": "info_terms.json"
+      }
+    },
+    {
+      "id": "info_terms-089",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "情報モラル",
+      "prompt": "送信されたデータに改ざんがないことと、確かに本人が送ったことを証明する技術は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "デジタル署名は公開鍵暗号やハッシュ値を利用し、作成者の証明と改ざん検知を行う技術です。ワンタイムパスワードは1回限り有効な使い捨てのパスワード、ステガノグラフィは別のデータの中に情報を隠す技術です。",
+      "choices": [
+        {
+          "value": "ワンタイムパスワード",
+          "display": "ワンタイムパスワード"
+        },
+        {
+          "value": "デジタル署名",
+          "display": "デジタル署名"
+        },
+        {
+          "value": "ステガノグラフィ",
+          "display": "ステガノグラフィ"
+        }
+      ],
+      "answer": "デジタル署名",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校情報I・デジタル署名",
+        "sourceFile": "info_terms.json"
+      }
+    },
+    {
+      "id": "info_terms-090",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "情報モラル",
+      "prompt": "情報セキュリティの3要素である「機密性」「完全性」と並ぶもう1つの要素は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "情報セキュリティの基本3要素（CIA）は、許可された人だけが扱える機密性、改ざんされない完全性、必要なときに利用できる可用性です。匿名性や即時性はこの3要素には含まれません。",
+      "choices": [
+        {
+          "value": "匿名性",
+          "display": "匿名性"
+        },
+        {
+          "value": "即時性",
+          "display": "即時性"
+        },
+        {
+          "value": "可用性",
+          "display": "可用性"
+        }
+      ],
+      "answer": "可用性",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校情報I・情報セキュリティの3要素",
+        "sourceFile": "info_terms.json"
+      }
+    },
+    {
+      "id": "info_terms-091",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "情報モラル",
+      "prompt": "Webサイトを閲覧したとき、利用者の端末側に一時的に保存されるログイン状態などの小さな情報は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "Cookie（クッキー）は、サイトの訪問回数や買い物かごの中身などをブラウザに保存する仕組みです。マルウェアは不正プログラム、URLはWeb上の場所を示す住所のような文字列です。",
+      "choices": [
+        {
+          "value": "Cookie",
+          "display": "Cookie"
+        },
+        {
+          "value": "マルウェア",
+          "display": "マルウェア"
+        },
+        {
+          "value": "URL",
+          "display": "URL"
+        }
+      ],
+      "answer": "Cookie",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校情報I・Webの仕組みとプライバシー",
+        "sourceFile": "info_terms.json"
+      }
+    },
+    {
+      "id": "info_terms-092",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "情報モラル",
+      "prompt": "元データから復元できない固定長の短い値をつくる処理は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "ハッシュ化は元データから固定長の要約値（ハッシュ値）を作る一方向の計算で、パスワードの保管や改ざん確認に使われます。圧縮はデータ量を減らす処理で、可逆圧縮なら元のデータに戻せます。",
+      "choices": [
+        {
+          "value": "可逆圧縮",
+          "display": "可逆圧縮"
+        },
+        {
+          "value": "ハッシュ化",
+          "display": "ハッシュ化"
+        },
+        {
+          "value": "暗号化",
+          "display": "暗号化"
+        }
+      ],
+      "answer": "ハッシュ化",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校情報I・ハッシュ関数",
+        "sourceFile": "info_terms.json"
+      }
+    },
+    {
+      "id": "info_terms-093",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "情報モラル",
+      "prompt": "条件を守れば作品を利用してよいと著作者が示す国際的な枠組みは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "CCライセンスは著作者が利用条件を示す仕組みです。条件を守って利用でき、著作権そのものは残ります。",
+      "choices": [
+        {
+          "value": "著作権の放棄",
+          "display": "著作権の放棄"
+        },
+        {
+          "value": "パブリックドメイン",
+          "display": "パブリックドメイン"
+        },
+        {
+          "value": "クリエイティブ・コモンズ",
+          "display": "クリエイティブ・コモンズ"
+        }
+      ],
+      "answer": "クリエイティブ・コモンズ",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校情報I・知的財産権とライセンス",
+        "sourceFile": "info_terms.json"
+      }
+    },
+    {
+      "id": "info_terms-094",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "情報モラル",
+      "prompt": "SNSなどで自分が興味のある情報や似た意見ばかりが表示され、偏った情報に囲まれやすくなる現象は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "閲覧履歴などによるおすすめ表示のせいで、自分に合わない視点が見えにくくなる現象をフィルターバブルといいます。オープンデータは二次利用しやすい形で公開されたデータ、ソーシャルメディアは双方向の発信・交流サービスの総称です。",
+      "choices": [
+        {
+          "value": "フィルターバブル",
+          "display": "フィルターバブル"
+        },
+        {
+          "value": "オープンデータ",
+          "display": "オープンデータ"
+        },
+        {
+          "value": "ソーシャルメディア",
+          "display": "ソーシャルメディア"
+        }
+      ],
+      "answer": "フィルターバブル",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校情報I・情報社会の課題",
+        "sourceFile": "info_terms.json"
+      }
+    },
+    {
+      "id": "info_terms-095",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "情報モラル",
+      "prompt": "同じ意見ばかりが反響し、自分の見方が多数派だと思い込む現象は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "似た考えを持つ人同士のやり取りの中で同じ意見ばかりが反響し、自分の見方が強まる現象をエコーチェンバーといいます。クラウドファンディングはネットを通じた資金調達、リモートワークは遠隔勤務のことです。",
+      "choices": [
+        {
+          "value": "フィルターバブル",
+          "display": "フィルターバブル"
+        },
+        {
+          "value": "エコーチェンバー",
+          "display": "エコーチェンバー"
+        },
+        {
+          "value": "デジタルデバイド",
+          "display": "デジタルデバイド"
+        }
+      ],
+      "answer": "エコーチェンバー",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校情報I・情報社会の課題",
+        "sourceFile": "info_terms.json"
+      }
+    },
+    {
+      "id": "info_terms-096",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "情報モラル",
+      "prompt": "多数の端末などから標的のサーバーへ大量の通信を送りつけ、サービスを利用不能に追い込む攻撃は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "DDoS攻撃は、複数の端末から大量通信を送り、標的のサービスを利用できなくする攻撃です。",
+      "choices": [
+        {
+          "value": "スパムメール",
+          "display": "スパムメール"
+        },
+        {
+          "value": "ソーシャルエンジニアリング",
+          "display": "ソーシャルエンジニアリング"
+        },
+        {
+          "value": "DDoS攻撃",
+          "display": "DDoS攻撃"
+        }
+      ],
+      "answer": "DDoS攻撃",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校情報I・サイバー攻撃の手法",
+        "sourceFile": "info_terms.json"
+      }
+    }
+  ]
+}

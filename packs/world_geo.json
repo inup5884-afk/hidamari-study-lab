@@ -1,0 +1,3000 @@
+{
+  "schemaVersion": 1,
+  "pack": {
+    "id": "study.content.world_geo",
+    "version": 1,
+    "title": "世界地理",
+    "mode": "single",
+    "gradeBand": [
+      "中2",
+      "中3",
+      "高1"
+    ],
+    "settings": {
+      "choiceCount": 3,
+      "shuffleEachPresentation": true
+    },
+    "source": {
+      "path": "content/world_geo.json",
+      "adoptionStatus": "DONE"
+    }
+  },
+  "items": [
+    {
+      "id": "world_geo-001",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "首都",
+      "prompt": "オーストラリアの首都は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "オーストラリア最大の都市はシドニーですが、政治の中心となる首都は内陸のキャンベラです。シドニーとメルボルンの争いを調整するため、中間に計画都市として造られました。",
+      "choices": [
+        {
+          "value": "キャンベラ",
+          "display": "キャンベラ"
+        },
+        {
+          "value": "シドニー",
+          "display": "シドニー"
+        },
+        {
+          "value": "メルボルン",
+          "display": "メルボルン"
+        }
+      ],
+      "answer": "キャンベラ",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学地理教科書・中学校社会科地図（外務省表記）",
+        "sourceFile": "world_geo.json"
+      }
+    },
+    {
+      "id": "world_geo-002",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "首都",
+      "prompt": "アメリカ合衆国の首都は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "アメリカ合衆国の首都は東海岸にあるワシントンD.C.です。ニューヨークは経済・金融の中心都市として知られています。",
+      "choices": [
+        {
+          "value": "ニューヨーク",
+          "display": "ニューヨーク"
+        },
+        {
+          "value": "ワシントンD.C.",
+          "display": "ワシントンD.C."
+        },
+        {
+          "value": "ロサンゼルス",
+          "display": "ロサンゼルス"
+        }
+      ],
+      "answer": "ワシントンD.C.",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学地理教科書・中学校社会科地図（外務省表記）",
+        "sourceFile": "world_geo.json"
+      }
+    },
+    {
+      "id": "world_geo-003",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "首都",
+      "prompt": "中国の首都は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "中華人民共和国（中国）の首都は北部にある北京（ペキン）です。上海は長江の河口近くにある経済の中心都市です。",
+      "choices": [
+        {
+          "value": "上海",
+          "display": "上海"
+        },
+        {
+          "value": "広州",
+          "display": "広州"
+        },
+        {
+          "value": "北京",
+          "display": "北京"
+        }
+      ],
+      "answer": "北京",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学地理教科書・中学校社会科地図（外務省表記）",
+        "sourceFile": "world_geo.json"
+      }
+    },
+    {
+      "id": "world_geo-004",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "首都",
+      "prompt": "大韓民国（韓国）の首都は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "大韓民国（韓国）の首都は漢江（ハンガン）のほとりにあるソウルです。プサンは南東部に位置する港湾都市です。",
+      "choices": [
+        {
+          "value": "ソウル",
+          "display": "ソウル"
+        },
+        {
+          "value": "プサン",
+          "display": "プサン"
+        },
+        {
+          "value": "インチョン",
+          "display": "インチョン"
+        }
+      ],
+      "answer": "ソウル",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学地理教科書・中学校社会科地図（外務省表記）",
+        "sourceFile": "world_geo.json"
+      }
+    },
+    {
+      "id": "world_geo-005",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "首都",
+      "prompt": "イギリスの首都は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "イギリスの首都はテムズ川沿いのロンドンです。かつて経度の基準（本初子午線）が定められたグリニッジ天文台もロンドンにあります。",
+      "choices": [
+        {
+          "value": "マンチェスター",
+          "display": "マンチェスター"
+        },
+        {
+          "value": "ロンドン",
+          "display": "ロンドン"
+        },
+        {
+          "value": "リバプール",
+          "display": "リバプール"
+        }
+      ],
+      "answer": "ロンドン",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学地理教科書・中学校社会科地図（外務省表記）",
+        "sourceFile": "world_geo.json"
+      }
+    },
+    {
+      "id": "world_geo-006",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "首都",
+      "prompt": "フランスの首都は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "フランスの首都はセーヌ川沿いに広がるパリです。マルセイユは地中海に面した港町、リヨンは中央東部の都市です。",
+      "choices": [
+        {
+          "value": "マルセイユ",
+          "display": "マルセイユ"
+        },
+        {
+          "value": "リヨン",
+          "display": "リヨン"
+        },
+        {
+          "value": "パリ",
+          "display": "パリ"
+        }
+      ],
+      "answer": "パリ",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学地理教科書・中学校社会科地図（外務省表記）",
+        "sourceFile": "world_geo.json"
+      }
+    },
+    {
+      "id": "world_geo-007",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "首都",
+      "prompt": "ドイツの首都は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "ドイツの首都は北東部に位置するベルリンです。フランクフルトは金融の中心、ミュンヘンは南部の都市として知られています。",
+      "choices": [
+        {
+          "value": "ベルリン",
+          "display": "ベルリン"
+        },
+        {
+          "value": "ミュンヘン",
+          "display": "ミュンヘン"
+        },
+        {
+          "value": "フランクフルト",
+          "display": "フランクフルト"
+        }
+      ],
+      "answer": "ベルリン",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学地理教科書・中学校社会科地図（外務省表記）",
+        "sourceFile": "world_geo.json"
+      }
+    },
+    {
+      "id": "world_geo-008",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "首都",
+      "prompt": "イタリアの首都は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "イタリアの首都は中部にあるローマです。ミラノは北部の商工業都市、ベネチアはアドリア海に面した水の都として知られています。",
+      "choices": [
+        {
+          "value": "ミラノ",
+          "display": "ミラノ"
+        },
+        {
+          "value": "ローマ",
+          "display": "ローマ"
+        },
+        {
+          "value": "ベネチア",
+          "display": "ベネチア"
+        }
+      ],
+      "answer": "ローマ",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学地理教科書・中学校社会科地図（外務省表記）",
+        "sourceFile": "world_geo.json"
+      }
+    },
+    {
+      "id": "world_geo-009",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "首都",
+      "prompt": "カナダの首都は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "カナダの首都はオンタリオ州のオタワです。最大の都市はトロント、太平洋側の主要な港町はバンクーバーです。",
+      "choices": [
+        {
+          "value": "トロント",
+          "display": "トロント"
+        },
+        {
+          "value": "バンクーバー",
+          "display": "バンクーバー"
+        },
+        {
+          "value": "オタワ",
+          "display": "オタワ"
+        }
+      ],
+      "answer": "オタワ",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学地理教科書・中学校社会科地図（外務省表記）",
+        "sourceFile": "world_geo.json"
+      }
+    },
+    {
+      "id": "world_geo-010",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "首都",
+      "prompt": "ブラジルの首都は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "ブラジルの首都は内陸の高原に造られた計画都市ブラジリアです。海岸部の開発に偏らないよう、1960年にリオデジャネイロから移されました。",
+      "choices": [
+        {
+          "value": "ブラジリア",
+          "display": "ブラジリア"
+        },
+        {
+          "value": "リオデジャネイロ",
+          "display": "リオデジャネイロ"
+        },
+        {
+          "value": "サンパウロ",
+          "display": "サンパウロ"
+        }
+      ],
+      "answer": "ブラジリア",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学地理教科書・中学校社会科地図（外務省表記）",
+        "sourceFile": "world_geo.json"
+      }
+    },
+    {
+      "id": "world_geo-011",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "首都",
+      "prompt": "インドの首都は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "インドの首都は北部のニューデリーです。ムンバイは西海岸最大の商業都市、コルカタは東部の大きな都市です。",
+      "choices": [
+        {
+          "value": "ムンバイ",
+          "display": "ムンバイ"
+        },
+        {
+          "value": "ニューデリー",
+          "display": "ニューデリー"
+        },
+        {
+          "value": "コルカタ",
+          "display": "コルカタ"
+        }
+      ],
+      "answer": "ニューデリー",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学地理教科書・中学校社会科地図（外務省表記）",
+        "sourceFile": "world_geo.json"
+      }
+    },
+    {
+      "id": "world_geo-012",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "首都",
+      "prompt": "フィリピンの首都は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "フィリピンの首都はルソン島にあるマニラです。セブはビサヤ諸島の観光・商業都市、ダバオはミンダナオ島の主要都市です。",
+      "choices": [
+        {
+          "value": "セブ",
+          "display": "セブ"
+        },
+        {
+          "value": "ダバオ",
+          "display": "ダバオ"
+        },
+        {
+          "value": "マニラ",
+          "display": "マニラ"
+        }
+      ],
+      "answer": "マニラ",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学地理教科書・中学校社会科地図（外務省表記）",
+        "sourceFile": "world_geo.json"
+      }
+    },
+    {
+      "id": "world_geo-013",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "首都",
+      "prompt": "トルコの首都は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "トルコの首都はアナトリア半島の内陸にあるアンカラです。ボスポラス海峡をまたぐイスタンブールは最大の都市ですが、首都ではありません。",
+      "choices": [
+        {
+          "value": "アンカラ",
+          "display": "アンカラ"
+        },
+        {
+          "value": "イスタンブール",
+          "display": "イスタンブール"
+        },
+        {
+          "value": "イズミル",
+          "display": "イズミル"
+        }
+      ],
+      "answer": "アンカラ",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学地理教科書・中学校社会科地図（外務省表記）",
+        "sourceFile": "world_geo.json"
+      }
+    },
+    {
+      "id": "world_geo-014",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "首都",
+      "prompt": "ベトナムの首都は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "ベトナムの首都は北部の紅河（ホン川）デルタに位置するハノイです。南部のホーチミンは最大の経済都市として知られています。",
+      "choices": [
+        {
+          "value": "ホーチミン",
+          "display": "ホーチミン"
+        },
+        {
+          "value": "ハノイ",
+          "display": "ハノイ"
+        },
+        {
+          "value": "ダナン",
+          "display": "ダナン"
+        }
+      ],
+      "answer": "ハノイ",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学地理教科書・中学校社会科地図（外務省表記）",
+        "sourceFile": "world_geo.json"
+      }
+    },
+    {
+      "id": "world_geo-015",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "首都",
+      "prompt": "エジプトの首都は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "エジプトの首都はナイル川が三角州（デルタ）に分かれる付け根付近にあるカイロです。アレクサンドリアは地中海沿岸の港湾都市です。",
+      "choices": [
+        {
+          "value": "アレクサンドリア",
+          "display": "アレクサンドリア"
+        },
+        {
+          "value": "ルクソール",
+          "display": "ルクソール"
+        },
+        {
+          "value": "カイロ",
+          "display": "カイロ"
+        }
+      ],
+      "answer": "カイロ",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学地理教科書・中学校社会科地図（外務省表記）",
+        "sourceFile": "world_geo.json"
+      }
+    },
+    {
+      "id": "world_geo-016",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "首都",
+      "prompt": "ロシアの首都は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "ロシアの首都はヨーロッパ側に位置するモスクワです。サンクトペテルブルクはバルト海沿岸の都市、ウラジオストクは太平洋側の港湾都市です。",
+      "choices": [
+        {
+          "value": "モスクワ",
+          "display": "モスクワ"
+        },
+        {
+          "value": "サンクトペテルブルク",
+          "display": "サンクトペテルブルク"
+        },
+        {
+          "value": "ウラジオストク",
+          "display": "ウラジオストク"
+        }
+      ],
+      "answer": "モスクワ",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学地理教科書・中学校社会科地図（外務省表記）",
+        "sourceFile": "world_geo.json"
+      }
+    },
+    {
+      "id": "world_geo-017",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "首都",
+      "prompt": "ニュージーランドの首都は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "ニュージーランドの首都は北島の南端に位置するウェリントンです。オークランドは北島最大の都市、クライストチャーチは南島の主要都市です。",
+      "choices": [
+        {
+          "value": "オークランド",
+          "display": "オークランド"
+        },
+        {
+          "value": "ウェリントン",
+          "display": "ウェリントン"
+        },
+        {
+          "value": "クライストチャーチ",
+          "display": "クライストチャーチ"
+        }
+      ],
+      "answer": "ウェリントン",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校地理総合・中学校社会科地図（外務省表記）",
+        "sourceFile": "world_geo.json"
+      }
+    },
+    {
+      "id": "world_geo-018",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "首都",
+      "prompt": "アラブ首長国連邦（UAE）の首都は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "アラブ首長国連邦（UAE）の首都は最大の首長国でもあるアブダビです。高層ビル群や国際空港で有名なドバイは別の首長国です。",
+      "choices": [
+        {
+          "value": "ドバイ",
+          "display": "ドバイ"
+        },
+        {
+          "value": "シャルジャ",
+          "display": "シャルジャ"
+        },
+        {
+          "value": "アブダビ",
+          "display": "アブダビ"
+        }
+      ],
+      "answer": "アブダビ",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校地理総合・中学校社会科地図（外務省表記）",
+        "sourceFile": "world_geo.json"
+      }
+    },
+    {
+      "id": "world_geo-019",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "首都",
+      "prompt": "モロッコの首都は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "北アフリカのモロッコの首都は大西洋岸のラバトです。最大の経済都市であるカサブランカや観光都市のマラケシュとよく区別されます。",
+      "choices": [
+        {
+          "value": "ラバト",
+          "display": "ラバト"
+        },
+        {
+          "value": "カサブランカ",
+          "display": "カサブランカ"
+        },
+        {
+          "value": "マラケシュ",
+          "display": "マラケシュ"
+        }
+      ],
+      "answer": "ラバト",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校地理総合・地図帳（外務省表記）",
+        "sourceFile": "world_geo.json"
+      }
+    },
+    {
+      "id": "world_geo-020",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "首都",
+      "prompt": "ナイジェリアの首都は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "ナイジェリアの首都は国土の中央部にある計画都市アブジャです。1991年に海岸部の大都市ラゴスから移されました。",
+      "choices": [
+        {
+          "value": "ラゴス",
+          "display": "ラゴス"
+        },
+        {
+          "value": "アブジャ",
+          "display": "アブジャ"
+        },
+        {
+          "value": "カノ",
+          "display": "カノ"
+        }
+      ],
+      "answer": "アブジャ",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校地理総合・地図帳（外務省表記）",
+        "sourceFile": "world_geo.json"
+      }
+    },
+    {
+      "id": "world_geo-021",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "首都",
+      "prompt": "パキスタンの首都は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "パキスタンの首都は北部の計画都市イスラマバードです。カラチはアラビア海に面した最大の経済都市、ラホールは東部の歴史ある都市です。",
+      "choices": [
+        {
+          "value": "カラチ",
+          "display": "カラチ"
+        },
+        {
+          "value": "ラホール",
+          "display": "ラホール"
+        },
+        {
+          "value": "イスラマバード",
+          "display": "イスラマバード"
+        }
+      ],
+      "answer": "イスラマバード",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校地理総合・地図帳（外務省表記）",
+        "sourceFile": "world_geo.json"
+      }
+    },
+    {
+      "id": "world_geo-022",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "首都",
+      "prompt": "スペインの首都は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "スペインの首都はイベリア半島の中央付近に位置するマドリードです。地中海沿岸の港湾都市バルセロナと並んでよく知られています。",
+      "choices": [
+        {
+          "value": "マドリード",
+          "display": "マドリード"
+        },
+        {
+          "value": "バルセロナ",
+          "display": "バルセロナ"
+        },
+        {
+          "value": "セビリア",
+          "display": "セビリア"
+        }
+      ],
+      "answer": "マドリード",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校地理総合・中学校社会科地図（外務省表記）",
+        "sourceFile": "world_geo.json"
+      }
+    },
+    {
+      "id": "world_geo-023",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "首都",
+      "prompt": "ケニアの首都は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "東アフリカのケニアの首都は標高約1,600〜1,800メートルの高原に位置するナイロビです。赤道に近いものの、標高が高いため比較的過ごしやすい気候です。",
+      "choices": [
+        {
+          "value": "モンバサ",
+          "display": "モンバサ"
+        },
+        {
+          "value": "ナイロビ",
+          "display": "ナイロビ"
+        },
+        {
+          "value": "キスム",
+          "display": "キスム"
+        }
+      ],
+      "answer": "ナイロビ",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校地理総合・中学校社会科地図（外務省表記）",
+        "sourceFile": "world_geo.json"
+      }
+    },
+    {
+      "id": "world_geo-024",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "首都",
+      "prompt": "サウジアラビアの首都は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "サウジアラビアの首都はアラビア半島の内陸に位置するリヤドです。イスラム教の聖地メッカ（マッカ）や紅海沿岸の港湾都市ジッダは西部にあります。",
+      "choices": [
+        {
+          "value": "メッカ",
+          "display": "メッカ"
+        },
+        {
+          "value": "ジッダ",
+          "display": "ジッダ"
+        },
+        {
+          "value": "リヤド",
+          "display": "リヤド"
+        }
+      ],
+      "answer": "リヤド",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校地理総合・地図帳（外務省表記）",
+        "sourceFile": "world_geo.json"
+      }
+    },
+    {
+      "id": "world_geo-025",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "地形",
+      "prompt": "アジア大陸と北アメリカ大陸・南アメリカ大陸の間に広がる、地球上で最も広い海洋は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "日本列島の東側にも広がる太平洋は、地球上の海洋の中で最も広い面積をもっています。南北アメリカ大陸とヨーロッパ・アフリカ大陸の間には大西洋が広がっています。",
+      "choices": [
+        {
+          "value": "太平洋",
+          "display": "太平洋"
+        },
+        {
+          "value": "大西洋",
+          "display": "大西洋"
+        },
+        {
+          "value": "インド洋",
+          "display": "インド洋"
+        }
+      ],
+      "answer": "太平洋",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学地理教科書・中学校社会科地図",
+        "sourceFile": "world_geo.json"
+      }
+    },
+    {
+      "id": "world_geo-026",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "地形",
+      "prompt": "ユーラシア大陸にあり、チベット高原の南側に連なる世界最高峰エベレストをふくむ大山脈は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "標高世界最高峰のエベレストを含むヒマラヤ山脈は、インド亜大陸とユーラシア大陸の衝突によって形成された険しい山脈です。アルプス山脈はヨーロッパ、アンデス山脈は南アメリカにあります。",
+      "choices": [
+        {
+          "value": "アルプス山脈",
+          "display": "アルプス山脈"
+        },
+        {
+          "value": "ヒマラヤ山脈",
+          "display": "ヒマラヤ山脈"
+        },
+        {
+          "value": "アンデス山脈",
+          "display": "アンデス山脈"
+        }
+      ],
+      "answer": "ヒマラヤ山脈",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学地理教科書・中学校社会科地図",
+        "sourceFile": "world_geo.json"
+      }
+    },
+    {
+      "id": "world_geo-027",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "地形",
+      "prompt": "アフリカ大陸北部に東西に広がる、世界有数の広大な砂漠は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "サハラ砂漠はアフリカ大陸北部の広い範囲をおおう大砂漠です。ゴビ砂漠は東アジア内陸部、アタカマ砂漠は南アメリカ西岸にあります。",
+      "choices": [
+        {
+          "value": "ゴビ砂漠",
+          "display": "ゴビ砂漠"
+        },
+        {
+          "value": "アタカマ砂漠",
+          "display": "アタカマ砂漠"
+        },
+        {
+          "value": "サハラ砂漠",
+          "display": "サハラ砂漠"
+        }
+      ],
+      "answer": "サハラ砂漠",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学地理教科書・中学校社会科地図",
+        "sourceFile": "world_geo.json"
+      }
+    },
+    {
+      "id": "world_geo-028",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "地形",
+      "prompt": "南アメリカ大陸の北部を西から東へ流れ、流域に広大な熱帯雨林（セルバ）をつくる大河は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "アンデス山脈に源を発し大西洋へ注ぐアマゾン川は、世界最大級の流域面積と流量をもちます。ナイル川はアフリカ、ミシシッピ川は北アメリカの大河です。",
+      "choices": [
+        {
+          "value": "アマゾン川",
+          "display": "アマゾン川"
+        },
+        {
+          "value": "ナイル川",
+          "display": "ナイル川"
+        },
+        {
+          "value": "ミシシッピ川",
+          "display": "ミシシッピ川"
+        }
+      ],
+      "answer": "アマゾン川",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学地理教科書・中学校社会科地図",
+        "sourceFile": "world_geo.json"
+      }
+    },
+    {
+      "id": "world_geo-029",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "地形",
+      "prompt": "ヨーロッパの南部を東西に連なり、スイスやイタリアなどの国境付近にそびえる山脈は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "フランス・スイス・イタリア・オーストリアなどにまたがるアルプス山脈は、氷河によって削られた険しい山並みが特徴です。",
+      "choices": [
+        {
+          "value": "ロッキー山脈",
+          "display": "ロッキー山脈"
+        },
+        {
+          "value": "アルプス山脈",
+          "display": "アルプス山脈"
+        },
+        {
+          "value": "ウラル山脈",
+          "display": "ウラル山脈"
+        }
+      ],
+      "answer": "アルプス山脈",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学地理教科書・中学校社会科地図",
+        "sourceFile": "world_geo.json"
+      }
+    },
+    {
+      "id": "world_geo-030",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "地形",
+      "prompt": "アフリカ大陸の東部を北へ流れ、地中海に注ぐ大河は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "ナイル川はアフリカ大陸東部を南から北へ流れ、エジプトを通って地中海に注ぎます。河口付近には肥沃な三角州（デルタ）が広がっています。",
+      "choices": [
+        {
+          "value": "コンゴ川",
+          "display": "コンゴ川"
+        },
+        {
+          "value": "ニジェール川",
+          "display": "ニジェール川"
+        },
+        {
+          "value": "ナイル川",
+          "display": "ナイル川"
+        }
+      ],
+      "answer": "ナイル川",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学地理教科書・中学校社会科地図",
+        "sourceFile": "world_geo.json"
+      }
+    },
+    {
+      "id": "world_geo-031",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "地形",
+      "prompt": "北アメリカ大陸の西部を南北に連なり、アメリカ合衆国とカナダを通る大山脈は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "ロッキー山脈は北アメリカ大陸西部の背骨となる大山脈です。アパラチア山脈は北アメリカ東部、アンデス山脈は南アメリカ西部にあります。",
+      "choices": [
+        {
+          "value": "ロッキー山脈",
+          "display": "ロッキー山脈"
+        },
+        {
+          "value": "アンデス山脈",
+          "display": "アンデス山脈"
+        },
+        {
+          "value": "アパラチア山脈",
+          "display": "アパラチア山脈"
+        }
+      ],
+      "answer": "ロッキー山脈",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学地理教科書・中学校社会科地図",
+        "sourceFile": "world_geo.json"
+      }
+    },
+    {
+      "id": "world_geo-032",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "地形",
+      "prompt": "南アメリカ大陸の西岸に沿って南北に長く連なる山脈は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "アンデス山脈は南アメリカ大陸の太平洋側にそびえる非常に長い山脈です。ペルーやボリビアなどの高地では古くからリャマやアルパカが飼われてきました。",
+      "choices": [
+        {
+          "value": "ヒマラヤ山脈",
+          "display": "ヒマラヤ山脈"
+        },
+        {
+          "value": "アンデス山脈",
+          "display": "アンデス山脈"
+        },
+        {
+          "value": "ウラル山脈",
+          "display": "ウラル山脈"
+        }
+      ],
+      "answer": "アンデス山脈",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学地理教科書・中学校社会科地図",
+        "sourceFile": "world_geo.json"
+      }
+    },
+    {
+      "id": "world_geo-033",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "地形",
+      "prompt": "ロシアのヨーロッパ側とアジア側のおおよその境界とされ、南北に連なる山脈は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "ロシアの中西部を南北に走るウラル山脈は、伝統的にヨーロッパとアジアの境界とされています。鉄鉱石などの地下資源が豊かな地域としても知られます。",
+      "choices": [
+        {
+          "value": "カフカス山脈",
+          "display": "カフカス山脈"
+        },
+        {
+          "value": "ピレネー山脈",
+          "display": "ピレネー山脈"
+        },
+        {
+          "value": "ウラル山脈",
+          "display": "ウラル山脈"
+        }
+      ],
+      "answer": "ウラル山脈",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学地理教科書・中学校社会科地図",
+        "sourceFile": "world_geo.json"
+      }
+    },
+    {
+      "id": "world_geo-034",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "地形",
+      "prompt": "スペインとポルトガルが位置する、ヨーロッパ南西部の半島は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "ピレネー山脈の南西に広がるイベリア半島には、スペインとポルトガルなどがあります。スカンディナビア半島は北欧、バルカン半島は南東ヨーロッパにあります。",
+      "choices": [
+        {
+          "value": "イベリア半島",
+          "display": "イベリア半島"
+        },
+        {
+          "value": "スカンディナビア半島",
+          "display": "スカンディナビア半島"
+        },
+        {
+          "value": "バルカン半島",
+          "display": "バルカン半島"
+        }
+      ],
+      "answer": "イベリア半島",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学地理教科書・中学校社会科地図",
+        "sourceFile": "world_geo.json"
+      }
+    },
+    {
+      "id": "world_geo-035",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "地形",
+      "prompt": "マレー半島の南端とインドネシアのスマトラ島の間にあり、インド洋と南シナ海を結ぶ海峡は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "マラッカ海峡は東南アジアの海上交通の要衝で、中東やヨーロッパと東アジアを結ぶ多くの貨物船やタンカーが通過します。",
+      "choices": [
+        {
+          "value": "ホルムズ海峡",
+          "display": "ホルムズ海峡"
+        },
+        {
+          "value": "マラッカ海峡",
+          "display": "マラッカ海峡"
+        },
+        {
+          "value": "ベーリング海峡",
+          "display": "ベーリング海峡"
+        }
+      ],
+      "answer": "マラッカ海峡",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学地理教科書・中学校社会科地図",
+        "sourceFile": "world_geo.json"
+      }
+    },
+    {
+      "id": "world_geo-036",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "地形",
+      "prompt": "フランスとイギリスの間を隔てる、ヨーロッパ北西部の海峡は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "ドーバー海峡（カレー海峡）はイギリスとフランスの間にあり、海底にはユーロトンネル（英仏海峡トンネル）が通っています。",
+      "choices": [
+        {
+          "value": "ジブラルタル海峡",
+          "display": "ジブラルタル海峡"
+        },
+        {
+          "value": "ボスポラス海峡",
+          "display": "ボスポラス海峡"
+        },
+        {
+          "value": "ドーバー海峡",
+          "display": "ドーバー海峡"
+        }
+      ],
+      "answer": "ドーバー海峡",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学地理教科書・中学校社会科地図",
+        "sourceFile": "world_geo.json"
+      }
+    },
+    {
+      "id": "world_geo-037",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "地形",
+      "prompt": "中国北部を流れ、中流域の黄土（レス）を運んで渤海へ注ぐ大河は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "黄河は中国北部を流れ、大量の黄土を含んで黄色く濁った水が渤海に注ぐ大河です。中部の大河である長江や、東南アジアを流れるメコン川と区別して覚えます。",
+      "choices": [
+        {
+          "value": "黄河",
+          "display": "黄河"
+        },
+        {
+          "value": "長江",
+          "display": "長江"
+        },
+        {
+          "value": "メコン川",
+          "display": "メコン川"
+        }
+      ],
+      "answer": "黄河",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学地理教科書・中学校社会科地図",
+        "sourceFile": "world_geo.json"
+      }
+    },
+    {
+      "id": "world_geo-038",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "地形",
+      "prompt": "アフリカ大陸の南東沖、インド洋に浮かぶ大きな島国は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "アフリカ大陸の南東に位置するマダガスカル（マダガスカル島）は、長い間ほかの大陸と隔てられていたため、キツネザルなど固有の生物が多く暮らしています。",
+      "choices": [
+        {
+          "value": "スリランカ",
+          "display": "スリランカ"
+        },
+        {
+          "value": "マダガスカル",
+          "display": "マダガスカル"
+        },
+        {
+          "value": "タスマニア島",
+          "display": "タスマニア島"
+        }
+      ],
+      "answer": "マダガスカル",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学地理教科書・中学校社会科地図",
+        "sourceFile": "world_geo.json"
+      }
+    },
+    {
+      "id": "world_geo-039",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "地形",
+      "prompt": "北アメリカ大陸の中部を南へ流れ、メキシコ湾に注ぐ大河は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "ミシシッピ川はアメリカ合衆国の中央平原を貫いて南下し、ニューオーリンズ付近からメキシコ湾へ注ぎます。古くから内陸水運にも利用されてきました。",
+      "choices": [
+        {
+          "value": "セントローレンス川",
+          "display": "セントローレンス川"
+        },
+        {
+          "value": "コロラド川",
+          "display": "コロラド川"
+        },
+        {
+          "value": "ミシシッピ川",
+          "display": "ミシシッピ川"
+        }
+      ],
+      "answer": "ミシシッピ川",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学地理教科書・中学校社会科地図",
+        "sourceFile": "world_geo.json"
+      }
+    },
+    {
+      "id": "world_geo-040",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "地形",
+      "prompt": "イベリア半島とアフリカ大陸の間を隔て、大西洋と地中海をつなぐ海峡は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "スペインとモロッコの間に位置するジブラルタル海峡は、大西洋と地中海を結ぶ狭い海峡です。ボスポラス海峡は黒海とマルマラ海、ホルムズ海峡はペルシャ湾の出入り口にあります。",
+      "choices": [
+        {
+          "value": "ジブラルタル海峡",
+          "display": "ジブラルタル海峡"
+        },
+        {
+          "value": "ボスポラス海峡",
+          "display": "ボスポラス海峡"
+        },
+        {
+          "value": "ホルムズ海峡",
+          "display": "ホルムズ海峡"
+        }
+      ],
+      "answer": "ジブラルタル海峡",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学地理教科書・中学校社会科地図",
+        "sourceFile": "world_geo.json"
+      }
+    },
+    {
+      "id": "world_geo-041",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "地形",
+      "prompt": "ヨーロッパ北部やカナダなどで見られる、氷河によって削られたU字谷に海水が入り込んでできた深く複雑な入り江は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "氷河の浸食でできたU字谷が海面上昇などによって沈水した地形をフィヨルドと呼び、ノルウェー沿岸などが代表例です。リアス海岸は河川の谷が沈水してできた地形です。",
+      "choices": [
+        {
+          "value": "リアス海岸",
+          "display": "リアス海岸"
+        },
+        {
+          "value": "フィヨルド",
+          "display": "フィヨルド"
+        },
+        {
+          "value": "エスチュアリー",
+          "display": "エスチュアリー"
+        }
+      ],
+      "answer": "フィヨルド",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校地理総合教科書・地図帳",
+        "sourceFile": "world_geo.json"
+      }
+    },
+    {
+      "id": "world_geo-042",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "地形",
+      "prompt": "太平洋を囲むように伸び、日本列島やアンデス山脈などが属する、地震や火山活動が活発な造山帯は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "太平洋の周縁を取り巻く環太平洋造山帯は新期造山帯のひとつで、プレートの沈み込みなどに伴う地震や火山が多い地域です。",
+      "choices": [
+        {
+          "value": "アルプス・ヒマラヤ造山帯",
+          "display": "アルプス・ヒマラヤ造山帯"
+        },
+        {
+          "value": "古期造山帯",
+          "display": "古期造山帯"
+        },
+        {
+          "value": "環太平洋造山帯",
+          "display": "環太平洋造山帯"
+        }
+      ],
+      "answer": "環太平洋造山帯",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校地理総合教科書・地図帳",
+        "sourceFile": "world_geo.json"
+      }
+    },
+    {
+      "id": "world_geo-043",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "地形",
+      "prompt": "ユーラシア大陸南部を東西に連なり、険しい山脈が多い新期造山帯は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "ユーラシア大陸の南部を東西に連なるアルプス・ヒマラヤ造山帯は、アルプス山脈やヒマラヤ山脈などの険しい山々を含みます。",
+      "choices": [
+        {
+          "value": "アルプス・ヒマラヤ造山帯",
+          "display": "アルプス・ヒマラヤ造山帯"
+        },
+        {
+          "value": "環太平洋造山帯",
+          "display": "環太平洋造山帯"
+        },
+        {
+          "value": "ウラル造山帯",
+          "display": "ウラル造山帯"
+        }
+      ],
+      "answer": "アルプス・ヒマラヤ造山帯",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校地理総合教科書・地図帳",
+        "sourceFile": "world_geo.json"
+      }
+    },
+    {
+      "id": "world_geo-044",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "地形",
+      "prompt": "アフリカ大陸北東部の紅海から東アフリカを南北に縦断する、プレートが引き裂かれることでできた巨大な地形は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "アフリカ大陸東部を南北に走る大地溝帯（グレート・リフト・バレー）は、地殻が東西に引き裂かれて陥没した谷が連なり、細長い湖が多く並んでいます。",
+      "choices": [
+        {
+          "value": "安定陸塊",
+          "display": "安定陸塊"
+        },
+        {
+          "value": "大地溝帯",
+          "display": "大地溝帯"
+        },
+        {
+          "value": "構造平野",
+          "display": "構造平野"
+        }
+      ],
+      "answer": "大地溝帯",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校地理総合教科書・地図帳",
+        "sourceFile": "world_geo.json"
+      }
+    },
+    {
+      "id": "world_geo-045",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "地形",
+      "prompt": "川が山地から平地へ出たところに、土砂が扇状にたまってできる地形は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "川の流れが急な山地から緩やかな平地へ出ると、運んできた砂や石が扇の形にたまり扇状地ができます。水はけが良いため果樹園などに利用されやすい地形です。",
+      "choices": [
+        {
+          "value": "三角州",
+          "display": "三角州"
+        },
+        {
+          "value": "自然堤防",
+          "display": "自然堤防"
+        },
+        {
+          "value": "扇状地",
+          "display": "扇状地"
+        }
+      ],
+      "answer": "扇状地",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校地理総合教科書・地図帳",
+        "sourceFile": "world_geo.json"
+      }
+    },
+    {
+      "id": "world_geo-046",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "地形",
+      "prompt": "ナイル川やメコン川の河口に広がり、水田などに利用される地形は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "河口に土砂が堆積してできる三角州（デルタ）は、ナイル川やメコン川の河口などに広く見られ、水田などの農地として利用されることが多い地形です。",
+      "choices": [
+        {
+          "value": "三角州（デルタ）",
+          "display": "三角州（デルタ）"
+        },
+        {
+          "value": "扇状地",
+          "display": "扇状地"
+        },
+        {
+          "value": "三日月湖",
+          "display": "三日月湖"
+        }
+      ],
+      "answer": "三角州（デルタ）",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校地理総合教科書・地図帳",
+        "sourceFile": "world_geo.json"
+      }
+    },
+    {
+      "id": "world_geo-047",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "地形",
+      "prompt": "アパラチア山脈やウラル山脈など、古い時代の造山運動ののちに長い浸食を受けてなだらかになった山地帯は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "古期造山帯は中生代以前に形成され、長い年月の浸食を受けてなだらかな山並みになった地域で、石炭などの資源に恵まれる地域が多いです。",
+      "choices": [
+        {
+          "value": "新期造山帯",
+          "display": "新期造山帯"
+        },
+        {
+          "value": "古期造山帯",
+          "display": "古期造山帯"
+        },
+        {
+          "value": "楯状地",
+          "display": "楯状地"
+        }
+      ],
+      "answer": "古期造山帯",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校地理総合教科書・地図帳",
+        "sourceFile": "world_geo.json"
+      }
+    },
+    {
+      "id": "world_geo-048",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "地形",
+      "prompt": "モンゴルから中国北部にかけて広がる、東アジアの内陸部の大きな砂漠は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "モンゴル南部から中国北部（内モンゴル自治区など）にかけて広がるゴビ砂漠は、砂丘だけでなく礫（れき）の多い荒原も広がっています。タクラマカン砂漠はより西方のタリム盆地にあります。",
+      "choices": [
+        {
+          "value": "タクラマカン砂漠",
+          "display": "タクラマカン砂漠"
+        },
+        {
+          "value": "カラハリ砂漠",
+          "display": "カラハリ砂漠"
+        },
+        {
+          "value": "ゴビ砂漠",
+          "display": "ゴビ砂漠"
+        }
+      ],
+      "answer": "ゴビ砂漠",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校地理総合教科書・地図帳",
+        "sourceFile": "world_geo.json"
+      }
+    },
+    {
+      "id": "world_geo-049",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "気候",
+      "prompt": "赤道周辺に広がり、一年中気温が高く降水量も多い気候帯は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "赤道付近に分布する熱帯は、一年を通じて気温が高く、スコールと呼ばれる激しい雨が降る地域も多い気候帯です。",
+      "choices": [
+        {
+          "value": "熱帯",
+          "display": "熱帯"
+        },
+        {
+          "value": "温帯",
+          "display": "温帯"
+        },
+        {
+          "value": "乾燥帯",
+          "display": "乾燥帯"
+        }
+      ],
+      "answer": "熱帯",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学地理教科書・中学校社会科地図",
+        "sourceFile": "world_geo.json"
+      }
+    },
+    {
+      "id": "world_geo-050",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "気候",
+      "prompt": "雨が非常に少なく、砂漠や草原（ステップ）が広がる気候帯は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "降水量より蒸発量が多く、木が育ちにくい乾燥帯は、サハラ砂漠やアラビア半島、中央アジアなどに広く分布しています。",
+      "choices": [
+        {
+          "value": "寒帯",
+          "display": "寒帯"
+        },
+        {
+          "value": "乾燥帯",
+          "display": "乾燥帯"
+        },
+        {
+          "value": "亜寒帯（冷帯）",
+          "display": "亜寒帯（冷帯）"
+        }
+      ],
+      "answer": "乾燥帯",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学地理教科書・中学校社会科地図",
+        "sourceFile": "world_geo.json"
+      }
+    },
+    {
+      "id": "world_geo-051",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "気候",
+      "prompt": "日本や西ヨーロッパの多くが属し、四季の変化が比較的はっきりしている気候帯は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "中緯度地域に広がる温帯は、春夏秋冬の移り変わりが見られ、人の暮らしや農業に適した地域が多い気候帯です。",
+      "choices": [
+        {
+          "value": "熱帯",
+          "display": "熱帯"
+        },
+        {
+          "value": "寒帯",
+          "display": "寒帯"
+        },
+        {
+          "value": "温帯",
+          "display": "温帯"
+        }
+      ],
+      "answer": "温帯",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学地理教科書・中学校社会科地図",
+        "sourceFile": "world_geo.json"
+      }
+    },
+    {
+      "id": "world_geo-052",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "気候",
+      "prompt": "夏は暖かく冬は厳しい寒さになり、針葉樹林（タイガ）が広く分布する気候帯は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "シベリアやカナダの広い地域に見られる亜寒帯（冷帯）は、冬の寒さが厳しいものの夏には気温が上がり、針葉樹の森林が育ちます。",
+      "choices": [
+        {
+          "value": "亜寒帯（冷帯）",
+          "display": "亜寒帯（冷帯）"
+        },
+        {
+          "value": "熱帯",
+          "display": "熱帯"
+        },
+        {
+          "value": "乾燥帯",
+          "display": "乾燥帯"
+        }
+      ],
+      "answer": "亜寒帯（冷帯）",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学地理教科書・中学校社会科地図",
+        "sourceFile": "world_geo.json"
+      }
+    },
+    {
+      "id": "world_geo-053",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "気候",
+      "prompt": "北極や南極の周辺に広がり、一年中気温が非常に低く木が育たない気候帯は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "最も高緯度の地域に広がる寒帯は、最も暖かい月でも平均気温が10℃未満であり、コケ類などが生えるツンドラや氷雪の世界が広がります。",
+      "choices": [
+        {
+          "value": "温帯",
+          "display": "温帯"
+        },
+        {
+          "value": "寒帯",
+          "display": "寒帯"
+        },
+        {
+          "value": "乾燥帯",
+          "display": "乾燥帯"
+        }
+      ],
+      "answer": "寒帯",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学地理教科書・中学校社会科地図",
+        "sourceFile": "world_geo.json"
+      }
+    },
+    {
+      "id": "world_geo-054",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "気候",
+      "prompt": "南アジアで夏に海から吹き込み、雨季をもたらす風は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "大陸と海洋の温まりやすさ・冷めやすさの違いによって、夏は海から陸へ、冬は陸から海へ吹く風を季節風（モンスーン）と呼びます。",
+      "choices": [
+        {
+          "value": "偏西風",
+          "display": "偏西風"
+        },
+        {
+          "value": "貿易風",
+          "display": "貿易風"
+        },
+        {
+          "value": "季節風（モンスーン）",
+          "display": "季節風（モンスーン）"
+        }
+      ],
+      "answer": "季節風（モンスーン）",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学地理教科書・中学校社会科地図",
+        "sourceFile": "world_geo.json"
+      }
+    },
+    {
+      "id": "world_geo-055",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "気候",
+      "prompt": "赤道近くでもアンデス山脈などの標高が高い土地で見られる、一年中気温が低めの気候は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "標高が100メートル上がるごとに気温はおおよそ0.6℃前後下がるため、赤道付近の山地でも涼しい高山気候（高地気候）になります。",
+      "choices": [
+        {
+          "value": "高山気候",
+          "display": "高山気候"
+        },
+        {
+          "value": "西岸海洋性気候",
+          "display": "西岸海洋性気候"
+        },
+        {
+          "value": "砂漠気候",
+          "display": "砂漠気候"
+        }
+      ],
+      "answer": "高山気候",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学地理教科書・中学校社会科地図",
+        "sourceFile": "world_geo.json"
+      }
+    },
+    {
+      "id": "world_geo-056",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "気候",
+      "prompt": "熱帯でよく見られる、午後などに短時間ざっと激しく降る雨を何という？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "日中の強い日射によって上昇気流が起き、積乱雲が発達して降る短時間の激しい雨をスコールと呼びます。モンスーンは季節風、フェーンは山を越えて吹く高温で乾いた風を指します。",
+      "choices": [
+        {
+          "value": "モンスーン",
+          "display": "モンスーン"
+        },
+        {
+          "value": "スコール",
+          "display": "スコール"
+        },
+        {
+          "value": "フェーン",
+          "display": "フェーン"
+        }
+      ],
+      "answer": "スコール",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学地理教科書・中学校社会科地図",
+        "sourceFile": "world_geo.json"
+      }
+    },
+    {
+      "id": "world_geo-057",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "気候",
+      "prompt": "イタリアやギリシャなどの地中海沿岸に広がり、夏は乾燥して冬に雨がやや多い気候は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "夏は日差しが強く乾燥し、冬に比較的雨が降る地中海性気候では、乾燥に強いオリーブやブドウ、柑橘類などの栽培が盛んです。",
+      "choices": [
+        {
+          "value": "西岸海洋性気候",
+          "display": "西岸海洋性気候"
+        },
+        {
+          "value": "温暖湿潤気候",
+          "display": "温暖湿潤気候"
+        },
+        {
+          "value": "地中海性気候",
+          "display": "地中海性気候"
+        }
+      ],
+      "answer": "地中海性気候",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学地理教科書・中学校社会科地図",
+        "sourceFile": "world_geo.json"
+      }
+    },
+    {
+      "id": "world_geo-058",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "気候",
+      "prompt": "イギリスやフランスなど西ヨーロッパの多くに見られ、高緯度でも暖流と風の影響で冬の寒さが穏やかな気候は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "北大西洋海流（暖流）の上を吹く偏西風の影響により、西ヨーロッパは同じ緯度の東アジアや北アメリカ東岸よりも冬が温暖な西岸海洋性気候になります。",
+      "choices": [
+        {
+          "value": "西岸海洋性気候",
+          "display": "西岸海洋性気候"
+        },
+        {
+          "value": "ステップ気候",
+          "display": "ステップ気候"
+        },
+        {
+          "value": "ツンドラ気候",
+          "display": "ツンドラ気候"
+        }
+      ],
+      "answer": "西岸海洋性気候",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学地理教科書・中学校社会科地図",
+        "sourceFile": "world_geo.json"
+      }
+    },
+    {
+      "id": "world_geo-059",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "気候",
+      "prompt": "西ヨーロッパの冬を同じ緯度の他地域より温暖にしている、大西洋を北上する暖流は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "メキシコ湾流に連なる暖流の北大西洋海流と偏西風の働きで、高緯度にあるロンドンやノルウェー沿岸でも冬に海が凍りにくくなっています。",
+      "choices": [
+        {
+          "value": "親潮（千島海流）",
+          "display": "親潮（千島海流）"
+        },
+        {
+          "value": "北大西洋海流",
+          "display": "北大西洋海流"
+        },
+        {
+          "value": "ペルー海流",
+          "display": "ペルー海流"
+        }
+      ],
+      "answer": "北大西洋海流",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学地理教科書・中学校社会科地図",
+        "sourceFile": "world_geo.json"
+      }
+    },
+    {
+      "id": "world_geo-060",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "気候",
+      "prompt": "中緯度の上空を一年中ほぼ西から東へ吹いており、西ヨーロッパの気候にも影響を与える風は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "中緯度帯で一年中ほぼ西から東へ向かって吹く風を偏西風と呼びます。日本付近の天気が西から東へ移り変わりやすいのも偏西風の影響です。",
+      "choices": [
+        {
+          "value": "貿易風",
+          "display": "貿易風"
+        },
+        {
+          "value": "極東風",
+          "display": "極東風"
+        },
+        {
+          "value": "偏西風",
+          "display": "偏西風"
+        }
+      ],
+      "answer": "偏西風",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学地理教科書・中学校社会科地図",
+        "sourceFile": "world_geo.json"
+      }
+    },
+    {
+      "id": "world_geo-061",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "気候",
+      "prompt": "熱帯のうち、雨季と乾季がはっきり分かれ、背の高い草とまばらな木（疎林）が広がる気候は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "サバナ気候（Aw）は熱帯の中で乾季と雨季が明瞭に分かれる気候で、アフリカや南アメリカの一部に見られ、背の高い草原（サバナ）が広がります。",
+      "choices": [
+        {
+          "value": "サバナ気候",
+          "display": "サバナ気候"
+        },
+        {
+          "value": "熱帯雨林気候",
+          "display": "熱帯雨林気候"
+        },
+        {
+          "value": "砂漠気候",
+          "display": "砂漠気候"
+        }
+      ],
+      "answer": "サバナ気候",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学地理教科書・中学校社会科地図",
+        "sourceFile": "world_geo.json"
+      }
+    },
+    {
+      "id": "world_geo-062",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "気候",
+      "prompt": "乾燥帯のうち、わずかな雨が降る短い時期があるため丈の短い草原が広がり、遊牧などが行われる気候は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "ステップ気候（BS）は砂漠気候の周辺などに分布し、短い草が生えるため、モンゴルや中央アジアなどで羊やヤギの遊牧が行われてきました。",
+      "choices": [
+        {
+          "value": "砂漠気候",
+          "display": "砂漠気候"
+        },
+        {
+          "value": "ステップ気候",
+          "display": "ステップ気候"
+        },
+        {
+          "value": "氷雪気候",
+          "display": "氷雪気候"
+        }
+      ],
+      "answer": "ステップ気候",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学地理教科書・中学校社会科地図",
+        "sourceFile": "world_geo.json"
+      }
+    },
+    {
+      "id": "world_geo-063",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "気候",
+      "prompt": "夏は高温で雨が多く冬は比較的低温になる、日本（北海道の大部分を除く）や中国南部などが属する温帯の気候は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "日本や中国南部、アメリカ合衆国東南部などは温暖湿潤気候（Cfa）に属し、夏の十分な高温と降水を生かした稲作などの農業が発達しています。",
+      "choices": [
+        {
+          "value": "地中海性気候",
+          "display": "地中海性気候"
+        },
+        {
+          "value": "西岸海洋性気候",
+          "display": "西岸海洋性気候"
+        },
+        {
+          "value": "温暖湿潤気候",
+          "display": "温暖湿潤気候"
+        }
+      ],
+      "answer": "温暖湿潤気候",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学地理教科書・中学校社会科地図",
+        "sourceFile": "world_geo.json"
+      }
+    },
+    {
+      "id": "world_geo-064",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "気候",
+      "prompt": "日本の太平洋岸に沿って南から北へ流れ、日本の気候を温暖にしている暖流は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "黒潮（日本海流）は日本の南から太平洋側を北上する強い暖流で、寒流の親潮（千島海流）とぶつかる東北沖は豊かな漁場（潮目）になります。",
+      "choices": [
+        {
+          "value": "黒潮（日本海流）",
+          "display": "黒潮（日本海流）"
+        },
+        {
+          "value": "親潮（千島海流）",
+          "display": "親潮（千島海流）"
+        },
+        {
+          "value": "リマン海流",
+          "display": "リマン海流"
+        }
+      ],
+      "answer": "黒潮（日本海流）",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学地理教科書・中学校社会科地図",
+        "sourceFile": "world_geo.json"
+      }
+    },
+    {
+      "id": "world_geo-065",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "気候",
+      "prompt": "ドイツの気候学者ケッペンが気候区分をつくる際に、気温とともに基準に用いた要素は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "ケッペンの気候区分は、植生の分布を手がかりにして、気温と降水量の月別変化などから世界の気候を5つの気候帯に分類したものです。",
+      "choices": [
+        {
+          "value": "風向",
+          "display": "風向"
+        },
+        {
+          "value": "降水量",
+          "display": "降水量"
+        },
+        {
+          "value": "標高",
+          "display": "標高"
+        }
+      ],
+      "answer": "降水量",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校地理総合教科書・地図帳",
+        "sourceFile": "world_geo.json"
+      }
+    },
+    {
+      "id": "world_geo-066",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "気候",
+      "prompt": "赤道付近に形成される低圧帯（熱帯収束帯）に向かって、南北の亜熱帯高圧帯から一年中吹き込む風は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "北半球では北東から、南半球では南東から赤道付近へ吹き込む恒常風を貿易風と呼びます。大航海時代の帆船の航路にも利用されました。",
+      "choices": [
+        {
+          "value": "偏西風",
+          "display": "偏西風"
+        },
+        {
+          "value": "季節風",
+          "display": "季節風"
+        },
+        {
+          "value": "貿易風",
+          "display": "貿易風"
+        }
+      ],
+      "answer": "貿易風",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校地理総合教科書・地図帳",
+        "sourceFile": "world_geo.json"
+      }
+    },
+    {
+      "id": "world_geo-067",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "気候",
+      "prompt": "寒帯のうち、最も暖かい月の平均気温が0℃以上10℃未満で、夏の間だけ地表面の氷がとけてコケ類などが育つ気候は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "ツンドラ気候（ET）は北極海沿岸などに広がり、短い夏には永久凍土の表面がとけて地衣類やコケ類が生育します。",
+      "choices": [
+        {
+          "value": "ツンドラ気候",
+          "display": "ツンドラ気候"
+        },
+        {
+          "value": "氷雪気候",
+          "display": "氷雪気候"
+        },
+        {
+          "value": "亜寒帯湿潤気候",
+          "display": "亜寒帯湿潤気候"
+        }
+      ],
+      "answer": "ツンドラ気候",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校地理総合教科書・地図帳",
+        "sourceFile": "world_geo.json"
+      }
+    },
+    {
+      "id": "world_geo-068",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "気候",
+      "prompt": "寒帯のうち、最も暖かい月の平均気温も0℃未満で、一年中氷や雪におおわれる南極大陸などの気候は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "氷雪気候（EF）は南極大陸の内陸部やグリーンランドの大部分に見られ、一年を通じて氷点下となるため植物はほとんど育ちません。",
+      "choices": [
+        {
+          "value": "ツンドラ気候",
+          "display": "ツンドラ気候"
+        },
+        {
+          "value": "氷雪気候",
+          "display": "氷雪気候"
+        },
+        {
+          "value": "ステップ気候",
+          "display": "ステップ気候"
+        }
+      ],
+      "answer": "氷雪気候",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校地理総合教科書・地図帳",
+        "sourceFile": "world_geo.json"
+      }
+    },
+    {
+      "id": "world_geo-069",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "気候",
+      "prompt": "海から離れた大陸内部に見られ、夏と冬の気温差（年較差）が非常に大きくなる気候の特徴を何という？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "海は温まりにくく冷めにくいため沿岸部は気温差が小さくなりますが、内陸部は夏に暑く冬に厳しい寒さとなりやすい大陸性気候を示します。",
+      "choices": [
+        {
+          "value": "海洋性気候",
+          "display": "海洋性気候"
+        },
+        {
+          "value": "地中海性気候",
+          "display": "地中海性気候"
+        },
+        {
+          "value": "大陸性気候",
+          "display": "大陸性気候"
+        }
+      ],
+      "answer": "大陸性気候",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校地理総合教科書・地図帳",
+        "sourceFile": "world_geo.json"
+      }
+    },
+    {
+      "id": "world_geo-070",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "気候",
+      "prompt": "南アメリカ西岸沖を南から北へ流れ、アタカマ砂漠の形成やアンチョビなどの好漁場に関わる寒流は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "南極方面から北上する冷たいペルー海流（フンボルト海流）は、下層から栄養塩を湧き上がらせて豊かな漁場をつくる一方、沿岸の上昇気流を抑えて砂漠の形成にも関わっています。",
+      "choices": [
+        {
+          "value": "ペルー海流",
+          "display": "ペルー海流"
+        },
+        {
+          "value": "ブラジル海流",
+          "display": "ブラジル海流"
+        },
+        {
+          "value": "北大西洋海流",
+          "display": "北大西洋海流"
+        }
+      ],
+      "answer": "ペルー海流",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校地理総合教科書・地図帳",
+        "sourceFile": "world_geo.json"
+      }
+    },
+    {
+      "id": "world_geo-071",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "気候",
+      "prompt": "熱帯で一年中ほぼ気温が高く、乾季らしい乾季がなく毎月十分な雨が降る気候は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "アマゾン川流域や東南アジアの赤道付近などに分布する熱帯雨林気候（Af）では、背の高い常緑広葉樹が密生する熱帯雨林が広がります。",
+      "choices": [
+        {
+          "value": "サバナ気候",
+          "display": "サバナ気候"
+        },
+        {
+          "value": "熱帯雨林気候",
+          "display": "熱帯雨林気候"
+        },
+        {
+          "value": "砂漠気候",
+          "display": "砂漠気候"
+        }
+      ],
+      "answer": "熱帯雨林気候",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校地理総合教科書・地図帳",
+        "sourceFile": "world_geo.json"
+      }
+    },
+    {
+      "id": "world_geo-072",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "気候",
+      "prompt": "ペルー沖の赤道付近で、数年おきに海面水温が平年より高くなり、世界各地に異常気象をもたらすことがある現象は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "太平洋赤道域の日付変更線付近から南米沿岸にかけて海面水温が高くなる状態をエルニーニョ現象と呼び、世界各地の天候に影響を及ぼすことがあります。",
+      "choices": [
+        {
+          "value": "ヒートアイランド現象",
+          "display": "ヒートアイランド現象"
+        },
+        {
+          "value": "フェーン現象",
+          "display": "フェーン現象"
+        },
+        {
+          "value": "エルニーニョ現象",
+          "display": "エルニーニョ現象"
+        }
+      ],
+      "answer": "エルニーニョ現象",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校地理総合教科書・地図帳",
+        "sourceFile": "world_geo.json"
+      }
+    },
+    {
+      "id": "world_geo-073",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "産業",
+      "prompt": "茶の生産が多く、紅茶の産地として知られるダージリンやアッサムがあるアジアの国は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "インドでは北東部のアッサム地方やヒマラヤ山麓のダージリンなどで茶の栽培が盛んで、日本にも多くの紅茶が輸出されています。",
+      "choices": [
+        {
+          "value": "インド",
+          "display": "インド"
+        },
+        {
+          "value": "モンゴル",
+          "display": "モンゴル"
+        },
+        {
+          "value": "サウジアラビア",
+          "display": "サウジアラビア"
+        }
+      ],
+      "answer": "インド",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学地理教科書・中学校社会科地図",
+        "sourceFile": "world_geo.json"
+      }
+    },
+    {
+      "id": "world_geo-074",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "産業",
+      "prompt": "羊の飼育や鉄鉱石・石炭の輸出が盛んなオセアニアの国は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "オーストラリアは羊毛や牛肉などの畜産物に加え、ピルバラ地域の鉄鉱石や東部の石炭など鉱産資源が豊富で、日本とも貿易上の結びつきが強い国です。",
+      "choices": [
+        {
+          "value": "ニュージーランド",
+          "display": "ニュージーランド"
+        },
+        {
+          "value": "オーストラリア",
+          "display": "オーストラリア"
+        },
+        {
+          "value": "パプアニューギニア",
+          "display": "パプアニューギニア"
+        }
+      ],
+      "answer": "オーストラリア",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学地理教科書・中学校社会科地図",
+        "sourceFile": "world_geo.json"
+      }
+    },
+    {
+      "id": "world_geo-075",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "産業",
+      "prompt": "コーヒー豆やサトウキビの栽培が盛んで、鉄鉱石などの地下資源も豊富な南アメリカの国は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "ブラジルは熱帯・亜熱帯の気候を生かしたコーヒーやサトウキビ、大豆などの農業が盛んで、サトウキビを原料としたバイオエタノールの生産でも知られます。",
+      "choices": [
+        {
+          "value": "チリ",
+          "display": "チリ"
+        },
+        {
+          "value": "カナダ",
+          "display": "カナダ"
+        },
+        {
+          "value": "ブラジル",
+          "display": "ブラジル"
+        }
+      ],
+      "answer": "ブラジル",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学地理教科書・中学校社会科地図",
+        "sourceFile": "world_geo.json"
+      }
+    },
+    {
+      "id": "world_geo-076",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "産業",
+      "prompt": "中央平原などでトウモロコシや大豆などの大規模な農業が行われ、自動車や航空機・ICT産業も発達した北アメリカの国は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "アメリカ合衆国は適地適作による大型機械を使った農業が盛んなほか、航空機やIT・情報通信技術などの先端産業でも世界をリードする国の一つです。",
+      "choices": [
+        {
+          "value": "アメリカ合衆国",
+          "display": "アメリカ合衆国"
+        },
+        {
+          "value": "メキシコ",
+          "display": "メキシコ"
+        },
+        {
+          "value": "ブラジル",
+          "display": "ブラジル"
+        }
+      ],
+      "answer": "アメリカ合衆国",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学地理教科書・中学校社会科地図",
+        "sourceFile": "world_geo.json"
+      }
+    },
+    {
+      "id": "world_geo-077",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "産業",
+      "prompt": "沿岸部に経済特区を設け、「世界の工場」とも呼ばれた東アジアの国は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "中国は1970年代末からの改革開放政策のもと、深センなどの経済特区に外国企業を受け入れて工業化を急速に進めました。",
+      "choices": [
+        {
+          "value": "大韓民国",
+          "display": "大韓民国"
+        },
+        {
+          "value": "中国",
+          "display": "中国"
+        },
+        {
+          "value": "モンゴル",
+          "display": "モンゴル"
+        }
+      ],
+      "answer": "中国",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学地理教科書・中学校社会科地図",
+        "sourceFile": "world_geo.json"
+      }
+    },
+    {
+      "id": "world_geo-078",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "産業",
+      "prompt": "カカオ栽培が農業の大きな柱となっているアフリカの国は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "ギニア湾に面するガーナは高温多湿な気候を生かしたカカオの栽培が盛んで、農業の大きな柱となっています。エジプトやモロッコは北アフリカに位置します。",
+      "choices": [
+        {
+          "value": "ケニア",
+          "display": "ケニア"
+        },
+        {
+          "value": "エチオピア",
+          "display": "エチオピア"
+        },
+        {
+          "value": "ガーナ",
+          "display": "ガーナ"
+        }
+      ],
+      "answer": "ガーナ",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学地理教科書・中学校社会科地図",
+        "sourceFile": "world_geo.json"
+      }
+    },
+    {
+      "id": "world_geo-079",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "産業",
+      "prompt": "干拓地（ポルダー）を広げ、園芸農業や酪農が盛んなヨーロッパの国は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "オランダは国土の多くが低平で、堤防を築いて排水した干拓地（ポルダー）を牧草地や花き栽培、施設園芸などに活用してきました。",
+      "choices": [
+        {
+          "value": "オランダ",
+          "display": "オランダ"
+        },
+        {
+          "value": "デンマーク",
+          "display": "デンマーク"
+        },
+        {
+          "value": "イタリア",
+          "display": "イタリア"
+        }
+      ],
+      "answer": "オランダ",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学地理教科書・中学校社会科地図",
+        "sourceFile": "world_geo.json"
+      }
+    },
+    {
+      "id": "world_geo-080",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "産業",
+      "prompt": "アラビア半島にあり、豊富な原油の埋蔵量と輸出を生かした石油化学工業や経済発展で知られる西アジアの国は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "サウジアラビアはペルシャ湾岸を中心に大規模な油田を有し、原油収入を元手に海水淡水化施設やインフラ整備を進めてきました。",
+      "choices": [
+        {
+          "value": "トルコ",
+          "display": "トルコ"
+        },
+        {
+          "value": "サウジアラビア",
+          "display": "サウジアラビア"
+        },
+        {
+          "value": "ヨルダン",
+          "display": "ヨルダン"
+        }
+      ],
+      "answer": "サウジアラビア",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学地理教科書・中学校社会科地図",
+        "sourceFile": "world_geo.json"
+      }
+    },
+    {
+      "id": "world_geo-081",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "産業",
+      "prompt": "アンデス山脈のふもとに南北に細長い国土をもち、銅の産出やサケ・マスの養殖、ワインの生産などで知られる南アメリカの国は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "チリは世界有数の銅鉱山（チュキカマタなど）を有し、銅が輸出の大きな割合を占めるほか、南北に長い国土の気候差を生かした果実やサケの輸出も盛んです。",
+      "choices": [
+        {
+          "value": "ブラジル",
+          "display": "ブラジル"
+        },
+        {
+          "value": "ウルグアイ",
+          "display": "ウルグアイ"
+        },
+        {
+          "value": "チリ",
+          "display": "チリ"
+        }
+      ],
+      "answer": "チリ",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学地理教科書・中学校社会科地図",
+        "sourceFile": "world_geo.json"
+      }
+    },
+    {
+      "id": "world_geo-082",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "産業",
+      "prompt": "かつて産業革命が起き、現在もロンドンが世界の国際金融センターの一つとして機能しているヨーロッパの国は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "18世紀後半に産業革命が起きたイギリスは、現在ではロンドン（シティなど）の金融業や商業といった第三次産業が経済の中心を担っています。",
+      "choices": [
+        {
+          "value": "イギリス",
+          "display": "イギリス"
+        },
+        {
+          "value": "ドイツ",
+          "display": "ドイツ"
+        },
+        {
+          "value": "ポーランド",
+          "display": "ポーランド"
+        }
+      ],
+      "answer": "イギリス",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学地理教科書・中学校社会科地図",
+        "sourceFile": "world_geo.json"
+      }
+    },
+    {
+      "id": "world_geo-083",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "産業",
+      "prompt": "ルール工業地域を中心に重化学工業や自動車産業が発達し、再生可能エネルギーの導入にも積極的なヨーロッパの国は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "ドイツはルール炭田を基盤に発展したルール工業地域などをもち、自動車や機械・化学製品など高い技術力を生かした工業製品の輸出が盛んです。",
+      "choices": [
+        {
+          "value": "スペイン",
+          "display": "スペイン"
+        },
+        {
+          "value": "ドイツ",
+          "display": "ドイツ"
+        },
+        {
+          "value": "ポルトガル",
+          "display": "ポルトガル"
+        }
+      ],
+      "answer": "ドイツ",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学地理教科書・中学校社会科地図",
+        "sourceFile": "world_geo.json"
+      }
+    },
+    {
+      "id": "world_geo-084",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "産業",
+      "prompt": "航空機産業やワイン生産、原子力発電の割合が高い西ヨーロッパの国は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "フランスはEU（ヨーロッパ連合）の中でも農業生産が盛んな国のひとつであると同時に、エアバス社の拠点（トゥールーズ）などの航空・宇宙産業でも知られています。",
+      "choices": [
+        {
+          "value": "オーストリア",
+          "display": "オーストリア"
+        },
+        {
+          "value": "アイルランド",
+          "display": "アイルランド"
+        },
+        {
+          "value": "フランス",
+          "display": "フランス"
+        }
+      ],
+      "answer": "フランス",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学地理教科書・中学校社会科地図",
+        "sourceFile": "world_geo.json"
+      }
+    },
+    {
+      "id": "world_geo-085",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "産業",
+      "prompt": "精密機械や時計産業、銀行などの金融業で知られ、アルプス山脈の観光資源も豊かなヨーロッパの内陸国は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "資源に乏しく山がちなスイスは、輸送コストの影響を受けにくい時計・精密機械・医薬品などの高付加価値産業や金融業を発展させてきました。",
+      "choices": [
+        {
+          "value": "スイス",
+          "display": "スイス"
+        },
+        {
+          "value": "オランダ",
+          "display": "オランダ"
+        },
+        {
+          "value": "デンマーク",
+          "display": "デンマーク"
+        }
+      ],
+      "answer": "スイス",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学地理教科書・中学校社会科地図",
+        "sourceFile": "world_geo.json"
+      }
+    },
+    {
+      "id": "world_geo-086",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "産業",
+      "prompt": "北海の石油・天然ガスと高い水力発電の割合で知られる北欧の国は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "ノルウェーは国内の電力の大部分を水力発電でまかないつつ、北海油田から採れる石油や天然ガスを輸出しているほか、フィヨルドを生かしたサーモンの養殖も盛んです。",
+      "choices": [
+        {
+          "value": "スウェーデン",
+          "display": "スウェーデン"
+        },
+        {
+          "value": "ノルウェー",
+          "display": "ノルウェー"
+        },
+        {
+          "value": "デンマーク",
+          "display": "デンマーク"
+        }
+      ],
+      "answer": "ノルウェー",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学地理教科書・中学校社会科地図",
+        "sourceFile": "world_geo.json"
+      }
+    },
+    {
+      "id": "world_geo-087",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "産業",
+      "prompt": "東南アジアに位置し、プランテーションで天然ゴムやアブラヤシ（パーム油）の栽培が盛んで、工業化も進んでいる国は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "マレーシアはかつてのゴム園からアブラヤシ農園への転換なども進めつつ、電機・電子機器の生産など工業化も進めてきました。",
+      "choices": [
+        {
+          "value": "モンゴル",
+          "display": "モンゴル"
+        },
+        {
+          "value": "ネパール",
+          "display": "ネパール"
+        },
+        {
+          "value": "マレーシア",
+          "display": "マレーシア"
+        }
+      ],
+      "answer": "マレーシア",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学地理教科書・中学校社会科地図",
+        "sourceFile": "world_geo.json"
+      }
+    },
+    {
+      "id": "world_geo-088",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "産業",
+      "prompt": "英語を学ぶ人材や理系技術者が多く、バンガロールを中心にICT（情報通信技術）やソフトウェア開発が発展した南アジアの国は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「インドのシリコンバレー」とも呼ばれるバンガロールなどでIT産業が急成長したインドは、世界の企業のシステム開発や事務受託を担う存在となっています。",
+      "choices": [
+        {
+          "value": "インド",
+          "display": "インド"
+        },
+        {
+          "value": "バングラデシュ",
+          "display": "バングラデシュ"
+        },
+        {
+          "value": "スリランカ",
+          "display": "スリランカ"
+        }
+      ],
+      "answer": "インド",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学地理教科書・中学校社会科地図",
+        "sourceFile": "world_geo.json"
+      }
+    },
+    {
+      "id": "world_geo-089",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "産業",
+      "prompt": "熱帯や亜熱帯の地域で、茶・コーヒー・天然ゴムなどの輸出用作物を大規模に単一栽培する農園経営は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "プランテーションは欧米などの資本や技術を導入し、現地や周辺の労働力を使って輸出向けの商品作物を大量に栽培する大規模農園のことです。",
+      "choices": [
+        {
+          "value": "混合農業",
+          "display": "混合農業"
+        },
+        {
+          "value": "プランテーション",
+          "display": "プランテーション"
+        },
+        {
+          "value": "焼畑農業",
+          "display": "焼畑農業"
+        }
+      ],
+      "answer": "プランテーション",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校地理総合教科書・地図帳",
+        "sourceFile": "world_geo.json"
+      }
+    },
+    {
+      "id": "world_geo-090",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "産業",
+      "prompt": "アメリカ合衆国カリフォルニア州のサンフランシスコ湾岸南部にあり、多くのIT企業や研究機関が集積する地域は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "スタンフォード大学などの研究機関と企業、投資家が集まり技術革新を生み出すシリコンバレーは、世界のICT産業を牽引する集積地の代表例です。",
+      "choices": [
+        {
+          "value": "ルール工業地域",
+          "display": "ルール工業地域"
+        },
+        {
+          "value": "経済特区",
+          "display": "経済特区"
+        },
+        {
+          "value": "シリコンバレー",
+          "display": "シリコンバレー"
+        }
+      ],
+      "answer": "シリコンバレー",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校地理総合教科書・地図帳",
+        "sourceFile": "world_geo.json"
+      }
+    },
+    {
+      "id": "world_geo-091",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "産業",
+      "prompt": "ヨーロッパ中部などで発達している、ライ麦や飼料作物の栽培と豚・牛などの家畜の飼育を組み合わせて行う農業形態は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "作物の栽培と家畜の飼育を組み合わせ、家畜のふんを肥料に、作物を家畜のえさに利用する混合農業は、ヨーロッパやアメリカ合衆国中西部などで見られます。",
+      "choices": [
+        {
+          "value": "混合農業",
+          "display": "混合農業"
+        },
+        {
+          "value": "遊牧",
+          "display": "遊牧"
+        },
+        {
+          "value": "プランテーション",
+          "display": "プランテーション"
+        }
+      ],
+      "answer": "混合農業",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校地理総合教科書・地図帳",
+        "sourceFile": "world_geo.json"
+      }
+    },
+    {
+      "id": "world_geo-092",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "産業",
+      "prompt": "世界の大都市向けに野菜や花を集中的に育て、新鮮なまま出荷する農業形態は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "大都市の周辺では、輸送時間やコストを抑えて新鮮な生鮮食品を届けるため、狭い土地を高度に利用する近郊農業（園芸農業の一種）が発達しやすいです。",
+      "choices": [
+        {
+          "value": "焼畑農業",
+          "display": "焼畑農業"
+        },
+        {
+          "value": "近郊農業",
+          "display": "近郊農業"
+        },
+        {
+          "value": "企業的牧畜",
+          "display": "企業的牧畜"
+        }
+      ],
+      "answer": "近郊農業",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校地理総合教科書・地図帳",
+        "sourceFile": "world_geo.json"
+      }
+    },
+    {
+      "id": "world_geo-093",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "産業",
+      "prompt": "特定の少数の農産物や鉱産資源の輸出に国の経済が大きく依存し、国際価格の変動を受けやすい経済構造を何という？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "特定の一次産品の輸出に偏ったモノカルチャー経済は、価格の下落や不作が国の収入に大きく影響しやすいため、産業の多角化が課題とされることがあります。",
+      "choices": [
+        {
+          "value": "循環型経済",
+          "display": "循環型経済"
+        },
+        {
+          "value": "計画経済",
+          "display": "計画経済"
+        },
+        {
+          "value": "モノカルチャー経済",
+          "display": "モノカルチャー経済"
+        }
+      ],
+      "answer": "モノカルチャー経済",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校地理総合教科書・地図帳",
+        "sourceFile": "world_geo.json"
+      }
+    },
+    {
+      "id": "world_geo-094",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "産業",
+      "prompt": "乾燥地域や半乾燥地域などで、草や水を求めて羊・ヤギ・ラクダなどの家畜とともに移動しながら暮らす牧畜の形態は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "モンゴルや西アジア・アフリカの乾燥地域などで行われてきた遊牧は、少ない水や草を効率よく利用するための移動型の生活様式です。",
+      "choices": [
+        {
+          "value": "遊牧",
+          "display": "遊牧"
+        },
+        {
+          "value": "酪農",
+          "display": "酪農"
+        },
+        {
+          "value": "企業的牧畜",
+          "display": "企業的牧畜"
+        }
+      ],
+      "answer": "遊牧",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校地理総合教科書・地図帳",
+        "sourceFile": "world_geo.json"
+      }
+    },
+    {
+      "id": "world_geo-095",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "産業",
+      "prompt": "メキシコ北部の国境付近に集まる、輸出向けの組み立て加工工場は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "メキシコ北部の国境地帯に広がるマキラドーラでは、比較的低い人件費を生かして自動車や電子機器などの組み立てを行い、アメリカ合衆国などへ輸出しています。",
+      "choices": [
+        {
+          "value": "プランテーション",
+          "display": "プランテーション"
+        },
+        {
+          "value": "マキラドーラ",
+          "display": "マキラドーラ"
+        },
+        {
+          "value": "アグリビジネス",
+          "display": "アグリビジネス"
+        }
+      ],
+      "answer": "マキラドーラ",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校地理総合教科書・地図帳",
+        "sourceFile": "world_geo.json"
+      }
+    },
+    {
+      "id": "world_geo-096",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "産業",
+      "prompt": "石油の生産量や価格を調整し加盟国の利益を守るために1960年に設立された「石油輸出国機構」の英語略称は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "OPEC（石油輸出国機構）はサウジアラビアやイラン、ベネズエラなどによって設立された組織で、世界の原油市場に大きな影響を与えてきました。",
+      "choices": [
+        {
+          "value": "ASEAN",
+          "display": "ASEAN"
+        },
+        {
+          "value": "OECD",
+          "display": "OECD"
+        },
+        {
+          "value": "OPEC",
+          "display": "OPEC"
+        }
+      ],
+      "answer": "OPEC",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校地理総合教科書・地図帳",
+        "sourceFile": "world_geo.json"
+      }
+    }
+  ]
+}

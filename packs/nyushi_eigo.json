@@ -1,0 +1,7772 @@
+{
+  "schemaVersion": 1,
+  "pack": {
+    "id": "study.content.nyushi_eigo",
+    "version": 1,
+    "title": "高校入試 英語",
+    "mode": "single",
+    "gradeBand": [
+      "中3"
+    ],
+    "settings": {
+      "choiceCount": 3,
+      "shuffleEachPresentation": true
+    },
+    "source": {
+      "path": "content/nyushi_eigo.json",
+      "adoptionStatus": "DONE"
+    }
+  },
+  "items": [
+    {
+      "id": "nyushi_eigo-001",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "時制",
+      "prompt": "Ken ___ TV now.",
+      "meaning": null,
+      "hint": null,
+      "explanation": "nowは現在進行形。",
+      "choices": [
+        {
+          "value": "is watching",
+          "display": "is watching"
+        },
+        {
+          "value": "watches",
+          "display": "watches"
+        },
+        {
+          "value": "watched",
+          "display": "watched"
+        }
+      ],
+      "answer": "is watching",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・時制",
+        "sourceFile": "nyushi_eigo.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo-002",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "時制",
+      "prompt": "She ___ to school by bus.",
+      "meaning": null,
+      "hint": null,
+      "explanation": "習慣は現在形。三人称単数は-s。",
+      "choices": [
+        {
+          "value": "went",
+          "display": "went"
+        },
+        {
+          "value": "going",
+          "display": "going"
+        },
+        {
+          "value": "goes",
+          "display": "goes"
+        }
+      ],
+      "answer": "goes",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・時制",
+        "sourceFile": "nyushi_eigo.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo-003",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "時制",
+      "prompt": "We ___ lunch at noon yesterday.",
+      "meaning": null,
+      "hint": null,
+      "explanation": "yesterdayは過去形。",
+      "choices": [
+        {
+          "value": "having",
+          "display": "having"
+        },
+        {
+          "value": "had",
+          "display": "had"
+        },
+        {
+          "value": "have",
+          "display": "have"
+        }
+      ],
+      "answer": "had",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・時制",
+        "sourceFile": "nyushi_eigo.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo-004",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "時制",
+      "prompt": "By the time we arrived, the movie ___ already started.",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「到着した時までに、映画はすでに始まっていた」という意味です。過去の時点より前を表すのでhadを使います。",
+      "choices": [
+        {
+          "value": "has",
+          "display": "has"
+        },
+        {
+          "value": "had",
+          "display": "had"
+        },
+        {
+          "value": "will have",
+          "display": "will have"
+        }
+      ],
+      "answer": "had",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・時制",
+        "sourceFile": "nyushi_eigo.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo-005",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "時制",
+      "prompt": "It ___ in Sapporo in winter.",
+      "meaning": null,
+      "hint": null,
+      "explanation": "自然の習慣は現在形。",
+      "choices": [
+        {
+          "value": "snowed",
+          "display": "snowed"
+        },
+        {
+          "value": "snowing",
+          "display": "snowing"
+        },
+        {
+          "value": "snows",
+          "display": "snows"
+        }
+      ],
+      "answer": "snows",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・時制",
+        "sourceFile": "nyushi_eigo.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo-006",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "時制",
+      "prompt": "My brother ___ Kyoto next month.",
+      "meaning": null,
+      "hint": null,
+      "explanation": "next monthはwill+原形。",
+      "choices": [
+        {
+          "value": "visits",
+          "display": "visits"
+        },
+        {
+          "value": "will visit",
+          "display": "will visit"
+        },
+        {
+          "value": "visited",
+          "display": "visited"
+        }
+      ],
+      "answer": "will visit",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・時制",
+        "sourceFile": "nyushi_eigo.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo-007",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "時制",
+      "prompt": "Look! The train ___ .",
+      "meaning": null,
+      "hint": null,
+      "explanation": "今まさに近づく動作は進行形。",
+      "choices": [
+        {
+          "value": "is coming",
+          "display": "is coming"
+        },
+        {
+          "value": "comes",
+          "display": "comes"
+        },
+        {
+          "value": "came",
+          "display": "came"
+        }
+      ],
+      "answer": "is coming",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・時制",
+        "sourceFile": "nyushi_eigo.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo-008",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "時制",
+      "prompt": "I ___ my room yesterday after school.",
+      "meaning": null,
+      "hint": null,
+      "explanation": "yesterdayは過去形。",
+      "choices": [
+        {
+          "value": "clean",
+          "display": "clean"
+        },
+        {
+          "value": "cleaning",
+          "display": "cleaning"
+        },
+        {
+          "value": "cleaned",
+          "display": "cleaned"
+        }
+      ],
+      "answer": "cleaned",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・時制",
+        "sourceFile": "nyushi_eigo.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo-009",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "時制",
+      "prompt": "She always ___ early in the morning.",
+      "meaning": null,
+      "hint": null,
+      "explanation": "alwaysは現在形。",
+      "choices": [
+        {
+          "value": "getting up",
+          "display": "getting up"
+        },
+        {
+          "value": "gets up",
+          "display": "gets up"
+        },
+        {
+          "value": "got up",
+          "display": "got up"
+        }
+      ],
+      "answer": "gets up",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・時制",
+        "sourceFile": "nyushi_eigo.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo-010",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "時制",
+      "prompt": "Yesterday at eight, Tom ___ breakfast.",
+      "meaning": null,
+      "hint": null,
+      "explanation": "過去の時点の進行は過去進行形。",
+      "choices": [
+        {
+          "value": "was eating",
+          "display": "was eating"
+        },
+        {
+          "value": "is eating",
+          "display": "is eating"
+        },
+        {
+          "value": "eats",
+          "display": "eats"
+        }
+      ],
+      "answer": "was eating",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・時制",
+        "sourceFile": "nyushi_eigo.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo-011",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "時制",
+      "prompt": "We ___ not watch TV on weekdays.",
+      "meaning": null,
+      "hint": null,
+      "explanation": "否定の現在形はdo not。",
+      "choices": [
+        {
+          "value": "did",
+          "display": "did"
+        },
+        {
+          "value": "doing",
+          "display": "doing"
+        },
+        {
+          "value": "do",
+          "display": "do"
+        }
+      ],
+      "answer": "do",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・時制",
+        "sourceFile": "nyushi_eigo.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo-012",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "時制",
+      "prompt": "He ___ going to the dentist tomorrow.",
+      "meaning": null,
+      "hint": null,
+      "explanation": "現在進行形は、tomorrowのような未来の時を表す語とともに確定した予定を表せる。",
+      "choices": [
+        {
+          "value": "are",
+          "display": "are"
+        },
+        {
+          "value": "is",
+          "display": "is"
+        },
+        {
+          "value": "were",
+          "display": "were"
+        }
+      ],
+      "answer": "is",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・時制",
+        "sourceFile": "nyushi_eigo.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo-013",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "時制",
+      "prompt": "My brother ___ his room every Saturday.",
+      "meaning": null,
+      "hint": null,
+      "explanation": "主語が三人称単数で、every Saturdayが表す習慣なので現在形に-sを付けます。",
+      "choices": [
+        {
+          "value": "clean",
+          "display": "clean"
+        },
+        {
+          "value": "cleans",
+          "display": "cleans"
+        },
+        {
+          "value": "cleaned",
+          "display": "cleaned"
+        }
+      ],
+      "answer": "cleans",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・時制",
+        "sourceFile": "nyushi_eigo.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo-014",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "時制",
+      "prompt": "They ___ English since last year.",
+      "meaning": null,
+      "hint": null,
+      "explanation": "sinceは現在完了。※時制の総合",
+      "choices": [
+        {
+          "value": "studied",
+          "display": "studied"
+        },
+        {
+          "value": "study",
+          "display": "study"
+        },
+        {
+          "value": "have studied",
+          "display": "have studied"
+        }
+      ],
+      "answer": "have studied",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・時制",
+        "sourceFile": "nyushi_eigo.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo-015",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "比較",
+      "prompt": "Tom is ___ than Ken.",
+      "meaning": null,
+      "hint": null,
+      "explanation": "二人比較は比較級-er。",
+      "choices": [
+        {
+          "value": "more tall",
+          "display": "more tall"
+        },
+        {
+          "value": "taller",
+          "display": "taller"
+        },
+        {
+          "value": "tallest",
+          "display": "tallest"
+        }
+      ],
+      "answer": "taller",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・比較",
+        "sourceFile": "nyushi_eigo.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo-016",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "比較",
+      "prompt": "This is the ___ river in Japan.",
+      "meaning": null,
+      "hint": null,
+      "explanation": "三者以上で最上級the -est。",
+      "choices": [
+        {
+          "value": "longest",
+          "display": "longest"
+        },
+        {
+          "value": "longer",
+          "display": "longer"
+        },
+        {
+          "value": "most long",
+          "display": "most long"
+        }
+      ],
+      "answer": "longest",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・比較",
+        "sourceFile": "nyushi_eigo.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo-017",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "比較",
+      "prompt": "My bag is as ___ as yours.",
+      "meaning": null,
+      "hint": null,
+      "explanation": "as〜asは原級。",
+      "choices": [
+        {
+          "value": "heavier",
+          "display": "heavier"
+        },
+        {
+          "value": "heaviest",
+          "display": "heaviest"
+        },
+        {
+          "value": "heavy",
+          "display": "heavy"
+        }
+      ],
+      "answer": "heavy",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・比較",
+        "sourceFile": "nyushi_eigo.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo-018",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "比較",
+      "prompt": "Today is ___ than yesterday.",
+      "meaning": null,
+      "hint": null,
+      "explanation": "比較級は-er than。",
+      "choices": [
+        {
+          "value": "cold",
+          "display": "cold"
+        },
+        {
+          "value": "colder",
+          "display": "colder"
+        },
+        {
+          "value": "coldest",
+          "display": "coldest"
+        }
+      ],
+      "answer": "colder",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・比較",
+        "sourceFile": "nyushi_eigo.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo-019",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "比較",
+      "prompt": "She runs ___ of the three.",
+      "meaning": null,
+      "hint": null,
+      "explanation": "最上級+of the three。",
+      "choices": [
+        {
+          "value": "fastest",
+          "display": "fastest"
+        },
+        {
+          "value": "faster",
+          "display": "faster"
+        },
+        {
+          "value": "fast",
+          "display": "fast"
+        }
+      ],
+      "answer": "fastest",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・比較",
+        "sourceFile": "nyushi_eigo.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo-020",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "比較",
+      "prompt": "No other runner in my class is ___ than Ken.",
+      "meaning": null,
+      "hint": null,
+      "explanation": "thanがある比較の文なので、fastの比較級fasterを使います。",
+      "choices": [
+        {
+          "value": "fast",
+          "display": "fast"
+        },
+        {
+          "value": "faster",
+          "display": "faster"
+        },
+        {
+          "value": "fastest",
+          "display": "fastest"
+        }
+      ],
+      "answer": "faster",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・比較",
+        "sourceFile": "nyushi_eigo.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo-021",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "比較",
+      "prompt": "My school is ___ from here than the library is.",
+      "meaning": null,
+      "hint": null,
+      "explanation": "than がある距離の比較で、far の比較級 farther を使う。",
+      "choices": [
+        {
+          "value": "far",
+          "display": "far"
+        },
+        {
+          "value": "farther",
+          "display": "farther"
+        },
+        {
+          "value": "farthest",
+          "display": "farthest"
+        }
+      ],
+      "answer": "farther",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・比較",
+        "sourceFile": "nyushi_eigo.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo-022",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "比較",
+      "prompt": "He is the ___ boy in our class.",
+      "meaning": null,
+      "hint": null,
+      "explanation": "最上級the kindest。",
+      "choices": [
+        {
+          "value": "kindest",
+          "display": "kindest"
+        },
+        {
+          "value": "kinder",
+          "display": "kinder"
+        },
+        {
+          "value": "kind",
+          "display": "kind"
+        }
+      ],
+      "answer": "kindest",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・比較",
+        "sourceFile": "nyushi_eigo.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo-023",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "比較",
+      "prompt": "Your answer is not as ___ as mine.",
+      "meaning": null,
+      "hint": null,
+      "explanation": "as〜asの原級はgood。",
+      "choices": [
+        {
+          "value": "better",
+          "display": "better"
+        },
+        {
+          "value": "best",
+          "display": "best"
+        },
+        {
+          "value": "good",
+          "display": "good"
+        }
+      ],
+      "answer": "good",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・比較",
+        "sourceFile": "nyushi_eigo.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo-024",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "比較",
+      "prompt": "Mt. Fuji is ___ than this hill.",
+      "meaning": null,
+      "hint": null,
+      "explanation": "hillとの比較は比較級。",
+      "choices": [
+        {
+          "value": "more high",
+          "display": "more high"
+        },
+        {
+          "value": "higher",
+          "display": "higher"
+        },
+        {
+          "value": "highest",
+          "display": "highest"
+        }
+      ],
+      "answer": "higher",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・比較",
+        "sourceFile": "nyushi_eigo.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo-025",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "比較",
+      "prompt": "She speaks English ___ than before.",
+      "meaning": null,
+      "hint": null,
+      "explanation": "wellの比較級はbetter。",
+      "choices": [
+        {
+          "value": "better",
+          "display": "better"
+        },
+        {
+          "value": "best",
+          "display": "best"
+        },
+        {
+          "value": "good",
+          "display": "good"
+        }
+      ],
+      "answer": "better",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・比較",
+        "sourceFile": "nyushi_eigo.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo-026",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "比較",
+      "prompt": "This book is ___ interesting than that.",
+      "meaning": null,
+      "hint": null,
+      "explanation": "interestingはmore interesting。",
+      "choices": [
+        {
+          "value": "most",
+          "display": "most"
+        },
+        {
+          "value": "much",
+          "display": "much"
+        },
+        {
+          "value": "more",
+          "display": "more"
+        }
+      ],
+      "answer": "more",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・比較",
+        "sourceFile": "nyushi_eigo.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo-027",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "比較",
+      "prompt": "Winter is the ___ season here.",
+      "meaning": null,
+      "hint": null,
+      "explanation": "季節の中で最上級。",
+      "choices": [
+        {
+          "value": "cold",
+          "display": "cold"
+        },
+        {
+          "value": "coldest",
+          "display": "coldest"
+        },
+        {
+          "value": "colder",
+          "display": "colder"
+        }
+      ],
+      "answer": "coldest",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・比較",
+        "sourceFile": "nyushi_eigo.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo-028",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "受け身",
+      "prompt": "These pictures ___ by Tom.",
+      "meaning": null,
+      "hint": null,
+      "explanation": "主語のThese picturesは複数で過去の受け身なので、wereと過去分詞takenを使います。",
+      "choices": [
+        {
+          "value": "took",
+          "display": "took"
+        },
+        {
+          "value": "were taken",
+          "display": "were taken"
+        },
+        {
+          "value": "are taking",
+          "display": "are taking"
+        }
+      ],
+      "answer": "were taken",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・受け身",
+        "sourceFile": "nyushi_eigo.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo-029",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "受け身",
+      "prompt": "This camera ___ in Japan.",
+      "meaning": null,
+      "hint": null,
+      "explanation": "製品は「作られる」。",
+      "choices": [
+        {
+          "value": "makes",
+          "display": "makes"
+        },
+        {
+          "value": "made",
+          "display": "made"
+        },
+        {
+          "value": "is made",
+          "display": "is made"
+        }
+      ],
+      "answer": "is made",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・受け身",
+        "sourceFile": "nyushi_eigo.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo-030",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "受け身",
+      "prompt": "The tickets ___ by the ticket office online last night.",
+      "meaning": null,
+      "hint": null,
+      "explanation": "チケットは売られる側で、last nightは過去なので過去形の受け身were soldです。",
+      "choices": [
+        {
+          "value": "sold",
+          "display": "sold"
+        },
+        {
+          "value": "were sold",
+          "display": "were sold"
+        },
+        {
+          "value": "are selling",
+          "display": "are selling"
+        }
+      ],
+      "answer": "were sold",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・受け身",
+        "sourceFile": "nyushi_eigo.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo-031",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "受け身",
+      "prompt": "The mail ___ at noon every day.",
+      "meaning": null,
+      "hint": null,
+      "explanation": "郵便物は配達される側で、毎日のことなので現在形の受け身is deliveredです。",
+      "choices": [
+        {
+          "value": "delivers",
+          "display": "delivers"
+        },
+        {
+          "value": "is delivered",
+          "display": "is delivered"
+        },
+        {
+          "value": "was delivered",
+          "display": "was delivered"
+        }
+      ],
+      "answer": "is delivered",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・受け身",
+        "sourceFile": "nyushi_eigo.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo-032",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "受け身",
+      "prompt": "The song ___ on the radio now.",
+      "meaning": null,
+      "hint": null,
+      "explanation": "今まさにされている進行形の受け身。",
+      "choices": [
+        {
+          "value": "is sung",
+          "display": "is sung"
+        },
+        {
+          "value": "sang",
+          "display": "sang"
+        },
+        {
+          "value": "is being sung",
+          "display": "is being sung"
+        }
+      ],
+      "answer": "is being sung",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・受け身",
+        "sourceFile": "nyushi_eigo.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo-033",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "受け身",
+      "prompt": "The letter ___ tomorrow.",
+      "meaning": null,
+      "hint": null,
+      "explanation": "未来の受け身will be+過去分詞。",
+      "choices": [
+        {
+          "value": "sends",
+          "display": "sends"
+        },
+        {
+          "value": "will be sent",
+          "display": "will be sent"
+        },
+        {
+          "value": "will send",
+          "display": "will send"
+        }
+      ],
+      "answer": "will be sent",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・受け身",
+        "sourceFile": "nyushi_eigo.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo-034",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "受け身",
+      "prompt": "The old bridge ___ in 1960.",
+      "meaning": null,
+      "hint": null,
+      "explanation": "橋は建てられる側で、1960年のことなので過去形の受け身was builtです。",
+      "choices": [
+        {
+          "value": "built",
+          "display": "built"
+        },
+        {
+          "value": "was built",
+          "display": "was built"
+        },
+        {
+          "value": "is building",
+          "display": "is building"
+        }
+      ],
+      "answer": "was built",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・受け身",
+        "sourceFile": "nyushi_eigo.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo-035",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "受け身",
+      "prompt": "Computers ___ in our daily life.",
+      "meaning": null,
+      "hint": null,
+      "explanation": "物は「使われる」受け身。",
+      "choices": [
+        {
+          "value": "use",
+          "display": "use"
+        },
+        {
+          "value": "used",
+          "display": "used"
+        },
+        {
+          "value": "are used",
+          "display": "are used"
+        }
+      ],
+      "answer": "are used",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・受け身",
+        "sourceFile": "nyushi_eigo.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo-036",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "受け身",
+      "prompt": "The cake ___ by my mother.",
+      "meaning": null,
+      "hint": null,
+      "explanation": "手作りケーキは「作られた」。",
+      "choices": [
+        {
+          "value": "makes",
+          "display": "makes"
+        },
+        {
+          "value": "was made",
+          "display": "was made"
+        },
+        {
+          "value": "made",
+          "display": "made"
+        }
+      ],
+      "answer": "was made",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・受け身",
+        "sourceFile": "nyushi_eigo.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo-037",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "受け身",
+      "prompt": "This book ___ by many students.",
+      "meaning": null,
+      "hint": null,
+      "explanation": "本は「読まれる」。readの過去分詞read。",
+      "choices": [
+        {
+          "value": "is read",
+          "display": "is read"
+        },
+        {
+          "value": "reads",
+          "display": "reads"
+        },
+        {
+          "value": "read",
+          "display": "read"
+        }
+      ],
+      "answer": "is read",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・受け身",
+        "sourceFile": "nyushi_eigo.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo-038",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "受け身",
+      "prompt": "The problem ___ at the meeting.",
+      "meaning": null,
+      "hint": null,
+      "explanation": "問題は「議論された」。",
+      "choices": [
+        {
+          "value": "discussed",
+          "display": "discussed"
+        },
+        {
+          "value": "discusses",
+          "display": "discusses"
+        },
+        {
+          "value": "was discussed",
+          "display": "was discussed"
+        }
+      ],
+      "answer": "was discussed",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・受け身",
+        "sourceFile": "nyushi_eigo.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo-039",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "受け身",
+      "prompt": "French ___ in Canada, too.",
+      "meaning": null,
+      "hint": null,
+      "explanation": "言語の受け身。",
+      "choices": [
+        {
+          "value": "spoke",
+          "display": "spoke"
+        },
+        {
+          "value": "is spoken",
+          "display": "is spoken"
+        },
+        {
+          "value": "speaks",
+          "display": "speaks"
+        }
+      ],
+      "answer": "is spoken",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・受け身",
+        "sourceFile": "nyushi_eigo.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo-040",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "受け身",
+      "prompt": "The door ___ by the guard at noon.",
+      "meaning": null,
+      "hint": null,
+      "explanation": "到着時すでに施された状態。",
+      "choices": [
+        {
+          "value": "was locked",
+          "display": "was locked"
+        },
+        {
+          "value": "locked",
+          "display": "locked"
+        },
+        {
+          "value": "locks",
+          "display": "locks"
+        }
+      ],
+      "answer": "was locked",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・受け身",
+        "sourceFile": "nyushi_eigo.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo-041",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "受け身",
+      "prompt": "Emails ___ every day.",
+      "meaning": null,
+      "hint": null,
+      "explanation": "習慣的に「チェックされる」。",
+      "choices": [
+        {
+          "value": "check",
+          "display": "check"
+        },
+        {
+          "value": "checked",
+          "display": "checked"
+        },
+        {
+          "value": "are checked",
+          "display": "are checked"
+        }
+      ],
+      "answer": "are checked",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・受け身",
+        "sourceFile": "nyushi_eigo.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo-042",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "現在完了",
+      "prompt": "I have ___ this movie twice.",
+      "meaning": null,
+      "hint": null,
+      "explanation": "have+過去分詞で経験。",
+      "choices": [
+        {
+          "value": "see",
+          "display": "see"
+        },
+        {
+          "value": "seen",
+          "display": "seen"
+        },
+        {
+          "value": "saw",
+          "display": "saw"
+        }
+      ],
+      "answer": "seen",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・現在完了",
+        "sourceFile": "nyushi_eigo.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo-043",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "現在完了",
+      "prompt": "We have ___ the museum twice.",
+      "meaning": null,
+      "hint": null,
+      "explanation": "現在完了形はhaveの後に過去分詞を置きます。visitの過去分詞はvisitedです。",
+      "choices": [
+        {
+          "value": "visit",
+          "display": "visit"
+        },
+        {
+          "value": "visited",
+          "display": "visited"
+        },
+        {
+          "value": "visiting",
+          "display": "visiting"
+        }
+      ],
+      "answer": "visited",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・現在完了",
+        "sourceFile": "nyushi_eigo.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo-044",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "現在完了",
+      "prompt": "We have already ___ lunch.",
+      "meaning": null,
+      "hint": null,
+      "explanation": "already+完了で「もう〜した」。",
+      "choices": [
+        {
+          "value": "have",
+          "display": "have"
+        },
+        {
+          "value": "having",
+          "display": "having"
+        },
+        {
+          "value": "had",
+          "display": "had"
+        }
+      ],
+      "answer": "had",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・現在完了",
+        "sourceFile": "nyushi_eigo.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo-045",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "現在完了",
+      "prompt": "Has she ever ___ a horse?",
+      "meaning": null,
+      "hint": null,
+      "explanation": "現在完了形はhasの後に過去分詞を置きます。rideの過去分詞はriddenです。",
+      "choices": [
+        {
+          "value": "ride",
+          "display": "ride"
+        },
+        {
+          "value": "rode",
+          "display": "rode"
+        },
+        {
+          "value": "ridden",
+          "display": "ridden"
+        }
+      ],
+      "answer": "ridden",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・現在完了",
+        "sourceFile": "nyushi_eigo.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo-046",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "現在完了",
+      "prompt": "He has not ___ his homework yet.",
+      "meaning": null,
+      "hint": null,
+      "explanation": "yetは否定の現在完了。",
+      "choices": [
+        {
+          "value": "finished",
+          "display": "finished"
+        },
+        {
+          "value": "finishes",
+          "display": "finishes"
+        },
+        {
+          "value": "finish",
+          "display": "finish"
+        }
+      ],
+      "answer": "finished",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・現在完了",
+        "sourceFile": "nyushi_eigo.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo-047",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "現在完了",
+      "prompt": "They have been friends ___ ten years.",
+      "meaning": null,
+      "hint": null,
+      "explanation": "継続のfor ten years。",
+      "choices": [
+        {
+          "value": "since",
+          "display": "since"
+        },
+        {
+          "value": "during",
+          "display": "during"
+        },
+        {
+          "value": "for",
+          "display": "for"
+        }
+      ],
+      "answer": "for",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・現在完了",
+        "sourceFile": "nyushi_eigo.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo-048",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "現在完了",
+      "prompt": "Have you ___ of this author?",
+      "meaning": null,
+      "hint": null,
+      "explanation": "現在完了形はhaveの後に過去分詞を置きます。hearの過去分詞はheardです。",
+      "choices": [
+        {
+          "value": "hear",
+          "display": "hear"
+        },
+        {
+          "value": "heard",
+          "display": "heard"
+        },
+        {
+          "value": "hearing",
+          "display": "hearing"
+        }
+      ],
+      "answer": "heard",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・現在完了",
+        "sourceFile": "nyushi_eigo.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo-049",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "現在完了",
+      "prompt": "My father has ___ in Osaka.",
+      "meaning": null,
+      "hint": null,
+      "explanation": "今も続く職場での経験・継続。",
+      "choices": [
+        {
+          "value": "worked",
+          "display": "worked"
+        },
+        {
+          "value": "works",
+          "display": "works"
+        },
+        {
+          "value": "work",
+          "display": "work"
+        }
+      ],
+      "answer": "worked",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・現在完了",
+        "sourceFile": "nyushi_eigo.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo-050",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "現在完了",
+      "prompt": "Has she ___ her keys?",
+      "meaning": null,
+      "hint": null,
+      "explanation": "完了疑問文。",
+      "choices": [
+        {
+          "value": "lose",
+          "display": "lose"
+        },
+        {
+          "value": "loses",
+          "display": "loses"
+        },
+        {
+          "value": "lost",
+          "display": "lost"
+        }
+      ],
+      "answer": "lost",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・現在完了",
+        "sourceFile": "nyushi_eigo.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo-051",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "現在完了",
+      "prompt": "We have ___ the room clean.",
+      "meaning": null,
+      "hint": null,
+      "explanation": "keepの過去分詞kept。",
+      "choices": [
+        {
+          "value": "keeping",
+          "display": "keeping"
+        },
+        {
+          "value": "kept",
+          "display": "kept"
+        },
+        {
+          "value": "keep",
+          "display": "keep"
+        }
+      ],
+      "answer": "kept",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・現在完了",
+        "sourceFile": "nyushi_eigo.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo-052",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "現在完了",
+      "prompt": "He has never ___ a piano.",
+      "meaning": null,
+      "hint": null,
+      "explanation": "never+経験否定。",
+      "choices": [
+        {
+          "value": "played",
+          "display": "played"
+        },
+        {
+          "value": "plays",
+          "display": "plays"
+        },
+        {
+          "value": "play",
+          "display": "play"
+        }
+      ],
+      "answer": "played",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・現在完了",
+        "sourceFile": "nyushi_eigo.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo-053",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "現在完了",
+      "prompt": "I've known Maya ___ we were children.",
+      "meaning": null,
+      "hint": null,
+      "explanation": "sinceの後には、知り合いになった時点を表す節が続きます。",
+      "choices": [
+        {
+          "value": "for",
+          "display": "for"
+        },
+        {
+          "value": "since",
+          "display": "since"
+        },
+        {
+          "value": "during",
+          "display": "during"
+        }
+      ],
+      "answer": "since",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・現在完了",
+        "sourceFile": "nyushi_eigo.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo-054",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "現在完了",
+      "prompt": "They have ___ many countries.",
+      "meaning": null,
+      "hint": null,
+      "explanation": "これまでの経験。",
+      "choices": [
+        {
+          "value": "visiting",
+          "display": "visiting"
+        },
+        {
+          "value": "visited",
+          "display": "visited"
+        },
+        {
+          "value": "visit",
+          "display": "visit"
+        }
+      ],
+      "answer": "visited",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・現在完了",
+        "sourceFile": "nyushi_eigo.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo-055",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "現在完了",
+      "prompt": "It has ___ snowing since morning.",
+      "meaning": null,
+      "hint": null,
+      "explanation": "現在完了進行形はhas beenの後に動詞の-ing形を置きます。",
+      "choices": [
+        {
+          "value": "be",
+          "display": "be"
+        },
+        {
+          "value": "been",
+          "display": "been"
+        },
+        {
+          "value": "being",
+          "display": "being"
+        }
+      ],
+      "answer": "been",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・現在完了",
+        "sourceFile": "nyushi_eigo.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo-056",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "不定詞と動名詞",
+      "prompt": "I want ___ a doctor.",
+      "meaning": null,
+      "hint": null,
+      "explanation": "wantの後はto不定詞。",
+      "choices": [
+        {
+          "value": "be",
+          "display": "be"
+        },
+        {
+          "value": "being",
+          "display": "being"
+        },
+        {
+          "value": "to be",
+          "display": "to be"
+        }
+      ],
+      "answer": "to be",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・不定詞",
+        "sourceFile": "nyushi_eigo.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo-057",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "不定詞と動名詞",
+      "prompt": "She enjoys ___ tennis.",
+      "meaning": null,
+      "hint": null,
+      "explanation": "enjoyの後は動名詞。",
+      "choices": [
+        {
+          "value": "play",
+          "display": "play"
+        },
+        {
+          "value": "playing",
+          "display": "playing"
+        },
+        {
+          "value": "to play",
+          "display": "to play"
+        }
+      ],
+      "answer": "playing",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・動名詞",
+        "sourceFile": "nyushi_eigo.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo-058",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "不定詞と動名詞",
+      "prompt": "It is important ___ breakfast.",
+      "meaning": null,
+      "hint": null,
+      "explanation": "形容詞+to不定詞の構文。",
+      "choices": [
+        {
+          "value": "to eat",
+          "display": "to eat"
+        },
+        {
+          "value": "eat",
+          "display": "eat"
+        },
+        {
+          "value": "eating",
+          "display": "eating"
+        }
+      ],
+      "answer": "to eat",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・不定詞",
+        "sourceFile": "nyushi_eigo.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo-059",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "不定詞と動名詞",
+      "prompt": "He decided ___ abroad.",
+      "meaning": null,
+      "hint": null,
+      "explanation": "decide to do。",
+      "choices": [
+        {
+          "value": "going",
+          "display": "going"
+        },
+        {
+          "value": "go",
+          "display": "go"
+        },
+        {
+          "value": "to go",
+          "display": "to go"
+        }
+      ],
+      "answer": "to go",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・不定詞",
+        "sourceFile": "nyushi_eigo.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo-060",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "不定詞と動名詞",
+      "prompt": "Thank you for ___ me.",
+      "meaning": null,
+      "hint": null,
+      "explanation": "forの後は動名詞。",
+      "choices": [
+        {
+          "value": "to help",
+          "display": "to help"
+        },
+        {
+          "value": "helping",
+          "display": "helping"
+        },
+        {
+          "value": "help",
+          "display": "help"
+        }
+      ],
+      "answer": "helping",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・動名詞",
+        "sourceFile": "nyushi_eigo.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo-061",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "不定詞と動名詞",
+      "prompt": "I am glad ___ you.",
+      "meaning": null,
+      "hint": null,
+      "explanation": "glad to do。",
+      "choices": [
+        {
+          "value": "to see",
+          "display": "to see"
+        },
+        {
+          "value": "seeing",
+          "display": "seeing"
+        },
+        {
+          "value": "see",
+          "display": "see"
+        }
+      ],
+      "answer": "to see",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・不定詞",
+        "sourceFile": "nyushi_eigo.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo-062",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "不定詞と動名詞",
+      "prompt": "Would you mind ___ the door?",
+      "meaning": null,
+      "hint": null,
+      "explanation": "mindの後は動名詞。",
+      "choices": [
+        {
+          "value": "close",
+          "display": "close"
+        },
+        {
+          "value": "to close",
+          "display": "to close"
+        },
+        {
+          "value": "closing",
+          "display": "closing"
+        }
+      ],
+      "answer": "closing",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・動名詞",
+        "sourceFile": "nyushi_eigo.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo-063",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "不定詞と動名詞",
+      "prompt": "She plans ___ Kyoto.",
+      "meaning": null,
+      "hint": null,
+      "explanation": "plan to do。",
+      "choices": [
+        {
+          "value": "visit",
+          "display": "visit"
+        },
+        {
+          "value": "to visit",
+          "display": "to visit"
+        },
+        {
+          "value": "visiting",
+          "display": "visiting"
+        }
+      ],
+      "answer": "to visit",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・不定詞",
+        "sourceFile": "nyushi_eigo.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo-064",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "不定詞と動名詞",
+      "prompt": "He decided ___ his bicycle.",
+      "meaning": null,
+      "hint": null,
+      "explanation": "decideの後ろにはto不定詞を置きます。",
+      "choices": [
+        {
+          "value": "repair",
+          "display": "repair"
+        },
+        {
+          "value": "to repair",
+          "display": "to repair"
+        },
+        {
+          "value": "repairing",
+          "display": "repairing"
+        }
+      ],
+      "answer": "to repair",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・動名詞",
+        "sourceFile": "nyushi_eigo.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo-065",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "不定詞と動名詞",
+      "prompt": "I hope ___ the exam.",
+      "meaning": null,
+      "hint": null,
+      "explanation": "hope to do。",
+      "choices": [
+        {
+          "value": "passing",
+          "display": "passing"
+        },
+        {
+          "value": "pass",
+          "display": "pass"
+        },
+        {
+          "value": "to pass",
+          "display": "to pass"
+        }
+      ],
+      "answer": "to pass",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・不定詞",
+        "sourceFile": "nyushi_eigo.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo-066",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "不定詞と動名詞",
+      "prompt": "She suggested ___ for a walk.",
+      "meaning": null,
+      "hint": null,
+      "explanation": "suggestの後ろには動名詞を置きます。",
+      "choices": [
+        {
+          "value": "go",
+          "display": "go"
+        },
+        {
+          "value": "to go",
+          "display": "to go"
+        },
+        {
+          "value": "going",
+          "display": "going"
+        }
+      ],
+      "answer": "going",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・動名詞",
+        "sourceFile": "nyushi_eigo.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo-067",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "不定詞と動名詞",
+      "prompt": "It is important ___ enough water.",
+      "meaning": null,
+      "hint": null,
+      "explanation": "It is important to ... の形ではto不定詞を使います。",
+      "choices": [
+        {
+          "value": "drink",
+          "display": "drink"
+        },
+        {
+          "value": "to drink",
+          "display": "to drink"
+        },
+        {
+          "value": "drinking",
+          "display": "drinking"
+        }
+      ],
+      "answer": "to drink",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・不定詞",
+        "sourceFile": "nyushi_eigo.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo-068",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "不定詞と動名詞",
+      "prompt": "I practice ___ the piano.",
+      "meaning": null,
+      "hint": null,
+      "explanation": "practiceの後は動名詞。",
+      "choices": [
+        {
+          "value": "to play",
+          "display": "to play"
+        },
+        {
+          "value": "play",
+          "display": "play"
+        },
+        {
+          "value": "playing",
+          "display": "playing"
+        }
+      ],
+      "answer": "playing",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・動名詞",
+        "sourceFile": "nyushi_eigo.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo-069",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "不定詞と動名詞",
+      "prompt": "She taught me ___ a cake.",
+      "meaning": null,
+      "hint": null,
+      "explanation": "teach+人+to do。",
+      "choices": [
+        {
+          "value": "bake",
+          "display": "bake"
+        },
+        {
+          "value": "to bake",
+          "display": "to bake"
+        },
+        {
+          "value": "baking",
+          "display": "baking"
+        }
+      ],
+      "answer": "to bake",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・不定詞",
+        "sourceFile": "nyushi_eigo.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo-070",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "分詞",
+      "prompt": "The ___ girl is my sister.",
+      "meaning": null,
+      "hint": null,
+      "explanation": "人を修飾する現在分詞。",
+      "choices": [
+        {
+          "value": "smiling",
+          "display": "smiling"
+        },
+        {
+          "value": "smiled",
+          "display": "smiled"
+        },
+        {
+          "value": "smile",
+          "display": "smile"
+        }
+      ],
+      "answer": "smiling",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・分詞",
+        "sourceFile": "nyushi_eigo.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo-071",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "分詞",
+      "prompt": "I saw a ___ dog in the park.",
+      "meaning": null,
+      "hint": null,
+      "explanation": "動作している様子の現在分詞。",
+      "choices": [
+        {
+          "value": "ran",
+          "display": "ran"
+        },
+        {
+          "value": "run",
+          "display": "run"
+        },
+        {
+          "value": "running",
+          "display": "running"
+        }
+      ],
+      "answer": "running",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・分詞",
+        "sourceFile": "nyushi_eigo.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo-072",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "分詞",
+      "prompt": "The book ___ on the desk is mine.",
+      "meaning": null,
+      "hint": null,
+      "explanation": "本と書くの関係は過去分詞。",
+      "choices": [
+        {
+          "value": "wrote",
+          "display": "wrote"
+        },
+        {
+          "value": "written",
+          "display": "written"
+        },
+        {
+          "value": "writing",
+          "display": "writing"
+        }
+      ],
+      "answer": "written",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・分詞",
+        "sourceFile": "nyushi_eigo.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo-073",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "分詞",
+      "prompt": "___ at the sky, he thought.",
+      "meaning": null,
+      "hint": null,
+      "explanation": "文頭の付帯状況は現在分詞。",
+      "choices": [
+        {
+          "value": "Looking",
+          "display": "Looking"
+        },
+        {
+          "value": "Looked",
+          "display": "Looked"
+        },
+        {
+          "value": "Look",
+          "display": "Look"
+        }
+      ],
+      "answer": "Looking",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・分詞",
+        "sourceFile": "nyushi_eigo.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo-074",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "分詞",
+      "prompt": "The man ___ the piano is Tom.",
+      "meaning": null,
+      "hint": null,
+      "explanation": "関係代名詞省略の現在分詞句。",
+      "choices": [
+        {
+          "value": "played",
+          "display": "played"
+        },
+        {
+          "value": "play",
+          "display": "play"
+        },
+        {
+          "value": "playing",
+          "display": "playing"
+        }
+      ],
+      "answer": "playing",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・分詞",
+        "sourceFile": "nyushi_eigo.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo-075",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "分詞",
+      "prompt": "This is a ___ story.",
+      "meaning": null,
+      "hint": null,
+      "explanation": "心を動かすはmoving。",
+      "choices": [
+        {
+          "value": "move",
+          "display": "move"
+        },
+        {
+          "value": "moving",
+          "display": "moving"
+        },
+        {
+          "value": "moved",
+          "display": "moved"
+        }
+      ],
+      "answer": "moving",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・分詞",
+        "sourceFile": "nyushi_eigo.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo-076",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "分詞",
+      "prompt": "The window ___ by the wind is broken.",
+      "meaning": null,
+      "hint": null,
+      "explanation": "窓がこわされる受け身の過去分詞。",
+      "choices": [
+        {
+          "value": "broken",
+          "display": "broken"
+        },
+        {
+          "value": "breaking",
+          "display": "breaking"
+        },
+        {
+          "value": "broke",
+          "display": "broke"
+        }
+      ],
+      "answer": "broken",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・分詞",
+        "sourceFile": "nyushi_eigo.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo-077",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "分詞",
+      "prompt": "Do you know the boy ___ soccer?",
+      "meaning": null,
+      "hint": null,
+      "explanation": "boyを修飾する分詞。",
+      "choices": [
+        {
+          "value": "played",
+          "display": "played"
+        },
+        {
+          "value": "play",
+          "display": "play"
+        },
+        {
+          "value": "playing",
+          "display": "playing"
+        }
+      ],
+      "answer": "playing",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・分詞",
+        "sourceFile": "nyushi_eigo.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo-078",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "分詞",
+      "prompt": "The cake ___ by Mom is sweet.",
+      "meaning": null,
+      "hint": null,
+      "explanation": "作られたケーキ。",
+      "choices": [
+        {
+          "value": "make",
+          "display": "make"
+        },
+        {
+          "value": "made",
+          "display": "made"
+        },
+        {
+          "value": "making",
+          "display": "making"
+        }
+      ],
+      "answer": "made",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・分詞",
+        "sourceFile": "nyushi_eigo.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo-079",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "分詞",
+      "prompt": "We heard someone ___ next door.",
+      "meaning": null,
+      "hint": null,
+      "explanation": "進行の様子は現在分詞singing。",
+      "choices": [
+        {
+          "value": "singing",
+          "display": "singing"
+        },
+        {
+          "value": "sang",
+          "display": "sang"
+        },
+        {
+          "value": "cried",
+          "display": "cried"
+        }
+      ],
+      "answer": "singing",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・分詞",
+        "sourceFile": "nyushi_eigo.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo-080",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "分詞",
+      "prompt": "The girl ___ at the door is my cousin.",
+      "meaning": null,
+      "hint": null,
+      "explanation": "girlが立っている様子を表す現在分詞standingが名詞を後ろから説明します。",
+      "choices": [
+        {
+          "value": "stands",
+          "display": "stands"
+        },
+        {
+          "value": "standing",
+          "display": "standing"
+        },
+        {
+          "value": "stood",
+          "display": "stood"
+        }
+      ],
+      "answer": "standing",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・分詞",
+        "sourceFile": "nyushi_eigo.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo-081",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "分詞",
+      "prompt": "The picture ___ on the wall is old.",
+      "meaning": null,
+      "hint": null,
+      "explanation": "掛けられた絵は過去分詞hung。",
+      "choices": [
+        {
+          "value": "hang",
+          "display": "hang"
+        },
+        {
+          "value": "hung",
+          "display": "hung"
+        },
+        {
+          "value": "wrote",
+          "display": "wrote"
+        }
+      ],
+      "answer": "hung",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・分詞",
+        "sourceFile": "nyushi_eigo.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo-082",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "関係代名詞",
+      "prompt": "This is the boy ___ helped me.",
+      "meaning": null,
+      "hint": null,
+      "explanation": "人を修飾はwho。",
+      "choices": [
+        {
+          "value": "who",
+          "display": "who"
+        },
+        {
+          "value": "which",
+          "display": "which"
+        },
+        {
+          "value": "whom",
+          "display": "whom"
+        }
+      ],
+      "answer": "who",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・関係代名詞",
+        "sourceFile": "nyushi_eigo.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo-083",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "関係代名詞",
+      "prompt": "I have a dog ___ can swim.",
+      "meaning": null,
+      "hint": null,
+      "explanation": "動物を先行詞とする主格にはwhichを使えます。",
+      "choices": [
+        {
+          "value": "which",
+          "display": "which"
+        },
+        {
+          "value": "where",
+          "display": "where"
+        },
+        {
+          "value": "what",
+          "display": "what"
+        }
+      ],
+      "answer": "which",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・関係代名詞",
+        "sourceFile": "nyushi_eigo.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo-084",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "関係代名詞",
+      "prompt": "This is exactly ___ I wanted.",
+      "meaning": null,
+      "hint": null,
+      "explanation": "先行詞を含む関係代名詞whatは「〜するもの・こと」を表します。",
+      "choices": [
+        {
+          "value": "what",
+          "display": "what"
+        },
+        {
+          "value": "where",
+          "display": "where"
+        },
+        {
+          "value": "when",
+          "display": "when"
+        }
+      ],
+      "answer": "what",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・関係代名詞",
+        "sourceFile": "nyushi_eigo.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo-085",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "関係代名詞",
+      "prompt": "Kyoto is a city ___ many tourists visit.",
+      "meaning": null,
+      "hint": null,
+      "explanation": "都市を修飾するwhich。",
+      "choices": [
+        {
+          "value": "which",
+          "display": "which"
+        },
+        {
+          "value": "who",
+          "display": "who"
+        },
+        {
+          "value": "whose",
+          "display": "whose"
+        }
+      ],
+      "answer": "which",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・関係代名詞",
+        "sourceFile": "nyushi_eigo.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo-086",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "関係代名詞",
+      "prompt": "Do you know the girl ___ sings well?",
+      "meaning": null,
+      "hint": null,
+      "explanation": "人の主格関係代名詞。",
+      "choices": [
+        {
+          "value": "which",
+          "display": "which"
+        },
+        {
+          "value": "whose",
+          "display": "whose"
+        },
+        {
+          "value": "who",
+          "display": "who"
+        }
+      ],
+      "answer": "who",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・関係代名詞",
+        "sourceFile": "nyushi_eigo.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo-087",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "関係代名詞",
+      "prompt": "The letter ___ he wrote is long.",
+      "meaning": null,
+      "hint": null,
+      "explanation": "物・that。",
+      "choices": [
+        {
+          "value": "where",
+          "display": "where"
+        },
+        {
+          "value": "that",
+          "display": "that"
+        },
+        {
+          "value": "who",
+          "display": "who"
+        }
+      ],
+      "answer": "that",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・関係代名詞",
+        "sourceFile": "nyushi_eigo.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo-088",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "関係副詞",
+      "prompt": "This is the reason ___ I was late.",
+      "meaning": null,
+      "hint": null,
+      "explanation": "理由はwhy。",
+      "choices": [
+        {
+          "value": "why",
+          "display": "why"
+        },
+        {
+          "value": "which",
+          "display": "which"
+        },
+        {
+          "value": "who",
+          "display": "who"
+        }
+      ],
+      "answer": "why",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・関係代名詞",
+        "sourceFile": "nyushi_eigo.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo-089",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "関係代名詞",
+      "prompt": "The person ___ I called was very kind.",
+      "meaning": null,
+      "hint": null,
+      "explanation": "関係詞節の中で目的語になる人を表すwhomが入ります。",
+      "choices": [
+        {
+          "value": "whose",
+          "display": "whose"
+        },
+        {
+          "value": "whom",
+          "display": "whom"
+        },
+        {
+          "value": "where",
+          "display": "where"
+        }
+      ],
+      "answer": "whom",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・関係代名詞",
+        "sourceFile": "nyushi_eigo.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo-090",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "関係代名詞",
+      "prompt": "Is there anything ___ I can do?",
+      "meaning": null,
+      "hint": null,
+      "explanation": "anythingなどはthat。",
+      "choices": [
+        {
+          "value": "where",
+          "display": "where"
+        },
+        {
+          "value": "that",
+          "display": "that"
+        },
+        {
+          "value": "who",
+          "display": "who"
+        }
+      ],
+      "answer": "that",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・関係代名詞",
+        "sourceFile": "nyushi_eigo.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo-091",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "関係代名詞",
+      "prompt": "The students ___ study hard will pass.",
+      "meaning": null,
+      "hint": null,
+      "explanation": "人の複数who。",
+      "choices": [
+        {
+          "value": "who",
+          "display": "who"
+        },
+        {
+          "value": "which",
+          "display": "which"
+        },
+        {
+          "value": "where",
+          "display": "where"
+        }
+      ],
+      "answer": "who",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・関係代名詞",
+        "sourceFile": "nyushi_eigo.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo-092",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "関係代名詞",
+      "prompt": "This is the museum ___ we visited.",
+      "meaning": null,
+      "hint": null,
+      "explanation": "訪れた場所which。",
+      "choices": [
+        {
+          "value": "who",
+          "display": "who"
+        },
+        {
+          "value": "whose",
+          "display": "whose"
+        },
+        {
+          "value": "which",
+          "display": "which"
+        }
+      ],
+      "answer": "which",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・関係代名詞",
+        "sourceFile": "nyushi_eigo.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo-093",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "関係代名詞",
+      "prompt": "I know a teacher ___ teaches English.",
+      "meaning": null,
+      "hint": null,
+      "explanation": "職業を説明するwho。",
+      "choices": [
+        {
+          "value": "where",
+          "display": "where"
+        },
+        {
+          "value": "who",
+          "display": "who"
+        },
+        {
+          "value": "what",
+          "display": "what"
+        }
+      ],
+      "answer": "who",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・関係代名詞",
+        "sourceFile": "nyushi_eigo.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo-094",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "関係副詞",
+      "prompt": "The day ___ we met was sunny.",
+      "meaning": null,
+      "hint": null,
+      "explanation": "時を表すwhen。",
+      "choices": [
+        {
+          "value": "when",
+          "display": "when"
+        },
+        {
+          "value": "which",
+          "display": "which"
+        },
+        {
+          "value": "who",
+          "display": "who"
+        }
+      ],
+      "answer": "when",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・関係代名詞",
+        "sourceFile": "nyushi_eigo.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo-095",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "関係代名詞",
+      "prompt": "This is the pen ___ he gave me.",
+      "meaning": null,
+      "hint": null,
+      "explanation": "物の関係代名詞。",
+      "choices": [
+        {
+          "value": "who",
+          "display": "who"
+        },
+        {
+          "value": "where",
+          "display": "where"
+        },
+        {
+          "value": "that",
+          "display": "that"
+        }
+      ],
+      "answer": "that",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・関係代名詞",
+        "sourceFile": "nyushi_eigo.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo-096",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "間接疑問",
+      "prompt": "Do you know ___ he lives?",
+      "meaning": null,
+      "hint": null,
+      "explanation": "場所を問う間接疑問はwhere。",
+      "choices": [
+        {
+          "value": "which",
+          "display": "which"
+        },
+        {
+          "value": "where",
+          "display": "where"
+        },
+        {
+          "value": "what",
+          "display": "what"
+        }
+      ],
+      "answer": "where",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・間接疑問",
+        "sourceFile": "nyushi_eigo.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo-097",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "間接疑問",
+      "prompt": "Tell me ___ your name is.",
+      "meaning": null,
+      "hint": null,
+      "explanation": "名前はwhat。",
+      "choices": [
+        {
+          "value": "what",
+          "display": "what"
+        },
+        {
+          "value": "who",
+          "display": "who"
+        },
+        {
+          "value": "where",
+          "display": "where"
+        }
+      ],
+      "answer": "what",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・間接疑問",
+        "sourceFile": "nyushi_eigo.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo-098",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "間接疑問",
+      "prompt": "I wonder ___ she will come.",
+      "meaning": null,
+      "hint": null,
+      "explanation": "yes/noはif/whether。",
+      "choices": [
+        {
+          "value": "what",
+          "display": "what"
+        },
+        {
+          "value": "which",
+          "display": "which"
+        },
+        {
+          "value": "if",
+          "display": "if"
+        }
+      ],
+      "answer": "if",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・間接疑問",
+        "sourceFile": "nyushi_eigo.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo-099",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "間接疑問",
+      "prompt": "Do you know ___ he went yesterday?",
+      "meaning": null,
+      "hint": null,
+      "explanation": "行き先where。",
+      "choices": [
+        {
+          "value": "who",
+          "display": "who"
+        },
+        {
+          "value": "where",
+          "display": "where"
+        },
+        {
+          "value": "what",
+          "display": "what"
+        }
+      ],
+      "answer": "where",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・間接疑問",
+        "sourceFile": "nyushi_eigo.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo-100",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "間接疑問",
+      "prompt": "Can you tell me ___ this means?",
+      "meaning": null,
+      "hint": null,
+      "explanation": "意味what。",
+      "choices": [
+        {
+          "value": "what",
+          "display": "what"
+        },
+        {
+          "value": "who",
+          "display": "who"
+        },
+        {
+          "value": "when",
+          "display": "when"
+        }
+      ],
+      "answer": "what",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・間接疑問",
+        "sourceFile": "nyushi_eigo.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo-101",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "間接疑問",
+      "prompt": "I do not know ___ he is late.",
+      "meaning": null,
+      "hint": null,
+      "explanation": "理由why。",
+      "choices": [
+        {
+          "value": "what",
+          "display": "what"
+        },
+        {
+          "value": "which",
+          "display": "which"
+        },
+        {
+          "value": "why",
+          "display": "why"
+        }
+      ],
+      "answer": "why",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・間接疑問",
+        "sourceFile": "nyushi_eigo.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo-102",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "間接疑問",
+      "prompt": "意味:いつ会ったか。Do you remember ___ we met?",
+      "meaning": null,
+      "hint": null,
+      "explanation": "時when。",
+      "choices": [
+        {
+          "value": "who",
+          "display": "who"
+        },
+        {
+          "value": "when",
+          "display": "when"
+        },
+        {
+          "value": "what",
+          "display": "what"
+        }
+      ],
+      "answer": "when",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・間接疑問",
+        "sourceFile": "nyushi_eigo.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo-103",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "間接疑問",
+      "prompt": "She asked me ___ I was busy.",
+      "meaning": null,
+      "hint": null,
+      "explanation": "〜かどうかif。",
+      "choices": [
+        {
+          "value": "if",
+          "display": "if"
+        },
+        {
+          "value": "what",
+          "display": "what"
+        },
+        {
+          "value": "which",
+          "display": "which"
+        }
+      ],
+      "answer": "if",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・間接疑問",
+        "sourceFile": "nyushi_eigo.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo-104",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "間接疑問",
+      "prompt": "Tell me ___ you bought it.",
+      "meaning": null,
+      "hint": null,
+      "explanation": "購入場所where。",
+      "choices": [
+        {
+          "value": "who",
+          "display": "who"
+        },
+        {
+          "value": "which",
+          "display": "which"
+        },
+        {
+          "value": "where",
+          "display": "where"
+        }
+      ],
+      "answer": "where",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・間接疑問",
+        "sourceFile": "nyushi_eigo.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo-105",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "間接疑問",
+      "prompt": "I do not know ___ he is talking to.",
+      "meaning": null,
+      "hint": null,
+      "explanation": "話している相手はwho。",
+      "choices": [
+        {
+          "value": "which",
+          "display": "which"
+        },
+        {
+          "value": "who",
+          "display": "who"
+        },
+        {
+          "value": "what",
+          "display": "what"
+        }
+      ],
+      "answer": "who",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・間接疑問",
+        "sourceFile": "nyushi_eigo.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo-106",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "間接疑問",
+      "prompt": "Do you know ___ she is from?",
+      "meaning": null,
+      "hint": null,
+      "explanation": "出身地を尋ねる間接疑問はwhere she is from。",
+      "choices": [
+        {
+          "value": "where",
+          "display": "where"
+        },
+        {
+          "value": "whose",
+          "display": "whose"
+        },
+        {
+          "value": "when",
+          "display": "when"
+        }
+      ],
+      "answer": "where",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・間接疑問",
+        "sourceFile": "nyushi_eigo.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo-107",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "間接疑問",
+      "prompt": "Please tell me ___ the train leaves.",
+      "meaning": null,
+      "hint": null,
+      "explanation": "出発時刻when。",
+      "choices": [
+        {
+          "value": "what",
+          "display": "what"
+        },
+        {
+          "value": "which",
+          "display": "which"
+        },
+        {
+          "value": "when",
+          "display": "when"
+        }
+      ],
+      "answer": "when",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・間接疑問",
+        "sourceFile": "nyushi_eigo.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo-108",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "間接疑問",
+      "prompt": "I am not sure ___ he said.",
+      "meaning": null,
+      "hint": null,
+      "explanation": "発言内容what。",
+      "choices": [
+        {
+          "value": "when",
+          "display": "when"
+        },
+        {
+          "value": "what",
+          "display": "what"
+        },
+        {
+          "value": "who",
+          "display": "who"
+        }
+      ],
+      "answer": "what",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・間接疑問",
+        "sourceFile": "nyushi_eigo.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo-109",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "仮定法",
+      "prompt": "If I ___ rich, I would travel.",
+      "meaning": null,
+      "hint": null,
+      "explanation": "仮定法過去be動詞はwere。",
+      "choices": [
+        {
+          "value": "were",
+          "display": "were"
+        },
+        {
+          "value": "being",
+          "display": "being"
+        },
+        {
+          "value": "been",
+          "display": "been"
+        }
+      ],
+      "answer": "were",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・仮定法",
+        "sourceFile": "nyushi_eigo.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo-110",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "仮定法",
+      "prompt": "If it ___ tomorrow, we would cancel.",
+      "meaning": null,
+      "hint": null,
+      "explanation": "仮定法過去は動詞過去形。",
+      "choices": [
+        {
+          "value": "rains",
+          "display": "rains"
+        },
+        {
+          "value": "rain",
+          "display": "rain"
+        },
+        {
+          "value": "rained",
+          "display": "rained"
+        }
+      ],
+      "answer": "rained",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・仮定法",
+        "sourceFile": "nyushi_eigo.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo-111",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "仮定法",
+      "prompt": "If I had a car, I ___ to school.",
+      "meaning": null,
+      "hint": null,
+      "explanation": "現在の事実と異なる仮定なので、if節は過去形、主節はwouldと動詞の原形です。",
+      "choices": [
+        {
+          "value": "will drive",
+          "display": "will drive"
+        },
+        {
+          "value": "would drive",
+          "display": "would drive"
+        },
+        {
+          "value": "drove",
+          "display": "drove"
+        }
+      ],
+      "answer": "would drive",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・仮定法",
+        "sourceFile": "nyushi_eigo.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo-112",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "仮定法",
+      "prompt": "If she ___ time, she would help us.",
+      "meaning": null,
+      "hint": null,
+      "explanation": "hadは「もし〜なら」仮定。",
+      "choices": [
+        {
+          "value": "had",
+          "display": "had"
+        },
+        {
+          "value": "has",
+          "display": "has"
+        },
+        {
+          "value": "have",
+          "display": "have"
+        }
+      ],
+      "answer": "had",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・仮定法",
+        "sourceFile": "nyushi_eigo.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo-113",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "仮定法",
+      "prompt": "I wish I ___ speak French.",
+      "meaning": null,
+      "hint": null,
+      "explanation": "wish+過去で現実と違う願い。",
+      "choices": [
+        {
+          "value": "can",
+          "display": "can"
+        },
+        {
+          "value": "will",
+          "display": "will"
+        },
+        {
+          "value": "could",
+          "display": "could"
+        }
+      ],
+      "answer": "could",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・仮定法",
+        "sourceFile": "nyushi_eigo.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo-114",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "仮定法",
+      "prompt": "If he ___ harder, he would pass.",
+      "meaning": null,
+      "hint": null,
+      "explanation": "仮定法過去studied。",
+      "choices": [
+        {
+          "value": "study",
+          "display": "study"
+        },
+        {
+          "value": "studied",
+          "display": "studied"
+        },
+        {
+          "value": "studies",
+          "display": "studies"
+        }
+      ],
+      "answer": "studied",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・仮定法",
+        "sourceFile": "nyushi_eigo.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo-115",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "仮定法",
+      "prompt": "If I ___ a bird, I would fly.",
+      "meaning": null,
+      "hint": null,
+      "explanation": "非現実的仮定。",
+      "choices": [
+        {
+          "value": "being",
+          "display": "being"
+        },
+        {
+          "value": "were",
+          "display": "were"
+        },
+        {
+          "value": "been",
+          "display": "been"
+        }
+      ],
+      "answer": "were",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・仮定法",
+        "sourceFile": "nyushi_eigo.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo-116",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "仮定法",
+      "prompt": "She wishes she ___ more time.",
+      "meaning": null,
+      "hint": null,
+      "explanation": "今は十分な時間がないという願いなので、wishの後は過去形hadです。",
+      "choices": [
+        {
+          "value": "had",
+          "display": "had"
+        },
+        {
+          "value": "has",
+          "display": "has"
+        },
+        {
+          "value": "have",
+          "display": "have"
+        }
+      ],
+      "answer": "had",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・仮定法",
+        "sourceFile": "nyushi_eigo.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo-117",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "仮定法",
+      "prompt": "If they ___ it, they would be sad.",
+      "meaning": null,
+      "hint": null,
+      "explanation": "事実と異なる仮定。",
+      "choices": [
+        {
+          "value": "knows",
+          "display": "knows"
+        },
+        {
+          "value": "knew",
+          "display": "knew"
+        },
+        {
+          "value": "know",
+          "display": "know"
+        }
+      ],
+      "answer": "knew",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・仮定法",
+        "sourceFile": "nyushi_eigo.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo-118",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "仮定法",
+      "prompt": "If she had left earlier, she ___ the train.",
+      "meaning": null,
+      "hint": null,
+      "explanation": "過去の事実と異なる仮定は、主節をwould haveと過去分詞で表します。",
+      "choices": [
+        {
+          "value": "would catch",
+          "display": "would catch"
+        },
+        {
+          "value": "would have caught",
+          "display": "would have caught"
+        },
+        {
+          "value": "will catch",
+          "display": "will catch"
+        }
+      ],
+      "answer": "would have caught",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・仮定法",
+        "sourceFile": "nyushi_eigo.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo-119",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "仮定法",
+      "prompt": "I wish I ___ more money.",
+      "meaning": null,
+      "hint": null,
+      "explanation": "今は持っていないのに持ちたい。",
+      "choices": [
+        {
+          "value": "have",
+          "display": "have"
+        },
+        {
+          "value": "has",
+          "display": "has"
+        },
+        {
+          "value": "had",
+          "display": "had"
+        }
+      ],
+      "answer": "had",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・仮定法",
+        "sourceFile": "nyushi_eigo.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo-120",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "仮定法",
+      "prompt": "If you ___ me, I would tell you.",
+      "meaning": null,
+      "hint": null,
+      "explanation": "仮定法の条件節。",
+      "choices": [
+        {
+          "value": "asks",
+          "display": "asks"
+        },
+        {
+          "value": "asked",
+          "display": "asked"
+        },
+        {
+          "value": "ask",
+          "display": "ask"
+        }
+      ],
+      "answer": "asked",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・仮定法",
+        "sourceFile": "nyushi_eigo.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo-121",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "会話応答",
+      "prompt": "A: Thank you very much.\nB: ___",
+      "meaning": null,
+      "hint": null,
+      "explanation": "お礼への応答。",
+      "choices": [
+        {
+          "value": "You're welcome.",
+          "display": "You're welcome."
+        },
+        {
+          "value": "Nice to meet you.",
+          "display": "Nice to meet you."
+        },
+        {
+          "value": "See you tomorrow.",
+          "display": "See you tomorrow."
+        }
+      ],
+      "answer": "You're welcome.",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・会話",
+        "sourceFile": "nyushi_eigo.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo-122",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "会話応答",
+      "prompt": "A: Hello, Kate.\nB: ___",
+      "meaning": null,
+      "hint": null,
+      "explanation": "あいさつの返事。",
+      "choices": [
+        {
+          "value": "Good night.",
+          "display": "Good night."
+        },
+        {
+          "value": "I'm fine.",
+          "display": "I'm fine."
+        },
+        {
+          "value": "Hi, Tom.",
+          "display": "Hi, Tom."
+        }
+      ],
+      "answer": "Hi, Tom.",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・会話",
+        "sourceFile": "nyushi_eigo.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo-123",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "会話応答",
+      "prompt": "A: How are you?\nB: ___",
+      "meaning": null,
+      "hint": null,
+      "explanation": "体調への応答。",
+      "choices": [
+        {
+          "value": "That's right.",
+          "display": "That's right."
+        },
+        {
+          "value": "I'm fine, thanks.",
+          "display": "I'm fine, thanks."
+        },
+        {
+          "value": "You're welcome.",
+          "display": "You're welcome."
+        }
+      ],
+      "answer": "I'm fine, thanks.",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・会話",
+        "sourceFile": "nyushi_eigo.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo-124",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "会話応答",
+      "prompt": "A: See you later.\nB: ___",
+      "meaning": null,
+      "hint": null,
+      "explanation": "別れの挨拶。",
+      "choices": [
+        {
+          "value": "See you.",
+          "display": "See you."
+        },
+        {
+          "value": "Thank you.",
+          "display": "Thank you."
+        },
+        {
+          "value": "Here you are.",
+          "display": "Here you are."
+        }
+      ],
+      "answer": "See you.",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・会話",
+        "sourceFile": "nyushi_eigo.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo-125",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "会話応答",
+      "prompt": "A: Excuse me.\nB: ___",
+      "meaning": null,
+      "hint": null,
+      "explanation": "呼びかけへの応答。",
+      "choices": [
+        {
+          "value": "Goodbye.",
+          "display": "Goodbye."
+        },
+        {
+          "value": "Of course not.",
+          "display": "Of course not."
+        },
+        {
+          "value": "Yes?",
+          "display": "Yes?"
+        }
+      ],
+      "answer": "Yes?",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・会話",
+        "sourceFile": "nyushi_eigo.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo-126",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "会話応答",
+      "prompt": "A: May I use your pen?\nB: ___",
+      "meaning": null,
+      "hint": null,
+      "explanation": "依頼への許可。",
+      "choices": [
+        {
+          "value": "It's on the left.",
+          "display": "It's on the left."
+        },
+        {
+          "value": "Sure, here you are.",
+          "display": "Sure, here you are."
+        },
+        {
+          "value": "I'm sorry to hear that.",
+          "display": "I'm sorry to hear that."
+        }
+      ],
+      "answer": "Sure, here you are.",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・会話",
+        "sourceFile": "nyushi_eigo.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo-127",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "会話応答",
+      "prompt": "A: Where is the library?\nB: ___",
+      "meaning": null,
+      "hint": null,
+      "explanation": "場所の道案内。",
+      "choices": [
+        {
+          "value": "It's next to the gym.",
+          "display": "It's next to the gym."
+        },
+        {
+          "value": "I like reading.",
+          "display": "I like reading."
+        },
+        {
+          "value": "At seven o'clock.",
+          "display": "At seven o'clock."
+        }
+      ],
+      "answer": "It's next to the gym.",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・会話",
+        "sourceFile": "nyushi_eigo.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo-128",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "会話応答",
+      "prompt": "A: What time is it?\nB: ___",
+      "meaning": null,
+      "hint": null,
+      "explanation": "時刻の答え。",
+      "choices": [
+        {
+          "value": "It's sunny today.",
+          "display": "It's sunny today."
+        },
+        {
+          "value": "It's my book.",
+          "display": "It's my book."
+        },
+        {
+          "value": "It's three thirty.",
+          "display": "It's three thirty."
+        }
+      ],
+      "answer": "It's three thirty.",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・会話",
+        "sourceFile": "nyushi_eigo.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo-129",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "会話応答",
+      "prompt": "A: What's the weather like?\nB: ___",
+      "meaning": null,
+      "hint": null,
+      "explanation": "天気の答え。",
+      "choices": [
+        {
+          "value": "It's mine.",
+          "display": "It's mine."
+        },
+        {
+          "value": "It's cloudy.",
+          "display": "It's cloudy."
+        },
+        {
+          "value": "I'm twelve.",
+          "display": "I'm twelve."
+        }
+      ],
+      "answer": "It's cloudy.",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・会話",
+        "sourceFile": "nyushi_eigo.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo-130",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "会話応答",
+      "prompt": "A: Can you help me?\nB: ___",
+      "meaning": null,
+      "hint": null,
+      "explanation": "助けを引き受ける。",
+      "choices": [
+        {
+          "value": "Of course.",
+          "display": "Of course."
+        },
+        {
+          "value": "I'm thirsty.",
+          "display": "I'm thirsty."
+        },
+        {
+          "value": "That's too bad.",
+          "display": "That's too bad."
+        }
+      ],
+      "answer": "Of course.",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・会話",
+        "sourceFile": "nyushi_eigo.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo-131",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "会話応答",
+      "prompt": "A: I'm sorry I'm late.\nB: ___",
+      "meaning": null,
+      "hint": null,
+      "explanation": "遅刻への応答。",
+      "choices": [
+        {
+          "value": "Congratulations!",
+          "display": "Congratulations!"
+        },
+        {
+          "value": "Have a nice trip.",
+          "display": "Have a nice trip."
+        },
+        {
+          "value": "That's OK.",
+          "display": "That's OK."
+        }
+      ],
+      "answer": "That's OK.",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・会話",
+        "sourceFile": "nyushi_eigo.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo-132",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "会話応答",
+      "prompt": "A: Happy birthday!\nB: ___",
+      "meaning": null,
+      "hint": null,
+      "explanation": "誕生日祝いへの返答。",
+      "choices": [
+        {
+          "value": "Never mind.",
+          "display": "Never mind."
+        },
+        {
+          "value": "Thank you!",
+          "display": "Thank you!"
+        },
+        {
+          "value": "You're welcome.",
+          "display": "You're welcome."
+        }
+      ],
+      "answer": "Thank you!",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・会話",
+        "sourceFile": "nyushi_eigo.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo-133",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "会話応答",
+      "prompt": "A: Would you like some tea?\nB: ___",
+      "meaning": null,
+      "hint": null,
+      "explanation": "勧めへの丁寧な同意。",
+      "choices": [
+        {
+          "value": "Yes, please.",
+          "display": "Yes, please."
+        },
+        {
+          "value": "I'm full.",
+          "display": "I'm full."
+        },
+        {
+          "value": "Let's hurry.",
+          "display": "Let's hurry."
+        }
+      ],
+      "answer": "Yes, please.",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・会話",
+        "sourceFile": "nyushi_eigo.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo-134",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "会話応答",
+      "prompt": "Do you mind opening the window? B: ___",
+      "meaning": null,
+      "hint": null,
+      "explanation": "mindへの否定応答。",
+      "choices": [
+        {
+          "value": "Never mind.",
+          "display": "Never mind."
+        },
+        {
+          "value": "Nice to meet you.",
+          "display": "Nice to meet you."
+        },
+        {
+          "value": "Not at all.",
+          "display": "Not at all."
+        }
+      ],
+      "answer": "Not at all.",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・会話",
+        "sourceFile": "nyushi_eigo.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo-135",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "会話応答",
+      "prompt": "A: I passed the test!\nB: ___",
+      "meaning": null,
+      "hint": null,
+      "explanation": "良い知らせへの応答。",
+      "choices": [
+        {
+          "value": "Don't worry.",
+          "display": "Don't worry."
+        },
+        {
+          "value": "Congratulations!",
+          "display": "Congratulations!"
+        },
+        {
+          "value": "I'm sorry.",
+          "display": "I'm sorry."
+        }
+      ],
+      "answer": "Congratulations!",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・会話",
+        "sourceFile": "nyushi_eigo.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo-136",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "会話応答",
+      "prompt": "A: I have a headache.\nB: ___",
+      "meaning": null,
+      "hint": null,
+      "explanation": "体調不良への同情。",
+      "choices": [
+        {
+          "value": "I'm sorry to hear that.",
+          "display": "I'm sorry to hear that."
+        },
+        {
+          "value": "That's great!",
+          "display": "That's great!"
+        },
+        {
+          "value": "You're welcome.",
+          "display": "You're welcome."
+        }
+      ],
+      "answer": "I'm sorry to hear that.",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・会話",
+        "sourceFile": "nyushi_eigo.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo-137",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "会話応答",
+      "prompt": "A: Let's go shopping.\nB: ___",
+      "meaning": null,
+      "hint": null,
+      "explanation": "提案への同意。",
+      "choices": [
+        {
+          "value": "I'm twelve years old.",
+          "display": "I'm twelve years old."
+        },
+        {
+          "value": "It's on Monday.",
+          "display": "It's on Monday."
+        },
+        {
+          "value": "That sounds good.",
+          "display": "That sounds good."
+        }
+      ],
+      "answer": "That sounds good.",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・会話",
+        "sourceFile": "nyushi_eigo.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo-138",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "会話応答",
+      "prompt": "A: Could you speak more slowly?\nB: ___",
+      "meaning": null,
+      "hint": null,
+      "explanation": "依頼を引き受ける返事はOf course.。",
+      "choices": [
+        {
+          "value": "At noon.",
+          "display": "At noon."
+        },
+        {
+          "value": "Of course.",
+          "display": "Of course."
+        },
+        {
+          "value": "On the table.",
+          "display": "On the table."
+        }
+      ],
+      "answer": "Of course.",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・会話",
+        "sourceFile": "nyushi_eigo.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo-139",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "会話応答",
+      "prompt": "A: Who is she?\nB: ___",
+      "meaning": null,
+      "hint": null,
+      "explanation": "身元の説明。",
+      "choices": [
+        {
+          "value": "She is my sister.",
+          "display": "She is my sister."
+        },
+        {
+          "value": "She is at home.",
+          "display": "She is at home."
+        },
+        {
+          "value": "She is tall.",
+          "display": "She is tall."
+        }
+      ],
+      "answer": "She is my sister.",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・会話",
+        "sourceFile": "nyushi_eigo.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo-140",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "会話応答",
+      "prompt": "A: How old are you?\nB: ___",
+      "meaning": null,
+      "hint": null,
+      "explanation": "年齢の答え。",
+      "choices": [
+        {
+          "value": "I'm fine.",
+          "display": "I'm fine."
+        },
+        {
+          "value": "I'm from Japan.",
+          "display": "I'm from Japan."
+        },
+        {
+          "value": "I'm fourteen.",
+          "display": "I'm fourteen."
+        }
+      ],
+      "answer": "I'm fourteen.",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・会話",
+        "sourceFile": "nyushi_eigo.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo-141",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "会話応答",
+      "prompt": "A: Where are you from?\nB: ___",
+      "meaning": null,
+      "hint": null,
+      "explanation": "出身の答え。",
+      "choices": [
+        {
+          "value": "I like Osaka.",
+          "display": "I like Osaka."
+        },
+        {
+          "value": "I'm from Osaka.",
+          "display": "I'm from Osaka."
+        },
+        {
+          "value": "I'm in Osaka.",
+          "display": "I'm in Osaka."
+        }
+      ],
+      "answer": "I'm from Osaka.",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・会話",
+        "sourceFile": "nyushi_eigo.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo-142",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "会話応答",
+      "prompt": "A: What do you do on Sundays?\nB: ___",
+      "meaning": null,
+      "hint": null,
+      "explanation": "習慣の答え。",
+      "choices": [
+        {
+          "value": "I often play soccer.",
+          "display": "I often play soccer."
+        },
+        {
+          "value": "I am a student.",
+          "display": "I am a student."
+        },
+        {
+          "value": "I am thirteen.",
+          "display": "I am thirteen."
+        }
+      ],
+      "answer": "I often play soccer.",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・会話",
+        "sourceFile": "nyushi_eigo.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo-143",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "会話応答",
+      "prompt": "A: Whose bag is this?\nB: ___",
+      "meaning": null,
+      "hint": null,
+      "explanation": "所有の答え。",
+      "choices": [
+        {
+          "value": "It's heavy.",
+          "display": "It's heavy."
+        },
+        {
+          "value": "It's cheap.",
+          "display": "It's cheap."
+        },
+        {
+          "value": "It's mine.",
+          "display": "It's mine."
+        }
+      ],
+      "answer": "It's mine.",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・会話",
+        "sourceFile": "nyushi_eigo.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo-144",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "会話応答",
+      "prompt": "A: Is this your first time here?\nB: ___",
+      "meaning": null,
+      "hint": null,
+      "explanation": "Yes/Noの整合。",
+      "choices": [
+        {
+          "value": "Yes, I am.",
+          "display": "Yes, I am."
+        },
+        {
+          "value": "Yes, it is.",
+          "display": "Yes, it is."
+        },
+        {
+          "value": "Yes, I do.",
+          "display": "Yes, I do."
+        }
+      ],
+      "answer": "Yes, it is.",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・会話",
+        "sourceFile": "nyushi_eigo.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo-145",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "会話応答",
+      "prompt": "A: Don't forget your homework.\nB: ___",
+      "meaning": null,
+      "hint": null,
+      "explanation": "否定命令への応答。",
+      "choices": [
+        {
+          "value": "I won't.",
+          "display": "I won't."
+        },
+        {
+          "value": "I don't.",
+          "display": "I don't."
+        },
+        {
+          "value": "I'm not.",
+          "display": "I'm not."
+        }
+      ],
+      "answer": "I won't.",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・会話",
+        "sourceFile": "nyushi_eigo.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo-146",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "会話応答",
+      "prompt": "A: Have a nice weekend!\nB: ___",
+      "meaning": null,
+      "hint": null,
+      "explanation": "返しの挨拶。",
+      "choices": [
+        {
+          "value": "Here you are.",
+          "display": "Here you are."
+        },
+        {
+          "value": "That's wrong.",
+          "display": "That's wrong."
+        },
+        {
+          "value": "You, too.",
+          "display": "You, too."
+        }
+      ],
+      "answer": "You, too.",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・会話",
+        "sourceFile": "nyushi_eigo.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo-147",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "会話応答",
+      "prompt": "A: What does this word mean?\nB: ___",
+      "meaning": null,
+      "hint": null,
+      "explanation": "意味の説明。",
+      "choices": [
+        {
+          "value": "It costs ten dollars.",
+          "display": "It costs ten dollars."
+        },
+        {
+          "value": "It means 'friend.'",
+          "display": "It means 'friend.'"
+        },
+        {
+          "value": "It is new.",
+          "display": "It is new."
+        }
+      ],
+      "answer": "It means 'friend.'",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・会話",
+        "sourceFile": "nyushi_eigo.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo-148",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "会話応答",
+      "prompt": "A: How was the movie?\nB: ___",
+      "meaning": null,
+      "hint": null,
+      "explanation": "感想の答え。",
+      "choices": [
+        {
+          "value": "It was exciting.",
+          "display": "It was exciting."
+        },
+        {
+          "value": "It is tomorrow.",
+          "display": "It is tomorrow."
+        },
+        {
+          "value": "It has three acts.",
+          "display": "It has three acts."
+        }
+      ],
+      "answer": "It was exciting.",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・会話",
+        "sourceFile": "nyushi_eigo.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo-149",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "会話応答",
+      "prompt": "A: Shall we start now?\nB: ___",
+      "meaning": null,
+      "hint": null,
+      "explanation": "Shall weへの同意。",
+      "choices": [
+        {
+          "value": "Yes, I am.",
+          "display": "Yes, I am."
+        },
+        {
+          "value": "Yes, please do.",
+          "display": "Yes, please do."
+        },
+        {
+          "value": "Yes, let's.",
+          "display": "Yes, let's."
+        }
+      ],
+      "answer": "Yes, let's.",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・会話",
+        "sourceFile": "nyushi_eigo.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo-150",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "会話応答",
+      "prompt": "A: I lost my ticket.\nB: ___",
+      "meaning": null,
+      "hint": null,
+      "explanation": "不幸な出来事への応答。",
+      "choices": [
+        {
+          "value": "That's mine.",
+          "display": "That's mine."
+        },
+        {
+          "value": "That's too bad.",
+          "display": "That's too bad."
+        },
+        {
+          "value": "That's right.",
+          "display": "That's right."
+        }
+      ],
+      "answer": "That's too bad.",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・会話",
+        "sourceFile": "nyushi_eigo.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo-151",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "会話応答",
+      "prompt": "A: Can I borrow this book?\nB: ___",
+      "meaning": null,
+      "hint": null,
+      "explanation": "借りる許可。",
+      "choices": [
+        {
+          "value": "Sure, you can.",
+          "display": "Sure, you can."
+        },
+        {
+          "value": "Yes, I have.",
+          "display": "Yes, I have."
+        },
+        {
+          "value": "Yes, it is.",
+          "display": "Yes, it is."
+        }
+      ],
+      "answer": "Sure, you can.",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・会話",
+        "sourceFile": "nyushi_eigo.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo-152",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "会話応答",
+      "prompt": "A: Are you free tonight?\nB: ___",
+      "meaning": null,
+      "hint": null,
+      "explanation": "誘いへの断り。",
+      "choices": [
+        {
+          "value": "Sorry, I don't.",
+          "display": "Sorry, I don't."
+        },
+        {
+          "value": "Sorry, I won't.",
+          "display": "Sorry, I won't."
+        },
+        {
+          "value": "Sorry, I'm not.",
+          "display": "Sorry, I'm not."
+        }
+      ],
+      "answer": "Sorry, I'm not.",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・会話",
+        "sourceFile": "nyushi_eigo.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo-153",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "会話応答",
+      "prompt": "A: Which do you prefer, apples or oranges?\nB: ___",
+      "meaning": null,
+      "hint": null,
+      "explanation": "prefer A to Bは「BよりAを好む」という言い方です。",
+      "choices": [
+        {
+          "value": "I prefer apples to oranges.",
+          "display": "I prefer apples to oranges."
+        },
+        {
+          "value": "I bought some apples yesterday.",
+          "display": "I bought some apples yesterday."
+        },
+        {
+          "value": "I have orange juice at home.",
+          "display": "I have orange juice at home."
+        }
+      ],
+      "answer": "I prefer apples to oranges.",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・会話",
+        "sourceFile": "nyushi_eigo.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo-154",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "会話応答",
+      "prompt": "A: The bus is coming.\nB: ___",
+      "meaning": null,
+      "hint": null,
+      "explanation": "行動の提案。",
+      "choices": [
+        {
+          "value": "Let's hurry.",
+          "display": "Let's hurry."
+        },
+        {
+          "value": "I'm fine.",
+          "display": "I'm fine."
+        },
+        {
+          "value": "You're welcome.",
+          "display": "You're welcome."
+        }
+      ],
+      "answer": "Let's hurry.",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・会話",
+        "sourceFile": "nyushi_eigo.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo-155",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "会話応答",
+      "prompt": "A: Is it far from here?\nB: ___",
+      "meaning": null,
+      "hint": null,
+      "explanation": "距離への答え。",
+      "choices": [
+        {
+          "value": "No, I don't.",
+          "display": "No, I don't."
+        },
+        {
+          "value": "No, I'm not.",
+          "display": "No, I'm not."
+        },
+        {
+          "value": "No, it isn't.",
+          "display": "No, it isn't."
+        }
+      ],
+      "answer": "No, it isn't.",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・会話",
+        "sourceFile": "nyushi_eigo.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo-156",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "会話応答",
+      "prompt": "A: Do you understand?\nB: ___",
+      "meaning": null,
+      "hint": null,
+      "explanation": "一般疑問doへの答え。",
+      "choices": [
+        {
+          "value": "Yes, please.",
+          "display": "Yes, please."
+        },
+        {
+          "value": "Yes, I do.",
+          "display": "Yes, I do."
+        },
+        {
+          "value": "Yes, I am.",
+          "display": "Yes, I am."
+        }
+      ],
+      "answer": "Yes, I do.",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・会話",
+        "sourceFile": "nyushi_eigo.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo-157",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "会話応答",
+      "prompt": "A: Did you enjoy the party last night?\nB: ___",
+      "meaning": null,
+      "hint": null,
+      "explanation": "過去のパーティーを楽しんだか尋ねているので、過去形で答えます。",
+      "choices": [
+        {
+          "value": "I'd love to.",
+          "display": "I'd love to."
+        },
+        {
+          "value": "Yes, I did.",
+          "display": "Yes, I did."
+        },
+        {
+          "value": "I will go there.",
+          "display": "I will go there."
+        }
+      ],
+      "answer": "Yes, I did.",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・会話",
+        "sourceFile": "nyushi_eigo.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo-158",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "会話応答",
+      "prompt": "A: What are you looking for?\nB: ___",
+      "meaning": null,
+      "hint": null,
+      "explanation": "探し物の答え。",
+      "choices": [
+        {
+          "value": "Very well.",
+          "display": "Very well."
+        },
+        {
+          "value": "At the station.",
+          "display": "At the station."
+        },
+        {
+          "value": "My keys.",
+          "display": "My keys."
+        }
+      ],
+      "answer": "My keys.",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・会話",
+        "sourceFile": "nyushi_eigo.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo-159",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "会話応答",
+      "prompt": "A: How long does it take?\nB: ___",
+      "meaning": null,
+      "hint": null,
+      "explanation": "所要時間。",
+      "choices": [
+        {
+          "value": "About five dollars.",
+          "display": "About five dollars."
+        },
+        {
+          "value": "About twenty minutes.",
+          "display": "About twenty minutes."
+        },
+        {
+          "value": "About two kilometers.",
+          "display": "About two kilometers."
+        }
+      ],
+      "answer": "About twenty minutes.",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・会話",
+        "sourceFile": "nyushi_eigo.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo-160",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "会話応答",
+      "prompt": "A: Good night.\nB: ___",
+      "meaning": null,
+      "hint": null,
+      "explanation": "就寝の挨拶。",
+      "choices": [
+        {
+          "value": "Good night.",
+          "display": "Good night."
+        },
+        {
+          "value": "Good afternoon.",
+          "display": "Good afternoon."
+        },
+        {
+          "value": "Good luck.",
+          "display": "Good luck."
+        }
+      ],
+      "answer": "Good night.",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・会話",
+        "sourceFile": "nyushi_eigo.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo-161",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "会話応答",
+      "prompt": "A: I'm thirsty.\nB: ___",
+      "meaning": null,
+      "hint": null,
+      "explanation": "相手の状態への配慮。",
+      "choices": [
+        {
+          "value": "You look tired.",
+          "display": "You look tired."
+        },
+        {
+          "value": "Let's take a photo.",
+          "display": "Let's take a photo."
+        },
+        {
+          "value": "Would you like some water?",
+          "display": "Would you like some water?"
+        }
+      ],
+      "answer": "Would you like some water?",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・会話",
+        "sourceFile": "nyushi_eigo.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo-162",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "会話応答",
+      "prompt": "A: What's wrong?\nB: ___",
+      "meaning": null,
+      "hint": null,
+      "explanation": "問題の説明。",
+      "choices": [
+        {
+          "value": "I get up early.",
+          "display": "I get up early."
+        },
+        {
+          "value": "I left my umbrella.",
+          "display": "I left my umbrella."
+        },
+        {
+          "value": "I went by train.",
+          "display": "I went by train."
+        }
+      ],
+      "answer": "I left my umbrella.",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・会話",
+        "sourceFile": "nyushi_eigo.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo-163",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "会話応答",
+      "prompt": "A: It is closed.\nB: Pardon?\nA: ___",
+      "meaning": null,
+      "hint": null,
+      "explanation": "聞き返しへの繰り返し。",
+      "choices": [
+        {
+          "value": "I said it is closed.",
+          "display": "I said it is closed."
+        },
+        {
+          "value": "I said thank you.",
+          "display": "I said thank you."
+        },
+        {
+          "value": "I said goodbye.",
+          "display": "I said goodbye."
+        }
+      ],
+      "answer": "I said it is closed.",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・会話",
+        "sourceFile": "nyushi_eigo.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo-164",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "会話応答",
+      "prompt": "A: Do you have any questions?\nB: ___",
+      "meaning": null,
+      "hint": null,
+      "explanation": "質問の有無と具体質問。",
+      "choices": [
+        {
+          "value": "Yes. I am a student.",
+          "display": "Yes. I am a student."
+        },
+        {
+          "value": "Yes. I like music.",
+          "display": "Yes. I like music."
+        },
+        {
+          "value": "Yes. When does it start?",
+          "display": "Yes. When does it start?"
+        }
+      ],
+      "answer": "Yes. When does it start?",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・会話",
+        "sourceFile": "nyushi_eigo.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo-165",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "会話応答",
+      "prompt": "A: Nice to meet you.\nB: ___",
+      "meaning": null,
+      "hint": null,
+      "explanation": "初対面の挨拶。",
+      "choices": [
+        {
+          "value": "You're very kind.",
+          "display": "You're very kind."
+        },
+        {
+          "value": "Nice to meet you, too.",
+          "display": "Nice to meet you, too."
+        },
+        {
+          "value": "See you soon.",
+          "display": "See you soon."
+        }
+      ],
+      "answer": "Nice to meet you, too.",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・会話",
+        "sourceFile": "nyushi_eigo.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo-166",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "会話応答",
+      "prompt": "A: How do you go to school?\nB: ___",
+      "meaning": null,
+      "hint": null,
+      "explanation": "交通手段。",
+      "choices": [
+        {
+          "value": "By bus.",
+          "display": "By bus."
+        },
+        {
+          "value": "At eight.",
+          "display": "At eight."
+        },
+        {
+          "value": "For two years.",
+          "display": "For two years."
+        }
+      ],
+      "answer": "By bus.",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・会話",
+        "sourceFile": "nyushi_eigo.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo-167",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "会話応答",
+      "prompt": "A: What color is your bike?\nB: ___",
+      "meaning": null,
+      "hint": null,
+      "explanation": "色の答え。",
+      "choices": [
+        {
+          "value": "It's new.",
+          "display": "It's new."
+        },
+        {
+          "value": "It's mine.",
+          "display": "It's mine."
+        },
+        {
+          "value": "It's blue.",
+          "display": "It's blue."
+        }
+      ],
+      "answer": "It's blue.",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・会話",
+        "sourceFile": "nyushi_eigo.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo-168",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "会話応答",
+      "prompt": "A: Is your father at home?\nB: ___",
+      "meaning": null,
+      "hint": null,
+      "explanation": "he isn'tの整合。",
+      "choices": [
+        {
+          "value": "No, he won't.",
+          "display": "No, he won't."
+        },
+        {
+          "value": "No, he isn't.",
+          "display": "No, he isn't."
+        },
+        {
+          "value": "No, he doesn't.",
+          "display": "No, he doesn't."
+        }
+      ],
+      "answer": "No, he isn't.",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・会話",
+        "sourceFile": "nyushi_eigo.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo-169",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "会話応答",
+      "prompt": "A: Can you swim?\nB: ___",
+      "meaning": null,
+      "hint": null,
+      "explanation": "canへの答え。",
+      "choices": [
+        {
+          "value": "Yes, I can.",
+          "display": "Yes, I can."
+        },
+        {
+          "value": "Yes, I do.",
+          "display": "Yes, I do."
+        },
+        {
+          "value": "Yes, I am.",
+          "display": "Yes, I am."
+        }
+      ],
+      "answer": "Yes, I can.",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・会話",
+        "sourceFile": "nyushi_eigo.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo-170",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "会話応答",
+      "prompt": "A: Did you enjoy the party?\nB: ___",
+      "meaning": null,
+      "hint": null,
+      "explanation": "過去形didへの答え。",
+      "choices": [
+        {
+          "value": "Yes, I do.",
+          "display": "Yes, I do."
+        },
+        {
+          "value": "Yes, I have.",
+          "display": "Yes, I have."
+        },
+        {
+          "value": "Yes, I did.",
+          "display": "Yes, I did."
+        }
+      ],
+      "answer": "Yes, I did.",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・会話",
+        "sourceFile": "nyushi_eigo.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo-171",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "会話応答",
+      "prompt": "A: Have you finished yet?\nB: ___",
+      "meaning": null,
+      "hint": null,
+      "explanation": "yetへの否定応答。",
+      "choices": [
+        {
+          "value": "At eight.",
+          "display": "At eight."
+        },
+        {
+          "value": "Not yet.",
+          "display": "Not yet."
+        },
+        {
+          "value": "By bus.",
+          "display": "By bus."
+        }
+      ],
+      "answer": "Not yet.",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・会話",
+        "sourceFile": "nyushi_eigo.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo-172",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "会話応答",
+      "prompt": "A: Be quiet, please.\nB: ___",
+      "meaning": null,
+      "hint": null,
+      "explanation": "注意への謝罪。",
+      "choices": [
+        {
+          "value": "Sorry.",
+          "display": "Sorry."
+        },
+        {
+          "value": "Thanks.",
+          "display": "Thanks."
+        },
+        {
+          "value": "Hello.",
+          "display": "Hello."
+        }
+      ],
+      "answer": "Sorry.",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・会話",
+        "sourceFile": "nyushi_eigo.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo-173",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "会話応答",
+      "prompt": "A: What a beautiful day!\nB: ___",
+      "meaning": null,
+      "hint": null,
+      "explanation": "感嘆への同意。",
+      "choices": [
+        {
+          "value": "Yes, I am.",
+          "display": "Yes, I am."
+        },
+        {
+          "value": "Yes, you are.",
+          "display": "Yes, you are."
+        },
+        {
+          "value": "Yes, it is.",
+          "display": "Yes, it is."
+        }
+      ],
+      "answer": "Yes, it is.",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・会話",
+        "sourceFile": "nyushi_eigo.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo-174",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "会話応答",
+      "prompt": "A: Do you want sugar?\nB: ___",
+      "meaning": null,
+      "hint": null,
+      "explanation": "勧めへの丁寧な断り。",
+      "choices": [
+        {
+          "value": "No, I am full.",
+          "display": "No, I am full."
+        },
+        {
+          "value": "No, thanks.",
+          "display": "No, thanks."
+        },
+        {
+          "value": "No, I don't like you.",
+          "display": "No, I don't like you."
+        }
+      ],
+      "answer": "No, thanks.",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・会話",
+        "sourceFile": "nyushi_eigo.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo-175",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "会話応答",
+      "prompt": "A: Where shall we meet?\nB: ___",
+      "meaning": null,
+      "hint": null,
+      "explanation": "集合場所。",
+      "choices": [
+        {
+          "value": "At the station.",
+          "display": "At the station."
+        },
+        {
+          "value": "At five o'clock.",
+          "display": "At five o'clock."
+        },
+        {
+          "value": "At home yesterday.",
+          "display": "At home yesterday."
+        }
+      ],
+      "answer": "At the station.",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・会話",
+        "sourceFile": "nyushi_eigo.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo-176",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "会話応答",
+      "prompt": "A: I think math is hard.\nB: ___",
+      "meaning": null,
+      "hint": null,
+      "explanation": "So+助動詞の一致。",
+      "choices": [
+        {
+          "value": "So am I.",
+          "display": "So am I."
+        },
+        {
+          "value": "So did I.",
+          "display": "So did I."
+        },
+        {
+          "value": "So do I.",
+          "display": "So do I."
+        }
+      ],
+      "answer": "So do I.",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・会話",
+        "sourceFile": "nyushi_eigo.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo-177",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "会話応答",
+      "prompt": "Tom speaks well. So ___ his sister.",
+      "meaning": null,
+      "hint": null,
+      "explanation": "一般動詞speaksに同意する「彼女もそうだ」はSo does his sisterの語順。",
+      "choices": [
+        {
+          "value": "do",
+          "display": "do"
+        },
+        {
+          "value": "does",
+          "display": "does"
+        },
+        {
+          "value": "is",
+          "display": "is"
+        }
+      ],
+      "answer": "does",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・会話",
+        "sourceFile": "nyushi_eigo.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo-178",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "会話応答",
+      "prompt": "A: Let's take a break.\nB: ___",
+      "meaning": null,
+      "hint": null,
+      "explanation": "提案への賛成。",
+      "choices": [
+        {
+          "value": "Good idea.",
+          "display": "Good idea."
+        },
+        {
+          "value": "Good night.",
+          "display": "Good night."
+        },
+        {
+          "value": "Good luck.",
+          "display": "Good luck."
+        }
+      ],
+      "answer": "Good idea.",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・会話",
+        "sourceFile": "nyushi_eigo.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo-179",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "会話応答",
+      "prompt": "A: Is this seat taken?\nB: ___",
+      "meaning": null,
+      "hint": null,
+      "explanation": "空席の確認。",
+      "choices": [
+        {
+          "value": "No, I am not.",
+          "display": "No, I am not."
+        },
+        {
+          "value": "No, you can't.",
+          "display": "No, you can't."
+        },
+        {
+          "value": "No, go ahead.",
+          "display": "No, go ahead."
+        }
+      ],
+      "answer": "No, go ahead.",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・会話",
+        "sourceFile": "nyushi_eigo.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo-180",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "会話応答",
+      "prompt": "A: Could you tell me the way?\nB: ___",
+      "meaning": null,
+      "hint": null,
+      "explanation": "道案内。",
+      "choices": [
+        {
+          "value": "I will go tomorrow.",
+          "display": "I will go tomorrow."
+        },
+        {
+          "value": "Go straight and turn left.",
+          "display": "Go straight and turn left."
+        },
+        {
+          "value": "I go there every day.",
+          "display": "I go there every day."
+        }
+      ],
+      "answer": "Go straight and turn left.",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・会話",
+        "sourceFile": "nyushi_eigo.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo-181",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "会話応答",
+      "prompt": "A: I'm looking forward to it.\nB: ___",
+      "meaning": null,
+      "hint": null,
+      "explanation": "期待への共感。",
+      "choices": [
+        {
+          "value": "Me, too.",
+          "display": "Me, too."
+        },
+        {
+          "value": "You, too.",
+          "display": "You, too."
+        },
+        {
+          "value": "Here you are.",
+          "display": "Here you are."
+        }
+      ],
+      "answer": "Me, too.",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・会話",
+        "sourceFile": "nyushi_eigo.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo-182",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "会話応答",
+      "prompt": "A: What size do you wear?\nB: ___",
+      "meaning": null,
+      "hint": null,
+      "explanation": "サイズの答え。",
+      "choices": [
+        {
+          "value": "Tomorrow.",
+          "display": "Tomorrow."
+        },
+        {
+          "value": "By train.",
+          "display": "By train."
+        },
+        {
+          "value": "Medium.",
+          "display": "Medium."
+        }
+      ],
+      "answer": "Medium.",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・会話",
+        "sourceFile": "nyushi_eigo.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo-183",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "会話応答",
+      "prompt": "値札は$20。How much is this T-shirt? ___",
+      "meaning": null,
+      "hint": null,
+      "explanation": "値札に$20とあるので、金額の質問への答えはIt's twenty dollars.。",
+      "choices": [
+        {
+          "value": "It's twelve dollars.",
+          "display": "It's twelve dollars."
+        },
+        {
+          "value": "It's twenty dollars.",
+          "display": "It's twenty dollars."
+        },
+        {
+          "value": "It's thirty dollars.",
+          "display": "It's thirty dollars."
+        }
+      ],
+      "answer": "It's twenty dollars.",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・会話",
+        "sourceFile": "nyushi_eigo.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo-184",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "会話応答",
+      "prompt": "A: Are you ready?\nB: ___",
+      "meaning": null,
+      "hint": null,
+      "explanation": "まだ少しは Almost。",
+      "choices": [
+        {
+          "value": "Almost.",
+          "display": "Almost."
+        },
+        {
+          "value": "Always.",
+          "display": "Always."
+        },
+        {
+          "value": "By bus.",
+          "display": "By bus."
+        }
+      ],
+      "answer": "Almost.",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・会話",
+        "sourceFile": "nyushi_eigo.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo-185",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "会話応答",
+      "prompt": "A: I'll call you later.\nB: ___",
+      "meaning": null,
+      "hint": null,
+      "explanation": "連絡の了承。",
+      "choices": [
+        {
+          "value": "Yes, I will.",
+          "display": "Yes, I will."
+        },
+        {
+          "value": "Yes, I do.",
+          "display": "Yes, I do."
+        },
+        {
+          "value": "OK.",
+          "display": "OK."
+        }
+      ],
+      "answer": "OK.",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・会話",
+        "sourceFile": "nyushi_eigo.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo-186",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "会話応答",
+      "prompt": "A: Don't worry about it.\nB: ___",
+      "meaning": null,
+      "hint": null,
+      "explanation": "安心させる言葉への礼。",
+      "choices": [
+        {
+          "value": "Excuse me.",
+          "display": "Excuse me."
+        },
+        {
+          "value": "Thanks.",
+          "display": "Thanks."
+        },
+        {
+          "value": "Sorry.",
+          "display": "Sorry."
+        }
+      ],
+      "answer": "Thanks.",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・会話",
+        "sourceFile": "nyushi_eigo.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo-187",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "会話応答",
+      "prompt": "A: What happened?\nB: ___",
+      "meaning": null,
+      "hint": null,
+      "explanation": "出来事の説明。",
+      "choices": [
+        {
+          "value": "The window broke.",
+          "display": "The window broke."
+        },
+        {
+          "value": "The window is big.",
+          "display": "The window is big."
+        },
+        {
+          "value": "The window opens.",
+          "display": "The window opens."
+        }
+      ],
+      "answer": "The window broke.",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・会話",
+        "sourceFile": "nyushi_eigo.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo-188",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "会話応答",
+      "prompt": "A: How many books do you have?\nB: ___",
+      "meaning": null,
+      "hint": null,
+      "explanation": "数の答え。",
+      "choices": [
+        {
+          "value": "About two hours.",
+          "display": "About two hours."
+        },
+        {
+          "value": "About five kilometers.",
+          "display": "About five kilometers."
+        },
+        {
+          "value": "About ten.",
+          "display": "About ten."
+        }
+      ],
+      "answer": "About ten.",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・会話",
+        "sourceFile": "nyushi_eigo.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo-189",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "会話応答",
+      "prompt": "A: Shall I open the door?\nB: ___",
+      "meaning": null,
+      "hint": null,
+      "explanation": "Offer「shall I」への応答。",
+      "choices": [
+        {
+          "value": "Yes, I do.",
+          "display": "Yes, I do."
+        },
+        {
+          "value": "Yes, please.",
+          "display": "Yes, please."
+        },
+        {
+          "value": "Yes, it is.",
+          "display": "Yes, it is."
+        }
+      ],
+      "answer": "Yes, please.",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・会話",
+        "sourceFile": "nyushi_eigo.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo-190",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "会話応答",
+      "prompt": "A: I'm afraid I can't come.\nB: ___",
+      "meaning": null,
+      "hint": null,
+      "explanation": "断りへの同情。",
+      "choices": [
+        {
+          "value": "That's a pity.",
+          "display": "That's a pity."
+        },
+        {
+          "value": "That's right.",
+          "display": "That's right."
+        },
+        {
+          "value": "That's mine.",
+          "display": "That's mine."
+        }
+      ],
+      "answer": "That's a pity.",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・会話",
+        "sourceFile": "nyushi_eigo.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo-191",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "語順",
+      "prompt": "3語目は？ always / I / study / hard",
+      "meaning": null,
+      "hint": null,
+      "explanation": "I always study hard.",
+      "choices": [
+        {
+          "value": "always",
+          "display": "always"
+        },
+        {
+          "value": "hard",
+          "display": "hard"
+        },
+        {
+          "value": "study",
+          "display": "study"
+        }
+      ],
+      "answer": "study",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・語順",
+        "sourceFile": "nyushi_eigo.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo-192",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "語順",
+      "prompt": "3語目は？ to / want / I / go",
+      "meaning": null,
+      "hint": null,
+      "explanation": "I want to go.",
+      "choices": [
+        {
+          "value": "go",
+          "display": "go"
+        },
+        {
+          "value": "to",
+          "display": "to"
+        },
+        {
+          "value": "want",
+          "display": "want"
+        }
+      ],
+      "answer": "to",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・語順",
+        "sourceFile": "nyushi_eigo.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo-193",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "語順",
+      "prompt": "3語目は？ English / speaks / she / well",
+      "meaning": null,
+      "hint": null,
+      "explanation": "She speaks English well.",
+      "choices": [
+        {
+          "value": "speaks",
+          "display": "speaks"
+        },
+        {
+          "value": "English",
+          "display": "English"
+        },
+        {
+          "value": "well",
+          "display": "well"
+        }
+      ],
+      "answer": "English",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・語順",
+        "sourceFile": "nyushi_eigo.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo-194",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "語順",
+      "prompt": "yesterday末3語目 yesterday/visited/we/Kyoto",
+      "meaning": null,
+      "hint": null,
+      "explanation": "We visited Kyoto yesterday.",
+      "choices": [
+        {
+          "value": "we",
+          "display": "we"
+        },
+        {
+          "value": "yesterday",
+          "display": "yesterday"
+        },
+        {
+          "value": "Kyoto",
+          "display": "Kyoto"
+        }
+      ],
+      "answer": "Kyoto",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・語順",
+        "sourceFile": "nyushi_eigo.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo-195",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "語順",
+      "prompt": "平叙文の3語目？the/is/book/interesting",
+      "meaning": null,
+      "hint": null,
+      "explanation": "The book is interesting.",
+      "choices": [
+        {
+          "value": "interesting",
+          "display": "interesting"
+        },
+        {
+          "value": "is",
+          "display": "is"
+        },
+        {
+          "value": "book",
+          "display": "book"
+        }
+      ],
+      "answer": "is",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・語順",
+        "sourceFile": "nyushi_eigo.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo-196",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "語順",
+      "prompt": "3語目は？ playing / are / they / tennis",
+      "meaning": null,
+      "hint": null,
+      "explanation": "They are playing tennis.",
+      "choices": [
+        {
+          "value": "playing",
+          "display": "playing"
+        },
+        {
+          "value": "they",
+          "display": "they"
+        },
+        {
+          "value": "tennis",
+          "display": "tennis"
+        }
+      ],
+      "answer": "playing",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・語順",
+        "sourceFile": "nyushi_eigo.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo-197",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "語順",
+      "prompt": "today末。3語目？breakfast/had/I/today",
+      "meaning": null,
+      "hint": null,
+      "explanation": "I had breakfast today.",
+      "choices": [
+        {
+          "value": "breakfast",
+          "display": "breakfast"
+        },
+        {
+          "value": "today",
+          "display": "today"
+        },
+        {
+          "value": "I",
+          "display": "I"
+        }
+      ],
+      "answer": "breakfast",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・語順",
+        "sourceFile": "nyushi_eigo.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo-198",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "語順",
+      "prompt": "3語目は？ by / go / I / bus",
+      "meaning": null,
+      "hint": null,
+      "explanation": "I go by bus.",
+      "choices": [
+        {
+          "value": "bus",
+          "display": "bus"
+        },
+        {
+          "value": "by",
+          "display": "by"
+        },
+        {
+          "value": "go",
+          "display": "go"
+        }
+      ],
+      "answer": "by",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・語順",
+        "sourceFile": "nyushi_eigo.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo-199",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "語順",
+      "prompt": "3語目は？ never / have / I / been",
+      "meaning": null,
+      "hint": null,
+      "explanation": "I have never been.",
+      "choices": [
+        {
+          "value": "I",
+          "display": "I"
+        },
+        {
+          "value": "never",
+          "display": "never"
+        },
+        {
+          "value": "been",
+          "display": "been"
+        }
+      ],
+      "answer": "never",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・語順",
+        "sourceFile": "nyushi_eigo.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo-200",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "語順",
+      "prompt": "平叙文の3語目？made/was/cake/this",
+      "meaning": null,
+      "hint": null,
+      "explanation": "This cake was made.",
+      "choices": [
+        {
+          "value": "made",
+          "display": "made"
+        },
+        {
+          "value": "cake",
+          "display": "cake"
+        },
+        {
+          "value": "was",
+          "display": "was"
+        }
+      ],
+      "answer": "was",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・語順",
+        "sourceFile": "nyushi_eigo.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo-201",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "語順",
+      "prompt": "3語目は？ does / what / he / do",
+      "meaning": null,
+      "hint": null,
+      "explanation": "What does he do?",
+      "choices": [
+        {
+          "value": "what",
+          "display": "what"
+        },
+        {
+          "value": "he",
+          "display": "he"
+        },
+        {
+          "value": "does",
+          "display": "does"
+        }
+      ],
+      "answer": "he",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・語順",
+        "sourceFile": "nyushi_eigo.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo-202",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "語順",
+      "prompt": "3語目は？ to / hope / I / win",
+      "meaning": null,
+      "hint": null,
+      "explanation": "I hope to win.",
+      "choices": [
+        {
+          "value": "to",
+          "display": "to"
+        },
+        {
+          "value": "hope",
+          "display": "hope"
+        },
+        {
+          "value": "win",
+          "display": "win"
+        }
+      ],
+      "answer": "to",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・語順",
+        "sourceFile": "nyushi_eigo.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo-203",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "語順",
+      "prompt": "3語目は？ in / lives / he / Tokyo",
+      "meaning": null,
+      "hint": null,
+      "explanation": "He lives in Tokyo.",
+      "choices": [
+        {
+          "value": "in",
+          "display": "in"
+        },
+        {
+          "value": "Tokyo",
+          "display": "Tokyo"
+        },
+        {
+          "value": "lives",
+          "display": "lives"
+        }
+      ],
+      "answer": "in",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・語順",
+        "sourceFile": "nyushi_eigo.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo-204",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "語順",
+      "prompt": "3語目は？ not / do / I / know",
+      "meaning": null,
+      "hint": null,
+      "explanation": "I do not know.",
+      "choices": [
+        {
+          "value": "know",
+          "display": "know"
+        },
+        {
+          "value": "not",
+          "display": "not"
+        },
+        {
+          "value": "do",
+          "display": "do"
+        }
+      ],
+      "answer": "not",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・語順",
+        "sourceFile": "nyushi_eigo.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo-205",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "語順",
+      "prompt": "3語目は？ beautiful / is / it / very",
+      "meaning": null,
+      "hint": null,
+      "explanation": "It is very beautiful.",
+      "choices": [
+        {
+          "value": "very",
+          "display": "very"
+        },
+        {
+          "value": "beautiful",
+          "display": "beautiful"
+        },
+        {
+          "value": "is",
+          "display": "is"
+        }
+      ],
+      "answer": "very",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・語順",
+        "sourceFile": "nyushi_eigo.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo-206",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "語順",
+      "prompt": "tomorrow末。3語目？will/we/tomorrow/start",
+      "meaning": null,
+      "hint": null,
+      "explanation": "We will start tomorrow.",
+      "choices": [
+        {
+          "value": "we",
+          "display": "we"
+        },
+        {
+          "value": "tomorrow",
+          "display": "tomorrow"
+        },
+        {
+          "value": "start",
+          "display": "start"
+        }
+      ],
+      "answer": "start",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・語順",
+        "sourceFile": "nyushi_eigo.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo-207",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "語順",
+      "prompt": "平叙文に並べたとき、3語目は？ My / sister / plays / the / piano",
+      "meaning": null,
+      "hint": null,
+      "explanation": "My sister plays the piano. の3語目はplaysです。",
+      "choices": [
+        {
+          "value": "sister",
+          "display": "sister"
+        },
+        {
+          "value": "plays",
+          "display": "plays"
+        },
+        {
+          "value": "piano",
+          "display": "piano"
+        }
+      ],
+      "answer": "plays",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・語順",
+        "sourceFile": "nyushi_eigo.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo-208",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "語順",
+      "prompt": "3語目は？ by / written / was / it / him",
+      "meaning": null,
+      "hint": null,
+      "explanation": "It was written by him.",
+      "choices": [
+        {
+          "value": "written",
+          "display": "written"
+        },
+        {
+          "value": "was",
+          "display": "was"
+        },
+        {
+          "value": "by",
+          "display": "by"
+        }
+      ],
+      "answer": "written",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・語順",
+        "sourceFile": "nyushi_eigo.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo-209",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "語順",
+      "prompt": "3語目は？ if / time / you / have",
+      "meaning": null,
+      "hint": null,
+      "explanation": "If you have timeは条件節で、語順はIf you have time。",
+      "choices": [
+        {
+          "value": "time",
+          "display": "time"
+        },
+        {
+          "value": "if",
+          "display": "if"
+        },
+        {
+          "value": "have",
+          "display": "have"
+        }
+      ],
+      "answer": "have",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・語順",
+        "sourceFile": "nyushi_eigo.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo-210",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "語順",
+      "prompt": "3語目は？ than / bigger / is / this / that",
+      "meaning": null,
+      "hint": null,
+      "explanation": "This is bigger than that.",
+      "choices": [
+        {
+          "value": "is",
+          "display": "is"
+        },
+        {
+          "value": "bigger",
+          "display": "bigger"
+        },
+        {
+          "value": "than",
+          "display": "than"
+        }
+      ],
+      "answer": "bigger",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・語順",
+        "sourceFile": "nyushi_eigo.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo-211",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "語順",
+      "prompt": "3語目は？ called / was / he / Tom",
+      "meaning": null,
+      "hint": null,
+      "explanation": "He was called Tom.",
+      "choices": [
+        {
+          "value": "called",
+          "display": "called"
+        },
+        {
+          "value": "was",
+          "display": "was"
+        },
+        {
+          "value": "he",
+          "display": "he"
+        }
+      ],
+      "answer": "called",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・語順",
+        "sourceFile": "nyushi_eigo.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo-212",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "語順",
+      "prompt": "3語目は？ can / swim / you / well",
+      "meaning": null,
+      "hint": null,
+      "explanation": "Can you swim well?",
+      "choices": [
+        {
+          "value": "you",
+          "display": "you"
+        },
+        {
+          "value": "well",
+          "display": "well"
+        },
+        {
+          "value": "swim",
+          "display": "swim"
+        }
+      ],
+      "answer": "swim",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・語順",
+        "sourceFile": "nyushi_eigo.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo-213",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "語順",
+      "prompt": "hereは文末。3語目？ here / have / I / lived",
+      "meaning": null,
+      "hint": null,
+      "explanation": "I have lived here.",
+      "choices": [
+        {
+          "value": "lived",
+          "display": "lived"
+        },
+        {
+          "value": "have",
+          "display": "have"
+        },
+        {
+          "value": "here",
+          "display": "here"
+        }
+      ],
+      "answer": "lived",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・語順",
+        "sourceFile": "nyushi_eigo.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo-214",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "語順",
+      "prompt": "please末尾 3語目？the/open/please/door",
+      "meaning": null,
+      "hint": null,
+      "explanation": "Pleaseを文末に置くと、Open the door, please.となり、3語目はdoorです。",
+      "choices": [
+        {
+          "value": "the",
+          "display": "the"
+        },
+        {
+          "value": "please",
+          "display": "please"
+        },
+        {
+          "value": "door",
+          "display": "door"
+        }
+      ],
+      "answer": "door",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・語順",
+        "sourceFile": "nyushi_eigo.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo-215",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "語順",
+      "prompt": "3語目は？ truth / tell / me / the",
+      "meaning": null,
+      "hint": null,
+      "explanation": "Tell me the truth.",
+      "choices": [
+        {
+          "value": "tell",
+          "display": "tell"
+        },
+        {
+          "value": "truth",
+          "display": "truth"
+        },
+        {
+          "value": "the",
+          "display": "the"
+        }
+      ],
+      "answer": "the",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・語順",
+        "sourceFile": "nyushi_eigo.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo-216",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "語順",
+      "prompt": "already末。3語目？has/she/finished/already",
+      "meaning": null,
+      "hint": null,
+      "explanation": "She has finished already.",
+      "choices": [
+        {
+          "value": "she",
+          "display": "she"
+        },
+        {
+          "value": "finished",
+          "display": "finished"
+        },
+        {
+          "value": "has",
+          "display": "has"
+        }
+      ],
+      "answer": "finished",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・語順",
+        "sourceFile": "nyushi_eigo.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo-217",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "語順",
+      "prompt": "3語目は？ more / study / you / should",
+      "meaning": null,
+      "hint": null,
+      "explanation": "You should study more.",
+      "choices": [
+        {
+          "value": "study",
+          "display": "study"
+        },
+        {
+          "value": "more",
+          "display": "more"
+        },
+        {
+          "value": "should",
+          "display": "should"
+        }
+      ],
+      "answer": "study",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・語順",
+        "sourceFile": "nyushi_eigo.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo-218",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "語順",
+      "prompt": "3語目は？ where / did / go / you",
+      "meaning": null,
+      "hint": null,
+      "explanation": "Where did you go?",
+      "choices": [
+        {
+          "value": "did",
+          "display": "did"
+        },
+        {
+          "value": "where",
+          "display": "where"
+        },
+        {
+          "value": "you",
+          "display": "you"
+        }
+      ],
+      "answer": "you",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・語順",
+        "sourceFile": "nyushi_eigo.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo-219",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "語順",
+      "prompt": "nowは文末。3語目？ he / is / listening / now",
+      "meaning": null,
+      "hint": null,
+      "explanation": "He is listening now.",
+      "choices": [
+        {
+          "value": "he",
+          "display": "he"
+        },
+        {
+          "value": "listening",
+          "display": "listening"
+        },
+        {
+          "value": "is",
+          "display": "is"
+        }
+      ],
+      "answer": "listening",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・語順",
+        "sourceFile": "nyushi_eigo.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo-220",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "語順",
+      "prompt": "yesterday末。3語目？was/seen/it/yesterday",
+      "meaning": null,
+      "hint": null,
+      "explanation": "It was seen yesterday.",
+      "choices": [
+        {
+          "value": "seen",
+          "display": "seen"
+        },
+        {
+          "value": "it",
+          "display": "it"
+        },
+        {
+          "value": "yesterday",
+          "display": "yesterday"
+        }
+      ],
+      "answer": "seen",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・語順",
+        "sourceFile": "nyushi_eigo.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo-221",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "和訳",
+      "prompt": "意味: He was absent from school.",
+      "meaning": null,
+      "hint": null,
+      "explanation": "be absent fromは欠席。",
+      "choices": [
+        {
+          "value": "彼は学校へ行った。",
+          "display": "彼は学校へ行った。"
+        },
+        {
+          "value": "彼は学校で勉強した。",
+          "display": "彼は学校で勉強した。"
+        },
+        {
+          "value": "彼は学校を休んだ。",
+          "display": "彼は学校を休んだ。"
+        }
+      ],
+      "answer": "彼は学校を休んだ。",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・和訳",
+        "sourceFile": "nyushi_eigo.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo-222",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "和訳",
+      "prompt": "意味: She takes care of her family.",
+      "meaning": null,
+      "hint": null,
+      "explanation": "take care ofは「〜の世話をする」という意味です。",
+      "choices": [
+        {
+          "value": "彼女は家族を避ける。",
+          "display": "彼女は家族を避ける。"
+        },
+        {
+          "value": "彼女は家族の世話をする。",
+          "display": "彼女は家族の世話をする。"
+        },
+        {
+          "value": "彼女は家族と争う。",
+          "display": "彼女は家族と争う。"
+        }
+      ],
+      "answer": "彼女は家族の世話をする。",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・和訳",
+        "sourceFile": "nyushi_eigo.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo-223",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "和訳",
+      "prompt": "意味: I am looking forward to the trip.",
+      "meaning": null,
+      "hint": null,
+      "explanation": "look forward toは楽しみ。",
+      "choices": [
+        {
+          "value": "旅行が楽しみだ。",
+          "display": "旅行が楽しみだ。"
+        },
+        {
+          "value": "旅行に行かなければならない。",
+          "display": "旅行に行かなければならない。"
+        },
+        {
+          "value": "旅行はもう終わった。",
+          "display": "旅行はもう終わった。"
+        }
+      ],
+      "answer": "旅行が楽しみだ。",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・和訳",
+        "sourceFile": "nyushi_eigo.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo-224",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "和訳",
+      "prompt": "意味: Turn off the light, please.",
+      "meaning": null,
+      "hint": null,
+      "explanation": "turn offは消す。",
+      "choices": [
+        {
+          "value": "電気をつけて。",
+          "display": "電気をつけて。"
+        },
+        {
+          "value": "電気を見て。",
+          "display": "電気を見て。"
+        },
+        {
+          "value": "電気を消して。",
+          "display": "電気を消して。"
+        }
+      ],
+      "answer": "電気を消して。",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・和訳",
+        "sourceFile": "nyushi_eigo.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo-225",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "和訳",
+      "prompt": "意味: He gave up smoking last year.",
+      "meaning": null,
+      "hint": null,
+      "explanation": "give upはやめる。",
+      "choices": [
+        {
+          "value": "彼は昨年たばこを売った。",
+          "display": "彼は昨年たばこを売った。"
+        },
+        {
+          "value": "彼は昨年たばこをやめた。",
+          "display": "彼は昨年たばこをやめた。"
+        },
+        {
+          "value": "彼は昨年たばこを始めた。",
+          "display": "彼は昨年たばこを始めた。"
+        }
+      ],
+      "answer": "彼は昨年たばこをやめた。",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・和訳",
+        "sourceFile": "nyushi_eigo.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo-226",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "和訳",
+      "prompt": "意味: This desk is mine.",
+      "meaning": null,
+      "hint": null,
+      "explanation": "mineは所有。",
+      "choices": [
+        {
+          "value": "この机は私のものだ。",
+          "display": "この机は私のものだ。"
+        },
+        {
+          "value": "この机は私を作った。",
+          "display": "この机は私を作った。"
+        },
+        {
+          "value": "この机は私に似ている。",
+          "display": "この机は私に似ている。"
+        }
+      ],
+      "answer": "この机は私のものだ。",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・和訳",
+        "sourceFile": "nyushi_eigo.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo-227",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "和訳",
+      "prompt": "意味: We must save water.",
+      "meaning": null,
+      "hint": null,
+      "explanation": "saveは節約・保護。",
+      "choices": [
+        {
+          "value": "水を捨てなければならない。",
+          "display": "水を捨てなければならない。"
+        },
+        {
+          "value": "水を買わなければならない。",
+          "display": "水を買わなければならない。"
+        },
+        {
+          "value": "水を大切にしなければならない。",
+          "display": "水を大切にしなければならない。"
+        }
+      ],
+      "answer": "水を大切にしなければならない。",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・和訳",
+        "sourceFile": "nyushi_eigo.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo-228",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "和訳",
+      "prompt": "意味: She is good at cooking.",
+      "meaning": null,
+      "hint": null,
+      "explanation": "be good atは得意。",
+      "choices": [
+        {
+          "value": "彼女は料理を教わる。",
+          "display": "彼女は料理を教わる。"
+        },
+        {
+          "value": "彼女は料理が得意だ。",
+          "display": "彼女は料理が得意だ。"
+        },
+        {
+          "value": "彼女は料理が嫌いだ。",
+          "display": "彼女は料理が嫌いだ。"
+        }
+      ],
+      "answer": "彼女は料理が得意だ。",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・和訳",
+        "sourceFile": "nyushi_eigo.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo-229",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "和訳",
+      "prompt": "意味: The game was called off.",
+      "meaning": null,
+      "hint": null,
+      "explanation": "call offは中止。",
+      "choices": [
+        {
+          "value": "試合は中止になった。",
+          "display": "試合は中止になった。"
+        },
+        {
+          "value": "試合は始まった。",
+          "display": "試合は始まった。"
+        },
+        {
+          "value": "試合は延長された。",
+          "display": "試合は延長された。"
+        }
+      ],
+      "answer": "試合は中止になった。",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・和訳",
+        "sourceFile": "nyushi_eigo.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo-230",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "和訳",
+      "prompt": "意味: I agree with you.",
+      "meaning": null,
+      "hint": null,
+      "explanation": "agree withは賛成。",
+      "choices": [
+        {
+          "value": "私はあなたと競争する。",
+          "display": "私はあなたと競争する。"
+        },
+        {
+          "value": "私はあなたを忘れた。",
+          "display": "私はあなたを忘れた。"
+        },
+        {
+          "value": "私はあなたに賛成だ。",
+          "display": "私はあなたに賛成だ。"
+        }
+      ],
+      "answer": "私はあなたに賛成だ。",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・和訳",
+        "sourceFile": "nyushi_eigo.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo-231",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "和訳",
+      "prompt": "意味: He runs as fast as Ken.",
+      "meaning": null,
+      "hint": null,
+      "explanation": "as〜asは同じ程度。",
+      "choices": [
+        {
+          "value": "彼はケンほど走らない。",
+          "display": "彼はケンほど走らない。"
+        },
+        {
+          "value": "彼はケンと同じくらい速く走る。",
+          "display": "彼はケンと同じくらい速く走る。"
+        },
+        {
+          "value": "彼はケンより速く走る。",
+          "display": "彼はケンより速く走る。"
+        }
+      ],
+      "answer": "彼はケンと同じくらい速く走る。",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・和訳",
+        "sourceFile": "nyushi_eigo.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo-232",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "和訳",
+      "prompt": "意味: Keep off the grass.",
+      "meaning": null,
+      "hint": null,
+      "explanation": "keep offは近づくな。",
+      "choices": [
+        {
+          "value": "芝生に入るな。",
+          "display": "芝生に入るな。"
+        },
+        {
+          "value": "芝生を植えろ。",
+          "display": "芝生を植えろ。"
+        },
+        {
+          "value": "芝生を刈れ。",
+          "display": "芝生を刈れ。"
+        }
+      ],
+      "answer": "芝生に入るな。",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・和訳",
+        "sourceFile": "nyushi_eigo.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo-233",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "和訳",
+      "prompt": "意味: She was born in 2010.",
+      "meaning": null,
+      "hint": null,
+      "explanation": "be bornは誕生。",
+      "choices": [
+        {
+          "value": "彼女は2010年に亡くなった。",
+          "display": "彼女は2010年に亡くなった。"
+        },
+        {
+          "value": "彼女は2010年に引っ越した。",
+          "display": "彼女は2010年に引っ越した。"
+        },
+        {
+          "value": "彼女は2010年に生まれた。",
+          "display": "彼女は2010年に生まれた。"
+        }
+      ],
+      "answer": "彼女は2010年に生まれた。",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・和訳",
+        "sourceFile": "nyushi_eigo.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo-234",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "和訳",
+      "prompt": "意味: I have a pain in my leg.",
+      "meaning": null,
+      "hint": null,
+      "explanation": "have a painは痛み。",
+      "choices": [
+        {
+          "value": "足が速い。",
+          "display": "足が速い。"
+        },
+        {
+          "value": "足が痛い。",
+          "display": "足が痛い。"
+        },
+        {
+          "value": "足が長い。",
+          "display": "足が長い。"
+        }
+      ],
+      "answer": "足が痛い。",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・和訳",
+        "sourceFile": "nyushi_eigo.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo-235",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "和訳",
+      "prompt": "意味: He made friends with Tom.",
+      "meaning": null,
+      "hint": null,
+      "explanation": "make friends withは仲良く。",
+      "choices": [
+        {
+          "value": "彼はトムと友だちになった。",
+          "display": "彼はトムと友だちになった。"
+        },
+        {
+          "value": "彼はトムを作った。",
+          "display": "彼はトムを作った。"
+        },
+        {
+          "value": "彼はトムとけんかした。",
+          "display": "彼はトムとけんかした。"
+        }
+      ],
+      "answer": "彼はトムと友だちになった。",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・和訳",
+        "sourceFile": "nyushi_eigo.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo-236",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "和訳",
+      "prompt": "意味: Put on your coat.",
+      "meaning": null,
+      "hint": null,
+      "explanation": "put onは着る。",
+      "choices": [
+        {
+          "value": "コートを脱ぎなさい。",
+          "display": "コートを脱ぎなさい。"
+        },
+        {
+          "value": "コートを洗いなさい。",
+          "display": "コートを洗いなさい。"
+        },
+        {
+          "value": "コートを着なさい。",
+          "display": "コートを着なさい。"
+        }
+      ],
+      "answer": "コートを着なさい。",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・和訳",
+        "sourceFile": "nyushi_eigo.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo-237",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "和訳",
+      "prompt": "意味: The bus is full.",
+      "meaning": null,
+      "hint": null,
+      "explanation": "fullは満杯。",
+      "choices": [
+        {
+          "value": "バスは遅れている。",
+          "display": "バスは遅れている。"
+        },
+        {
+          "value": "バスは満員だ。",
+          "display": "バスは満員だ。"
+        },
+        {
+          "value": "バスは空いている。",
+          "display": "バスは空いている。"
+        }
+      ],
+      "answer": "バスは満員だ。",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・和訳",
+        "sourceFile": "nyushi_eigo.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo-238",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "和訳",
+      "prompt": "意味: I am tired of studying.",
+      "meaning": null,
+      "hint": null,
+      "explanation": "be tired ofは飽きる。",
+      "choices": [
+        {
+          "value": "勉強にうんざりだ。",
+          "display": "勉強にうんざりだ。"
+        },
+        {
+          "value": "勉強が好きだ。",
+          "display": "勉強が好きだ。"
+        },
+        {
+          "value": "勉強を始めた。",
+          "display": "勉強を始めた。"
+        }
+      ],
+      "answer": "勉強にうんざりだ。",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・和訳",
+        "sourceFile": "nyushi_eigo.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo-239",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "和訳",
+      "prompt": "意味: She spends two hours on homework.",
+      "meaning": null,
+      "hint": null,
+      "explanation": "spend time onは費やす。",
+      "choices": [
+        {
+          "value": "彼女は宿題を2回する。",
+          "display": "彼女は宿題を2回する。"
+        },
+        {
+          "value": "彼女は宿題をやめる。",
+          "display": "彼女は宿題をやめる。"
+        },
+        {
+          "value": "彼女は宿題に2時間使う。",
+          "display": "彼女は宿題に2時間使う。"
+        }
+      ],
+      "answer": "彼女は宿題に2時間使う。",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・和訳",
+        "sourceFile": "nyushi_eigo.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo-240",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "和訳",
+      "prompt": "意味: He caught a cold.",
+      "meaning": null,
+      "hint": null,
+      "explanation": "catch a coldは風邪。",
+      "choices": [
+        {
+          "value": "彼は風邪を渡した。",
+          "display": "彼は風邪を渡した。"
+        },
+        {
+          "value": "彼は風邪をひいた。",
+          "display": "彼は風邪をひいた。"
+        },
+        {
+          "value": "彼は風邪を治した。",
+          "display": "彼は風邪を治した。"
+        }
+      ],
+      "answer": "彼は風邪をひいた。",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・和訳",
+        "sourceFile": "nyushi_eigo.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo-241",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "和訳",
+      "prompt": "意味: We ran out of milk.",
+      "meaning": null,
+      "hint": null,
+      "explanation": "run out ofは使い果たす。",
+      "choices": [
+        {
+          "value": "牛乳がなくなった。",
+          "display": "牛乳がなくなった。"
+        },
+        {
+          "value": "牛乳を買いすぎた。",
+          "display": "牛乳を買いすぎた。"
+        },
+        {
+          "value": "牛乳をこぼした。",
+          "display": "牛乳をこぼした。"
+        }
+      ],
+      "answer": "牛乳がなくなった。",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・和訳",
+        "sourceFile": "nyushi_eigo.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo-242",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "和訳",
+      "prompt": "意味: This book is worth reading.",
+      "meaning": null,
+      "hint": null,
+      "explanation": "be worth -ing。",
+      "choices": [
+        {
+          "value": "この本は読めない。",
+          "display": "この本は読めない。"
+        },
+        {
+          "value": "この本は読み終わった。",
+          "display": "この本は読み終わった。"
+        },
+        {
+          "value": "この本は読む価値がある。",
+          "display": "この本は読む価値がある。"
+        }
+      ],
+      "answer": "この本は読む価値がある。",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・和訳",
+        "sourceFile": "nyushi_eigo.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo-243",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "和訳",
+      "prompt": "意味: He is in charge of the class.",
+      "meaning": null,
+      "hint": null,
+      "explanation": "in charge ofは担当。",
+      "choices": [
+        {
+          "value": "彼はクラスを嫌う。",
+          "display": "彼はクラスを嫌う。"
+        },
+        {
+          "value": "彼はクラスの責任者だ。",
+          "display": "彼はクラスの責任者だ。"
+        },
+        {
+          "value": "彼はクラスを辞めた。",
+          "display": "彼はクラスを辞めた。"
+        }
+      ],
+      "answer": "彼はクラスの責任者だ。",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・和訳",
+        "sourceFile": "nyushi_eigo.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo-244",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "和訳",
+      "prompt": "意味: I paid for the lunch.",
+      "meaning": null,
+      "hint": null,
+      "explanation": "pay forは代金を払う。",
+      "choices": [
+        {
+          "value": "昼食代を払った。",
+          "display": "昼食代を払った。"
+        },
+        {
+          "value": "昼食を食べなかった。",
+          "display": "昼食を食べなかった。"
+        },
+        {
+          "value": "昼食を作った。",
+          "display": "昼食を作った。"
+        }
+      ],
+      "answer": "昼食代を払った。",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・和訳",
+        "sourceFile": "nyushi_eigo.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo-245",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "和訳",
+      "prompt": "意味: She is interested in art.",
+      "meaning": null,
+      "hint": null,
+      "explanation": "be interested in。",
+      "choices": [
+        {
+          "value": "彼女は美術が嫌いだ。",
+          "display": "彼女は美術が嫌いだ。"
+        },
+        {
+          "value": "彼女は美術を教える。",
+          "display": "彼女は美術を教える。"
+        },
+        {
+          "value": "彼女は美術に興味がある。",
+          "display": "彼女は美術に興味がある。"
+        }
+      ],
+      "answer": "彼女は美術に興味がある。",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・和訳",
+        "sourceFile": "nyushi_eigo.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo-246",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "和訳",
+      "prompt": "意味: The room was filled with people.",
+      "meaning": null,
+      "hint": null,
+      "explanation": "be filled with。",
+      "choices": [
+        {
+          "value": "部屋は人を追い出した。",
+          "display": "部屋は人を追い出した。"
+        },
+        {
+          "value": "部屋は人でいっぱいだった。",
+          "display": "部屋は人でいっぱいだった。"
+        },
+        {
+          "value": "部屋は人がいなかった。",
+          "display": "部屋は人がいなかった。"
+        }
+      ],
+      "answer": "部屋は人でいっぱいだった。",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・和訳",
+        "sourceFile": "nyushi_eigo.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo-247",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "和訳",
+      "prompt": "意味: He stayed up late last night.",
+      "meaning": null,
+      "hint": null,
+      "explanation": "stay upは夜ふかし。",
+      "choices": [
+        {
+          "value": "彼は昨夜遅くまで起きていた。",
+          "display": "彼は昨夜遅くまで起きていた。"
+        },
+        {
+          "value": "彼は昨夜早く寝た。",
+          "display": "彼は昨夜早く寝た。"
+        },
+        {
+          "value": "彼は昨夜外出した。",
+          "display": "彼は昨夜外出した。"
+        }
+      ],
+      "answer": "彼は昨夜遅くまで起きていた。",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・和訳",
+        "sourceFile": "nyushi_eigo.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo-248",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "和訳",
+      "prompt": "意味: I got off at the next bus stop.",
+      "meaning": null,
+      "hint": null,
+      "explanation": "get offは乗り物から降りることを表します。",
+      "choices": [
+        {
+          "value": "次のバス停で乗った。",
+          "display": "次のバス停で乗った。"
+        },
+        {
+          "value": "次のバス停で待った。",
+          "display": "次のバス停で待った。"
+        },
+        {
+          "value": "次のバス停で降りた。",
+          "display": "次のバス停で降りた。"
+        }
+      ],
+      "answer": "次のバス停で降りた。",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・和訳",
+        "sourceFile": "nyushi_eigo.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo-249",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "和訳",
+      "prompt": "意味: She took part in the race.",
+      "meaning": null,
+      "hint": null,
+      "explanation": "take part inは参加。",
+      "choices": [
+        {
+          "value": "彼女はレースを中止した。",
+          "display": "彼女はレースを中止した。"
+        },
+        {
+          "value": "彼女はレースに参加した。",
+          "display": "彼女はレースに参加した。"
+        },
+        {
+          "value": "彼女はレースを見ただけだ。",
+          "display": "彼女はレースを見ただけだ。"
+        }
+      ],
+      "answer": "彼女はレースに参加した。",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・和訳",
+        "sourceFile": "nyushi_eigo.json"
+      }
+    },
+    {
+      "id": "nyushi_eigo-250",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "和訳",
+      "prompt": "意味: Please hand in your report.",
+      "meaning": null,
+      "hint": null,
+      "explanation": "hand inは提出。",
+      "choices": [
+        {
+          "value": "レポートを提出して。",
+          "display": "レポートを提出して。"
+        },
+        {
+          "value": "レポートを破って。",
+          "display": "レポートを破って。"
+        },
+        {
+          "value": "レポートを隠して。",
+          "display": "レポートを隠して。"
+        }
+      ],
+      "answer": "レポートを提出して。",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3入試・和訳",
+        "sourceFile": "nyushi_eigo.json"
+      }
+    }
+  ]
+}

@@ -1,0 +1,3000 @@
+{
+  "schemaVersion": 1,
+  "pack": {
+    "id": "study.content.civics",
+    "version": 1,
+    "title": "公民",
+    "mode": "single",
+    "gradeBand": [
+      "中2",
+      "中3",
+      "高1"
+    ],
+    "settings": {
+      "choiceCount": 3,
+      "shuffleEachPresentation": true
+    },
+    "source": {
+      "path": "content/civics.json",
+      "adoptionStatus": "DONE"
+    }
+  },
+  "items": [
+    {
+      "id": "civics-001",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "政治",
+      "prompt": "国の政治のあり方を最終的に決める力が国民にあるという原理は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "日本国憲法の三大原理の1つである国民主権は、国の政治を最終的に決める権利（主権）が国民にあることを表します。",
+      "choices": [
+        {
+          "value": "国民主権",
+          "display": "国民主権"
+        },
+        {
+          "value": "三権分立",
+          "display": "三権分立"
+        },
+        {
+          "value": "地方自治",
+          "display": "地方自治"
+        }
+      ],
+      "answer": "国民主権",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "日本国憲法前文・第1条／中学社会科公民教科書",
+        "sourceFile": "civics.json"
+      }
+    },
+    {
+      "id": "civics-002",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "政治",
+      "prompt": "国民が選挙で選んだ代表者を通じて政治を行う民主政治の仕組みは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "国民が代表者を選んで議会に送り、話し合いで政治を進める仕組みを間接民主制（議会制民主主義）といいます。",
+      "choices": [
+        {
+          "value": "直接民主制",
+          "display": "直接民主制"
+        },
+        {
+          "value": "間接民主制",
+          "display": "間接民主制"
+        },
+        {
+          "value": "独裁政治",
+          "display": "独裁政治"
+        }
+      ],
+      "answer": "間接民主制",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学社会科公民教科書・民主政治の仕組み",
+        "sourceFile": "civics.json"
+      }
+    },
+    {
+      "id": "civics-003",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "政治",
+      "prompt": "国権の最高機関であって、国の唯一の立法機関とされる機関は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "日本国憲法第41条により、国会は国権の最高機関であり、法律を制定できる国の唯一の立法機関と定められています。",
+      "choices": [
+        {
+          "value": "内閣",
+          "display": "内閣"
+        },
+        {
+          "value": "最高裁判所",
+          "display": "最高裁判所"
+        },
+        {
+          "value": "国会",
+          "display": "国会"
+        }
+      ],
+      "answer": "国会",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "日本国憲法第41条",
+        "sourceFile": "civics.json"
+      }
+    },
+    {
+      "id": "civics-004",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "政治",
+      "prompt": "国会が定めた法律や予算に基づいて、実際に行政を行う機関は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "行政権は内閣に属し、内閣総理大臣と国務大臣によって法律の執行や予算案の作成、外交などの仕事が行われます。",
+      "choices": [
+        {
+          "value": "内閣",
+          "display": "内閣"
+        },
+        {
+          "value": "国会",
+          "display": "国会"
+        },
+        {
+          "value": "裁判所",
+          "display": "裁判所"
+        }
+      ],
+      "answer": "内閣",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "日本国憲法第65条・第73条",
+        "sourceFile": "civics.json"
+      }
+    },
+    {
+      "id": "civics-005",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "政治",
+      "prompt": "法律に基づいて争いを解決したり、犯罪に対して刑罰を言い渡したりする機関は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "原則として司法権は最高裁判所および下級裁判所に属し、法と証拠に基づいて判断します。ただし、憲法は国会の弾劾裁判所による裁判や、議員の資格争訟の裁判も定めています。",
+      "choices": [
+        {
+          "value": "国会",
+          "display": "国会"
+        },
+        {
+          "value": "裁判所",
+          "display": "裁判所"
+        },
+        {
+          "value": "内閣",
+          "display": "内閣"
+        }
+      ],
+      "answer": "裁判所",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "日本国憲法第76条",
+        "sourceFile": "civics.json"
+      }
+    },
+    {
+      "id": "civics-006",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "政治",
+      "prompt": "誰に投票したかが他の人に知られないように守られる選挙の基本原則は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "秘密選挙（無記名投票）により、有権者は周囲の圧力や干渉を恐れずに自分の意思で投票先を選ぶことができます。",
+      "choices": [
+        {
+          "value": "普通選挙",
+          "display": "普通選挙"
+        },
+        {
+          "value": "直接選挙",
+          "display": "直接選挙"
+        },
+        {
+          "value": "秘密選挙",
+          "display": "秘密選挙"
+        }
+      ],
+      "answer": "秘密選挙",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "日本国憲法第15条第4項／公職選挙法",
+        "sourceFile": "civics.json"
+      }
+    },
+    {
+      "id": "civics-007",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "政治",
+      "prompt": "すべての有権者が原則として1人1票を持ち、投票の価値が等しく扱われる選挙の原則は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "財産や納税額によって票の重みに差をつけない原則を平等選挙といい、1人1票の価値の平等が大切にされています。",
+      "choices": [
+        {
+          "value": "平等選挙",
+          "display": "平等選挙"
+        },
+        {
+          "value": "秘密選挙",
+          "display": "秘密選挙"
+        },
+        {
+          "value": "間接選挙",
+          "display": "間接選挙"
+        }
+      ],
+      "answer": "平等選挙",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学社会科公民教科書・選挙の基本原則",
+        "sourceFile": "civics.json"
+      }
+    },
+    {
+      "id": "civics-008",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "政治",
+      "prompt": "都道府県や市区町村などの住民が、自分たちの地域の政治を自分たちの手で行う仕組みは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "地域に密着した行政を住民の意思に基づいて進める地方自治は、「民主主義の学校」とも呼ばれます。",
+      "choices": [
+        {
+          "value": "中央集権",
+          "display": "中央集権"
+        },
+        {
+          "value": "地方自治",
+          "display": "地方自治"
+        },
+        {
+          "value": "三権分立",
+          "display": "三権分立"
+        }
+      ],
+      "answer": "地方自治",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "日本国憲法第8章／中学社会科公民教科書",
+        "sourceFile": "civics.json"
+      }
+    },
+    {
+      "id": "civics-009",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "政治",
+      "prompt": "一定の年齢に達したすべての国民に、性別や財産・収入に関係なく選挙権が認められる原則は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "納税額などの条件を設ける制限選挙に対し、一定の年齢になれば誰でも選挙に参加できる仕組みを普通選挙といいます。",
+      "choices": [
+        {
+          "value": "制限選挙",
+          "display": "制限選挙"
+        },
+        {
+          "value": "間接選挙",
+          "display": "間接選挙"
+        },
+        {
+          "value": "普通選挙",
+          "display": "普通選挙"
+        }
+      ],
+      "answer": "普通選挙",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "日本国憲法第15条第3項／中学社会科公民教科書",
+        "sourceFile": "civics.json"
+      }
+    },
+    {
+      "id": "civics-010",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "政治",
+      "prompt": "政党の得票数に応じて、各政党に議席を割り振る選挙制度は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "比例代表制は、有権者が選んだ政党や候補者の得票割合に応じて議席を配分するため、少数意見も議会に反映されやすいとされます。",
+      "choices": [
+        {
+          "value": "比例代表制",
+          "display": "比例代表制"
+        },
+        {
+          "value": "小選挙区制",
+          "display": "小選挙区制"
+        },
+        {
+          "value": "大選挙区制",
+          "display": "大選挙区制"
+        }
+      ],
+      "answer": "比例代表制",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学社会科公民教科書・選挙制度",
+        "sourceFile": "civics.json"
+      }
+    },
+    {
+      "id": "civics-011",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "政治",
+      "prompt": "1つの選挙区から1人の代表だけを選ぶ選挙制度は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "小選挙区制では1選挙区から1人だけが当選するため、大きな政党に有利になりやすく、政権交代が起きやすい特徴があります。",
+      "choices": [
+        {
+          "value": "比例代表制",
+          "display": "比例代表制"
+        },
+        {
+          "value": "小選挙区制",
+          "display": "小選挙区制"
+        },
+        {
+          "value": "大選挙区制",
+          "display": "大選挙区制"
+        }
+      ],
+      "answer": "小選挙区制",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学社会科公民教科書・選挙制度",
+        "sourceFile": "civics.json"
+      }
+    },
+    {
+      "id": "civics-012",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "政治",
+      "prompt": "衆議院と参議院の議決が異なるときなどに、衆議院の決定が優先される仕組みは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "衆議院は任期が短く解散もあるため、国民の最新の意思をより強く反映すると考えられ、予算の議決や条約の承認などで優越が認められています。",
+      "choices": [
+        {
+          "value": "内閣不信任決議",
+          "display": "内閣不信任決議"
+        },
+        {
+          "value": "国政調査権",
+          "display": "国政調査権"
+        },
+        {
+          "value": "衆議院の優越",
+          "display": "衆議院の優越"
+        }
+      ],
+      "answer": "衆議院の優越",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "日本国憲法第59条〜第61条・第67条",
+        "sourceFile": "civics.json"
+      }
+    },
+    {
+      "id": "civics-013",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "政治",
+      "prompt": "内閣が国会の信任に基づいて成り立ち、国会に対して連帯して責任を負う仕組みは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "日本の議院内閣制では、国会議員の中から内閣総理大臣が指名され、衆議院が内閣不信任決議案を可決できる一方、内閣は衆議院を解散できます。",
+      "choices": [
+        {
+          "value": "議院内閣制",
+          "display": "議院内閣制"
+        },
+        {
+          "value": "大統領制",
+          "display": "大統領制"
+        },
+        {
+          "value": "二院制",
+          "display": "二院制"
+        }
+      ],
+      "answer": "議院内閣制",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "日本国憲法第66条・第67条・第69条",
+        "sourceFile": "civics.json"
+      }
+    },
+    {
+      "id": "civics-014",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "政治",
+      "prompt": "日本の刑事裁判で、有権者から選ばれた国民が裁判官と合議し、有罪・無罪や刑の重さを判断する制度は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "重大な刑事事件の第一審に国民が裁判員として参加することで、司法への理解を深め、裁判に国民の感覚を反映させる制度です。",
+      "choices": [
+        {
+          "value": "陪審制",
+          "display": "陪審制"
+        },
+        {
+          "value": "裁判員制度",
+          "display": "裁判員制度"
+        },
+        {
+          "value": "三審制",
+          "display": "三審制"
+        }
+      ],
+      "answer": "裁判員制度",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "裁判員の参加する刑事裁判に関する法律／中学公民教科書",
+        "sourceFile": "civics.json"
+      }
+    },
+    {
+      "id": "civics-015",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "政治",
+      "prompt": "裁判の公正を保つため、1つの事件について原則として3回まで裁判を受けられる仕組みは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "判決に不服がある場合に、控訴や上告によって上級裁判所でもう一度審理し直してもらうことで、誤判を防ぐ仕組みです。",
+      "choices": [
+        {
+          "value": "二院制",
+          "display": "二院制"
+        },
+        {
+          "value": "三権分立",
+          "display": "三権分立"
+        },
+        {
+          "value": "三審制",
+          "display": "三審制"
+        }
+      ],
+      "answer": "三審制",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学社会科公民教科書・裁判所の仕組み",
+        "sourceFile": "civics.json"
+      }
+    },
+    {
+      "id": "civics-016",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "政治",
+      "prompt": "地方自治法に基づき、一定の署名を集めて住民が条例の制定・改廃や議会の解散などを直接求める権利の総称は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "住民には選挙で代表を選ぶだけでなく、一定の署名を集めて条例の制定や監査、議会の解散、首長らの解職を求める直接請求権が認められています。",
+      "choices": [
+        {
+          "value": "直接請求権",
+          "display": "直接請求権"
+        },
+        {
+          "value": "請願権",
+          "display": "請願権"
+        },
+        {
+          "value": "国政調査権",
+          "display": "国政調査権"
+        }
+      ],
+      "answer": "直接請求権",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "地方自治法／中学社会科公民教科書",
+        "sourceFile": "civics.json"
+      }
+    },
+    {
+      "id": "civics-017",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "政治",
+      "prompt": "日本国憲法第95条に基づき、一つの地方公共団体のみに適用される特別法を制定するときに必要な手続きは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "特定の自治体だけを対象とする特別法は、その地方公共団体の住民投票で、その投票の過半数の同意を得なければ国会も制定できません。",
+      "choices": [
+        {
+          "value": "国民審査",
+          "display": "国民審査"
+        },
+        {
+          "value": "住民投票",
+          "display": "住民投票"
+        },
+        {
+          "value": "国政調査",
+          "display": "国政調査"
+        }
+      ],
+      "answer": "住民投票",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "日本国憲法第95条",
+        "sourceFile": "civics.json"
+      }
+    },
+    {
+      "id": "civics-018",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "政治",
+      "prompt": "選挙のときに政党が有権者に示す、具体的な数値目標や財源・達成期限などを明記した政権公約を何という？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "マニフェストは政策の目標や期限を具体的に示すことで、有権者が選挙後に政党の約束の達成度を点検しやすくする役割を持ちます。",
+      "choices": [
+        {
+          "value": "ロビイング",
+          "display": "ロビイング"
+        },
+        {
+          "value": "リコール",
+          "display": "リコール"
+        },
+        {
+          "value": "マニフェスト",
+          "display": "マニフェスト"
+        }
+      ],
+      "answer": "マニフェスト",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校「公共」教科書・政党と選挙",
+        "sourceFile": "civics.json"
+      }
+    },
+    {
+      "id": "civics-019",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "政治",
+      "prompt": "国会議員が議院で行った演説や討論、表決について、院外で法的な責任を問われないとする憲法上の特権は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "日本国憲法第51条の免責特権は、議員が議会内で自由に発言し活発な議論ができるよう保障するための特権です。",
+      "choices": [
+        {
+          "value": "免責特権",
+          "display": "免責特権"
+        },
+        {
+          "value": "不逮捕特権",
+          "display": "不逮捕特権"
+        },
+        {
+          "value": "国政調査権",
+          "display": "国政調査権"
+        }
+      ],
+      "answer": "免責特権",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "日本国憲法第51条",
+        "sourceFile": "civics.json"
+      }
+    },
+    {
+      "id": "civics-020",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "政治",
+      "prompt": "国会議員が、国会の会期中に議院の許諾なく逮捕されないとする憲法上の特権（法律の定める場合を除く）は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "日本国憲法第50条の不逮捕特権は、行政機関による不当な逮捕で議員の活動や議会の運営が妨げられないように設けられています。",
+      "choices": [
+        {
+          "value": "免責特権",
+          "display": "免責特権"
+        },
+        {
+          "value": "不逮捕特権",
+          "display": "不逮捕特権"
+        },
+        {
+          "value": "黙秘権",
+          "display": "黙秘権"
+        }
+      ],
+      "answer": "不逮捕特権",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "日本国憲法第50条",
+        "sourceFile": "civics.json"
+      }
+    },
+    {
+      "id": "civics-021",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "政治",
+      "prompt": "行政機関の活動に不正や不当な点がないかを監視し、住民の苦情を受けて調査・勧告を行う仕組みや役職は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "スウェーデン発祥のオンブズマン制度は、行政から独立した立場で市民の苦情を調べ、改善を促す仕組みとして日本の自治体でも導入されています。",
+      "choices": [
+        {
+          "value": "シンクタンク",
+          "display": "シンクタンク"
+        },
+        {
+          "value": "ロビイスト",
+          "display": "ロビイスト"
+        },
+        {
+          "value": "オンブズマン",
+          "display": "オンブズマン"
+        }
+      ],
+      "answer": "オンブズマン",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校「公共」教科書・行政の監視と市民参加",
+        "sourceFile": "civics.json"
+      }
+    },
+    {
+      "id": "civics-022",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "政治",
+      "prompt": "国会で、衆議院と参議院の議決が異なったときなどに、両院の意見を調整するために開かれることがある機関は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "両院協議会は、衆参両院の議決が異なる場合などに、代表議員が話し合って意見を調整する機関です。",
+      "choices": [
+        {
+          "value": "両院協議会",
+          "display": "両院協議会"
+        },
+        {
+          "value": "弾劾裁判所",
+          "display": "弾劾裁判所"
+        },
+        {
+          "value": "参議院の緊急集会",
+          "display": "参議院の緊急集会"
+        }
+      ],
+      "answer": "両院協議会",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "日本国憲法第59条・第60条・第67条",
+        "sourceFile": "civics.json"
+      }
+    },
+    {
+      "id": "civics-023",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "政治",
+      "prompt": "やめさせるべき裁判官を裁くため、国会議員でつくる特別の裁判所は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "日本国憲法第64条に基づき、職務上の義務違反などがあった裁判官を罷免するかどうかを審理するため、国会に弾劾裁判所が置かれます。",
+      "choices": [
+        {
+          "value": "両院協議会",
+          "display": "両院協議会"
+        },
+        {
+          "value": "弾劾（だんがい）裁判所",
+          "display": "弾劾（だんがい）裁判所"
+        },
+        {
+          "value": "参議院の緊急集会",
+          "display": "参議院の緊急集会"
+        }
+      ],
+      "answer": "弾劾（だんがい）裁判所",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "日本国憲法第64条",
+        "sourceFile": "civics.json"
+      }
+    },
+    {
+      "id": "civics-024",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "政治",
+      "prompt": "選挙において、落選した候補者や議席獲得に結びつかなかった政党に投じられた有効票を何という？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "小選挙区制では当選者が1人のため落選者に入った死票が多くなりやすく、比例代表制は死票を減らしやすい特徴があります。",
+      "choices": [
+        {
+          "value": "無効票",
+          "display": "無効票"
+        },
+        {
+          "value": "白票",
+          "display": "白票"
+        },
+        {
+          "value": "死票",
+          "display": "死票"
+        }
+      ],
+      "answer": "死票",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校「公共」教科書・選挙制度の特徴",
+        "sourceFile": "civics.json"
+      }
+    },
+    {
+      "id": "civics-025",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "憲法と人権",
+      "prompt": "国の最高法規であり、国の政治の基本的なルールや国民の基本的人権を定めた法は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "日本国憲法第98条により、憲法は国の最高法規とされ、その条規に反する法律や命令などは効力を持ちません。",
+      "choices": [
+        {
+          "value": "憲法",
+          "display": "憲法"
+        },
+        {
+          "value": "条例",
+          "display": "条例"
+        },
+        {
+          "value": "政令",
+          "display": "政令"
+        }
+      ],
+      "answer": "憲法",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "日本国憲法第98条",
+        "sourceFile": "civics.json"
+      }
+    },
+    {
+      "id": "civics-026",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "憲法と人権",
+      "prompt": "人が生まれながらに持つ侵すことのできない永久の権利を保障する、日本国憲法の基本原理は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "日本国憲法第11条・第97条は、基本的人権を侵すことのできない永久の権利として国民に保障しています。",
+      "choices": [
+        {
+          "value": "国民主権",
+          "display": "国民主権"
+        },
+        {
+          "value": "基本的人権の尊重",
+          "display": "基本的人権の尊重"
+        },
+        {
+          "value": "平和主義",
+          "display": "平和主義"
+        }
+      ],
+      "answer": "基本的人権の尊重",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "日本国憲法第11条・第97条",
+        "sourceFile": "civics.json"
+      }
+    },
+    {
+      "id": "civics-027",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "憲法と人権",
+      "prompt": "戦争の放棄を宣言し、国際紛争を解決する手段としての武力行使を行わないとする日本国憲法の基本原理は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "日本国憲法前文および第9条では、恒久の平和を念願し、戦争を放棄する平和主義が掲げられています。",
+      "choices": [
+        {
+          "value": "国民主権",
+          "display": "国民主権"
+        },
+        {
+          "value": "基本的人権の尊重",
+          "display": "基本的人権の尊重"
+        },
+        {
+          "value": "平和主義",
+          "display": "平和主義"
+        }
+      ],
+      "answer": "平和主義",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "日本国憲法前文・第9条",
+        "sourceFile": "civics.json"
+      }
+    },
+    {
+      "id": "civics-028",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "憲法と人権",
+      "prompt": "人種・信条・性別などを理由に差別されないことを、日本国憲法第14条はどの権利として保障している？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "日本国憲法第14条は、すべての国民が法の前で等しく扱われ、政治的・経済的・社会的関係において差別されないことを定めています。",
+      "choices": [
+        {
+          "value": "法の下の平等",
+          "display": "法の下の平等"
+        },
+        {
+          "value": "思想・良心の自由",
+          "display": "思想・良心の自由"
+        },
+        {
+          "value": "生存権",
+          "display": "生存権"
+        }
+      ],
+      "answer": "法の下の平等",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "日本国憲法第14条",
+        "sourceFile": "civics.json"
+      }
+    },
+    {
+      "id": "civics-029",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "憲法と人権",
+      "prompt": "日本国憲法第1条で、天皇は日本国および日本国民統合の何であると定められている？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "日本国憲法第1条は、天皇が日本国および日本国民統合の象徴であり、その地位は主権の存する日本国民の総意に基づくと定めています。",
+      "choices": [
+        {
+          "value": "元首",
+          "display": "元首"
+        },
+        {
+          "value": "象徴",
+          "display": "象徴"
+        },
+        {
+          "value": "内閣総理大臣",
+          "display": "内閣総理大臣"
+        }
+      ],
+      "answer": "象徴",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "日本国憲法第1条",
+        "sourceFile": "civics.json"
+      }
+    },
+    {
+      "id": "civics-030",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "憲法と人権",
+      "prompt": "「健康で文化的な最低限度の生活を営む権利」を定めた日本国憲法第25条の権利は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "第25条の生存権は社会権の中心となる権利で、国には社会福祉や社会保障などの向上・増進に努める責務があるとされています。",
+      "choices": [
+        {
+          "value": "勤労の権利",
+          "display": "勤労の権利"
+        },
+        {
+          "value": "教育を受ける権利",
+          "display": "教育を受ける権利"
+        },
+        {
+          "value": "生存権",
+          "display": "生存権"
+        }
+      ],
+      "answer": "生存権",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "日本国憲法第25条",
+        "sourceFile": "civics.json"
+      }
+    },
+    {
+      "id": "civics-031",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "憲法と人権",
+      "prompt": "自分の考えや意見を、言論・出版・報道などによって外部に発表し伝える自由は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "日本国憲法第21条が保障する表現の自由には、集会や結社、言論、出版などの自由が含まれ、検閲は禁止されています。",
+      "choices": [
+        {
+          "value": "表現の自由",
+          "display": "表現の自由"
+        },
+        {
+          "value": "信教の自由",
+          "display": "信教の自由"
+        },
+        {
+          "value": "学問の自由",
+          "display": "学問の自由"
+        }
+      ],
+      "answer": "表現の自由",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "日本国憲法第21条",
+        "sourceFile": "civics.json"
+      }
+    },
+    {
+      "id": "civics-032",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "憲法と人権",
+      "prompt": "人権どうしがぶつかる際、社会全体の利益から調整する憲法上の基準は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "日本国憲法第12条・第13条では、国民は自由や権利を濫用してはならず、常に公共の福祉のために利用する責任を負うとされています。",
+      "choices": [
+        {
+          "value": "法の支配",
+          "display": "法の支配"
+        },
+        {
+          "value": "公共の福祉",
+          "display": "公共の福祉"
+        },
+        {
+          "value": "三権分立",
+          "display": "三権分立"
+        }
+      ],
+      "answer": "公共の福祉",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "日本国憲法第12条・第13条",
+        "sourceFile": "civics.json"
+      }
+    },
+    {
+      "id": "civics-033",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "憲法と人権",
+      "prompt": "国家権力によって個人の自由な活動や考えが不当に侵害されないことを保障する権利（精神の自由・身体の自由など）は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "自由権は精神の自由・身体の自由・経済活動の自由に大きく分けられ、国家による不当な干渉を受けない権利として保障されています。",
+      "choices": [
+        {
+          "value": "社会権",
+          "display": "社会権"
+        },
+        {
+          "value": "参政権",
+          "display": "参政権"
+        },
+        {
+          "value": "自由権",
+          "display": "自由権"
+        }
+      ],
+      "answer": "自由権",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学社会科公民教科書・基本的人権の分類",
+        "sourceFile": "civics.json"
+      }
+    },
+    {
+      "id": "civics-034",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "憲法と人権",
+      "prompt": "人間らしい生活を送るために、国に対して必要な支援や配慮を求めることができる権利（生存権など）は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "社会権には生存権や教育を受ける権利、勤労の権利、労働基本権があり、20世紀の憲法で重視されるようになった権利です。",
+      "choices": [
+        {
+          "value": "社会権",
+          "display": "社会権"
+        },
+        {
+          "value": "自由権",
+          "display": "自由権"
+        },
+        {
+          "value": "請求権",
+          "display": "請求権"
+        }
+      ],
+      "answer": "社会権",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "日本国憲法第25条〜第28条／中学公民教科書",
+        "sourceFile": "civics.json"
+      }
+    },
+    {
+      "id": "civics-035",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "憲法と人権",
+      "prompt": "選挙での投票や立候補、最高裁判所裁判官の国民審査など、国民が国の政治に参加する権利は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "国民主権を実現するうえで欠かせない参政権には、選挙権・被選挙権のほか、憲法改正の国民投票権なども含まれます。",
+      "choices": [
+        {
+          "value": "社会権",
+          "display": "社会権"
+        },
+        {
+          "value": "参政権",
+          "display": "参政権"
+        },
+        {
+          "value": "自由権",
+          "display": "自由権"
+        }
+      ],
+      "answer": "参政権",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "日本国憲法第15条・第79条・第96条",
+        "sourceFile": "civics.json"
+      }
+    },
+    {
+      "id": "civics-036",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "憲法と人権",
+      "prompt": "人権が侵されたとき、裁判所に救済や国への賠償を求める権利の総称は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「人権を守るための権利」とも呼ばれる請求権には、裁判を受ける権利・国家賠償請求権・請願権・刑事補償請求権があります。",
+      "choices": [
+        {
+          "value": "参政権",
+          "display": "参政権"
+        },
+        {
+          "value": "社会権",
+          "display": "社会権"
+        },
+        {
+          "value": "請求権",
+          "display": "請求権"
+        }
+      ],
+      "answer": "請求権",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "日本国憲法第16条・第17条・第32条・第40条",
+        "sourceFile": "civics.json"
+      }
+    },
+    {
+      "id": "civics-037",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "憲法と人権",
+      "prompt": "日本国憲法が定める「国民の三大義務」のうち、教育を受けさせる義務、納税の義務と並ぶもう1つは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "日本国憲法が定める国民の義務は、保護する子女に普通教育を受けさせる義務（第26条）、勤労の義務（第27条）、納税の義務（第30条）の3つです。",
+      "choices": [
+        {
+          "value": "勤労の義務",
+          "display": "勤労の義務"
+        },
+        {
+          "value": "国防の義務",
+          "display": "国防の義務"
+        },
+        {
+          "value": "投票の義務",
+          "display": "投票の義務"
+        }
+      ],
+      "answer": "勤労の義務",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "日本国憲法第26条・第27条・第30条",
+        "sourceFile": "civics.json"
+      }
+    },
+    {
+      "id": "civics-038",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "憲法と人権",
+      "prompt": "個人の私生活上の事柄や個人情報を、他人にみだりにのぞかれたり公開されたりしない権利は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "情報社会が進む中で重視されるようになった新しい人権の1つで、日本国憲法第13条（幸福追求権）を根拠に認められています。",
+      "choices": [
+        {
+          "value": "知る権利",
+          "display": "知る権利"
+        },
+        {
+          "value": "プライバシーの権利",
+          "display": "プライバシーの権利"
+        },
+        {
+          "value": "環境権",
+          "display": "環境権"
+        }
+      ],
+      "answer": "プライバシーの権利",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "日本国憲法第13条／中学公民教科書",
+        "sourceFile": "civics.json"
+      }
+    },
+    {
+      "id": "civics-039",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "憲法と人権",
+      "prompt": "国民が国や地方公共団体の持つ情報を求め、正確な情報を受け取って判断できるようにする権利は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "主権者である国民が政治を正しく判断するために不可欠とされ、表現の自由（第21条）などを根拠に認められている新しい人権の1つです。",
+      "choices": [
+        {
+          "value": "プライバシーの権利",
+          "display": "プライバシーの権利"
+        },
+        {
+          "value": "黙秘権",
+          "display": "黙秘権"
+        },
+        {
+          "value": "知る権利",
+          "display": "知る権利"
+        }
+      ],
+      "answer": "知る権利",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "日本国憲法第21条／中学公民教科書",
+        "sourceFile": "civics.json"
+      }
+    },
+    {
+      "id": "civics-040",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "憲法と人権",
+      "prompt": "裁判所が、法律や命令・処分などが憲法に違反していないかを審査し決定する権限は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "日本国憲法第81条により裁判所に認められた権限で、最高裁判所が最終的な判断を下すことから「憲法の番人」と呼ばれます。",
+      "choices": [
+        {
+          "value": "違憲審査権",
+          "display": "違憲審査権"
+        },
+        {
+          "value": "国政調査権",
+          "display": "国政調査権"
+        },
+        {
+          "value": "恩赦権",
+          "display": "恩赦権"
+        }
+      ],
+      "answer": "違憲審査権",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "日本国憲法第81条",
+        "sourceFile": "civics.json"
+      }
+    },
+    {
+      "id": "civics-041",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "憲法と人権",
+      "prompt": "権力者個人の意思ではなく、憲法などの正しい法によって国家権力を制限し、人々の権利を守る考え方は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "法の支配は「人の支配」に対置される原理で、政治権力を行う側であっても憲法や法に従わなければならないとします。",
+      "choices": [
+        {
+          "value": "中央集権",
+          "display": "中央集権"
+        },
+        {
+          "value": "法の支配",
+          "display": "法の支配"
+        },
+        {
+          "value": "官僚制",
+          "display": "官僚制"
+        }
+      ],
+      "answer": "法の支配",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校「公共」教科書・立憲主義と法の支配",
+        "sourceFile": "civics.json"
+      }
+    },
+    {
+      "id": "civics-042",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "憲法と人権",
+      "prompt": "憲法によって国家権力を制限し、国民の基本的人権を保障しようとする近代政治の基本的な考え方は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "立憲主義では、憲法は国民を縛るものではなく、主として国家権力に枠をはめて個人の自由や権利を守るためのルールと考えられます。",
+      "choices": [
+        {
+          "value": "重商主義",
+          "display": "重商主義"
+        },
+        {
+          "value": "保護貿易主義",
+          "display": "保護貿易主義"
+        },
+        {
+          "value": "立憲主義",
+          "display": "立憲主義"
+        }
+      ],
+      "answer": "立憲主義",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校「公共」教科書・立憲主義",
+        "sourceFile": "civics.json"
+      }
+    },
+    {
+      "id": "civics-043",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "憲法と人権",
+      "prompt": "何人も自己に不利益な供述を強要されないとする、日本国憲法第38条の権利は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "黙秘権は、取り調べや裁判で無理な自白を強要されることを防ぎ、身体の自由と公正な裁判を守るための大切な権利です。",
+      "choices": [
+        {
+          "value": "黙秘権",
+          "display": "黙秘権"
+        },
+        {
+          "value": "請願権",
+          "display": "請願権"
+        },
+        {
+          "value": "国家賠償請求権",
+          "display": "国家賠償請求権"
+        }
+      ],
+      "answer": "黙秘権",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "日本国憲法第38条第1項",
+        "sourceFile": "civics.json"
+      }
+    },
+    {
+      "id": "civics-044",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "憲法と人権",
+      "prompt": "どのような行為が犯罪になり、どのような刑罰が科されるかは、あらかじめ法律で定められていなければならない原則は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "事後に作った法律で過去の行為を罰すること（遡及処罰）を禁じ、国家が勝手な基準で人を処罰できないようにする憲法第31条・第39条の原則です。",
+      "choices": [
+        {
+          "value": "一事不再理",
+          "display": "一事不再理"
+        },
+        {
+          "value": "罪刑法定主義",
+          "display": "罪刑法定主義"
+        },
+        {
+          "value": "三審制",
+          "display": "三審制"
+        }
+      ],
+      "answer": "罪刑法定主義",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "日本国憲法第31条・第39条",
+        "sourceFile": "civics.json"
+      }
+    },
+    {
+      "id": "civics-045",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "憲法と人権",
+      "prompt": "刑事裁判で一度無罪または有罪の判決が確定した行為について、重ねて刑事上の責任を問われない憲法第39条の原則は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "同じ事件で何度もやり直しの裁判にかけられ続ける不利益を防ぐため、日本国憲法第39条で一事不再理の原則が定められています。",
+      "choices": [
+        {
+          "value": "罪刑法定主義",
+          "display": "罪刑法定主義"
+        },
+        {
+          "value": "三審制",
+          "display": "三審制"
+        },
+        {
+          "value": "一事不再理",
+          "display": "一事不再理"
+        }
+      ],
+      "answer": "一事不再理",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "日本国憲法第39条",
+        "sourceFile": "civics.json"
+      }
+    },
+    {
+      "id": "civics-046",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "憲法と人権",
+      "prompt": "国や地方公共団体が保有する行政文書などを、市民の請求に応じて原則として開示する制度は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "国民の知る権利を具体的に保障し、行政の透明性を高めるため、国では情報公開法、自治体では情報公開条例が整備されています。",
+      "choices": [
+        {
+          "value": "情報公開制度",
+          "display": "情報公開制度"
+        },
+        {
+          "value": "国民審査制度",
+          "display": "国民審査制度"
+        },
+        {
+          "value": "裁判員制度",
+          "display": "裁判員制度"
+        }
+      ],
+      "answer": "情報公開制度",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校「公共」教科書・知る権利と情報公開",
+        "sourceFile": "civics.json"
+      }
+    },
+    {
+      "id": "civics-047",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "憲法と人権",
+      "prompt": "公務員の不法行為によって損害を受けたときに、国または公共団体に賠償を求めることができる憲法第17条の権利は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "警察官や行政機関などの公権力の違法な行為で損害を受けた人を救済するため、国家賠償法によって手続きが定められています。",
+      "choices": [
+        {
+          "value": "刑事補償請求権",
+          "display": "刑事補償請求権"
+        },
+        {
+          "value": "国家賠償請求権",
+          "display": "国家賠償請求権"
+        },
+        {
+          "value": "請願権",
+          "display": "請願権"
+        }
+      ],
+      "answer": "国家賠償請求権",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "日本国憲法第17条",
+        "sourceFile": "civics.json"
+      }
+    },
+    {
+      "id": "civics-048",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "憲法と人権",
+      "prompt": "労働者が使用者と対等な立場で労働条件を交渉できるように保障された、団結権・団体交渉権・団体行動権の総称は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "日本国憲法第28条で保障されている労働基本権（労働三権）は、労働組合をつくって交渉する権利などを守る社会権の一部です。",
+      "choices": [
+        {
+          "value": "財産権",
+          "display": "財産権"
+        },
+        {
+          "value": "営業の自由",
+          "display": "営業の自由"
+        },
+        {
+          "value": "労働基本権",
+          "display": "労働基本権"
+        }
+      ],
+      "answer": "労働基本権",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "日本国憲法第28条",
+        "sourceFile": "civics.json"
+      }
+    },
+    {
+      "id": "civics-049",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "経済",
+      "prompt": "市場において、商品を買いたいという欲求と購入できる力（購買力）を伴った買いたい量のことは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "単に欲しいだけでなく、お金を出して買う力がある状態を需要といいます。一般に、価格が下がると需要量は増える傾向があります。",
+      "choices": [
+        {
+          "value": "需要",
+          "display": "需要"
+        },
+        {
+          "value": "供給",
+          "display": "供給"
+        },
+        {
+          "value": "在庫",
+          "display": "在庫"
+        }
+      ],
+      "answer": "需要",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学社会科公民教科書・市場経済と価格",
+        "sourceFile": "civics.json"
+      }
+    },
+    {
+      "id": "civics-050",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "経済",
+      "prompt": "市場において、企業などが商品を売りたいという意欲を持ち、販売できる量のことは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "売り手が市場に提供しようとする商品の量を供給といいます。一般に、価格が上がると供給量は増える傾向があります。",
+      "choices": [
+        {
+          "value": "需要",
+          "display": "需要"
+        },
+        {
+          "value": "供給",
+          "display": "供給"
+        },
+        {
+          "value": "消費",
+          "display": "消費"
+        }
+      ],
+      "answer": "供給",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学社会科公民教科書・市場経済と価格",
+        "sourceFile": "civics.json"
+      }
+    },
+    {
+      "id": "civics-051",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "経済",
+      "prompt": "自由な市場で、需要量と供給量が一致したときに決まる価格は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "需要と供給のバランスがとれて過不足がなくなった価格を均衡価格といいます。需要が増えたり供給が減ったりすると均衡価格は上がります。",
+      "choices": [
+        {
+          "value": "独占価格",
+          "display": "独占価格"
+        },
+        {
+          "value": "公共料金",
+          "display": "公共料金"
+        },
+        {
+          "value": "均衡価格",
+          "display": "均衡価格"
+        }
+      ],
+      "answer": "均衡価格",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学社会科公民教科書・価格の決まり方",
+        "sourceFile": "civics.json"
+      }
+    },
+    {
+      "id": "civics-052",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "経済",
+      "prompt": "株式を発行して多くの人から資金を集め、出資者が原則として出資額を限度とする責任を負う会社の形態は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "株式会社は株式の発行によって大きな資金を集めやすく、株主は会社法上、引き受けた株式の価額を限度とする有限責任を負います。会社が倒産しても、原則として出資額を超えて会社の債務を負担しません。",
+      "choices": [
+        {
+          "value": "株式会社",
+          "display": "株式会社"
+        },
+        {
+          "value": "協同組合",
+          "display": "協同組合"
+        },
+        {
+          "value": "公企業",
+          "display": "公企業"
+        }
+      ],
+      "answer": "株式会社",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学社会科公民教科書・企業の役割",
+        "sourceFile": "civics.json"
+      }
+    },
+    {
+      "id": "civics-053",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "経済",
+      "prompt": "株式会社が上げた利益の一部を、保有する株数などに応じて株主に分配することを何という？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "株主は、会社が利益を出したときに受け取る配当や、株価が上がったときに売って得る売却益を期待して株式を購入します。",
+      "choices": [
+        {
+          "value": "利子",
+          "display": "利子"
+        },
+        {
+          "value": "配当",
+          "display": "配当"
+        },
+        {
+          "value": "税金",
+          "display": "税金"
+        }
+      ],
+      "answer": "配当",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学社会科公民教科書・株式会社の仕組み",
+        "sourceFile": "civics.json"
+      }
+    },
+    {
+      "id": "civics-054",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "経済",
+      "prompt": "お金を借りた側が、借りた元金に上乗せして貸した側へ支払う対価を何という？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "銀行にお金を預けると預金者が銀行から利子を受け取り、銀行からお金を借りると借り手が銀行へ利子を支払います。",
+      "choices": [
+        {
+          "value": "配当",
+          "display": "配当"
+        },
+        {
+          "value": "手数料",
+          "display": "手数料"
+        },
+        {
+          "value": "利子",
+          "display": "利子"
+        }
+      ],
+      "answer": "利子",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学社会科公民教科書・金融の仕組み",
+        "sourceFile": "civics.json"
+      }
+    },
+    {
+      "id": "civics-055",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "経済",
+      "prompt": "世の中の物価が継続的に上昇し、相対的にお金の価値が下がる経済現象は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "物の値段が全体的に上がり続ける状態をインフレーション（インフレ）といいます。同じ金額で買えるものが減るため、お金の価値は下がります。",
+      "choices": [
+        {
+          "value": "インフレーション",
+          "display": "インフレーション"
+        },
+        {
+          "value": "デフレーション",
+          "display": "デフレーション"
+        },
+        {
+          "value": "円高",
+          "display": "円高"
+        }
+      ],
+      "answer": "インフレーション",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学社会科公民教科書・物価の変動",
+        "sourceFile": "civics.json"
+      }
+    },
+    {
+      "id": "civics-056",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "経済",
+      "prompt": "世の中の物価が継続的に下落し、相対的にお金の価値が上がる経済現象は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "物の値段が下がり続ける状態をデフレーション（デフレ）といいます。企業の売上が減って賃金が下がり、消費がさらに冷え込むこともあります。",
+      "choices": [
+        {
+          "value": "インフレーション",
+          "display": "インフレーション"
+        },
+        {
+          "value": "デフレーション",
+          "display": "デフレーション"
+        },
+        {
+          "value": "円安",
+          "display": "円安"
+        }
+      ],
+      "answer": "デフレーション",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学社会科公民教科書・物価の変動",
+        "sourceFile": "civics.json"
+      }
+    },
+    {
+      "id": "civics-057",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "経済",
+      "prompt": "日本銀行の3つの役割のうち、お札（日本銀行券）を独占的に発行する役割は何と呼ばれる？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "日本銀行は日本で唯一紙幣を発行できる発券銀行であり、世の中に出回る通貨の量を調整して物価の安定を図っています。",
+      "choices": [
+        {
+          "value": "銀行の銀行",
+          "display": "銀行の銀行"
+        },
+        {
+          "value": "政府の銀行",
+          "display": "政府の銀行"
+        },
+        {
+          "value": "発券銀行",
+          "display": "発券銀行"
+        }
+      ],
+      "answer": "発券銀行",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "日本銀行法／中学社会科公民教科書",
+        "sourceFile": "civics.json"
+      }
+    },
+    {
+      "id": "civics-058",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "経済",
+      "prompt": "日本銀行の3つの役割のうち、民間の銀行から預金を預かったり資金を貸し出したりする役割は何と呼ばれる？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "日本銀行は一般の個人や企業とは直接取引せず、民間の銀行の口座を管理したり資金のやりとりを仲介したりする「銀行の銀行」として働きます。",
+      "choices": [
+        {
+          "value": "銀行の銀行",
+          "display": "銀行の銀行"
+        },
+        {
+          "value": "発券銀行",
+          "display": "発券銀行"
+        },
+        {
+          "value": "政府の銀行",
+          "display": "政府の銀行"
+        }
+      ],
+      "answer": "銀行の銀行",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "日本銀行法／中学社会科公民教科書",
+        "sourceFile": "civics.json"
+      }
+    },
+    {
+      "id": "civics-059",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "経済",
+      "prompt": "税金を納める人と実際に税金を負担する人が同じになる税金（所得税や法人税など）は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "所得税や住民税、法人税などは本人が直接納めるため直接税と呼ばれ、所得の大きさに応じた負担を決めやすい特徴があります。",
+      "choices": [
+        {
+          "value": "間接税",
+          "display": "間接税"
+        },
+        {
+          "value": "直接税",
+          "display": "直接税"
+        },
+        {
+          "value": "関税",
+          "display": "関税"
+        }
+      ],
+      "answer": "直接税",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学社会科公民教科書・租税の仕組み",
+        "sourceFile": "civics.json"
+      }
+    },
+    {
+      "id": "civics-060",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "経済",
+      "prompt": "税金を負担する人（消費者など）と国や自治体に納める人（事業者など）が異なる税金は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "消費税や酒税などは、消費者が商品代金と一緒に支払い、事業者がまとめて国や自治体に納める間接税です。",
+      "choices": [
+        {
+          "value": "直接税",
+          "display": "直接税"
+        },
+        {
+          "value": "累進課税",
+          "display": "累進課税"
+        },
+        {
+          "value": "間接税",
+          "display": "間接税"
+        }
+      ],
+      "answer": "間接税",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学社会科公民教科書・租税の仕組み",
+        "sourceFile": "civics.json"
+      }
+    },
+    {
+      "id": "civics-061",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "経済",
+      "prompt": "所得が多い人ほど高い税率が適用される税金の仕組みを何という？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "日本の所得税などに採り入れられている累進課税は、所得の格差を和らげる「所得の再分配」の役割を果たしています。",
+      "choices": [
+        {
+          "value": "累進課税",
+          "display": "累進課税"
+        },
+        {
+          "value": "定額課税",
+          "display": "定額課税"
+        },
+        {
+          "value": "間接税",
+          "display": "間接税"
+        }
+      ],
+      "answer": "累進課税",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学社会科公民教科書・税の役割",
+        "sourceFile": "civics.json"
+      }
+    },
+    {
+      "id": "civics-062",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "経済",
+      "prompt": "日本の社会保障制度の4つの柱のうち、病気や老後などに備えて保険料を納め、必要なときに給付を受ける仕組みは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "社会保険には医療保険・年金保険・介護保険・雇用保険・労災保険があり、加入者どうしで生活上のリスクを支え合う仕組みです。",
+      "choices": [
+        {
+          "value": "公的扶助",
+          "display": "公的扶助"
+        },
+        {
+          "value": "社会保険",
+          "display": "社会保険"
+        },
+        {
+          "value": "公衆衛生",
+          "display": "公衆衛生"
+        }
+      ],
+      "answer": "社会保険",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学社会科公民教科書・社会保障制度",
+        "sourceFile": "civics.json"
+      }
+    },
+    {
+      "id": "civics-063",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "経済",
+      "prompt": "生活に困った人に税金から生活保護などを出し、最低限の暮らしを支える制度は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "公的扶助は、日本国憲法第25条の生存権を保障するため、税金を使って生活困窮者に最低限度の生活費や医療費などを支援する仕組みです。",
+      "choices": [
+        {
+          "value": "社会保険",
+          "display": "社会保険"
+        },
+        {
+          "value": "公衆衛生",
+          "display": "公衆衛生"
+        },
+        {
+          "value": "公的扶助",
+          "display": "公的扶助"
+        }
+      ],
+      "answer": "公的扶助",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学社会科公民教科書・社会保障制度",
+        "sourceFile": "civics.json"
+      }
+    },
+    {
+      "id": "civics-064",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "経済",
+      "prompt": "1つの企業が特定の市場を支配し、競争相手がいない状態を何という？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "競争が失われて独占状態になると価格が高止まりしたり消費者が不利益を受けたりしやすいため、日本では独占禁止法で公正な競争を守っています。",
+      "choices": [
+        {
+          "value": "独占",
+          "display": "独占"
+        },
+        {
+          "value": "完全競争",
+          "display": "完全競争"
+        },
+        {
+          "value": "自由貿易",
+          "display": "自由貿易"
+        }
+      ],
+      "answer": "独占",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学社会科公民教科書・公正な市場競争",
+        "sourceFile": "civics.json"
+      }
+    },
+    {
+      "id": "civics-065",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "経済",
+      "prompt": "一定期間内に国内で新たに生み出された財やサービスの付加価値の合計を表す経済指標は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "GDPはその国の経済規模や景気の動向を測る代表的な指標です。海外からの純所得を含むGNIとは区別されます。",
+      "choices": [
+        {
+          "value": "国民総所得（GNI）",
+          "display": "国民総所得（GNI）"
+        },
+        {
+          "value": "国内総生産（GDP）",
+          "display": "国内総生産（GDP）"
+        },
+        {
+          "value": "消費者物価指数（CPI）",
+          "display": "消費者物価指数（CPI）"
+        }
+      ],
+      "answer": "国内総生産（GDP）",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校「公共」教科書・国民所得と経済指標",
+        "sourceFile": "civics.json"
+      }
+    },
+    {
+      "id": "civics-066",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "経済",
+      "prompt": "日本銀行が民間の金融機関と国債などの売買を行い、市場に出回る資金の量を調節する金融政策は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "公開市場操作（オペレーション）では、不況時には国債を買って資金を増やし（買いオペ）、過熱時には国債を売って資金を減らします（売りオペ）。",
+      "choices": [
+        {
+          "value": "累進課税",
+          "display": "累進課税"
+        },
+        {
+          "value": "財政投融資",
+          "display": "財政投融資"
+        },
+        {
+          "value": "公開市場操作",
+          "display": "公開市場操作"
+        }
+      ],
+      "answer": "公開市場操作",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校「公共」教科書・金融政策",
+        "sourceFile": "civics.json"
+      }
+    },
+    {
+      "id": "civics-067",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "経済",
+      "prompt": "特別な政策変更を行わなくても、累進税制や失業保険などにより景気の波を自動的に和らげる財政の働きは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "自動安定化装置とも呼ばれるビルトイン・スタビライザーは、好況時に税収が増え不況時に減ることで、景気の変動を自然に抑える働きを持ちます。",
+      "choices": [
+        {
+          "value": "ビルトイン・スタビライザー",
+          "display": "ビルトイン・スタビライザー"
+        },
+        {
+          "value": "プライマリー・バランス",
+          "display": "プライマリー・バランス"
+        },
+        {
+          "value": "金融緩和",
+          "display": "金融緩和"
+        }
+      ],
+      "answer": "ビルトイン・スタビライザー",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校「公共」教科書・財政の機能",
+        "sourceFile": "civics.json"
+      }
+    },
+    {
+      "id": "civics-068",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "経済",
+      "prompt": "国債の利払いや償還を除く歳出を、新たな借金に頼らず税収などでどれだけまかなえているかを示す財政指標は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "基礎的財政収支（プライマリー・バランス）が黒字になると、過去の借金の利払いや元本返済を除いたその年の財政が均衡以上であることを示します。",
+      "choices": [
+        {
+          "value": "ビルトイン・スタビライザー",
+          "display": "ビルトイン・スタビライザー"
+        },
+        {
+          "value": "プライマリー・バランス",
+          "display": "プライマリー・バランス"
+        },
+        {
+          "value": "貿易収支",
+          "display": "貿易収支"
+        }
+      ],
+      "answer": "プライマリー・バランス",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校「公共」教科書・財政の健全化",
+        "sourceFile": "civics.json"
+      }
+    },
+    {
+      "id": "civics-069",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "経済",
+      "prompt": "景気の停滞（不況）と継続的な物価上昇（インフレ）が同時に進行する経済現象は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "本来は好況と結びつきやすい物価上昇が、資源価格の高騰などをきっかけに不況と同時に起きる現象をスタグフレーションといいます。",
+      "choices": [
+        {
+          "value": "デフレーション",
+          "display": "デフレーション"
+        },
+        {
+          "value": "円高不況",
+          "display": "円高不況"
+        },
+        {
+          "value": "スタグフレーション",
+          "display": "スタグフレーション"
+        }
+      ],
+      "answer": "スタグフレーション",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校「公共」教科書・物価と景気",
+        "sourceFile": "civics.json"
+      }
+    },
+    {
+      "id": "civics-070",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "経済",
+      "prompt": "銀行が預金の貸し出しを繰り返し、世の中のお金の量を増やす仕組みは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "銀行による貸し出しが別の銀行の預金となり、さらに貸し出しに回ることで、最初の現金より大きな預金通貨が生み出される仕組みを信用創造といいます。",
+      "choices": [
+        {
+          "value": "信用創造",
+          "display": "信用創造"
+        },
+        {
+          "value": "公開市場操作",
+          "display": "公開市場操作"
+        },
+        {
+          "value": "直接金融",
+          "display": "直接金融"
+        }
+      ],
+      "answer": "信用創造",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校「公共」教科書・銀行の働き",
+        "sourceFile": "civics.json"
+      }
+    },
+    {
+      "id": "civics-071",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "経済",
+      "prompt": "企業が利益を追求するだけでなく、環境保全や人権尊重、社会貢献などの責任を果たすべきだという考え方は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "CSRは企業活動が社会や環境に与える影響に責任を持つ考え方であり、法令順守や消費者・地域社会への配慮などが重視されます。",
+      "choices": [
+        {
+          "value": "コーポレート・ガバナンス",
+          "display": "コーポレート・ガバナンス"
+        },
+        {
+          "value": "企業の社会的責任（CSR）",
+          "display": "企業の社会的責任（CSR）"
+        },
+        {
+          "value": "労働基本権",
+          "display": "労働基本権"
+        }
+      ],
+      "answer": "企業の社会的責任（CSR）",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校「公共」教科書・現代の企業",
+        "sourceFile": "civics.json"
+      }
+    },
+    {
+      "id": "civics-072",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "経済",
+      "prompt": "コーヒーやカカオの生産者に公正な対価を払い、持続可能な生産を支える貿易の仕組みは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "コーヒーやカカオなどの取引で、生産者に不当に安い価格を押しつけず公正な対価を支払うことで、持続可能な生産を支える取り組みです。",
+      "choices": [
+        {
+          "value": "保護貿易",
+          "display": "保護貿易"
+        },
+        {
+          "value": "ダンピング",
+          "display": "ダンピング"
+        },
+        {
+          "value": "フェアトレード",
+          "display": "フェアトレード"
+        }
+      ],
+      "answer": "フェアトレード",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校「公共」教科書・国際貿易と課題",
+        "sourceFile": "civics.json"
+      }
+    },
+    {
+      "id": "civics-073",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "国際",
+      "prompt": "総会や安全保障理事会を通じて国際協力を進める、1945年設立の組織は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "国際連合（国連）は1945年に設立され、総会や安全保障理事会などの機関を通じて平和の維持や人権・開発に関する課題に取り組んでいます。",
+      "choices": [
+        {
+          "value": "国際連合",
+          "display": "国際連合"
+        },
+        {
+          "value": "国際連盟",
+          "display": "国際連盟"
+        },
+        {
+          "value": "欧州連合",
+          "display": "欧州連合"
+        }
+      ],
+      "answer": "国際連合",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学社会科公民教科書・国際連合の仕組み",
+        "sourceFile": "civics.json"
+      }
+    },
+    {
+      "id": "civics-074",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "国際",
+      "prompt": "国際連合で、各加盟国が原則1票を持ち、国際問題を話し合う主要機関は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "国連総会には全加盟国が平等な立場で参加し、国際平和や予算など幅広い問題を討議して勧告などの決議を行います。",
+      "choices": [
+        {
+          "value": "安全保障理事会",
+          "display": "安全保障理事会"
+        },
+        {
+          "value": "総会",
+          "display": "総会"
+        },
+        {
+          "value": "国際司法裁判所",
+          "display": "国際司法裁判所"
+        }
+      ],
+      "answer": "総会",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "国際連合憲章／中学社会科公民教科書",
+        "sourceFile": "civics.json"
+      }
+    },
+    {
+      "id": "civics-075",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "国際",
+      "prompt": "国際連合の機関のうち、世界の平和と安全の維持に主要な責任を負い、加盟国を拘束する決定を下すことができる機関は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "安全保障理事会（安保理）は5つの常任理事国と非常任理事国から成り、経済制裁や軍事行動などの重要な措置を決定する権限を持ちます。",
+      "choices": [
+        {
+          "value": "総会",
+          "display": "総会"
+        },
+        {
+          "value": "経済社会理事会",
+          "display": "経済社会理事会"
+        },
+        {
+          "value": "安全保障理事会",
+          "display": "安全保障理事会"
+        }
+      ],
+      "answer": "安全保障理事会",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "国際連合憲章第24条・第25条",
+        "sourceFile": "civics.json"
+      }
+    },
+    {
+      "id": "civics-076",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "国際",
+      "prompt": "国家間の法的な争いを、国際法に基づいて平和的に解決する役割を担う国際連合の機関は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "オランダのハーグに置かれる国際司法裁判所（ICJ）は、関係国の合意に基づいて国境や条約をめぐる法的紛争を審理します。",
+      "choices": [
+        {
+          "value": "国際司法裁判所",
+          "display": "国際司法裁判所"
+        },
+        {
+          "value": "安全保障理事会",
+          "display": "安全保障理事会"
+        },
+        {
+          "value": "事務局",
+          "display": "事務局"
+        }
+      ],
+      "answer": "国際司法裁判所",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "国際連合憲章／中学社会科公民教科書",
+        "sourceFile": "civics.json"
+      }
+    },
+    {
+      "id": "civics-077",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "国際",
+      "prompt": "安全保障理事会の常任理事国に認められている、実質事項の決定を1か国でも反対すれば不成立にできる権利は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "常任理事国の一致を重視するために認められた権利ですが、大国どうしが対立すると決定が難しくなる課題も指摘されています。",
+      "choices": [
+        {
+          "value": "請願権",
+          "display": "請願権"
+        },
+        {
+          "value": "拒否権",
+          "display": "拒否権"
+        },
+        {
+          "value": "不逮捕特権",
+          "display": "不逮捕特権"
+        }
+      ],
+      "answer": "拒否権",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "国際連合憲章第27条／中学公民教科書",
+        "sourceFile": "civics.json"
+      }
+    },
+    {
+      "id": "civics-078",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "国際",
+      "prompt": "国家が他国から支配や干渉を受けずに、自国の領土や国民を治める最高・独立の権利を何という？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "国際社会では、領域・国民・主権の3要素を備えた国家が互いに主権を尊重し合う「主権平等」が基本原則とされています。",
+      "choices": [
+        {
+          "value": "拒否権",
+          "display": "拒否権"
+        },
+        {
+          "value": "請願権",
+          "display": "請願権"
+        },
+        {
+          "value": "主権",
+          "display": "主権"
+        }
+      ],
+      "answer": "主権",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学社会科公民教科書・国家と国際社会",
+        "sourceFile": "civics.json"
+      }
+    },
+    {
+      "id": "civics-079",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "国際",
+      "prompt": "政府から独立した立場で、環境保全や人道支援などの国際協力を行う民間の非営利組織は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "NGOは国境を越えて現場に寄り添った支援や調査・提言を行っており、政府や国連機関と協力して活動する場面も多くあります。",
+      "choices": [
+        {
+          "value": "NGO（非政府組織）",
+          "display": "NGO（非政府組織）"
+        },
+        {
+          "value": "ODA（政府開発援助）",
+          "display": "ODA（政府開発援助）"
+        },
+        {
+          "value": "PKO（平和維持活動）",
+          "display": "PKO（平和維持活動）"
+        }
+      ],
+      "answer": "NGO（非政府組織）",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学社会科公民教科書・国際協力",
+        "sourceFile": "civics.json"
+      }
+    },
+    {
+      "id": "civics-080",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "国際",
+      "prompt": "開発途上国の経済発展や福祉向上を支援するため、先進国などの政府が資金や技術の援助を行う仕組みは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "ODAには返済不要の無償資金協力や技術協力のほか、低い金利で資金を貸し出す円借款などの形があります。",
+      "choices": [
+        {
+          "value": "NGO（非政府組織）",
+          "display": "NGO（非政府組織）"
+        },
+        {
+          "value": "ODA（政府開発援助）",
+          "display": "ODA（政府開発援助）"
+        },
+        {
+          "value": "WTO（世界貿易機関）",
+          "display": "WTO（世界貿易機関）"
+        }
+      ],
+      "answer": "ODA（政府開発援助）",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学社会科公民教科書・国際協力",
+        "sourceFile": "civics.json"
+      }
+    },
+    {
+      "id": "civics-081",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "国際",
+      "prompt": "世界の子どもの権利と命を守り、教育や栄養・保健などの支援を行う国際連合の機関は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "UNICEF（ユニセフ）は、途上国や紛争地などを含む世界中の子どもたちを守るため、医療や水・衛生、教育の支援活動を行っています。",
+      "choices": [
+        {
+          "value": "UNESCO（国連教育科学文化機関）",
+          "display": "UNESCO（国連教育科学文化機関）"
+        },
+        {
+          "value": "WHO（世界保健機関）",
+          "display": "WHO（世界保健機関）"
+        },
+        {
+          "value": "UNICEF（国連児童基金）",
+          "display": "UNICEF（国連児童基金）"
+        }
+      ],
+      "answer": "UNICEF（国連児童基金）",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学社会科公民教科書・国連の専門機関等",
+        "sourceFile": "civics.json"
+      }
+    },
+    {
+      "id": "civics-082",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "国際",
+      "prompt": "世界遺産の保護や教育・文化の国際協力を行う国連の専門機関は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "UNESCO（ユネスコ）は「人の心の中に平和のとりでを築く」ことを掲げ、世界文化遺産・自然遺産の保護や識字教育などに取り組んでいます。",
+      "choices": [
+        {
+          "value": "UNESCO",
+          "display": "UNESCO"
+        },
+        {
+          "value": "UNICEF",
+          "display": "UNICEF"
+        },
+        {
+          "value": "ILO",
+          "display": "ILO"
+        }
+      ],
+      "answer": "UNESCO",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学社会科公民教科書・国連の専門機関",
+        "sourceFile": "civics.json"
+      }
+    },
+    {
+      "id": "civics-083",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "国際",
+      "prompt": "すべての人々が可能な限り高い健康水準を得られるよう、感染症対策や医療情報の共有を進める国連の専門機関は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "WHOはスイスのジュネーブに本部を置き、感染症の予防やワクチンの普及、医療水準の向上に向けた国際協力を進めています。",
+      "choices": [
+        {
+          "value": "UNICEF（国連児童基金）",
+          "display": "UNICEF（国連児童基金）"
+        },
+        {
+          "value": "WHO（世界保健機関）",
+          "display": "WHO（世界保健機関）"
+        },
+        {
+          "value": "FAO（国連食糧農業機関）",
+          "display": "FAO（国連食糧農業機関）"
+        }
+      ],
+      "answer": "WHO（世界保健機関）",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学社会科公民教科書・国連の専門機関",
+        "sourceFile": "civics.json"
+      }
+    },
+    {
+      "id": "civics-084",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "国際",
+      "prompt": "紛争地域において、停戦の監視や治安維持、選挙の支援などを行う国際連合の活動は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "国連平和維持活動（PKO）は紛争当事者の合意や中立性などを原則とし、加盟国から派遣された要員が平和の定着を助けます。",
+      "choices": [
+        {
+          "value": "ODA（政府開発援助）",
+          "display": "ODA（政府開発援助）"
+        },
+        {
+          "value": "FTA（自由貿易協定）",
+          "display": "FTA（自由貿易協定）"
+        },
+        {
+          "value": "PKO（平和維持活動）",
+          "display": "PKO（平和維持活動）"
+        }
+      ],
+      "answer": "PKO（平和維持活動）",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学社会科公民教科書・国際連合の役割",
+        "sourceFile": "civics.json"
+      }
+    },
+    {
+      "id": "civics-085",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "国際",
+      "prompt": "ヨーロッパの多くの国が加盟し、域内の関税撤廃や共通通貨ユーロの導入などの統合を進める地域協力機構は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "EUでは人・モノ・資本・サービスの移動の自由化が進み、経済分野だけでなく政治や環境などの共通政策も展開されています。",
+      "choices": [
+        {
+          "value": "EU（欧州連合）",
+          "display": "EU（欧州連合）"
+        },
+        {
+          "value": "ASEAN（東南アジア諸国連合）",
+          "display": "ASEAN（東南アジア諸国連合）"
+        },
+        {
+          "value": "APEC（アジア太平洋経済協力）",
+          "display": "APEC（アジア太平洋経済協力）"
+        }
+      ],
+      "answer": "EU（欧州連合）",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学社会科公民教科書・地域統合",
+        "sourceFile": "civics.json"
+      }
+    },
+    {
+      "id": "civics-086",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "国際",
+      "prompt": "東南アジア諸国などが参加し、域内の協力や経済成長を進める機構は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "ASEANは東南アジア諸国の連携を深める機構で、域内の経済統合や自由貿易の推進に加え、東アジア全体の協力の枠組みでも重要な役割を担います。",
+      "choices": [
+        {
+          "value": "EU",
+          "display": "EU"
+        },
+        {
+          "value": "ASEAN",
+          "display": "ASEAN"
+        },
+        {
+          "value": "APEC",
+          "display": "APEC"
+        }
+      ],
+      "answer": "ASEAN",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学社会科公民教科書・地域協力",
+        "sourceFile": "civics.json"
+      }
+    },
+    {
+      "id": "civics-087",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "国際",
+      "prompt": "将来の世代のニーズを損なうことなく、現在の世代のニーズを満たす開発のあり方を示す言葉は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "環境保全と経済発展の両立を目指す「持続可能な開発」の考え方は、国連のSDGs（持続可能な開発目標）の土台にもなっています。",
+      "choices": [
+        {
+          "value": "保護貿易",
+          "display": "保護貿易"
+        },
+        {
+          "value": "独占禁止",
+          "display": "独占禁止"
+        },
+        {
+          "value": "持続可能な開発",
+          "display": "持続可能な開発"
+        }
+      ],
+      "answer": "持続可能な開発",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学社会科公民教科書・地球環境問題",
+        "sourceFile": "civics.json"
+      }
+    },
+    {
+      "id": "civics-088",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "国際",
+      "prompt": "外国からの輸入品に高い関税をかけたり輸入量を制限したりして、自国の産業を守ろうとする貿易の考え方は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "関税を下げて自由に取引を広げる自由貿易に対し、国内の産業や雇用を守る目的で輸入制限などを行う政策を保護貿易といいます。",
+      "choices": [
+        {
+          "value": "保護貿易",
+          "display": "保護貿易"
+        },
+        {
+          "value": "自由貿易",
+          "display": "自由貿易"
+        },
+        {
+          "value": "フェアトレード",
+          "display": "フェアトレード"
+        }
+      ],
+      "answer": "保護貿易",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中学社会科公民教科書・国際経済",
+        "sourceFile": "civics.json"
+      }
+    },
+    {
+      "id": "civics-089",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "国際",
+      "prompt": "条約や国際慣習法から成り、国家間の関係や国際社会のルールを定めた法を何という？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "国際法は国境を越える社会の秩序を保つルールですが、国内法と異なり統一的な警察や強制的な執行機関がないという特徴があります。",
+      "choices": [
+        {
+          "value": "国内法",
+          "display": "国内法"
+        },
+        {
+          "value": "国際法",
+          "display": "国際法"
+        },
+        {
+          "value": "憲法",
+          "display": "憲法"
+        }
+      ],
+      "answer": "国際法",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校「公共」教科書・国際法と国際社会",
+        "sourceFile": "civics.json"
+      }
+    },
+    {
+      "id": "civics-090",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "国際",
+      "prompt": "関税などの貿易障壁を減らし、多角的な自由貿易のルール作りや貿易紛争の解決を行う国際機関は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "GATTを発展させて1995年に発足したWTOは、無差別・自由な貿易の推進と加盟国間の貿易摩擦の調整を行っています。",
+      "choices": [
+        {
+          "value": "IMF（国際通貨基金）",
+          "display": "IMF（国際通貨基金）"
+        },
+        {
+          "value": "WHO（世界保健機関）",
+          "display": "WHO（世界保健機関）"
+        },
+        {
+          "value": "WTO（世界貿易機関）",
+          "display": "WTO（世界貿易機関）"
+        }
+      ],
+      "answer": "WTO（世界貿易機関）",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校「公共」教科書・国際貿易の仕組み",
+        "sourceFile": "civics.json"
+      }
+    },
+    {
+      "id": "civics-091",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "国際",
+      "prompt": "加盟国の為替相場の安定や、外貨不足・通貨危機に陥った国への短期的な資金支援を行う国際金融機関は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "IMFは国際通貨体制の安定を目的に設立され、通貨危機を起こした国に対して経済再建の条件とともに資金の融資を行います。",
+      "choices": [
+        {
+          "value": "IMF（国際通貨基金）",
+          "display": "IMF（国際通貨基金）"
+        },
+        {
+          "value": "WTO（世界貿易機関）",
+          "display": "WTO（世界貿易機関）"
+        },
+        {
+          "value": "ILO（国際労働機関）",
+          "display": "ILO（国際労働機関）"
+        }
+      ],
+      "answer": "IMF（国際通貨基金）",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校「公共」教科書・国際金融の仕組み",
+        "sourceFile": "civics.json"
+      }
+    },
+    {
+      "id": "civics-092",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "国際",
+      "prompt": "特定の国や地域の間で、関税や貿易制限をなくし物品やサービスの取引を自由化することを約束する協定は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "FTAは2か国や地域の間で関税撤廃などを進める協定です。人の移動や投資ルールまで幅広く含めるものはEPA（経済連携協定）と呼ばれます。",
+      "choices": [
+        {
+          "value": "ODA（政府開発援助）",
+          "display": "ODA（政府開発援助）"
+        },
+        {
+          "value": "FTA（自由貿易協定）",
+          "display": "FTA（自由貿易協定）"
+        },
+        {
+          "value": "PKO（平和維持活動）",
+          "display": "PKO（平和維持活動）"
+        }
+      ],
+      "answer": "FTA（自由貿易協定）",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校「公共」教科書・自由貿易と経済連携",
+        "sourceFile": "civics.json"
+      }
+    },
+    {
+      "id": "civics-093",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "国際",
+      "prompt": "二酸化炭素などの温室効果ガスについて、排出量と森林などによる吸収量を差し引きゼロにすることを目指す状態は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "地球温暖化対策として、排出をできる限り減らしたうえで、残る排出量を吸収・除去によって相殺するカーボンニュートラルが目指されています。",
+      "choices": [
+        {
+          "value": "ヒートアイランド",
+          "display": "ヒートアイランド"
+        },
+        {
+          "value": "オゾンホール",
+          "display": "オゾンホール"
+        },
+        {
+          "value": "カーボンニュートラル",
+          "display": "カーボンニュートラル"
+        }
+      ],
+      "answer": "カーボンニュートラル",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校「公共」教科書・地球環境問題",
+        "sourceFile": "civics.json"
+      }
+    },
+    {
+      "id": "civics-094",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "国際",
+      "prompt": "人種・宗教・国籍・政治的意見などを理由に迫害を受けるおそれがあり、自国を逃れて他国に保護を求める人々は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "難民条約などで定義される難民に対しては、迫害のおそれがある国へ送還しない原則（ノン・ルフールマン原則）や国際的な保護が定められています。",
+      "choices": [
+        {
+          "value": "難民",
+          "display": "難民"
+        },
+        {
+          "value": "移民",
+          "display": "移民"
+        },
+        {
+          "value": "留学生",
+          "display": "留学生"
+        }
+      ],
+      "answer": "難民",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "難民の地位に関する条約／高校「公共」教科書",
+        "sourceFile": "civics.json"
+      }
+    },
+    {
+      "id": "civics-095",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "国際",
+      "prompt": "核兵器の拡散防止と核軍縮交渉を定める条約は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "1970年に発効した核兵器不拡散条約（NPT）は、核保有国の増加を防ぎつつ、原子力の平和利用と核軍縮の交渉義務を定めています。",
+      "choices": [
+        {
+          "value": "NPT（核兵器不拡散条約）",
+          "display": "NPT（核兵器不拡散条約）"
+        },
+        {
+          "value": "CTBT（包括的核実験禁止条約）",
+          "display": "CTBT（包括的核実験禁止条約）"
+        },
+        {
+          "value": "TPNW（核兵器禁止条約）",
+          "display": "TPNW（核兵器禁止条約）"
+        }
+      ],
+      "answer": "NPT（核兵器不拡散条約）",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校「公共」教科書・核軍縮と安全保障",
+        "sourceFile": "civics.json"
+      }
+    },
+    {
+      "id": "civics-096",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "国際",
+      "prompt": "2015年に採択され、途上国を含むすべての締約国が参加して地球温暖化対策を進める国際的な枠組みは？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "パリ協定は産業革命前からの世界の平均気温上昇を2℃より十分低く保ち、1.5℃に抑える努力を追求することを目標に掲げています。",
+      "choices": [
+        {
+          "value": "ワシントン条約",
+          "display": "ワシントン条約"
+        },
+        {
+          "value": "ラムサール条約",
+          "display": "ラムサール条約"
+        },
+        {
+          "value": "パリ協定",
+          "display": "パリ協定"
+        }
+      ],
+      "answer": "パリ協定",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校「公共」教科書・地球環境と国際協定",
+        "sourceFile": "civics.json"
+      }
+    }
+  ]
+}

@@ -1,0 +1,2814 @@
+{
+  "schemaVersion": 1,
+  "pack": {
+    "id": "study.content.math_terms",
+    "version": 1,
+    "title": "数学用語",
+    "mode": "single",
+    "gradeBand": [
+      "中2",
+      "中3",
+      "高1"
+    ],
+    "settings": {
+      "choiceCount": 3,
+      "shuffleEachPresentation": true
+    },
+    "source": {
+      "path": "content/math_terms.json",
+      "adoptionStatus": "DONE"
+    }
+  },
+  "items": [
+    {
+      "id": "math_terms-001",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "数と式",
+      "prompt": "3x²y のように、数や文字の乗法だけで作られた式を何という？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "数や文字のかけ算だけでできている式を単項式といいます。単項式の和の形で表された式は多項式です。",
+      "choices": [
+        {
+          "value": "単項式",
+          "display": "単項式"
+        },
+        {
+          "value": "多項式",
+          "display": "多項式"
+        },
+        {
+          "value": "方程式",
+          "display": "方程式"
+        }
+      ],
+      "answer": "単項式",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2数学教科書・式の計算",
+        "sourceFile": "math_terms.json"
+      }
+    },
+    {
+      "id": "math_terms-002",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "数と式",
+      "prompt": "単項式 5x²y³ の次数はいくつ？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "単項式の次数は、かけあわされている文字の個数です。x が 2 個、y が 3 個なので 2＋3＝5 になります。",
+      "choices": [
+        {
+          "value": "3",
+          "display": "3"
+        },
+        {
+          "value": "5",
+          "display": "5"
+        },
+        {
+          "value": "2",
+          "display": "2"
+        }
+      ],
+      "answer": "5",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2数学教科書・式の計算",
+        "sourceFile": "math_terms.json"
+      }
+    },
+    {
+      "id": "math_terms-003",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "数と式",
+      "prompt": "多項式 2x³ - 4x² + 7 は何次式？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "多項式の次数は、各項の次数のうち最も大きいものを選びます。2x³ の次数が 3 で最大なので 3次式です。",
+      "choices": [
+        {
+          "value": "5次式",
+          "display": "5次式"
+        },
+        {
+          "value": "6次式",
+          "display": "6次式"
+        },
+        {
+          "value": "3次式",
+          "display": "3次式"
+        }
+      ],
+      "answer": "3次式",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2数学教科書・式の計算",
+        "sourceFile": "math_terms.json"
+      }
+    },
+    {
+      "id": "math_terms-004",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "数と式",
+      "prompt": "多項式 3x + 2y - 5x + 4 で、3x と -5x のように文字の部分が同じ項を何という？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "文字の種類と次数など、文字の部分が同じ項を同類項といいます。同類項は分配法則を使って 1 つにまとめられます。",
+      "choices": [
+        {
+          "value": "同類項",
+          "display": "同類項"
+        },
+        {
+          "value": "定数項",
+          "display": "定数項"
+        },
+        {
+          "value": "1次式",
+          "display": "1次式"
+        }
+      ],
+      "answer": "同類項",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2数学教科書・式の計算",
+        "sourceFile": "math_terms.json"
+      }
+    },
+    {
+      "id": "math_terms-005",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "数と式",
+      "prompt": "式 2(a + b) = 2a + 2b のように、かっこをはずして積を和で表す法則は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "a(b＋c)＝ab＋ac のように、かけ算をかっこ内の各項に配るきまりを分配法則といいます。",
+      "choices": [
+        {
+          "value": "交換法則",
+          "display": "交換法則"
+        },
+        {
+          "value": "分配法則",
+          "display": "分配法則"
+        },
+        {
+          "value": "結合法則",
+          "display": "結合法則"
+        }
+      ],
+      "answer": "分配法則",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1・中2数学教科書・式の計算",
+        "sourceFile": "math_terms.json"
+      }
+    },
+    {
+      "id": "math_terms-006",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "数と式",
+      "prompt": "連続する 3 つの整数を、真ん中の整数 n を使って表すと、n-1、n とあと 1 つは何？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "整数は 1 ずつ大きくなるので、n の次の整数は n＋1 になります。n＋2 は 1 つ飛ばしの数です。",
+      "choices": [
+        {
+          "value": "n + 2",
+          "display": "n + 2"
+        },
+        {
+          "value": "2n",
+          "display": "2n"
+        },
+        {
+          "value": "n + 1",
+          "display": "n + 1"
+        }
+      ],
+      "answer": "n + 1",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2数学教科書・文字式の利用",
+        "sourceFile": "math_terms.json"
+      }
+    },
+    {
+      "id": "math_terms-007",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "方程式",
+      "prompt": "2 つの文字を含む 1 次方程式を 2 つ組み合わせたものを何という？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "2 つ以上の方程式を組み合わせたものを連立方程式といいます。両方の方程式を同時に成り立たせる値の組が解です。",
+      "choices": [
+        {
+          "value": "連立方程式",
+          "display": "連立方程式"
+        },
+        {
+          "value": "比例式",
+          "display": "比例式"
+        },
+        {
+          "value": "2次方程式",
+          "display": "2次方程式"
+        }
+      ],
+      "answer": "連立方程式",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2数学教科書・連立方程式",
+        "sourceFile": "math_terms.json"
+      }
+    },
+    {
+      "id": "math_terms-008",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "方程式",
+      "prompt": "連立方程式で、一方の式を他方に代入して文字を 1 つ減らす解き方を何という？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「y＝…」などの形をもう一方の式に入れて文字を消去する方法を代入法といいます。",
+      "choices": [
+        {
+          "value": "加減法",
+          "display": "加減法"
+        },
+        {
+          "value": "代入法",
+          "display": "代入法"
+        },
+        {
+          "value": "因数分解",
+          "display": "因数分解"
+        }
+      ],
+      "answer": "代入法",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2数学教科書・連立方程式",
+        "sourceFile": "math_terms.json"
+      }
+    },
+    {
+      "id": "math_terms-009",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "方程式",
+      "prompt": "連立方程式で、2 つの式の左辺どうし・右辺どうしをたしたりひいたりして文字を消す解き方は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "係数の絶対値をそろえて式をたしたりひいたりして文字を消去する方法を加減法といいます。",
+      "choices": [
+        {
+          "value": "代入法",
+          "display": "代入法"
+        },
+        {
+          "value": "移項",
+          "display": "移項"
+        },
+        {
+          "value": "加減法",
+          "display": "加減法"
+        }
+      ],
+      "answer": "加減法",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2数学教科書・連立方程式",
+        "sourceFile": "math_terms.json"
+      }
+    },
+    {
+      "id": "math_terms-010",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "方程式",
+      "prompt": "等式 x + 5 = 12 を x = 12 - 5 にするように、項の符号を変えて他の辺へ移すことを何という？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "等号の反対側へ項を移すとき、＋と－の符号が変わる操作を移項といいます。",
+      "choices": [
+        {
+          "value": "移項",
+          "display": "移項"
+        },
+        {
+          "value": "展開",
+          "display": "展開"
+        },
+        {
+          "value": "通分",
+          "display": "通分"
+        }
+      ],
+      "answer": "移項",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1・中2数学教科書・方程式",
+        "sourceFile": "math_terms.json"
+      }
+    },
+    {
+      "id": "math_terms-011",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "方程式",
+      "prompt": "a ≠ 0 のとき、等式 S = ah/2 を h について解いた式はどれ？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "両辺に 2 をかけて 2S＝ah とし、両辺を a でわると h＝2S/a になります。",
+      "choices": [
+        {
+          "value": "h = S/2a",
+          "display": "h = S/2a"
+        },
+        {
+          "value": "h = 2S/a",
+          "display": "h = 2S/a"
+        },
+        {
+          "value": "h = a/2S",
+          "display": "h = a/2S"
+        }
+      ],
+      "answer": "h = 2S/a",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2数学教科書・等式の変形",
+        "sourceFile": "math_terms.json"
+      }
+    },
+    {
+      "id": "math_terms-012",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "方程式",
+      "prompt": "連立方程式の 2 つの直線のグラフが 1 点で交わるとき、その交点の座標は何を表す？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "2 つの 1 次関数のグラフの交点は、両方の式を満たす点なので連立方程式の解と一致します。",
+      "choices": [
+        {
+          "value": "直線の傾き",
+          "display": "直線の傾き"
+        },
+        {
+          "value": "変化の割合",
+          "display": "変化の割合"
+        },
+        {
+          "value": "連立方程式の解",
+          "display": "連立方程式の解"
+        }
+      ],
+      "answer": "連立方程式の解",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2数学教科書・1次関数と方程式",
+        "sourceFile": "math_terms.json"
+      }
+    },
+    {
+      "id": "math_terms-013",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "関数",
+      "prompt": "比例の式 y = ax（a≠0）のグラフはどんな形？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "比例 y＝ax（a≠0）のグラフは、原点 (0, 0) を通る直線になります。",
+      "choices": [
+        {
+          "value": "原点を通る直線",
+          "display": "原点を通る直線"
+        },
+        {
+          "value": "放物線",
+          "display": "放物線"
+        },
+        {
+          "value": "双曲線",
+          "display": "双曲線"
+        }
+      ],
+      "answer": "原点を通る直線",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1・中2数学教科書・比例と反比例",
+        "sourceFile": "math_terms.json"
+      }
+    },
+    {
+      "id": "math_terms-014",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "関数",
+      "prompt": "反比例の式 y = a/x（a≠0）のグラフを何という？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "反比例 y＝a/x（a≠0）のグラフは、原点について対称な 2 つのなめらかな曲線である双曲線になります。",
+      "choices": [
+        {
+          "value": "放物線",
+          "display": "放物線"
+        },
+        {
+          "value": "双曲線",
+          "display": "双曲線"
+        },
+        {
+          "value": "直線",
+          "display": "直線"
+        }
+      ],
+      "answer": "双曲線",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1・中2数学教科書・比例と反比例",
+        "sourceFile": "math_terms.json"
+      }
+    },
+    {
+      "id": "math_terms-015",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "関数",
+      "prompt": "1次関数 y = ax + b（a≠0）で、x の増加量に対する y の増加量の割合を何という？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "(yの増加量)÷(xの増加量) を変化の割合といい、1次関数 y＝ax＋b では傾き a と等しくなります。",
+      "choices": [
+        {
+          "value": "切片",
+          "display": "切片"
+        },
+        {
+          "value": "変域",
+          "display": "変域"
+        },
+        {
+          "value": "変化の割合",
+          "display": "変化の割合"
+        }
+      ],
+      "answer": "変化の割合",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2数学教科書・1次関数",
+        "sourceFile": "math_terms.json"
+      }
+    },
+    {
+      "id": "math_terms-016",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "関数",
+      "prompt": "1次関数 y = ax + b（a≠0）のグラフで、b が表す y 軸との交点の y 座標を何という？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "直線が y 軸と交わる点 (0, b) の y 座標 b を、その直線の切片といいます。",
+      "choices": [
+        {
+          "value": "切片",
+          "display": "切片"
+        },
+        {
+          "value": "傾き",
+          "display": "傾き"
+        },
+        {
+          "value": "変域",
+          "display": "変域"
+        }
+      ],
+      "answer": "切片",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2数学教科書・1次関数",
+        "sourceFile": "math_terms.json"
+      }
+    },
+    {
+      "id": "math_terms-017",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "関数",
+      "prompt": "2 つの 1 次関数 y = 2x + 1 と y = 2x - 3 のグラフの位置関係は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "傾きがどちらも 2 で等しく切片が異なるため、この 2 つの直線は交わらず平行になります。",
+      "choices": [
+        {
+          "value": "垂直",
+          "display": "垂直"
+        },
+        {
+          "value": "平行",
+          "display": "平行"
+        },
+        {
+          "value": "一致",
+          "display": "一致"
+        }
+      ],
+      "answer": "平行",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2数学教科書・1次関数",
+        "sourceFile": "math_terms.json"
+      }
+    },
+    {
+      "id": "math_terms-018",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "関数",
+      "prompt": "ともなって変わる変数 x、y がとりうる値の範囲を何という？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "変数がとる値の範囲を変域といい、不等号や数直線を使って表します。",
+      "choices": [
+        {
+          "value": "切片",
+          "display": "切片"
+        },
+        {
+          "value": "比例定数",
+          "display": "比例定数"
+        },
+        {
+          "value": "変域",
+          "display": "変域"
+        }
+      ],
+      "answer": "変域",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1・中2数学教科書・関数",
+        "sourceFile": "math_terms.json"
+      }
+    },
+    {
+      "id": "math_terms-019",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "図形",
+      "prompt": "三角形の 3 つの内角の和はいくつ？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "どんな三角形でも、3 つの内角をすべて足すと 180° になります。",
+      "choices": [
+        {
+          "value": "180°",
+          "display": "180°"
+        },
+        {
+          "value": "360°",
+          "display": "360°"
+        },
+        {
+          "value": "90°",
+          "display": "90°"
+        }
+      ],
+      "answer": "180°",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2数学教科書・平行と合同",
+        "sourceFile": "math_terms.json"
+      }
+    },
+    {
+      "id": "math_terms-020",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "図形",
+      "prompt": "凸多角形の外角の和は、何角形であってもいくつになる？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "凸多角形の各頂点で 1 つずつとった外角の和は、頂点の数によらず 360° になります。",
+      "choices": [
+        {
+          "value": "180°",
+          "display": "180°"
+        },
+        {
+          "value": "360°",
+          "display": "360°"
+        },
+        {
+          "value": "540°",
+          "display": "540°"
+        }
+      ],
+      "answer": "360°",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2数学教科書・平行と合同",
+        "sourceFile": "math_terms.json"
+      }
+    },
+    {
+      "id": "math_terms-021",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "図形",
+      "prompt": "2 つの直線が交わってできる角のうち、向かい合う角を何という？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "2 直線が交わるときに向かい合う角を対頂角といい、対頂角の大きさは等しくなります。",
+      "choices": [
+        {
+          "value": "同位角",
+          "display": "同位角"
+        },
+        {
+          "value": "錯角",
+          "display": "錯角"
+        },
+        {
+          "value": "対頂角",
+          "display": "対頂角"
+        }
+      ],
+      "answer": "対頂角",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2数学教科書・平行と合同",
+        "sourceFile": "math_terms.json"
+      }
+    },
+    {
+      "id": "math_terms-022",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "図形",
+      "prompt": "平行四辺形の 2 つの対角線にはどんな性質がある？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "平行四辺形の 2 つの対角線は、それぞれの中点で交わります。一般には長さは等しくなく、垂直とも限りません。",
+      "choices": [
+        {
+          "value": "中点で交わる",
+          "display": "中点で交わる"
+        },
+        {
+          "value": "長さが等しい",
+          "display": "長さが等しい"
+        },
+        {
+          "value": "垂直に交わる",
+          "display": "垂直に交わる"
+        }
+      ],
+      "answer": "中点で交わる",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2数学教科書・三角形と四角形",
+        "sourceFile": "math_terms.json"
+      }
+    },
+    {
+      "id": "math_terms-023",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "図形",
+      "prompt": "「4 つの角がすべて等しい四角形」と定義される図形はどれ？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "4 つの角がすべて等しい（90° の）四角形が長方形です。ひし形は 4 つの辺がすべて等しい四角形と定義されます。",
+      "choices": [
+        {
+          "value": "ひし形",
+          "display": "ひし形"
+        },
+        {
+          "value": "長方形",
+          "display": "長方形"
+        },
+        {
+          "value": "台形",
+          "display": "台形"
+        }
+      ],
+      "answer": "長方形",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2数学教科書・三角形と四角形",
+        "sourceFile": "math_terms.json"
+      }
+    },
+    {
+      "id": "math_terms-024",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "図形",
+      "prompt": "三角形の 1 つの外角の大きさは、それと隣り合わない 2 つの内角の何に等しい？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "三角形の 1 つの外角は、それと隣り合わない 2 つの内角の和に等しくなります。",
+      "choices": [
+        {
+          "value": "差",
+          "display": "差"
+        },
+        {
+          "value": "積",
+          "display": "積"
+        },
+        {
+          "value": "和",
+          "display": "和"
+        }
+      ],
+      "answer": "和",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2数学教科書・平行と合同",
+        "sourceFile": "math_terms.json"
+      }
+    },
+    {
+      "id": "math_terms-025",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "データの活用",
+      "prompt": "データの中で、最も多く現れる値を何という？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "データの中で最も多く現れる値を最頻値（モード）といいます。なお、度数分布表から最頻値を求めるときは、度数が最も大きい階級の階級値を代表値として用います。",
+      "choices": [
+        {
+          "value": "最頻値",
+          "display": "最頻値"
+        },
+        {
+          "value": "中央値",
+          "display": "中央値"
+        },
+        {
+          "value": "平均値",
+          "display": "平均値"
+        }
+      ],
+      "answer": "最頻値",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1・中2数学教科書・データの活用",
+        "sourceFile": "math_terms.json"
+      }
+    },
+    {
+      "id": "math_terms-026",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "データの活用",
+      "prompt": "データを大きさの順に並べたとき、ちょうど真ん中にくる値を何という？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "大きさ順に並べたときの中央の値を中央値（メジアン）といいます。データの個数が偶数のときは中央の 2 つの値の平均をとります。",
+      "choices": [
+        {
+          "value": "平均値",
+          "display": "平均値"
+        },
+        {
+          "value": "中央値",
+          "display": "中央値"
+        },
+        {
+          "value": "最頻値",
+          "display": "最頻値"
+        }
+      ],
+      "answer": "中央値",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中1・中2数学教科書・データの活用",
+        "sourceFile": "math_terms.json"
+      }
+    },
+    {
+      "id": "math_terms-027",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "データの活用",
+      "prompt": "データを大きさ順に並べて 4 等分する 3 つの値のうち、小さい方から 2 番目の値は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "データを 4 等分する区切りの値を四分位数といい、中央値にあたるのが第2四分位数です。",
+      "choices": [
+        {
+          "value": "第1四分位数",
+          "display": "第1四分位数"
+        },
+        {
+          "value": "第3四分位数",
+          "display": "第3四分位数"
+        },
+        {
+          "value": "第2四分位数",
+          "display": "第2四分位数"
+        }
+      ],
+      "answer": "第2四分位数",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2数学教科書・データの比較",
+        "sourceFile": "math_terms.json"
+      }
+    },
+    {
+      "id": "math_terms-028",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "データの活用",
+      "prompt": "データの「第3四分位数 − 第1四分位数」で求められる値を何という？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "第3四分位数から第1四分位数を引いた値を四分位範囲といい、データの中央付近の散らばり具合を表します。",
+      "choices": [
+        {
+          "value": "四分位範囲",
+          "display": "四分位範囲"
+        },
+        {
+          "value": "データの範囲",
+          "display": "データの範囲"
+        },
+        {
+          "value": "相対度数",
+          "display": "相対度数"
+        }
+      ],
+      "answer": "四分位範囲",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2数学教科書・データの比較",
+        "sourceFile": "math_terms.json"
+      }
+    },
+    {
+      "id": "math_terms-029",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "データの活用",
+      "prompt": "最小値、四分位数、最大値の 5 つの値を使ってデータの分布を表す図を何という？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "箱の左端が第1四分位数、中の線が中央値、右端が第3四分位数、ひげの両端が最小値と最大値を表します。",
+      "choices": [
+        {
+          "value": "ヒストグラム",
+          "display": "ヒストグラム"
+        },
+        {
+          "value": "箱ひげ図",
+          "display": "箱ひげ図"
+        },
+        {
+          "value": "散布図",
+          "display": "散布図"
+        }
+      ],
+      "answer": "箱ひげ図",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2数学教科書・データの比較",
+        "sourceFile": "math_terms.json"
+      }
+    },
+    {
+      "id": "math_terms-030",
+      "kind": "fixed",
+      "grade": "中2",
+      "difficulty": null,
+      "category": "データの活用",
+      "prompt": "あることがらの起こる確率を p とするとき、そのことがらが起こらない確率は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "起こる場合と起こらない場合の確率の和は 1 になるため、起こらない確率は 1 − p で求められます。",
+      "choices": [
+        {
+          "value": "1 / p",
+          "display": "1 / p"
+        },
+        {
+          "value": "p - 1",
+          "display": "p - 1"
+        },
+        {
+          "value": "1 - p",
+          "display": "1 - p"
+        }
+      ],
+      "answer": "1 - p",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中2数学教科書・確率",
+        "sourceFile": "math_terms.json"
+      }
+    },
+    {
+      "id": "math_terms-031",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "数と式",
+      "prompt": "乗法公式 (a + b)(a - b) を展開した式はどれ？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "和と差の積 (a＋b)(a－b) を展開すると、ab の項が打ち消し合って a²－b² になります。",
+      "choices": [
+        {
+          "value": "a² - b²",
+          "display": "a² - b²"
+        },
+        {
+          "value": "a² + b²",
+          "display": "a² + b²"
+        },
+        {
+          "value": "a² - 2ab + b²",
+          "display": "a² - 2ab + b²"
+        }
+      ],
+      "answer": "a² - b²",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3数学教科書・式の展開と因数分解",
+        "sourceFile": "math_terms.json"
+      }
+    },
+    {
+      "id": "math_terms-032",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "数と式",
+      "prompt": "1 つの多項式を、いくつかの単項式や多項式の積の形に表すことを何という？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "和や差の形の多項式を、かっこのついた積の形に直すことを因数分解といいます。展開の逆の操作です。",
+      "choices": [
+        {
+          "value": "式の展開",
+          "display": "式の展開"
+        },
+        {
+          "value": "因数分解",
+          "display": "因数分解"
+        },
+        {
+          "value": "平方完成",
+          "display": "平方完成"
+        }
+      ],
+      "answer": "因数分解",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3数学教科書・式の展開と因数分解",
+        "sourceFile": "math_terms.json"
+      }
+    },
+    {
+      "id": "math_terms-033",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "数と式",
+      "prompt": "2以上の自然数を素数だけの積の形で表すことを何という？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "2以上の自然数を素数のかけ算だけで表すことを素因数分解といいます。1は素数を因数にもたないため、素因数分解しません。",
+      "choices": [
+        {
+          "value": "約分",
+          "display": "約分"
+        },
+        {
+          "value": "通分",
+          "display": "通分"
+        },
+        {
+          "value": "素因数分解",
+          "display": "素因数分解"
+        }
+      ],
+      "answer": "素因数分解",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3数学教科書・式の展開と因数分解",
+        "sourceFile": "math_terms.json"
+      }
+    },
+    {
+      "id": "math_terms-034",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "数と式",
+      "prompt": "正の数 a の平方根（2乗すると a になる数）はいくつある？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "正の数 a には、正の平方根 √a と負の平方根 −√a の 2 つがあります。（0 の平方根は 0 の 1 つだけです）",
+      "choices": [
+        {
+          "value": "2つ",
+          "display": "2つ"
+        },
+        {
+          "value": "1つ",
+          "display": "1つ"
+        },
+        {
+          "value": "3つ",
+          "display": "3つ"
+        }
+      ],
+      "answer": "2つ",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3数学教科書・平方根",
+        "sourceFile": "math_terms.json"
+      }
+    },
+    {
+      "id": "math_terms-035",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "数と式",
+      "prompt": "次のうち、分数（整数/0でない整数）で表せない「無理数」はどれ？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "√4 は 2、0.25 は 1/4 と分数で表せる有理数です。√2 や円周率 π は分数で表せない無理数です。",
+      "choices": [
+        {
+          "value": "√4",
+          "display": "√4"
+        },
+        {
+          "value": "√2",
+          "display": "√2"
+        },
+        {
+          "value": "0.25",
+          "display": "0.25"
+        }
+      ],
+      "answer": "√2",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3数学教科書・平方根",
+        "sourceFile": "math_terms.json"
+      }
+    },
+    {
+      "id": "math_terms-036",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "数と式",
+      "prompt": "1/√2 の分母を、根号（√）を含まない形に変形することを何という？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "分母と分子に同じ √2 をかけて √2/2 のように分母を整数に直すことを分母の有理化といいます。",
+      "choices": [
+        {
+          "value": "約分",
+          "display": "約分"
+        },
+        {
+          "value": "因数分解",
+          "display": "因数分解"
+        },
+        {
+          "value": "分母の有理化",
+          "display": "分母の有理化"
+        }
+      ],
+      "answer": "分母の有理化",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3数学教科書・平方根",
+        "sourceFile": "math_terms.json"
+      }
+    },
+    {
+      "id": "math_terms-037",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "方程式",
+      "prompt": "移項して整理すると ax² + bx + c = 0（a≠0）の形になる方程式を何という？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "x についての 2 次式＝0 の形に整理できる方程式を 2次方程式といいます。",
+      "choices": [
+        {
+          "value": "2次方程式",
+          "display": "2次方程式"
+        },
+        {
+          "value": "1次方程式",
+          "display": "1次方程式"
+        },
+        {
+          "value": "連立方程式",
+          "display": "連立方程式"
+        }
+      ],
+      "answer": "2次方程式",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3数学教科書・2次方程式",
+        "sourceFile": "math_terms.json"
+      }
+    },
+    {
+      "id": "math_terms-038",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "方程式",
+      "prompt": "2 つの数や式 A、B の積 AB = 0 が成り立つとき、つねに言えることはどれ？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "かけて 0 になるのは、A と B の少なくともどちらか一方が 0 のときです。この性質を使って因数分解で 2次方程式を解きます。",
+      "choices": [
+        {
+          "value": "A=0 かつ B=0",
+          "display": "A=0 かつ B=0"
+        },
+        {
+          "value": "A=0 または B=0",
+          "display": "A=0 または B=0"
+        },
+        {
+          "value": "A=1 または B=1",
+          "display": "A=1 または B=1"
+        }
+      ],
+      "answer": "A=0 または B=0",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3数学教科書・2次方程式",
+        "sourceFile": "math_terms.json"
+      }
+    },
+    {
+      "id": "math_terms-039",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "方程式",
+      "prompt": "2次方程式 ax² + bx + c = 0（a≠0）の解の公式で、±√ の中身はどれ？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "解の公式は x＝(-b ± √(b²－4ac)) / 2a です。根号の中身は b²－4ac になります。",
+      "choices": [
+        {
+          "value": "b² + 4ac",
+          "display": "b² + 4ac"
+        },
+        {
+          "value": "b² - 2ac",
+          "display": "b² - 2ac"
+        },
+        {
+          "value": "b² - 4ac",
+          "display": "b² - 4ac"
+        }
+      ],
+      "answer": "b² - 4ac",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3数学教科書・2次方程式",
+        "sourceFile": "math_terms.json"
+      }
+    },
+    {
+      "id": "math_terms-040",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "方程式",
+      "prompt": "2次方程式 (x - 3)(x + 5) = 0 の解はどれ？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "x－3＝0 または x＋5＝0 となるので、符号が逆の x＝3 と x＝−5 が解になります。",
+      "choices": [
+        {
+          "value": "x = 3, -5",
+          "display": "x = 3, -5"
+        },
+        {
+          "value": "x = -3, 5",
+          "display": "x = -3, 5"
+        },
+        {
+          "value": "x = 3, 5",
+          "display": "x = 3, 5"
+        }
+      ],
+      "answer": "x = 3, -5",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3数学教科書・2次方程式",
+        "sourceFile": "math_terms.json"
+      }
+    },
+    {
+      "id": "math_terms-041",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "方程式",
+      "prompt": "2次方程式 x² = k（k > 0）の解を 1 つの式で表すとどれ？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "k が正の数のとき、平方根の考え方から x＝±√k の 2 つの解をもちます。",
+      "choices": [
+        {
+          "value": "x = √k",
+          "display": "x = √k"
+        },
+        {
+          "value": "x = ±√k",
+          "display": "x = ±√k"
+        },
+        {
+          "value": "x = ±k²",
+          "display": "x = ±k²"
+        }
+      ],
+      "answer": "x = ±√k",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3数学教科書・2次方程式",
+        "sourceFile": "math_terms.json"
+      }
+    },
+    {
+      "id": "math_terms-042",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "方程式",
+      "prompt": "2次方程式 x² + 6x = 7 の左辺を (x + p)² の形に直すとき、両辺に足す数は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "x の係数 6 の半分（3）の 2 乗である 9 を両辺に足すと、左辺が (x＋3)² と 2 乗の形にまとまります。",
+      "choices": [
+        {
+          "value": "3",
+          "display": "3"
+        },
+        {
+          "value": "6",
+          "display": "6"
+        },
+        {
+          "value": "9",
+          "display": "9"
+        }
+      ],
+      "answer": "9",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3数学教科書・2次方程式",
+        "sourceFile": "math_terms.json"
+      }
+    },
+    {
+      "id": "math_terms-043",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "関数",
+      "prompt": "関数 y = ax²（a≠0）のグラフを何という？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "y＝ax²（a≠0）のグラフは、ものを投げたときの軌道のような形の曲線で、放物線といいます。",
+      "choices": [
+        {
+          "value": "放物線",
+          "display": "放物線"
+        },
+        {
+          "value": "双曲線",
+          "display": "双曲線"
+        },
+        {
+          "value": "直線",
+          "display": "直線"
+        }
+      ],
+      "answer": "放物線",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3数学教科書・関数 y=ax²",
+        "sourceFile": "math_terms.json"
+      }
+    },
+    {
+      "id": "math_terms-044",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "関数",
+      "prompt": "関数 y = ax²（a≠0）のグラフは、どの軸について線対称？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "y＝ax² のグラフは y 軸を対称の軸として左右対称な放物線になり、この軸を放物線の軸といいます。",
+      "choices": [
+        {
+          "value": "x軸",
+          "display": "x軸"
+        },
+        {
+          "value": "y軸",
+          "display": "y軸"
+        },
+        {
+          "value": "直線 y=x",
+          "display": "直線 y=x"
+        }
+      ],
+      "answer": "y軸",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3数学教科書・関数 y=ax²",
+        "sourceFile": "math_terms.json"
+      }
+    },
+    {
+      "id": "math_terms-045",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "関数",
+      "prompt": "関数 y = ax²（a > 0）のグラフは、どちら向きに開いている？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "a＞0 のとき x≠0 で y＞0 となるため、グラフは原点から上に向かって開きます。",
+      "choices": [
+        {
+          "value": "下向き",
+          "display": "下向き"
+        },
+        {
+          "value": "右向き",
+          "display": "右向き"
+        },
+        {
+          "value": "上向き",
+          "display": "上向き"
+        }
+      ],
+      "answer": "上向き",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3数学教科書・関数 y=ax²",
+        "sourceFile": "math_terms.json"
+      }
+    },
+    {
+      "id": "math_terms-046",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "関数",
+      "prompt": "関数 y = ax²（a≠0）のグラフで、軸と放物線の交点（原点）を何という？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "放物線とその軸が交わる点を放物線の頂点といいます。y＝ax² の頂点は原点 (0, 0) です。",
+      "choices": [
+        {
+          "value": "頂点",
+          "display": "頂点"
+        },
+        {
+          "value": "切片",
+          "display": "切片"
+        },
+        {
+          "value": "対称軸",
+          "display": "対称軸"
+        }
+      ],
+      "answer": "頂点",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3数学教科書・関数 y=ax²",
+        "sourceFile": "math_terms.json"
+      }
+    },
+    {
+      "id": "math_terms-047",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "関数",
+      "prompt": "関数 y = ax²（a≠0）の変化の割合は、1次関数と違ってどうなる？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "y＝ax² の変化の割合は x の区間によって変わるため、1次関数のように一定ではありません。",
+      "choices": [
+        {
+          "value": "つねに a",
+          "display": "つねに a"
+        },
+        {
+          "value": "一定ではない",
+          "display": "一定ではない"
+        },
+        {
+          "value": "つねに 0",
+          "display": "つねに 0"
+        }
+      ],
+      "answer": "一定ではない",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3数学教科書・関数 y=ax²",
+        "sourceFile": "math_terms.json"
+      }
+    },
+    {
+      "id": "math_terms-048",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "関数",
+      "prompt": "関数 y = x² で、x の変域が -2 ≦ x ≦ 3 のとき、y の最小値はいくつ？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "x の変域に 0 を含むとき、y＝x²（a＞0）は x＝0 で最小値 0 をとります。x＝−2 のときの 4 ではありません。",
+      "choices": [
+        {
+          "value": "4",
+          "display": "4"
+        },
+        {
+          "value": "-2",
+          "display": "-2"
+        },
+        {
+          "value": "0",
+          "display": "0"
+        }
+      ],
+      "answer": "0",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3数学教科書・関数 y=ax²",
+        "sourceFile": "math_terms.json"
+      }
+    },
+    {
+      "id": "math_terms-049",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "図形",
+      "prompt": "相似比が 2 : 3 である 2 つの相似な平面図形の面積比は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "相似な平面図形の面積比は相似比の 2 乗に等しいため、2² : 3² ＝ 4 : 9 になります。",
+      "choices": [
+        {
+          "value": "4 : 9",
+          "display": "4 : 9"
+        },
+        {
+          "value": "2 : 3",
+          "display": "2 : 3"
+        },
+        {
+          "value": "8 : 27",
+          "display": "8 : 27"
+        }
+      ],
+      "answer": "4 : 9",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3数学教科書・相似な図形",
+        "sourceFile": "math_terms.json"
+      }
+    },
+    {
+      "id": "math_terms-050",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "図形",
+      "prompt": "相似比が 1 : 2 である 2 つの相似な立体の体積比は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "相似な立体の体積比は相似比の 3 乗に等しいため、1³ : 2³ ＝ 1 : 8 になります。",
+      "choices": [
+        {
+          "value": "1 : 4",
+          "display": "1 : 4"
+        },
+        {
+          "value": "1 : 8",
+          "display": "1 : 8"
+        },
+        {
+          "value": "1 : 2",
+          "display": "1 : 2"
+        }
+      ],
+      "answer": "1 : 8",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3数学教科書・相似な図形",
+        "sourceFile": "math_terms.json"
+      }
+    },
+    {
+      "id": "math_terms-051",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "図形",
+      "prompt": "三角形の 2 辺の中点を結ぶ線分が、残りの 1 辺と平行で長さが半分になる定理を何という？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "三角形の 2 辺の中点どうしを結ぶと、底辺と平行で長さが 1/2 になる性質を中点連結定理といいます。",
+      "choices": [
+        {
+          "value": "三平方の定理",
+          "display": "三平方の定理"
+        },
+        {
+          "value": "円周角の定理",
+          "display": "円周角の定理"
+        },
+        {
+          "value": "中点連結定理",
+          "display": "中点連結定理"
+        }
+      ],
+      "answer": "中点連結定理",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3数学教科書・相似な図形",
+        "sourceFile": "math_terms.json"
+      }
+    },
+    {
+      "id": "math_terms-052",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "図形",
+      "prompt": "1 つの弧に対する円周角の大きさは、同じ弧に対する中心角の大きさの何倍？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "円周角の定理により、同じ弧に対する円周角は中心角のちょうど半分（1/2 倍）になります。",
+      "choices": [
+        {
+          "value": "1/2倍",
+          "display": "1/2倍"
+        },
+        {
+          "value": "2倍",
+          "display": "2倍"
+        },
+        {
+          "value": "1倍",
+          "display": "1倍"
+        }
+      ],
+      "answer": "1/2倍",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3数学教科書・円",
+        "sourceFile": "math_terms.json"
+      }
+    },
+    {
+      "id": "math_terms-053",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "図形",
+      "prompt": "円の直径を 1 辺とし、もう 1 つの頂点が円周上にある三角形の、直径に向かい合う角は何度？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "半円の弧に対する中心角は 180° なので、円周角はその半分の 90°（直角）になります。",
+      "choices": [
+        {
+          "value": "60°",
+          "display": "60°"
+        },
+        {
+          "value": "90°",
+          "display": "90°"
+        },
+        {
+          "value": "180°",
+          "display": "180°"
+        }
+      ],
+      "answer": "90°",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3数学教科書・円",
+        "sourceFile": "math_terms.json"
+      }
+    },
+    {
+      "id": "math_terms-054",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "図形",
+      "prompt": "∠C = 90° の直角三角形 ABC で、斜辺 c と他の 2 辺 a、b の間に成り立つ関係式は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "直角をはさむ 2 辺の 2 乗の和は斜辺の 2 乗に等しく、これを三平方の定理（ピタゴラスの定理）といいます。",
+      "choices": [
+        {
+          "value": "a + b = c",
+          "display": "a + b = c"
+        },
+        {
+          "value": "a² - b² = c²",
+          "display": "a² - b² = c²"
+        },
+        {
+          "value": "a² + b² = c²",
+          "display": "a² + b² = c²"
+        }
+      ],
+      "answer": "a² + b² = c²",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3数学教科書・三平方の定理",
+        "sourceFile": "math_terms.json"
+      }
+    },
+    {
+      "id": "math_terms-055",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "データの活用",
+      "prompt": "調べたい集団全体のすべてのものを対象にして行う調査を何という？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "国勢調査や学校の健康診断のように、対象を 1 つ残らず調べる方法を全数調査といいます。",
+      "choices": [
+        {
+          "value": "全数調査",
+          "display": "全数調査"
+        },
+        {
+          "value": "標本調査",
+          "display": "標本調査"
+        },
+        {
+          "value": "無作為抽出",
+          "display": "無作為抽出"
+        }
+      ],
+      "answer": "全数調査",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3数学教科書・標本調査",
+        "sourceFile": "math_terms.json"
+      }
+    },
+    {
+      "id": "math_terms-056",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "データの活用",
+      "prompt": "集団の一部を取り出して調べ、その結果から全体の傾向を推測する調査を何という？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "テレビの視聴率や製品の抜き取り検査のように、一部を取り出して全体を推定する方法を標本調査といいます。",
+      "choices": [
+        {
+          "value": "全数調査",
+          "display": "全数調査"
+        },
+        {
+          "value": "標本調査",
+          "display": "標本調査"
+        },
+        {
+          "value": "平均調査",
+          "display": "平均調査"
+        }
+      ],
+      "answer": "標本調査",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3数学教科書・標本調査",
+        "sourceFile": "math_terms.json"
+      }
+    },
+    {
+      "id": "math_terms-057",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "データの活用",
+      "prompt": "標本調査で、調査の対象となる集団全体のことを何という？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "全体の集団を母集団、そこから抜き出して実際に調べる一部を標本といいます。",
+      "choices": [
+        {
+          "value": "標本",
+          "display": "標本"
+        },
+        {
+          "value": "階級",
+          "display": "階級"
+        },
+        {
+          "value": "母集団",
+          "display": "母集団"
+        }
+      ],
+      "answer": "母集団",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3数学教科書・標本調査",
+        "sourceFile": "math_terms.json"
+      }
+    },
+    {
+      "id": "math_terms-058",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "データの活用",
+      "prompt": "標本調査で、母集団からかたよりなく公平に標本を選び出す方法を何という？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "乱数さいやコンピュータなどを使い、どの要素も同じ確率で選ばれるように抜き出すことを無作為抽出といいます。",
+      "choices": [
+        {
+          "value": "無作為抽出",
+          "display": "無作為抽出"
+        },
+        {
+          "value": "全数調査",
+          "display": "全数調査"
+        },
+        {
+          "value": "累積度数",
+          "display": "累積度数"
+        }
+      ],
+      "answer": "無作為抽出",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3数学教科書・標本調査",
+        "sourceFile": "math_terms.json"
+      }
+    },
+    {
+      "id": "math_terms-059",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "データの活用",
+      "prompt": "母集団から一部を取り出して調べる調査で、取り出された一部を何という？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "母集団の中から抜き出した一部を標本といい、そこに含まれるデータの個数を標本の大きさといいます。",
+      "choices": [
+        {
+          "value": "母集団",
+          "display": "母集団"
+        },
+        {
+          "value": "標本",
+          "display": "標本"
+        },
+        {
+          "value": "階級値",
+          "display": "階級値"
+        }
+      ],
+      "answer": "標本",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3数学教科書・標本調査",
+        "sourceFile": "math_terms.json"
+      }
+    },
+    {
+      "id": "math_terms-060",
+      "kind": "fixed",
+      "grade": "中3",
+      "difficulty": null,
+      "category": "データの活用",
+      "prompt": "無作為抽出で標本の大きさを大きくすると、母集団の割合の推定値の誤差はどうなりやすい？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "同じ方法で無作為抽出を繰り返すと、標本の大きさが大きいほど、割合の推定誤差は平均的には小さくなる傾向があります。個々の標本で必ず誤差が小さくなるとは限りません。",
+      "choices": [
+        {
+          "value": "大きくなる",
+          "display": "大きくなる"
+        },
+        {
+          "value": "変わらない",
+          "display": "変わらない"
+        },
+        {
+          "value": "小さくなる",
+          "display": "小さくなる"
+        }
+      ],
+      "answer": "小さくなる",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "中3数学教科書・標本調査",
+        "sourceFile": "math_terms.json"
+      }
+    },
+    {
+      "id": "math_terms-061",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "数と式",
+      "prompt": "多項式を、特定の文字について次数の高い項から順に並べる整理の仕方を何という？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "ax²＋bx＋c のように次数の高い方から低い方へ並べる整理の仕方を「降べきの順」といいます。",
+      "choices": [
+        {
+          "value": "降べきの順",
+          "display": "降べきの順"
+        },
+        {
+          "value": "昇べきの順",
+          "display": "昇べきの順"
+        },
+        {
+          "value": "標準形",
+          "display": "標準形"
+        }
+      ],
+      "answer": "降べきの順",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校数学I教科書・数と式",
+        "sourceFile": "math_terms.json"
+      }
+    },
+    {
+      "id": "math_terms-062",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "数と式",
+      "prompt": "実数 a の絶対値 |a| は、a < 0 のときどう表される？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "a が負の数のとき、その絶対値は正の数にするためマイナスをつけて −a と表します。（例: |−3|＝−(−3)＝3）",
+      "choices": [
+        {
+          "value": "a",
+          "display": "a"
+        },
+        {
+          "value": "-a",
+          "display": "-a"
+        },
+        {
+          "value": "0",
+          "display": "0"
+        }
+      ],
+      "answer": "-a",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校数学I教科書・実数",
+        "sourceFile": "math_terms.json"
+      }
+    },
+    {
+      "id": "math_terms-063",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "数と式",
+      "prompt": "2 つの集合 A、B の両方に属する要素全体の集合 A ∩ B を何という？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "A にも B にも含まれる要素の集まり A∩B を、A と B の共通部分といいます。",
+      "choices": [
+        {
+          "value": "和集合",
+          "display": "和集合"
+        },
+        {
+          "value": "補集合",
+          "display": "補集合"
+        },
+        {
+          "value": "共通部分",
+          "display": "共通部分"
+        }
+      ],
+      "answer": "共通部分",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校数学I教科書・集合と命題",
+        "sourceFile": "math_terms.json"
+      }
+    },
+    {
+      "id": "math_terms-064",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "数と式",
+      "prompt": "要素を 1 つももたない集合（記号 ∅ で表す）を何という？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "要素が 1 個もない集合を空集合といい、記号 ∅ で表します。空集合はどんな集合の部分集合でもあります。",
+      "choices": [
+        {
+          "value": "空集合",
+          "display": "空集合"
+        },
+        {
+          "value": "全体集合",
+          "display": "全体集合"
+        },
+        {
+          "value": "部分集合",
+          "display": "部分集合"
+        }
+      ],
+      "answer": "空集合",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校数学I教科書・集合と命題",
+        "sourceFile": "math_terms.json"
+      }
+    },
+    {
+      "id": "math_terms-065",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "数と式",
+      "prompt": "命題「p ⇒ q」が真で、その逆「q ⇒ p」が偽のとき、p は q であるための何条件？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「p ならば q」が成り立つとき、p は q であるための十分条件といいます。逆が偽なので必要条件ではありません。",
+      "choices": [
+        {
+          "value": "必要条件",
+          "display": "必要条件"
+        },
+        {
+          "value": "十分条件",
+          "display": "十分条件"
+        },
+        {
+          "value": "必要十分条件",
+          "display": "必要十分条件"
+        }
+      ],
+      "answer": "十分条件",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校数学I教科書・集合と命題",
+        "sourceFile": "math_terms.json"
+      }
+    },
+    {
+      "id": "math_terms-066",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "数と式",
+      "prompt": "命題「p ⇒ q」と、つねに真偽が一致する命題はどれ？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "「p⇒q」の対偶「qでない⇒pでない」は、元の命題と真偽が一致するため、証明によく使われます。",
+      "choices": [
+        {
+          "value": "逆",
+          "display": "逆"
+        },
+        {
+          "value": "裏",
+          "display": "裏"
+        },
+        {
+          "value": "対偶",
+          "display": "対偶"
+        }
+      ],
+      "answer": "対偶",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校数学I教科書・集合と命題",
+        "sourceFile": "math_terms.json"
+      }
+    },
+    {
+      "id": "math_terms-067",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "方程式",
+      "prompt": "不等式 ax > b の両辺を負の数 a（a < 0）でわると、不等号の向きはどうなる？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "不等式の両辺に負の数をかけたり負の数でわったりすると、不等号の向きが反対になります。",
+      "choices": [
+        {
+          "value": "逆向きになる",
+          "display": "逆向きになる"
+        },
+        {
+          "value": "同じまま",
+          "display": "同じまま"
+        },
+        {
+          "value": "等号になる",
+          "display": "等号になる"
+        }
+      ],
+      "answer": "逆向きになる",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校数学I教科書・1次不等式",
+        "sourceFile": "math_terms.json"
+      }
+    },
+    {
+      "id": "math_terms-068",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "方程式",
+      "prompt": "正の数 c に対して、絶対値を含む不等式 |x| < c を満たす x の範囲は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "原点からの距離が c 未満の範囲なので、−c と c の間の −c＜x＜c になります。",
+      "choices": [
+        {
+          "value": "0 < x < c",
+          "display": "0 < x < c"
+        },
+        {
+          "value": "-c < x < c",
+          "display": "-c < x < c"
+        },
+        {
+          "value": "x < -c, c < x",
+          "display": "x < -c, c < x"
+        }
+      ],
+      "answer": "-c < x < c",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校数学I教科書・1次不等式",
+        "sourceFile": "math_terms.json"
+      }
+    },
+    {
+      "id": "math_terms-069",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "方程式",
+      "prompt": "2次方程式 ax² + bx + c = 0 が重解をもつ判別式 D の条件は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "判別式 D＝b²−4ac が 0 のとき、解の公式の ±√D が 0 になり、重解（1 つの実数解）をもちます。",
+      "choices": [
+        {
+          "value": "D > 0",
+          "display": "D > 0"
+        },
+        {
+          "value": "D < 0",
+          "display": "D < 0"
+        },
+        {
+          "value": "D = 0",
+          "display": "D = 0"
+        }
+      ],
+      "answer": "D = 0",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校数学I教科書・2次関数と2次方程式",
+        "sourceFile": "math_terms.json"
+      }
+    },
+    {
+      "id": "math_terms-070",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "方程式",
+      "prompt": "2次方程式 ax² + bx + c = 0（実数係数, a≠0）が実数解をもたないのは判別式 D がどんなとき？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "D＝b²−4ac＜0 のとき、根号の中が負になるため、実数の範囲では解をもちません。",
+      "choices": [
+        {
+          "value": "D < 0",
+          "display": "D < 0"
+        },
+        {
+          "value": "D = 0",
+          "display": "D = 0"
+        },
+        {
+          "value": "D > 0",
+          "display": "D > 0"
+        }
+      ],
+      "answer": "D < 0",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校数学I教科書・2次関数と2次方程式",
+        "sourceFile": "math_terms.json"
+      }
+    },
+    {
+      "id": "math_terms-071",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "方程式",
+      "prompt": "2次不等式 (x - 1)(x - 3) < 0 の解はどれ？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "下に凸の放物線 y＝(x−1)(x−3) が x 軸より下にある範囲なので、1 と 3 の間の 1＜x＜3 が解になります。",
+      "choices": [
+        {
+          "value": "-3 < x < -1",
+          "display": "-3 < x < -1"
+        },
+        {
+          "value": "1 < x < 3",
+          "display": "1 < x < 3"
+        },
+        {
+          "value": "x < 1, 3 < x",
+          "display": "x < 1, 3 < x"
+        }
+      ],
+      "answer": "1 < x < 3",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校数学I教科書・2次不等式",
+        "sourceFile": "math_terms.json"
+      }
+    },
+    {
+      "id": "math_terms-072",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "方程式",
+      "prompt": "実数 a、b、c に対して a > b が成り立つとき、つねに正しい不等式はどれ？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "不等式の両辺に同じ数を足しても向きは変わりません。c が負や 0 のときや a, b が負のときは他の 2 つは成り立たないことがあります。",
+      "choices": [
+        {
+          "value": "ac > bc",
+          "display": "ac > bc"
+        },
+        {
+          "value": "a² > b²",
+          "display": "a² > b²"
+        },
+        {
+          "value": "a + c > b + c",
+          "display": "a + c > b + c"
+        }
+      ],
+      "answer": "a + c > b + c",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校数学I教科書・不等式の性質",
+        "sourceFile": "math_terms.json"
+      }
+    },
+    {
+      "id": "math_terms-073",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "関数",
+      "prompt": "2次関数 y = a(x - p)² + q（a≠0）のグラフの頂点の座標は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "y＝a(x−p)²＋q の形では、x−p の符号に注意して頂点の座標は (p, q) となります。",
+      "choices": [
+        {
+          "value": "(p, q)",
+          "display": "(p, q)"
+        },
+        {
+          "value": "(-p, q)",
+          "display": "(-p, q)"
+        },
+        {
+          "value": "(p, -q)",
+          "display": "(p, -q)"
+        }
+      ],
+      "answer": "(p, q)",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校数学I教科書・2次関数",
+        "sourceFile": "math_terms.json"
+      }
+    },
+    {
+      "id": "math_terms-074",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "関数",
+      "prompt": "2次式 ax² + bx + c（a≠0）を a(x - p)² + q の形に変形することを何という？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "2次式を a(x−p)²＋q の形に変形することを平方完成といい、放物線の軸や頂点を求めるときに使います。",
+      "choices": [
+        {
+          "value": "因数分解",
+          "display": "因数分解"
+        },
+        {
+          "value": "平方完成",
+          "display": "平方完成"
+        },
+        {
+          "value": "有理化",
+          "display": "有理化"
+        }
+      ],
+      "answer": "平方完成",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校数学I教科書・2次関数",
+        "sourceFile": "math_terms.json"
+      }
+    },
+    {
+      "id": "math_terms-075",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "関数",
+      "prompt": "放物線 y = x² を x 軸方向に 2、y 軸方向に 3 だけ平行移動した放物線の式は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "x 軸方向に p、y 軸方向に q 平行移動するときは、x を x−p、y を y−q に置き換えます。",
+      "choices": [
+        {
+          "value": "y = (x+2)²+3",
+          "display": "y = (x+2)²+3"
+        },
+        {
+          "value": "y = (x-2)²-3",
+          "display": "y = (x-2)²-3"
+        },
+        {
+          "value": "y = (x-2)²+3",
+          "display": "y = (x-2)²+3"
+        }
+      ],
+      "answer": "y = (x-2)²+3",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校数学I教科書・2次関数のグラフの移動",
+        "sourceFile": "math_terms.json"
+      }
+    },
+    {
+      "id": "math_terms-076",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "関数",
+      "prompt": "関数 y = f(x) において、変数 x がとりうる値全体の集合を何という？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "x のとる値の範囲を定義域、それに応じて y がとる値の範囲を値域といいます。",
+      "choices": [
+        {
+          "value": "定義域",
+          "display": "定義域"
+        },
+        {
+          "value": "値域",
+          "display": "値域"
+        },
+        {
+          "value": "切片",
+          "display": "切片"
+        }
+      ],
+      "answer": "定義域",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校数学I教科書・関数とグラフ",
+        "sourceFile": "math_terms.json"
+      }
+    },
+    {
+      "id": "math_terms-077",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "関数",
+      "prompt": "放物線 y=ax²+bx+c が x軸と2点で交わる判別式 D の条件は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "2次方程式 ax²＋bx＋c＝0 の実数解の個数が x 軸との共有点の個数と一致するため、D＞0 のとき 2 個になります。",
+      "choices": [
+        {
+          "value": "D = 0",
+          "display": "D = 0"
+        },
+        {
+          "value": "D > 0",
+          "display": "D > 0"
+        },
+        {
+          "value": "D < 0",
+          "display": "D < 0"
+        }
+      ],
+      "answer": "D > 0",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校数学I教科書・2次関数のグラフと2次方程式",
+        "sourceFile": "math_terms.json"
+      }
+    },
+    {
+      "id": "math_terms-078",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "関数",
+      "prompt": "2次関数 y = a(x - p)² + q（a < 0）が最大値をとる x は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "a＜0 の放物線は上に凸なので、頂点 (p, q) で最大値 q をとります。そのときの x の値は p です。",
+      "choices": [
+        {
+          "value": "x = -p",
+          "display": "x = -p"
+        },
+        {
+          "value": "x = q",
+          "display": "x = q"
+        },
+        {
+          "value": "x = p",
+          "display": "x = p"
+        }
+      ],
+      "answer": "x = p",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校数学I教科書・2次関数の最大・最小",
+        "sourceFile": "math_terms.json"
+      }
+    },
+    {
+      "id": "math_terms-079",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "図形",
+      "prompt": "直角三角形で、角 A に対する「対辺 ÷ 斜辺」で表される三角比は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "∠C＝90° の直角三角形では、sinA＝BC/AB、cosA＝AC/AB、tanA＝BC/AC と定義されます。",
+      "choices": [
+        {
+          "value": "sin A",
+          "display": "sin A"
+        },
+        {
+          "value": "cos A",
+          "display": "cos A"
+        },
+        {
+          "value": "tan A",
+          "display": "tan A"
+        }
+      ],
+      "answer": "sin A",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校数学I教科書・図形と計量",
+        "sourceFile": "math_terms.json"
+      }
+    },
+    {
+      "id": "math_terms-080",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "図形",
+      "prompt": "0° ≦ θ ≦ 180° のとき、つねに成り立つ三角比の相互関係はどれ？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "半径 1 の半円上の座標 (cosθ, sinθ) と三平方の定理から、sin²θ＋cos²θ＝1 が成り立ちます。",
+      "choices": [
+        {
+          "value": "sinθ+cosθ=1",
+          "display": "sinθ+cosθ=1"
+        },
+        {
+          "value": "sin²θ+cos²θ=1",
+          "display": "sin²θ+cos²θ=1"
+        },
+        {
+          "value": "sin²θ-cos²θ=1",
+          "display": "sin²θ-cos²θ=1"
+        }
+      ],
+      "answer": "sin²θ+cos²θ=1",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校数学I教科書・三角比の相互関係",
+        "sourceFile": "math_terms.json"
+      }
+    },
+    {
+      "id": "math_terms-081",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "図形",
+      "prompt": "θ が鈍角（90° < θ < 180°）のときも正の値をとる三角比は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "0°＜θ＜180° では y 座標に対応する sinθ は正の値をとりますが、鈍角では cosθ と tanθ は負になります。",
+      "choices": [
+        {
+          "value": "cos θ",
+          "display": "cos θ"
+        },
+        {
+          "value": "tan θ",
+          "display": "tan θ"
+        },
+        {
+          "value": "sin θ",
+          "display": "sin θ"
+        }
+      ],
+      "answer": "sin θ",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校数学I教科書・三角比の拡張",
+        "sourceFile": "math_terms.json"
+      }
+    },
+    {
+      "id": "math_terms-082",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "図形",
+      "prompt": "△ABC の外接円半径 R に対し a/sinA = 2R となるのは何定理？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "三角形の辺の長さと対角の正弦（sin）、外接円の半径 R の関係を表すのが正弦定理です。",
+      "choices": [
+        {
+          "value": "正弦定理",
+          "display": "正弦定理"
+        },
+        {
+          "value": "余弦定理",
+          "display": "余弦定理"
+        },
+        {
+          "value": "三平方の定理",
+          "display": "三平方の定理"
+        }
+      ],
+      "answer": "正弦定理",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校数学I教科書・図形と計量",
+        "sourceFile": "math_terms.json"
+      }
+    },
+    {
+      "id": "math_terms-083",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "図形",
+      "prompt": "△ABC において a² = b² + c² - 2bc cosA が成り立つことを何の定理という？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "2 辺とその間の角、または 3 辺の長さから角を求めるときに使うのが余弦定理です。A＝90° のとき三平方の定理と一致します。",
+      "choices": [
+        {
+          "value": "正弦定理",
+          "display": "正弦定理"
+        },
+        {
+          "value": "余弦定理",
+          "display": "余弦定理"
+        },
+        {
+          "value": "中点連結定理",
+          "display": "中点連結定理"
+        }
+      ],
+      "answer": "余弦定理",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校数学I教科書・図形と計量",
+        "sourceFile": "math_terms.json"
+      }
+    },
+    {
+      "id": "math_terms-084",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "図形",
+      "prompt": "△ABC で 2 辺 b、c とその間の角 A がわかっているとき、三角形の面積 S を表す式は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "底辺を c とすると高さが b sinA になるため、三角形の面積は S＝(1/2)bc sinA で求められます。",
+      "choices": [
+        {
+          "value": "(1/2)bc cosA",
+          "display": "(1/2)bc cosA"
+        },
+        {
+          "value": "bc sinA",
+          "display": "bc sinA"
+        },
+        {
+          "value": "(1/2)bc sinA",
+          "display": "(1/2)bc sinA"
+        }
+      ],
+      "answer": "(1/2)bc sinA",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校数学I教科書・三角形の面積",
+        "sourceFile": "math_terms.json"
+      }
+    },
+    {
+      "id": "math_terms-085",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "データの活用",
+      "prompt": "各データの値から平均値を引いた差「(データの値) − (平均値)」を何という？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "個々の値が平均値からどれだけ離れているかを表す値を偏差といい、すべてのデータの偏差を合計すると 0 になります。",
+      "choices": [
+        {
+          "value": "偏差",
+          "display": "偏差"
+        },
+        {
+          "value": "分散",
+          "display": "分散"
+        },
+        {
+          "value": "標準偏差",
+          "display": "標準偏差"
+        }
+      ],
+      "answer": "偏差",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校数学I教科書・データの分析",
+        "sourceFile": "math_terms.json"
+      }
+    },
+    {
+      "id": "math_terms-086",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "データの活用",
+      "prompt": "偏差の 2 乗の平均値として定義される、データの散らばりを表す指標は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "各データの偏差を 2 乗して平均した値を分散といいます。値が大きいほど平均値からの散らばりが大きくなります。",
+      "choices": [
+        {
+          "value": "標準偏差",
+          "display": "標準偏差"
+        },
+        {
+          "value": "分散",
+          "display": "分散"
+        },
+        {
+          "value": "四分位範囲",
+          "display": "四分位範囲"
+        }
+      ],
+      "answer": "分散",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校数学I教科書・データの分析",
+        "sourceFile": "math_terms.json"
+      }
+    },
+    {
+      "id": "math_terms-087",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "データの活用",
+      "prompt": "分散の負でない平方根として定義され、元のデータと同じ単位で表せる散らばりの指標は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "分散の負でない平方根（√分散）を標準偏差といいます。2 乗する前の元の単位に戻して散らばりを比較できます。",
+      "choices": [
+        {
+          "value": "共分散",
+          "display": "共分散"
+        },
+        {
+          "value": "相関係数",
+          "display": "相関係数"
+        },
+        {
+          "value": "標準偏差",
+          "display": "標準偏差"
+        }
+      ],
+      "answer": "標準偏差",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校数学I教科書・データの分析",
+        "sourceFile": "math_terms.json"
+      }
+    },
+    {
+      "id": "math_terms-088",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "データの活用",
+      "prompt": "2 つの変量の組の直線的な関係の向きと強さを表す、相関係数 r がとりうる値の範囲は？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "相関係数 r は −1 から 1 までの値をとり、1 に近いほど強い正の相関、−1 に近いほど強い負の相関を表します。",
+      "choices": [
+        {
+          "value": "-1 ≦ r ≦ 1",
+          "display": "-1 ≦ r ≦ 1"
+        },
+        {
+          "value": "0 ≦ r ≦ 1",
+          "display": "0 ≦ r ≦ 1"
+        },
+        {
+          "value": "-10 ≦ r ≦ 10",
+          "display": "-10 ≦ r ≦ 10"
+        }
+      ],
+      "answer": "-1 ≦ r ≦ 1",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校数学I教科書・データの分析",
+        "sourceFile": "math_terms.json"
+      }
+    },
+    {
+      "id": "math_terms-089",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "データの活用",
+      "prompt": "散布図で、一方の値が増えるともう一方の値が減るような右下がりの傾向があるとき、何という？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "一方が増加すると他方が減少する傾向を「負の相関がある」といいます。相関があっても因果関係があるとは限りません。",
+      "choices": [
+        {
+          "value": "正の相関がある",
+          "display": "正の相関がある"
+        },
+        {
+          "value": "負の相関がある",
+          "display": "負の相関がある"
+        },
+        {
+          "value": "因果関係がある",
+          "display": "因果関係がある"
+        }
+      ],
+      "answer": "負の相関がある",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校数学I教科書・データの分析",
+        "sourceFile": "math_terms.json"
+      }
+    },
+    {
+      "id": "math_terms-090",
+      "kind": "fixed",
+      "grade": "高1",
+      "difficulty": null,
+      "category": "データの活用",
+      "prompt": "2 種類のデータ x と y の組について、それぞれの偏差の積の平均値で求められる値を何という？",
+      "meaning": null,
+      "hint": null,
+      "explanation": "x の偏差と y の偏差をかけ合わせたものの平均を共分散といい、相関係数を計算するときの分子に使われます。",
+      "choices": [
+        {
+          "value": "標準偏差",
+          "display": "標準偏差"
+        },
+        {
+          "value": "四分位偏差",
+          "display": "四分位偏差"
+        },
+        {
+          "value": "共分散",
+          "display": "共分散"
+        }
+      ],
+      "answer": "共分散",
+      "encyclopedia": {},
+      "source": {
+        "sourceNote": "高校数学I教科書・データの分析",
+        "sourceFile": "math_terms.json"
+      }
+    }
+  ]
+}

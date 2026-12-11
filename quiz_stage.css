@@ -241,7 +241,6 @@ main.game[data-quiz-stage="studio"][data-mode="spelling"] .panel {
   }
 }
 
-
 /* CU37 quiz stage theme: hall */
 main.game[data-quiz-stage="hall"] #feedback {
   opacity: 0 !important;
@@ -639,7 +638,7 @@ main.game[data-quiz-stage="hall"][data-state="results"] #resultDetail {
   }
   100% {
     opacity: 0;
-    transform: translate(calc(-50% + (var(--qs-i) - 14) * 12px), calc(-50% + 160px));
+    transform: translate(calc(-50% + (var(--qs-i) - 14) * 3px), calc(-50% + 32px));
   }
 }
 
@@ -1527,7 +1526,7 @@ main.game[data-quiz-stage="studio"][data-state="results"] #resultDetail {
   }
   100% {
     opacity: 0;
-    transform: translate(calc(-50% + (var(--qs-i) - 14) * 14px), calc(-50% + 180px)) rotate(540deg);
+    transform: translate(calc(-50% + (var(--qs-i) - 14) * 3px), calc(-50% + 32px)) rotate(540deg);
   }
 }
 
@@ -1899,4 +1898,289 @@ main.game[data-quiz-stage="studio"][data-state="results"] #resultScreen .growth-
     height: 62% !important;
     bottom: 10% !important;
   }
+}
+
+/* QF1: The quiz is one vertical layout. Keep the question and every answer
+   in their own rows; the illustration is the only row allowed to collapse. */
+main.game[data-quiz-stage="hall"],
+main.game[data-quiz-stage="studio"] {
+  box-sizing: border-box !important;
+  display: grid !important;
+  grid-template-columns: minmax(0, 1fr) !important;
+  grid-template-rows: auto auto minmax(0, min(18dvh, 148px)) minmax(0, 1fr) auto auto !important;
+  align-content: stretch !important;
+  gap: clamp(3px, 0.8dvh, 8px) !important;
+  width: 100% !important;
+  height: 100dvh !important;
+  min-height: 0 !important;
+  overflow: hidden !important;
+  padding: max(4px, env(safe-area-inset-top)) 0 max(4px, env(safe-area-inset-bottom)) !important;
+  position: relative !important;
+}
+main.game[data-quiz-stage="hall"] > .top,
+main.game[data-quiz-stage="studio"] > .top {
+  position: relative !important;
+  inset: auto !important;
+  grid-row: 1 !important;
+  min-height: 38px;
+  padding: 2px 4px !important;
+}
+main.game[data-quiz-stage="hall"] > .qs-chrome,
+main.game[data-quiz-stage="studio"] > .qs-chrome { display: contents !important; }
+main.game[data-quiz-stage="hall"] .qs-header,
+main.game[data-quiz-stage="studio"] .qs-header {
+  position: relative !important;
+  inset: auto !important;
+  grid-row: 2 !important;
+  align-self: start;
+  width: 100%;
+  max-height: 20dvh;
+  overflow: hidden;
+  gap: 2px !important;
+  padding: 0 48px;
+}
+main.game[data-quiz-stage="hall"] .qs-progress-main,
+main.game[data-quiz-stage="studio"] .qs-progress-main { padding: 2px 8px !important; font-size: clamp(10px, 2.8vw, 13px) !important; line-height: 1.15 !important; }
+main.game[data-quiz-stage="hall"] .qs-tags,
+main.game[data-quiz-stage="studio"] .qs-tags { display: none !important; }
+main.game[data-quiz-stage="hall"] .qs-stats,
+main.game[data-quiz-stage="studio"] .qs-stats { gap: 4px !important; font-size: 10px !important; }
+main.game[data-quiz-stage="hall"] .qs-stat,
+main.game[data-quiz-stage="studio"] .qs-stat { padding: 1px 7px !important; }
+main.game[data-quiz-stage="hall"] #scene,
+main.game[data-quiz-stage="studio"] #scene {
+  grid-row: 3 !important;
+  position: relative !important;
+  inset: auto !important;
+  top: auto !important; right: auto !important; bottom: auto !important; left: auto !important;
+  width: 100% !important;
+  box-sizing: border-box !important;
+  height: 100% !important;
+  min-height: 0 !important;
+  max-height: none !important;
+  overflow: hidden !important;
+}
+main.game[data-quiz-stage="hall"] .hero,
+main.game[data-quiz-stage="studio"] .hero {
+  width: min(52%, 240px) !important;
+  height: 82% !important;
+  max-height: none !important;
+  left: 50% !important;
+  bottom: -8% !important;
+  transform: translateX(-50%) scale(1.85) !important;
+  transform-origin: center bottom !important;
+  translate: 0 0 !important;
+}
+main.game[data-quiz-stage="hall"] .qs-scene-front,
+main.game[data-quiz-stage="studio"] .qs-scene-front { height: 72% !important; }
+main.game[data-quiz-stage="hall"] .qs-nameplate,
+main.game[data-quiz-stage="studio"] .qs-nameplate {
+  bottom: 29% !important;
+  z-index: 6 !important;
+  font-size: clamp(10px, 2.8vw, 13px) !important;
+  padding: 2px 8px !important;
+}
+main.game[data-quiz-stage="hall"] .panel,
+main.game[data-quiz-stage="studio"] .panel {
+  grid-row: 4 !important;
+  position: relative !important;
+  inset: auto !important;
+  top: auto !important; right: auto !important; bottom: auto !important; left: auto !important;
+  width: 100% !important;
+  height: auto !important;
+  box-sizing: border-box !important;
+  max-height: none !important;
+  min-height: 0 !important;
+  overflow: auto !important;
+  padding: clamp(8px, 1.5dvh, 14px) clamp(10px, 2.5vw, 18px) !important;
+}
+main.game[data-quiz-stage="hall"] #question,
+main.game[data-quiz-stage="studio"] #question {
+  max-height: min(40dvh, 300px);
+  overflow: auto;
+  font-size: clamp(22px, 5vw, 28px) !important;
+  line-height: 1.25 !important;
+  overflow-wrap: anywhere;
+}
+main.game[data-quiz-stage="hall"] #answer,
+main.game[data-quiz-stage="studio"] #answer,
+main.game[data-quiz-stage="hall"] #answerReveal,
+main.game[data-quiz-stage="studio"] #answerReveal { font-size: clamp(11px, 2.8vw, 14px) !important; line-height: 1.2; margin: 3px 0 0; }
+main.game[data-quiz-stage="hall"] .choices,
+main.game[data-quiz-stage="studio"] .choices {
+  grid-row: 5 !important;
+  position: relative !important;
+  inset: auto !important;
+  width: 100% !important;
+  max-height: none !important;
+  min-height: 0 !important;
+  overflow: visible !important;
+  display: flex !important;
+  flex-direction: column !important;
+  gap: clamp(3px, 0.7dvh, 7px) !important;
+  padding: 0 !important;
+  margin: 0 !important;
+}
+main.game[data-quiz-stage="hall"] .choices > .choice,
+main.game[data-quiz-stage="studio"] .choices > .choice {
+  box-sizing: border-box !important;
+  flex: 0 0 auto !important;
+  width: 100% !important;
+  min-height: clamp(38px, 6.5dvh, 54px) !important;
+  height: auto !important;
+  margin: 0 !important;
+  margin-top: 0 !important;
+  max-height: 15dvh;
+  overflow: auto !important;
+  padding-top: 5px !important;
+  padding-bottom: 5px !important;
+  font-size: clamp(14px, 3.8vw, 19px) !important;
+  line-height: 1.12 !important;
+}
+main.game[data-quiz-stage] .choices > .time-bar + .choice { margin-top: 0 !important; }
+main.game[data-quiz-stage="hall"] .choices[data-qs-choice-layout="two-by-two"],
+main.game[data-quiz-stage="studio"] .choices[data-qs-choice-layout="two-by-two"] {
+  display: grid !important;
+  grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+  grid-auto-flow: row !important;
+  gap: clamp(4px, 0.8dvh, 8px) !important;
+}
+main.game[data-quiz-stage="hall"] .choices[data-qs-choice-layout="two-by-two"] > .choice,
+main.game[data-quiz-stage="studio"] .choices[data-qs-choice-layout="two-by-two"] > .choice {
+  height: 100% !important;
+  max-height: none !important;
+  position: relative !important;
+  top: auto !important;
+  translate: 0 0 !important;
+  transform: none !important;
+  align-self: stretch !important;
+  min-height: 96px !important;
+  padding: 5px 10px 5px 32px !important;
+  font-size: clamp(16px, 4vw, 22px) !important;
+  display: grid !important;
+  place-items: center !important;
+  text-align: center !important;
+  color: #293f35 !important;
+}
+main.game[data-quiz-stage="hall"] .choices[data-qs-choice-layout="two-by-two"] {
+  grid-template-rows: repeat(2, minmax(96px, 1fr)) !important;
+  align-items: stretch !important;
+}
+main.game[data-quiz-stage="studio"] .choices[data-qs-choice-layout="two-by-two"] {
+  grid-template-rows: repeat(2, minmax(96px, 1fr)) !important;
+  align-items: stretch !important;
+}
+main.game[data-quiz-stage] .choices > .choice.correct {
+  background: #d9ebc8 !important;
+  border-color: #527b50 !important;
+  color: #243b34 !important;
+  box-shadow: 0 5px 0 #825b3b !important;
+}
+main.game[data-quiz-stage] .choice.falling {
+  animation: none !important;
+  translate: 0 0 !important;
+  opacity: 1 !important;
+}
+main.game[data-quiz-stage="hall"]:has(.choices[data-qs-choice-count="4"]),
+main.game[data-quiz-stage="studio"]:has(.choices[data-qs-choice-count="4"]) {
+  grid-template-rows: auto auto minmax(0, min(12dvh, 82px)) auto minmax(208px, 1fr) auto !important;
+}
+main.game[data-quiz-stage="hall"]:has(.choices[data-qs-choice-count="4"]) .panel,
+main.game[data-quiz-stage="studio"]:has(.choices[data-qs-choice-count="4"]) .panel {
+  height: auto !important;
+  max-height: none !important;
+  align-self: stretch !important;
+}
+main.game[data-quiz-stage="hall"].qs-long-question,
+main.game[data-quiz-stage="studio"].qs-long-question {
+  grid-template-rows: auto auto 0 minmax(0, 1fr) auto auto !important;
+}
+main.game[data-quiz-stage="hall"].qs-long-question:has(.choices[data-qs-choice-count="4"]),
+main.game[data-quiz-stage="studio"].qs-long-question:has(.choices[data-qs-choice-count="4"]) {
+  grid-template-rows: auto auto 0 minmax(0, 1fr) minmax(120px, 1fr) auto !important;
+}
+main.game[data-quiz-stage].qs-long-question .panel {
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: stretch !important;
+  min-height: 0 !important;
+  overflow: hidden !important;
+}
+main.game[data-quiz-stage].qs-long-question #scene { display: none !important; }
+main.game[data-quiz-stage].qs-long-question #question {
+  box-sizing: border-box !important;
+  flex: 1 1 auto !important;
+  min-height: 0 !important;
+  max-height: none !important;
+  font-size: clamp(16px, 4.4vw, 20px) !important;
+}
+main.game[data-quiz-stage="hall"] .qs-confetti i,
+main.game[data-quiz-stage="studio"] .qs-confetti i {
+  left: 8% !important;
+  top: calc(var(--qs-scene-top) - 22px) !important;
+}
+main.game[data-quiz-stage] #question[data-qf1-scroll="1"]::after {
+  content: "▼ 下に続きます";
+  position: sticky;
+  bottom: 0;
+  display: block;
+  padding: 4px 8px;
+  background: linear-gradient(transparent, #153528 32%);
+  color: #fff5d8;
+  font-size: 12px;
+  line-height: 1.2;
+  text-align: right;
+  pointer-events: none;
+}
+main.game[data-quiz-stage="hall"] > .bottom,
+main.game[data-quiz-stage="studio"] > .bottom {
+  grid-row: 6 !important;
+  position: relative !important;
+  inset: auto !important;
+  min-height: 0 !important;
+  margin: 0 !important;
+}
+main.game[data-quiz-stage="hall"] .qs-pace-badge,
+main.game[data-quiz-stage="studio"] .qs-pace-badge {
+  position: absolute !important;
+  left: 4px !important;
+  right: auto !important;
+  top: auto !important;
+  bottom: calc(100% + 3px) !important;
+  transform: none !important;
+  padding: 2px 8px !important;
+  font-size: 10px !important;
+}
+main.game[data-quiz-stage="hall"] .choice-hint-btn,
+main.game[data-quiz-stage="studio"] .choice-hint-btn {
+  position: absolute !important;
+  top: auto !important;
+  bottom: calc(100% + 3px) !important;
+  right: 4px !important;
+  left: auto !important;
+  min-height: 34px !important;
+}
+main.game[data-quiz-stage] .choice-hint-btn[hidden] { display: none !important; }
+main.game[data-quiz-stage] #scene .qs-scene-front .qs-nameplate { bottom: 0 !important; }
+main.game[data-quiz-stage="hall"] #pauseButton:not([hidden]),
+main.game[data-quiz-stage="studio"] #pauseButton:not([hidden]) { top: 0 !important; right: 4px !important; padding: 4px 8px !important; min-height: 34px; }
+main.game[data-quiz-stage="hall"] .qs-decor,
+main.game[data-quiz-stage="studio"] .qs-decor { display: none !important; }
+@media (max-height: 420px) {
+  main.game[data-quiz-stage="hall"], main.game[data-quiz-stage="studio"] {
+    grid-template-rows: auto auto minmax(0, 0px) minmax(0, 1fr) auto auto !important;
+    gap: 2px !important;
+    padding-top: 2px !important; padding-bottom: 2px !important;
+  }
+  main.game[data-quiz-stage="hall"] > .top, main.game[data-quiz-stage="studio"] > .top { min-height: 30px; }
+  main.game[data-quiz-stage="hall"] .qs-header, main.game[data-quiz-stage="studio"] .qs-header { max-height: 13dvh; }
+  main.game[data-quiz-stage="hall"] .qs-stats, main.game[data-quiz-stage="studio"] .qs-stats { display: none !important; }
+  main.game[data-quiz-stage="hall"] #scene, main.game[data-quiz-stage="studio"] #scene { display: none !important; }
+  main.game[data-quiz-stage="hall"] .panel, main.game[data-quiz-stage="studio"] .panel { grid-row: 4 !important; max-height: none !important; padding: 4px 8px !important; }
+  main.game[data-quiz-stage="hall"] #question, main.game[data-quiz-stage="studio"] #question { max-height: 17dvh; font-size: clamp(12px, 3.2vw, 16px) !important; }
+  main.game[data-quiz-stage="hall"] .choices, main.game[data-quiz-stage="studio"] .choices { gap: 2px !important; }
+  main.game[data-quiz-stage="hall"] .choices > .choice, main.game[data-quiz-stage="studio"] .choices > .choice { min-height: 36px !important; font-size: 14px !important; }
+   main.game[data-quiz-stage="hall"] .choices[data-qs-choice-layout="two-by-two"], main.game[data-quiz-stage="studio"] .choices[data-qs-choice-layout="two-by-two"] { grid-template-rows: repeat(2, minmax(52px, 1fr)) !important; }
+   main.game[data-quiz-stage="hall"] .choices[data-qs-choice-layout="two-by-two"] > .choice, main.game[data-quiz-stage="studio"] .choices[data-qs-choice-layout="two-by-two"] > .choice { min-height: 52px !important; }
+  main.game[data-quiz-stage="hall"] > .bottom, main.game[data-quiz-stage="studio"] > .bottom { display: none !important; }
 }

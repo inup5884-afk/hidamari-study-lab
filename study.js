@@ -393,6 +393,13 @@
     question.replaceChildren();
     while((match=pattern.exec(source))){if(match.index>last)question.append(document.createTextNode(source.slice(last,match.index)));const strong=document.createElement('strong');strong.className='prompt-emphasis';strong.textContent=match[1];question.append(strong);last=pattern.lastIndex}
     if(last<source.length)question.append(document.createTextNode(source.slice(last)));
+    question.dataset.qf1Long=Array.from(source).length>=180?'1':'0';
+    root.classList.toggle('qs-long-question',question.dataset.qf1Long==='1');
+    requestAnimationFrame(updateQuestionScrollCue);
+  }
+  function updateQuestionScrollCue(){
+    if(!question)return;
+    question.dataset.qf1Scroll=question.scrollHeight>question.clientHeight+1?'1':'0';
   }
   function paintAnswerReveals(){
     let text='';const previous=[];
@@ -528,7 +535,7 @@
       if(root.dataset.state==='results'&&finishCheerPending)playFinishCheer();
       else if(root.dataset.state!=='playing'){mixer.update(.36);renderer.render(scene,camera);drawCount++}
     },undefined,()=>{root.dataset.modelReady='error';$('modelFallback').hidden=false});
-    resize();window.addEventListener('resize',resize,{passive:true});window.addEventListener('resize',fitVisibleChoiceLabels,{passive:true});
+    resize();window.addEventListener('resize',resize,{passive:true});window.addEventListener('resize',()=>{fitVisibleChoiceLabels();syncChoiceLayout();requestAnimationFrame(updateQuestionScrollCue)},{passive:true});
   }
 
   function resize(){
@@ -1093,6 +1100,20 @@
     }
     for(let i=0;i<measurements.length;i++)measurements[i][0].style.fontSize=measurements[i][1]+'px';
   }
+  function syncChoiceLayout(){
+    const container=root.querySelector('.choices');if(!container)return;
+    const buttons=choiceButtons.filter(button=>!button.hidden);
+    container.dataset.qsChoiceCount=String(buttons.length);
+    if(buttons.length!==4){delete container.dataset.qsChoiceLayout;return}
+    container.dataset.qsChoiceLayout='two-by-two';
+    const wraps=button=>{
+      const range=document.createRange();range.selectNodeContents(button);
+      const lines=new Set(Array.from(range.getClientRects(),rect=>Math.round(rect.top)));
+      range.detach();
+      return lines.size>3;
+    };
+    if(buttons.some(wraps))container.dataset.qsChoiceLayout='four-rows';
+  }
   function paintChoices(choices,deadline){
     const beat=songPosition(),seconds=Math.max(.12,(deadline-beat)*60/opts.bpm);
     const mathQuestion=mode==='math100';
@@ -1129,6 +1150,7 @@
       b.dataset.index=String(i);b.setAttribute('aria-label',`選択肢 ${i+1}: ${v}`);
     }
     fitVisibleChoiceLabels();
+    syncChoiceLayout();
     updateChoiceHintButton();
   }
   function updateTimeBarColor(beat,deadline){
@@ -1210,6 +1232,10 @@
     syncQuizStagePresentation();
   }
   function showJudgement(kind,button){
+    if(window.QuizStage?.isActive()){
+      clearSmallCheer();smallCheerPending=0;
+      if(actions.cheer){clearActionCleanup(actions.cheer);actions.cheer.stop();if(runAction===actions.cheer){runAction=null;runActionName='idle'}}
+    }
     root.classList.remove('answer-correct-flash','answer-wrong-flash');
     const flashClass=kind==='correct'?'answer-correct-flash':'answer-wrong-flash';
     const buttonClass=kind==='correct'?'answer-bounce':'answer-shake';
@@ -1323,7 +1349,8 @@
     if(valueAtPositionIsCorrect(visibleChoiceValues,index,currentCorrect)){
       playFeedbackSfx('correct');
       combo++;bestCombo=Math.max(bestCombo,combo);updateScore();setFeedback('○ 正解');b.classList.add('correct');showJudgement('correct',b);
-      if(combo>=5&&combo%5===0)celebrateCombo();else playSmallCheer();
+      if(window.QuizStage?.isActive())setRunOrQuizIdle();
+      else if(combo>=5&&combo%5===0)celebrateCombo();else playSmallCheer();
       if(mode==='spelling'){
         const next=Number(question.dataset.nextChunk)+1;
         const chunks=currentWord.sequence.parts.map(part=>part.answer);
@@ -1744,6 +1771,11 @@
   function beginRetryAnswer(){
     const item=retryQueue[retryQueueIndex];
     if(!item)return;
+    if(window.QuizStage?.isActive()){
+      window.QuizStage.clearMoment();root.classList.remove('answer-correct-flash','answer-wrong-flash');
+      clearSmallCheer();smallCheerPending=0;
+      if(actions.cheer){clearActionCleanup(actions.cheer);actions.cheer.stop();if(runAction===actions.cheer){runAction=null;runActionName='idle'}}
+    }
     paintRetryChoices(item);
   }
   async function selectRetryAnswer(index){
@@ -2902,9 +2934,9 @@
   });
   for(const button of document.querySelectorAll('.subject-button'))button.addEventListener('click',()=>chooseSubject(button.dataset.pack));
   document.addEventListener('keydown',e=>{
-    if(retryAnswerActive){if(e.key>='1'&&Number(e.key)<=3){e.preventDefault();void selectRetryAnswer(Number(e.key)-1)}return}
+    if(retryAnswerActive){const max=visiblePlayableChoiceCount();if(e.key>='1'&&Number(e.key)<=max){e.preventDefault();void selectRetryAnswer(Number(e.key)-1)}return}
     if(root.dataset.state!=='playing')return;
-    const max=mode==='singlePack'?3:4;if(e.key>='1'&&Number(e.key)<=max){e.preventDefault();void select(Number(e.key)-1)}
+    const max=visiblePlayableChoiceCount();if(e.key>='1'&&Number(e.key)<=max){e.preventDefault();void select(Number(e.key)-1)}
   });
   document.addEventListener('visibilitychange',handleVisibilityChange);
   window.addEventListener('pagehide',()=>{
@@ -2942,7 +2974,10 @@
     pickSinglePackRunItemsForProbe(allItems,limit,seed,context){return pickSinglePackRunItems(allItems,limit,seededRandom(seed>>>0),context)},
     numericChoicesForProbe(pool,item,disableBalance=false,trial=0){const random=seededRandom(stableItemHash(`${item.id}|trial=${trial}`));return presentNumericChoices(item,pool,random,disableBalance)},
     openQuestionForProbe,
-    renderChoiceButtonsForProbe(pool,item,trial=0){const random=seededRandom(stableItemHash(`${item.id}|button-trial=${trial}`));const choices=presentNumericChoices(item,pool,random,true);assignChoiceButtons(choices);return{values:visibleChoiceValues.slice(0,3),displays:visibleChoiceDisplays.slice(0,3),buttonText:choiceButtons.slice(0,3).map(button=>button.textContent)}},
+    prepareQuestionFixtureForProbe(pool,item){items=pool.slice();runItems=[item];questionIndex=0;questionLimit=1;mode='singlePack';ended=false;activeQuestion=false;retryAnswerActive=false;root.dataset.mode='singlePack';root.dataset.state='playing';resultScreen.hidden=true;retryRoundScreen.hidden=true;openQuestion(0);return{active:activeQuestion,choices:visibleChoiceValues.length,prompt:question.textContent}},
+    renderChoiceButtonsForProbe(pool,item,trial=0){const random=seededRandom(stableItemHash(`${item.id}|button-trial=${trial}`));const choices=presentNumericChoices(item,pool,random,true);assignChoiceButtons(choices);return{values:visibleChoiceValues.slice(),displays:visibleChoiceDisplays.slice(),buttonText:choiceButtons.filter(button=>!button.hidden).map(button=>button.textContent)}},
+    syncChoiceLayoutForProbe(){syncChoiceLayout();return root.querySelector('.choices')?.dataset.qsChoiceLayout||'three-choices'},
+    renderPromptForProbe(value){renderPrompt(value);return{long:question.dataset.qf1Long==='1',text:question.textContent}},
     forceTimeoutForProbe(){if(root.dataset.state!=='playing'||!activeQuestion||isJikkuriPace())return false;missCurrent(true);return true},
     get runMissedItemIds(){return runMissedItemIds.slice()},get retryButtonVisible(){return !$('resultRetryWrongButton')?.hidden},get retryQueueLength(){return buildRetryQueue().length},
     get retryRoundActive(){return root.dataset.state==='retry'||root.dataset.state==='retry-summary'||retryAnswerActive},

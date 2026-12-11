@@ -93,20 +93,16 @@
     }
   }
 
-  function ensureHintChrome(root) {
-    const hint = document.getElementById('choiceHintButton');
-    const chrome = root.querySelector('.qs-chrome');
-    if (!hint || !chrome || hint.parentElement === chrome) return;
-    chrome.append(hint);
-  }
-
   function restoreHintPlacement(root) {
     const hint = document.getElementById('choiceHintButton');
     const choices = root.querySelector('.choices');
     const anchor = choices?.querySelector('.choice');
-    if (!hint || !choices || hint.parentElement === choices) return;
-    if (anchor) choices.insertBefore(hint, anchor);
-    else choices.append(hint);
+    if (!hint || !choices) return;
+    if (hint.parentElement !== choices) {
+      if (anchor) choices.insertBefore(hint, anchor);
+      else choices.append(hint);
+    }
+    hint.style.setProperty('position', 'absolute', 'important');
   }
 
   function hideRhythmChrome(root) {
@@ -133,7 +129,7 @@
     const next = stage === 'studio' ? 'studio' : 'hall';
     root.dataset.quizStage = next;
     ensureChrome(root, next);
-    ensureHintChrome(root);
+    restoreHintPlacement(root);
     decorateDesk(root, next);
     hideRhythmChrome(root);
     lastStage = next;
@@ -158,7 +154,7 @@
     if (!root || !root.dataset.quizStage || !meta) return;
     window.QuizStage._lastMeta = {...meta};
     ensureChrome(root, root.dataset.quizStage);
-    ensureHintChrome(root);
+    restoreHintPlacement(root);
     decorateDesk(root, root.dataset.quizStage);
     hideRhythmChrome(root);
 

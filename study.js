@@ -1047,8 +1047,14 @@
     renderPrompt(currentPackItem.prompt);setText(answer,currentPackItem.category&&!categoryIsAnswerClue(currentPackItem)?currentPackItem.category:'答えを選ぼう');
     return presentNumericChoices(currentPackItem,items,Math.random);
   }
-  function presentNumericChoices(item,pool,random,disableBalance=false){
-    const choices=disableBalance?item.choices:balanceNumericChoices(item,pool,random);
+  function presentNumericChoices(item,pool,random,disableBalance=false,forceFour=false){
+    let sourceChoices=item.choices;
+    if(!forceFour&&!isJikkuriPace()&&sourceChoices.length===4){
+      const answer=sourceChoices.find(choice=>choice.value===item.answer);
+      const wrong=sourceChoices.filter(choice=>choice.value!==item.answer).slice(0,2);
+      sourceChoices=answer?[answer,...wrong]:sourceChoices.slice(0,3);
+    }
+    const choices=disableBalance?sourceChoices:balanceNumericChoices({...item,choices:sourceChoices},pool,random);
     return shuffle(choices.slice(),random);
   }
   function answerDisplay(item){const choice=item.choices.find(row=>row.value===item.answer);return choice?choice.display:String(item.answer)}
@@ -1745,7 +1751,7 @@
     currentPackItem=item;currentCorrect=item.answer;
     renderPrompt(item.prompt);
     setText(answer,item.category&&!categoryIsAnswerClue(item)?item.category:'答えを選ぼう');
-    const choices=presentNumericChoices(item,items,Math.random);
+    const choices=presentNumericChoices(item,items,Math.random,false,true);
     root.dataset.choiceStartMs=String(performance.now());
     timeBarFill.classList.remove('is-running','is-locked','is-red','is-yellow');
     timeBarFill.style.removeProperty('--accept-time');
@@ -2540,8 +2546,8 @@
   function paceCategoryForPack(pack){return isEntrancePackMeta(pack)?'entrance':'regular'}
   function playHintTail(){return isJikkuriPace()?'\u6642\u9593\u3092\u6c17\u306b\u305b\u305a\u7b54\u3048\u3089\u308c\u308b':'\u7de0\u5207\u307e\u3067\u56de\u7b54\u3067\u304d\u307e\u3059'}
   function playHintHeadline(){
-    const digitMax=mode==='singlePack'?3:4;
-    return mode==='singlePack'?'\u7b54\u3048\u3092\u30bf\u30c3\u30d7':`\u30bf\u30c3\u30d7\u3067\u9078\u629e \u00b7 \u30ad\u30fc1\u301c${digitMax}`;
+    const digitMax=mode==='singlePack'?(isJikkuriPace()||retryAnswerActive?4:3):4;
+    return mode==='singlePack'?`\u7b54\u3048\u3092\u30bf\u30c3\u30d7 \u00b7 \u30ad\u30fc1\u301c${digitMax}`:`\u30bf\u30c3\u30d7\u3067\u9078\u629e \u00b7 \u30ad\u30fc1\u301c${digitMax}`;
   }
   function setHintLines(el,headline,tail){
     if(!el)return;
@@ -2994,7 +3000,7 @@
       currentPackItem=item;currentCorrect=item.answer;
       Math.random=seededRandom(stableItemHash(`${item.id}|trial=${trial}`));
       openQuestion(0);
-      return{correctValue:currentCorrect,values:visibleChoiceValues.slice(0,3),displays:visibleChoiceDisplays.slice(0,3),buttonText:choiceButtons.slice(0,3).map(button=>button.textContent),scoreMatches:visibleChoiceValues.slice(0,3).map((_,index)=>valueAtPositionIsCorrect(visibleChoiceValues,index,currentCorrect))};
+      return{correctValue:currentCorrect,values:visibleChoiceValues.slice(),displays:visibleChoiceDisplays.slice(),buttonText:choiceButtons.filter(button=>!button.hidden).map(button=>button.textContent),scoreMatches:visibleChoiceValues.map((_,index)=>valueAtPositionIsCorrect(visibleChoiceValues,index,currentCorrect))};
     }finally{
       Math.random=saved.random;items=saved.items;runItems=saved.runItems;questionIndex=saved.questionIndex;questionLimit=saved.questionLimit;mode=saved.mode;currentPackItem=saved.currentPackItem;currentCorrect=saved.currentCorrect;ended=saved.ended;activeQuestion=saved.activeQuestion;silentRun=saved.silentRun;songStart=saved.songStart;answerDeadline=saved.answerDeadline;runActionName=saved.runActionName;
     }

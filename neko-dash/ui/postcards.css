@@ -1,4 +1,31 @@
 #yard{--jam:#ae4733;--leaf:#296c60;--honey:#ffcc65}
+#meadow .lowerLinks{display:flex;align-items:center;justify-content:center;gap:5px}
+#meadow .lowerLinks .releaseButton,#title .releaseButton{font:800 12px/1.2 system-ui,sans-serif;color:#764326;border:1px solid #fffde9;background:#fff9ebed;padding:5px 11px;border-radius:25px;box-shadow:0 2px #84522944;min-height:30px;width:auto}
+#title .releaseButton{min-height:38px;font-size:13px;margin:4px auto}
+#title .releaseLine{flex:none}
+@media(orientation:landscape) and (max-height:620px){
+ #title .title-card{justify-content:flex-start}
+ #title .releaseLine{margin-top:auto}
+ #title .releaseButton{min-height:34px;font-size:12px}
+ #title .title-card>:last-child{margin-bottom:auto}
+}
+#releaseDialog{width:min(91vw,408px);max-height:90dvh;overflow:auto;background:#fff8ed;color:#65402d;border:4px solid #fffdf4;box-shadow:0 7px #e3b981,0 15px 60px #5c391050;text-align:center;padding:23px 21px;border-radius:28px;overscroll-behavior:contain}
+#releaseDialog:not([open]){display:none}
+#releaseDialog::backdrop{background:#3622169e}
+#releaseDialog>div{font-size:13px;letter-spacing:.08em}
+#releaseDialog h2{margin:2px auto;font-size:24px}
+#releaseDialog p{font-size:14px;margin:8px auto 20px}
+#releaseDialog p b{padding:4px 12px;background:#ffde99;border-radius:15px}
+#releaseDialog h3{font-size:18px;color:#b74c29;margin:8px 0}
+#releaseDialog ul{text-align:left;margin:8px auto 19px;font-size:14px;line-height:1.65;padding-left:1.4em}
+#releaseDialog li{margin:7px 0}
+#releaseDialog li::marker{color:#ec8050}
+#releaseDialog button{font-size:17px;min-height:46px;width:88%}
+@media(orientation:landscape) and (max-height:575px){
+ #meadow .lowerLinks{gap:0}
+ #yard #meadow .lowerLinks .releaseButton{font-size:10px;padding-inline:7px;min-height:26px}
+ #meadow .lowerLinks #fullMode{padding-inline:6px;font-size:11px}
+}
 #yard #book{letter-spacing:-.04em}
 #sheetBody .travelTabs{margin:0 auto 11px}
 #sheetBody .travelTabs button{min-height:44px}

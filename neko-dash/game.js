@@ -1,6 +1,13 @@
 'use strict';
 (async function () {
   const $ = id => document.getElementById(id);
+  const releaseDialog=$('releaseDialog');
+  for(const button of document.querySelectorAll('.releaseButton')){
+    button.addEventListener('click',()=>{
+      if(!releaseDialog.open)releaseDialog.showModal();
+      releaseDialog.scrollTop=0
+    })
+  }
   const {JUMP, FISH, BELL, STAR, arrange, validChart, isMilestone}=HidamariScatter;
   // Preserve the song IDs used by the existing best-score store.
   const screenIds={'sun-step':'ohisama-step','nap-musicbox':'ohiru-orugoru'};

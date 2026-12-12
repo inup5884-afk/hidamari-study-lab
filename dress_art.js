@@ -142,7 +142,7 @@
   function thumb(id,kind,i,color,hair=0,pick){
     if(kind==='outfit'){
       const outfit=draw(id,hair,i,'stand',color,{...pick,accessory:'none'});
-      outfit.setAttribute('viewBox','94 326 332 378');
+      outfit.setAttribute('viewBox','76 280 368 424');
       return outfit;
     }
     const el=svg('svg',{viewBox:'0 0 520 470','aria-hidden':'true'});
@@ -157,8 +157,8 @@
   }
   function reaction(w,mood){
     const pick=w[w.character];
-    const portrait=posed(w,'stand');
-    portrait.setAttribute('viewBox','34 0 452 452');
+    const portrait=compose(w,'stand','stamp');
+    portrait.setAttribute('viewBox','26 0 468 468');
     const face=portrait.querySelector('[data-head]');
     const kind=typeof mood==='boolean'?(mood?'happy':'sad'):mood;
     window.applyFaceMood(face,w.character,pick.hair,kind,svg);
@@ -189,8 +189,46 @@
         'M264 422Q312 390 360 361L451 391 541 360Q592 385 636 422L608 468 562 516 577 656 567 756Q514 725 453 754Q392 724 326 756L322 655 340 512 290 472Z']
     }
   };
-  // Each pose atlas is anchored at the collar. Tint only the garment regions.
+  // The boys' standing atlas has a shorter inseam. Add length
+  // between the hips and the cuffs only, keeping the hands and shoes intact.
+  function lengthenLegs(body,clothes,hip,cuff,extra){
+    const hem=cuff+extra;
+    const length=(hem-hip)/(cuff-hip);
+    function band(top,bottom,part){
+      const id='leg-'+(++serial);
+      const clip=svg('clipPath',{id});
+      // A small overlap prevents a hairline at fractional display scales.
+      clip.append(svg('rect',{x:-100,y:top-1,width:720,height:bottom-top+2}));
+      const group=svg('g',{'clip-path':'url(#'+id+')'});
+      group.append(part);
+      body.append(clip,group);
+    }
+    band(0,hip,clothes);
+    band(hip,hem,svg('use',{href:'#'+clothes.id,transform:'translate(0 '+hip+') scale(1 '+length+') translate(0 '+(-hip)+')'}));
+    band(hem,1100,svg('use',{href:'#'+clothes.id,transform:'translate(0 '+extra+')'}));
+  }
   function posed(w,pose,large=false){
+    return compose(w,pose,large?'portrait':'room');
+  }
+  // Fit each crop at the collar. The head stays round and the room's
+  // baseline stays fixed even when the hoodie and trouser lengths change.
+  function proportions(frame,girl,pose,sitting,bodyHeight){
+    if(frame==='stamp'){
+      return {anchor:305,scale:girl ? .84:.76,breadth:girl?1.38:1.04,headScale:.93};
+    }
+    if(frame==='portrait'){
+      const anchor=girl?(sitting?365:280):(sitting?368:348);
+      const scale=girl?(sitting ? .615:1.045):(sitting ? .85:.86);
+      return {anchor,scale,breadth:girl?1.12:1,headScale:girl ? .76:.82};
+    }
+    if(sitting){
+      return {anchor:381,scale:315/bodyHeight,breadth:girl?1.18:1.08,headScale:.81};
+    }
+    const waving=pose==='wave';
+    return {anchor:268,scale:427/bodyHeight,breadth:girl?(waving?1.09:1.21):1.04,headScale:waving ? .74:.77};
+  }
+  function compose(w,pose,frame){
+    const large=frame==='portrait';
     const id=w.character,p=w[id],girl=id!=='cat'&&!friends.get(id)?.boy;
     const sitting=pose==='sit'||pose==='read',right=pose==='wave'||pose==='read';
     const chair=girl&&sitting;
@@ -198,10 +236,10 @@
     const x=right?width/2:0,y=!girl&&sitting?655:0;
     const cx=chair?448:girl?(right?283:315):right?311:320;
     const top=chair?14:girl?10:sitting?37:9;
-    const bodyHeight=chair?868:girl?625:sitting?550:603;
-    const portraitScale=girl ? (chair ? .615 : 1.045) : (sitting ? .85 : .86);
-    const scale=large ? portraitScale : (sitting?315:374)/bodyHeight;
-    const anchor=large?(girl?(chair?365:280):(sitting?368:348)):(sitting?381:321);
+    const extension=girl||sitting||frame==='stamp'?0:82;
+    const bodyHeight=chair?868:girl?625:sitting?550:603+extension;
+    const {anchor,scale,breadth,headScale}=proportions(frame,girl,pose,sitting,bodyHeight);
+    const fit='translate(260 0) scale('+breadth+' 1) translate(-260 0)';
     const paths=garmentMasks[girl?'girl':'boy'][pose];
     const local='translate(260 '+anchor+') scale('+scale+') translate('+(-cx)+' '+(-top)+')';
     const file=chair?'seated':girl?'pose-girls':'pose-bodies';
@@ -212,7 +250,10 @@
     }
     const clothes=svg('g',{id:'garment-'+(++serial)});
     clothes.append(piece());
-    view.append(clothes);
+    const body=svg('g',{transform:fit,'data-body':''});
+    if(extension)lengthenLegs(body,clothes,anchor+scale*(364-top),anchor+scale*(509-top),scale*extension);
+    else body.append(clothes);
+    view.append(body);
     for(const kind of ['hoodie','pants']){
       const upper=kind==='hoodie',hex=tones[kind][p[kind]]||(upper&&p.outfit===10&&girl?'#c39bcf':null);
       if(!hex)continue;
@@ -228,14 +269,13 @@
       const paint=svg('g',{'clip-path':'url(#'+key+')','data-cloth':kind});
       const tinted=svg('g',{filter:'url(#'+key+'c)'});tinted.append(piece());paint.append(tinted);clothes.append(clip,filter,paint);
     }
-    if(p.outfit===10)window.Wearables.trim(view,local,girl,pose,svg);
+    if(p.outfit===10)window.Wearables.trim(body,local,girl,pose,svg);
     // Local measurements from the top of each collar: chin, half-width,
     // shirt edge and the tip of the V. The body scale also scales the neck.
-    const [lift,half,edge,tip]=chair?[-11,41,26,70]:!girl?[large?3:-3,35,29,65]:
-      right?[large?7:0,25,28,52]:[large?1:-6,25,22,46];
-    const headScale=large?(girl ? .76 : .82):pose==='wave' ? .87 : sitting ? 1 : .93;
+    const [lift,half,edge,tip]=chair?[14,52,32,70]:!girl?[17,43,31,65]:
+      right?[15,32,29,52]:[11,31,24,46];
     joinHead(view,head(id,p.hair,p.color),anchor+scale*lift,headScale,pose==='read'?5:pose==='wave'?-6:0,
-      [half*scale,(edge-lift)*scale,(tip-lift)*scale]);
+      [half*scale*breadth,(edge-lift)*scale,(tip-lift)*scale]);
     window.paintCharacterTail(view,id,pose,large,p.outfit,svg);
     if(p.accessory&&p.accessory!=='none'){
       const face=view.querySelector('[data-head]');
@@ -245,7 +285,7 @@
     if(paths[2]){
       const key='hand-'+(++serial),clip=svg('clipPath',{id:key});
       clip.append(svg('path',{d:paths[2],transform:local}));
-      const hand=svg('g',{'clip-path':'url(#'+key+')'});
+      const hand=svg('g',{transform:fit,'clip-path':'url(#'+key+')'});
       hand.append(svg('use',{href:'#'+clothes.id}));view.append(clip,hand);
     }
     return view;

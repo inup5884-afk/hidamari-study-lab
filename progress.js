@@ -100,13 +100,34 @@
     const score=state?.storyBooks?.[id]?.score;
     return Number.isInteger(score)&&score>=11&&score<=20;
   }
+  // Read volumes stay available to players who finished them before book locks were added.
+  function storyBookOpen(state,id){
+    const index=storyRoster.indexOf(id);
+    return index===0 || (index>0 && (storyClear(state,id)||storyClear(state,storyRoster[index-1])));
+  }
+  // Ending numbers already in players' saves stay fixed. The last two belong to the alternate story.
+  const firstForkEnding=id=>id==='luna'?20:2;
+  const forkTarget=6;
+  const forkAvailable=(state,id)=>storyClear(state,id)||state?.storyBooks?.[id]?.fork===true;
+  function unlockStoryFork(id,correct){
+    return withWriteLock(()=>{
+      const loaded=readRecovering(),state=loaded.state;
+      if(loaded.archiveFailed||!storyBookOpen(state,id)||!Number.isInteger(correct)||correct<forkTarget||correct>8||
+         levelFromExperience(state.experienceTotal||0)<5)return {ok:false};
+      if(forkAvailable(state,id))return {ok:true,unchanged:true};
+      // A discovered path is not a clear. Do not grant a character or a certificate yet.
+      const entry={...state.storyBooks?.[id],fork:true};
+      return writeState({...state,storyBooks:{...state.storyBooks,[id]:entry}},loaded.raw,false,false,genOf(state));
+    });
+  }
   function finishStory(id,score,end){
     return withWriteLock(()=>{
       const loaded=readRecovering(),state=loaded.state;
-      if(loaded.archiveFailed||!storyRoster.includes(id)||!Number.isInteger(score)||score<11||score>20||
-         !Number.isInteger(end)||end<0||end>=(id==='luna'?20:2)||levelFromExperience(state.experienceTotal||0)<5)return {ok:false};
+      if(loaded.archiveFailed||!storyBookOpen(state,id)||!Number.isInteger(score)||score<11||score>20||
+         !Number.isInteger(end)||end<0||end>=firstForkEnding(id)+2||levelFromExperience(state.experienceTotal||0)<5)return {ok:false};
+      if(end>=firstForkEnding(id)&&!forkAvailable(state,id))return {ok:false};
       const old=state.storyBooks?.[id];
-      const entry={score:Math.max(score,storyClear(state,id)?old.score:0),ends:[...new Set([...(Array.isArray(old?.ends)?old.ends:[]),end])]};
+      const entry={fork:true,score:Math.max(score,storyClear(state,id)?old.score:0),ends:[...new Set([...(Array.isArray(old?.ends)?old.ends:[]),end])]};
       return writeState({...state,storyBooks:{...state.storyBooks,[id]:entry}},loaded.raw,false,false,genOf(state));
     });
   }
@@ -1852,7 +1873,7 @@
     DEFAULT_HOODIE_COLOR, HOODIE_UNLOCK_LEVEL, isValidHoodieColorId, readHoodieColor, setHoodieColor,
     DEFAULT_PANTS_COLOR, PANTS_UNLOCK_LEVEL, isValidPantsColorId, readPantsColor, setPantsColor,
     ROOM_LOOK_LEVEL, readRoomLook, setRoomLook,
-    WARDROBE_LEVELS, outfitChoices, readWardrobe, setWardrobe, storyRoster, storyClear, finishStory, entranceGoals, entranceTotal, wardrobeLevel, examView,
+    WARDROBE_LEVELS, outfitChoices, readWardrobe, setWardrobe, storyRoster, storyClear, storyBookOpen, finishStory, firstForkEnding, forkTarget, forkAvailable, unlockStoryFork, entranceGoals, entranceTotal, wardrobeLevel, examView,
     DEFAULT_QUIZ_STAGE, QUIZ_STAGE_UNLOCK_LEVEL, isValidQuizStageId, readQuizStage, setQuizStage,
     DEFAULT_ACCESSORY, ACCESSORY_UNLOCK_STARS, isValidAccessoryId, readAccessory, setAccessory,
     setProfileName, importRaw, restoreBeforeImport, journalAttempts, dropJournal, BEFORE_IMPORT_KEY,

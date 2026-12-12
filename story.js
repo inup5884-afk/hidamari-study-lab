@@ -24,6 +24,16 @@
    return {...ch,pages:NovelOne[n],questions:[{q,choices:[a,b,c],answer:[0,1,2,1,0][n],hint,next},...ch.questions]};
  })};
  const books=[first,...Vol234,...Vol567,...Vol8910,...Vol111213,...Vol141516,...Vol171819,...Vol20,...Vol21,...Vol22];
+ window.SchoolBookTitles=Object.fromEntries(books.map(b=>[b.hero,b.title]));
+ const forkFor=b=>window.SchoolForks?.[b.hero];
+ let inFork=false;
+ const chapter=n=>inFork&&n>=2?forkFor(book).chapters[n-2]:book.chapters[n];
+ const pathTitle=()=>volume(book)+(inFork?' 別編':'');
+ const endingsFor=b=>[...b.ends,...(forkFor(b)?.ends||[])];
+ const seenFor=b=>{
+   const ends=records[b.hero]?.ends;
+   return new Set([...(Array.isArray(ends)?ends:[]),...(b===first?legacy:[])]);
+ };
  const open=document.createElement('button');
  open.id='schoolOpen';open.textContent='ストーリーモード';
  document.querySelector('#titleMenu .home-board').append(open);
@@ -74,35 +84,59 @@
  }
  function volume(b){return '第'+(books.indexOf(b)+1)+'巻'}
  function shelf(){
-   load();hero=preferred;frame('ひだまり学園　／　本棚');
+   load();inFork=false;hero=preferred;frame('ひだまり学園　／　本棚');
    add('small','勉強 Lv.'+lv+'　　読了 '+books.filter(b=>api.storyClear(state,b.hero)).length+' / 22');
    add('h2','放課後の物語');
-   add('p',lv<5?'勉強Lv.5で全巻に挑戦できます。表紙を押すとあらすじが読めます。':'好きな巻から始めよう。クリアで仲間と限定しおりを獲得！');
+   const next=books.find(b=>api.storyBookOpen(state,b.hero)&&!api.storyClear(state,b.hero));
+   if(next){
+     const entry=add('div','','start-book');
+     add('small',lv<5?'勉強 Lv.5 から挑戦':'次に読む物語', '',entry);
+     add('strong',volume(next)+'・第1話「'+next.chapters[0].title+'」','',entry);
+     add('span','本編か別編をクリアすると、次の巻が開きます。','',entry);
+   }else add('p','全22巻を読了！　別編や、まだ見ぬ結末を探そう。');
    const grid=add('div','','shelves');
    books.forEach((b,i)=>{
+     const available=api.storyBookOpen(state,b.hero);
      const tile=button('',()=>{selected=i;book=b;detail()},'cover',grid);
+     tile.disabled=!available;
      tile.style.setProperty('--h',(i*67+229)%360);
      add('small',volume(b)+'　'+name(b.hero),'',tile);
      tile.append(stamp(b.hero));add('strong',b.title,'',tile);
-     if(api.storyClear(state,b.hero))add('span','読了','seal',tile);
+     if(!available){
+       add('span','第'+i+'巻クリアで解放','book-lock',tile);
+       tile.setAttribute('aria-label',volume(b)+' '+b.title+'　ロック中。第'+i+'巻クリアで解放');
+       return;
+     }
+     const offset=api.firstForkEnding(b.hero);
+     const seen=[...seenFor(b)];
+     const other=seen.some(n=>n>=offset);
+     if(api.storyClear(state,b.hero))add('span',other&&seen.some(n=>n<offset)?'両編読了':other?'別編読了':'本編読了','seal',tile);
+     if(forkFor(b)&&api.forkAvailable(state,b.hero)&&!other)add('span','✦ 別編あり','fork-tag',tile);
    });
    if(selected>3)grid.children[selected].scrollIntoView({block:'center'});
  }
  function detail(){
+   if(!api.storyBookOpen(state,book.hero))return shelf();
    frame(volume(book)+'　'+name(book.hero));scene(book.hero);
    add('h2',book.title);add('p',book.chapters[0].pages[0]);
    add('div','全5話・20問　11問正解でクリア。10回ミスで失敗。閉じると最初から。','log');
+   const openPath=api.forkAvailable(state,book.hero);
+   const info=add('div','','fork-info');
+   if(!forkFor(book))add('span','別編を読み込めませんでした。本編は遊べます。','',info);
+   else {
+   add('strong',openPath?'✦ 別編「'+forkFor(book).title+'」':'✦ もうひとつの物語','',info);
+   add('span',openPath?'第2話の終わりで本編と別編を選べます。':'第2話までに8問中'+api.forkTarget+'問正解、またはこの巻をクリアすると解放。','',info);
+   }
    if(hero===book.hero)add('small','この巻では'+name(hero==='cat'?'girl':'cat')+'の視点で読みます。');
-   button(lv<5?'勉強 Lv.5 で解放':'この巻を読む',start).disabled=lv<5;
+   button(lv<5?'勉強 Lv.5 で解放':'第1話「'+book.chapters[0].title+'」から読む',start).disabled=lv<5;
    button('主人公を変更　・　'+name(hero),pick,'');
    button('本棚に戻る',shelf,'');
    if(api.storyClear(state,book.hero))certificate();
    else add('small','限定しおり「'+book.prize+'」');
-   const list=records[book.hero]?.ends||[];
-   const seen=new Set(book===first?[...list,...legacy]:list);
-   if(seen.size){
-     add('h2','結末　'+seen.size+' / '+book.ends.length);
-     for(const id of seen)if(book.ends[id])add('div','✦ '+book.ends[id][0],'log');
+   const all=endingsFor(book),seen=[...seenFor(book)].filter(id=>all[id]);
+   if(seen.length){
+     add('h2','結末　'+seen.length+' / '+all.length);
+     for(const id of seen)add('div',(id>=book.ends.length?'別編':'本編')+'　✦ '+all[id][0],'log');
    }
  }
  let legacy=[],preferred;
@@ -120,7 +154,9 @@
    button('戻る',detail,'');
  }
  function start(){
-   route=side=0;answers=[];page=0;
+   load();
+   if(lv<5||!api.storyBookOpen(state,book.hero))return shelf();
+   inFork=false;route=side=0;answers=[];page=0;
    if(hero===book.hero)hero=hero==='cat'?'girl':'cat';
    if(book!==first){partner=book.hero;return read()}
    frame('第1巻　／　出会い');scene('luna');add('h2','音楽室の前で');
@@ -134,9 +170,9 @@
  }
  function sceneAsset(scene){
    const groups=[
-     [/音楽|楽器/,'music'],[/図書|読書|文庫|製本/,'library'],[/温室|園芸|飼育/,'green'],
-     [/放送|調整/,'radio'],[/舞台|上映|暗幕|体育館|天文/,'stage'],[/校庭|コース|レーン|運動|地点|ゴール/,'field'],
-     [/廊下|階段|昇降|玄関|通り/,'hall'],[/庭|石畳|正門|校門|屋上|校舎裏/,'garden'],
+     [/音楽|楽器/,'music'],[/図書|読書|文庫|製本|資料室|貸出机/,'library'],[/温室|園芸|飼育/,'green'],
+     [/放送|調整|録音/,'radio'],[/舞台|上映|暗幕|体育館|天文|劇場|映写|視聴覚|スクリーン|人形劇/,'stage'],[/校庭|コース|レーン|運動|地点|ゴール/,'field'],
+     [/廊下|階段|昇降|玄関|通り/,'hall'],[/庭|石畳|正門|校門|屋上|校舎裏|駅前|出発口/,'garden'],
      [/美術|工作|図工|理科|写真|印刷|倉庫|用具|準備|家庭|洗い/,'work']
    ];
    return 'home/scenes/'+(groups.find(([re])=>re.test(scene))?.[1]||'classroom')+'.webp';
@@ -163,7 +199,7 @@
    add('small',ch.scene+'　 ·　'+(idx+1)+' / '+pages.length,'',banner);
    add('h2',ch.title,'',banner);
    const panel=add('div','','reading-panel');
-   const tag=add('div','','speaker',panel);tag.append(stamp(book.hero),name(book.hero)+'の物語');
+   const tag=add('div','','speaker',panel);tag.append(stamp(book.hero),inFork?forkFor(book).title:name(book.hero)+'の物語');
    const paragraph=add('p',text,'novel',panel);
    paragraph.setAttribute('aria-live','polite');
    const nav=add('div','','turn',panel);
@@ -176,14 +212,14 @@
    };
  }
  function read(){
-   const n=answers.length/4,ch=book.chapters[n],pages=[...ch.pages];
-   if(book===first&&n>=2)pages.splice(n===2?2:1,0,NovelRoutes[route][n-2+(n===4?side:0)]);
-   frame(volume(book)+' ・ 第'+(n+1)+'話',true);
+   const n=answers.length/4,ch=chapter(n),pages=[...ch.pages];
+   if(!inFork&&book===first&&n>=2)pages.splice(n===2?2:1,0,NovelRoutes[route][n-2+(n===4?side:0)]);
+   frame(pathTitle()+' ・ 第'+(n+1)+'話',true);
    illustrated(ch,pages,page,i=>{page=i;read()},quiz,'謎を解く');
  }
  function quiz(){
-   const n=Math.floor(answers.length/4),i=answers.length%4,ch=book.chapters[n],q=ch.questions[i];
-   frame(volume(book)+' ・ 第'+(n+1)+'話',true);
+   const n=Math.floor(answers.length/4),i=answers.length%4,ch=chapter(n),q=ch.questions[i];
+   frame(pathTitle()+' ・ 第'+(n+1)+'話',true);
    add('small',ch.title+'　／　'+(answers.length+1)+'問目');
    if(i===0)add('small','　'+ch.scene);
    else add('div',ch.questions[i-1].next,'log');
@@ -200,29 +236,80 @@
      for(const prev of ch.questions.slice(0,i))add('p',prev.next);
    },'');
  }
+ function forkNotice(parent,reason){
+   const box=add('div','','fork-notice',parent);
+   const head=add('div','','fork-caption',box);
+   head.append(stamp(book.hero));
+   const live=add('span','','',head);
+   live.setAttribute('role','status');
+   live.textContent=reason;
+   add('strong',forkFor(book).title,'',box);
+   return box;
+ }
+ function notifyShelf(){
+   window.dispatchEvent(new Event('school-fork-change'));
+ }
+ function mainPath(){
+   inFork=false;
+   if(book!==first)return read();
+   frame('第1巻 ・ 本編',true);
+   add('p','温室のガラス戸が開いた。ルナが指先を青いインクで染めたまま、こちらに手を振っている。');
+   add('h2','今、何をいちばん大切にしたい？');
+   [name(partner)+'と親友になりたい',name(partner)+'に想いを伝えたい',name(hero==='leo'?'kyle':'leo')+'と勝負したい','楽譜の秘密を知りたい','最高の舞台を作りたい'].forEach((label,j)=>button(label,()=>{route=j;read()},''));
+ }
+ async function crossing(){
+   const hits=answers.filter(Boolean).length;
+   const known=api.forkAvailable(state,book.hero);
+   if(!known&&hits<api.forkTarget){
+     add('div','ここまで '+hits+' / 8問正解。今回は本編へ。最後までクリアすると、次から別編も選べます。','log');
+     button('本編を続ける',mainPath);
+     return;
+   }
+   const slot=body;
+   if(!known){
+     const result=await api.unlockStoryFork(book.hero,hits).catch(()=>null);
+     if(result?.ok)notifyShelf();
+     if(body!==slot||!modal.open)return;
+     if(!result?.ok){
+       add('p','別編の解放を保存できませんでした。','warning');
+       button('保存し直す',e=>{e.currentTarget.remove();slot.querySelector('.warning')?.remove();crossing()});
+       button('本編を続ける',mainPath,'');
+       return;
+     }
+     load();
+   }
+   const notice=forkNotice(body,known?'別の物語が始まります':'新しい物語が解放されました！');
+   add('small',known?'解放済み　・　第3話から別編へ':'第2話までに '+hits+' / 8 問正解！','',notice);
+   add('p',prose(forkFor(book).hook),'fork-hook');
+   const nav=add('div','','fork-choice');
+   button('別編へ進む',()=>{inFork=true;read()},'primary fork-enter',nav);
+   button('本編を続ける',mainPath,'fork-original',nav);
+   if(nav.getBoundingClientRect().bottom>modal.getBoundingClientRect().bottom)
+     modal.scrollTop+=notice.getBoundingClientRect().top-header.getBoundingClientRect().bottom-10;
+ }
  function answer(q,ok,n,i){
-   answers.push(ok);frame(volume(book)+' ・ 第'+(n+1)+'話',true);
+   answers.push(ok);frame(pathTitle()+' ・ 第'+(n+1)+'話',true);
    add('div',(ok?'正解':'おしい！ 正解は')+'　'+q.choices[q.answer]+'　'+q.hint,'log');
    if(answers.filter(x=>!x).length>=10){
-     add('h2',book===first?'公演中止':'届かなかった結末');
-     add('p',book===first?'ベルが鳴った。幕は上がらない。ルナが乾いた楽譜を抱きしめ、私に一枚差し出した。「次は、私も最初から一緒に探すよ」':'10回目のミス。'+name(book.hero)+'と私は、忘れたくない手がかりをノートに書き残した。');
+     add('h2',book===first&&!inFork?'公演中止':'届かなかった結末');
+     add('p',book===first&&!inFork?'ベルが鳴った。幕は上がらない。ルナが乾いた楽譜を抱きしめ、私に一枚差し出した。「次は、私も最初から一緒に探すよ」':'10回目のミス。'+name(book.hero)+'と私は、忘れたくない手がかりをノートに書き残した。');
      let retry=n;
      while(retry&&answers.slice(0,retry*4).filter(x=>!x).length>8)retry--;
      button('第'+(retry+1)+'話から再挑戦',()=>{answers.length=retry*4;page=0;read()});
      button('本棚へ',shelf,'');return;
    }
-   add('p',prose(book===first&&i?NovelBeats[n*3+i-1][Number(ok)]:q.next),'novel');
+   add('p',prose(book===first&&!inFork&&i?NovelBeats[n*3+i-1][Number(ok)]:q.next),'novel');
    if(i<3){button('続きを読んで進む',quiz);return}
    const score=answers.slice(-4).filter(Boolean).length;
-   if(book===first){
+   if(book===first&&!inFork){
      if(route===2||n===1)add('div',name(hero==='leo'?'kyle':'leo')+'との対決　'+score+' 対 2　'+(score===2?'引き分け':score>2?'勝利！':'惜敗'),'log');
    }
    page=0;
-   if(book===first&&n===1){
-     add('p','温室のガラス戸が開いた。ルナが指先を青いインクで染めたまま、こちらに手を振っている。');
-     add('h2','今、何をいちばん大切にしたい？');
-     [name(partner)+'と親友になりたい',name(partner)+'に想いを伝えたい',name(hero==='leo'?'kyle':'leo')+'と勝負したい','楽譜の秘密を知りたい','最高の舞台を作りたい'].forEach((label,j)=>button(label,()=>{route=j;read()},''));
-   }else if(book===first&&n===3){
+   if(n===1){
+     if(forkFor(book))return crossing();
+     button('本編を続ける',mainPath);return;
+   }
+   if(!inFork&&book===first&&n===3){
      choices[route].forEach((label,j)=>button(label,()=>{side=j;read()}));
    }else if(n===4)button('結末を読む',finish);
    else button('第'+(n+2)+'話へ',read);
@@ -237,25 +324,42 @@
  }
  async function finish(){
    const score=answers.filter(Boolean).length;
-   const id=book===first?(side?alt:base)[route]+Number(score>=15||answers.slice(-8).every(Boolean)):Number(score>=15);
-   const [title,...lines]=book.ends[id];
+   const id=inFork?api.firstForkEnding(book.hero)+Number(score>=15):book===first?(side?alt:base)[route]+Number(score>=15||answers.slice(-8).every(Boolean)):Number(score>=15);
+   const [title,...lines]=endingsFor(book)[id];
+   const justUnlocked=forkFor(book)&&!api.forkAvailable(state,book.hero);
    const was=unlocked(book.hero);
+   const nextBook=books[selected+1];
+   const opensNext=nextBook&&!api.storyBookOpen(state,nextBook.hero);
    frame('終章');add('p','読了証を記録中…');
    const seq=body;
    let result;
    try{result=await api.finishStory(book.hero,score,id)}catch{}
+   if(result?.ok)notifyShelf();
    if(seq!==body||!modal.open)return;
    load();
    function ending(i){
-     frame(volume(book)+'　／　終章');
+     frame(pathTitle()+'　／　終章');
      if(i<pagesFor(lines).length){
-       illustrated({title,scene:book.chapters[4].scene},lines,i,ending,()=>ending(i+1),'読了証へ');return;
+       illustrated({title,scene:chapter(4).scene},lines,i,ending,()=>ending(i+1),'読了証へ');return;
      }
      scene(book.hero);
-     add('small',(book===first?routes[route]+'編　':'')+score+'問正解');
+     add('small',(inFork?'別編　':book===first?routes[route]+'編　':'')+score+'問正解');
      add('h2',title);
 
      if(result?.ok){
+       if(opensNext){
+         const note=add('div','','next-book');
+         note.setAttribute('role','status');
+         add('small',volume(nextBook)+' が解放されました！','',note);
+         add('strong',nextBook.title,'',note);
+         button(volume(nextBook)+'を開く',()=>{
+           selected++;book=nextBook;hero=preferred;inFork=false;detail();
+         },'primary next-volume',note);
+       }
+       if(justUnlocked){
+         const note=forkNotice(body,'新しい物語が解放されました！');
+         add('small','次にこの巻を読むと、第2話のあとに選べます。','',note);
+       }
        if(!was)add('h2',name(book.hero)+'が仲間になった！');
        certificate();
      }else{

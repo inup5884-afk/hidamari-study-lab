@@ -7,6 +7,51 @@
   panel.setAttribute('aria-labelledby','newsTitle');
   panel.innerHTML='<header><strong id="newsTitle">お知らせ</strong><form method="dialog"><button>閉じる</button></form></header><p></p><section></section><details><summary>解放した着せ替え</summary><div></div></details>';
   document.body.append(panel);
+  // Rebuild the log from the reading record so old clears and restored saves work too.
+  const api=window.StudyProgress;
+  const updates=document.createElement('details');
+  updates.className='fork-news';
+  panel.querySelector('p').before(updates);
+  function refreshStories(){
+    const state=api.read().state;
+    const items=[];
+    for(const [i,id] of api.storyRoster.entries()){
+      if(i>0&&api.storyClear(state,api.storyRoster[i-1])){
+        items.push({key:'vol-'+id,label:'第'+(i+1)+'巻 解放',title:window.SchoolBookTitles?.[id]||Wardrobe.name(id),info:'本棚から第1話を読めます'});
+      }
+      if(!api.forkAvailable(state,id)||!window.SchoolForks?.[id])continue;
+      const record=state.storyBooks[id];
+      const read=Array.isArray(record.ends)&&record.ends.some(n=>n>=api.firstForkEnding(id));
+      items.push({key:id,label:'第'+(i+1)+'巻 別編解放',title:window.SchoolForks[id].title,info:read?'別編を読了しました':'第2話のあとに別編を選べます'});
+    }
+    const key='hidamari.forkNews.v1.'+api.currentGen();
+    let seen=[];
+    try{const saved=JSON.parse(localStorage.getItem(key));if(Array.isArray(saved))seen=saved}catch{}
+    const unread=items.filter(item=>!seen.includes(item.key));
+    trigger.classList.toggle('has-fork',unread.length>0);
+    trigger.setAttribute('aria-label',unread.length?'お知らせ　新しい物語が'+unread.length+'件':'お知らせ');
+    updates.hidden=!items.length;
+    updates.open=unread.length>0;
+    updates.replaceChildren();
+    const summary=document.createElement('summary');
+    summary.textContent='物語のお知らせ　'+items.length+'件';
+    updates.append(summary);
+    for(const item of [...unread.reverse(),...items.filter(item=>seen.includes(item.key)).reverse()]){
+      const row=document.createElement('article');
+      const title=document.createElement('strong');
+      title.textContent=item.title;
+      const caption=document.createElement('span');
+      caption.textContent=(seen.includes(item.key)?'':'NEW　')+item.label;
+      row.append(caption,title,item.info);
+      updates.append(row);
+    }
+    if(panel.open){
+      try{localStorage.setItem(key,JSON.stringify(items.map(item=>item.key)))}catch{}
+      trigger.classList.remove('has-fork');trigger.setAttribute('aria-label','お知らせ');
+    }
+  }
+  window.addEventListener('school-fork-change',refreshStories);
+  refreshStories();
   trigger.onclick=()=>{
     const api=window.StudyProgress,state=api.read().state;
     const total=api.entranceTotal(state),level=api.experienceLevelView(state.experienceTotal||0).level;
@@ -33,6 +78,6 @@
       if(level>=prize.level)list.append(elNotice(prize));
     }
     function elNotice(p){const row=document.createElement('article');row.textContent='Lv.'+p.level+'　'+(p.id?'ポーズ「'+p.name+'」':p.name)+' を解放！';return row}
-    panel.showModal();panel.scrollTop=0;
+    panel.showModal();refreshStories();panel.scrollTop=0;
   };
 })();

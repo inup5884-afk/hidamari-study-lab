@@ -440,7 +440,7 @@
     const saved=window.StudyProgress.readWardrobe(window.StudyProgress.read().state);
     const {hair,outfit,color}=saved[saved.character];
     if(window.DressArt.custom(saved)){
-      const figure=window.DressArt.draw(saved.character,hair,outfit,pose,color);
+      const figure=window.DressArt.draw(saved.character,hair,outfit,pose,color,saved[saved.character]);
       figure.setAttribute('width',360);
       figure.setAttribute('height',380);
       figure.setAttribute('x',220);
@@ -509,7 +509,7 @@
       href: catHref || '',
     });
     if (!catHref) img.style.display = 'none';
-    if (look==='lilac'||look==='sakura') catLayer.append(roomCharacter(look));
+    if (look!=='cat'||window.DressArt.custom(StudyProgress.readWardrobe(StudyProgress.read().state))) catLayer.append(roomCharacter(look));
     else {
       catLayer.append(img);
       if (!catHref) catLayer.append(fallbackCatG());

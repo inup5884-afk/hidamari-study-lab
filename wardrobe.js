@@ -1,14 +1,9 @@
 (() => {
   const roster=window.FriendRoster||[];
-  const say = (key) => ({cat:'ソル',girl:'セレナ',luna:'ルナ',hair:'\u9aea\u578b',outfit:'\u8863\u88c5',color:'\u9aea\u8272'}[key] || roster.find(f=>f.id===key)?.name || key);
+  const say = (key) => ({character:'キャラ',hoodie:'服の色',pants:'ズボン色',cat:'ソル',girl:'セレナ',luna:'ルナ',hair:'\u9aea\u578b',outfit:'\u8863\u88c5',color:'\u9aea\u8272'}[key] || roster.find(f=>f.id===key)?.name || key);
   const names = () => window.DressArt?.names || {};
   const levels = () => window.StudyProgress?.WARDROBE_LEVELS || {};
   const lengthFor = (character, kind) => names()[character]?.[kind]?.length || (kind === 'color' ? 8 : character === 'cat' ? 10 : kind === 'hair' ? 4 : 10);
-  const minLevelFor = (character, kind, index) => {
-    const arr = levels()[character]?.[kind];
-    const value = Array.isArray(arr) ? Number(arr[index]) : 1;
-    return Number.isFinite(value) && value > 0 ? value : 1;
-  };
   const node = (tag, cls, text) => {
     const el = document.createElement(tag);
     if (cls) el.className = cls;
@@ -16,7 +11,10 @@
     return el;
   };
 
-  function render(container, state, onSave) {
+  function render(container, state, onSave, palettes) {
+    const cloth={};
+    for(const kind of ['hoodie','pants'])cloth[kind]=[{id:'natural',level:1,name:'もとの色',color:'#37343b'},...palettes[kind]];
+    const minLevelFor=(id,kind,index)=>cloth[kind]?cloth[kind].find(c=>c.id===index).level:kind==='outfit'&&index===0?1:levels()[id][kind][index];
     if (!container) return;
     container.replaceChildren();
     const experience = window.StudyProgress?.experienceLevelView(state?.experienceTotal || 0) || {level:1};
@@ -27,7 +25,7 @@
     let character=savedWardrobe.character;
     let savedCharacter = character;
     let selection = {...saved[character]};
-    let tab = 'hair';
+    let tab = 'character';
     let saving = false;
     let statusText = '';
 
@@ -50,12 +48,15 @@
     const save = node('button','wardrobe-save','\u3053\u306e\u3059\u304c\u305f\u3067\u4fdd\u5b58');
     save.type = 'button';
 
-    const {entranceGoals,entranceTotal,wardrobeLevel}=window.StudyProgress;
+    const {outfitChoices:outfitChoices,entranceGoals,entranceTotal,wardrobeLevel}=window.StudyProgress;
     const total=entranceTotal(state);
     const required=id=>entranceGoals[id]&&!wardrobeLevel(state,id,currentLevel)?'入試 '+entranceGoals[id]+'問':'';
-    function unlocked(kind,index){return wardrobeLevel(state,character,currentLevel)>=minLevelFor(character,kind,index)}
-    function canSave(){return unlocked('hair',selection.hair)&&unlocked('color',selection.color)&&unlocked('outfit',selection.outfit)}
-    function itemName(kind,index){const value=names()[character]?.[kind]?.[index];return typeof value==='string'&&value.trim()?value:`${index+1}`}
+    function unlocked(kind,index){
+      const allowed=wardrobeLevel(state,character,currentLevel);
+      return allowed>0&&(cloth[kind]||kind==='outfit'?currentLevel:allowed)>=minLevelFor(character,kind,index);
+    }
+    function canSave(){return Object.keys(selection).every(k=>unlocked(k,selection[k]))}
+    function itemName(kind,index){if(cloth[kind])return cloth[kind].find(c=>c.id===index).name;const value=names()[character]?.[kind]?.[index];return typeof value==='string'&&value.trim()?value:`${index+1}`}
     for(const id of ids){
       const button=node('button','wardrobe-character');
       const level=minLevelFor(id,'hair',0);
@@ -71,34 +72,38 @@
       const focusIndex=restore?[...restore.children].indexOf(focused):-1;
       ids.forEach((id,i)=>switcher.children[i].setAttribute('aria-pressed',String(character===id)));
       previewArt.replaceChildren();
-      const art=window.DressArt?.draw?.(character,selection.hair,selection.outfit,'wave',selection.color);
+      const art=window.DressArt?.draw?.(character,selection.hair,selection.outfit,'wave',selection.color,selection);
       if(art instanceof Node)previewArt.append(art);
       const kinds=['hair','color','outfit'];
-      previewCaption.replaceChildren(...kinds.map(kind=>node('span','wardrobe-detail',itemName(kind,selection[kind]))));
-      const needed=Math.max(...kinds.map(kind=>minLevelFor(character,kind,selection[kind])));
+      previewCaption.replaceChildren(node('strong','',say(character)),...kinds.map(kind=>node('span','wardrobe-detail',itemName(kind,selection[kind]))));
+      const needed=Math.max(...Object.keys(selection).filter(k=>!unlocked(k,selection[k])).map(kind=>minLevelFor(character,kind,selection[kind])));
       if(!canSave())previewCaption.append(node('span','wardrobe-trial',required(character)?'入試であと'+(entranceGoals[character]-total)+'問正解':'試着中 · Lv.'+needed+' で解放'));
       tabs.replaceChildren();
-      for(const kind of ['hair','color','outfit']){
+      for(const kind of ['character','hair','color','outfit','hoodie','pants']){
         const button=node('button','wardrobe-tab',say(kind));
         button.type='button';button.setAttribute('role','tab');button.setAttribute('aria-selected',String(tab===kind));
-        button.addEventListener('click',()=>{tab=kind;update()});tabs.append(button);
+        button.addEventListener('click',()=>{tab=kind;grid.scrollTop=0;update()});tabs.append(button);
       }
+      switcher.hidden=tab!=='character';grid.hidden=!switcher.hidden;
+      const scroll=grid.scrollTop;
       grid.replaceChildren();grid.dataset.kind=tab;
       const count=lengthFor(character,tab);
-      for(let i=0;i<count;i++){
+      for(const i of tab==='character'?[]:cloth[tab]?cloth[tab].map(c=>c.id):tab==='outfit'?outfitChoices:Array.from({length:count},(_,i)=>i)){
         const isOpen=unlocked(tab,i),button=node('button','wardrobe-option');
         button.type='button';button.setAttribute('aria-pressed',String(selection[tab]===i));
         button.setAttribute('aria-label',`${say(tab)} ${itemName(tab,i)}${isOpen?'':' · '+ '\u30ec\u30d9\u30eb '+minLevelFor(character,tab,i)+' \u3067\u3072\u3089\u304f'}`);
-        const artThumb=window.DressArt.thumb(character,tab,i,selection.color,selection.hair);
-        if(artThumb instanceof Node){const thumb=node('span','wardrobe-thumb');thumb.append(artThumb);button.append(thumb)}
-        const label=node('span','wardrobe-option-label',`${i+1}`);button.append(label);
+        const thumb=node('span','wardrobe-thumb');
+        if(cloth[tab])thumb.style.backgroundColor=cloth[tab].find(c=>c.id===i).color;
+        else thumb.append(window.DressArt.thumb(character,tab,i,selection.color,selection.hair,selection));
+        button.append(thumb,node('span','wardrobe-option-label',tab==='outfit'?(i===0?'無地':'おしゃれ'):itemName(tab,i)));
         if(!isOpen){const lock=node('span','wardrobe-lock',required(character)||`Lv.${minLevelFor(character,tab,i)}`);button.append(lock)}
         button.addEventListener('click',()=>{selection={...selection,[tab]:i};statusText='';update()});
         grid.append(button);
       }
-      save.disabled=saving||!canSave()||(character===savedCharacter&&selection.hair===saved[character].hair&&selection.outfit===saved[character].outfit&&selection.color===saved[character].color);
+      grid.scrollTop=scroll;
+      save.disabled=saving||!canSave()||(character===savedCharacter&&Object.keys(selection).every(k=>selection[k]===saved[character][k]));
       save.textContent=saving?'\u4fdd\u5b58\u4e2d\u2026':'\u3053\u306e\u3059\u304c\u305f\u3067\u4fdd\u5b58';
-      status.textContent=statusText||(!canSave()?'まだ保存できないアイテムを試着中です':'');
+      status.textContent=statusText||(!canSave()?'未解放のアイテムを試着中':save.disabled?'着用中':'試着中 ・ 保存すると部屋に反映');
       for(const button of root.querySelectorAll('button:not(.wardrobe-save)'))button.disabled=saving;
       if(focusIndex>=0)restore.children[focusIndex]?.focus({preventScroll:true});
     }
@@ -106,16 +111,17 @@
       if(saving||!canSave()||typeof onSave!=='function')return;
       saving=true;statusText='';update();
       try{
-        const ok=await onSave(character,selection.hair,selection.outfit,selection.color);
+        const ok=await onSave(character,selection.hair,selection.outfit,selection.color,selection.hoodie,selection.pants);
         if(ok){saved[character]={...selection};savedCharacter=character;statusText='\u3053\u306e\u3059\u304c\u305f\u3067\u4fdd\u5b58\u3057\u305f\u3088'}
         else statusText='\u4fdd\u5b58\u3067\u304d\u306a\u304b\u3063\u305f\u3088\u3002\u3082\u3046\u3044\u3061\u3069\u305f\u3081\u3057\u3066\u306d';
       }catch{statusText='\u4fdd\u5b58\u3067\u304d\u306a\u304b\u3063\u305f\u3088\u3002\u3082\u3046\u3044\u3061\u3069\u305f\u3081\u3057\u3066\u306d'}
       finally{saving=false;update()}
     });
-    root.append(node('strong','wardrobe-heading','入試 '+total+'問正解　← 左右にスライド →'),switcher,preview,tabs,grid,save,status);
+    root.append(preview,tabs,switcher,grid,status,save);
     container.append(root);
-    switcher.scrollLeft=Math.max(0,switcher.children[ids.indexOf(character)].offsetLeft-switcher.clientWidth/2);
     update();
+    const active=switcher.children[ids.indexOf(character)];
+    switcher.scrollTop=active.offsetTop-switcher.children[0].offsetTop;
   }
 
   window.Wardrobe = {render,name:say};

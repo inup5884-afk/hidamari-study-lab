@@ -2,10 +2,10 @@
   const colors=['ナチュラル','はちみつ','ピーチ','ミント','空色','ラベンダー','ローズ','夜空'];
   const names={
     cat:{hair:['ふわふわ','スパイク','センター分け','星のピン','くせっ毛','ちょんまげ','流し前髪','マッシュ','ヘアバンド','三つ編み'],
-      outfit:['黒パーカー','スポーツ','白ニット','ブレザー','サロペット','スタジャン','冒険家','花火の浴衣','白の王子','星の魔法使い'],color:colors},
-    luna:{hair:['ローズカール','ボブ','リボンツイン','編み込み'],outfit:['紫パーカー','桜の和風ドレス','セーラー服','サロペット','スポーツ','森のカフェ','花の浴衣','雪のコート','白の姫','星の魔法使い'],color:colors},
+      outfit:['無地パーカー＋長ズボン','スポーツ','白ニット','ブレザー','サロペット','スタジャン','冒険家','花火の浴衣','白の王子','星の魔法使い','おしゃれパーカー'],color:colors},
+    luna:{hair:['ローズカール','ボブ','リボンツイン','編み込み'],outfit:['無地パーカー＋長ズボン','桜の和風ドレス','セーラー服','サロペット','スポーツ','森のカフェ','花の浴衣','雪のコート','白の姫','星の魔法使い','おしゃれパーカー'],color:colors},
     girl:{hair:['サイドポニー','ボブ','ツインテール','編み込み'],
-      outfit:['紫パーカー','桜の和風ドレス','セーラー服','サロペット','スポーツ','森のカフェ','花の浴衣','雪のコート','白の姫','星の魔法使い'],color:colors}
+      outfit:['無地パーカー＋長ズボン','桜の和風ドレス','セーラー服','サロペット','スポーツ','森のカフェ','花の浴衣','雪のコート','白の姫','星の魔法使い','おしゃれパーカー'],color:colors}
   };
   const friends=new Map((window.FriendRoster||[]).map(f=>[f.id,f]));
   for(const f of friends.values()){
@@ -87,6 +87,22 @@
   function body(id,i){
     if(friends.has(id))id=friends.get(id).boy?'cat':'girl';
     if(id==='luna')id='girl';
+    if(i===0)id='cat';
+    if(i===10){
+      if(id==='girl')return sprite('girl-outfit',1536,1024,183,55,24,0,286,504,.92,260,322);
+      const hoodie=body('cat',0);
+      const street=svg('g');
+      street.append(hoodie);
+      const trim=svg('g',{fill:'none',stroke:'#7ce1d8','stroke-width':5,'stroke-linecap':'round'});
+      for(const side of [-1,1]){
+        const stripe=svg('g',{transform:'translate(260 0) scale('+side+' 1)'});
+        stripe.append(svg('path',{d:'M68 385 L89 434 M60 391 L79 438'}));
+        trim.append(stripe);
+      }
+      trim.append(svg('path',{d:'M260 394 l7 15 17 2 -12 12 3 17 -15 -8 -15 8 3 -17 -12 -12 17 -2Z',fill:'#ffcf66',stroke:'#fff7d6','stroke-width':3}));
+      street.append(trim);
+      return street;
+    }
     const girl=id==='girl',j=i%5,top=i<5?0:510;
     const cx=(girl?[183,490,776,1078,1383]:[173,468,766,1063,1364])[j]-(girl&&top?7:0);
     const collar=girl?(top?540:55):(top?584:100);
@@ -94,14 +110,39 @@
     const right=girl?[310,625,915,1212,1520,302,611,900,1236,1525][i]:cx+139;
     return sprite(id+'-outfit',1536,1024,cx,collar,left,top,right-left,504,girl ? .92 : 1,260,322);
   }
-  function draw(id,hair,outfit,pose='wave',color=0){
+  const tones={hoodie:{chaiiro:'#8b5a2b',midori:'#3e8f5c',aka:'#e06050',ao:'#4f7fd6',murasaki:'#8a5bd6',kiiro:'#e8b820'},
+    pants:{midori:'#3e8f5c',kon:'#405a86',chairo:'#8b5a2b',aka:'#e06050',kuro:'#34383b',sakura:'#e89ab5'}};
+  function dressed(id,outfit,pick){
+    const base=body(id,outfit);
+    const lilac=outfit===10&&(friends.has(id)?!friends.get(id).boy:id!=='cat');
+    const layer=svg('g');layer.append(base);
+    for(const kind of ['hoodie','pants']){
+      const hex=tones[kind][pick?.[kind]];
+      if(!hex)continue;
+      const key='fabric-'+(++serial);
+      const mask=svg('clipPath',{id:key});
+      const upper=kind==='hoodie';
+      const shape=lilac?(upper?'M90 320H430V476H90Z':'M188 477H332L345 622H175Z'):
+        (upper?'M90 320H430V480H330V489H190V480H90Z':'M192 489H328L349 640H171Z');
+      mask.append(svg('path',{d:shape}));
+      const filter=svg('filter',{id:key+'-tone','color-interpolation-filters':'sRGB'});
+      const rgb=hex.slice(1).match(/../g).map(v=>parseInt(v,16)/255);
+      const weights=lilac&&upper?[.25,.5,.25]:[1,2,1];
+      filter.append(svg('feColorMatrix',{values:rgb.flatMap(v=>[...weights.map(w=>v*w),0,0]).concat([0,0,0,1,0]).join(' ')}));
+      const overlay=svg('g',{'clip-path':'url(#'+key+')','data-cloth':kind});
+      const ink=svg('g',{filter:'url(#'+key+'-tone)'});
+      ink.append(body(id,outfit));overlay.append(ink);layer.append(mask,filter,overlay);
+    }
+    return layer;
+  }
+  function draw(id,hair,outfit,pose='wave',color=0,pick){
     const el=svg('svg',{viewBox:'0 0 520 720','aria-hidden':'true'});
     const face=head(id,hair,color);
     if(pose==='rest'){
       face.setAttribute('transform','rotate(-7 260 327)');
       el.append(svg('ellipse',{cx:260,cy:680,rx:230,ry:37,fill:'#ffbea8',stroke:'#aa6661','stroke-width':6}));
     }
-    el.append(body(id,outfit),face);
+    el.append(dressed(id,outfit,pick),face);
     if(pose==='read'){
       const book=svg('g',{stroke:'#23443e','stroke-width':6,'stroke-linejoin':'round'});
       book.append(svg('path',{fill:'#82dcb5',d:'M132 383 Q206 380 260 414 Q314 380 388 383 L380 514 Q303 513 260 541 Q217 513 140 514Z'}),
@@ -111,18 +152,18 @@
     }
     return el;
   }
-  function thumb(id,kind,i,color,hair=0){
+  function thumb(id,kind,i,color,hair=0,pick){
     const el=svg('svg',{viewBox:kind==='outfit'?'82 315 350 400':'0 0 520 470','aria-hidden':'true'});
-    el.append(kind==='outfit'?body(id,i):head(id,kind==='color'?hair:i,kind==='color'?i:color));
+    el.append(kind==='outfit'?dressed(id,i,pick):head(id,kind==='color'?hair:i,kind==='color'?i:color));
     return el;
   }
   function custom(w){
     const pick=w[w.character];
-    return friends.has(w.character)||w.character==="luna"||pick.hair!==0||pick.color!==0||pick.outfit>(w.character==='cat'?0:1);
+    return (pick.hoodie&&pick.hoodie!=='natural')||(pick.pants&&pick.pants!=='natural')||friends.has(w.character)||w.character==="luna"||pick.hair!==0||pick.color!==0||pick.outfit>(w.character==='cat'?0:1);
   }
   function reaction(w,happy){
     const {hair,outfit,color}=w[w.character];
-    const portrait=draw(w.character,hair,outfit,'wave',color);
+    const portrait=draw(w.character,hair,outfit,'wave',color,w[w.character]);
     portrait.setAttribute('viewBox','35 0 450 450');
     if(friends.has(w.character)){
       if(!happy)portrait.append(svg('path',{d:'M355 277Q322 323 355 326Q389 323 355 277',fill:'#8cdfff',stroke:'#3f7392','stroke-width':3}));

@@ -26,7 +26,7 @@
       row.append(detail);list.append(row);
       const available=api.wardrobeLevel(state,id,level);
       const line=document.createElement('p');
-      line.textContent=Wardrobe.name(id)+'　'+Object.entries(api.WARDROBE_LEVELS[id]).flatMap(([kind,levels])=>levels.flatMap((n,i)=>i&&n<=available?[DressArt.names[id][kind][i]]:[])).join('・');
+      line.textContent=Wardrobe.name(id)+'　'+Object.entries(api.WARDROBE_LEVELS[id]).flatMap(([kind,levels])=>levels.flatMap((n,i)=>i&&n<=available&&(kind!=='outfit'||(api.outfitChoices.includes(i)&&level>=n))?[DressArt.names[id][kind][i]]:[])).join('・');
       if(line.textContent.trim()!==Wardrobe.name(id))items.append(line);
     }
     panel.showModal();panel.scrollTop=0;

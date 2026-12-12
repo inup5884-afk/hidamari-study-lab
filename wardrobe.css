@@ -1,147 +1,125 @@
-#wardrobe .wardrobe-root{
-  display:grid;
-  gap:12px;
-  margin:10px 0 16px;
-  color:#113b3a;
-  font-family:system-ui,-apple-system,"Yu Gothic",Meiryo,sans-serif;
+/* Compact wardrobe: preview and save remain visible while options scroll. */
+#game #rewardsScreen.screen { align-items: start; padding: max(48px, env(safe-area-inset-top)) 8px 8px; }
+#game #rewardsScreen .rewards-card {
+  box-sizing: border-box;
+  width: min(100%, 520px);
+  max-height: calc(100dvh - max(48px, env(safe-area-inset-top)) - 8px);
+  overflow-y: auto;
+  padding: 10px 12px 18px;
 }
-#wardrobe .wardrobe-characters,
-#wardrobe .wardrobe-tabs{
-  display:grid;
-  grid-template-columns:repeat(2,minmax(0,1fr));
-  gap:8px;
+#game #rewardsScreen .rewards-card > .eyebrow { margin: 0; font-size: 11px; }
+#game #rewardsScreen .rewards-card > h1 { margin: 0; font-size: 21px; line-height: 1.2; }
+#game #rewardsLevelLine { margin: 2px 0; font-size: 12px; }
+#game #wardrobe .wardrobe-root {
+  box-sizing: border-box;
+  display: grid;
+  grid-template-columns: minmax(0,1fr);
+  grid-template-rows: auto auto minmax(70px,1fr) auto auto;
+  gap: 6px;
+  height: clamp(330px, calc(100dvh - 154px), 600px);
+  margin: 5px 0 16px;
+  color: #113b3a;
+  font-family: system-ui,-apple-system,'Yu Gothic',Meiryo,sans-serif;
 }
-#wardrobe .wardrobe-tabs{grid-template-columns:repeat(3,minmax(0,1fr))}
-#wardrobe .wardrobe-character,
-#wardrobe .wardrobe-tab,
-#wardrobe .wardrobe-save{
-  min-width:0;
-  min-height:46px;
-  padding:9px 12px;
-  border:2px solid #113b3a;
-  border-radius:14px;
-  background:#fff8ea;
-  color:#113b3a;
-  font:850 15px/1.2 system-ui,-apple-system,"Yu Gothic",Meiryo,sans-serif;
-  cursor:pointer;
-  touch-action:manipulation;
+#game #wardrobe .wardrobe-root [hidden] { display: none !important; }
+#game #wardrobe .wardrobe-preview {
+  display: grid;
+  grid-template-columns: minmax(78px,36%) minmax(0,1fr);
+  align-items: center;
+  gap: 8px;
+  min-height: 0;
+  padding: 4px 9px;
+  border: 2px solid #113b3a;
+  border-radius: 15px;
+  background: radial-gradient(#ecc49a .8px,transparent .8px) center/15px 15px #fff8ea;
+  box-shadow: 0 3px 0 #6bd7b6;
 }
-#wardrobe .wardrobe-character[aria-pressed="true"],
-#wardrobe .wardrobe-tab[aria-selected="true"]{
-  background:#73e5c4;
-  box-shadow:0 4px 0 #2fc49d;
-  transform:translateY(-1px);
+#game #wardrobe .wardrobe-preview-art,
+#game #wardrobe .wardrobe-preview-art svg {
+  display: block;
+  width: 100%;
+  height: clamp(74px, 15dvh, 138px);
+  max-height: 138px;
 }
-#wardrobe .wardrobe-preview{
-  display:grid;
-  grid-template-columns:minmax(90px,34%) minmax(0,1fr);
-  align-items:center;
-  gap:10px;
-  min-height:146px;
-  padding:9px 12px;
-  border:3px solid #113b3a;
-  border-radius:19px;
-  background-color:#fff8ea;
-  background-image:radial-gradient(#ecc49a .7px,transparent .7px);
-  background-size:16px 16px;
-  box-shadow:0 5px 0 #59d9b6;
+#game #wardrobe .wardrobe-preview-art { overflow: hidden; }
+#game #wardrobe .wardrobe-preview-caption { margin: 0; font-size: 12px; line-height: 1.35; font-weight: 800; overflow-wrap: anywhere; }
+#game #wardrobe .wardrobe-detail { display: block; padding: 1px 0; }
+#game #wardrobe .wardrobe-trial { display: block; color: #844312; font-size: 11px; }
+#game #wardrobe .wardrobe-tabs { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 4px; }
+#game #wardrobe .wardrobe-tab,
+#game #wardrobe .wardrobe-save {
+  min-width: 0;
+  min-height: 40px;
+  padding: 4px;
+  border: 2px solid #113b3a;
+  border-radius: 11px;
+  background: #fff;
+  color: #113b3a;
+  font: 850 13px/1.15 system-ui,sans-serif;
+  cursor: pointer;
+  touch-action: manipulation;
 }
-#wardrobe .wardrobe-preview-art{
-  display:grid;
-  place-items:center;
-  width:100%;
-  height:150px;
-  overflow:hidden;
+#game #wardrobe .wardrobe-tab[aria-selected="true"],
+#game #wardrobe .wardrobe-tab[aria-pressed="true"] { background: #80e8c8; box-shadow: 0 2px 0 #2dbd9a; }
+#game #wardrobe .wardrobe-grid,
+#game #wardrobe .wardrobe-characters,
+#game #wardrobe .wardrobe-grid[data-kind="outfit"] {
+  position: relative;
+  display: grid;
+  grid-template-columns: repeat(4,minmax(0,1fr));
+  grid-template-rows: none;
+  grid-auto-flow: row;
+  grid-auto-columns: auto;
+  align-content: start;
+  gap: 6px;
+  min-height: 0;
+  overflow-x: hidden;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  padding: 3px 3px 6px;
+  scrollbar-color: #60b69e #eaf7f5;
 }
-#wardrobe .wardrobe-preview-art svg{display:block;width:100%;height:100%;max-height:150px;overflow:visible}
-#wardrobe .wardrobe-preview-caption{margin:0;color:#244b47;font-size:13px;font-weight:850;line-height:1.5;overflow-wrap:anywhere}
-#wardrobe .wardrobe-grid{
-  display:grid;
-  grid-template-columns:repeat(4,minmax(0,1fr));
-  gap:8px;
-  padding:1px 2px 5px;
+#game #wardrobe .wardrobe-option,
+#game #wardrobe .wardrobe-character {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 2px;
+  min-width: 0;
+  min-height: 76px;
+  padding: 4px 2px;
+  border: 2px solid #113b3a;
+  border-radius: 12px;
+  background: #fff8ea;
+  color: #113b3a;
+  box-shadow: 0 2px 0 #8bd9bd;
+  cursor: pointer;
+  touch-action: manipulation;
 }
-#wardrobe .wardrobe-grid[data-kind="outfit"]{grid-template-columns:repeat(4,minmax(0,1fr))}
-#wardrobe .wardrobe-option{
-  position:relative;
-  display:flex;
-  flex-direction:column;
-  align-items:center;
-  justify-content:center;
-  gap:3px;
-  min-width:0;
-  min-height:82px;
-  padding:5px;
-  border:2px solid #113b3a;
-  border-radius:14px;
-  background:#fff8ea;
-  color:#113b3a;
-  box-shadow:0 3px 0 #8bd9bd;
-  cursor:pointer;
-  touch-action:manipulation;
+#game #wardrobe :is(.wardrobe-option,.wardrobe-character)[aria-pressed="true"] { background: #b8f0d8; box-shadow: 0 2px 0 #2dbd9a, inset 0 0 0 2px white; }
+#game #wardrobe .wardrobe-thumb { display: grid; place-items: center; width: 100%; height: 48px; min-width: 0; overflow: hidden; border-radius: 7px; }
+#game #wardrobe .wardrobe-thumb svg,
+#game #wardrobe .wardrobe-character svg { display: block; width: 100%; height: 48px; }
+#game #wardrobe .wardrobe-option-label { font-size: 11px; font-weight: 900; line-height: 1.15; overflow-wrap: anywhere; }
+#game #wardrobe .wardrobe-lock,
+#game #wardrobe .wardrobe-character small {
+  position: absolute; top: 2px; right: 2px; max-width: calc(100% - 4px);
+  padding: 2px 4px; border-radius: 8px; background: #ffdf83; color: #463619;
+  font-size: 9px; font-weight: 900; line-height: 1.1;
 }
-#wardrobe .wardrobe-option[aria-pressed="true"]{background:#b8f0d8;box-shadow:0 3px 0 #31bd99,0 0 0 2px #fff8ea inset}
-#wardrobe .wardrobe-thumb{display:grid;place-items:center;width:100%;height:54px;min-width:0}
-#wardrobe .wardrobe-thumb svg{display:block;width:100%;height:100%;max-width:70px;max-height:54px}
-#wardrobe .wardrobe-option-label{font-size:12px;font-weight:950;line-height:1}
-#wardrobe .wardrobe-lock{
-  position:absolute;
-  top:3px;
-  right:3px;
-  max-width:calc(100% - 6px);
-  padding:2px 5px;
-  border:1px solid #113b3a;
-  border-radius:999px;
-  background:#ffda76;
-  color:#472e13;
-  font-size:9px;
-  font-weight:950;
-  line-height:1.1;
+#game #wardrobe .wardrobe-status { min-height: 1em; margin: 0; color: #315c4b; font-size: 12px; font-weight: 800; text-align: center; }
+#game #wardrobe .wardrobe-save { min-height: 44px; background: #63dec0; box-shadow: 0 3px 0 #32b995; font-size: 16px; }
+#game #wardrobe .wardrobe-save:disabled { opacity: .55; box-shadow: none; cursor: default; }
+#game #wardrobe button:focus-visible { outline: 3px solid #df8139; outline-offset: 2px; }
+#game #wardrobe button:active:not(:disabled) { transform: translateY(2px); }
+@media (max-width: 350px) {
+  #game #wardrobe .wardrobe-grid,
+  #game #wardrobe .wardrobe-characters,
+  #game #wardrobe .wardrobe-grid[data-kind="outfit"] { grid-template-columns: repeat(3,minmax(0,1fr)); }
 }
-#wardrobe .wardrobe-save{
-  min-height:50px;
-  border-radius:15px;
-  background:#63dec0;
-  box-shadow:0 4px 0 #32b995;
-  font-size:16px;
-}
-#wardrobe .wardrobe-save:disabled{opacity:.55;box-shadow:none;cursor:default}
-#wardrobe .wardrobe-status{min-height:1.5em;margin:0;color:#315c4b;font-size:13px;font-weight:800;text-align:center}
-#wardrobe .wardrobe-root button:focus-visible{outline:3px solid #df8139;outline-offset:2px}
-#wardrobe .wardrobe-root button:active:not(:disabled){transform:translateY(2px)}
-@media(max-width:360px){
-  #wardrobe .wardrobe-root{gap:9px}
-  #wardrobe .wardrobe-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:7px}
-  #wardrobe .wardrobe-grid[data-kind="outfit"]{grid-template-columns:repeat(3,minmax(0,1fr))}
-  #wardrobe .wardrobe-preview{grid-template-columns:minmax(78px,32%) minmax(0,1fr);min-height:128px;padding:7px 9px}
-  #wardrobe .wardrobe-preview-art{height:128px}
-}
-@media(prefers-reduced-motion:reduce){#wardrobe .wardrobe-root *{scroll-behavior:auto;transition:none!important}}
-
-#wardrobe .wardrobe-detail {display:block;padding:4px 0;border-bottom:1px dashed #c8bfab}
-#wardrobe .wardrobe-trial {display:block;color:#844312;font-size:12px;margin-top:6px}
-#wardrobe .wardrobe-preview-art svg {max-width:none}
-#wardrobe .wardrobe-preview {grid-template-columns:42% 1fr}
-#wardrobe .wardrobe-preview-art {height:162px}
-#wardrobe .wardrobe-preview-art svg {max-height:162px}
-@media(max-height:735px){
-  #wardrobe .wardrobe-preview {position:sticky;top:0;z-index:2;min-height:104px;padding:4px 8px}
-  #wardrobe .wardrobe-preview-art {height:112px}
-  #wardrobe .wardrobe-detail {padding:1px 0}
-}
-
-#wardrobe .wardrobe-characters{
-  position:relative;grid-template-columns:none;grid-template-rows:repeat(2,auto);
-  grid-auto-flow:column;grid-auto-columns:clamp(80px,23%,108px);
-  overflow-x:auto;scroll-snap-type:x proximity;padding:3px 2px 10px;
-  scrollbar-color:#60b69e #eaf7f5;
-}
-#wardrobe .wardrobe-root{grid-template-columns:minmax(0,1fr)}
-#wardrobe .wardrobe-character{scroll-snap-align:start;position:relative;padding:3px 1px 6px;font-size:13px;background:white}
-#wardrobe .wardrobe-character svg{display:block;width:100%;height:61px}
-#wardrobe .wardrobe-character small{position:absolute;right:0;top:0;color:white;background:#315564;border-radius:9px;padding:2px 5px}
-#wardrobe .wardrobe-heading{font-size:14px;text-align:center;color:#255953}
-
+@media (prefers-reduced-motion: reduce) { #game #wardrobe * { scroll-behavior: auto; transition: none !important; } }
 #titleMenu #newsOpen{position:absolute;top:1%;left:3%;z-index:12;width:auto;height:auto;min-height:44px;background:white;color:#164642;border:2px solid #21655d;border-radius:24px;padding:6px 12px;font:bold 14px sans-serif;box-shadow:0 3px #7adac0}
 #newsPanel{width:min(90vw,420px);max-height:78dvh;box-sizing:border-box;padding:0 16px 18px;border:2px solid #205652;border-radius:22px;background:white;color:#143c40;font:bold 15px/1.6 sans-serif}
 #newsPanel::backdrop{background:#162d3d80}
@@ -156,3 +134,8 @@
 #game .sound-prefs:not([hidden]){display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin:6px auto}
 #game .sound-prefs button{width:auto;min-height:44px;padding:6px 12px;border-radius:14px;border:1px solid #477678;font:bold 14px sans-serif;color:#18424b;background:white;box-shadow:0 2px #b7d8da}
 #game .sound-prefs button[aria-pressed=true]{background:#cdf7e8;color:#11473f}
+
+/* Override the larger shared stamp preview inside this compact editor. */
+#game #rewardsScreen #wardrobe .wardrobe-preview { grid-template-columns: minmax(78px,36%) minmax(0,1fr); }
+#game #rewardsScreen #wardrobe .wardrobe-preview-art,
+#game #rewardsScreen #wardrobe .wardrobe-preview-art svg { height: clamp(74px,15dvh,138px); max-height: 138px; }

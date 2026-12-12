@@ -46,7 +46,7 @@
   const pantsTintEntries=[];
   const REWARD_ACCESSORIES=[{id:'none',name:'\u306a\u3057',stars:0},{id:'scarf',name:'\u30de\u30d5\u30e9\u30fc',stars:3},{id:'ribbon',name:'\u30ea\u30dc\u30f3',stars:8},{id:'star-badge',name:'\u307b\u3057\u306e \u30d0\u30c3\u30b8',stars:15},{id:'flower',name:'\u306f\u306a\u304b\u3056\u308a',stars:25}];
   let accessoryGroups=[];
-
+  const REWARD_SONG_SLOTS=[{level:4,title:'あたらしい 曲 1'},{level:9,title:'あたらしい 曲 2'},{level:14,title:'あたらしい 曲 3'}];
   const REWARD_QUIZ_STAGES=[
     {id:'hall',level:1,name:'ひだまり ねこ講堂'},
     {id:'studio',level:6,name:'よるの クイズスタジオ'}
@@ -860,7 +860,7 @@
     return loaded.ok?window.StudyProgress.readPantsColor(loaded.state):window.StudyProgress.DEFAULT_PANTS_COLOR;
   }
   function syncPantsAppearance(){preparePantsMaterials();applyPantsTint(pantsColorToHex(readEquippedPantsId()));refreshCatAppearance()}
-  function totalPackStars(read=progressRead){return read?.ok?StudyProgress.earnedStars(read.state):0}
+  function totalPackStars(read=progressRead){const stars=packStars(null,read);let total=0;for(const value of stars.values())total+=value;return total}
   function readEquippedAccessoryId(){
     const loaded=window.StudyProgress.read();if(!loaded.ok)return 'none';
     const id=window.StudyProgress.readAccessory(loaded.state),row=REWARD_ACCESSORIES.find(entry=>entry.id===id),stars=totalPackStars(loaded);
@@ -2336,7 +2336,7 @@
     el.replaceChildren();
     if(window.DressArt.custom(w)){
       el.style.background='none';
-      el.append(window.DressArt.reaction(w,kind));
+      el.append(window.DressArt.reaction(w,kind!=='sad'));
       el.dataset.badge=['🏆','❤️','💡','📖','👏','🔥','💤','⭐','☕','👋','✌️','👍','✨','💧'][index];
     }else delete el.dataset.badge;
   }
@@ -2409,6 +2409,7 @@
     setText($('dayEndStats'),`きょうの もんだい ${totals.answered}問 · せいかい ${totals.correct}問 · けいけんち\u00a0${totals.xp}`);
     renderMissionStatusLine('dayEndMissionStatus','dayEndOkNote');
   }
+  let hoodieSelectBusy=false;
   async function selectEquippedQuizStage(id){
     if(quizStageSelectBusy)return;
     const view=readExperienceTotal();
@@ -2420,9 +2421,41 @@
       if(result&&result.ok){
         progressRead=window.StudyProgress.read();
         syncQuizStagePresentation();
-        renderRewardStages(readExperienceTotal());
+        renderRewardsScreen();
       }
     }finally{quizStageSelectBusy=false}
+  }
+  async function selectEquippedHoodie(id){
+    if(hoodieSelectBusy)return;
+    const view=readExperienceTotal();
+    const row=REWARD_HOODIES.find(entry=>entry.id===id);
+    if(!row||view.level<row.level)return;
+    hoodieSelectBusy=true;
+    try{
+      const result=await window.StudyProgress.setHoodieColor(id,{expectedGen:window.StudyProgress.currentGen()});
+      if(result&&result.ok){
+        progressRead=window.StudyProgress.read();
+        syncHoodieAppearance();
+        renderRewardsScreen();
+      }
+    }finally{hoodieSelectBusy=false}
+  }
+  let pantsSelectBusy=false;
+  async function selectEquippedPants(id){
+    if(pantsSelectBusy)return;
+    const view=readExperienceTotal();
+    const row=REWARD_PANTS.find(entry=>entry.id===id);
+    if(!row||view.level<row.level)return;
+    pantsSelectBusy=true;
+    try{
+      const result=await window.StudyProgress.setPantsColor(id,{expectedGen:window.StudyProgress.currentGen()});
+      if(result&&result.ok){progressRead=window.StudyProgress.read();syncPantsAppearance();renderRewardsScreen()}
+    }finally{pantsSelectBusy=false}
+  }
+  let accessorySelectBusy=false;
+  async function selectEquippedAccessory(id){
+    if(accessorySelectBusy)return;const stars=totalPackStars(window.StudyProgress.read());const row=REWARD_ACCESSORIES.find(entry=>entry.id===id);if(!row||stars<row.stars)return;
+    accessorySelectBusy=true;try{const result=await window.StudyProgress.setAccessory(id,stars,{expectedGen:window.StudyProgress.currentGen()});if(result&&result.ok){progressRead=window.StudyProgress.read();syncAccessoryAppearance();renderRewardsScreen()}}finally{accessorySelectBusy=false}
   }
   function syncHomeCharacter(){
     const wardrobe=window.StudyProgress.readWardrobe(window.StudyProgress.read().state);
@@ -2445,52 +2478,113 @@
       if(!illustrated) { overlay?.remove(); continue; }
       if(!overlay){overlay=document.createElement('div');overlay.className='home-luna';overlay.setAttribute('aria-hidden','true');art.append(overlay)}
       const {hair,outfit,color}=wardrobe[wardrobe.character];
-      overlay.replaceChildren(window.DressArt.draw(wardrobe.character,hair,outfit,'stand',color,wardrobe[wardrobe.character]));
+      overlay.replaceChildren(window.DressArt.draw(wardrobe.character,hair,outfit,'wave',color,wardrobe[wardrobe.character]));
     }
   }
   syncHomeCharacter();
   function renderLooks(){
+    function legacyOptions(){
+      const active=window.StudyProgress.readWardrobe(progressRead.state).character;
+      $('rewardsHoodieSection').hidden=$('rewardsPantsSection').hidden=true;
+      $('rewardsAccessorySection').hidden=active!=='cat';
+    }
+    legacyOptions();
     const expectedGen=window.StudyProgress.currentGen();
-    window.Wardrobe.render($('wardrobe'),progressRead.state,async(character,hair,outfit,color,hoodie,pants,accessory,pose)=>{
-      const result=await window.StudyProgress.setWardrobe(character,hair,outfit,{expectedGen,color,hoodie,pants,accessory});
+    window.Wardrobe.render($('wardrobe'),progressRead.state,async(character,hair,outfit,color,hoodie,pants)=>{
+      const result=await window.StudyProgress.setWardrobe(character,hair,outfit,{expectedGen,color,hoodie,pants});
       if(!result.ok)return false;
       progressRead=window.StudyProgress.read();
-      try{localStorage.setItem('hidamari.pose.'+character,pose)}catch{}
-      syncHomeCharacter();syncAccessoryAppearance();
+      syncHomeCharacter();legacyOptions();
       if(rewardsReturnScreen===$('catRoomScreen')){renderCatRoom()}
       return true;
-    },{hoodie:REWARD_HOODIES,pants:REWARD_PANTS,accessory:REWARD_ACCESSORIES});
+    },{hoodie:REWARD_HOODIES,pants:REWARD_PANTS});
   }
   $('roomStyle').onclick=()=>{illustratedRoom=!illustratedRoom;renderCatRoom()};
   $('roomWardrobe').onclick=()=>openRewards($('catRoomScreen'));
   function renderRewardsScreen(){
     progressRead=window.StudyProgress.read();
+    const totalStars=totalPackStars(progressRead);
     const view=readExperienceTotal();
+    const equipped=readEquippedHoodieId();
     renderLooks();
     setText($('rewardsLevelLine'),`勉強 Lv.${view.level}　受験 Lv.${StudyProgress.examView(progressRead.state).level}`);
-    renderRewardStages(view);
-  }
-  function renderRewardStages(view){
+    const hoodies=$('rewardsHoodieList');hoodies.replaceChildren();
+    for(const row of REWARD_HOODIES){
+      const unlocked=view.level>=row.level;
+      const li=document.createElement('li');const card=document.createElement('article');
+      card.className='reward-card'+(unlocked?' is-unlocked':' is-locked')+(equipped===row.id?' is-equipped':'');
+      const sw=document.createElement('div');sw.className='reward-swatch';sw.style.background=row.color;
+      const title=document.createElement('h3');title.textContent=row.name;
+      const note=document.createElement('p');
+      if(unlocked){
+        if(equipped===row.id){note.className='reward-equipped';note.textContent='\u304d\u3066\u3044\u308b \u3044\u308d'}
+        else{note.textContent='\u30bf\u30c3\u30d7\u3057\u3066 \u3048\u3089\u3076'}
+        card.tabIndex=0;card.setAttribute('role','button');
+        card.addEventListener('click',()=>void selectEquippedHoodie(row.id));
+        card.addEventListener('keydown',event=>{if(event.key==='Enter'||event.key===' '){event.preventDefault();void selectEquippedHoodie(row.id)}});
+      }else{note.className='reward-lock';note.textContent=`\u30ec\u30d9\u30eb ${row.level} \u3067 \u3072\u3089\u304f`}
+      card.append(sw,title,note);li.append(card);hoodies.append(li);
+    }
+    const pants=$('rewardsPantsList');pants.replaceChildren();
+    const equippedPants=readEquippedPantsId();
+    for(const row of REWARD_PANTS){
+      const unlocked=view.level>=row.level;
+      const li=document.createElement('li'),card=document.createElement('article');
+      card.className='reward-card'+(unlocked?' is-unlocked':' is-locked')+(equippedPants===row.id?' is-equipped':'');
+      const sw=document.createElement('div');sw.className='reward-swatch';sw.style.background=row.color;
+      const title=document.createElement('h3');title.textContent=row.name;
+      const note=document.createElement('p');
+      if(unlocked){
+        if(equippedPants===row.id){note.className='reward-equipped';note.textContent='きている いろ'}
+        else{note.textContent='タップして えらぶ'}
+        card.tabIndex=0;card.setAttribute('role','button');
+        card.addEventListener('click',()=>void selectEquippedPants(row.id));
+        card.addEventListener('keydown',event=>{if(event.key==='Enter'||event.key===' '){event.preventDefault();void selectEquippedPants(row.id)}});
+      }else{note.className='reward-lock';note.textContent=`レベル ${row.level} で ひらく`}
+      card.append(sw,title,note);li.append(card);pants.append(li);
+    }
     const stages=$('rewardsQuizStageList');
     if(stages){
       stages.replaceChildren();
       const equippedStage=readEquippedQuizStageId();
       for(const row of REWARD_QUIZ_STAGES){
         const unlocked=view.level>=row.level;
-        const li=document.createElement('li'),card=document.createElement('button');
-        card.type='button';
-        const active=equippedStage===row.id;
-        card.className='reward-card quiz-stage-card'+(unlocked?' is-unlocked':' is-locked')+(active?' is-equipped':'');
+        const li=document.createElement('li');const card=document.createElement('article');
+        card.className='reward-card quiz-stage-card'+(unlocked?' is-unlocked':' is-locked')+(equippedStage===row.id?' is-equipped':'');
         card.dataset.quizStage=row.id;
-        card.disabled=!unlocked;
-        card.setAttribute('aria-pressed',String(active));
-        card.setAttribute('aria-label',row.name+(unlocked?'':' 勉強 Lv.'+row.level+' で解放'));
-        const icon=document.createElement('span');icon.className='reward-swatch quiz-stage-swatch';icon.dataset.stage=row.id;
-        const title=document.createElement('span');title.textContent=row.id==='hall'?'講堂':'スタジオ';
-        const note=document.createElement('span');note.textContent=unlocked?(active?'✓':''):'Lv.'+row.level;
-        if(unlocked&&!active)card.addEventListener('click',()=>void selectEquippedQuizStage(row.id));
+        const icon=document.createElement('div');icon.className='reward-swatch quiz-stage-swatch';icon.dataset.stage=row.id;
+        const title=document.createElement('h3');title.textContent=row.name;
+        const note=document.createElement('p');
+        if(unlocked){
+          note.textContent=equippedStage===row.id?'きている ぶたい':'タップして えらぶ';
+          if(equippedStage!==row.id){
+            card.tabIndex=0;card.setAttribute('role','button');
+            card.addEventListener('click',()=>void selectEquippedQuizStage(row.id));
+            card.addEventListener('keydown',event=>{if(event.key==='Enter'||event.key===' '){event.preventDefault();void selectEquippedQuizStage(row.id)}});
+          }
+        }else{note.className='reward-lock';note.textContent=`レベル ${row.level} で ひらく`}
         card.append(icon,title,note);li.append(card);stages.append(li);
       }
+    }
+    const accessories=$('rewardsAccessoryList');accessories.replaceChildren();
+    const equippedAccessory=readEquippedAccessoryId();
+    for(const row of REWARD_ACCESSORIES){
+      const unlocked=totalStars>=row.stars;const li=document.createElement('li');const card=document.createElement('article');
+      card.className='reward-card accessory-card'+(unlocked?' is-unlocked':' is-locked')+(equippedAccessory===row.id?' is-equipped':'');card.dataset.accessory=row.id;
+      const icon=document.createElement('span');icon.className='accessory-icon';icon.textContent=row.id==='none'?'\u2014':row.id==='scarf'?'\u223f':row.id==='ribbon'?'\u2665':row.id==='star-badge'?'\u2605':'\u273f';
+      const title=document.createElement('h3');title.textContent=row.name;const note=document.createElement('p');
+      if(unlocked){note.textContent=equippedAccessory===row.id?'\u304d\u3066\u3044\u308b \u3088':'\u30bf\u30c3\u30d7\u3057\u3066 \u3048\u3089\u3076';if(equippedAccessory!==row.id){card.tabIndex=0;card.setAttribute('role','button');card.addEventListener('click',()=>void selectEquippedAccessory(row.id));card.addEventListener('keydown',event=>{if(event.key==='Enter'||event.key===' '){event.preventDefault();void selectEquippedAccessory(row.id)}})}}
+      else{note.className='reward-lock';note.textContent=`\u{1F512} \u3042\u3068 \u2605${row.stars-totalStars} \u3067 \u3072\u3089\u304f`}
+      card.append(icon,title,note);li.append(card);accessories.append(li);
+    }
+    const songs=$('rewardsSongList');songs.replaceChildren();
+    for(const row of REWARD_SONG_SLOTS){
+      const li=document.createElement('li');const card=document.createElement('article');card.className='reward-card'+(view.level>=row.level?'':' is-locked');
+      const title=document.createElement('h3');title.textContent=row.title;
+      const note=document.createElement('p');
+      if(view.level>=row.level)note.textContent='じゅんび中';
+      else{note.className='reward-lock';note.textContent=`レベル ${row.level} で ひらく`}
+      card.append(title,note);li.append(card);songs.append(li);
     }
   }
   function openRewards(fromScreen){
@@ -2585,7 +2679,21 @@
     syncPackCompletion(button);
   }
   function packStars(packId,read=progressRead){
-    return StudyProgress.packStars(packId,read?.ok ? read.state : null);
+    const allPacks=packId===null,result=new Map();
+    if(!read||!read.ok||!read.state||!read.state.records||(!allPacks&&typeof packId!=='string'))return allPacks?result:0;
+    let stars=0;
+    for(const row of Object.values(read.state.records)){
+      if(!row||typeof row.packId!=='string'||(!allPacks&&row.packId!==packId)||!Number.isSafeInteger(row.completions)||row.completions<1)continue;
+      let rowStars=1;
+      const best=row.best;
+      if(best&&Number.isSafeInteger(best.answered)&&best.answered>0&&Number.isSafeInteger(best.correctCount)&&best.correctCount>=0){
+        if(best.correctCount*10>=best.answered*9)rowStars=3;
+        else if(best.correctCount*10>=best.answered*7)rowStars=2;
+      }
+      if(allPacks)result.set(row.packId,Math.max(result.get(row.packId)||0,rowStars));
+      else stars=Math.max(stars,rowStars);
+    }
+    return allPacks?result:stars;
   }
   function appendPackStars(button,pack,starsById){
     const heading=document.createElement('span');heading.className='pack-heading';
@@ -3362,7 +3470,7 @@
     target.addEventListener('animationend',()=>target.classList.remove('cr-cat-bounce'),{once:true});
   }
   $('openRewardsFromStart')?.addEventListener('click',()=>openRewards(startScreen));
-
+  $('rewardsCloseButton')?.addEventListener('click',()=>history.back());
   $('catRoomBackButton')?.addEventListener('click',()=>history.back());
   screenBackButton.addEventListener('click',()=>{if(navScreen==='playing')pauseRun();else if(navScreen==='paused')continueRun();else if(navScreen==='retry'||navScreen==='retry-summary')returnToResultFromRetry();else history.back()});
   window.addEventListener('popstate',()=>queueMicrotask(()=>{if(root.dataset.state!=='playing'&&pendingItemAttempts.length)retryItemAttemptFlush()}));

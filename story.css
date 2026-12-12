@@ -188,3 +188,38 @@
 #school .start-book small,#school .next-book small{color:#146056}
 #school .start-book span{font-size:13px}
 #school .next-book strong{font-size:19px}
+
+/* The clue occupies the space between the title and the prose. On small
+   screens use a shorter crop, keeping the speaker and the page controls. */
+#school.reading article.has-clue {background:#101326;min-height:0}
+#school .has-clue .book-heading {flex:none;padding:6px 16px 8px;background:#191e37}
+#school .has-clue .reading-panel {flex:none;padding-top:6px;background:#101326}
+#school .clue-window {position:relative;overflow:hidden;flex:1 0 132px}
+#school .clue-cell {
+ position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);
+ width:calc(100% + 6px);background-repeat:no-repeat;
+ mask-image:linear-gradient(transparent,#000 7%,#000 93%,transparent);
+}
+#school .clue-window::after {
+ content:"";position:absolute;inset:0;
+ background:linear-gradient(#191e37,transparent 12%,transparent 88%,#101326);
+}
+#school .clue-clock {
+ position:absolute;left:55.25%;top:53.1%;width:21.8%;aspect-ratio:1;
+ transform:translate(-50%,-50%) rotate(-7deg) scaleX(.94);
+ border-radius:50%;box-shadow:inset 1px 1px 4px #633215;
+ background:radial-gradient(circle,#57312a 5%,transparent 7%),
+ radial-gradient(circle,#ffe7c6 51%,transparent 53%),
+ repeating-conic-gradient(#875845 -2deg 2deg,transparent 2deg 28deg),#efc38e;
+}
+#school .clue-clock::before,#school .clue-clock::after {
+ content:"";position:absolute;left:47.5%;bottom:50%;width:5%;height:31%;
+ transform-origin:center bottom;transform:rotate(206deg);background:#45252c;border-radius:9px;
+}
+#school .clue-clock::after {height:41%;transform:rotate(312deg);width:4%;left:48%}
+@media(max-height:680px){
+ #school .has-clue .book-heading {padding-block:4px;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+ #school .has-clue .book-heading h2 {font-size:17px;margin:0}
+ #school .has-clue .novel {margin:6px 0 9px}
+ #school .has-clue .clue-window {flex-basis:106px}
+}

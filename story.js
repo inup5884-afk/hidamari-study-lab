@@ -259,15 +259,65 @@
    }
    return out;
  }
+ // The clue is shown on the page where it enters the story. Endings and
+ // alternate chapters keep their own scene instead of borrowing the main clue.
+ const openings=[
+   ['目覚まし時計',/目覚まし時計|六時五十二分/],['水たまりに浮かぶ月',/水たまり/],
+   ['返却口の貸出カード',/貸出カード/],['銀の月の本',/銀の月/],
+   ['放送室の葉書',/葉書/],['トラックのバトン',/バトン/],
+   ['決勝線のストップウォッチ',/時計が滑り落ちた/],['予定が並ぶ手帳',/手帳/],
+   ['手作りのプラネタリウム',/プラネタリウム/],['空っぽの額縁',/額縁/],
+   ['机の中の黒い切符',/黒い切符/],['靴箱の前の銀色のチケット',/チケット/],
+   ['封筒に残った種',/種が一粒/],['中庭の石に伸びる影',/中庭の古い石/],
+   ['青い傘の手紙',/青い傘/],['赤い絵の具と金の紙',/金の紙/],
+   ['花壇の空色の封筒',/空色の封筒/],['理科室の空き缶',/からっぽの缶/],
+   ['会長の金の校章',/校章/],['昇降口のスピーカー',/下校のチャイム/],
+   ['桜色のリボンのアルバム',/アルバム/]
+ ];
+ function clueFor(ch,text,idx){
+   const n=book.chapters.indexOf(ch);
+   if(n<0)return null;
+   if(book===first){
+     const scene=[
+       [0,/去年の学園祭|体育館でマイク|^こつ、こつ。/,'去年の学園祭のマイク'],
+       [0,/窓際の譜面台|青いひも|表紙をそっと/,'窓際の譜面台に青いひも'],
+       [1,/宝探しの地図|赤い丸/,'温室に丸のついた地図'],
+       [2,/私が持ってきたの|角から青いインク/,'温室で楽譜を見つめるルナ'],
+       [3,/三つのダイヤル/,'放送室の黒いケース'],
+       [4,/木箱の上/,'舞台袖で合図を返すルナ']
+     ];
+     const slot=scene.findIndex(([part,match])=>n===part&&match.test(text));
+     return slot<0?null:['score-clues',2,slot,scene[slot][2]];
+   }
+   const i=books.indexOf(book)-1;
+   if(n!==0||idx>4||!openings[i]?.[1].test(text))return null;
+   const [sheet,cols,slot]=i<6?['clues-02',2,i]:i<12?['clues-08',2,i-6]:['clues-14',3,i-12];
+   return [sheet,cols,slot,openings[i][0]];
+ }
+ function addClue([sheet,cols,slot,alt]){
+   body.classList.add('has-clue');
+   const frame=add('div','','clue-window');
+   frame.setAttribute('role','img');frame.setAttribute('aria-label',alt);
+   const cell=add('div','','clue-cell',frame);
+   cell.style.backgroundImage='url("home/scenes/'+sheet+'.webp")';
+   cell.style.backgroundSize=cols*100+'% 300%';
+   cell.style.backgroundPosition=(slot%cols)*100/(cols-1)+'% '+Math.floor(slot/cols)*50+'%';
+   cell.style.aspectRatio=cols===2?'1683 / 1402':'1';
+   if(sheet==='clues-02'&&slot===0){
+     // Keep the hands at 6:52, the time the reader needs for the first puzzle.
+     add('span','','clue-clock',cell);
+   }
+ }
  function illustrated(ch,lines,idx,move,next,label,partnerPage=false){
    const pages=pagesFor(lines);
    const text=pages[idx];
-   const picture=sceneAsset(ch.scene);
+   const clue=clueFor(ch,text,idx);
    modal.classList.add('reading');
-   body.style.backgroundImage='url("'+picture+'")';
+   if(!clue)body.style.backgroundImage='url("'+sceneAsset(ch.scene)+'")';
    const banner=add('div','','book-heading');
    add('small',ch.scene+'　 ·　'+(idx+1)+' / '+pages.length,'',banner);
    add('h2',ch.title,'',banner);
+   if(clue)addClue(clue);
    const panel=add('div','','reading-panel');
    const tag=add('div','','speaker',panel);
    if(partnerPage&&idx===pages.length-1)tag.append(stamp(partner),name(partner)+'の手がかり帳');

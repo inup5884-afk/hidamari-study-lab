@@ -1361,7 +1361,9 @@
     currentPackItem=runItems[questionIndex];currentCorrect=currentPackItem.answer;
     resetQuestionHintState();
     renderQuestionEyebrow(singlePackReviewIds.has(currentPackItem.id),singlePackCheckIds.has(currentPackItem.id));
-    renderPrompt(currentPackItem.prompt);setText(answer,currentPackItem.category&&!categoryIsAnswerClue(currentPackItem)?currentPackItem.category:'答えを選ぼう');
+    renderPrompt(currentPackItem.prompt);
+    window.StudyFigures?.present(currentPackItem);
+    setText(answer,currentPackItem.category&&!categoryIsAnswerClue(currentPackItem)?currentPackItem.category:'答えを選ぼう');
     return presentNumericChoices(currentPackItem,items,Math.random);
   }
   function presentNumericChoices(item,pool,random,disableBalance=false,forceFour=false){
@@ -1539,6 +1541,7 @@
   }
   function openQuestion(index){
     if(ended||index>=questionLimit)return;
+    if(mode!=='singlePack')window.StudyFigures?.present(null);
     examClock.hidden=!timedExam();
     examEnd=performance.now()+examSeconds*1000;
     setText(examClock,'残り '+examSeconds+' 秒');
@@ -1662,6 +1665,7 @@
     }else if(mode==='singlePack'){
       answered++;wrong++;combo=0;speedGain=0;noteRunMiss(currentPackItem.id);
       queueItemAttempt(currentPackItem.id,false,expired);
+      window.StudyFigures?.present(currentPackItem,true);
       if(!expired){const reveal=`正解: ${answerDisplay(currentPackItem)}${shortExplanation(currentPackItem)?' · '+shortExplanation(currentPackItem):''}`;setText(answer,reveal)}
       setFeedback(expired?'× 時間切れ':'× ミス',expired);updateScore();
     }else{
@@ -1693,6 +1697,7 @@
     const jikkuri=isJikkuriPace(),kind=correct?'correct':'wrong';
     if(jikkuri)beginAnswerReview(kind,correct?650:Infinity);
     else playFeedbackSfx(kind);
+    if(mode==='singlePack')window.StudyFigures?.present(currentPackItem,true);
     if(correct){
       combo++;bestCombo=Math.max(bestCombo,combo);updateScore();setFeedback('○ 正解');b.classList.add('correct');showJudgement('correct',b);
       if(window.QuizStage?.isActive())setRunOrQuizIdle();
@@ -2031,6 +2036,7 @@
     finalSpellingMissWord=mode==='spelling'&&currentWord&&wordHadError?currentWord:null;
     setProgress(100);$('resultAccessoryToast').hidden=true;$('resultQuizStageToast').hidden=true;$('resultRoomToast').hidden=true;lastBeat=chart.lengthBeats;closeAudio();
     root.dataset.state='results';
+    window.StudyFigures?.review(mode==='singlePack'?runItems.slice(0,questionLimit):[],runMissedItemIds);
     resultScreen.querySelector('.eyebrow').textContent=paceCategory==='entrance'?'高校入試 · 採点結果':'学習結果';
     const reaction=$('resultReaction');
     const happy=score>0&&score>=wrong;
@@ -2180,6 +2186,7 @@
     if(explanation){const p=document.createElement('p');p.textContent=explanation;box.append(p)}else box.textContent='この問題の ポイントを 思い出してみよう。';
     $('retryExplainPanel').hidden=false;$('retrySummaryPanel').hidden=true;
     retryRoundScreen.hidden=false;
+    window.StudyFigures?.retry(item);
     resultScreen.hidden=true;
     root.dataset.state='retry';
     pauseButton.hidden=true;
@@ -2193,6 +2200,7 @@
     resetQuestionHintState();
     currentPackItem=item;currentCorrect=item.answer;
     renderPrompt(item.prompt);
+    window.StudyFigures?.present(item);
     setText(answer,item.category&&!categoryIsAnswerClue(item)?item.category:'答えを選ぼう');
     const choices=presentNumericChoices(item,items,Math.random,false,true);
     root.dataset.choiceStartMs=String(performance.now());
@@ -2268,6 +2276,7 @@
     }
     retryAnswerActive=false;
     registerTashikameForRetryItem(item);
+    window.StudyFigures?.present(item,true);
     retryQueueIndex++;
     clearRetryAdvanceTimer();
     retryAdvanceTimer=window.setTimeout(()=>{
@@ -2988,6 +2997,7 @@
     }finally{if(timeoutId)clearTimeout(timeoutId);if(!committed)attempt.discard()}
   }
   function resetRun(){
+    window.StudyFigures?.present(null);
     jikkuriReview=null;jikkuriNextButton.hidden=true;
     cancelFinishCheer();
     clearSmallCheer();

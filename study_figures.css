@@ -1,0 +1,96 @@
+/* Each diagram stays with its prompt inside the scrollable notebook.
+   The four choices and the next button keep their original hit areas. */
+#game .panel.with-figure {
+  justify-content:safe center !important;
+  overflow-y:auto !important;
+  overscroll-behavior:contain;
+  gap:4px !important;
+  padding:23px 10px 9px !important;
+  scrollbar-width:thin;
+}
+/* Timed mode already reserves the hint row on .choices. */
+#game[data-study-pace="jikkuri"] .panel.with-figure {margin-bottom:42px !important}
+#game .panel.with-figure #examClock {
+  position:sticky;z-index:1;top:-18px;
+  font-size:14px;margin:0 auto 2px;padding:1px 11px;
+}
+#game .panel.with-figure :is(#question,#answer) {
+  flex:none !important;min-height:0 !important;max-height:none !important;
+  width:100%;margin:0 !important;overflow:visible !important;
+  font-size:clamp(17px,4.8vw,22px) !important;line-height:1.4 !important;
+  white-space:pre-line;overflow-wrap:anywhere;
+}
+#game .panel.with-figure #answer {
+  font-size:clamp(14px,3.9vw,17px) !important;
+  line-height:1.5 !important;
+}
+#game .panel.with-figure.figure-given #answer {display:none !important}
+#game .study-figure {
+  box-sizing:border-box;flex:none;margin:6px auto;
+  padding:4px 0;width:min(100%,410px);
+  background:#fff;border:1px solid #c5ddea;border-radius:15px;
+  color:#23465b;text-shadow:none;text-align:center;overflow:hidden;
+}
+#game .study-figure svg {
+  background:radial-gradient(#dfecf4 .8px, transparent 1px) center / 15px 15px;
+  display:block;width:100%;height:auto;max-height:166px;
+  font-family:ZenRound,"Yu Gothic",sans-serif;
+}
+#game .study-figure .specimen {
+  background-size:400% 300%;background-repeat:no-repeat;
+  width:142px;max-width:65%;aspect-ratio:1;margin:auto;
+}
+#game .study-figure .fauna {background-image:url(home/fauna.webp)}
+#game .study-figure .flora {background-image:url(home/flora.webp);aspect-ratio:9/8}
+#game .study-figure figcaption {
+  background:#eff7fc;padding:6px 8px;margin:4px 0 -4px;
+  font:700 clamp(14px,3.8vw,16px)/1.45 ZenRound,sans-serif;
+  text-wrap:pretty;overflow-wrap:anywhere;
+}
+#game .panel.with-figure .study-figure {margin:2px auto}
+#game .panel.with-figure .study-figure svg {max-height:clamp(99px,18svh,162px)}
+#game .panel.with-figure .specimen {width:clamp(102px,18svh,168px)}
+#game[data-long-question="1"] .panel.with-figure #question {
+  font-size:clamp(16px,4.4vw,20px) !important;
+  line-height:1.4 !important;
+  text-align:start;
+}
+@media(max-height:680px){
+  #game .panel.with-figure {gap:2px !important;padding-bottom:5px !important}
+  #game .panel.with-figure #question {font-size:17px !important}
+  #game .panel.with-figure .study-figure {padding:0}
+  #game .panel.with-figure .study-figure figcaption {margin:0;padding:3px 5px}
+}
+#game #figureReview {
+  box-sizing:border-box;flex:none;width:100%;text-align:left;
+  color:#173d4d;background:#f5fbff;
+  border:2px solid #99c7de;border-radius:17px;
+  margin:10px 0;font-size:16px;overflow-wrap:anywhere;
+}
+#figureReview summary {
+  min-height:46px;padding:11px 12px;cursor:pointer;
+  color:#1b5371;text-align:center;font-weight:900;
+}
+#game .figure-pages {padding:8px 10px 12px;font-size:16px;line-height:1.5}
+#game .figure-pages p {font-size:inherit;color:inherit;margin:6px 0;white-space:pre-line}
+#game .figure-pages .explain {font-size:15px}
+#game .figure-pages :is(strong,b) {color:#06695f}
+#game .figure-pages .is-miss {color:#ab4317}
+#game #figureReview .figure-nav {display:flex;align-items:center;justify-content:space-between;padding:2px 9px;gap:4px}
+#game #figureReview button {
+  font:700 15px ZenRound,sans-serif;min-height:44px;
+  width:32%;background:white;color:#184b62;
+  border:2px solid #85bdcd;border-radius:12px;padding:4px;margin:0;
+  box-shadow:0 2px #85bdcd;
+}
+#game #figureReview button:disabled {opacity:.46}
+#game #figureReview button:active:not(:disabled) {transform:translateY(2px);box-shadow:none}
+
+#game .figure-jump {display:none}
+#game:is([data-state="playing"],.retry-answer-mode) .figure-jump:not([hidden]) {
+  display:block;position:absolute;bottom:calc(100% + 4px);left:3px;z-index:2;
+  padding:2px 9px;min-height:42px;border-radius:15px;border:2px solid #1c536b;
+  background:#def2ff;color:#123e58;box-shadow:0 2px #17475d;
+  font:800 14px ZenRound,sans-serif;cursor:pointer;touch-action:manipulation;
+}
+#game .figure-jump:active {transform:translateY(2px);box-shadow:none}

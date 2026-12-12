@@ -487,23 +487,31 @@
     }
     return layer;
   }
-  function roomCharacter(){
-    const saved=StudyProgress.readWardrobe(StudyProgress.read().state);
-    const figure=DressArt.posed(saved,selectedPose);
+  function roomCharacter(saved=StudyProgress.readWardrobe(StudyProgress.read().state),pose=selectedPose){
+    const figure=DressArt.posed(saved,pose);
     figure.dataset.roomId=saved.character;
     for(const [key,v] of Object.entries({width:360,height:380,x:220,y:44,class:'cr-room-cat'}))figure.setAttribute(key,v);
     return figure;
   }
-  function illustratedRoom(level,look) {
+  function backdrop(index){
+    return elSvg('image',{href:'home/rooms.png',width:1536,height:1024,
+      x:-4-(index%2)*768,y:-4-Math.floor(index/2)*512});
+  }
+  // Previews have an independent pose and must not affect the saved room.
+  function exampleFigure(room,look,pose,center,mood){
+    const figure=roomCharacter(look,pose);
+    figure.setAttribute('x',center-180);
+    figure.setAttribute('y',80);
+    if(mood)window.applyFaceMood(figure.querySelector('[data-head]'),look.character,look[look.character].hair,mood,elSvg);
+    room.append(floorShadow(figure),figure);
+  }
+  function illustratedRoom(level) {
     const index=scenes.reduce((i,scene,n)=>hasItem(level,scene.item)?n:i,0);
-    const scene=scenes[index];
     const room=elSvg('svg',{class:'cr-illustration',viewBox:'0 0 760 504','data-pose':selectedPose});
-    room.append(elSvg('image',{href:'home/rooms.png',width:1536,height:1024,
-      x:-4-(index%2)*768,y:-4-Math.floor(index/2)*512}));
-    const sprite=roomCharacter(look,scene.pose);
+    const sprite=roomCharacter();
     sprite.setAttribute('x',200);
     sprite.setAttribute('y',80);
-    room.append(sprite);
+    room.append(backdrop(index),sprite);
     const state=StudyProgress.read().state;
     RoomLife.decorate(room,state);
     sprite.before(floorShadow(sprite));
@@ -583,7 +591,7 @@
     function render(popIds) {
       if(illustrated){
         const scene=scenes.filter(row=>hasItem(currentLevel,row.item)).pop();
-        art.replaceChildren(illustratedRoom(currentLevel,currentLook));
+        art.replaceChildren(illustratedRoom(currentLevel));
         art.setAttribute('aria-label',scene.name+'・'+poses.find(p=>p.id===selectedPose).name);
         return;
       }
@@ -661,7 +669,7 @@
   }
 
   window.CatRoom = Object.freeze({
-    ITEMS,poses,
+    ITEMS,poses,backdrop,exampleFigure,
     mount,
     newItems,
     nextItem,

@@ -8,8 +8,8 @@
   <title>ひだまり学園</title>
   <link rel="preload" as="image" href="home/title.png">
   <link rel="icon" href="data:,">
-  <meta name="asset-version" content="20261212-v243">
-  <script defer src="check_release.js?v=2" data-release="2.4.3"></script>
+  <meta name="asset-version" content="20261212-v244">
+  <script defer src="check_release.js?v=2" data-release="2.4.4"></script>
   <script>
     const assetVersion=document.querySelector('meta[name="asset-version"]').content;
     for(const file of ['study.css','quiz_stage.css','parent_report.css','my_record.css','cat_room.css','home.css','catalog.css','preplay.css','postplay.css','play.css','wardrobe.css','paper.css','pack_art.css','stamps.css','gallery.css','motivation.css','campus.css','room_life.css','campus_shop.css','memory_cards.css','pair_coach.css']){document.write(`<link rel="stylesheet" href="${file}?v=${encodeURIComponent(assetVersion)}">`)}
@@ -65,7 +65,7 @@
 
   <section class="screen my-record-screen" id="myRecordScreen" hidden><button type="button" class="secondary my-record-back" id="myRecordBackButton">&#12418;&#12393;&#12427;</button><div class="card my-record-card"><div id="myRecordContent" aria-live="polite"></div></div></section>
 
-  <section class="screen cat-room-screen" id="catRoomScreen" hidden aria-labelledby="catRoomTitle"><div class="card cat-room-card"><p class="eyebrow">&#12524;&#12505;&#12523;&#12364; &#12354;&#12364;&#12427;&#12392; &#12408;&#12420;&#12364; &#12395;&#12366;&#12420;&#12363;&#12395;</p><h1 id="catRoomTitle">&#12397;&#12371;&#12398; &#12408;&#12420;</h1><p class="cat-room-days" id="catRoomDays" aria-live="polite"></p><div id="campusStatus"></div><div id="catRoomArt"></div><div id="roomPoses" role="group" aria-label="ポーズ"></div><button type="button" class="secondary" id="roomWardrobe">キャラを選ぶ</button><div id="catRoomNext"></div><button type="button" class="secondary" id="roomStyle">家具と着せ替えを見る</button><button class="secondary" id="catRoomBackButton" type="button">&#25945;&#31185;&#36984;&#25246;&#12408; &#12418;&#12393;&#12427;</button></div></section>
+  <section class="screen cat-room-screen" id="catRoomScreen" hidden aria-labelledby="catRoomTitle"><div class="card cat-room-card"><p class="eyebrow">&#12524;&#12505;&#12523;&#12364; &#12354;&#12364;&#12427;&#12392; &#12408;&#12420;&#12364; &#12395;&#12366;&#12420;&#12363;&#12395;</p><h1 id="catRoomTitle">&#12397;&#12371;&#12398; &#12408;&#12420;</h1><p class="cat-room-days" id="catRoomDays" aria-live="polite"></p><div id="campusStatus"></div><div id="catRoomArt"></div><div id="roomPoses" role="group" aria-label="ポーズ"></div><div class="room-tools"><button type="button" class="secondary" id="roomWardrobe">キャラを選ぶ</button><button type="button" id="roomExamplesOpen" aria-haspopup="dialog"><svg aria-hidden="true" viewBox="0 0 28 28" fill="#fff" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M2 7l18-4 4 18-18 4z"/><rect x="7" y="6" width="19" height="18" rx="3"/><circle cx="13" cy="12" r="2" fill="#ffd574"/><path d="M8 21l6-5 3 2 4-5 4 6v2H8z" fill="#6ce0c4"/></svg>部屋の作例</button></div><div id="catRoomNext"></div><button type="button" class="secondary" id="roomStyle">家具と着せ替えを見る</button><button class="secondary" id="catRoomBackButton" type="button">&#25945;&#31185;&#36984;&#25246;&#12408; &#12418;&#12393;&#12427;</button></div></section>
 
   <section class="screen parent-screen" id="parentScreen" hidden><button type="button" class="secondary parent-back" id="parentBackButton">&#25945;&#31185;&#36984;&#25246;&#12408;&#25147;&#12427;</button><div class="card parent-card"><p class="eyebrow">&#12362;&#12358;&#12385;&#12398;&#20154;&#29992;</p><h1>&#23398;&#32722;&#12398;&#35352;&#37682;</h1><p id="parentPasswordResetNotice" class="parent-password-reset-notice" role="status" aria-live="polite" hidden></p><button type="button" class="secondary" id="changeProfileName">&#21517;&#21069;&#12434;&#22793;&#12360;&#12427;</button><div class="parent-dashboard" id="parentDashboard" aria-live="polite"></div><section class="parent-io"><h2>&#35352;&#37682;&#12398;&#20445;&#23384;</h2><p>&#12371;&#12398;&#31471;&#26411;&#12398;&#35352;&#37682;&#12434;&#12501;&#12449;&#12452;&#12523;&#12395;&#20445;&#23384;&#12375;&#12383;&#12426;&#12289;&#20837;&#12428;&#26367;&#12360;&#12383;&#12426;&#12391;&#12365;&#12414;&#12377;&#12290;</p><p id="parentScreenMessage" class="subtle" role="status" aria-live="polite"></p><button type="button" class="secondary" id="exportProgressFromParent" disabled>&#35352;&#37682;&#12434;&#26360;&#12365;&#20986;&#12377;</button><button type="button" class="secondary" id="importProgressFromParent">&#35352;&#37682;&#12434;&#35501;&#12415;&#36796;&#12416;</button><button type="button" class="secondary" id="restoreBeforeImportFromParent" hidden>読み込む前の記録に戻す</button><input id="importProgressFile" type="file" accept="application/json,.json" hidden></section><footer class="version-label">ver &#12540;</footer></div></section>
 
@@ -97,17 +97,17 @@
 <script src="friend_hair.js?v=20261212-v240"></script>
 <script src="hair_masks.js?v=20261212-v240"></script>
 <script src="face_moods.js?v=20261212-v240"></script>
-<script src="character_tails.js?v=20261212-v240"></script>
-<script src="wearables.js?v=20261212-v243"></script>
-<script src="dress_art.js?v=20261212-v243"></script>
+<script src="character_tails.js?v=20261212-v244"></script>
+<script src="wearables.js?v=20261212-v244"></script>
+<script src="dress_art.js?v=20261212-v244"></script>
 <script src="wardrobe.js?v=20261212-v240"></script>
 <script src="progress.js?v=20261212-v240"></script>
 <script src="study_badges.js?v=20261212-v240"></script>
 <script src="run_goal.js?v=20261212-v240"></script>
 <script src="motivation.js?v=20261212-v240"></script>
 <script src="memory_cards.js?v=20261212-v240"></script>
-<script src="room_life.js?v=20261212-v243"></script>
-<script src="campus_shop.js?v=20261212-v240"></script>
+<script src="room_life.js?v=20261212-v244"></script>
+<script src="campus_shop.js?v=20261212-v244"></script>
 <script src="campus.js?v=20261212-v240"></script>
 <script src="partner_advice.js?v=20261212-v240"></script>
 <script defer src="gallery.js?v=20261212-v240"></script>
@@ -118,6 +118,9 @@
 <script>
   document.write('<script src="quiz_stage.js?v='+encodeURIComponent(document.querySelector('meta[name="asset-version"]').content)+'"><\/script>');
   document.write('<script src="cat_room.js?v='+encodeURIComponent(document.querySelector('meta[name="asset-version"]').content)+'"><\/script>');
+  for(const file of ['room_moments.js','room_examples.js']){
+    document.write('<script src="'+file+'?v='+encodeURIComponent(assetVersion)+'"><\/script>');
+  }
   document.write('<script src="study.js?v='+encodeURIComponent(document.querySelector('meta[name="asset-version"]').content)+'"><\/script>');
 </script>
 </body>

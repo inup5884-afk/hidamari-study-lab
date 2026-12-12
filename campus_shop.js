@@ -212,5 +212,5 @@
       if(receipt?.slot===slot)notice(section,receipt.text);
     }
   }
-  window.CampusShop={items,decorate,render};
+  window.CampusShop={items,decorate,render,illustration};
 })();

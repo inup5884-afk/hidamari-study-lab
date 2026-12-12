@@ -1,0 +1,81 @@
+/* Hand-stitched toys, with one big touch surface per game. */
+:root{--cocoa:#64382b;--honey:#ffbd50;--paper:#fff8e9;--candy:#eb735a;--seam:rgba(255,255,255,.76)}
+#arcade:is(.pair,.link,.catch) .arcade{padding-inline:clamp(10px,3vw,26px);gap:0;--well:rgba(132,80,54,.2)}
+#arcade:is(.pair,.link,.catch) #arcBoard{position:relative;isolation:isolate;margin-block:auto;touch-action:none;user-select:none}
+#arcade:is(.pair,.link,.catch) #arcHelp{margin-top:auto;line-height:1.5;max-width:100%;font-size:clamp(13px,3.7vw,19px);text-wrap:balance}
+#arcade:is(.pair,.link,.catch) #arcHint{color:var(--cocoa);font-size:clamp(11px,3.1vw,15px);text-wrap:balance}
+#arcade #arcBoard :focus-visible{outline:3px solid #5023a6;outline-offset:-1px}
+.pair .arcade{background:linear-gradient(#ffe2c8de,#fff1c9d7,#ffc487ef),url(../garden.png) center/cover}
+.pair #arcBoard{grid-template-columns:repeat(3,1fr);grid-template-rows:repeat(4,1fr);width:min(100%,51dvh);aspect-ratio:3/4;gap:2%;padding:1%;perspective:1200px}
+#arcBoard .memo{background:none;border:none;padding:0;position:relative;width:100%;height:100%;border-radius:20%;min-width:0;min-height:0;touch-action:none}
+.memo span,.memo i,.memo em{display:grid;place-items:center;position:absolute;inset:0;border-radius:inherit}
+.memo span{transition:transform .27s cubic-bezier(.2,.7,.35,1.25);transform-style:preserve-3d}
+.memo i,.memo em{-webkit-backface-visibility:hidden;backface-visibility:hidden;border:3px solid white;box-shadow:0 4px #bc685a,0 7px 8px #77361e26;background:repeating-linear-gradient(45deg,#fff2 0 6px,transparent 6px 12px),linear-gradient(135deg,#ffb09c,#f98087)}
+.memo i:before{content:'';position:absolute;inset:5%;border-radius:16%;border:2px dashed #fff4cf}
+#arcBoard .memo i img{width:52%;transform:rotate(-13deg);filter:saturate(.8) brightness(1.11)}
+.memo em{transform:rotateY(180deg);background:var(--paper);box-shadow:0 4px #d98550}
+.memo em img{width:98%}
+.memo.faceUp span{transform:rotateY(180deg)}
+.memo.paired em{background:#ddffec;box-shadow:0 4px #7dbba0}
+.memo.paired em:after{content:'✓';position:absolute;bottom:3%;right:3%;background:#41b686;color:white;border-radius:50%;font:900 15px/1.25 sans-serif;width:20px}
+.link .arcade{background:linear-gradient(#fae5f3dd,#fff2d9e8,#d2baffee),url(../garden.png) center/cover}
+.link #arcFill{background:linear-gradient(90deg,#8969da,#f283b5)}
+#linkBuddy{display:flex;align-items:center;justify-content:center;position:relative;gap:6px;width:100%;height:clamp(48px,14dvh,148px);margin-top:auto}
+#linkBuddy img{height:100%;max-width:36%;object-fit:contain;filter:drop-shadow(0 4px 2px #843f7720)}
+#linkBuddy div{display:flex;gap:4px;background:#9f6d9a66;padding:8px 10px;border-radius:28px;border:2px solid white}
+#linkBuddy i{width:clamp(12px,3.7vw,19px);aspect-ratio:1;border-radius:50%;background:#85588577;box-shadow:inset 0 2px 2px #3e153760}
+#linkBuddy i.full{background:linear-gradient(#fffdb5,#ffb845);box-shadow:0 2px #d88337,0 0 6px #ffed94}
+#arcade.link #arcHelp{margin-top:8px}
+#arcade.link #arcBoard{width:min(97%,58dvh)}
+@media(max-height:760px){#linkBuddy{height:8dvh}#arcade.link #arcBoard{width:min(97%,53dvh)}}
+@media(orientation:landscape) and (max-height:545px){#linkBuddy{display:none}#arcade.link #arcBoard{width:min(98%,74dvh)}}
+.link #arcBoard{grid-template-columns:repeat(5,1fr);grid-template-rows:repeat(5,1fr);width:min(97%,61dvh);aspect-ratio:1;background:#8665a888;border-radius:9%;outline:5px solid #fff4ee;box-shadow:0 7px 0 4px #8663b767, inset 0 4px 8px #603b7b48;overflow:hidden}
+#arcBoard .linkCell{background:none;box-shadow:none;width:100%;height:100%;min-height:0;min-width:0;display:grid;place-items:center;padding:0;position:relative;border:0;touch-action:none}
+.linkCell:before{content:'';position:absolute;inset:4%;border-radius:50%;background:radial-gradient(ellipse at 50% 70%,#fff4,#fff8);box-shadow:inset 0 2px 3px #54346c2b}
+.linkCell img{width:90%;z-index:2;filter:drop-shadow(0 3px 1px #6d405b38)}
+#arcBoard .linkCell.joined:before,#arcBoard .linkCell.preview:before{background:#ffda67;box-shadow:inset 0 0 0 3px #fff8c8,0 0 10px #ffde56}
+.linkCell.clue:before{outline:3px dashed white;background:#fff8ad;animation:guiding 1.25s infinite}
+@keyframes guiding{50%{scale:.86;rotate:25deg}}
+.linkCell.poof img{animation:popAway .23s both}
+@keyframes popAway{50%{scale:1.17}100%{scale:.08;opacity:0}}
+.link #arcBoard svg{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;z-index:1}
+#yarn{stroke:#fff17b;fill:none;stroke-width:4;stroke-linecap:round;stroke-linejoin:round;filter:drop-shadow(0 1px 0 #b76b4f)}
+.link #arcHint{display:flex;align-items:center;justify-content:center;gap:9px;max-width:100%}
+#linkHint{font-size:13px;white-space:nowrap;color:#74446b;background:#fff8e9;box-shadow:0 3px #af86ab;padding:4px 12px}
+.catch .arcade{background:linear-gradient(#91d8f9,#ebfdff 63%,#9fe2db)}
+.catch #arcFill{background:linear-gradient(90deg,#2db8b4,#f5cf5f)}
+#arcade.catch #arcBoard{display:block;overflow:hidden;flex:1;width:100%;margin:5px 0 2px;border-radius:32px;border:3px solid white;background:radial-gradient(circle at 80% 14%,#fff7b2 6%,#fff4ac45 6.5%,transparent 20%),linear-gradient(#76cefd,#fff5d2 91%);box-shadow:0 4px #569bac66;cursor:grab}
+.catch #arcBoard:active{cursor:grabbing}
+#arcade.catch #arcBoard.rush{background:radial-gradient(circle at 80% 14%,#fff9bb 6%,#fff9b342 7%,transparent 20%),linear-gradient(#fca5bd,#ffdf7a,#ffebb7)}
+.puff{position:absolute;width:25%;height:5%;border-radius:60px;background:#ffffffb0;filter:drop-shadow(0 4px 0 #93d9ef4d)}
+.puff:before,.puff:after{content:'';position:absolute;bottom:12%;left:12%;width:45%;aspect-ratio:1;border-radius:50%;background:inherit}
+.puff:after{width:35%;left:51%}.p1{top:20%;left:-5%}.p2{top:44%;right:7%;scale:.7}.p3{top:58%;left:15%;scale:.43}
+.waterline{position:absolute;inset:90% 0 0;z-index:-1;background:linear-gradient(#83d6dd,#4eb7c2)}
+.waterline:before{content:'';position:absolute;inset:-10px 0 auto;height:20px;background:radial-gradient(ellipse at 50% 100%,#83d6dd 66%,transparent 70%) 0 0/46px 20px repeat-x}
+.shoal img{position:absolute;width:15%;max-height:17%;object-fit:contain;translate:-50% -50%;filter:drop-shadow(0 4px 1px #43728d50)}
+.shoal img.shiny{width:18%;filter:drop-shadow(0 0 8px #f59517)}
+.bask{width:29%;height:11%;position:absolute;top:82%;left:50%;transform:translateX(-50%);transform-origin:center bottom;pointer-events:none}
+.bask>img{position:absolute;bottom:61%;left:0;width:100%;height:140%;object-fit:contain;object-position:bottom}
+.bask>div{position:absolute;inset:0 0 3%;border:3px solid #975331;border-radius:13px 13px 48% 48% / 15% 15% 75% 75%;background:repeating-linear-gradient(45deg,#9c511a25 0 5px,transparent 5px 10px),repeating-linear-gradient(-45deg,#ffd78288 0 4px,transparent 4px 8px),linear-gradient(#ffcb6a,#d0763b);box-shadow:0 5px #38507238}
+.bask>div:before{content:'';position:absolute;top:-9%;inset-inline:-7%;height:21%;border-radius:20px;background:#efa658;border:2px solid #955333;box-shadow:inset 0 2px #ffe7b1}
+.bask>div img{position:relative;height:77%;top:17%;max-width:45%;object-fit:contain}
+.readyFish{position:absolute;top:17%;inset-inline:0;display:grid;justify-items:center;color:#76412d;font-size:clamp(16px,4vw,22px);text-shadow:0 2px white}
+.readyFish img{width:28%;animation:bobFish 1.5s infinite alternate}
+@keyframes bobFish{from{translate:-30% -3%;rotate:-8deg}to{translate:30% 3%;rotate:8deg}}
+@media(max-height:700px){
+ #arcade:is(.link,.catch,.pair) #arcHelp{padding:6px 9px;font-size:13px}
+ .pair #arcBoard{width:min(95%,45dvh)}
+}
+@media(orientation:landscape) and (max-height:545px){
+ #arcade:is(.pair,.link,.catch) .arcade{display:grid;grid-template-columns:40% 58%;grid-template-rows:auto auto auto 1fr 1fr;column-gap:2%;padding:5px 12px}
+ #arcade:is(.pair,.link,.catch) .arcHead{grid-column:1 / 3}
+ #arcade:is(.pair,.link,.catch) #arcBoard{grid-column:2;grid-row:2 / 6}
+ #arcade:is(.pair,.link,.catch) #arcHelp{margin:auto;font-size:12px}
+ #arcade:is(.pair,.link,.catch) #arcHint{margin:auto;font-size:11px;flex-wrap:wrap}
+ .pair #arcBoard{width:min(100%,99dvh);grid-template-columns:repeat(4,1fr);grid-template-rows:repeat(3,1fr);aspect-ratio:4/3}
+ .link #arcBoard{width:min(98%,74dvh);justify-self:center}
+ #arcade.catch #arcBoard{height:98%}.bask{width:27%}
+ .puff:before,.puff:after{max-height:200%}
+}
+.reduced-motion .memo span{transition:none}
+@media(prefers-reduced-motion:reduce){.linkCell.clue:before,.readyFish img{animation:none}}

@@ -1,0 +1,873 @@
+'use strict';
+(async function () {
+  const $ = id => document.getElementById(id);
+  const {JUMP, FISH, BELL, STAR, arrange, validChart, isMilestone}=HidamariScatter;
+  // Preserve the song IDs used by the existing best-score store.
+  const screenIds={'sun-step':'ohisama-step','nap-musicbox':'ohiru-orugoru'};
+  const audioIds={'ohisama-step':'sun-step','ohiru-orugoru':'nap-musicbox'};
+  const songs=[...HidamariScreens.songs,
+    {id:'nekojarashi-polka',title:'ねこじゃらしポルカ',sub:'こかげで はずむリズム',bpm:132,length:'60秒',colors:['#b7ca81','#849550']},
+    {id:'ameagari-waltz',title:'あめあがりワルツ',sub:'水たまりに きらきら',bpm:90,length:'76秒',colors:['#9bd1e5','#659bb3']},
+    {id:'yoru-no-sakana-matsuri',title:'よるのさかなまつり',sub:'ちょうちんの下で おどろう',bpm:112,length:'69秒',colors:['#e6a08c','#af6f7c']}];
+  const canvas=$('lane'), screens=$('screens'), playfield=$('playfield'), playHud=$('playHud');
+  const reducedControl=$('reduced'), comboDisplay=$('comboDisplay'), comboNode=$('combo').firstChild;
+  const scoreNode=$('playScore').firstChild, judgeElement=$('judgement'), judgeCode=$('judgeCode').firstChild;
+  const countNode=$('count').firstChild, safeProbe=$('safeProbe'), arrivalNode=$('arrival').firstChild;
+  const friendNode=$('friendCount').firstChild;
+  const playData=playHud.dataset, playClasses=playHud.classList, comboData=comboDisplay.dataset, comboStyle=comboDisplay.style;
+  const comboStrings=Array.from({length:1025},(_,i)=>String(i));
+  const scoreFormat=new Intl.NumberFormat('ja-JP');
+  const codes=['','PERFECT','GOOD','MISS','JUMP!'];
+  const tiers=['base','c10','c25','c50','c100'];
+  const pops=['combo-pop-a','combo-pop-b'], shakes=['combo-tier-a','combo-tier-b'], breaks=['combo-puff-a','combo-puff-b'];
+  const frameTimes=new Float64Array(4), frameDelta=new Float64Array(1);
+  const reactionTimes=new Float64Array(2), displayTimes=new Float64Array(2), feverTimes=new Float64Array(2);
+  const pendingIndices=new Uint16Array(1024), pendingCodes=new Uint8Array(1024);
+  let pendingCount=0, samplingInput=false;
+  const feedbackTimes={finalReactionUntil:-Infinity};
+  let stageDirty=true,frameRequest=0,cheering=false;
+  let audio=null,output=null,calibration=null,tutorial=null,clock=null,source=null,chart=null,judge=null,times=null,countSources=[],playbackToken=0;
+  let selectedSong='hidamari-stroll',selectedDiff='normal',state='title',calReturn='title',tutorialDoneInSession=false;
+  let combo=0,maxCombo=0,perfectStreak=0,comboBreaks=0,tier=0,lastCount=-1,sounds=0;
+  let stage,screen,charts,marks,marksPending,pattern,nonFeverNotes,catSelect,profiles,previews,faceImages,arrivalMessages;
+  const scoreBuffer=new Float64Array(1);
+  let currentLength=0,baseTotal=0,scoreDirty=false,lastJoinPhrase=0,arrivalUntil=0;
+  let fever=false,feverPainted=false,glowUntil=0,simulating=false;
+  let sfxReady=null,sfxAvailable=false,lastMiss=-Infinity,countStart=0,countEnd=0;
+  const joinedCats=new Uint8Array(5);
+  let testJudgements=null,manualTest=false;
+
+  const sfxToggle=$('sfxEnabled'); let sfxOn=true; try{sfxOn=localStorage.getItem('hidamari.rhythm.sfx.v1')!=='0'}catch(_){} sfxToggle.checked=sfxOn;
+  sfxToggle.addEventListener('change',()=>{sfxOn=sfxToggle.checked;try{localStorage.setItem('hidamari.rhythm.sfx.v1',sfxOn?'1':'0')}catch(_){} if(!sfxOn){stopSfx();feel.stop()}});
+  let sfxSources=[]; function stopSfx(){for(const node of sfxSources){try{node.stop()}catch(_){}}sfxSources=[]}
+  function sfx(name,when){if(!sfxOn||simulating||!sfxAvailable||!audio||audio.state!=='running')return null;try{const node=HidamariSfx.play(name,when);sfxSources.push(node);node.onended=()=>{const i=sfxSources.indexOf(node);if(i>=0)sfxSources.splice(i,1)};return node}catch(_){return null}}
+  // Judgements can run inside the animation frame. Only store fixed-size data there;
+  // create Web Audio nodes in the next task, never in the rendering callback.
+  const soundKinds=new Uint8Array(2048), soundCombos=new Uint16Array(2048), soundNames=['','missSoft','confetti','meow','meow2'];
+  let soundCount=0,pumpTimer=0;
+  function queueSound(kind,step){if(simulating||soundCount===soundKinds.length)return;soundKinds[soundCount]=kind;soundCombos[soundCount++]=step||0;}
+  function flushSounds(){if(state==='play'||state==='finishing')for(let i=0;i<soundCount;i++){const kind=soundKinds[i];if(kind>=5){if(sfxOn)HidamariMusic.hitNote(output,selectedSong,soundCombos[i],kind===5?'PERFECT':'GOOD')}else if(kind===1){const now=audio.currentTime;if(now-lastMiss>.22){lastMiss=now;sfx(soundNames[kind])}}else sfx(soundNames[kind])}soundCount=0}
+  function clearSounds(){soundCount=0}
+  function score(){return Math.round(scoreBuffer[0]*1000000/baseTotal)}
+  function paintScore(){if(scoreDirty){scoreNode.nodeValue=scoreFormat.format(score());scoreDirty=false}}
+  const feverGoal=$('feverGoal');
+  let feverTarget=0;
+  function paintGoal(index){
+    const need=feverTarget-combo;
+    feverGoal.hidden=walking||Number.isFinite(feverTimes[0])||times.length-index-1<need;
+    if(feverGoal.hidden)return;
+    feverGoal.textContent='あと'+need+'コンボでフィーバー';
+    feverGoal.style.setProperty('--filled',Math.floor(combo*100/feverTarget)+'%');
+    feverGoal.classList.toggle('close',need<=5)
+  }
+  function paintFever(){
+    if(feverPainted!==fever){
+      playClasses.toggle('fever-active',fever);
+      feverPainted=fever;
+    }
+  }
+  function pump(){
+    if(soundCount)flushSounds();
+    paintScore();
+    paintFever();
+    if(state==='finishing')results();
+  }
+  function startPump(){if(!pumpTimer)pumpTimer=setInterval(pump,10)}
+  function stopPump(){if(pumpTimer){clearInterval(pumpTimer);pumpTimer=0}}
+  function resize(){
+    stageDirty=true;
+    if(marks)marks.resize(innerWidth,innerHeight,Math.min(devicePixelRatio,2),safeProbe.getBoundingClientRect());
+    requestFrame();
+  }
+  addEventListener('resize',resize);
+
+  function ensureMarks(){
+    return marksPending ||= HidamariMarks.load().then(atlas=>{
+      marks=HidamariMarks.create(canvas,atlas,$('landingBand'));
+      const badge=atlas.rects.stamp_combo_badge;
+      $('comboPaw').getContext('2d').drawImage(atlas.image,badge[0],badge[1],badge[2],badge[3],3,3,44,44);
+      resize();
+    }).catch(error=>{marksPending=null;throw error});
+  }
+  function ensurePreviews(){
+    return previews ||= HidamariFaces.previews(profiles,faceImages);
+  }
+
+  function unlock(){if(!audio){audio=new (window.AudioContext||window.webkitAudioContext)({latencyHint:'interactive'});const master=audio.createGain();master.connect(audio.destination);output={destination:master,get currentTime(){return audio.currentTime},get sampleRate(){return audio.sampleRate},createBufferSource:audio.createBufferSource.bind(audio),createOscillator:audio.createOscillator.bind(audio),createGain:audio.createGain.bind(audio),createBuffer:audio.createBuffer.bind(audio)};sfxReady=Promise.resolve().then(()=>HidamariSfx.init(output)).then(()=>{sfxAvailable=true},e=>{sfxReady=null;console.warn('効果音を準備できませんでした',e)});calibration=HidamariCalibration.mount($('calibration'),audio,null,master);tutorial=HidamariTutorial.mount($('tutorial'),audio,()=>calibration.values,master);$('tutorial').querySelector('.practice-skip').addEventListener('click',()=>$('tutorialDone').click());audio.addEventListener('statechange',()=>{if(audio.state==='interrupted'||audio.state==='suspended'){if(tutorial)tutorial.stop();if(calibration)calibration.stop();interrupt()}});if(navigator.mediaDevices)navigator.mediaDevices.addEventListener('devicechange',()=>{if(clock)clock.sync()})}return audio.resume()}
+  // A short walk is an independent mode. Long-song best scores stay separate.
+  const yard=$('yard'), key='hidamari.garden.v1', ids=songs.map(s=>audioIds[s.id]||s.id);
+  let walking=false,route=0,found=[],hits=0,rare=false,saveOK=true,group=1,leader=0,report='',newIds=[];
+  const garden={cats:[0],fish:0,items:[],runs:0,record:1,medals:[0,0,0,0,0,0],pop:0,echo:0,link:0,catch:0,pair:0,wear:-1,leader:0};
+  const paceNames=['リズムだけ','いつもの','ダッシュ'];
+  const paceInfo=['輪が光ったら、どこを押してもOK！','おもちゃが重なった輪をタップ！','途中から2連打も登場！ 成功率85%で王冠'];
+  const save=createGardenSave(key,garden,ok=>{saveOK=ok;$('notice').hidden=ok});
+  leader=garden.leader;
+  let walkPace=garden.pace;
+  const rareNames=['さくらもち','そらみるく','すみれ','はちみつ','わかば','あんず'];
+  const nameOf=i=>i<6?profiles[i].name:rareNames[i-6];
+  const portraitOf=i=>'<img src="'+stage.portraits[i]+'" alt="'+nameOf(i)+'">';
+  const seconds=i=>Math.round(beats(i)*60/songs[i].bpm);
+  function beats(i){const m=HidamariMusic.songs[ids[i]].meter;return m*Math.round(36*songs[i].bpm/60/m)}
+  const goods=[['毛糸玉',5,'🧶'],['お花の鉢',10,'🌷'],['ゆらゆら木馬',18,'🎠'],['いちごリボン',12,'🎀'],['おひさまのお花',25,'🌼'],['行進の王冠',45,'👑']];
+  goods.push(['摘みたていちご',18],['空色ちょうちょ',35],['星のおやすみ帽',60]);
+  let mini,miniType='',bonusTaps=0,freeUntil=-1;
+  const feel=createTouchFeedback({context:()=>audio,sound:()=>sfxOn&&!simulating,quiet:()=>reducedControl.checked});
+  const starsOf=bits=>[1,2,4].map(m=>bits&m?'★':'☆').join('');
+  let diary;const bestFor=kind=>garden[kind]||0;
+  function gameOpen(type){
+    unlock();state='mini';miniType=type;
+    $('yardDialog').hidden=true;yard.hidden=true;report='';newIds=[];
+    mini.start(type,leader)
+  }
+  const awardLine=(extra,news)=>(extra?'<div class="dailyPrize">うち、今日のお題 ＋'+extra+'匹</div>':'')+(news?'<div class="dailyPrize">'+news+'</div>':'');
+  async function miniFinish(type,title,points,earned,detail,levels){
+    const {better,extra,news}=await save.update(()=>{
+      const old=bestFor(type);garden[type]=Math.max(old,points);garden.fish+=earned;
+      return {better:points>old,...diary.finish(type)}
+    });
+    state='miniResult';yard.hidden=false;
+    const total=earned+extra,gained=awardLine(extra,news);
+    const targets=levels.map(x=>'<div class="'+(points>=x?'won':'')+'"><b>★</b>'+x+'点</div>').join('');
+    sheet(title,'<div class="summaryCat">'+portraitOf(leader)+'</div><strong class="pts">'+points+'点</strong><p>'+(better?'自己ベスト更新！　':'')+detail+'</p><div class="targets">'+targets+'</div><p>🐟 ＋'+total+'　　ベスト '+garden[type]+'点</p>'+gained+'<button class="sunBtn" data-encore>もう一度あそぶ</button><button data-return>お庭にもどる</button>');
+    report=total?'お魚を'+total+'匹もらったよ！':'一緒にあそんでくれてありがとう！';
+    feel.chime(3,true,better);sfx('stamp')
+  }
+  function setChallenge(){
+    const medal=garden.medals[route];
+    $('route').innerHTML='<span>'+songs[route].title+' · '+(garden.pace===1?seconds(route)+'秒':paceNames[garden.pace])+'</span><strong aria-label="コースの星">'+starsOf(medal)+'</strong> ›';
+    $('popMini').querySelector('small').textContent=garden.pop?'ベスト '+garden.pop+'点':'15秒でいっぱい割ろう';
+    $('echoMini').querySelector('small').textContent=garden.echo?'ベスト '+garden.echo+'点':'光った順にタップ';
+    for(const i of [0,1,2])$('headerCats').children[i].src=stage.portraits[[0,4,3][i]];
+    $('popIcon').src=miniIcons[2].toDataURL();diary.home()
+  }
+  let miniIcons;
+  function countMedals(){return garden.medals.reduce((sum,v)=>sum+(v&1)+((v>>1)&1)+((v>>2)&1),0)}
+  function renderMedals(mask){
+    return '<div class="targets">'+['特別なねこ','20匹の行進','10コンボ'].map((label,i)=>'<div class="'+(mask&(1<<i)?'won':'')+'"><b>★</b>'+label+'</div>').join('')+'</div>'
+  }
+  async function showWalkResult(){
+    const earned=Math.floor(hits/3)+bonus+bonusTaps;
+    let dashLine='';
+    const {extra,news,fresh,mask}=await save.update(()=>{
+      if(walkPace===2){
+        const rate=Math.floor(hits*100/times.length);
+        garden.dashBest[route]=Math.max(garden.dashBest[route],rate);
+        dashLine='<div class="dailyPrize">'+(rate>=85?'👑 ':'')+'ダッシュ '+rate+'％　ベスト '+garden.dashBest[route]+'％</div>'
+      }
+      newIds=found.filter(i=>!garden.cats.includes(i));
+      const mask=(rare?1:0)|(group===20?2:0)|(maxCombo>=10?4:0);
+      const old=garden.medals[route],fresh=mask&~old;
+      garden.medals[route]|=mask;
+      garden.cats.push(...newIds);garden.fish+=earned;garden.record=Math.max(garden.record,group);garden.runs++;
+      return {fresh,mask,...diary.finish('walk')}
+    });
+    const total=earned+extra,gained=awardLine(extra,news);
+    marks.clear();playHud.hidden=true;screens.hidden=true;yard.hidden=false;
+    const list=[leader,...found];sfx('stamp');feel.chime(0,true,!!fresh);
+    const nextAim=!rare?'12回成功か、ぴったり6回で'+rareNames[route]+'に会えるよ！':group<20?'おもちゃをもっと集めて20匹の行進をめざそう！':maxCombo<10?'あと一歩！ 10回連続で3つ星だよ':'3つ星！ みんなでお祝いだね！';
+    sheet(group+'匹でゴール！','<div class="dance">'+list.map(i=>'<div>'+portraitOf(i)+(newIds.includes(i)?'<b>NEW</b>':'')+'</div>').join('')+'</div><h3>'+(newIds.length?newIds.length+'匹がお庭に仲間入り！':fresh?'新しい星をゲット！':'おかえり、'+nameOf(leader)+'！')+'</h3>'+renderMedals(mask)+
+      '<p>'+nextAim+'</p><div class="tally">成功 '+hits+'　ぴったり '+judge.perfect+'　最高 '+maxCombo+'コンボ</div>'+
+      '<p class="profit">🐟 ＋'+total+'<small>通常 '+Math.floor(hits/3)+' ・ 金の魚 '+bonus+' ・ 虹タイム '+bonusTaps+'</small></p>'+gained+
+      dashLine+'<button class="sunBtn" data-return>みんなでお庭へ</button><button data-repeat>同じ曲でもう一度</button>');
+    report=(newIds.length?newIds.length+'匹が仲間入り！ ':'おかえり！ ')+'お魚を'+total+'匹もらったよ';
+  }
+  function warmUp(){
+    state='ready';
+    $('callKit').hidden=false;$('callPaw').disabled=false;$('callPaw').focus({preventScroll:true});
+    $('callPaw').querySelector('img').src=miniIcons[0].toDataURL();
+    $('goal').textContent=walkPace===1?'なかまを呼んで出発！':paceInfo[walkPace];
+    $('walkHelp').textContent='ピンクの肉球を押してね';
+    $('pause').disabled=true;$('abortWalk').hidden=false;
+    frameTimes[1]=0;frameTimes[3]=0;stage.draw(frameTimes,false,reducedControl.checked,currentLength,true);
+    // Load the music while the player tries the first press.
+    HidamariMusic.render(selectedSong).catch(()=>{});
+    marks.clear()
+  }
+  function callFriend(){
+    if(state!=='ready')return;
+    const b=$('callPaw'),rect=b.getBoundingClientRect();b.disabled=true;
+    feel.press(rect.left+rect.width/2,rect.top+rect.height/2,'great',miniIcons[0],0,{x:innerWidth/2,y:innerHeight*.46});
+    playHud.classList.remove('primed');$('callKit').hidden=true;$('abortWalk').hidden=true;
+    const friend=stage.react(1,[0,0],0,0,0,false,true);
+    
+    if(friend>=0){found.push(friend);group=2;joinedCats[0]=friend;$('crowd').textContent='行進 2匹';$('goal').textContent=nameOf(friend)+'が来たよ！';sfx('meow')}
+    $('walkHelp').textContent=walkPace===0?paceInfo[0]:'次は、輪が光ったらそこをタップ！';
+    stage.draw(frameTimes,false,reducedControl.checked,currentLength,true);
+    begin(true)
+  }
+  $('callPaw').addEventListener('pointerdown',e=>{if(e.button===0){e.preventDefault();callFriend()}});
+  $('callPaw').addEventListener('click',callFriend);
+  $('abortWalk').onclick=gardenHome;
+  function touchBeat(p,x,y){
+    const input=clock.inputTime(p),i=judge.cursor;
+    const targeted=walkPace===0||!Number.isFinite(x)||i<freeUntil;
+    if(judge.enqueue(input,targeted?NaN:x,targeted?NaN:y))sampleInput(x,y,input)
+  }
+  function tapResponse(index,code,x,y,input){
+    const gold=pattern.toys[index]===8,magic=index<freeUntil;
+    const song=HidamariMusic.songs[selectedSong];
+    const root=440*Math.pow(2,(song.rootMidi-69)/12);
+    const px=Number.isFinite(x)?x:marks.x[index],py=Number.isFinite(y)?y:marks.y[index];
+    const target={x:innerWidth*.5,y:innerHeight*.47};
+    feel.press(px,py,gold?'gold':code===1?'great':'good',marks.toys[pattern.toys[index]],combo%8,target,root);
+    stage.pat(input,(px/innerWidth-.5)*2,gold);
+    if(!reducedControl.checked)feel.spring($('streak'),.72);
+    if(magic)feel.spring($('loot'),.55)
+  }
+  function missedPress(input,x,y){
+    if(!Number.isFinite(x))return;
+    feel.press(x,y);
+    const i=judge.cursor;
+    if(i>=times.length)return;
+    const delta=times[i]-input;
+    if(delta<-.215||delta>.82)return;
+    if(walkPace===0||i<freeUntil){
+      $('walkHelp').textContent=delta>.215?'もう少し待って、光ったらどこでもタップ！':paceInfo[0];
+    }else $('walkHelp').textContent=delta>.215?'もう少し待ってね。輪が光ったらトン！':paceInfo[1];
+  }
+
+
+  function gardenHome(){
+    save.read();leader=garden.leader;use3D();
+    playbackToken++;stopPump();clearSounds();stopSource();stopSfx();marks?.clear();
+    $('abortWalk').hidden=$('callKit').hidden=$('readyLabel').hidden=true;$('pause').disabled=false;playHud.classList.remove('rainbow','primed');$('loadingCats').hidden=true;
+    state='garden';walking=false;$('prize').hidden=true;document.body.classList.remove('walk');
+    $('calOverlay').hidden=true;if(calibration)calibration.stop();for(const id of ['screens','playHud','title','catSelect','pauseOverlay','tutorialOverlay','songCal','yardBack'])$(id).hidden=true;
+    yard.hidden=false;$('meadow').inert=false;yard.scrollTop=0;
+    $('backSongs').textContent='曲えらび';
+    const count=garden.cats.length;
+    $('lawn').dataset.wear=garden.wear;
+    $('lawn').style.setProperty('--cols',count<=1?1:count<=4?2:count<=9?3:4);
+    $('lawn').innerHTML=garden.cats.map((i,j)=>'<button data-pet="'+i+'" class="pet '+(newIds.includes(i)?'fresh':'')+'" style="--delay:-'+j*.41+'s">'+portraitOf(i)+(i===leader&&garden.wear>=3?'<img class="pin" alt="" src="'+stage.pins[garden.wear-3]+'">':'')+'</button>').join('');
+    $('decor').innerHTML=garden.items.filter(i=>i<3).map(i=>'<span class="item item'+i+'">'+goods[i][2]+'</span>').join('');
+    $('book').textContent='ねこ図鑑 '+count+'/12';$('fish').textContent='🐟 '+garden.fish+'　おみせ';
+    $('speech').textContent=report||(!garden.runs?'おもちゃをタップして、ねこを20匹集めよう！':'ねこを押すと、先頭を選べるよ ♪');
+    setChallenge();
+    $('notice').hidden=saveOK; $('yardDialog').hidden=true;report='';newIds=[];
+  }
+  function sheet(title,content){$('meadow').inert=true;
+    $('sheetTitle').textContent=title;$('sheetBody').innerHTML=content;
+    $('yardDialog').hidden=false;$('sheetPanel').scrollTop=0;$('sheetClose').focus()
+  }
+  function catalog(){
+    sheet('ねこ図鑑　'+garden.cats.length+'/12','<p>おさんぽで出会ったねこを、お庭に連れて帰ろう。</p><div class="collection">'+
+      Array.from({length:12},(_,i)=>'<div class="'+(garden.cats.includes(i)?'known':'unknown')+'">'+portraitOf(i)+'<strong>'+nameOf(i)+'</strong><small>'+(i<6?'まちのねこ':'★ '+songs[i-6].title)+'</small></div>').join('')+'</div><p>★ は曲ごとの特別なねこ。12回成功か、ぴったり6回で会えるよ。</p><p>いちばん長い行進　'+garden.record+'匹</p>')
+  }
+  function shop(){
+    sheet('お庭のおみせ　🐟 '+garden.fish,'<p>集めたお魚で、お庭と先頭のねこを飾ろう！</p><div class="goods">'+goods.map(([n,c,e],i)=>{
+      const held=garden.items.includes(i),gear=i>=3;
+      const art=gear?'<img width="39" height="36" src="'+stage.pins[i-3]+'" alt="">':e;
+      const label=held?(gear?garden.wear===i?'はずす':'つける':'飾ったよ'):'🐟 '+c;
+      return '<button class="shopItem" data-buy="'+i+'" '+((held?!gear:garden.fish<c)?'disabled':'')+'><span>'+art+'</span>'+n+'<b>'+label+'</b></button>'
+    }).join('')+'</div>')
+  }
+  function routes(){
+    const buttons=paceNames.map((text,i)=>'<button data-pace="'+i+'" aria-pressed="'+(garden.pace===i)+'">'+text+'</button>').join('');
+    sheet('おさんぽコース','<nav class="tabrow">'+buttons+'</nav><p>'+paceInfo[garden.pace]+'</p>'+songs.map((s,i)=>'<button class="path" data-path="'+i+'" aria-pressed="'+(route===i)+'">'+portraitOf(6+i)+'<span>'+s.title+' ・ '+seconds(i)+'秒<small>'+rareNames[i]+'　'+starsOf(garden.medals[i])+'</small></span>'+(garden.pace===2?'<b>'+(garden.dashBest[i]>=85?'👑 ':'')+garden.dashBest[i]+'%</b>':'')+'</button>').join('')+'<p>★ '+countMedals()+' / 18　特別なねこ・20匹・10コンボ</p>')
+  }
+  function startWalk(){if(!walking)walkPace=garden.pace;report="";newIds=[];
+    walking=true;selectedSong=ids[route];selectedDiff='normal';leader=garden.cats.find(i=>i<6&&i===leader)??0;
+    document.body.classList.add('walk');$('backSongs').textContent='お庭にもどる';
+    $('yardDialog').hidden=true;yard.hidden=true;$('yardBack').hidden=true;
+    unlock();begin()
+  }
+  let charge=0,bonus=0,prizeUntil=-1;
+  const dots=$('charge').querySelectorAll('i');
+  function meter(next){
+    const ready=charge===5&&next<times.length;
+    dots.forEach((dot,i)=>dot.classList.toggle('lit',i<charge));
+    $('charge').classList.toggle('ready',ready);
+    $('bonusText').textContent=next>=times.length?'ゴール！':ready?'金の魚をタップ！':('金の魚まで '+(5-charge)+'回');
+    if(ready)pattern.toys[next]=8;
+  }
+  function walkSetup(){
+    bonusTaps=0;freeUntil=0;playHud.classList.remove('rainbow');playHud.classList.add('primed');$('streak').textContent='0 連続';
+    $('streak').classList.remove('hot');countNode.nodeValue='';
+    bonus=charge=0;prizeUntil=-1;$('prize').hidden=true;
+    hits=0;group=1;found=[];rare=false;playHud.classList.remove("partyTime","beatNow");
+    $('goal').textContent='まずは1回！ なかまを呼ぼう';
+    $('walkHelp').textContent='おもちゃが輪に入ったら、その輪をタップ！';
+    $('crowd').textContent='行進  1匹';$('loot').textContent='🐟 0';
+  }
+  function walkHit(code,friend,time,index){
+    const gold=pattern.toys[index]===8;
+    $('streak').textContent=combo+' 連続';
+    $('streak').classList.toggle('hot',combo>=10);
+    if(code!==3&&index<freeUntil)bonusTaps++;
+    if(code!==3){
+      if(gold){
+        bonus+=3;charge=0;freeUntil=Math.min(times.length,index+4);
+        $('prize').textContent='おさかなジャンプ！ ＋3';
+        stage.goldJump(time);queueSound(2);queueSound(4);
+        prizeUntil=time+.92;$('prize').hidden=false;
+        if(!reducedControl.checked)$('prize').animate([{scale:'.65',opacity:0},{scale:'1.09',opacity:1,offset:.28},{scale:'1',opacity:1}],{duration:450})
+      }else charge++;
+    }
+    meter(index+1);
+    pattern.magnet=freeUntil;
+    const free=freeUntil-index-1;
+    playHud.classList.toggle('rainbow',free>0);
+    if(free>0)$('bonusText').textContent='虹タイム　あと'+free+'回';
+    if(code===3){$('walkHelp').textContent=gold&&walkPace!==0?'もう一度チャンス！ 金の魚をねらおう':free>0?'虹タイム！ 拍に合わせてどこでもタップ':walkPace===0?paceInfo[0]:'次は光った輪をねらおう！';return}
+    hits++;
+    let msg='';
+    if(friend>=0){found.push(friend);group++;msg=nameOf(friend)+'が来たよ！'}
+    if(!rare&&(hits>=12||judge.perfect>=6)){
+      rare=true;found.push(6+route);stage.parade(6+route);group++;msg='★ '+rareNames[route]+'が来たよ！';queueSound(2)
+    }else if(hits>9&&group<20){stage.parade((leader+hits)%6);group++}
+    if(group===20&&!playHud.classList.contains("partyTime")){playHud.classList.add("partyTime");queueSound(2);msg="大行進、完成！"}
+    if(!msg&&combo&&combo%10===0)msg=combo===10?'★ 10コンボ達成！':combo+'コンボ！ すごい！';
+    if(msg){arrivalNode.nodeValue=msg;arrivalUntil=time*1000+980;playData.arrival='on'}
+    $('goal').textContent=rare?(group<20?'あと'+(20-group)+'回で20匹の大行進！':'20匹そろった！ みんなで踊ろう♪'):'★ '+rareNames[route]+'　成功 '+hits+'/12 ・ ぴったり '+judge.perfect+'/6';
+    $('crowd').textContent='行進  '+group+'匹';$('loot').textContent='🐟 '+(Math.floor(hits/3)+bonus+bonusTaps);
+    $('walkHelp').textContent=free>0?'虹タイム！ 拍に合わせてどこでもタップ　🐟＋1':charge===5?'金の魚でみんながジャンプ！　🐟 +3':hits<3?'その調子！ 次の輪をタップ':code===1?'ぴったり！ ♪':'いいね！ ♪';
+    if(free<=0&&walkPace===0)$('walkHelp').textContent=(charge===5?'金の魚！ 🐟＋3　':'その調子！ ')+'拍に合わせてどこでもタップ';
+    if(walkPace===2&&free<=0&&times[index+2]-times[index+1]<pattern.beat*1.5)$('walkHelp').textContent='次はトン、トン！ 2つ続けて押そう';
+    if(friend>=0&&!reducedControl.checked)$('crowd').animate([{transform:'scale(1.18)'},{transform:'scale(1)'}],{duration:300})
+  }
+  function goBack(){
+    if(state==='results'&&walking)route=(route+1)%songs.length;
+    gardenHome()
+  }
+  $('yardBack').onclick=goBack;
+  // A few touch browsers suppress the first click immediately after a drag.
+  // Accept a short, stationary tap only if its native click never arrived.
+  const dialog=$('yardDialog');
+  let quickTap=null;
+  dialog.addEventListener('pointerdown',e=>{
+    const button=e.target.closest('[data-return],[data-repeat],[data-encore]');
+    quickTap=button&&e.isPrimary&&e.pointerType==='touch'?{button,id:e.pointerId,x:e.clientX,y:e.clientY,start:e.timeStamp}:null
+  });
+  dialog.addEventListener('pointercancel',()=>quickTap=null);
+  dialog.addEventListener('click',()=>quickTap=null,true);
+  dialog.addEventListener('pointerup',e=>{
+    const tap=quickTap;
+    if(!tap||tap.id!==e.pointerId||e.timeStamp-tap.start>500||Math.hypot(e.clientX-tap.x,e.clientY-tap.y)>12)return;
+    setTimeout(()=>{
+      if(tap===quickTap&&tap.button.isConnected&&!dialog.hidden&&!yard.hidden){quickTap=null;tap.button.click()}
+    },160)
+  });
+  function syncGarden(event){
+    if(event.type==='storage'&&event.key!==null&&event.key!==key)return;
+    if(document.hidden||state!=='garden'||!diary)return;
+    const changed=save.read();
+    if(changed){
+      leader=garden.leader;
+      if(dialog.hidden){const top=yard.scrollTop;gardenHome();yard.scrollTop=top}
+      else if(dialog.querySelector('[data-buy]'))shop();
+      else if(dialog.querySelector('[data-pace]'))routes();
+      else if(dialog.querySelector('.collection'))catalog()
+    }
+    diary.refresh(changed)
+  }
+  for(const type of ['storage','focus','pageshow'])addEventListener(type,syncGarden);
+  document.addEventListener('visibilitychange',syncGarden);
+  yard.addEventListener('click',async e=>{
+    const b=e.target.closest('button');if(!b)return;const d=b.dataset;
+    if('mode' in d){if(d.mode==='walk')startWalk();else gameOpen(d.mode)}
+    else if(b.id==='diary'||'page' in d)diary.show(d.page);
+    else if('garden'in d)diary.setTheme(+d.garden);
+    else if(b.id==='popMini')gameOpen('pop');
+    else if(b.id==='echoMini')gameOpen('echo');
+    else if('encore'in d)gameOpen(miniType);
+    else if(b.id==='walkNow'||'repeat'in d)startWalk();
+    else if(b.id==='sheetClose'||'return'in d)goBack();
+    else if(b.id==='route')routes();
+    else if('pace'in d){await save.update(()=>{garden.pace=+d.pace});if(!dialog.hidden&&state==='garden')routes()}
+    else if(b.id==='book')catalog();
+    else if(b.id==='fish')shop();
+    else if('path'in d){route=+d.path;gardenHome()}
+    else if('buy'in d){
+      const i=+d.buy,c=goods[i][1],held=garden.items.includes(i);
+      const remove=garden.wear===i;
+      const news=await save.update(()=>{
+        if(!garden.items.includes(i)){
+          if(held||garden.fish<c)return false;
+          garden.fish-=c;garden.items.push(i)
+        }else if(!held)return false;
+        if(i>=3)garden.wear=remove?-1:i;
+        return diary.unlock()
+      });
+      if(state!=='garden'||dialog.hidden)return;
+      if(news===false){shop();return}
+      report=goods[i][0]+(i<3?'を飾ったよ！':garden.wear<0?'をはずしたよ':'をつけたよ！')+(news?' '+news:'');gardenHome();feel.chime(1,true,true)
+    }
+    else if('pet'in d){
+      const i=+d.pet;unlock();const rect=b.getBoundingClientRect();
+      if(i<6){leader=i;const pin=$('lawn').querySelector('.pin');if(pin)b.append(pin)}
+      $('speech').textContent=nameOf(i)+(i<6?'が次のおさんぽの先頭だよ！':'「にゃ〜ん、だいすき！」');
+      sfx('meow');feel.spring(b);feel.press(rect.left+rect.width/2,rect.top+rect.height*.44,'great',miniIcons[3],i);
+      await save.update(()=>{if(i<6)garden.leader=i;diary.pet(i)})
+    }
+    else if(b.id==='fullMode'){yard.hidden=true;unlock();showSongs()}
+    else if(b.id==='options'){yard.hidden=true;state='title';$('title').hidden=false;stage.reset(leader);requestFrame()}
+  });
+  function playMusic(when,offset){
+    if(!walking)return HidamariMusic.play(output,selectedSong,when,offset);
+    const gain=audio.createGain();gain.connect(output.destination);
+    const end=when+currentLength-offset;gain.gain.setValueAtTime(1,Math.max(when,end-1.15));gain.gain.linearRampToValueAtTime(0,end);
+    return HidamariMusic.play({createBufferSource:output.createBufferSource,destination:gain},selectedSong,when,offset)
+  }
+
+  function showSongs(){document.body.append($('yardBack'));if(walking){gardenHome();return}yard.hidden=true;$('yardBack').hidden=false;playbackToken++;stopPump();clearSounds();stopSource();stopSfx();state='songs';$('catSelect').hidden=true;$('title').hidden=true;$('playHud').hidden=true;$('pauseOverlay').hidden=true;$('tutorialOverlay').hidden=true;$('screens').hidden=false;$('songCal').hidden=false;screen.showSongs();requestFrame()}
+  function showCatSelect(){
+    $('catSelect').querySelector('.hc-back').before($('yardBack'));$('yardBack').hidden=false;
+    catSelect.setPreviews(ensurePreviews());
+    state='cats';$('title').hidden=true;$('screens').hidden=true;$('songCal').hidden=true;
+    const panel=$('catSelect');panel.hidden=false;panel.scrollTop=0;requestFrame();
+  }
+  function showCalibration(from){$('yardBack').hidden=true;calReturn=from;unlock();$('calOverlay').hidden=false;$('songCal').hidden=true}
+  $('start').onclick=()=>{gardenHome()};$('catSelectBtn').onclick=showCatSelect;$('titleCal').onclick=()=>showCalibration('title');$('songCal').onclick=()=>showCalibration('songs');
+  $('calBack').onclick=()=>{$('yardBack').hidden=calReturn!=='songs';calibration.stop();$('calOverlay').hidden=true;$('songCal').hidden=calReturn!=='songs'};
+  function selected(id,diff){$('yardBack').hidden=true;selectedSong=audioIds[id]||id;selectedDiff=diff;HidamariMusic.render(selectedSong).catch(showError);try{tutorialDoneInSession||=localStorage.getItem('hidamari.rhythm.tutorial.v1')==='1'}catch(_){}$('screens').hidden=true;$('songCal').hidden=true;if(!tutorialDoneInSession){state='tutorial';$('tutorialOverlay').hidden=false;requestFrame()}else begin()}
+  $('tutorialDone').onclick=()=>{if(state!=='tutorial')return;tutorial.stop();tutorialDoneInSession=true;try{localStorage.setItem('hidamari.rhythm.tutorial.v1','1')}catch(_){}$('tutorialOverlay').hidden=true;begin()};
+  function prepare(){
+    chart=charts.find(c=>c.songId===selectedSong&&c.difficulty===selectedDiff);
+    if(!validChart(chart,HidamariMusic.songs))throw Error('invalid chart');
+    if(walking){
+      const end=beats(route),notes=[];
+      for(let b=2;b<end-2;b+=2){
+        notes.push({type:'tap',beat:b,lane:0});
+        if(walkPace===2&&b>=10&&(b-10)%6===0&&b+1<end-2)notes.push({type:'tap',beat:b+1,lane:0})
+      }
+      chart={...chart,lengthBeats:end,notes};walkSetup()
+    }
+    pattern=arrange(chart,HidamariMusic.songs[selectedSong].meter);
+    if(walking){HidamariMarks.scatterToys(pattern,route);pattern.dash=walkPace===2}
+    times=pattern.times;if(walking)meter(0);
+    nonFeverNotes=pattern.enabled.slice();
+    currentLength=chart.lengthBeats*pattern.beat;
+    displayTimes[0]=currentLength;
+    marks.prepare(pattern,selectedSong);
+    judge=new HidamariTiming.Judge(times,recordJudgement,{timingDelta:false,hitTest:marks.hitTest,enabled:pattern.enabled});
+    const cat=walking?leader:profiles.indexOf(catSelect.getSelected());
+    if(walking){judge.goodStart=times.map(t=>t-.215);judge.goodEnd=times.map(t=>t+.215);judge.missEnd=times.map(t=>t+.225);judge.perfectStart=times.map(t=>t-.092);judge.perfectEnd=times.map(t=>t+.092)}
+    stage.reset(cat,walking?0:catSelect.getExpression(),pattern.obstacles,walking);stage.dress(walking?garden.wear-3:-1);
+    baseTotal=0;
+    for(let i=0;i<times.length;i++)baseTotal+=pattern.enabled[i];
+    combo=maxCombo=perfectStreak=comboBreaks=sounds=lastJoinPhrase=tier=0;
+    scoreBuffer[0]=0;
+    scoreDirty=false;cheering=false;fever=false;pendingCount=0;
+    feverTimes.fill(-Infinity);
+    feverTarget=Math.ceil(baseTotal*.4);paintGoal(-1);
+    feedbackTimes.finalReactionUntil=-Infinity;
+    arrivalUntil=glowUntil=0;
+    paintFever();playData.glow='off';playData.arrival='off';
+    comboData.tier=tiers[0];
+    comboStyle.animationName='none';
+    comboNode.nodeValue=scoreNode.nodeValue=friendNode.nodeValue='0';
+    judgeCode.nodeValue='';
+    $('songName').textContent=HidamariMusic.songs[selectedSong].title;
+  }
+  function countSound(when,seconds){countStart=when-seconds;countEnd=when;countSources=[];for(let i=seconds;i>0;i--){const node=sfx('countdown'+i,when-i);if(node)countSources.push(node)}const go=sfx('countdownGo',when);if(go)countSources.push(go)}
+    async function begin(called=false){
+    const token=++playbackToken;state='loading';
+    try{
+      stopPump();clearSounds();stopSource();stopSfx();$('pause').disabled=true;
+      if(called!==true){
+        $('callKit').hidden=$('abortWalk').hidden=true;
+        $('readyLabel').hidden=false;
+        await Promise.all([unlock(),ensureMarks(),waitForStage()]);
+        if(token!==playbackToken)return;
+        $('screens').hidden=$('pauseOverlay').hidden=true;
+        $('playHud').hidden=false;use3D();resize();prepare();
+        $('readyLabel').hidden=true;
+        if(walking){warmUp();return}
+      }
+      await Promise.all([unlock(),HidamariMusic.render(selectedSong),sfxReady]);
+      if(token!==playbackToken)return;
+      clock=new HidamariTiming.Clock(audio,calibration.values);clock.sync();
+      const when=audio.currentTime+(walking?.23:3.8);clock.start(when);
+      countSound(when,walking?0:3);
+      const next=await playMusic(when,0);
+      if(token!==playbackToken){next.stop();return}
+      source=next;state='play';$('pause').disabled=false;startPump();lastCount=-1;requestFrame()
+    }catch(e){
+      if(token===playbackToken){$('readyLabel').hidden=true;stopSource();clearSounds();showSongs();showError(e)}
+    }
+  }
+
+  function endFever(){
+    fever=false;
+    feverTimes[1]=-Infinity;
+    pattern.enabled.set(nonFeverNotes);
+  }
+  // The browser input event classifies the press at its own timestamp. The
+  // next rendered frame delivers the score and animation from the fixed queue.
+  function sampleInput(x,y,input){
+    const first=pendingCount;
+    samplingInput=true;
+    try{judge.flushInput()}finally{samplingInput=false}
+    if(!walking)return;
+    let accepted=false;
+    for(let j=first;j<pendingCount;j++){
+      if(pendingCodes[j]===3)continue;
+      const id=pendingIndices[j];
+      tapResponse(id,pendingCodes[j],x,y,Number.isFinite(input)?input:times[id]);
+      accepted=true
+    }
+    if(!accepted)missedPress(input,x,y);
+    if(pendingCount)deliverInput()
+  }
+  function recordJudgement(index,code){
+    if(!samplingInput){onJudge(index,code);return}
+    // A press may first expire an older note. Disable the remaining stars
+    // before the same press is considered for the next note in the queue.
+    if(code===3&&fever)pattern.enabled.set(nonFeverNotes);
+    pendingIndices[pendingCount]=index;
+    pendingCodes[pendingCount++]=code;
+  }
+  function deliverInput(){
+    for(let i=0;i<pendingCount;i++)onJudge(pendingIndices[i],pendingCodes[i]);
+    pendingCount=0;
+  }
+  function onJudge(index,code){
+    const noteTime=times[index],time=walking?Math.max(0,frameTimes[1]):Math.max(noteTime,frameTimes[1]);
+    reactionTimes[0]=time;reactionTimes[1]=noteTime;
+    const kind=pattern.kinds[index],broken=code===3&&combo>0;
+    let milestone=false;
+    let earned=0;
+    const boosted=fever&&noteTime<feverTimes[1];
+    if(code===3){
+      if(broken){
+        comboBreaks++;
+        comboStyle.animationName=breaks[combo&1];
+      }
+      combo=perfectStreak=tier=0;
+      comboData.tier=tiers[0];
+      if(fever)endFever();
+      if(audio&&!walking)queueSound(1);
+    }else{
+      combo++;
+      maxCombo=Math.max(maxCombo,combo);
+      perfectStreak=code===1?perfectStreak+1:0;
+      earned=(code===1?1:.6)*(kind===STAR?2:1);
+      if(kind===JUMP)earned+=.25;
+      if(kind===FISH)earned+=.5;
+      if(boosted)earned*=1.5;
+      scoreBuffer[0]+=earned;
+      scoreDirty=true;
+      sounds++;
+      if(!walking)queueSound(code===1?5:6,combo);
+      const nextTier=combo>=100?4:combo>=50?3:combo>=25?2:combo>=10?1:0;
+      comboStyle.animationName=nextTier>tier?shakes[tier&1]:pops[combo&1];
+      if(nextTier!==tier){tier=nextTier;comboData.tier=tiers[tier]}
+      milestone=isMilestone(combo);
+      if(milestone){glowUntil=Math.floor(time*1000)+730;playData.glow='on';queueSound(2)}
+      if(!walking&&combo===feverTarget&&feverTimes[0]===-Infinity){
+        fever=true;
+        if(!milestone)queueSound(2);
+        feverTimes[0]=time;
+        feverTimes[1]=time+pattern.beat*pattern.meter*8;
+        for(let i=index+1;i<times.length&&times[i]<feverTimes[1];i++){
+          if(pattern.kinds[i]===STAR)pattern.enabled[i]=1;
+        }
+      }
+    }
+    const invite=walking?code!==3&&hits<8&&hits%2===1:code!==3&&pattern.phrases[index]!==lastJoinPhrase&&(kind===JUMP||kind===BELL||combo%30===0);
+    const friend=stage.react(code,reactionTimes,kind,perfectStreak,comboBreaks,milestone,invite);
+    if(friend>=0){
+      lastJoinPhrase=pattern.phrases[index];
+      const n=stage.getFriends();
+      joinedCats[n-1]=friend;
+      friendNode.nodeValue=comboStrings[n];
+      arrivalNode.nodeValue=arrivalMessages[friend];
+      arrivalUntil=Math.floor(time*1000)+1350;
+      playData.arrival='on';
+      queueSound(3);
+    }
+    if(walking)walkHit(code,friend,time,index);
+    marks.burst(index,code,reactionTimes,broken,milestone?combo:0);
+    if(!walking)paintGoal(index);
+    comboNode.nodeValue=comboStrings[combo];
+    judgeCode.nodeValue=codes[code!==3&&kind===JUMP?4:code];
+    if(testJudgements)testJudgements(index,code,combo,earned,boosted,friend);
+  }
+  function stopSource(){if(source){try{source.stop()}catch(_){}source=null}for(const o of countSources){try{o.stop()}catch(_){}const i=sfxSources.indexOf(o);if(i>=0)sfxSources.splice(i,1)}countSources=[]}
+  function pause(){if(state!=='play'||!clock)return;feel.stop();stageDirty=true;stage.freeze();clock.pause(performance.now());judge.resetInput();if(clock.savedPosition<0)clock.savedPosition=0;stopPump();clearSounds();stopSource();state='paused';sfx('pause');$('pauseOverlay').hidden=false;countNode.nodeValue='';requestFrame()}
+  function interrupt(){if(state==='loading'){$('readyLabel').hidden=true;showSongs()}else if(state==='resuming'){playbackToken++;clearSounds();stopSource();stage.freeze();judge.resetInput();clock.pause(performance.now());state='paused';stageDirty=true;$('pauseOverlay').hidden=false;countNode.nodeValue='';requestFrame()}else pause()}
+  $('pause').onclick=interrupt;
+  $('resume').onclick=async()=>{if(state!=='paused')return;const token=++playbackToken;state='resuming';stageDirty=true;requestFrame();try{await audio.resume();await sfxReady;if(token!==playbackToken)return;clock.sync();const when=audio.currentTime+2.8;clock.resume(when);countSound(when,2);const next=await playMusic(when,clock.savedPosition);if(token!==playbackToken){next.stop();return}source=next;sfx('resume');$('pauseOverlay').hidden=true;state='play';startPump();lastCount=-1;requestFrame()}catch(e){if(token===playbackToken){stopSource();clearSounds();clock.pause(performance.now());state='paused';showError(e)}}};
+  $('restart').onclick=()=>{stopSource();begin()};$('backSongs').onclick=()=>{stopSource();showSongs()};
+  document.addEventListener('visibilitychange',()=>{if(document.hidden){feel.stop();if(frameRequest){cancelAnimationFrame(frameRequest);frameRequest=0}if(tutorial)tutorial.stop();if(calibration)calibration.stop();interrupt()}else {stageDirty=true;if(clock)clock.sync();requestFrame()}});
+  playfield.addEventListener('pointerdown',e=>{
+    if(state!=='play'||e.button!==0||e.target.closest('#callPaw'))return;
+    const p=clock.normalizeTimestamp(e.timeStamp);
+    if(!clock.active(p)||clock.audioAt(p)<countEnd)return;
+    e.preventDefault();
+    if(walking){touchBeat(p,e.clientX,e.clientY);return}
+    if(judge.pointerDown(e.pointerId,clock.inputTime(p),e.clientX,e.clientY)){
+      try{playfield.setPointerCapture(e.pointerId)}catch(_){}
+      sampleInput();
+    }
+  });
+  playfield.addEventListener('lostpointercapture',e=>{if(judge)judge.pointerUp(e.pointerId)});
+  $('pawButton').addEventListener('click',e=>{
+    if(e.detail||state!=='play')return;
+    const p=clock.normalizeTimestamp(e.timeStamp);
+    if(clock.active(p)&&clock.audioAt(p)>=countEnd&&judge.enqueue(clock.inputTime(p)))sampleInput();
+  });
+  for(const name of ['pointerup','pointercancel'])addEventListener(name,e=>{if(judge)judge.pointerUp(e.pointerId)});
+  addEventListener('keydown',e=>{
+    if(state==='ready'&&!e.repeat&&['Space','Enter','NumpadEnter'].includes(e.code)){e.preventDefault();callFriend();return}
+    if((e.code!=='Space'&&e.code!=='Enter'&&e.code!=='NumpadEnter')||state!=='play'||e.target===$('pause'))return;
+    const p=clock.normalizeTimestamp(e.timeStamp);
+    if(!clock.active(p)||clock.audioAt(p)<countEnd)return;
+    e.preventDefault();
+    if(judge.keyDown(e,clock.inputTime(p)))sampleInput();
+  });
+  function results(){
+    stopPump();judge.finish();stopSource();state='results';stage.cheer();
+    stage.draw(frameTimes,false,reducedControl.checked,currentLength,true);
+    if(walking){showWalkResult();return}
+    playHud.hidden=true;screens.hidden=false;$('songCal').hidden=true;
+    const cat=catSelect.getSelected(),player=profiles.indexOf(cat),n=stage.getFriends();
+    const faces=ensurePreviews();
+    const party=[{cat,image:faces[player][4]}];
+    for(let i=0;i<n;i++){
+      const id=joinedCats[i];
+      party.push({cat:profiles[id],image:faces[id][2]});
+    }
+    screen.showResults({songId:screenIds[selectedSong]||selectedSong,difficulty:selectedDiff,
+      counts:{PERFECT:judge.perfect,GOOD:judge.good,MISS:judge.miss},total:judge.perfect+judge.good+judge.miss,maxCombo,score:score(),party});
+    requestFrame();
+    if(audio&&sfxReady&&!simulating){
+      const now=audio.currentTime;
+      sfx('stamp',now+.12);
+      const record=!!screens.querySelector('.hs-new-record'),fc=judge.miss===0,ap=fc&&judge.good===0;
+      if(record)sfx('newRecord',now+.02);
+      if(fc&&!reducedControl.checked)sfx('confetti',now+.35);
+      if(ap||fc)sfx(ap?'allPerfect':'fullCombo',now+(record?1.6:.85));
+    }
+  }
+  function drawLane(trailCount=0,stumble=false){
+    displayTimes[1]=fever?Math.max(0,(feverTimes[1]-frameTimes[1])/(feverTimes[1]-feverTimes[0])):0;
+    marks.draw(frameTimes,displayTimes,judge.results,fever,reducedControl.checked,trailCount,stumble);
+  }
+  function applyTimeFeedback(){
+    if(walking&&prizeUntil>=0&&frameTimes[1]>prizeUntil){$('prize').hidden=true;prizeUntil=-1}
+    if(fever&&frameTimes[1]>=feverTimes[1])endFever();
+    if(arrivalUntil&&frameTimes[1]*1000>=arrivalUntil){arrivalUntil=0;playData.arrival='off'}
+    if(glowUntil&&frameTimes[1]*1000>=glowUntil){glowUntil=0;playData.glow='off'}
+  }
+  function requestFrame(){if(stage&&!manualTest&&!document.hidden&&!frameRequest)frameRequest=requestAnimationFrame(frame)}
+  function frame(p){
+    frameRequest=0;
+    if(state==='ready'&&!document.hidden)stage.draw(frameTimes,false,reducedControl.checked,currentLength,true);
+    if(state==='mini'||state==='ready'||!yard.hidden||!screens.hidden||!$('catSelect').hidden||document.hidden){marks?.clear();frameDelta[0]=0;stageDirty=true;return}
+    const last=frameDelta[0];
+    frameTimes[3]=last?Math.min(.05,Math.max(0,(p-last)/1000)):0;
+    frameDelta[0]=p;
+    let playing=false;
+    const reduced=reducedControl.checked;
+    if(state==='play'){
+      const active=clock.readFrame(p,frameTimes), at=frameTimes[0];
+      const t=frameTimes[1];
+      playing=active&&at>=countEnd&&t>=0;
+      const countdown=at<countStart?-1:at<countEnd?Math.ceil(countEnd-at):at<countEnd+.5?0:-1;
+      if(countdown!==lastCount){lastCount=countdown;countNode.nodeValue=countdown>0?comboStrings[Math.min(3,countdown)]:countdown===0?'GO!':''}
+      if(playing){
+        const previousCursor=judge.cursor;
+        const inputDelivered=pendingCount!==0;
+        if(inputDelivered)deliverInput();
+        judge.updateAt(frameTimes,2,true);
+        if((inputDelivered||previousCursor<times.length)&&judge.cursor===times.length)feedbackTimes.finalReactionUntil=t+.15;
+        applyTimeFeedback();
+        if(!cheering&&judge.cursor===times.length&&t>=feedbackTimes.finalReactionUntil&&t>=Math.max(times[times.length-1]+.151,currentLength-1)){cheering=true;stage.cheer()}
+        if(t>=currentLength+.15&&cheering)state='finishing';
+      }
+    }else if(state!=='paused'&&state!=='resuming'){frameTimes[1]=0;marks?.clear()}
+    const paused=state==='paused'||state==='resuming', frozen=paused||state==='play'&&!playing;
+    if(paused&&!stageDirty){frameDelta[0]=0;return}
+    stage.draw(frameTimes,playing,reduced,currentLength,frozen);
+    if(state==='play'||state==='finishing'||paused&&stageDirty){
+      const stumble=stage.stumbling(frameTimes);
+      drawLane(fever||stumble?stage.trails(marks.trailPositions,stumble):0,stumble);
+    }
+    stageDirty=false;
+    if(state==='title'&&reduced){frameDelta[0]=0;return}
+    if(!paused)requestFrame();
+  }
+  function showError(e){$('loadingCats').hidden=true;if($('title').hidden)alert("準備に失敗しました。再読み込みしてください。");console.error(e);$('error').textContent='準備できませんでした。再読み込みしてね。';$('selftest').textContent='SELFTEST FAIL reason='+String(e.message).replace(/\s+/g,'_')}
+  document.addEventListener('click',e=>{const b=e.target.closest('button');if(!b||b.closest('#arcade')||b.matches('[data-pet],#callPaw,#pawButton,#pause,#resume,.cal-tap,.practice-paw,.practice-skip'))return;if(!audio)unlock();const name=b.matches('[data-back],#calBack,#backSongs')?'uiBack':b.matches('[data-song],[data-start],#start,#tutorialDone,[data-retry],[data-next],#restart')?'uiSelect':'uiTap';if(sfxReady){sfxReady.then(()=>sfx(name));}});
+  $('screens').addEventListener('animationstart',e=>{if(e.animationName==='hs-bounce'&&e.target.matches('.hs-song-card.is-selected')&&!reducedControl.checked&&sfxReady)sfxReady.then(()=>{if(e.target.isConnected&&!reducedControl.checked)sfx('cardBounce')})});
+  screen=HidamariScreens.create(screens,{songs,onSelect:selected,onRetry:begin,onNext:showSongs,onCat:showCatSelect});
+  reducedControl.checked=matchMedia('(prefers-reduced-motion: reduce)').matches;
+  try{const motion=localStorage.getItem('hidamari.reduce');if(motion!==null)reducedControl.checked=motion==='1'}catch{}
+  reducedControl.addEventListener('change',()=>{try{localStorage.setItem('hidamari.reduce',reducedControl.checked?'1':'0')}catch{}});
+  function syncMotion(){stageDirty=true;requestFrame();screen.setReducedMotion(reducedControl.checked);document.body.classList.toggle('reduced-motion',reducedControl.checked)}
+  reducedControl.addEventListener('change',syncMotion);syncMotion();
+  async function readJson(path){
+    const response=await fetch(path);
+    if(!response.ok)throw Error(path);
+    return response.json();
+  }
+  let readyStage=null,pendingStage=null;
+  const retry3D=$('retry3D');
+  function use3D(){
+    if(!readyStage||stage===readyStage)return;
+    if(stage)stage.renderer.domElement.remove();
+    stage=readyStage;stage.renderer.domElement.hidden=false;
+    stage.reset(leader);previews=null;resize()
+  }
+  function request3D(){
+    if(readyStage||pendingStage)return;
+    retry3D.disabled=true;retry3D.textContent='3Dを準備中…';
+    pendingStage=createStage(stage).then(value=>{
+      readyStage=value;retry3D.hidden=true;
+      if(state==='title'||state==='garden')use3D()
+    }).catch(e=>{
+      console.warn('軽量表示で続けます',e.message);
+      retry3D.hidden=false;retry3D.textContent='軽量表示中 ・ 3Dで再試行'
+    }).finally(()=>{retry3D.disabled=false;pendingStage=null})
+  }
+  retry3D.onclick=request3D;
+  function waitForStage(){
+    return pendingStage?Promise.race([pendingStage,new Promise(resolve=>setTimeout(resolve,800))]):null
+  }
+  async function loadStage(){
+    try{
+      const [images,faces]=await Promise.all([readJson('art/plush.json'),readJson('art/faces.json')]);
+      window.catIcons=faces;stage=createPocketStage(images);
+    }catch(e){
+      readyStage=await createStage();use3D();return
+    }
+    request3D();
+    if(/^#(?:x1-test|shot|autoplay)/.test(location.hash))await pendingStage
+  }
+
+  try{
+    const [raw,profileData,images]=await Promise.all([readJson('audio/charts.json'),readJson('ui/cats.json'),HidamariFaces.load()]);
+    charts=raw;
+    if(!charts.every(chart=>validChart(chart,HidamariMusic.songs)))throw Error('invalid chart');
+    profiles=profileData.cats;
+    faceImages=images;
+    arrivalMessages=profiles.map(cat=>cat.name+'がなかまになった！');
+    await loadStage();
+    catSelect=HidamariCats.create($('catSelect'),{cats:profiles,onDone:showSongs,reducedMotion:()=>reducedControl.checked});
+    miniIcons=HidamariMarks.toyAtlas();
+    diary=createDiary({garden,stage,miniIcons,feel,save,sheet,gardenHome,countMedals});
+    mini=createGardenGames({collection:()=>garden.cats,catName:nameOf,root:$('arcade'),feel,portraits:stage.portraits,icons:miniIcons,sfx,quiet:()=>reducedControl.checked,getBest:bestFor,finish:miniFinish,leave:gardenHome});
+    $('loadingCats').hidden=true;
+    stage.reset(profiles.indexOf(catSelect.getSelected()),catSelect.getExpression());
+    resize();
+    $('start').textContent='お庭にもどる';$('start').disabled=false;
+    $('catSelectBtn').disabled=false;
+    route=garden.runs%6;await runSpecial();if(state==='title'&&!location.hash.startsWith('#autoplay')&&location.hash!=='#x1-test')gardenHome();
+    requestFrame();
+  }catch(e){showError(e)}
+  function vectors(){const assert=(v,m)=>{if(!v)throw Error(m)};const legacy=legacyVectors();assert(legacy.startsWith('VECTORS PASS'),'legacy');const J=HidamariTiming.Judge;for(const [delta,expected] of [[-.11,2],[-.05001,2],[-.05,1],[.05,1],[.05001,2],[.11,2]]){const j=new J([1]);assert(j.tap(1+delta)===expected,'boundary')}let j=new J([1,2]);assert(j.tap(.8899)===0&&j.cursor===0,'early');const late=new J([1]);assert(late.tap(1.1101)===0&&late.miss===1,'late');j.tap(1);j.tap(1);j.tap(1.5);assert(j.perfect===1&&j.cursor===1,'duplicate rest');j.update(2.15);assert(j.miss===0,'grace');j.update(2.151);assert(j.miss===1,'miss');const fake={currentTime:0,getOutputTimestamp(){return {contextTime:1,performanceTime:1000}}};const c=new HidamariTiming.Clock(fake,{audioOffsetMs:10,inputOffsetMs:20});c.start(0);assert(Math.abs(c.songTime(1030)-1.02)<1e-7&&Math.abs(c.inputTime(1030)-1)<1e-7,'offset');for(const [n,rank] of [[95,'S'],[85,'A'],[70,'B'],[69,'C']])assert(HidamariScreens.rank({PERFECT:n,GOOD:0,MISS:100-n},100)===rank,'rank');selectedSong='hidamari-stroll';selectedDiff='hard';runSimulation(false,0);assert(marks.overflow===0,'dense_note_pool');return legacy}
+
+  function shotClock(start) {
+    const fake={get currentTime(){return (performance.now()-start)/1000},
+      getOutputTimestamp(){return {contextTime:(performance.now()-start)/1000,performanceTime:performance.now()}}};
+    clock=new HidamariTiming.Clock(fake);clock.start(0);
+  }
+  function runSimulation(allPerfect,latency){
+    prepare();simulating=true;
+    for(let i=0;i<times.length;i++){
+      const t=times[i];
+      frameTimes[1]=t-.1;drawLane();
+      if(pattern.enabled[i]&&(allPerfect||i%11!==5)){
+        const input=t+(allPerfect?0:i%7===3?.08:0);
+        judge.pointerDown(1,input,marks.x[i],marks.band.y);
+        judge.pointerUp(1);
+        frameTimes[1]=input+latency;
+        judge.update(input);
+      }
+      frameTimes[1]=t+.151;judge.update(t+.151);applyTimeFeedback();drawLane();
+    }
+    judge.finish();
+    simulating=false;
+    if(marks.overflow)throw Error('note_pool_overflow');
+    return {perfect:judge.perfect,good:judge.good,miss:judge.miss,combo:maxCombo,sounds};
+  }
+  function installTestControls(){
+    manualTest=true;
+    let perf=performance.now();
+    function start(song,difficulty){
+      selectedSong=song;selectedDiff=difficulty;
+      if(state==='results')screen.showSongs();
+      $('title').hidden=$('catSelect').hidden=screens.hidden=true;
+      playHud.hidden=false;state='play';simulating=true;
+      countStart=countEnd=0;
+      prepare();resize();
+      shotClock(performance.now());
+      perf=performance.now();
+      clock.ctxAnchor=0;clock.perfAnchor=perf;
+      frameDelta[0]=0;
+      frame(perf);
+      return pattern;
+    }
+    function step(t,dt=1/60){
+      perf+=dt*1000;
+      clock.ctxAnchor=t;clock.perfAnchor=perf;
+      frame(perf);
+      paintFever();
+    }
+    function input(t,x,y,key=''){
+      const previousTime=clock.ctxAnchor,previousPerf=clock.perfAnchor,now=performance.now();
+      clock.ctxAnchor=t;clock.perfAnchor=now;
+      if(key){
+        const event=new KeyboardEvent('keydown',{code:key,bubbles:true,cancelable:true});
+        Object.defineProperty(event,'timeStamp',{value:now});
+        dispatchEvent(event);
+      }else{
+        const event=new PointerEvent('pointerdown',{clientX:x,clientY:y,pointerId:5,
+          pointerType:'touch',bubbles:true,cancelable:true});
+        Object.defineProperty(event,'timeStamp',{value:now});
+        playfield.dispatchEvent(event);
+        dispatchEvent(new PointerEvent('pointerup',{pointerId:5}));
+      }
+      clock.ctxAnchor=previousTime;clock.perfAnchor=previousPerf;
+    }
+    window.__x1={start,step,input,stage,marks,cats:catSelect,charts,
+      showCats:showCatSelect,results,paintScore,
+      holdInputTime:t=>{clock.inputTime=()=>t},
+      setInputOffset:ms=>{clock.inputOffsetMs=ms},
+      onJudge:fn=>{testJudgements=fn},
+      snapshot:()=>({combo,maxCombo,score:score(),scoreUnits:scoreBuffer[0],fever,feverStarted:feverTimes[0],feverUntil:feverTimes[1],state,
+        perfect:judge.perfect,good:judge.good,miss:judge.miss,cursor:judge.cursor,total:times.length,results:judge.results})};
+  }
+  async function runSpecial(){
+    const hash=location.hash;
+    if(!/^#(?:x1-test|shot(?:-play|-cheer|-results)?|autoplay(?:-song|-a|-c|-rtt100|-twice)?)$/.test(hash))return;
+    await ensureMarks();
+    
+    if(hash==='#x1-test'){installTestControls();return}
+    if(hash==='#shot-play'||hash==='#shot'||hash==='#shot-cheer'||hash==='#shot-results'){
+      window.__shotStage=stage;$('title').hidden=true;playHud.hidden=false;
+      if(hash==='#shot-results'){runSimulation(true,0);results();return}
+      prepare();simulating=true;
+      const end=hash==='#shot-cheer'?times.length:12;
+      for(let i=0;i<end;i++)if(pattern.enabled[i]){
+        frameTimes[1]=times[i];judge.tap(times[i]);
+      }
+      simulating=false;
+      const start=performance.now()-times[12]*1000+600;
+      shotClock(hash==='#shot-cheer'?performance.now()-(currentLength-.95)*1000:start);state='play';
+      return;
+    }
+    selectedSong=hash==='#autoplay-a'?'sun-step':hash==='#autoplay-c'?'nap-musicbox':'hidamari-stroll';
+    $('title').hidden=true;
+    const listeners=window.__listenerCount,pool=marks.effects.length;
+    const all=hash==='#autoplay-song',baseline=runSimulation(all,0);
+    if(hash==='#autoplay-twice'||hash==='#autoplay-rtt100'){
+      const repeat=runSimulation(false,hash==='#autoplay-twice'?0:.1);
+      if(JSON.stringify(repeat)!==JSON.stringify(baseline))throw Error('replay or latency');
+    }
+    stage.frame(1,.016,true,false,currentLength);
+    const {perfect,good,miss}=baseline,total=perfect+good+miss;
+    const counts={PERFECT:perfect,GOOD:good,MISS:miss};
+    if(all){
+      results();
+      if(!screens.querySelector('.hs-ribbon')?.textContent.includes('ALL PERFECT'))throw Error('results_screen');
+    }
+    if(perfect+good!==baseline.sounds||stage.getDraw()>60||marks.effects.length!==pool||
+        window.__listenerCount!==listeners||(!all&&(!perfect||!good||!miss))||
+        (all&&!HidamariScreens.isAllPerfect(counts,total)))throw Error('assertion');
+    $('selftest').textContent='SELFTEST PASS notes='+total+' perfect='+perfect+' good='+good+' miss='+miss+
+      ' score='+score()+' maxCombo='+baseline.combo+' drawCalls='+stage.getDraw()+(all?' ALL PERFECT':'');
+  }
+}());
+

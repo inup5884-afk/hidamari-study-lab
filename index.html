@@ -8,33 +8,33 @@
   <title>ひだまり学園</title>
   <link rel="preload" as="image" href="home/title.png">
   <link rel="icon" href="data:,">
-  <meta name="asset-version" content="20261212-v233">
-  <script defer src="check_release.js?v=2" data-release="2.3.3"></script>
+  <meta name="asset-version" content="20261212-v232">
+  <script defer src="check_release.js?v=2" data-release="2.3.2"></script>
   <script>
     const assetVersion=document.querySelector('meta[name="asset-version"]').content;
     for(const file of ['study.css','quiz_stage.css','parent_report.css','my_record.css','cat_room.css','home.css','catalog.css','preplay.css','postplay.css','play.css','wardrobe.css','paper.css','pack_art.css','stamps.css','gallery.css']){document.write(`<link rel="stylesheet" href="${file}?v=${encodeURIComponent(assetVersion)}">`)}
   </script>
-<link rel="stylesheet" href="story_scene.css?v=233">
-<link rel="stylesheet" href="story.css?v=233">
-<script defer src="story_data.js?v=233"></script>
-<script defer src="novel_one.js?v=233"></script>
-<script defer src="novel_routes.js?v=233"></script>
-<script defer src="novel_beats.js?v=233"></script>
-<script defer src="novel_ends.js?v=233"></script>
-<script defer src="vol234.js?v=233"></script>
-<script defer src="vol567.js?v=233"></script>
-<script defer src="vol8910.js?v=233"></script>
-<script defer src="vol111213.js?v=233"></script>
-<script defer src="vol141516.js?v=233"></script>
-<script defer src="vol171819.js?v=233"></script>
-<script defer src="vol20.js?v=233"></script>
-<script defer src="vol21.js?v=233"></script>
-<script defer src="vol22.js?v=233"></script>
-<script defer src="forks_luna.js?v=233"></script>
-<script defer src="forks_terra.js?v=233"></script>
-<script defer src="forks_sol.js?v=233"></script>
-<script defer src="forks.js?v=233"></script>
-<script defer src="story.js?v=233"></script>
+<link rel="stylesheet" href="story_scene.css?v=232">
+<link rel="stylesheet" href="story.css?v=232">
+<script defer src="story_data.js?v=232"></script>
+<script defer src="novel_one.js?v=232"></script>
+<script defer src="novel_routes.js?v=232"></script>
+<script defer src="novel_beats.js?v=232"></script>
+<script defer src="novel_ends.js?v=232"></script>
+<script defer src="vol234.js?v=232"></script>
+<script defer src="vol567.js?v=232"></script>
+<script defer src="vol8910.js?v=232"></script>
+<script defer src="vol111213.js?v=232"></script>
+<script defer src="vol141516.js?v=232"></script>
+<script defer src="vol171819.js?v=232"></script>
+<script defer src="vol20.js?v=232"></script>
+<script defer src="vol21.js?v=232"></script>
+<script defer src="vol22.js?v=232"></script>
+<script defer src="forks_luna.js?v=232"></script>
+<script defer src="forks_terra.js?v=232"></script>
+<script defer src="forks_sol.js?v=232"></script>
+<script defer src="forks.js?v=232"></script>
+<script defer src="story.js?v=232"></script>
 </head>
 <body>
 <main class="game" id="game" data-mode="spelling" data-state="ready">
@@ -74,11 +74,7 @@
   <section class="screen" id="resultScreen" hidden><div class="card result-card"><div class="result-card-scroll"><p class="eyebrow">1曲終了</p><div id="resultReaction"><span aria-hidden="true"></span><h1>最後まで走り切った！</h1></div><p class="result-score" id="resultCount">0語完成</p><p class="subtle" id="resultDetail"></p><p class="result-pack-stars-label">&#12371;&#12398;&#12497;&#12483;&#12463;&#12398; &#9733;</p><p class="result-pack-stars" id="resultPackStars" aria-live="polite" aria-label="&#12414;&#12384;">&#9734;&#9734;&#9734;</p><p class="result-pack-stars-note" id="resultPackStarsNote" hidden>&#9733;&#12364; &#12405;&#12360;&#12383;&#12424;</p><section class="growth-panel" id="resultGrowthPanel" aria-live="polite"><h2 class="growth-title">きょう できたこと</h2><p class="growth-today" id="resultTodayDone"></p><p class="growth-level-line"><span id="resultLevelLabel">レベル 1</span> · <span id="resultXpGain">経験値 +0</span></p><div class="growth-bar" aria-hidden="true"><i class="growth-bar-fill" id="resultLevelBar"></i></div><p class="level-up-toast" id="resultLevelUpToast" hidden>レベルが あがった！</p><p class="level-up-toast" id="resultQuizStageToast" hidden></p><p class="level-up-toast" id="resultAccessoryToast" hidden>&#12354;&#12383;&#12425;&#12375;&#12356; &#12450;&#12463;&#12475;&#12469;&#12522;&#12540;&#65281;</p><p class="level-up-toast room-unlock-toast" id="resultRoomToast" hidden></p><p class="growth-next" id="resultLevelNext"></p></section><p class="mission-status-line" id="resultMissionStatus" aria-live="polite"></p><p class="saved-record" id="resultRecord" aria-live="polite"></p><p class="storage-note" id="resultStorageNote" aria-live="polite" hidden></p><div class="result-record-row"><span>&#20170;&#22238;</span><strong id="resultCurrentRecord"></strong></div><div class="result-record-row"><span>&#20445;&#23384;&#25104;&#32318;</span><strong id="resultBestRecord"></strong></div><section class="timeout-review" id="timeoutReview" hidden><h2>時間切れの問題の振り返り</h2><div id="timeoutReviewList"></div></section><p class="result-retry-note" id="resultRetryNote" hidden>ぜんぶ正解！</p><button class="secondary" id="resultRetryWrongButton" type="button" hidden>まちがえた問題だけ もう1回</button><button class="secondary" id="retryButton">&#38283;&#22987;&#21069;&#12408;</button><button class="secondary my-record-open" id="openMyRecordResult">&#12376;&#12406;&#12435;&#12398; &#12365;&#12429;&#12367;</button><button class="secondary book-open" id="resultBookButton" hidden>この教科の図鑑</button></div><div class="result-card-foot"><button class="primary" id="finishTodayButton" type="button">きょうの 学習を おわる</button><button class="secondary" id="resultBackButton">教科選択へ</button></div></div></section>
   <section class="screen retry-round-screen" id="retryRoundScreen" hidden aria-labelledby="retryRoundTitle"><div class="card"><p class="eyebrow" id="retryRoundEyebrow">解き直し</p><h1 id="retryRoundTitle">ここを もう一度</h1><p class="subtle" id="retryRoundProgress" aria-live="polite"></p><div id="retryExplainPanel"><p class="retry-round-prompt" id="retryRoundPrompt"></p><p class="retry-round-answer-line" id="retryRoundAnswer"></p><div class="retry-round-explanation" id="retryRoundExplanation"></div><button class="primary" id="retryTryButton" type="button">やってみる</button></div><div id="retrySummaryPanel" hidden><div class="retry-summary-scroll"><p class="result-score" id="retrySummaryText"></p><section class="growth-panel growth-panel-compact" id="retryGrowthPanel" aria-live="polite"><p class="growth-level-line"><span id="retryLevelLabel">レベル 1</span> · <span id="retryXpGain">経験値 +0</span></p><div class="growth-bar" aria-hidden="true"><i class="growth-bar-fill" id="retryLevelBar"></i></div><p class="level-up-toast" id="retryRoomToast" hidden></p><p class="level-up-toast" id="retryLevelUpToast" hidden>レベルが あがった！</p><p class="growth-next" id="retryLevelNext"></p></section></div><div class="retry-summary-actions"><button class="primary" id="retryBackToResultButton" type="button">結果画面に戻る</button><div class="retry-summary-foot"><button class="secondary" id="retryFinishTodayButton" type="button">きょうの 学習を おわる</button><button class="secondary" id="retryToSubjectsButton" type="button">教科選択へ</button></div></div></div></div></section>
   <section class="screen" id="dayEndScreen" hidden aria-labelledby="dayEndTitle"><div class="card"><p class="eyebrow">きょうは ここまで！</p><h1 id="dayEndTitle">おつかれさま</h1><p class="day-end-stats" id="dayEndStats"></p><p class="mission-status-line" id="dayEndMissionStatus" aria-live="polite"></p><p class="day-end-ok" id="dayEndOkNote" hidden>きょうは ここまでで OK</p><button class="primary" id="dayEndToSubjectsButton" type="button">教科選択へ</button></div></section>
-  <section class="screen rewards-screen" id="rewardsScreen" hidden aria-labelledby="rewardsTitle"><div class="card rewards-card"><header class="prize-header">
-    <div><h1 id="rewardsTitle">ごほうび</h1><p id="rewardsLevelLine"></p></div>
-  </header>
-  <section id="wardrobe"></section>
-  <div class="rewards-section" id="rewardsQuizStageSection"><h2>クイズの背景</h2><ul class="rewards-grid" id="rewardsQuizStageList"></ul></div></div></section>
+  <section class="screen rewards-screen" id="rewardsScreen" hidden aria-labelledby="rewardsTitle"><div class="card rewards-card"><p class="eyebrow">レベルで ひらく</p><h1 id="rewardsTitle">ごほうび</h1><p class="subtle" id="rewardsLevelLine"></p><section id="wardrobe"></section><div class="rewards-section" id="rewardsHoodieSection"><h2>パーカーの いろ</h2><ul class="rewards-grid" id="rewardsHoodieList"></ul></div><div class="rewards-section" id="rewardsPantsSection"><h2>パンツの いろ</h2><ul class="rewards-grid" id="rewardsPantsList"></ul></div><div class="rewards-section" id="rewardsQuizStageSection"><h2>クイズの ぶたい</h2><ul class="rewards-grid" id="rewardsQuizStageList"></ul></div><div class="rewards-section" id="rewardsAccessorySection"><h2>&#12450;&#12463;&#12475;&#12469;&#12522;&#12540;</h2><ul class="rewards-grid" id="rewardsAccessoryList"></ul></div><div class="rewards-section" id="rewardsSongSection"><h2>あたらしい 曲</h2><ul class="rewards-grid" id="rewardsSongList"></ul></div><button class="secondary" id="rewardsCloseButton" type="button">もどる</button></div></section>
   <section class="screen pause-screen" id="pauseScreen" hidden role="dialog" aria-modal="true" aria-labelledby="pauseTitle"><div class="card"><p class="eyebrow">プレイを一時停止中</p><h1 id="pauseTitle">ひと休み</h1><p id="pauseMessage" class="subtle" aria-live="polite"></p><button class="primary" id="continueButton" type="button">続ける</button><button class="secondary" id="pauseBackButton" type="button">&#12420;&#12417;&#12390;&#25945;&#31185;&#36984;&#25246;&#12408;</button><p class="subtle pause-note">教科選択へ戻ると、今回の成績・図鑑は保存されません。</p></div></section>
   <section class="screen" id="encyclopediaScreen" hidden aria-labelledby="encyclopediaTitle"><div class="card encyclopedia-card"><p class="eyebrow">&#12354;&#12388;&#12417;&#12383; &#12418;&#12398;</p><h1 id="encyclopediaTitle">&#12378;&#12363;&#12435;&#19968;&#35239;</h1><p class="encyclopedia-total" id="encyclopediaTotal"></p><div class="encyclopedia-list" id="encyclopediaList"></div><button class="secondary" id="encyclopediaCloseButton">&#25147;&#12427;</button></div></section>
   <section class="screen book-screen" id="bookScreen" hidden aria-labelledby="bookTitle"><div class="card book-card"><p class="eyebrow" id="bookEyebrow">学習した項目</p><h1 id="bookTitle">&#25945;&#31185;&#12398;&#22259;&#37969;</h1><p class="subtle" id="bookStatus" aria-live="polite"></p><p class="subtle book-instruction" id="bookInstruction"></p><div class="book-layout"><nav class="book-list" id="bookList" aria-label="解放した項目"></nav><article class="book-detail" id="bookDetail" aria-live="polite"><p class="subtle">項目を選ぶと、正解と意味を表示します。</p></article></div><button class="secondary" id="bookCloseButton">戻る</button></div></section>
@@ -87,18 +83,15 @@
 <script src="vendor/GLTFLoader.js"></script>
 <script src="audio/music.js"></script>
 <script src="lib/math_logic.js"></script>
-<script src="pack_art.js?v=20261212-v233"></script>
-<script src="friends.js?v=20261212-v233"></script>
-<script src="friend_hair.js?v=20261212-v233"></script>
-<script src="hair_masks.js?v=20261212-v233"></script>
-<script src="face_moods.js?v=20261212-v233"></script>
-<script src="character_tails.js?v=20261212-v233"></script>
-<script src="wearables.js?v=20261212-v233"></script>
-<script src="dress_art.js?v=20261212-v233"></script>
-<script src="wardrobe.js?v=20261212-v233"></script>
-<script src="progress.js?v=20261212-v233"></script>
-<script defer src="gallery.js?v=20261212-v233"></script>
-<script defer src="notices.js?v=20261212-v233"></script>
+<script src="pack_art.js?v=20261212-v232"></script>
+<script src="friends.js?v=20261212-v232"></script>
+<script src="friend_hair.js?v=20261212-v232"></script>
+<script src="hair_masks.js?v=20261212-v232"></script>
+<script src="dress_art.js?v=20261212-v232"></script>
+<script src="wardrobe.js?v=20261212-v232"></script>
+<script src="progress.js?v=20261212-v232"></script>
+<script defer src="gallery.js?v=20261212-v232"></script>
+<script defer src="notices.js?v=20261212-v232"></script>
 <script src="legacy_migration.js?v=20261209-gr8-r3"></script>
 <script src="cat_pose_fix.js?v=20261206-cat1-2"></script>
 <script src="parent_lock.js?v=20261210-gr14b-1"></script>

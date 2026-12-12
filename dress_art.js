@@ -185,5 +185,52 @@
     portrait.append(mood);
     return portrait;
   }
-  window.DressArt={draw,thumb,names,custom,reaction};
+  // Each pose atlas is anchored at the collar. Tint only the garment regions.
+  function posed(w,pose,large=false){
+    const id=w.character,p=w[id],girl=id!=='cat'&&!friends.get(id)?.boy;
+    const sitting=pose==='sit'||pose==='read',right=pose==='wave'||pose==='read';
+    const chair=girl&&sitting;
+    const width=chair?1774:1254,height=chair?887:1254;
+    const x=right?width/2:0,y=!girl&&sitting?655:0;
+    const cx=chair?448:girl?(right?283:315):right?311:320;
+    const top=chair?14:girl?10:sitting?37:9;
+    const scale=(large?(sitting?535:682):(sitting?315:374))/(chair?868:girl?625:sitting?550:603);
+    const anchor=large?(sitting?368:274):(sitting?381:321);
+    const file=chair?'seated':girl?'pose-girls':'pose-bodies';
+    const piece=()=>sprite(file,width,height,x+cx,y+top,x,y,width/2,chair?887:girl?654:sitting?599:648,scale,260,anchor);
+    const view=svg('svg',{viewBox:large?'0 0 520 1000':'0 0 520 720','data-pose':pose,'aria-hidden':'true'});
+    if(large){
+      view.append(svg('rect',{width:520,height:1000,fill:girl?'#fff0ee':'#e7f6fc'}),svg('circle',{cx:260,cy:320,r:238,fill:'#ffffff',opacity:.7}),svg('ellipse',{cx:260,cy:sitting?906:956,rx:185,ry:19,fill:'#573345',opacity:.13}));
+    }
+    view.append(piece());
+    const split=chair?365:girl?287:sitting?255:330;
+    const lower=chair?735:girl?534:sitting?356:505;
+    const half=chair?160:girl?96:sitting?155:139;
+    for(const kind of ['hoodie','pants']){
+      const upper=kind==='hoodie',hex=tones[kind][p[kind]]||(upper&&p.outfit===10&&girl?'#c39bcf':null);
+      if(!hex)continue;
+      const key='pose-'+(++serial),clip=svg('clipPath',{id:key});
+      const extent=upper?(girl&&right&&!chair?177:chair?224:201):half;
+      const start=upper?0:split;
+      clip.append(svg('rect',{x:260-extent*scale,y:anchor+start*scale,width:extent*2*scale,height:(upper?split:lower-split)*scale}));
+      const filter=svg('filter',{id:key+'c','color-interpolation-filters':'sRGB'});
+      const curves=svg('feComponentTransfer');
+      hex.slice(1).match(/../g).forEach((v,i)=>{
+        const t=parseInt(v,16)/255;
+        curves.append(svg('feFunc'+'RGB'[i],{type:'table',tableValues:[0,t*.65,t,Math.min(1,t*1.2),.5,.625,.75,.875,1].join(' ')}));
+      });
+      filter.append(curves);
+      const paint=svg('g',{'clip-path':'url(#'+key+')','data-cloth':kind});
+      const tinted=svg('g',{filter:'url(#'+key+'c)'});tinted.append(piece());paint.append(tinted);view.append(clip,filter,paint);
+    }
+    if(p.outfit===10){
+      const mark=svg('g',{transform:'translate(260 '+(anchor+scale*(pose==='read'?120:155))+') scale('+scale+')'});
+      mark.append(svg('path',{d:girl?'M0 0Q-79 -56 -54 22L0 8 54 22Q79 -56 0 0':'M0 -37 10 -12 38 -9 18 10 23 37 0 23 -23 37 -18 10 -38 -9 -10 -12Z',fill:girl?'#f6d3f1':'#ffcb4f',stroke:'#fff3cf','stroke-width':5}));view.append(mark);
+    }
+    const face=head(id,p.hair,p.color);
+    face.setAttribute('transform','translate(260 '+(anchor+scale*55)+') rotate('+(pose==='read'?5:pose==='wave'?-6:0)+') scale('+(large ? .81 : pose==='wave' ? .84 : 1)+') translate(-260 -350)');
+    view.append(face);
+    return view;
+  }
+  window.DressArt={draw,thumb,names,custom,reaction,posed,portrait:(w,pose)=>posed(w,pose,true)};
 })();

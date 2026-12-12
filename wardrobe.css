@@ -139,3 +139,7 @@
 #game #rewardsScreen #wardrobe .wardrobe-preview { grid-template-columns: minmax(78px,36%) minmax(0,1fr); }
 #game #rewardsScreen #wardrobe .wardrobe-preview-art,
 #game #rewardsScreen #wardrobe .wardrobe-preview-art svg { height: clamp(74px,15dvh,138px); max-height: 138px; }
+
+.wardrobe-chooser{display:grid;grid-template-rows:auto minmax(0,1fr);min-height:0;gap:5px}
+.wardrobe-filters{display:grid;grid-template-columns:1fr 1fr;gap:6px}
+#game #wardrobe .wardrobe-filters button{min-height:35px;border-radius:20px}

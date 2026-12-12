@@ -156,7 +156,8 @@
     catRoomMount.setLevel(initialRoomLevel,false);
     host.addEventListener('click',event=>{
       if(!event.target.closest('.cr-room-cat-image,.cr-room-cat'))return;
-      if(illustratedRoom){catRoomMount.nextPose();addStamp($('catRoomTitle'),['sleep','cocoa','hello'][['rest','read','wave'].indexOf(host.querySelector('.cr-illustration').dataset.pose)])}
+      const buttons=[...$('roomPoses').querySelectorAll('button:enabled')];
+      buttons[(buttons.findIndex(b=>b.getAttribute('aria-pressed')==='true')+1)%buttons.length]?.click();
       bounceRoomCat();
     });
     host.addEventListener('keydown',event=>{if((event.key==='Enter'||event.key===' ')&&event.target.closest('.cr-room-cat')){event.preventDefault();bounceRoomCat()}});
@@ -213,6 +214,23 @@
     const mounted=ensureCatRoom();
     const look=window.StudyProgress.readRoomLook(window.StudyProgress.read().state);
     mounted?.setLevel(view.level,true,look,illustratedRoom);
+    const key='hidamari.pose.'+StudyProgress.readWardrobe(StudyProgress.read().state).character;
+    const options=CatRoom.poses,bar=$('roomPoses');
+    let chosen='stand';
+    try{chosen=localStorage.getItem(key)||chosen}catch{}
+    if(!options.some(p=>p.id===chosen&&p.level<=view.level))chosen='stand';
+    bar.replaceChildren();
+    const select=id=>{
+      mounted?.setPose(id);
+      for(const b of bar.children)b.setAttribute('aria-pressed',String(b.dataset.pose===id));
+    };
+    for(const p of options){
+      const b=document.createElement('button');b.type='button';b.dataset.pose=p.id;b.disabled=p.level>view.level;
+      b.textContent=p.name+(b.disabled?' Lv.'+p.level:'');
+      b.onclick=()=>{select(p.id);try{localStorage.setItem(key,p.id)}catch{}};
+      bar.append(b);
+    }
+    select(chosen);
     setText($('roomStyle'),illustratedRoom?'家具と着せ替えを見る':'イラストの部屋へ');
     $('catRoomArt').dataset.look=look;
     addStamp($('catRoomTitle'),new Date().getHours()>=21?'sleep':'cocoa');
@@ -2213,6 +2231,9 @@
         }
         if(levelBefore<5&&view.level>=5){prizes.delete('おしゃれパーカー');setText(toast,'おしゃれパーカーを解放！')}
         else if(prizes.size)setText(toast,'レベルアップ！ '+[...prizes].slice(0,2).join('・')+(prizes.size>2?' ほか':'')+' を解放！');
+        const bonus=CatRoom.poses.filter(p=>p.level>levelBefore&&p.level<=view.level).map(p=>'ポーズ「'+p.name+'」');
+        if(levelBefore<6&&view.level>=6)bonus.push('キャラギャラリー');
+        if(bonus.length)toast.append(' ＋ '+bonus.join('・')+'を解放！');
         if(celebrate)playFeedbackSfx('correct');
       }
       const total=window.StudyProgress.entranceTotal(window.StudyProgress.read().state);
@@ -2221,7 +2242,7 @@
       if(exam&&leveledUp)setText(toast,"受験レベルアップ！");
       if(unlocked.length){
         toast.hidden=false;
-        setText(toast,unlocked.join('・')+' が仲間になったよ！');
+        setText(toast,unlocked.join('・')+' が仲間になったよ！'+(leveledUp&&!exam?' '+toast.textContent:''));
       }
     }
   }

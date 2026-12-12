@@ -27,3 +27,8 @@
 #game :is(#rewardsScreen,#catRoomScreen,#myRecordScreen) {background:#fff8ea radial-gradient(#f6c6a0 1px,transparent 1px) center/15px 15px}
 #game :is(#rewardsScreen,#catRoomScreen,#myRecordScreen)>.card {border:3px solid #113b3a;box-shadow:0 5px #12c7a4}
 #game #myRecordBackButton {background:#76efd4;color:#113b3a;border:2px solid #113b3a}
+
+#roomPoses{display:grid;grid-template-columns:repeat(4,1fr);gap:5px;margin-top:6px}
+#game #roomPoses button{width:100%;min-width:0;min-height:44px;padding:4px 1px;margin:0;font:bold 12px/1.3 sans-serif;color:#164445;border:1px solid #43817b;background:white;border-radius:12px;box-shadow:none}
+#game #roomPoses button[aria-pressed=true]{background:#8cead5;border:2px solid #165853}
+#game #roomPoses button:disabled{background:#eef1f6;color:#516074;opacity:1}

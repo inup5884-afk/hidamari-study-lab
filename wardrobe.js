@@ -33,6 +33,22 @@
     const switcher = node('div','wardrobe-characters');
     switcher.setAttribute('role','group');
     switcher.setAttribute('aria-label','キャラクターを選ぶ');
+    const chooser=node('div','wardrobe-chooser');
+    const filters=node('div','wardrobe-filters');
+    const isBoy=id=>id==='cat'||roster.some(f=>f.id===id&&f.boy);
+    let boys=isBoy(character);
+    function applyFilter(){
+      [...filters.children].forEach((b,i)=>b.setAttribute('aria-pressed',String(boys===(i===0))));
+      ids.forEach((id,i)=>switcher.children[i].hidden=isBoy(id)!==boys);
+      switcher.scrollTop=0;
+    }
+    for(const male of [true,false]){
+      const button=node('button','wardrobe-tab',male?'男子':'女子');
+      button.type='button';
+      button.onclick=()=>{boys=male;applyFilter()};
+      filters.append(button);
+    }
+    chooser.append(filters,switcher);
     const preview = node('section','wardrobe-preview');
     preview.setAttribute('aria-label','\u3057\u3061\u3083\u304f\u3057\u306e\u30d7\u30ec\u30d3\u30e5\u30fc');
     const previewArt = node('div','wardrobe-preview-art');
@@ -84,7 +100,7 @@
         button.type='button';button.setAttribute('role','tab');button.setAttribute('aria-selected',String(tab===kind));
         button.addEventListener('click',()=>{tab=kind;grid.scrollTop=0;update()});tabs.append(button);
       }
-      switcher.hidden=tab!=='character';grid.hidden=!switcher.hidden;
+      chooser.hidden=tab!=='character';grid.hidden=!chooser.hidden;
       const scroll=grid.scrollTop;
       grid.replaceChildren();grid.dataset.kind=tab;
       const count=lengthFor(character,tab);
@@ -117,11 +133,12 @@
       }catch{statusText='\u4fdd\u5b58\u3067\u304d\u306a\u304b\u3063\u305f\u3088\u3002\u3082\u3046\u3044\u3061\u3069\u305f\u3081\u3057\u3066\u306d'}
       finally{saving=false;update()}
     });
-    root.append(preview,tabs,switcher,grid,status,save);
+    root.append(preview,tabs,chooser,grid,status,save);
     container.append(root);
     update();
+    applyFilter();
     const active=switcher.children[ids.indexOf(character)];
-    switcher.scrollTop=active.offsetTop-switcher.children[0].offsetTop;
+    switcher.scrollTop=active.offsetTop-3;
   }
 
   window.Wardrobe = {render,name:say};

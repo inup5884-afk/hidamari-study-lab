@@ -436,29 +436,18 @@
     {item:'bookshelf', name:'読書の部屋', pose:'read'},
     {item:'sofa', name:'夕暮れのリビング', pose:'rest'}
   ];
-  function roomCharacter(look, pose='wave') {
-    const saved=window.StudyProgress.readWardrobe(window.StudyProgress.read().state);
-    const {hair,outfit,color}=saved[saved.character];
-    if(window.DressArt.custom(saved)){
-      const figure=window.DressArt.draw(saved.character,hair,outfit,pose,color,saved[saved.character]);
-      figure.setAttribute('width',360);
-      figure.setAttribute('height',380);
-      figure.setAttribute('x',220);
-      figure.setAttribute('y',44);
-      figure.setAttribute('class','cr-room-cat');
-      return figure;
-    }
-    const x={cat:64,lilac:450,sakura:840}[look]??64;
-    const [y,h]={wave:[0,422],rest:[423,407],read:[832,422]}[pose];
-    const sprite=elSvg('svg',{class:'cr-room-cat',x:220,y:44,width:360,height:380,
-      viewBox:[x,y,370,h].join(' '),overflow:'hidden',preserveAspectRatio:'xMidYMax meet'});
-    sprite.append(elSvg('image',{href:'home/room-poses.png',width:1254,height:1254}));
-    return sprite;
+  const poses=[{id:'stand',name:'立つ',level:1},{id:'sit',name:'座る',level:1},{id:'wave',name:'手を振る',level:3},{id:'read',name:'読書',level:7}];
+  let selectedPose='stand';
+  function roomCharacter(){
+    const saved=StudyProgress.readWardrobe(StudyProgress.read().state);
+    const figure=DressArt.posed(saved,selectedPose);
+    for(const [key,v] of Object.entries({width:360,height:380,x:220,y:44,class:'cr-room-cat'}))figure.setAttribute(key,v);
+    return figure;
   }
   function illustratedRoom(level,look) {
     const index=scenes.reduce((i,scene,n)=>hasItem(level,scene.item)?n:i,0);
     const scene=scenes[index];
-    const room=elSvg('svg',{class:'cr-illustration',viewBox:'0 0 760 504','data-pose':scene.pose});
+    const room=elSvg('svg',{class:'cr-illustration',viewBox:'0 0 760 504','data-pose':selectedPose});
     room.append(elSvg('image',{href:'home/rooms.png',width:1536,height:1024,
       x:-4-(index%2)*768,y:-4-Math.floor(index/2)*512}));
     room.append(elSvg('ellipse',{cx:380,cy:456,rx:118,ry:14,fill:'#683327',opacity:'.2'}));
@@ -509,11 +498,7 @@
       href: catHref || '',
     });
     if (!catHref) img.style.display = 'none';
-    if (look!=='cat'||window.DressArt.custom(StudyProgress.readWardrobe(StudyProgress.read().state))) catLayer.append(roomCharacter(look));
-    else {
-      catLayer.append(img);
-      if (!catHref) catLayer.append(fallbackCatG());
-    }
+    catLayer.append(roomCharacter());
 
     for (const zone of [back, mid, front]) {
       zone.querySelectorAll('[data-cr-id]').forEach(node => {
@@ -544,7 +529,7 @@
       if(illustrated){
         const scene=scenes.filter(row=>hasItem(currentLevel,row.item)).pop();
         art.replaceChildren(illustratedRoom(currentLevel,currentLook));
-        art.setAttribute('aria-label',scene.name+'・'+({wave:'手を振る',rest:'くつろぐ',read:'本を読む'})[scene.pose]);
+        art.setAttribute('aria-label',scene.name+'・'+poses.find(p=>p.id===selectedPose).name);
         return;
       }
       art.replaceChildren(buildSvg(currentLevel, catHref, popIds, currentLook));
@@ -589,17 +574,12 @@
     }
 
     render(null);
-    function nextPose(){
-      const room=art.querySelector('.cr-illustration');
-      if(!room)return;
-      const pose={wave:'rest',rest:'read',read:'wave'}[room.dataset.pose];
-      const next=roomCharacter(currentLook,pose);
-      next.setAttribute('x',200);next.setAttribute('y',80);
-      room.querySelector('.cr-room-cat').replaceWith(next);
-      room.dataset.pose=pose;
-      art.setAttribute('aria-label',{wave:'手を振る',rest:'くつろぐ',read:'本を読む'}[pose]);
+    function setPose(id){
+      if(!poses.some(p=>p.id===id&&p.level<=currentLevel))return;
+      selectedPose=id;
+      render(null);
     }
-    return { setLevel, setCatImage, destroy, nextPose };
+    return { setLevel, setCatImage, destroy, setPose };
   }
 
   function renderNext(container, level, illustrated=false) {
@@ -626,7 +606,7 @@
   }
 
   window.CatRoom = Object.freeze({
-    ITEMS,
+    ITEMS,poses,
     mount,
     newItems,
     nextItem,

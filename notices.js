@@ -29,6 +29,10 @@
       line.textContent=Wardrobe.name(id)+'　'+Object.entries(api.WARDROBE_LEVELS[id]).flatMap(([kind,levels])=>levels.flatMap((n,i)=>i&&n<=available&&(kind!=='outfit'||(api.outfitChoices.includes(i)&&level>=n))?[DressArt.names[id][kind][i]]:[])).join('・');
       if(line.textContent.trim()!==Wardrobe.name(id))items.append(line);
     }
+    for(const prize of [...CatRoom.poses.filter(p=>p.level>1),{name:'キャラギャラリー',level:6}]){
+      if(level>=prize.level)list.append(elNotice(prize));
+    }
+    function elNotice(p){const row=document.createElement('article');row.textContent='Lv.'+p.level+'　'+(p.id?'ポーズ「'+p.name+'」':p.name)+' を解放！';return row}
     panel.showModal();panel.scrollTop=0;
   };
 })();

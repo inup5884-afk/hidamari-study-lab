@@ -1,0 +1,82 @@
+.room-shop {
+  display:grid;
+  gap:15px;
+  text-align:left;
+  font:700 15px/1.35 ZenRound,sans-serif;
+  color:#193d48;
+  container-type:inline-size;
+}
+.room-shop :is(.shop-summary,.shop-title) {display:flex;align-items:center;justify-content:space-between;gap:5px}
+.room-shop .shop-summary strong {font-size:19px}
+.room-shop .shop-summary span {padding:4px 10px;font-size:13px;color:#225658;border-radius:12px;background:#dff5ee}
+.room-shop .shop-title {margin:0 2px 6px}
+.room-shop .shop-title span {font-size:13px;color:#486068}
+.room-shop .shop-row {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.room-shop .shop-row button.shop-item {
+  display:grid;
+  grid-template-rows:auto 1fr auto;
+  align-items:center;
+  justify-items:center;
+  grid-template-columns:100%;
+  gap:4px;
+  margin:0;
+  width:100%;
+  min-width:0;
+  padding:4px 3px 7px;
+  font:inherit;
+  font-size:clamp(12px,4.18cqw,15px);
+  color:#183943;
+  text-align:center;
+  background:white;
+  border:1.5px solid #bedad7;
+  border-radius:16px;
+  box-shadow:0 3px #d6e7e5;
+  touch-action:manipulation;
+}
+.room-shop .shop-row .shop-item:is(.is-placed,[aria-expanded="true"]) {background:#edfff8;border-color:#16836c;box-shadow:inset 0 0 0 1px #16836c,0 3px #97e1c4}
+.room-shop .shop-row .shop-item:active,.room-shop .shop-actions button:active {transform:translateY(2px);box-shadow:none}
+.room-shop button:focus-visible {outline:3px solid #4a549d;outline-offset:2px}
+.room-shop .shop-art {
+  display:grid;
+  place-items:center;
+  width:100%;
+  height:clamp(54px,17cqw,82px);
+  border-radius:12px;
+  background:#fff8ed;
+  background:radial-gradient(ellipse at center,#fff8 10%,transparent 90%),color-mix(in srgb,var(--shop-accent) 18%,white);
+}
+.room-shop .shop-art svg {display:block;width:95%;height:100%;max-height:clamp(54px,17cqw,82px)}
+.room-shop [data-slot="wall"] .shop-art svg {transform:scaleY(1.55)}
+.room-shop [data-item="starlight"] .shop-art {background:linear-gradient(115deg,#3d477a,#786aba)}
+.room-shop .shop-item :is(.shop-price,.shop-own) {display:flex;gap:3px;align-items:center;justify-content:center;font-size:13px;border-radius:24px;min-height:24px;padding:0 8px}
+.room-shop .shop-price {background:#fff2c7;color:#75430b}
+.room-shop .shop-price svg {width:17px;height:17px}
+.room-shop .shop-own {background:#dbf5ed;color:#11624d}
+.room-shop .is-placed .shop-own {background:#166652;color:#fff}
+.room-shop .shop-confirm,.room-shop .shop-receipt {
+  display:grid;
+  gap:4px;
+  font-size:14px;
+  color:#214753;
+  margin-top:10px;
+  padding:11px;
+  border-radius:15px;
+  background:#ecf8f6;
+  border:1px solid #9cd4c4;
+  scroll-margin-block:10px;
+}
+.room-shop .shop-receipt {text-align:center;outline:none}
+.room-shop .shop-confirm b {font-size:16px}
+.room-shop .shop-actions {display:grid;grid-template-columns:1fr 1.3fr;gap:9px;margin-top:5px}
+.room-shop .shop-actions button {
+  width:100%;min-width:0;min-height:44px;margin:0;padding:5px;
+  border:1.5px solid #22665e;border-radius:13px;
+  font:inherit;color:#18574e;background:white;box-shadow:0 3px #aacdc5;
+}
+.room-shop .shop-actions .shop-buy {background:#166652;color:white;box-shadow:0 3px #114d41}
+.room-shop[aria-busy="true"] button {pointer-events:none;opacity:.6}
+@container (max-width:295px) {
+  .room-shop .shop-row {gap:5px}
+  .room-shop .shop-row button.shop-item {font-size:12px}
+  .room-shop .shop-item :is(.shop-price,.shop-own) {font-size:12px}
+}

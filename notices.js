@@ -24,17 +24,23 @@
       const read=Array.isArray(record.ends)&&record.ends.some(n=>n>=api.firstForkEnding(id));
       items.push({key:id,label:'第'+(i+1)+'巻 別編解放',title:window.SchoolForks[id].title,info:read?'別編を読了しました':'第2話のあとに別編を選べます'});
     }
+    const campus=api.campusView(state);
+    for(const [id,points] of Object.entries(campus.bonds)){
+      if(points>=api.bondTargets.card){
+        items.push({key:'card-'+id,label:'思い出カード 解放',title:Wardrobe.name(id)+'から手紙が届いたよ',info:'ねこのへや → 思い出カードで読めます'});
+      }
+    }
     const key='hidamari.forkNews.v1.'+api.currentGen();
     let seen=[];
     try{const saved=JSON.parse(localStorage.getItem(key));if(Array.isArray(saved))seen=saved}catch{}
     const unread=items.filter(item=>!seen.includes(item.key));
     trigger.classList.toggle('has-fork',unread.length>0);
-    trigger.setAttribute('aria-label',unread.length?'お知らせ　新しい物語が'+unread.length+'件':'お知らせ');
+    trigger.setAttribute('aria-label',unread.length?'お知らせ　新着が'+unread.length+'件':'お知らせ');
     updates.hidden=!items.length;
     updates.open=unread.length>0;
     updates.replaceChildren();
     const summary=document.createElement('summary');
-    summary.textContent='物語のお知らせ　'+items.length+'件';
+    summary.textContent='物語とカードのお知らせ　'+items.length+'件';
     updates.append(summary);
     for(const item of [...unread.reverse(),...items.filter(item=>seen.includes(item.key)).reverse()]){
       const row=document.createElement('article');
@@ -51,6 +57,7 @@
     }
   }
   window.addEventListener('school-fork-change',refreshStories);
+  window.addEventListener('campus-progress',refreshStories);
   refreshStories();
   trigger.onclick=()=>{
     const api=window.StudyProgress,state=api.read().state;

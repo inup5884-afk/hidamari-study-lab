@@ -1,0 +1,74 @@
+.room-life {
+  --rl-ink:#153e40;
+  container-type:inline-size;
+  display:grid;gap:10px;max-width:540px;margin:0 auto;
+  padding:3px 0 10px;text-align:left;color:var(--rl-ink);
+  font:700 14px/1.5 ZenRound,sans-serif;
+}
+.room-life .rl-heading {font-size:16px}
+.room-life .rl-talk {display:grid;gap:9px}
+.room-life .rl-line {display:flex;align-items:center;gap:6px}
+.room-life .rl-line svg,.room-life .rl-icon {display:block;flex:none;width:clamp(44px,16cqw,66px);height:auto}
+.room-life .rl-bubble {
+  flex:1;min-width:0;padding:7px 10px 8px;border-radius:16px 16px 16px 3px;
+  background:#e6f8f4;border:1px solid #b4e3d9;overflow-wrap:anywhere
+}
+.room-life .rl-bubble strong {display:block;font-size:12px;color:#186353}
+.room-life .rl-reply {flex-direction:row-reverse}
+.room-life .rl-reply .rl-bubble {border-radius:16px 16px 3px;background:#f3efff;border-color:#dbcef4}
+.room-life .rl-reply strong {color:#674497}
+.room-life .rl-actions,.room-life .rl-invite {display:flex;align-items:center;gap:7px}
+.room-life .rl-invite {padding-top:9px;border-top:1px dashed #9abfba}
+.room-life .rl-icon svg {width:100%;display:block}
+.room-life[aria-busy=true] .rl-action {opacity:.65}
+.room-life .rl-action,.room-life .rl-invite select {
+  appearance:auto;width:auto;min-width:0;min-height:44px;margin:0;padding:6px 9px;
+  border:1.5px solid #247469;border-radius:13px;background:#c4f4e4;color:#114740;
+  box-shadow:0 2px #62ae9d;font:800 14px/1.3 ZenRound,sans-serif;cursor:pointer
+}
+.room-life .rl-actions .rl-action {flex:1}
+.room-life .rl-actions .rl-action:last-child,.room-life .rl-invite select {background:#fff;box-shadow:0 2px #ddd}
+.room-life .rl-invite select {flex:1;font-size:16px;padding-inline:5px}
+.room-life .rl-action:active {transform:translateY(2px);box-shadow:none}
+.room-life .rl-action:focus-visible,.room-life .rl-invite select:focus-visible {outline:3px solid #fcad32;outline-offset:2px}
+.room-life .rl-report:empty {display:none}
+.room-life .rl-report {color:#962d24}
+.room-life .rl-notice {background:#f4f9fe;border:1px solid #cee1eb;border-radius:12px;padding:8px 11px;font-size:13px}
+.room-life .rl-growth {
+  display:flex;align-items:center;gap:9px;border-radius:17px;padding:6px 12px 6px 5px;
+  border:1px solid #e7cd9a;background:radial-gradient(circle at 10% 25%,#fff7cc,transparent 33%),linear-gradient(120deg,#fffdf4,#fff6ed)
+}
+.room-life .rl-growth>svg {display:block;flex:none;width:clamp(50px,20cqw,75px);height:auto}
+.room-life .rl-progress {flex:1;min-width:0}
+.room-life .rl-title {display:flex;align-items:center;flex-wrap:wrap;justify-content:space-between;gap:3px;color:#66401d;font-size:15px}
+.room-life .rl-stage {background:#ffdf91;font-size:12px;border-radius:10px;padding:2px 8px}
+.room-life .rl-meter {margin:7px 0 5px;overflow:hidden;border-radius:5px;height:8px;background:#e5e5c8}
+.room-life .rl-meter span {display:block;height:100%;background:linear-gradient(90deg,#8aca64,#299b79);border-radius:inherit}
+.room-life .rl-next {font-size:13px;color:#5b482f}
+@container(max-width:245px){
+  .room-life .rl-action {font-size:13px;padding-inline:5px}
+  .room-life .rl-icon {display:none}
+  .room-life .rl-bubble {font-size:13px}
+}
+
+.room-life .rl-photo {
+  position:relative; overflow:hidden; margin:0; border-radius:17px;
+  border:2px solid #fff; box-shadow:0 2px 0 #cca457,0 0 0 1px #d2bb85;
+}
+.room-life .rl-photo img { display:block; width:100%; aspect-ratio:3/2; object-fit:cover; }
+.room-life .rl-photo figcaption {
+  position:absolute; inset:auto 0 0; padding:24px 12px 7px;
+  color:white; font-size:16px; text-shadow:0 1px 2px #3d1a12;
+  background:linear-gradient(transparent,rgba(57,24,20,.8));
+}
+
+.room-life .rl-photo figcaption:only-child {
+  position:static; padding:8px 12px; color:#71461c; background:#fff4cd; text-shadow:none;
+}
+.room-life .rl-pair-hint {
+  display:flex; flex-wrap:wrap; gap:2px 9px; align-items:center;
+  padding:7px 10px; border-radius:12px; background:#fff6de; border:1px solid #ebcd8c;
+  color:#724820; font-size:13px;
+}
+.room-life .rl-pair-hint strong {color:#813f21}
+.room-life .rl-pair-hint:empty {display:none}

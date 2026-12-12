@@ -69,6 +69,19 @@
 #game #schoolOpen .mini-stamp{width:13cqw;height:13cqw;order:-1;margin:0}
 #school .mini-stamp{display:block;width:100%;height:108px;aspect-ratio:1;max-width:108px;margin:auto}
 #school .mini-stamp svg{width:100%;height:100%}
+#school .pair-tools{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px;margin-top:6px;scroll-margin-top:138px}
+#school .pair-tools button{padding:4px 9px;font-size:14px;line-height:1.4}
+#school .pair-tools .pair-help{display:flex;align-items:center;justify-content:center;gap:4px;padding:4px;color:#17555a;border-color:#91cfc4;background:#effbf8;box-shadow:0 3px #91cfc4}
+#school .pair-tools button[aria-expanded=true]{box-shadow:none;transform:translateY(2px);border-color:currentColor}
+#school :is(.pair-help,.pair-line) .mini-stamp{margin:0;width:34px;height:34px;flex:none;border-radius:50%;background-color:white;overflow:hidden}
+#school .pair-line,#school .pair-hint{border-radius:4px 16px 16px;padding:10px 12px;margin:8px 0;color:#194f51;background:#e5f7f3;font-size:15px;line-height:1.6;overflow-wrap:anywhere}
+#school .pair-line{display:flex;align-items:center;gap:9px;font-size:14px}
+#school .pair-hint[hidden],#school .pair-notes[hidden]{display:none}
+#school .pair-notes{border-top:1px dashed #9c91bb;margin-top:10px}
+@media(max-width:340px){
+ #school .pair-tools button{font-size:13px;padding-inline:6px}
+ #school .pair-help .mini-stamp{width:29px;height:29px}
+}
 #school .actors .mini-stamp{height:auto}
 #school .keepsake .mini-stamp{width:34%;height:auto}
 

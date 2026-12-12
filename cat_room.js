@@ -455,6 +455,9 @@
     sprite.setAttribute('x',200);
     sprite.setAttribute('y',80);
     room.append(sprite);
+    const state=StudyProgress.read().state;
+    RoomLife.decorate(room,state);
+    CampusShop.decorate(room,state);
     return room;
   }
 

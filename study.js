@@ -54,7 +54,7 @@
   let quizStageSelectBusy=false;
   let entranceBefore=0;
   let rewardsReturnScreen=null,dayEndReturnScreen=null,runXpBefore=null,runLevelBefore=null,retryXpBefore=null,retryLevelBefore=null;
-  let badgesAtStart=new Set();
+  let badgesAtStart=new Set(),campusAtStart;
   let missionBonusBeforeRun=false,missionCelebratePending=false;
   const navSession=`${Date.now()}-${Math.random().toString(36).slice(2)}`;
   let navScreen='subjects',navDepth=0,navReturning=false,navResumePopPending=false,navRestoreStartBeforePause=false,navHistoryRestorePending=false,navIgnoreStaleForward=false,navSelectorGeneration=0;
@@ -69,6 +69,8 @@
   const timeBarFill=document.querySelector('.time-bar-fill');
   const choiceButtons=[...document.querySelectorAll('.choice')];
   const choiceHintButton=$('choiceHintButton');
+  const pairAdvice=$('pairAdvice');
+  pairAdvice.addEventListener('keydown',event=>event.stopPropagation());
   const opts={...window.ModeLabMath.defaults,chartId:cfg.song};
   let renderer,scene,camera,mixer,cat,actions={},runAction,runActionName='idle',source,output,audioContext,audioStatus='not-started',preparingAudioContext=null,lastDiscardedAudioState='none',silentRun=false;
   const activeSfxOscillators=[];
@@ -237,6 +239,7 @@
     addStamp($('catRoomTitle'),new Date().getHours()>=21?'sleep':'cocoa');
     setText($('catRoomBackButton'), menu.page==='modeMenu'?'ホームへ もどる':'教科選択へ もどる');
     window.CatRoom?.renderNext($('catRoomNext'),view.level,illustratedRoom);
+    Campus.room(StudyProgress.read().state,illustratedRoom);
     scheduleRoomCatCapture();
   }
   function roomUnlockMessage(items){
@@ -1061,7 +1064,22 @@
     for(let i=0;i<choiceButtons.length;i++)if(!choiceButtons[i].hidden&&visibleChoiceValues[i]!==undefined)count++;
     return count;
   }
+  function partnerName(){
+    return Wardrobe.name(StudyProgress.readWardrobe(StudyProgress.read().state).character);
+  }
+  function partnerTip(){
+    if(mode==='singlePack')return PartnerAdvice.tip(selectedPack,currentPackItem);
+    if(mode==='spelling')return Number(question.dataset.nextChunk)>0
+      ?'ここまでのつづりを声に出してみよう。次に聞こえる音はどれかな？'
+      :'意味から英単語を思い出して、最初の音に合うつづりを探そう。';
+    const prompt=question.textContent;
+    if(/[×*]/.test(prompt))return 'かける数を十の位と一の位に分けて、それぞれかけた答えを足してみよう。';
+    if(/[÷/]/.test(prompt))return '選んだ数に、割る数をかけてみて。最初の数に戻るかな？';
+    if(/[-−]/.test(prompt))return '引く数を十の位と一の位に分けて、順番に引いてみよう。';
+    return 'まず一の位どうしを足そう。10以上なら十の位に1を足してね。';
+  }
   function resetQuestionHintState(){
+    if(pairAdvice.open)pairAdvice.close();
     questionHintUsed=false;hintEliminatedIndex=-1;
     for(const b of choiceButtons)b.classList.remove('hint-eliminated');
     updateChoiceHintButton();
@@ -1073,6 +1091,14 @@
     return wrong[Math.floor(Math.random()*wrong.length)];
   }
   function applyChoiceHint(){
+    if(studyPace==='pair'&&activeQuestion&&!retryAnswerActive&&root.dataset.state==='playing'){
+      displayStamp($('pairStamp'),'idea');
+      $('pairName').textContent=partnerName()+'のヒント';
+      $('pairTip').textContent=partnerTip();
+      questionHintUsed=true;
+      pairAdvice.showModal();
+      return;
+    }
     if(questionHintUsed||!activeQuestion||mode!=='singlePack'||retryAnswerActive||root.dataset.state!=='playing')return;
     if(visiblePlayableChoiceCount()<=2)return;
     const index=pickWrongChoiceIndexForHint();
@@ -1085,7 +1111,10 @@
   }
   function updateChoiceHintButton(){
     if(!choiceHintButton)return;
-    const show=root.dataset.state==='playing'&&mode==='singlePack'&&activeQuestion&&!retryAnswerActive&&!questionHintUsed&&visiblePlayableChoiceCount()>2;
+    const paired=studyPace==='pair';
+    const show=root.dataset.state==='playing'&&activeQuestion&&!retryAnswerActive&&
+      (paired||(mode==='singlePack'&&!questionHintUsed&&visiblePlayableChoiceCount()>2));
+    choiceHintButton.setAttribute('aria-label',paired?'相棒に相談':'ヒント（まちがいを1つけす）');
     choiceHintButton.hidden=!show;
     choiceHintButton.disabled=!show;
   }
@@ -1131,7 +1160,7 @@
     for(const [runId,seqs] of songs){window.StudyProgress.dropJournal(runId,seqs);if(runToken&&runToken.id===runId)runToken.unwritten=runToken.unwritten.filter(row=>!seqs.includes(row.seq))}
   }
   // r5: unwritten = answers whose journal write failed; they are tried again with the next answer.
-  function newRunToken(){return {id:window.StudyProgress.newRunId(),gen:window.StudyProgress.currentGen(),seq:0,unwritten:[]}}
+  function newRunToken(){return {id:window.StudyProgress.newRunId(),gen:window.StudyProgress.currentGen(),seq:0,unwritten:[],partner:StudyProgress.read().state?.wardrobe?.character}}
   const examSeconds=30;
   let examEnd=0;
   const examClock=document.createElement('span');
@@ -1139,7 +1168,7 @@
   panel.prepend(examClock);
   function timedExam(){return paceCategory==='entrance'&&studyPace==='rhythm'&&mode==='singlePack'}
   // Both exam options advance after answering, independently of the music.
-  function isJikkuriPace(){return studyPace==='jikkuri'||timedExam()}
+  function isJikkuriPace(){return studyPace==='jikkuri'||studyPace==='pair'||timedExam()}
   function checkExamClock(){
     if(!activeQuestion||!timedExam()||retryAnswerActive)return false;
     const left=Math.ceil((examEnd-performance.now())/1000);
@@ -1174,7 +1203,7 @@
     if(isJikkuriPace()){
       const started=Number(root.dataset.choiceStartMs);
       const ms=Number.isFinite(started)?Math.min(Math.round(Math.max(0,performance.now()-started)),600000):0;
-      return {ms,timeout:false,retry:false,pace:'jikkuri'};
+      return {ms,timeout:!!timeout,retry:false,pace:studyPace==='pair'?'pair':'jikkuri'};
     }
     const start=Number(root.dataset.choiceStartBeat),deadline=Number(root.dataset.choiceDeadlineBeat);
     if(!Number.isFinite(start)||!Number.isFinite(deadline)||!opts.bpm)return {retry:false,pace:'rhythm'};
@@ -1185,7 +1214,7 @@
   }
   function queueAttempt(row){
     if(!runToken)runToken=newRunToken();
-    const attempt={...row,day:localDay(new Date()),runId:runToken.id,seq:runToken.seq++,gen:runToken.gen};
+    const attempt={...row,day:localDay(new Date()),runId:runToken.id,seq:runToken.seq++,gen:runToken.gen,partner:runToken.partner};
     pendingItemAttempts.push(attempt);
     const entry={correct:attempt.correct,day:attempt.day,seq:attempt.seq};
     if(attempt.itemId)entry.itemId=attempt.itemId;if(attempt.packId)entry.packId=attempt.packId;
@@ -1227,7 +1256,7 @@
     const hint=questionHintUsed;
     queueAttempt({itemId,packId:selectedPack,correct,...(review?{review:true}:{}),...(confirm?{confirm:true}:{}),...(hint?{hint:true}:{}),...attemptRecordExtra(timeout)});
   }
-  function queueDailyAttempt(correct,timeout=false){if(selectedPack)queueAttempt({packId:selectedPack,correct,...attemptRecordExtra(timeout)})}
+  function queueDailyAttempt(correct,timeout=false){if(selectedPack)queueAttempt({packId:selectedPack,correct,...(questionHintUsed?{hint:true}:{}),...attemptRecordExtra(timeout)})}
   // After a failed save the answers wait (in memory and in the song journal); one more try a little later, then at the next save point.
   function afterSaveResult(result){
     if(result&&result.ok){attemptSaveFailed=false;failedRetries=0;if(result.storageFull)storageNearlyFull=true;maybeSaveSessionName();if(root.dataset.state==='selecting')renderSubjectStorageNote();return}
@@ -1248,6 +1277,7 @@
   }
 
   function mathQuestion(){
+    resetQuestionHintState();
     const q=window.ModeLabMath.generate(opts);
     currentCorrect=q.answer;
     setText(question,`${q.a} ${q.operator} ${q.b} = ?`);setText(answer,'答えを選ぼう');
@@ -1338,6 +1368,7 @@
   const RETRY_PRAISE=['いいね！','よくできた！','その調子！'];
   function gradeName(g){return g||''}
   function spellingWord(){
+    resetQuestionHintState();
     if(usedWords>=wordPool.length){shuffle(wordPool);usedWords=0}
     currentWord=wordPool[usedWords++];wordHadError=false;wordCounted=false;
     const chunks=currentWord.sequence.parts.map(part=>part.answer);
@@ -1818,6 +1849,7 @@
     stopOwnedAudio(oldContext,oldSource,oldOutput);
   }
   function pauseRun(fromHistory=false){
+    if(pairAdvice.open)pairAdvice.close();
     if(root.dataset.state!=='playing'||ended)return;
     clearSmallCheer();
     if(!fromHistory)pushNav('paused');
@@ -1980,6 +2012,7 @@
     $('resultCount').dataset.rate=percent+'%';
     starsBeforeRun=packStars(selectedPack,progressRead);
     totalStarsBeforeRun=totalPackStars(progressRead);
+    $('resultCampus')?.remove();
     $('resultStickers')?.remove();
     renderResultPackStars(starsBeforeRun,false);
     $('resultCurrentRecord').textContent=formatCount(run);
@@ -2005,6 +2038,7 @@
     renderRecord('resultRecord','resultStorageNote',run,latestRecord,lastSaveStatus);
     renderResultGrowth();
     if(lastSaveStatus.ok&&progressRead.ok){
+      Campus.result($('resultGrowthPanel'),progressRead.state,campusAtStart);
       StudyMotivation.result($('resultGrowthPanel'),progressRead.state,badgesAtStart,async()=>{
         await openMyRecord('resultScreen');
         const album=$('myRecordContent').querySelector('.study-album');
@@ -2247,7 +2281,7 @@
     const identity=activeRunIdentity||recordIdentity(activeScope());
     return {...identity,answered,correctCount:score,resultCount:score,
       completedWords:mode==='spelling'?score:null,correctProblems:mode==='spelling'?null:score,
-      maxCombo:bestCombo,lastPlayedAt:new Date().toISOString(),unlockedItemIds:Array.from(unlockedThisRun),...(runToken?{runId:runToken.id,gen:runToken.gen}:{})};
+      maxCombo:bestCombo,lastPlayedAt:new Date().toISOString(),unlockedItemIds:Array.from(unlockedThisRun),...(runToken?{runId:runToken.id,gen:runToken.gen,partner:runToken.partner}:{})};
   }
   function formatCount(best){return mode==='spelling'?`${best.completedWords??best.resultCount}語完成`:`${best.correctProblems??best.resultCount}問正解`}
   function readExperienceTotal(){
@@ -2444,6 +2478,8 @@
     }finally{quizStageSelectBusy=false}
   }
   function syncHomeCharacter(){
+    displayStamp($('paceCompanion'),'idea');
+    if(studyPace==='pair'&&packData)refreshPlayHints();
     const wardrobe=window.StudyProgress.readWardrobe(window.StudyProgress.read().state);
     const illustrated=window.DressArt.custom(wardrobe);
     const storyButton=document.getElementById('schoolOpen');
@@ -2480,6 +2516,12 @@
       return true;
     },{hoodie:REWARD_HOODIES,pants:REWARD_PANTS,accessory:REWARD_ACCESSORIES});
   }
+  Campus.init(()=>{
+    if(!$('catRoomScreen').hidden){
+      illustratedRoom=true;
+      renderCatRoom();
+    }
+  });
   $('roomStyle').onclick=()=>{illustratedRoom=!illustratedRoom;renderCatRoom()};
   $('roomWardrobe').onclick=()=>openRewards($('catRoomScreen'));
   function renderRewardsScreen(){
@@ -2895,8 +2937,8 @@
     if(starting||root.dataset.state==='playing')return;
     const serial=++startSerial,controller=new AbortController();startAbort=controller;starting=true;$('startButton').disabled=true;$('startBookButton').disabled=true;document.querySelectorAll('.my-record-open,#openParentScreen').forEach(button=>button.disabled=true);
     const pickedPace=$('pacePicker')?.querySelector('[data-pace][aria-pressed="true"]')?.dataset.pace;
-    if(pickedPace==='rhythm'||pickedPace==='jikkuri')studyPace=pickedPace;
-    root.dataset.studyPace=studyPace;
+    if(['rhythm','jikkuri','pair'].includes(pickedPace))studyPace=pickedPace;
+    syncPaceStyle();
     refreshPlayHints();
     activeRunIdentity=recordIdentity(activeScope());
     $('grade').disabled=true;
@@ -2908,6 +2950,7 @@
       resetRun();runToken=newRunToken();
       const beforeXp=readExperienceTotal();runXpBefore=beforeXp.total;runLevelBefore=beforeXp.level;entranceBefore=window.StudyProgress.entranceTotal(window.StudyProgress.read().state);
       const loadedForMission=window.StudyProgress.read();
+      campusAtStart=loadedForMission.ok?StudyProgress.campusView(loadedForMission.state):null;
       badgesAtStart=new Set(StudyBadges.list(loadedForMission.state).filter(b=>b.earned).map(b=>b.id));
       missionBonusBeforeRun=loadedForMission.ok&&window.StudyProgress.missionProgressView
         ?window.StudyProgress.missionProgressView(loadedForMission.state,window.StudyProgress.localDate()).bonusGranted:false;
@@ -3008,10 +3051,16 @@
     const headline=playHintHeadline(),tail=playHintTail();
     const startDesc=$('startDescription');
     if(startDesc){
-      if(mode==='spelling')startDesc.textContent=`\u30d1\u30fc\u30c4\u3092\u30bf\u30c3\u30d7\u3002${tail}\u3002`;
+      if(studyPace==='pair')setHintLines(startDesc,partnerName()+'と一緒に解こう。','時間制限なし · 「相談」でヒント');
+      else if(mode==='spelling')startDesc.textContent=`\u30d1\u30fc\u30c4\u3092\u30bf\u30c3\u30d7\u3002${tail}\u3002`;
       else if(mode==='singlePack')setHintLines(startDesc,`\u7b54\u3048\u3092\u30bf\u30c3\u30d7\u3002`,`${tail}\u3002`);
       else startDesc.textContent=isJikkuriPace()?`\u0034\u629e\u3092\u30bf\u30c3\u30d7\u3002${tail}\u3002`:'\u0034\u629e\u3092\u30bf\u30c3\u30d7\u30022\u6841\u8a08\u7b97\u306f\u7d048\u79d2\u3002\u7de0\u5207\u307e\u3067\u56de\u7b54\u3067\u304d\u307e\u3059\u3002';
     }
+  }
+  function syncPaceStyle(){
+    const paired=studyPace==='pair';
+    root.dataset.studyPace=paired?'jikkuri':studyPace;
+    root.classList.toggle('pair-play',paired);
   }
   function refreshPacePicker(){
     const group=$('pacePicker');if(!group||!packData)return;
@@ -3023,12 +3072,12 @@
       button.setAttribute('aria-pressed',selected?'true':'false');
       button.classList.toggle('is-selected',selected);
     }
-    root.dataset.studyPace=pace;
+    syncPaceStyle();
     refreshPlayHints();syncQuizStagePresentation();
   }
   function setStudyPace(next){
-    if(next!=='rhythm'&&next!=='jikkuri')return;
-    studyPace=next;root.dataset.studyPace=next;
+    if(!['rhythm','jikkuri','pair'].includes(next))return;
+    studyPace=next;syncPaceStyle();
     const group=$('pacePicker');
     if(group)for(const button of group.querySelectorAll('[data-pace]')){
       const selected=button.dataset.pace===next;
@@ -3226,6 +3275,7 @@
     }
   }
   function returnToSubjects(fromHistory=false,invalidateForward=false){
+    if(pairAdvice.open)pairAdvice.close();
     const waitingForSubjectPop=!fromHistory&&navDepth>0;
     if(waitingForSubjectPop){const steps=navDepth;navDepth=0;navReturning=true;history.go(-steps)}
     startSerial++;pauseSerial++;pauseResumePending=false;if(startAbort){startAbort.abort();startAbort=null}

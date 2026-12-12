@@ -21,7 +21,7 @@
   const MAX_ATTEMPT_MS = 600000;
   const DAY_PATTERN = /^\d{4}-\d{2}-\d{2}$/;
   const PACE_PREF_KEYS = new Set(['regular', 'entrance']);
-  const PACE_VALUES = new Set(['rhythm', 'jikkuri']);
+  const PACE_VALUES = new Set(['rhythm', 'jikkuri', 'pair']);
   const DAILY_MISSION = Object.freeze({unit: 'songs', count: 2});
   const XP_RULES = Object.freeze({SONG_COMPLETE: 2, CORRECT: 4, REVIEW_BONUS: 1, RETRY_ROUND_COMPLETE: 5, MISSION_DAILY_BONUS: 5});
   const HOODIE_COLOR_IDS = new Set(['chaiiro', 'midori', 'aka', 'ao', 'murasaki', 'kiiro']);
@@ -137,6 +137,90 @@
   }
   // Keep retired indices 1–9 valid in older backups without equipping them.
   const outfitChoices=Object.freeze([0,10]);
+  // The journal's existing run/sequence checks guard both the study record
+  // and these rewards. A restored backup carries the balance and room with it.
+  const bondTargets = Object.freeze({visit:6, card:12});
+  const campusCount = n => Number.isSafeInteger(n) && n >= 0 ? Math.min(n, MAX_COUNT) : 0;
+  function oldCorrectTotal(state) {
+    // These are overlapping accounts of the same work, not separate awards.
+    let items=0, daily=0;
+    for (const row of Object.values(state.itemProgress || {})) items+=campusCount(row?.correct ?? row?.clean);
+    for (const packs of Object.values(state.daily || {}))
+      for (const row of Object.values(packs || {})) daily+=campusCount(row?.correct);
+    return Math.min(MAX_COUNT, Math.max(items, daily, entranceTotal(state)));
+  }
+  function campusState(state) {
+    const data=state.campus || {};
+    const total=data.total===undefined ? oldCorrectTotal(state) : campusCount(data.total);
+    const bonds={},guests={},equipped={};
+    for (const id of storyRoster) {
+      const points=campusCount(data.bonds?.[id]);
+      if (points) bonds[id]=points;
+      const friend=data.guests?.[id];
+      if (friend==='none' || (isWardrobeCharacter(friend) && friend!==id)) guests[id]=friend;
+    }
+    const owned=[];
+    for (const item of window.CampusShop?.items || []) {
+      if (!Array.isArray(data.owned) || !data.owned.includes(item.id)) continue;
+      owned.push(item.id);
+      if (data.equipped?.[item.slot]===item.id) equipped[item.slot]=item.id;
+    }
+    return {total, spent:Math.min(total,campusCount(data.spent)), bonds, guests, owned, equipped};
+  }
+  function campusUnlocked(state,id) {
+    const level=levelFromExperience(sanitizeExperienceTotal(state.experienceTotal));
+    return isWardrobeCharacter(id) && wardrobeLevel(state,id,level)>=WARDROBE_LEVELS[id].hair[0];
+  }
+  function campusView(state) {
+    const data=campusState(state);
+    const id=state.wardrobe?.character && campusUnlocked(state,state.wardrobe.character) ? state.wardrobe.character : 'cat';
+    const bond=data.bonds[id]||0;
+    const visitors=storyRoster.filter(who=>who!==id && campusUnlocked(state,who));
+    const favorite={cat:'leo',leo:'cat',girl:'luna',luna:'girl'}[id];
+    const choice=data.guests[id];
+    const match=(window.RoomLife?.pairs||[]).find(p=>p.first===id&&visitors.includes(p.second)||p.second===id&&visitors.includes(p.first));
+    const automatic=visitors.includes(favorite)?favorite:match?(match.first===id?match.second:match.first):visitors[0];
+    const guest=bond<bondTargets.visit || choice==='none' ? null :
+      (visitors.includes(choice)?choice:automatic)||null;
+    return {...data,id,bond,visitors,guest,coins:data.total-data.spent};
+  }
+  function campusEarn(next, previous, who, answers, completed) {
+    const data=campusState(previous);
+    const id=campusUnlocked(previous,who)?who:campusView(previous).id;
+    data.total=grow(data.total,answers);
+    data.bonds[id]=grow(data.bonds[id]||0,answers+(completed?2:0));
+    next.campus=data;
+  }
+  function campusAction(action,id) {
+    const generation=window.StudyProgress.currentGen();
+    return withWriteLock(()=>{
+      const loaded=readRecovering(),state=loaded.state;
+      if (loaded.archiveFailed) return {ok:false,reason:'storage'};
+      if (generation!==genOf(state)) return {ok:false,reason:'changed'};
+      const view=campusView(state),data=campusState(state);
+      if (action==='visit') {
+        if (view.bond<bondTargets.visit || (id!=='none' && !view.visitors.includes(id)))
+          return {ok:false,reason:'locked'};
+        data.guests[view.id]=id;
+      } else {
+        const item=window.CampusShop.items.find(item=>item.id===id);
+        if (!item) return {ok:false,reason:'invalid'};
+        if (action==='buy') {
+          if (data.owned.includes(id)) return {ok:false,reason:'owned'};
+          if (view.coins<item.price) return {ok:false,reason:'coins'};
+          data.owned.push(id);
+          data.spent+=item.price;
+          data.equipped[item.slot]=id;
+        } else if (action==='equip' && data.owned.includes(id)) {
+          data.equipped[item.slot]=id;
+        } else if (action==='remove' && data.equipped[item.slot]===id) {
+          delete data.equipped[item.slot];
+        } else return {ok:false,reason:'locked'};
+      }
+      const saved=writeState({...state,campus:data},loaded.raw,false,false,generation);
+      return saved.ok?saved:{ok:false,reason:saved.changed?'changed':'storage'};
+    });
+  }
   function packStars(packId,state){
     const allPacks=packId===null,result=new Map();
     if(!state?.records||(!allPacks&&typeof packId!=='string'))return allPacks?result:0;
@@ -1101,6 +1185,7 @@
       songs.get(attempt.runId).push(attempt);
     }
     for (const rows of songs.values()) ordered.push(...rows.sort((a, b) => a.seq - b.seq));
+    const correctByPartner=new Map();
     for (const attempt of ordered) {
       if (attempt.gen !== undefined && attempt.gen !== gen) { result.discarded++; continue; }
       if (attempt.runId && counted(state, attempt.runId, attempt.seq)) continue;
@@ -1117,6 +1202,10 @@
       const lastAttemptDate = itemId && (realDay(previous.lastAttemptDate) ? previous.lastAttemptDate : (realDay(previous.lastDate) ? previous.lastDate : null));
       const spacedGain = selfEligible && lastAttemptDate && dayGapDays(lastAttemptDate, day) >= 1 ? 1 : 0;
       if (attempt.runId) markApplied(state, attempt.runId, {seq: attempt.seq});
+      if (correct && !timedOut && packId) {
+        const who=attempt.partner || source.wardrobe?.character;
+        correctByPartner.set(who, (correctByPartner.get(who)||0)+1);
+      }
       if(correct && !timedOut && packId?.includes('nyushi_')) state.entranceCorrect=grow(entranceTotal(state),1);
       const xp = packId?.includes('nyushi_')?0:xpFromAttempt(attempt);
       if (xp) {
@@ -1191,6 +1280,11 @@
       if (packId && itemId && attempt.confirm === true && correct) {
         state.packChecks = removePackCheckId(state.packChecks, packId, itemId);
       }
+    }
+    let base=source;
+    for (const [who,answers] of correctByPartner) {
+      campusEarn(state,base,who,answers,false);
+      base=state;
     }
     const retainedDays = Object.keys(state.daily).sort().slice(-400);
     state.daily = Object.fromEntries(retainedDays.map(day => [day, state.daily[day]]));
@@ -1758,6 +1852,7 @@
       if (!hadRun) {
         xpAdded = run.packId.includes('nyushi_')?0:addExperience(nextState, XP_RULES.SONG_COMPLETE);
         if (xpAdded) addDailyExperience(nextState, songDay, run.packId, xpAdded);
+        campusEarn(nextState,state,run.partner,0,true);
         growDailySongs(nextState, songDay, run.packId);
         tryGrantMissionDailyBonus(nextState, songDay, run.packId);
       }
@@ -1902,7 +1997,7 @@
     recover: () => withWriteLock(() => readRecovering()),
     withLockedState: task => withWriteLock(() => task({read: readRecovering, write: writeState})),
     save, saveRunWithAttempts, saveRetryRoundComplete, saveItemAttempt, saveItemAttempts, listPackChecks, addPackCheck,
-    getRecord, makeKey, STORAGE_KEY,
+    getRecord, makeKey, STORAGE_KEY, campusView, campusAction, bondTargets,
     XP_RULES, DAILY_MISSION, xpCostLevelUp, totalXpForLevel, levelFromExperience, experienceLevelView, sumTodayStudy,
     countDailyMissionUnits, missionProgressView, buildMissionSuggestions, hasPlayHistory, tryGrantMissionDailyBonus,
     getPacePreference: category => { const loaded = read(); return loaded.ok ? pacePreference(loaded.state, category) : defaultPaceForCategory(category); },

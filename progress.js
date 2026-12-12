@@ -137,6 +137,28 @@
   }
   // Keep retired indices 1–9 valid in older backups without equipping them.
   const outfitChoices=Object.freeze([0,10]);
+  function packStars(packId,state){
+    const allPacks=packId===null,result=new Map();
+    if(!state?.records||(!allPacks&&typeof packId!=='string'))return allPacks?result:0;
+    let stars=0;
+    for(const row of Object.values(state.records)){
+      if(!row||typeof row.packId!=='string'||(!allPacks&&row.packId!==packId)||!Number.isSafeInteger(row.completions)||row.completions<1)continue;
+      let rowStars=1;
+      const best=row.best;
+      if(best&&Number.isSafeInteger(best.answered)&&best.answered>0&&Number.isSafeInteger(best.correctCount)&&best.correctCount>=0){
+        if(best.correctCount*10>=best.answered*9)rowStars=3;
+        else if(best.correctCount*10>=best.answered*7)rowStars=2;
+      }
+      if(allPacks)result.set(row.packId,Math.max(result.get(row.packId)||0,rowStars));
+      else stars=Math.max(stars,rowStars);
+    }
+    return allPacks?result:stars;
+  }
+  function earnedStars(state){
+    let total=0;
+    for(const n of packStars(null,state).values())total+=n;
+    return total;
+  }
   function readWardrobe(state) {
     const stored = state?.wardrobe;
     const level = levelFromExperience(sanitizeExperienceTotal(state?.experienceTotal));
@@ -152,7 +174,16 @@
       const chosen=stored?.[id]?.[kind]??(legacyColor!==original?legacyColor:null);
       return Object.hasOwn(levels,chosen)&&level>=levels[chosen]?chosen:'natural';
     }
+    // Sol's accessory predates the wardrobe. Keep his original save key.
+    let stars;
+    function accessoryFor(id){
+      const item=id==='cat'?readAccessory(state):stored?.[id]?.accessory;
+      if(!isValidAccessoryId(item)||item==='none')return 'none';
+      stars??=earnedStars(state);
+      return stars>=ACCESSORY_UNLOCK_STARS[item]?item:'none';
+    }
     const readPick = id => ({
+      accessory: accessoryFor(id),
       hoodie: readCloth('hoodie',id,HOODIE_UNLOCK_LEVEL,'chaiiro'),
       pants: readCloth('pants',id,PANTS_UNLOCK_LEVEL,'midori'),
       hair: unlockedIndex(id,stored?.[id]?.hair, WARDROBE_LEVELS[id].hair),
@@ -1321,12 +1352,14 @@
       const hoodie=options?.hoodie??previous.hoodie,pants=options?.pants??previous.pants;
       if((hoodie!=='natural'&&(!isValidHoodieColorId(hoodie)||level<HOODIE_UNLOCK_LEVEL[hoodie]))||
          (pants!=='natural'&&(!isValidPantsColorId(pants)||level<PANTS_UNLOCK_LEVEL[pants])))return {ok:false,reason:'locked'};
-      const unchanged = hoodie===previous.hoodie && pants===previous.pants && wardrobe.character === character && previous.hair === hair && previous.outfit === outfit && previous.color === color;
+      const accessory=options?.accessory??previous.accessory;
+      if(!isValidAccessoryId(accessory)|| (accessory!=='none'&&earnedStars(loaded.state)<ACCESSORY_UNLOCK_STARS[accessory]))return {ok:false,reason:'locked'};
+      const unchanged = accessory===previous.accessory && hoodie===previous.hoodie && pants===previous.pants && wardrobe.character === character && previous.hair === hair && previous.outfit === outfit && previous.color === color;
       wardrobe.character = character;
-      wardrobe[character] = {hair, outfit, color, hoodie, pants};
+      wardrobe[character] = {hair, outfit, color, hoodie, pants, accessory};
       const roomLook = roomLookForWardrobe(wardrobe);
       if (unchanged) return {ok: true, unchanged: true, wardrobe, roomLook};
-      const result = writeState({...loaded.state, wardrobe, roomLook}, loaded.raw, false, false, gen);
+      const result = writeState({...loaded.state, wardrobe, roomLook, accessory:character==='cat'?accessory:loaded.state.accessory}, loaded.raw, false, false, gen);
       return result.ok ? {ok: true, wardrobe, roomLook} : {ok: false, reason: result.changed ? 'changed' : 'storage'};
     });
   }
@@ -1873,7 +1906,7 @@
     DEFAULT_HOODIE_COLOR, HOODIE_UNLOCK_LEVEL, isValidHoodieColorId, readHoodieColor, setHoodieColor,
     DEFAULT_PANTS_COLOR, PANTS_UNLOCK_LEVEL, isValidPantsColorId, readPantsColor, setPantsColor,
     ROOM_LOOK_LEVEL, readRoomLook, setRoomLook,
-    WARDROBE_LEVELS, outfitChoices, readWardrobe, setWardrobe, storyRoster, storyClear, storyBookOpen, finishStory, firstForkEnding, forkTarget, forkAvailable, unlockStoryFork, entranceGoals, entranceTotal, wardrobeLevel, examView,
+    packStars, earnedStars, WARDROBE_LEVELS, outfitChoices, readWardrobe, setWardrobe, storyRoster, storyClear, storyBookOpen, finishStory, firstForkEnding, forkTarget, forkAvailable, unlockStoryFork, entranceGoals, entranceTotal, wardrobeLevel, examView,
     DEFAULT_QUIZ_STAGE, QUIZ_STAGE_UNLOCK_LEVEL, isValidQuizStageId, readQuizStage, setQuizStage,
     DEFAULT_ACCESSORY, ACCESSORY_UNLOCK_STARS, isValidAccessoryId, readAccessory, setAccessory,
     setProfileName, importRaw, restoreBeforeImport, journalAttempts, dropJournal, BEFORE_IMPORT_KEY,

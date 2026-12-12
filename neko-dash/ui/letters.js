@@ -44,7 +44,7 @@ function createCatMail({garden,save,icons,portraits,nameOf,feel,sheet,tabs,resto
   }
   function start(pattern,id){
     const toy=mail[id][0],before=progress(id),end=pattern.toys.length-5;
-    pattern.mail={id,toy,before,got:0,end};
+    pattern.mail={id,toy,before,got:0,end};updateMeter(pattern);
     if(before===3)return;
     // Retain eight different silhouettes. Reorder an existing item in each
     // bag so the first request is within reach on the second beat.
@@ -65,6 +65,17 @@ function createCatMail({garden,save,icons,portraits,nameOf,feel,sheet,tabs,resto
     const a=p.mail;
     return !!a&&a.before+a.got<3&&i<a.end&&p.toys[i]===a.toy
   }
+  function collected(a){return toyNames[a.toy]+' '+a.got+'こ'}
+  function updateMeter(p){
+    const a=p.mail,n=a.before+a.got,node=$('wishMeter');
+    node.hidden=a.before===3;
+    if(node.hidden)return;
+    const done=n===3;
+    node.classList.toggle('sealed',done);
+    node.innerHTML=done?envelope+'<strong>お手紙</strong>':icon(a.id)+'<strong>'+n+' / 3</strong>';
+    node.setAttribute('aria-label',nameOf(a.id)+(done?'のお手紙はゴールで受け取り': 'に'+toyNames[a.toy]+n+'こ、あと'+(3-n)+'こ'));
+    if(a.got)feel.spring(node,.82)
+  }
   function prompt(p){
     const a=p.mail;
     if(a.before===3)return;
@@ -73,6 +84,7 @@ function createCatMail({garden,save,icons,portraits,nameOf,feel,sheet,tabs,resto
   function caught(p,i){
     if(!wanted(p,i))return '';
     const a=p.mail,n=a.before+(++a.got);
+    updateMeter(p);
     return n===3?'♥ お手紙はゴールで！':nameOf(a.id)+'　'+'♥'.repeat(n)+'♡'.repeat(3-n)+'　あと'+(3-n)+'こ'
   }
   function finish(p){
@@ -82,7 +94,7 @@ function createCatMail({garden,save,icons,portraits,nameOf,feel,sheet,tabs,resto
   }
   function result(p,fresh,note){
     const a=p.mail;
-    if(fresh)return '<button class="postPrize" data-letter="'+a.id+'" data-result-letter>'+envelope+'<span>'+nameOf(a.id)+'からのお手紙</span><b>読む ›</b></button>';
+    if(fresh)return '<button class="postPrize" data-letter="'+a.id+'" data-result-letter>'+envelope+'<span>'+nameOf(a.id)+'からのお手紙'+Treasure.rewardLabel(garden)+'</span><b>読む ›</b></button>';
     if(a.got&&progress(a.id)<3)return '<h3 class="partGift">'+icon(a.id)+pins(progress(a.id))+' お手紙まであと'+(3-progress(a.id))+'こ</h3>';
     return '<h3>'+note+'</h3>'
   }
@@ -122,6 +134,7 @@ function createCatMail({garden,save,icons,portraits,nameOf,feel,sheet,tabs,resto
     const lines=mail[id].slice(3);
     const next=nextFor(id);
     const suggest=next===undefined?'':'<button data-pick-letter="'+next+'" class="mailNext"><img src="'+portraits[next]+'" alt=""> 次は'+nameOf(next)+'に'+icon(next)+'を届ける ›</button>';
+    $('sheetClose').setAttribute('aria-label',fromResult?'結果にもどる':'お庭にもどる');
     sheet(nameOf(id)+'からのお手紙','<section class="letterOpen"><div class="letterPaper" aria-live="polite">お手紙をひらいています…</div><div class="letterActs"><a class="saveLetter" hidden download="hidamari-letter-'+String(id+1).padStart(2,'0')+'.png">お手紙を保存</a><button '+(fromResult?'data-return-score>結果にもどる':'data-mailbox>お手紙一覧')+'</button></div>'+suggest+'</section>');
     const holder=$('sheetBody').querySelector('.letterPaper'),link=$('sheetBody').querySelector('.saveLetter');
     feel.chime(2,true,unread(id));
@@ -134,7 +147,7 @@ function createCatMail({garden,save,icons,portraits,nameOf,feel,sheet,tabs,resto
   }
   function back(){
     if(!previous)return;
-    const page=previous;previous=null;sheet(page.title,page.html);restore();
+    const page=previous;previous=null;$('sheetClose').setAttribute('aria-label','お庭にもどる');sheet(page.title,page.html);restore();
     $('sheetPanel').scrollTop=page.top
   }
   function act(b){
@@ -150,7 +163,7 @@ function createCatMail({garden,save,icons,portraits,nameOf,feel,sheet,tabs,resto
     }else return false;
     return true
   }
-  return {badge,hint,remind,start,gold,wanted,prompt,caught,finish,result,grid,act,back};
+  return {collected,badge,hint,remind,start,gold,wanted,prompt,caught,finish,result,grid,act,back};
 
   // Printable stationery. Reuse the game's own illustration and toy sprites.
   async function paintLetter(id){

@@ -89,6 +89,24 @@
       pattern.positions[i]=.08+lane*.21;
       heights[i]=i===0?0:[-.045,0,.035][random(3)]
     }
+    // Give each melody a recognisable movement while keeping taps on the same beats.
+    pattern.route=route;
+    const side=random(2)?1:-1;
+    for(let i=1;i<n;i++){
+      const ramp=(i-1)%3;
+      if(route===1)pattern.positions[i]=.5+side*(i%2?1:-1)*(.16+.037*random(3));
+      else if(route===2){
+        if(i%2){
+          pattern.positions[i]=pattern.positions[i-1];heights[i]=heights[i-1]
+        }else if(Math.abs(pattern.positions[i]-pattern.positions[i-1])<.17){
+          pattern.positions[i]=pattern.positions[i-1]<.5?.71:.29
+        }
+      }else if(route===3)pattern.positions[i]=i%2?.5+side*(i%4===1?1:-1)*(.25+.045*random(3)):.5;
+      else if(route===4){
+        pattern.positions[i]=.5+side*(ramp-1)*.26*(Math.floor((i-1)/3)%2?-1:1);
+        heights[i]=(.037-ramp*.039)
+      }
+    }
     pattern.toys=toys;pattern.heights=heights
   }
 
@@ -285,32 +303,35 @@
         const start=landscape?height*.48:Math.max(safeTop+90,Math.round(height*(Math.abs(chart.positions[i]-.5)<.25?.575:.43)));
         const top=Math.min(start,y-s*1.32);
         const u=Math.max(0,delta/travel),py=y-(y-top)*u;
-        const near=delta<=.215&&delta>=-.215,focus=i===next;
+          // Keep the last 215 ms aligned with the ring, including at a very fast tempo.
+          const curve=chart.route===5&&!reduced?(x>width*.5?-1:1)*Math.min(48,width*.1,Math.max(0,(y-top)*.26)):0;
+          const turn=curve*Math.sin(Math.PI*Math.max(0,(u-.19)/.81));
+          const near=delta<=.215&&delta>=-.215,focus=i===next;
         const magic=i<chart.magnet;
         const wish=chart.mail,featured=wish&&wish.before+wish.got<3&&i<wish.end&&chart.toys[i]===wish.toy;
         const fast=chart.dash&&i>0&&chart.times[i]-chart.times[i-1]<chart.beat*1.5;
         const r=s*.60,rd=r*(near&&!reduced?1.07:1);
-        touch(4,x-r-14,top-s*.62,2*r+28,y-top+s*1.5);
+        touch(4,x-r-18-Math.abs(curve),top-s*.66,2*r+36+2*Math.abs(curve),y-top+s*1.57);
         g.save();
         const beside=!focus&&Math.hypot(api.x[next]-x,api.y[next]-y)<r*2.4;
         g.globalAlpha=focus?1:.62;
         g.strokeStyle='#fff9dabb';g.lineWidth=3;g.lineCap='round';
-        if(py<y-r-5){
-          g.beginPath();g.setLineDash([2,9]);g.moveTo(x,py);g.lineTo(x,y-r);g.stroke();g.setLineDash([])
+          if(py<y-r-5&&!beside){
+          g.beginPath();g.setLineDash([2,9]);g.moveTo(x+turn,py);g.quadraticCurveTo(x+(u>.46?turn:0),py+(y-py)*.35,x,y-r);g.stroke();g.setLineDash([])
         }
-        if(!beside){g.beginPath();g.arc(x,y,rd,0,Math.PI*2);
+          if(!beside&&focus){g.beginPath();g.arc(x,y,rd,0,Math.PI*2);
         g.fillStyle=magic?'#c664b5aa':near?'#ffd346aa':'#572c2277';g.fill();
         g.strokeStyle='#92482f80';g.lineWidth=8;g.stroke();
         g.strokeStyle=magic?'#adfff0':near?'#ffffb2':fast?'#ffb7e2':'#fff6dd';g.lineWidth=near?5:3;g.stroke();
         g.beginPath();g.arc(x,y,rd-5,-Math.PI*.5,Math.PI*(1.5-2*u));
         g.strokeStyle='#ffbd49';g.lineWidth=4;g.stroke();
         }
-        if(!focus)upcoming.push({x,y:py,dest:y,r:r+(featured?13:5)});
+          if(!focus)upcoming.push({x:x+turn,y:py,dest:y,r:r+(featured?13:5)});
         if(near&&focus)readyRing(x,y,rd,delta,chart.coaching,magic||chart.anywhere,gold,reduced,upcoming);
         const toy=toys[chart.toys[i]];
-        g.globalAlpha=focus?.26:.14;if(!beside)g.drawImage(toy,x-s*.34,y-s*.34,s*.68,s*.68);
+        g.globalAlpha=focus?.26:.14;if(!beside&&focus)g.drawImage(toy,x-s*.34,y-s*.34,s*.68,s*.68);
         g.globalAlpha=Math.min(1,(1-u)*8)*(focus?1:.9);
-        g.translate(x,py);
+        g.translate(x+turn,py);
         if(!reduced)g.rotate(.10*Math.sin(u*6.28));
         if(near&&!reduced){const compression=Math.max(0,1-Math.abs(delta)*9);g.scale(1+compression*.08,1-compression*.12)}
         if(gold){g.shadowBlur=15;g.shadowColor="#ffd000";g.fillStyle="#fff394";for(let j=0;j<6;j++){const angle=j*1.047+(reduced?0:u*2);g.beginPath();g.arc(s*.51*Math.cos(angle),s*.43*Math.sin(angle),2+j%2,0,6.29);g.fill()}}

@@ -23,6 +23,8 @@ function createGardenSave(key,garden,onAvailability){
       ribbons:six(i=>count(v.ribbons?.[i])&7), retryRoute:Number.isInteger(v.retryRoute)&&v.retryRoute>=0&&v.retryRoute<6?v.retryRoute:-1,
       pace:[0,1,2].includes(v.pace)?v.pace:1
     })
+    Treasure.unlock(garden);
+    if(garden.items.includes(v.wear)&&v.wear>=9)garden.wear=v.wear;
   }
   garden.diary={};
   hydrate({});

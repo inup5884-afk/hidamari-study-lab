@@ -1,0 +1,62 @@
+/* Keep the request visible from the first tap through the last star. */
+.walk #walkUI #wishMeter:not([hidden]){display:inline-flex;align-items:center;justify-content:center;gap:5px;min-height:38px;box-sizing:border-box;padding:4px 10px 4px 6px;border:2px solid #fffdf4;background:#fff2ed;color:#ae3652;box-shadow:0 3px 0 #c1716380;line-height:1;font-size:14px}
+.walk #walkUI #wishMeter.sealed{background:linear-gradient(#ed6d81,#bf385e);color:white}
+#walkUI #wishMeter :is(.wantToy,svg){width:27px;height:27px;display:block;object-fit:contain;margin:0}
+.walk #walkUI:has(#wishMeter:not([hidden])) #loot,.walk #playHud.primed #wishMeter,.walk #playHud:not(.rainbow) #charge:not(.ready,.nearly),.walk #prize{display:none!important}
+.walk #arrival{pointer-events:none}
+.walk #playHud:not(.primed) #goal{line-height:1.42}
+#restText{max-width:310px;margin:6px auto 12px;line-height:1.6;text-wrap:balance}
+#pauseOverlay .pause-card{max-height:calc(100dvh - 24px);overflow:auto}
+#pauseOverlay #leaveWalk{background:#fff0da;color:#924422;box-shadow:0 3px #e4bea1}
+#pauseOverlay [hidden]{display:none!important}
+#sheetBody .trailName{color:#a34159;font-weight:700;margin:1px 0}
+#sheetBody .path small{display:block}
+#sheetBody .treasures{padding:10px 8px 12px;border-radius:20px;background:linear-gradient(140deg,#fbe2df,#fff1d4);margin-bottom:14px}
+#sheetBody .treasures h3{font-size:15px;display:flex;justify-content:space-between;align-items:center;margin:2px 6px 10px;color:#93394c}
+#sheetBody .treasures>div{display:grid;gap:6px;grid-template-columns:repeat(3,minmax(0,1fr))}
+#sheetBody button.treasure{display:flex;flex-flow:column;align-items:center;justify-content:space-between;background:#fffdf6;gap:5px;min-width:0;width:100%;padding:4px 0 7px;border:2px solid white;border-radius:15px;box-shadow:0 3px #dcb8a0;margin:0;color:#74362c}
+#sheetBody .treasure img{width:min(100%,65px);height:60px;object-fit:contain}
+#sheetBody .treasure strong{font-size:clamp(10px,2.87vw,13px);line-height:1.3;letter-spacing:-.025em}
+#sheetBody .treasure small{font-size:12px;line-height:1.1;background:#be415e;color:white;padding:5px 8px;border-radius:16px}
+#sheetBody .treasure[aria-pressed=true]{border-color:#e56c85;background:#fff0ea}
+#sheetBody .treasure[disabled]{opacity:1;filter:none;background:#fff7ee;color:#84594b}
+#sheetBody .treasure[disabled] small{background:#f4e5d7;color:#89503b}
+#sheetBody .postPrize small{display:block;font-size:.8em}
+#sheetBody .walkReport .postPrize{background:linear-gradient(150deg,#fff3e0,#ffd6d5);border:2px solid #e87787;box-shadow:0 3px #cf6578;color:#93354a}
+#sheetBody .walkReport:has(.postPrize) .goNext:not([data-practice]){background:#fff4de;color:#99431f;box-shadow:0 3px #dfad89;text-shadow:none;border:2px solid #f1b784}
+#sheetBody .walkReport:has(.postPrize) .goNext:not([data-practice]) small{color:#99431f}
+#lawn[data-wear="11"] .host .pin{left:39%;top:1%;width:41%;height:25%}
+#lawn[data-wear="11"] .allCats .pet .pin{left:calc(50% - 14cqmin);top:calc(50% - 50cqmin);width:35cqmin;height:35cqmin}
+@media(max-width:365px),(max-height:520px){
+ .walk #walkUI #wishMeter:not([hidden]){padding:2px 7px 2px 5px;font-size:12px;min-height:31px;gap:3px}
+ #walkUI #wishMeter :is(.wantToy,svg){width:22px;height:22px}
+ .walk #walkUI{gap:3px}
+}
+@media(max-height:570px){
+ #pauseOverlay .pause-card{padding-block:8px}
+ #pauseOverlay h2{font-size:18px;margin:5px 0}
+ #restText{font-size:13px}
+}
+@media(orientation:landscape) and (max-height:570px){
+ .walk #playHud #arrival{top:89px;padding:4px 8px;font-size:12px}
+ .walk #playHud:not(.rainbow):not(:has(#charge.ready,#charge.nearly)) #goal{left:50%}
+}
+
+/* Event feedback replaces the goal for one beat. The envelope stays visible. */
+.walk #playHud:not(.skyRound)[data-arrival=on] #goal {visibility:hidden}
+.walk #playHud.skyRound #arrival{display:none}
+.walk #playHud:not(.skyRound) #effects #arrival{
+ top:max(63px,calc(env(safe-area-inset-top) + 51px));left:50%;right:auto;transform:translateX(-50%);
+ font-size:clamp(12px,3.58vw,15px);font-weight:800;line-height:1.28;transition:none;
+ background:#fff7ea;color:#883e36;padding:8px 12px;border:2px solid white
+}
+.walk #playHud:not([data-arrival=on]) #arrival{visibility:hidden}
+.walk #playHud:not(.rainbow):not(.skyRound):has(#charge.ready,#charge.nearly) #goal{font-size:clamp(11px,3.35vw,14px)}
+#pauseOverlay #restText{white-space:pre-line}
+@media(max-height:650px) and (orientation:portrait){
+ .walk #playHud:not(.skyRound) #effects #arrival{top:max(57px,calc(env(safe-area-inset-top) + 49px));font-size:12px;padding:4px 8px}
+}
+@media(orientation:landscape) and (max-height:570px){
+ .walk #playHud:not(.skyRound) #effects #arrival{top:52px;max-width:50%;font-size:11px;padding:5px 7px}
+ .walk #playHud:not(.skyRound):is(.rainbow,:has(#charge.ready,#charge.nearly)) #effects #arrival{left:27%;max-width:46%}
+}

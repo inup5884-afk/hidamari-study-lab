@@ -127,7 +127,7 @@ const baseFur=fleece(0),previewFur=fleece(0,false),layers=[.21,.45,.73,1].map(k=
 
 
 const names=['Ginger','Snow','Cocoa','Calico','Misty','Tux'];
-const file=await loader.loadAsync('cats.glb?v=0.16.0');
+const file=await loader.loadAsync('cats.glb?v=0.17.0');
 const smile=await new THREE.TextureLoader().loadAsync('art/smile.webp');
 smile.flipY=false;smile.generateMipmaps=false;smile.minFilter=THREE.LinearFilter;
 const throat=new THREE.MeshBasicMaterial({color:new THREE.Color(0x853a50).convertSRGBToLinear()});
@@ -448,8 +448,8 @@ function badge(i){
  }
  return cn
 }
-const pins=[],badges=[0,1,2,3,4,5].map(i=>{
- const cn=badge(i);pins.push(cn.toDataURL());
+const pins=[],badges=[0,1,2,3,4,5,6,7,8].map(i=>{
+ const cn=i>=6?Treasure.badge(i-6):badge(i);pins.push(cn.toDataURL());
  const map=new THREE.CanvasTexture(cn);map.encoding=THREE.sRGBEncoding;
  return new THREE.SpriteMaterial({map,transparent:true,depthWrite:false,depthTest:false,alphaTest:.1,rotation:i===2?0:.28})
 });
@@ -459,8 +459,8 @@ ribbon.visible=false;scene.add(ribbon);
 function dress(id){
  ribbon.visible=!!badges[id];
  if(!ribbon.visible)return;
- const hat=id===2||id===5;
- ribbon.material=badges[id];pinAnchor.position.set(hat?0:-.478,hat?(id===5?.818:.717):.56,.55);
+ const hat=id===2||id===5||id===8;
+ ribbon.material=badges[id];pinAnchor.position.set(hat?0:-.478,hat?(id===5||id===8?.818:.717):.56,.55);
  cats[party[0]].head.add(pinAnchor)
 }
 let patAt=-10,direction=0,power=0,aim=0,hand=0,delivery=null;
@@ -511,12 +511,23 @@ function trackPaw(c,index){
 function catchPoint(){
  if(!delivery)return;
  const elapsed=t-patAt;
- if(elapsed<0||elapsed>.54){delivery.flight=1;delivery=null;return}
+ const kind=delivery.toyID;
+ const length=[1,3,4,6].includes(kind)?.665:.49;
+ if(elapsed<0||elapsed>length){delivery.flight=1;delivery=null;return}
  const c=cats[party[0]],p=trackPaw(c,hand);
  let x=p.x,y=p.y;
  if(delivery.double){const other=trackPaw(c,1-hand);x=(x+other.x)*.5;y=(y+other.y)*.5}
+ // At contact give the toy its own resting point on the live skeleton.
+ const hold=ease((elapsed-.19)/.13);
+ if(kind===1){
+  const lip=pawPoint.set(0,-.34,.766).applyMatrix4(c.head.matrixWorld).project(camera);
+  x+=(lip.x-x)*hold;y+=(lip.y-y)*hold
+ }else if(kind===6){
+  const other=trackPaw(c,1-hand),pass=ease((elapsed-.2)/.325);
+  x+=(other.x-x)*pass;y+=(other.y-y)*pass-.046*Math.sin(pass*Math.PI)
+ }
  delivery.x=innerWidth*(x+1)*.5;delivery.y=innerHeight*(1-y)*.5;
- delivery.flight=clamp01(elapsed/.49)
+ delivery.flight=clamp01(elapsed/length)
 }
 
 const spots=[[0,0],[-1.045,2.86],[1.045,2.86],[-1.61,8.38],[1.61,8.38],[0,10.7]];
@@ -532,6 +543,12 @@ function draw(sample,playing,reduced,length,frozen=false){
  const size=walk?Math.min(1.48,ratio*2.68):title?Math.min(1.91,ratio*3.52):Math.min(1.91,ratio*3.12),phase=reduced?0:title?performance.now()*.003:t*Math.min(14.4,Math.max(10.1,13.2/size));
  party.forEach((id,k)=>{
   const c=cats[id];for(let m=0;m<c.coat.length;m++)c.coat[m].visible=k===0||m===1||m===3;const p=phase-k*.57,run=(playing||frozen&&t>0)&&!reduced,scale=size*(k?.68:greet?1.29:1);
+  const toy=walk&&!reduced&&!k?delivery?.toyID:-1;
+  const petAge=t-patAt;
+  const playingWith=run&&petAge>0?ease((petAge-.108)/.106)*(1-ease((petAge-.44)/.218)):0;
+  const nuzzle=toy===3?playingWith:0;
+  const follow=toy===6?playingWith*(hand?1:-1)*Math.cos(9.4*(petAge-.20)):0;
+  const bell=toy===4?playingWith*Math.sin(28*(petAge-.18)):0;
   const x=title&&innerHeight<=620&&ratio>1?ratio*3.5:spots[k][0]*size*(walk?1.92:1.98),y=z-spots[k][1],d=t-jump-k*.05;
   const age=t-patAt-k*.043,anticipate=walk&&!reduced&&age>=0&&age<.53?power:0;
   const press=anticipate*(.065*Math.exp(-(((age-.041)/.035)**2))-.027*Math.exp(-(((age-.145)/.065)**2))+.052*Math.exp(-(((age-.38)/.056)**2)));
@@ -545,7 +562,7 @@ function draw(sample,playing,reduced,length,frozen=false){
   const contact=Math.max(.42,1-.28*leap);
   c.shadow.material.opacity=(k?.245:.337)*contact;
   c.shadow.scale.set(scale*.98*contact,scale*1.17*contact,1);
-  c.root.position.set(x+turn*.34,.275+leap+(run?.069*(1-Math.cos(2*p-1.74))*(1-spring):0),y);
+  c.root.position.set(x+turn*.34+.21*follow,.275+leap+(run?.069*(1-Math.cos(2*p-1.74))*(1-spring):0),y+1.12*nuzzle);
   const breath=motion?.012*Math.sin(3.2*idle):title&&!reduced?.014*Math.sin(p):0;
   const cushion=run?press+.014*Math.cos(2*p-1.74)+(!walk?.039*Math.exp(-Math.pow((d-.565)/.075,2)):0):0;
   c.root.scale.set(scale*(1+cushion*.58),scale*(1+breath-cushion),scale);
@@ -554,6 +571,10 @@ function draw(sample,playing,reduced,length,frozen=false){
   c.root.rotation.y=turn*.172+(k?-x*.049:-.032)+.035*Math.sin(p);
   c.root.rotation.z=(walk&&extras===14&&!reduced?.054*Math.sin(p*.55):0)+(!reduced&&t-bonk<.29?-.115:.036*Math.sin(p));
   plantPaws(c,p,age,run,anticipate?1:0,spring,k===0,power>1);
+  if(playingWith){
+    if(toy===4)c.wrists[hand].rotation.x+=.41*bell;
+    if(toy===6)c.legs[1-hand].rotation.x-=.79*playingWith*ease((petAge-.265)/.165)
+  }
   const curl=run?Math.sin(p*.42):0;
   c.tail.rotation.z=run?-.162+.11*curl:.05+.143*Math.sin(p*.58-.4);
   c.tail.rotation.x=.076+.071*Math.sin(p*.36);
@@ -563,7 +584,7 @@ function draw(sample,playing,reduced,length,frozen=false){
   c.head.rotation.x=-.246+.026*Math.cos(2*p-.7);
   const since=t-hit-k*.044;
   const caught=since>=.088&&since<.38&&(!k||k%2===1);
-  const happy=walk&&(gold||delivery?.gift||delivery?.perfect&&delivery.streak%3===0);
+  const happy=walk&&(gold||nuzzle>0||delivery?.gift||delivery?.perfect&&delivery.streak%3===0);
   pose(c,t-bonk<.24?3:win?2:caught?(happy?2:1):!reduced&&p%37>35.6?6:k?0:face);
   if(caught&&!happy&&hand===1&&!k)c.head.material.uniforms.eyes.value.set(0,1);
   c.head.rotation.z-=turn*.109;
@@ -585,10 +606,16 @@ function draw(sample,playing,reduced,length,frozen=false){
   }else if(!run)c.legs[0].rotation.z=0;
   if(run){c.head.rotation.y=turn*.05+.038*Math.sin(p*.5)+(walk&&!k&&!anticipate?aim*.101:0);c.head.rotation.z+=.036*Math.cos(p)}
   else c.head.rotation.y=motion?.042*Math.cos(idle*1.72):0;
+  if(playingWith){
+   c.head.rotation.y+=.19*follow;
+   c.head.rotation.z+=.12*follow+.08*bell+.14*nuzzle;
+   if(toy===1)c.head.rotation.x+=.126*playingWith;
+   if(nuzzle>.24||toy===4&&playingWith>.45)pose(c,2)
+  }
   if(title&&!reduced)c.head.rotation.z+=.073*Math.sin(p*.55+.6);
  });
  if(ribbon.visible){
-  const cap=ribbon.material===badges[5];
+  const cap=ribbon.material===badges[5]||ribbon.material===badges[8];
   pinAnchor.getWorldPosition(ribbon.position);ribbon.scale.setScalar(cats[party[0]].root.scale.x*(cap?1.01:.699));
   ribbon.material.rotation=(ribbon.material===badges[2]||cap?0:.28)+cats[party[0]].head.rotation.z
  }

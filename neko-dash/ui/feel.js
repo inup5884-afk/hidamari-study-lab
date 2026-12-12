@@ -59,6 +59,10 @@ function createTouchFeedback({context, sound, quiet}) {
         note(root*1.25,.063,.24,1.005,.113);
         note(root*1.875,.052,.32,1.005,.188)
       }
+      if(dest?.toyID===4){
+        note(root*3,.054,.34,1.018,.157);
+        note(root*4,.041,.42,1.008,.285)
+      }
       haptic(strong,bonus||run||dest?.gift)
     }
     previousNote=now;
@@ -80,14 +84,17 @@ function createTouchFeedback({context, sound, quiet}) {
     const k=size*(still?1:t<.19?.63+t*2.9:1+.182*Math.cos((t-.19)*10)*Math.exp(-6*(t-.19)));
     g.save();g.translate(a.ringX,a.ringY);g.rotate(-.17);g.scale(k,k);
     g.globalAlpha=still?.65:Math.min(1,(1-t)*1.65);
-    g.beginPath();g.arc(0,0,33,0,Math.PI*2);
-    g.fillStyle='#fff8e8';g.fill();g.lineWidth=4;
-    g.fillStyle=g.strokeStyle=e.bonus?'#e69220':a.perfect?'#ef7389':'#50b2ae';g.stroke();
-    g.beginPath();g.ellipse(0,10,15,11,0,0,Math.PI*2);g.fill();
+    const ink=e.bonus?'#ffaf28':a.perfect?'#f26088':'#41b7a7';
+    g.lineJoin='round';g.lineWidth=5;g.strokeStyle='#fffdf5';g.fillStyle=ink;
+    g.shadowColor='#8f3b4a60';g.shadowBlur=4;g.shadowOffsetY=2;
+    g.beginPath();g.moveTo(0,-6);g.bezierCurveTo(-9,-6,-24,12,-16,18);
+    g.bezierCurveTo(-11,23,-6,19,0,19);g.bezierCurveTo(6,19,11,23,16,18);
+    g.bezierCurveTo(24,12,9,-6,0,-6);g.closePath();g.stroke();g.fill();
     for(let j=0;j<4;j++){
-      const x=(j-1.5)*12;
-      g.beginPath();g.ellipse(x,Math.abs(x)*.6-18,5.3,7.4,x*.022,0,Math.PI*2);g.fill()
+      const x=(j-1.5)*14;
+      g.beginPath();g.ellipse(x,Math.abs(x)*.68-23,5.4,7.35,x*.018,0,Math.PI*2);g.stroke();g.fill()
     }
+    g.fillStyle='#fff4d0';g.beginPath();g.ellipse(-6,5,3.6,2,-.62,0,7);g.fill();
     g.restore()
   }
   const confetti=['#ffb433','#fffaf2','#fc7770','#71eed1','#ffe655'];
@@ -99,12 +106,24 @@ function createTouchFeedback({context, sound, quiet}) {
       if(t>=1){particles.splice(i,1);continue}
       const ease=1-Math.pow(1-t,3),span=e.small?25:e.bonus?88:e.strong?67:52;
       g.globalAlpha=(1-t)*(e.small?.56:1);
-      g.lineWidth=e.small?2:e.strong?5:3;g.strokeStyle=e.strong?'#ffe26d':'#fffdf0';
-      g.beginPath();g.arc(e.x,e.y,still?21:8+span*ease,0,Math.PI*2);g.stroke();
-      g.fillStyle=e.bonus?'#ffcf4c77':'#fffaf133';g.fill();
-      if(Number.isFinite(e.dest?.ringX))pawPrint(e,age,still);
+      const walked=Number.isFinite(e.dest?.ringX);
+      if(walked){
+        pawPrint(e,age,still);
+        if(!still&&age<205){
+        const v=age/205;
+        g.globalAlpha=1-v;
+        for(let j=0;j<8;j++){
+          const a=Math.PI*.25*j+.25,l=18+v*(j%2?24:36);
+          star(e.x+Math.cos(a)*l,e.y+Math.sin(a)*l-9*v,(1-v)*7,confetti[j%5])
+        }
+        }
+      }else{
+        g.lineWidth=e.small?2:e.strong?5:3;g.strokeStyle=e.strong?'#ffe26d':'#fffdf0';
+        g.beginPath();g.arc(e.x,e.y,still?12:6+span*ease,0,Math.PI*2);g.stroke();
+        g.fillStyle=e.bonus?'#ffcf4c77':'#fffaf133';g.fill()
+      }
       if(still||e.small)continue;
-      const n=e.bonus?22:e.strong?12:7;
+      const n=walked?0:e.bonus?22:e.strong?12:7;
       for(let j=0;j<n;j++){
         const angle=(j/n)*Math.PI*2+.32,travel=(span*(j%2?1.1:1.58))*ease;
         const x=e.x+Math.cos(angle)*travel,y=e.y+Math.sin(angle)*travel*.82-29*ease+44*t*t;
@@ -120,30 +139,44 @@ function createTouchFeedback({context, sound, quiet}) {
       // The game owns this clock so the arc follows the paw during a jump or turn.
       if(e.toy&&e.dest?.hand){
         const d=e.dest,progress=d.flight??0;
-        const u=Math.min(1,Math.max(0,(progress-.082)/.374));
+        const play=[1,3,4,6].includes(d.toyID);
+        const u=Math.min(1,Math.max(0,(progress-.07)/(play?.25:.374)));
         const smooth=u*u*(3-2*u);
-        const impact=Math.min(1,Math.max(0,(progress-.456)/.544));
-        const sway=d.double?0:d.hand*Math.min(64,width*.15);
-        const x=e.x+(d.x-e.x)*smooth+Math.sin(Math.PI*u)*sway;
-        const y=e.y+(d.y-e.y)*smooth+Math.sin(Math.PI*u)*5;
+        const impact=Math.min(1,Math.max(0,(progress-(play?.32:.444))/(play?.68:.556)));
+        const fade=play?Math.max(0,(impact-.69)/.31):impact;
+        const flick=play?Math.sin(Math.PI*impact):0;
+        const fromX=d.ringX??e.x,fromY=d.ringY??e.y;
+        const dir=Number.isFinite(d.nextX)?(d.nextX>fromX?-1:d.nextX<fromX?1:fromX>width*.5?-1:1):d.hand;
+        const sway=dir*Math.min(64,width*.15,Math.max(0,(dir<0?fromX:width-fromX)-18));
+        const x=fromX+(d.x-fromX)*smooth+Math.sin(Math.PI*u)*sway;
+        const y=fromY+(d.y-fromY)*smooth+Math.sin(Math.PI*u)*5;
         const squash=Math.sin(Math.PI*Math.min(1,progress/.19));
-        const size=(d.double?73:58)*(1-.42*smooth)*(1-.94*Math.pow(impact,.45));
+        const size=(d.double?73:58)*(1-.42*smooth)*(1-.94*Math.pow(fade,.65))*(1+.29*flick);
         if(u>.08&&u<1){
           for(let k=1;k<5;k++){
             const a=Math.max(0,u-k*.056),v=a*a*(3-2*a);
             g.globalAlpha=.68-k*.112;
-            star(e.x+(d.x-e.x)*v+Math.sin(Math.PI*a)*sway,e.y+(d.y-e.y)*v,8-k,d.double?'#ffdb57':'#fffdeb')
+            star(fromX+(d.x-fromX)*v+Math.sin(Math.PI*a)*sway,fromY+(d.y-fromY)*v,8-k,d.double?'#ffdb57':'#fffdeb')
           }
         }
         g.save();g.translate(x,y);g.rotate(.26*d.hand*Math.sin(u*Math.PI));
-        g.globalAlpha=1-impact;
+        if(d.toyID===4)g.rotate(.52*flick*Math.sin(11*impact));
+        else if(d.toyID===6)g.rotate(-d.hand*6*impact);
+        else if(d.toyID===1)g.rotate(-.29*flick);
+        g.globalAlpha=1-fade;
         const w=size*(1+.24*squash),h=size*(1-.41*squash);
         g.drawImage(e.toy,-w/2,-h/2,w,h);g.restore();
         if(impact>0){
           const radius=1-(1-impact)**3;
           g.globalAlpha=(1-impact)*.96;
           g.lineWidth=3;g.strokeStyle=d.double?'#ffe369':'#fff4d8';
-          g.beginPath();g.arc(d.x,d.y,8+radius*(d.double?37:22),0,Math.PI*2);g.stroke();
+            if(d.toyID===4){
+            g.save();g.lineWidth=3;g.lineCap='round';g.strokeStyle='#ffe467';
+            for(const side of [-1,1])for(const dir of [-1,1]){
+              g.beginPath();g.moveTo(d.x+side*21,d.y+dir*6);g.lineTo(d.x+side*30,d.y+dir*12);g.stroke()
+            }
+            g.restore()
+          }
           for(let i=0;i<(d.double?10:6);i++){
             const a=i*Math.PI*2/(d.double?10:6)+.4,len=(d.double?54:31)*radius;
             star(d.x+Math.cos(a)*len,d.y+Math.sin(a)*len*.81,(1-impact)*8,confetti[i%5])

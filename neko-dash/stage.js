@@ -28,7 +28,7 @@ for(let block=-1;block<7;block++){
 }
 townAdd('start_arch',0,20);townAdd('finish_arch',0,LENGTH);
 // Raise the lintel above the camera and move the posts outside the formation.
-townMeshes.start_arch.geometry.scale(1.6,1,1);townMeshes.finish_arch.geometry.scale(1.6,1,1);
+townMeshes.start_arch.geometry.scale(1.6,1.45,1);townMeshes.finish_arch.geometry.scale(1.6,1.45,1);
 const townNames=Object.keys(townEntries);for(const name of townNames){const item=townMeshes[name];if(!item)throw Error('Missing town piece: '+name);const im=new THREE.InstancedMesh(item.geometry,item.material,townEntries[name].length);im.frustumCulled=false;if(name!=='start_arch'&&name!=='finish_arch')im.matrixAutoUpdate=false;scene.add(im);townEntries[name].mesh=im}
 let townWindow=NaN;
 const course={length:NaN,finish:LENGTH,uploadedFinish:NaN};
@@ -232,7 +232,7 @@ function goldJump(at){golden=at}
 function lift(delay){const since=t-golden-delay;return since>=0&&since<.64?Math.sin(Math.PI*since/.64):0}
 let party=[],face=0,t=0,jump=-10,bonk=-10,hit=-10,win=false;
 function reset(id=0,f=0,path,short=false){walk=short;extras=0;line.forEach(o=>o.visible=false);
- golden=-20;party=[id];face=f;t=0;jump=bonk=hit=-10;win=false;
+ golden=-20;party=[id];patAt=-10;ribbon.visible=false;face=f;t=0;jump=bonk=hit=-10;win=false;
  cats.forEach(c=>{c.root.visible=c.shadow.visible=false})
 }
 function react(code,at,kind,streak,breaks,milestone,invite){
@@ -240,6 +240,52 @@ function react(code,at,kind,streak,breaks,milestone,invite){
  if(code!==3&&(walk||kind===HidamariScatter.JUMP||milestone))jump=at[0];
  if(invite&&party.length<6){let id=(party[0]+party.length)%6;party.push(id);return id}return -1
 }
+// Felt accessories share an icon with the garden and attach to the moving head.
+function badge(i){
+ const cn=document.createElement('canvas');cn.width=cn.height=192;
+ const a=cn.getContext('2d');a.scale(2,2);a.lineJoin='round';
+ function patch(p,light,dark){
+   const gradient=a.createLinearGradient(0,18,0,80);gradient.addColorStop(0,light);gradient.addColorStop(1,dark);
+   a.strokeStyle='#783726';a.lineWidth=5;a.stroke(p);a.fillStyle=gradient;a.fill(p);
+   a.strokeStyle='#fff8ce';a.lineWidth=1.8;a.setLineDash([3,3]);a.stroke(p);a.setLineDash([])
+ }
+ function dot(x,y,r,c){a.fillStyle=c;a.beginPath();a.arc(x,y,r,0,Math.PI*2);a.fill()}
+ if(i===0){
+  patch(new Path2D('M48 40Q6 -1 7 32L9 69Q10 86 47 56Q86 86 87 69L89 32Q86 0 48 40Z'),'#ff9699','#cb2556');
+  patch(new Path2D('M38 40Q47 30 58 40L58 56Q48 65 38 56Z'),'#ffebbc','#ffa432')
+ }else if(i===1){
+  for(let n=0;n<6;n++){
+   const u=n*Math.PI/3,p=new Path2D();p.arc(48+24*Math.cos(u),48+24*Math.sin(u),16,0,Math.PI*2);
+   patch(p,'#fff7e1','#ffbfa9')
+  }
+  dot(48,48,20,'#dc7428');dot(48,48,17,'#ffcd47');dot(43,43,5,'#fff6cf')
+ }else{
+  patch(new Path2D('M8 28L30 46L48 14L66 46L88 28L77 77Q48 85 19 77Z'),'#fff7a8','#ec8a14');
+  for(const [x,y] of [[8,28],[48,14],[88,28]])dot(x,y,6,'#ffcc39');
+  dot(48,60,10,'#fff5ae');dot(48,60,7,'#e44c54')
+ }
+ return cn
+}
+const pins=[],badges=[0,1,2].map(i=>{
+ const cn=badge(i);pins.push(cn.toDataURL());
+ const map=new THREE.CanvasTexture(cn);map.encoding=THREE.sRGBEncoding;
+ return new THREE.SpriteMaterial({map,transparent:true,depthWrite:false,depthTest:false,alphaTest:.1,rotation:i===2?0:.28})
+});
+// Draw the accessory after the transparent fur shells, following the head bone.
+const ribbon=new THREE.Sprite(badges[0]),pinAnchor=new THREE.Object3D();
+ribbon.visible=false;scene.add(ribbon);
+function dress(id){
+ ribbon.visible=!!badges[id];
+ if(!ribbon.visible)return;
+ ribbon.material=badges[id];pinAnchor.position.set(id===2?0:-.58,id===2?.93:.65,.71);
+ cats[party[0]].head.add(pinAnchor)
+}
+let patAt=-10,direction=0,power=0;
+function pat(when,side,gold){
+ patAt=when;direction=side;power=gold?1.35:1;
+}
+
+
 const spots=[[0,0],[-1,3],[1,3],[-1.5,7],[1.5,7],[0,8]];
 function draw(sample,playing,reduced,length,frozen=false){
  const title=!document.getElementById('title').hidden;
@@ -250,23 +296,31 @@ function draw(sample,playing,reduced,length,frozen=false){
  const size=walk?Math.min(1.47,ratio*2.38):title?Math.min(2.03,ratio*3.7):Math.min(1.91,ratio*3.12),phase=reduced?0:title?performance.now()*.003:t*11;
  party.forEach((id,k)=>{
   const c=cats[id];for(let m=0;m<c.coat.length;m++)c.coat[m].visible=k===0||m===1||m===3;const p=phase-k*.57,run=playing&&!reduced,scale=size*(k?.68:1);
-  const x=title&&innerHeight<=620?ratio*3.5:spots[k][0]*size*(walk?2.06:1.98),y=z-spots[k][1],d=t-jump-k*.05;
-  const leap=reduced?0:walk&&lift(k*.027)>0?2.45*lift(k*.027):win?.34+.25*Math.sin(phase+k):walk?(d>=0&&d<.36?.65*Math.sin(d*8.72):0):d>=0&&d<.55?Math.sin(d*5.71)*1.23:0;
+  const x=title&&innerHeight<=620&&ratio>1?ratio*3.5:spots[k][0]*size*(walk?2.06:1.98),y=z-spots[k][1],d=t-jump-k*.05;
+  const age=t-patAt-k*.034,anticipate=walk&&!reduced&&age>=0&&age<.53?power:0;
+  const press=anticipate*(.16*Math.exp(-(((age-.045)/.045)**2))-.08*Math.exp(-(((age-.162)/.06)**2))+.095*Math.exp(-(((age-.37)/.055)**2)));
+  const turn=anticipate*direction*Math.sin(Math.PI*age/.53);
+  const leap=reduced?0:walk&&lift(k*.027)>0?2.45*lift(k*.027):win?.34+.25*Math.sin(phase+k):walk?(d>=.048&&d<.37?.88*Math.sin((d-.048)*9.756):0):d>=0&&d<.55?Math.sin(d*5.71)*1.23:0;
   c.shadow.visible=c.root.visible=true;c.shadow.position.set(x,.20,y+.08);c.shadow.scale.set(scale*.86,scale*.94,1);
-  c.root.position.set(x,.36+leap+(run?.115*(1-Math.cos(2*p)):0),y);
+  c.root.position.set(x+turn*.34,.36+leap+(run?.115*(1-Math.cos(2*p)):0),y);
   const breath=title&&!reduced?.014*Math.sin(p):0;
-  const cushion=run?.028*Math.cos(2*p-.45)+.058*Math.exp(-Math.pow((d-.565)/.075,2)):0;
+  const cushion=run?press+.028*Math.cos(2*p-.45)+.058*Math.exp(-Math.pow((d-.565)/.075,2)):0;
   c.root.scale.set(scale*(1+cushion*.58),scale*(1+breath-cushion),scale);
   c.head.position.y=1.41+breath*.6+(run?.037*Math.sin(2*p-.85):0);
   c.head.scale.set(1+cushion*.4,1-cushion*.38,1);
-  c.root.rotation.y=(k?-x*.042:-.12)+.046*Math.sin(p);
+  c.root.rotation.y=turn*.27+(k?-x*.042:-.12)+.046*Math.sin(p);
   c.root.rotation.z=(walk&&extras===14&&!reduced?.13*Math.sin(p*.55):0)+(!reduced&&t-bonk<.29?-.19:.036*Math.sin(p));
   c.legs.forEach((l,j)=>l.rotation.x=run?(j%2?1:-1)*.69*Math.sin(p):j===0?-1.08+.09*Math.cos(p):0);
   c.tail.rotation.z=.139*Math.sin(p*.58-.4);c.head.rotation.x=-.18+.034*Math.cos(2*p-.7);
   pose(c,t-bonk<.28?5:win?2:t-hit<.13?1:!reduced&&phase%37>35.6?6:k?0:face);
+  c.head.rotation.z-=turn*.23;
   if(title&&!reduced)c.head.rotation.z+=.073*Math.sin(p*.55+.6);
  });
+ if(ribbon.visible){
+  pinAnchor.getWorldPosition(ribbon.position);ribbon.scale.setScalar(size*.75);
+  ribbon.material.rotation=(ribbon.material===badges[2]?0:.28)+cats[party[0]].head.rotation.z
+ }
  if(walk)march(size,z,phase,reduced);renderer.render(scene,camera)
 }
-return {goldJump,portraits,parade,draw,reset,react,cheer(){win=true},freeze(){},frame(t,dt,p,r,l){draw([0,t,0,dt],p,r,l)},getFriends:()=>party.length-1,trails(a){party.forEach((id,i)=>{a[i*2]=innerWidth/2+spots[i][0]*innerWidth*.22;a[i*2+1]=innerHeight*.55});return party.length},stumbling:()=>t-bonk<.3,getDraw:()=>renderer.info.render.calls,cats,renderer,camera}
+return {pins,dress,pat,goldJump,portraits,parade,draw,reset,react,cheer(){win=true},freeze(){},frame(t,dt,p,r,l){draw([0,t,0,dt],p,r,l)},getFriends:()=>party.length-1,trails(a){party.forEach((id,i)=>{a[i*2]=innerWidth/2+spots[i][0]*innerWidth*.22;a[i*2+1]=innerHeight*.55});return party.length},stumbling:()=>t-bonk<.3,getDraw:()=>renderer.info.render.calls,cats,renderer,camera}
 }

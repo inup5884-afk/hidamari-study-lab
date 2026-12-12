@@ -126,7 +126,7 @@
       ink.fillText(caption,labelWidth>>1,y,labelWidth-9);
     }
     const trailPositions = new Int32Array(12);
-    const api = { resize, prepare, draw, clear, hitTest, burst, band, slots, effects, trailPositions, atlasBudget, noteSize: 0, x: null, observe: null, overflow: 0 };
+    const api = { toys, resize, prepare, draw, clear, hitTest, burst, band, slots, effects, trailPositions, atlasBudget, noteSize: 0, x: null, observe: null, overflow: 0 };
     let chart, skins, rings, stampRow = 0, stampTick = -600, puffTick = -600;
     let width, height, safeTop, impact, size, next = 0, cursor = 0, upper = 0;
     let progressLeft, progressWidth, badgeWidth;
@@ -255,6 +255,7 @@
         const top=Math.min(start,y-s*1.32);
         const u=Math.max(0,delta/travel),py=y-(y-top)*u;
         const near=delta<=.215,focus=i===next;
+        const magic=i<chart.magnet;
         const r=s*.60,rd=r*(near&&!reduced?1.07:1);
         touch(4,x-r-14,top-s*.62,2*r+28,y-top+s*1.5);
         g.save();
@@ -265,9 +266,9 @@
           g.beginPath();g.setLineDash([2,9]);g.moveTo(x,py);g.lineTo(x,y-r);g.stroke();g.setLineDash([])
         }
         if(!beside){g.beginPath();g.arc(x,y,rd,0,Math.PI*2);
-        g.fillStyle=near?'#ffd346aa':'#572c2277';g.fill();
+        g.fillStyle=magic?'#c664b5aa':near?'#ffd346aa':'#572c2277';g.fill();
         g.strokeStyle='#92482f80';g.lineWidth=8;g.stroke();
-        g.strokeStyle=near?'#ffffb2':'#fff6dd';g.lineWidth=near?5:3;g.stroke();
+        g.strokeStyle=magic?'#adfff0':near?'#ffffb2':'#fff6dd';g.lineWidth=near?5:3;g.stroke();
         g.beginPath();g.arc(x,y,rd-5,-Math.PI*.5,Math.PI*(1.5-2*u));
         g.strokeStyle='#ffbd49';g.lineWidth=4;g.stroke();
         }
@@ -276,6 +277,7 @@
         g.globalAlpha=Math.min(1,(1-u)*8)*(focus?1:.9);
         g.translate(x,py);
         if(!reduced)g.rotate(.10*Math.sin(u*6.28));
+        if(near&&!reduced){const compression=Math.max(0,1-Math.abs(delta)*9);g.scale(1+compression*.08,1-compression*.12)}
         if(gold){g.shadowBlur=15;g.shadowColor="#ffd000";g.fillStyle="#fff394";for(let j=0;j<6;j++){const angle=j*1.047+(reduced?0:u*2);g.beginPath();g.arc(s*.51*Math.cos(angle),s*.43*Math.sin(angle),2+j%2,0,6.29);g.fill()}}
         g.drawImage(toy,-s/2,-s/2,s,s);
         g.restore()
@@ -339,11 +341,20 @@
       for (let i = 0; i < effects.length; i++) {
         const e = effects[i], age = t - e.time;
         if (age < 0 || age > .67) continue;
+        if(chart.toys&&e.stamp===3)continue;
         const x = api.x[e.index], alpha = Math.min(1, (1 - age / .67) * 2.4);
         const w = Math.round(size * (e.stamp === 4 ? 1.94 : 1.36));
         sprite(rects[e.stamp === 3 ? 'fx_star_confetti' : 'fx_paw_burst'],
           x, api.y[e.index], w, Math.round(w * .66), Math.round(alpha * 168), 'burst', 4);
         if (i !== latest) continue;
+        if(chart.toys){
+          const label=e.stamp===1?'ぴったり！':'いいね！';
+          const lx=Math.max(55,Math.min(width-55,x+(x<width*.5?1:-1)*56)),ly=api.y[e.index]-58-(reduced?0:age*47);
+          touch(4,lx-62,ly-21,124,42);
+          g.save();g.globalAlpha=alpha;g.textAlign='center';g.textBaseline='middle';
+          g.font='900 17px "Yu Gothic",sans-serif';g.lineJoin='round';g.strokeStyle='#74362f';g.lineWidth=6;
+          g.strokeText(label,lx,ly);g.fillStyle=e.stamp===1?'#fff59e':'#faf9f0';g.fillText(label,lx,ly);g.restore();continue
+        }
         const rect=rects[STAMPS[e.stamp]];
         const labelHeight=width>height?37:e.stamp===4?67:54;
         const labelWidth=Math.max(30,Math.round(labelHeight*rect[2]/rect[3]));
@@ -399,6 +410,6 @@
     }
     return api;
   }
-  global.HidamariMarks = { load, create, scatterToys };
+  global.HidamariMarks = { load, create, scatterToys, toyAtlas };
 })(window);
 

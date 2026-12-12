@@ -93,7 +93,7 @@
       const kinds=['hair','color','outfit'];
       previewCaption.replaceChildren(node('strong','',say(character)),...kinds.map(kind=>node('span','wardrobe-detail',itemName(kind,selection[kind]))));
       const needed=Math.max(...Object.keys(selection).filter(k=>!unlocked(k,selection[k])).map(kind=>minLevelFor(character,kind,selection[kind])));
-      if(!canSave())previewCaption.append(node('span','wardrobe-trial',required(character)?'入試であと'+(entranceGoals[character]-total)+'問正解':'試着中 · Lv.'+needed+' で解放'));
+      if(!canSave())previewCaption.append(node('span','wardrobe-trial',required(character)?'物語 第'+(StudyProgress.storyRoster.indexOf(character)+1)+'巻 または 入試であと'+(entranceGoals[character]-total)+'問正解':'試着中 · Lv.'+needed+' で解放'));
       tabs.replaceChildren();
       for(const kind of ['character','hair','color','outfit','hoodie','pants']){
         const button=node('button','wardrobe-tab',say(kind));

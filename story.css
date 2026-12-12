@@ -47,3 +47,41 @@
  font:900 10.7cqw/1 ZenRound,sans-serif;text-shadow:0 .7cqw #082f20;
 }
 #titleMenu .academy-logo::before,#titleMenu .academy-logo::after{content:"✦";font-size:5cqw;color:#ffcf61}
+
+#school .novel{white-space:pre-line;line-height:1.95;letter-spacing:.03em;font:600 17px/1.95 "Yu Mincho","Hiragino Mincho ProN",serif}
+#school .shelves{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px 14px}
+#school .cover,#school .keepsake{position:relative;overflow:hidden;display:flex;align-items:center;flex-direction:column;
+ background:radial-gradient(ellipse at 70% 45%,hsl(var(--h) 54% 72%),transparent 62%),linear-gradient(105deg,hsl(var(--h) 37% 26%),hsl(var(--h) 43% 41%));color:white;
+ border:1px solid #43344f;border-left:6px solid #29223c;border-radius:4px 12px 12px 4px;box-shadow:inset 0 0 0 3px #ffeba350,0 3px #fff4d3,0 5px #584469,0 8px 14px #35254533;padding:9px 5px}
+#school .cover svg{width:100%;height:112px;filter:drop-shadow(0 3px 5px #25204470)}
+#school .cover strong{display:grid;align-items:center;min-height:3em;line-height:1.45;font-size:14px}
+#school .cover small{color:#fff4c8;font-size:13px}
+#school .seal{position:absolute;right:6px;top:42%;border-radius:50%;padding:6px;background:#ffdc87;color:#643202;transform:rotate(-12deg);border:3px double #945018}
+#school .proof{border:4px double #af8134;padding:16px;color:#473022;text-align:center;background:#fffbec}
+#school .keepsake{margin:14px 0;flex-direction:row;text-align:left;white-space:pre-line}
+#school .keepsake svg{width:36%}
+#school button:disabled{background:#eeeff6;color:#514e64;box-shadow:none}
+
+#titleMenu .academy-logo{z-index:3}
+#game #titleMenu .home-version{top:4.2%;left:68%;font-size:3cqw}
+#game #titleMenu #schoolOpen{left:17%;top:91%;width:66%;height:7.5%;min-height:0;display:flex;align-items:center;justify-content:center;gap:1cqw;
+ background:linear-gradient(#fffbeb,#ffe5ac);color:#50331f;border:2px solid #7b411d;box-shadow:inset 0 0 0 3px #fff7ca,0 3px #572d17;border-radius:9cqw;font:800 4.6cqw ZenRound,sans-serif;padding:0}
+#game #schoolOpen .mini-stamp{width:13cqw;height:13cqw;order:-1;margin:0}
+#school .mini-stamp{display:block;width:100%;height:108px;aspect-ratio:1;max-width:108px;margin:auto}
+#school .mini-stamp svg{width:100%;height:100%}
+#school .actors .mini-stamp{height:auto}
+#school .keepsake .mini-stamp{width:34%;height:auto}
+
+#game #titleMenu .hero-illustration{
+ background:linear-gradient(#52301c,#884e24 22%,#f5ac54 46%,#8a4522 73%,#43211a);
+ overflow:hidden;
+}
+#game #titleMenu .hero-illustration::before{
+ content:"";position:absolute;inset:-4% -6% 79%;background:linear-gradient(#49200350,#4e2105a0),var(--portrait) left top/250% auto;
+ filter:blur(5px);
+}
+#game #titleMenu .hero-illustration::after{
+ content:"";position:absolute;inset:19.6% 0 25%;
+ background:var(--portrait) center center / 100% 100% no-repeat;
+ mask-image:linear-gradient(transparent,#000 3%,#000 91%,transparent)
+}

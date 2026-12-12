@@ -95,9 +95,24 @@
     const floor=steps[level-1]??last+(level-steps.length)*50,next=steps[level]??floor+50;
     return {level,total,inLevel:total-floor,toNext:next-floor,remaining:next-total};
   }
+  const storyRoster='luna leo iris yuto michelle haru rio kyle shion arca celine noir etoile fiona ryu aqua gai sora ren yulios cat girl'.split(' ');
+  function storyClear(state,id){
+    const score=state?.storyBooks?.[id]?.score;
+    return Number.isInteger(score)&&score>=11&&score<=20;
+  }
+  function finishStory(id,score,end){
+    return withWriteLock(()=>{
+      const loaded=readRecovering(),state=loaded.state;
+      if(loaded.archiveFailed||!storyRoster.includes(id)||!Number.isInteger(score)||score<11||score>20||
+         !Number.isInteger(end)||end<0||end>=(id==='luna'?20:2)||levelFromExperience(state.experienceTotal||0)<5)return {ok:false};
+      const old=state.storyBooks?.[id];
+      const entry={score:Math.max(score,storyClear(state,id)?old.score:0),ends:[...new Set([...(Array.isArray(old?.ends)?old.ends:[]),end])]};
+      return writeState({...state,storyBooks:{...state.storyBooks,[id]:entry}},loaded.raw,false,false,genOf(state));
+    });
+  }
   function wardrobeLevel(state,id,level){
     if(!entranceGoals[id])return level;
-    return entranceTotal(state)>=entranceGoals[id]?Math.max(level,WARDROBE_LEVELS[id].hair[0]):0;
+    return storyClear(state,id)||entranceTotal(state)>=entranceGoals[id]?Math.max(level,WARDROBE_LEVELS[id].hair[0]):0;
   }
   // Keep retired indices 1–9 valid in older backups without equipping them.
   const outfitChoices=Object.freeze([0,10]);
@@ -1837,7 +1852,7 @@
     DEFAULT_HOODIE_COLOR, HOODIE_UNLOCK_LEVEL, isValidHoodieColorId, readHoodieColor, setHoodieColor,
     DEFAULT_PANTS_COLOR, PANTS_UNLOCK_LEVEL, isValidPantsColorId, readPantsColor, setPantsColor,
     ROOM_LOOK_LEVEL, readRoomLook, setRoomLook,
-    WARDROBE_LEVELS, outfitChoices, readWardrobe, setWardrobe, entranceGoals, entranceTotal, wardrobeLevel, examView,
+    WARDROBE_LEVELS, outfitChoices, readWardrobe, setWardrobe, storyRoster, storyClear, finishStory, entranceGoals, entranceTotal, wardrobeLevel, examView,
     DEFAULT_QUIZ_STAGE, QUIZ_STAGE_UNLOCK_LEVEL, isValidQuizStageId, readQuizStage, setQuizStage,
     DEFAULT_ACCESSORY, ACCESSORY_UNLOCK_STARS, isValidAccessoryId, readAccessory, setAccessory,
     setProfileName, importRaw, restoreBeforeImport, journalAttempts, dropJournal, BEFORE_IMPORT_KEY,

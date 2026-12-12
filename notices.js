@@ -13,16 +13,16 @@
     const list=panel.querySelector('section'),items=panel.querySelector('details div');
     list.replaceChildren();items.replaceChildren();
     const goals=Object.entries(api.entranceGoals);
-    const next=goals.find(([,n])=>n>total);
+    const next=goals.find(([id,n])=>n>total&&!api.storyClear(state,id));
     panel.querySelector('p').textContent='高校入試で '+total+' 問正解！ '+(next?'あと '+(next[1]-total)+' 問で '+Wardrobe.name(next[0]):'入試の仲間が全員そろったよ！');
-    const ids=goals.filter(([,n])=>n<=total).reverse().map(([id])=>id);
+    const ids=goals.filter(([id,n])=>n<=total||api.storyClear(state,id)).reverse().map(([id])=>id);
     if(level>=3)ids.push('girl');
     ids.push('cat');
     for(const id of ids){
       const row=document.createElement('article');
       row.append(DressArt.thumb(id,'hair',0,0),Wardrobe.name(id)+(id==='cat'?' は最初の仲間':' を解放！'));
       const detail=document.createElement('small');
-      detail.textContent=api.entranceGoals[id]?'入試 '+api.entranceGoals[id]+'問正解':id==='cat'?'スタート':'Lv.3';
+      detail.textContent=api.storyClear(state,id)?'物語 第'+(api.storyRoster.indexOf(id)+1)+'巻クリア':api.entranceGoals[id]?'入試 '+api.entranceGoals[id]+'問正解':id==='cat'?'スタート':'Lv.3';
       row.append(detail);list.append(row);
       const available=api.wardrobeLevel(state,id,level);
       const line=document.createElement('p');

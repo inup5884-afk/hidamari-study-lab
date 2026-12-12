@@ -499,7 +499,7 @@
       Object.assign(reportState.itemCatalog,await fetchAnalysisCatalog(index,needed,controller.signal,3));
       if(renderId!==myRecordRenderId||$('myRecordScreen').hidden)return;
       const exam=StudyProgress.examView(reportState);
-      const next=Object.entries(StudyProgress.entranceGoals).find(([,n])=>n>exam.total);
+      const next=Object.entries(StudyProgress.entranceGoals).find(([id,n])=>n>exam.total&&!StudyProgress.storyClear(reportState,id));
       renderMyRecord($('myRecordContent'),reportState,{packs:index,subjects:subjectIndex.subjects},localDay(new Date()),{
         experience:readExperienceTotal(),exam,nextName:next?Wardrobe.name(next[0]):'',nextRemaining:next?next[1]-exam.total:0
       });
@@ -2237,7 +2237,7 @@
         if(celebrate)playFeedbackSfx('correct');
       }
       const total=window.StudyProgress.entranceTotal(window.StudyProgress.read().state);
-      const unlocked=Object.entries(window.StudyProgress.entranceGoals).filter(([,n])=>n>entranceBefore&&n<=total).map(([id])=>window.Wardrobe.name(id));
+      const unlocked=Object.entries(window.StudyProgress.entranceGoals).filter(([id,n])=>n>entranceBefore&&n<=total&&!StudyProgress.storyClear(StudyProgress.read().state,id)).map(([id])=>window.Wardrobe.name(id));
       if(!exam&&leveledUp&&levelBefore<3&&view.level>=3)unlocked.unshift('セレナ');
       if(exam&&leveledUp)setText(toast,"受験レベルアップ！");
       if(unlocked.length){
@@ -2423,10 +2423,20 @@
   function syncHomeCharacter(){
     const wardrobe=window.StudyProgress.readWardrobe(window.StudyProgress.read().state);
     const illustrated=window.DressArt.custom(wardrobe);
-    root.classList.toggle('girl-home',wardrobe.character==='girl'&&!illustrated);
+    const storyButton=document.getElementById('schoolOpen');
+    if(storyButton)addStamp(storyButton,'book');
+    root.classList.toggle('girl-home',wardrobe.character==='girl');
     root.classList.toggle('luna-home',illustrated);
     for(const id of ['titleMenu','modeMenu','subjectMenu']){
       const art=$(id).querySelector('.home-art');
+      if(id==='titleMenu'){
+        const who=wardrobe.character;
+        const dedicated=who!=='cat'&&who!=='girl';
+        art.classList.toggle('hero-illustration',dedicated);
+        art.style.setProperty('--portrait',dedicated?'url("home/portraits/'+who+'.webp")':'none');
+        art.dataset.character=who;
+        continue;
+      }
       let overlay=art.querySelector('.home-luna');
       if(!illustrated) { overlay?.remove(); continue; }
       if(!overlay){overlay=document.createElement('div');overlay.className='home-luna';overlay.setAttribute('aria-hidden','true');art.append(overlay)}

@@ -143,7 +143,7 @@
 
 #subjectScreen.screen { position:fixed; inset:0; backdrop-filter:none; }
 #subjectScreen[hidden], #subjectScreen>.card[hidden],
-#subjectScreen[data-menu="options"]>.card>:not(.sound-prefs,.eyebrow,h1,#welcomeName,#todayMissionCard,details,.version-label,#subjectStorageNote,#proverbBookButton,#loadMessage,#cancelLoadButton,#retryIndexButton) { display:none!important; }
+#subjectScreen[data-menu="options"]>.card>:not(.sound-prefs,.eyebrow,h1,#playerProfile,#todayMissionCard,details,.version-label,#subjectStorageNote,#proverbBookButton,#loadMessage,#cancelLoadButton,#retryIndexButton) { display:none!important; }
 #subjectScreen:is(.is-catalog,[data-menu="options"],[data-menu="today"]).screen:not([hidden]) {
   display:flex; flex-direction:column; align-items:center; justify-content:flex-start;
   padding: max(8px,env(safe-area-inset-top)) 10px max(12px,env(safe-area-inset-bottom));
@@ -243,3 +243,17 @@
   font:700 clamp(12px,3.5cqw,15px)/1.35 system-ui,sans-serif;
   letter-spacing:.04em; font-variant-numeric:tabular-nums;
 }
+
+#playerProfile:not([hidden]){display:flex;align-items:center;justify-content:space-between;gap:8px;text-align:left;margin:12px 0;padding:12px;background:#effaf7;border:1px solid #a8dace;border-radius:18px;color:#19564f}
+#playerProfile small{font:700 13px ZenRound,sans-serif}
+#playerProfile #welcomeName{color:#143c40;font:800 clamp(16px,4.6vw,21px)/1.4 ZenRound,sans-serif;overflow-wrap:anywhere;margin:2px 0 0!important}
+#game #playerProfile button{flex:none;width:auto;margin:0;min-height:46px;padding:6px 12px;font:800 15px ZenRound,sans-serif;background:#166958;color:white;border-radius:14px;border:none;box-shadow:0 3px #0c473a}
+#game #playerProfile button:active{transform:translateY(2px);box-shadow:none}
+#nameScreen.editing-name .name-card>.eyebrow{visibility:hidden}
+#nameScreen.editing-name .kana-input-area{overflow:hidden}
+#nameScreen.editing-name .kana-board{overflow-y:auto;overscroll-behavior:contain;min-height:0}
+#nameScreen.editing-name .kana-tools{flex:none}
+#nameScreen.editing-name .name-preview{font-size:clamp(22px,7vw,34px);letter-spacing:.04em}
+#nameScreen.editing-name .name-card>.version-label{display:none}
+#nameScreen.editing-name .name-card h1:after{content:"ひらがな 2〜8文字";display:block;font-size:14px;color:#486658;font-weight:700}
+#nameScreen.editing-name .name-confirm{grid-row:5 / 7;align-self:center}

@@ -287,7 +287,14 @@
   // renamed meanwhile) is refused instead of overwriting. sessionOnlyName lets a child play on a device that cannot save at all.
   let nameExpectedAtOpen=null,nameGenAtOpen=null,sessionOnlyName='',nameSaving=false;
   function storedProfileName(){const profile=progressRead.ok&&progressRead.state.profile;return profile&&window.StudyProgress.isValidName(profile.name)?profile.name:null}
+  function refreshProfile(){
+    const name=storedProfileName()||sessionOnlyName;
+    setText($('welcomeName'),name||'未登録');
+    setText($('editPlayerName'),name?'名前を変更':'名前を登録');
+  }
   function showNameGate(){
+    $('nameScreen').classList.remove('editing-name');
+    setText($('nameHeading'),'なまえを いれてね');
     const name=storedProfileName()||sessionOnlyName;
     if(name){
       setText($('welcomeName'),`${name}さん、おかえり`);$('nameScreen').hidden=true;return;
@@ -310,7 +317,7 @@
     });
   }
   function closeNameScreen(){
-    if(nameEditorReturn==='parents'&&navScreen==='name'){history.back();return}
+    if(navScreen==='name'&&nameEditorReturn!=='subjects'){history.back();return}
     if(nameEditorReturn==='parents'&&navScreen==='subjects'){$('nameScreen').hidden=true;return}
     $('nameScreen').hidden=true;
     if(nameEditorReturn==='parents'){$('subjectScreen').hidden=true;$('parentScreen').hidden=false;void renderParentDashboard()}else{$('parentScreen').hidden=true;$('subjectScreen').hidden=false}
@@ -321,7 +328,7 @@
     const save=window.StudyProgress.setProfileName(name,{preservePrevious:preserveImportedPreviousOnName,expectedName:nameExpectedAtOpen,...(nameGenAtOpen===null?{}:{expectedGen:nameGenAtOpen})});
     Promise.resolve(save).catch(()=>({ok:false})).then(result=>{
       nameSaving=false;$('nameAccept').disabled=false;
-      if(result&&result.ok){preserveImportedPreviousOnName=false;sessionOnlyName='';progressRead=window.StudyProgress.read();const savedName=storedProfileName()||name;setText($('welcomeName'),`${savedName}さん、おかえり`);renderSubjectStorageNote();closeNameScreen();return}
+      if(result&&result.ok){preserveImportedPreviousOnName=false;sessionOnlyName='';progressRead=window.StudyProgress.read();const savedName=storedProfileName()||name;setText($('welcomeName'),`${savedName}さん、おかえり`);if(menu.page==='options')refreshProfile();renderSubjectStorageNote();closeNameScreen();return}
       if(result&&result.reason==='changed'){
         progressRead=window.StudyProgress.read();const stored=storedProfileName();$('nameScreen').hidden=true;$('parentScreen').hidden=true;nameEditorReturn='subjects';
         if(stored)setText($('welcomeName'),`${stored}\u3055\u3093\u3001\u304a\u304b\u3048\u308a`);
@@ -330,7 +337,7 @@
         return
       }
       // First start on a device that cannot save at all: play under this name for now, and say that nothing is kept.
-      if(nameEditorReturn!=='parents'&&!storedProfileName()&&(!result||result.reason!=='name')){
+      if(nameEditorReturn==='subjects'&&!storedProfileName()&&(!result||result.reason!=='name')){
         sessionOnlyName=name;sessionNameGen=nameGenAtOpen!==null?nameGenAtOpen:window.StudyProgress.currentGen();sessionNameStale=false;setText($('welcomeName'),`${name}さん、こんにちは`);renderSubjectStorageNote();closeNameScreen();return
       }
       setText($('nameError'),'なまえを ほぞんできませんでした。もういちど おしてね。');$('nameError').hidden=false;
@@ -396,7 +403,37 @@
     try{id=localStorage.getItem(key)||'';if(!/^[a-f0-9-]{32,36}$/i.test(id)){id=crypto.randomUUID?crypto.randomUUID():Array.from(crypto.getRandomValues(new Uint8Array(16)),v=>v.toString(16).padStart(2,'0')).join('');localStorage.setItem(key,id)}}catch(_){id='unavailable'}return id;
   }
   let nameEditorReturn='subjects';
-  function openNameEditor(){if(nameSaving||$('parentScreen').hidden)return;cancelParentDashboardRender();nameEditorReturn='parents';nameExpectedAtOpen=storedProfileName();nameGenAtOpen=window.StudyProgress.currentGen();$('nameCancel').hidden=false;nameDraft=progressRead.state.profile?.name||'';renderNameDraft();$('nameConfirm').hidden=true;$('kanaInputArea').hidden=false;$('nameSubmit').hidden=false;$('parentScreen').hidden=true;$('nameScreen').hidden=false;pushNav('name');buildKanaBoard()}
+  function openNameEditor(fromSettings=false){
+    if(nameSaving)return;
+    if(fromSettings){
+      if(menu.page!=='options'||navScreen!=='subjects'||$('subjectScreen').hidden)return;
+      $('subjectScreen').hidden=true;
+    }else{
+      if($('parentScreen').hidden)return;
+      cancelParentDashboardRender();
+      $('parentScreen').hidden=true;
+    }
+    progressRead=window.StudyProgress.read();
+    nameEditorReturn=fromSettings?'options':'parents';
+    nameExpectedAtOpen=storedProfileName();
+    nameGenAtOpen=window.StudyProgress.currentGen();
+    nameDraft=nameExpectedAtOpen||sessionOnlyName||'';
+    setText($('nameHeading'),nameDraft?'名前を変更':'名前を登録');
+    $('nameScreen').classList.add('editing-name');
+    $('nameCancel').hidden=false;
+    renderNameDraft();
+    $('nameConfirm').hidden=true;
+    $('kanaInputArea').hidden=false;
+    $('nameSubmit').hidden=false;
+    $('nameScreen').hidden=false;
+    pushNav('name');
+    screenBackButton.hidden=true;
+    root.classList.remove('has-screen-back');
+    buildKanaBoard();
+    $('kanaInputArea').scrollTop=0;
+    $('kanaBoard').scrollTop=0;
+  }
+  $('editPlayerName').addEventListener('click',()=>openNameEditor(true));
   function localDay(date){return `${date.getFullYear()}-${String(date.getMonth()+1).padStart(2,'0')}-${String(date.getDate()).padStart(2,'0')}`}
   function pct(correct,total){return total?`${Math.round(correct/total*100)}%`:'\u2014'}
   let parentDashboardRenderId=0,parentDashboardAbort=null;
@@ -3115,6 +3152,8 @@
     const catalog=menu.page==='catalog',options=menu.page==='options',today=menu.page==='today';
     syncHomeCharacter();
     optionSounds.hidden=!options;
+    $('playerProfile').hidden=!options;
+    if(options)refreshProfile();
     menuHost.dataset.menu=menu.page;
     $('entranceSearch').placeholder=menu.subject==='国語'?'例：古文、敬語':'単元名で検索';
     menuHost.dataset.subject=menu.subject;
@@ -3360,7 +3399,7 @@
   $('openParentScreen').addEventListener('click',()=>void openParentScreen());
   window.addEventListener('parent-lock-fallback-open',()=>{if(navScreen!=='parentLock')pushNav('parentLock');showParentPasswordResetNotice();parentGenAtOpen=window.StudyProgress.currentGen();$('subjectScreen').hidden=true;$('parentScreen').hidden=false;navScreen='parents';history.replaceState(navState('parents'),'');void renderParentDashboard()});
   $('parentBackButton').addEventListener('click',()=>history.back());
-  $('changeProfileName').addEventListener('click',openNameEditor);
+  $('changeProfileName').addEventListener('click',()=>openNameEditor());
   $('unfinishedOnly').addEventListener('change',()=>{if(!selectionAbort&&subjectIndex&&menu.filter==='entrance')renderSubjectIndex(false)});
   $('entranceSearch').addEventListener('input',event=>{if(!selectionAbort&&!event.isComposing&&subjectIndex&&menu.filter==='entrance'&&$('entranceSearch').value.trim()!==renderedSearchQuery)renderSubjectIndex(false)});
   function refreshSubjectBadges(){
@@ -3381,8 +3420,9 @@
       recordChangedNotice=true;returnToSubjects();
       if(staleName&&!stored)showNameGate();
     }
-    if(stored){setText($('welcomeName'),`${stored}さん、おかえり`);if(!$('nameScreen').hidden&&!nameSaving&&nameEditorReturn!=='parents')closeNameScreen()}
-    else if(!sessionOnlyName&&menu.page!=='titleMenu'&&root.dataset.state==='selecting'&&$('nameScreen').hidden&&progressRead.ok&&progressRead.exists){nameEditorReturn=$('parentScreen').hidden?'subjects':'parents';showNameGate()}
+    if(stored){setText($('welcomeName'),`${stored}さん、おかえり`);if(!$('nameScreen').hidden&&!nameSaving&&nameEditorReturn==='subjects')closeNameScreen()}
+    else if(!sessionOnlyName&&menu.page!=='titleMenu'&&menu.page!=='options'&&root.dataset.state==='selecting'&&$('nameScreen').hidden&&progressRead.ok&&progressRead.exists){nameEditorReturn=$('parentScreen').hidden?'subjects':'parents';showNameGate()}
+    if(menu.page==='options')refreshProfile();
     if(!$('parentScreen').hidden)void renderParentDashboard();
     refreshRestoreButtons();
   }
@@ -3469,6 +3509,14 @@
     }
     if(previous==='retry'||previous==='retry-summary'){
       returnToResultFromRetry();return
+    }
+    if(previous==='name'&&target==='subjects'&&nameEditorReturn==='options'){
+      $('nameScreen').hidden=true;
+      menuHost.hidden=false;
+      nameEditorReturn='subjects';navScreen='subjects';
+      renderMenu(event.state?.menu||{page:'titleMenu',filter:'all',subject:''});
+      if(menu.page==='options')$('editPlayerName').focus({preventScroll:true});
+      return;
     }
     if(previous==='name'&&target==='parents'){
       $('nameScreen').hidden=true;$('parentScreen').hidden=false;navScreen='parents';screenBackButton.hidden=false;root.classList.add('has-screen-back');void renderParentDashboard();return;

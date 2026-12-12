@@ -122,7 +122,11 @@
     if(!host||!window.CatRoom)return null;
     catRoomMount=window.CatRoom.mount(host);
     catRoomMount.setLevel(initialRoomLevel,false);
-    host.addEventListener('click',event=>{if(event.target.closest('.cr-room-cat-image,.cr-room-cat'))bounceRoomCat()});
+    host.addEventListener('click',event=>{
+      if(!event.target.closest('.cr-room-cat-image,.cr-room-cat'))return;
+      if(illustratedRoom){catRoomMount.nextPose();addStamp($('catRoomTitle'),['sleep','cocoa','hello'][['rest','read','wave'].indexOf(host.querySelector('.cr-illustration').dataset.pose)])}
+      bounceRoomCat();
+    });
     host.addEventListener('keydown',event=>{if((event.key==='Enter'||event.key===' ')&&event.target.closest('.cr-room-cat')){event.preventDefault();bounceRoomCat()}});
     return catRoomMount;
   }
@@ -179,6 +183,7 @@
     mounted?.setLevel(view.level,true,look,illustratedRoom);
     setText($('roomStyle'),illustratedRoom?'家具と着せ替えを見る':'イラストの部屋へ');
     $('catRoomArt').dataset.look=look;
+    addStamp($('catRoomTitle'),new Date().getHours()>=21?'sleep':'cocoa');
     setText($('catRoomBackButton'), menu.page==='modeMenu'?'ホームへ もどる':'教科選択へ もどる');
     window.CatRoom?.renderNext($('catRoomNext'),view.level,illustratedRoom);
     scheduleRoomCatCapture();
@@ -444,6 +449,8 @@
       Object.assign(reportState.itemCatalog,await fetchAnalysisCatalog(index,needed,controller.signal,3));
       if(renderId!==myRecordRenderId||$('myRecordScreen').hidden)return;
       renderMyRecord($('myRecordContent'),reportState,{packs:index,subjects:subjectIndex.subjects},localDay(new Date()),{experience:readExperienceTotal()});
+      const header=$('myRecordContent').querySelector('.mr-header');
+      if(header)addStamp(header,reportState.experienceTotal?'star':'hello');
       if(Object.values(reportState.itemCatalog).some(item=>item.missing)){const retry=document.createElement('button');retry.id='myRecordRetryButton';retry.type='button';retry.className='secondary';retry.textContent='もういちど よみこむ';retry.addEventListener('click',()=>void openMyRecord(myRecordReturnTarget,true));$('myRecordContent').append(retry)}
     }catch(error){
       if(error.name==='AbortError')return;
@@ -1029,7 +1036,25 @@
   }
   // r5: unwritten = answers whose journal write failed; they are tried again with the next answer.
   function newRunToken(){return {id:window.StudyProgress.newRunId(),gen:window.StudyProgress.currentGen(),seq:0,unwritten:[]}}
-  function isJikkuriPace(){return studyPace==='jikkuri'}
+  const examSeconds=30;
+  let examEnd=0;
+  const examClock=document.createElement('span');
+  examClock.id='examClock';examClock.hidden=true;
+  panel.prepend(examClock);
+  function timedExam(){return paceCategory==='entrance'&&studyPace==='rhythm'&&mode==='singlePack'}
+  // Both exam options advance after answering, independently of the music.
+  function isJikkuriPace(){return studyPace==='jikkuri'||timedExam()}
+  function checkExamClock(){
+    if(!activeQuestion||!timedExam()||retryAnswerActive)return false;
+    const left=Math.ceil((examEnd-performance.now())/1000);
+    setText(examClock,'残り '+Math.max(0,left)+' 秒');
+    if(left>0)return false;
+    const beat=songPosition();
+    missCurrent(true);
+    jikkuriReview={beat,nextChunk:-1,until:performance.now()+2200};
+    setText(answer,'時間切れ · 正解は '+answerDisplay(currentPackItem));
+    return true;
+  }
   function noteRunMiss(itemId){
     if(mode!=='singlePack'||!itemId)return;
     if(!runMissedItemIds.includes(itemId))runMissedItemIds.push(itemId);
@@ -1375,6 +1400,9 @@
   }
   function openQuestion(index){
     if(ended||index>=questionLimit)return;
+    examClock.hidden=!timedExam();
+    examEnd=performance.now()+examSeconds*1000;
+    setText(examClock,'残り '+examSeconds+' 秒');
     questionIndex=index;root.dataset.question=String(questionIndex);
     setText($('rhythmCount'),`${index+1} / ${questionLimit}`);
     if(mode!=='spelling'){setText(answer,'');clearAnswerReveal()}
@@ -1471,7 +1499,7 @@
   }
   function missCurrent(expired){
     if(!activeQuestion)return;
-    if(isJikkuriPace()&&expired)return;
+    if(isJikkuriPace()&&expired&&!timedExam())return;
     stopCountdownSfx();
     if(isJikkuriPace())void endJikkuriHold();
     playFeedbackSfx('wrong',!!expired&&songPosition()>=chart.lengthBeats);
@@ -1510,6 +1538,8 @@
     if(retryAnswerActive)return void selectRetryAnswer(index);
     if(root.dataset.state!=='playing'||ended||!activeQuestion||index<0||index>=visibleChoiceValues.length)return;
     if(choiceButtons[index]?.classList.contains('hint-eliminated'))return;
+    if(checkExamClock())return;
+    examClock.hidden=true;
     if(!isJikkuriPace()&&songPosition()>=answerDeadline){missCurrent(true);return}
     const b=choiceButtons[index],correct=valueAtPositionIsCorrect(visibleChoiceValues,index,currentCorrect);
     activeQuestion=false;stopCountdownSfx();freezeQuestionTimer();for(const c of choiceButtons)c.disabled=true;updateChoiceHintButton();
@@ -1756,6 +1786,7 @@
     }
     if(serial!==pauseSerial||root.dataset.state!=='paused'||document.hidden)return;
     const pausedFor=performance.now()-pauseStartedAt;
+    if(timedExam())examEnd+=pausedFor;
     for(let i=0;i<answerReveals.length;i++)answerReveals[i].until+=pausedFor;
     if(jikkuriReview&&jikkuriReview.until>0)jikkuriReview.until+=pausedFor;
     if(idleSettleTimer){clearTimeout(idleSettleTimer);idleSettleTimer=0}
@@ -1782,6 +1813,7 @@
     if(root.dataset.state!=='playing')return;
     if(audioContext&&audioContext.state!=='running'&&!jikkuriBlocksAutoPause()&&!silentRun){pauseRun();return}
     tickCalls++;if(ended||!chart||(!audioContext&&!silentRun))return;
+    if(checkExamClock())return;
     if(jikkuriReview){
       if(!jikkuriResuming&&performance.now()>=jikkuriReview.until)advanceJikkuriReview();
       return;
@@ -1830,16 +1862,18 @@
     finalSpellingMissWord=mode==='spelling'&&currentWord&&wordHadError?currentWord:null;
     setProgress(100);$('resultAccessoryToast').hidden=true;$('resultQuizStageToast').hidden=true;$('resultRoomToast').hidden=true;lastBeat=chart.lengthBeats;closeAudio();
     root.dataset.state='results';
+    resultScreen.querySelector('.eyebrow').textContent=paceCategory==='entrance'?'高校入試 · 採点結果':'学習結果';
     const reaction=$('resultReaction');
     const happy=score>0&&score>=wrong;
-    const savedState=window.StudyProgress.read().state;
-    const wardrobe=window.StudyProgress.readWardrobe(savedState);
-    reaction.dataset.look=window.StudyProgress.readRoomLook(savedState);
-    const portrait=reaction.querySelector('span');
-    portrait.replaceChildren();
-    if(window.DressArt.custom(wardrobe))portrait.append(window.DressArt.reaction(wardrobe,happy));
+    const [stamp,message]=score===0?['sad','くやしいね。もう一回！']:
+      !wrong?['cup','やった！ 全問正解！']:
+      wrong===1?['wink','あと１問で満点！']:
+      score>=wrong*3?['clap','すごい！ よくできたね']:
+      bestCombo>=4?['star',bestCombo+'問連続！ いい調子！']:
+      happy?['thumb','最後までがんばったね！']:['idea','一緒に復習しよう！'];
+    displayStamp(reaction.querySelector('span'),stamp);
     reaction.dataset.mood=happy?'happy':'sad';
-    setText(reaction.querySelector('h1'),happy?(wrong===0?'やった！ 全問正解！':'やった！ がんばったね'):'くやしいね。もう一回！');
+    setText(reaction.querySelector('h1'),message);
     resultScreen.querySelector('.result-card-scroll').scrollTop=0;
     setText($('resultCount'),mode==='spelling'?`${score}語完成`:`${score}問正解`);
     setText($('resultDetail'),mode==='spelling'?`\u30df\u30b9 ${wrong}\u8a9e \u00b7 \u6700\u9577\u30b3\u30f3\u30dc ${bestCombo}\u30d1\u30fc\u30c4`:`\u6b63\u89e3 ${score}\u554f \u00b7 \u30df\u30b9 ${wrong}\u554f \u00b7 \u6700\u9577\u30b3\u30f3\u30dc ${bestCombo}\u554f`);
@@ -2173,12 +2207,36 @@
     if(line)setText(line,missionStatusText(view));
     if(okNoteId){const ok=$(okNoteId);if(ok){ok.hidden=!view.achieved}}
   }
+  function displayStamp(el,kind){
+    const state=window.StudyProgress.read().state;
+    const w=window.StudyProgress.readWardrobe(state);
+    const index=['cup','heart','idea','book','clap','fire','sleep','star','cocoa','hello','wink','thumb','happy','sad'].indexOf(kind);
+    const sheet=index<5?'stamps-a':index<10?'stamps-b':index<12?'cheer':'reactions';
+    const rows=index<10?5:2;
+    const col=w.character==='cat'?0:w.girl.outfit===1?2:1;
+    const row=index<10?index%5:index%2;
+    el.classList.add('mini-stamp');
+    el.dataset.stamp=kind;
+    el.style.background='url("home/'+sheet+'.png") '+(col*50)+'% '+(100*row/(rows-1))+'% / 300% '+rows*100+'% no-repeat';
+    el.replaceChildren();
+    if(window.DressArt.custom(w)){
+      el.style.background='none';
+      el.append(window.DressArt.reaction(w,kind!=='sad'));
+      el.dataset.badge=['🏆','❤️','💡','📖','👏','🔥','💤','⭐','☕','👋','✌️','👍','✨','💧'][index];
+    }else delete el.dataset.badge;
+  }
+  function addStamp(host,kind){
+    let el=host.querySelector('.mini-stamp');
+    if(!el){el=document.createElement('span');el.setAttribute('aria-hidden','true');host.append(el)}
+    displayStamp(el,kind);
+  }
   function renderTodayMissionCard(){
     const card=$('todayMissionCard');if(!card)return;
     const view=readMissionView();
     const goal=window.StudyProgress.DAILY_MISSION?.count||view.goal||2;
     const unit=view.unitLabel||'曲';
     setText($('todayCount'),view.achieved?'達成！':view.current+' / '+goal);
+    if(menu.page==='today')addStamp(menuCard.querySelector('h1'),view.achieved?'heart':view.current?'fire':'hello');
     setText($('todayMissionGoal'),`きょう ${goal}${unit}`);
     const progress=$('todayMissionProgress');
     if(view.achieved){
@@ -2284,6 +2342,10 @@
     if(accessorySelectBusy)return;const stars=totalPackStars(window.StudyProgress.read());const row=REWARD_ACCESSORIES.find(entry=>entry.id===id);if(!row||stars<row.stars)return;
     accessorySelectBusy=true;try{const result=await window.StudyProgress.setAccessory(id,stars,{expectedGen:window.StudyProgress.currentGen()});if(result&&result.ok){progressRead=window.StudyProgress.read();syncAccessoryAppearance();renderRewardsScreen()}}finally{accessorySelectBusy=false}
   }
+  function syncHomeCharacter(){
+    root.classList.toggle('girl-home',window.StudyProgress.readWardrobe(window.StudyProgress.read().state).character==='girl');
+  }
+  syncHomeCharacter();
   function renderLooks(){
     function legacyOptions(){
       const active=window.StudyProgress.readWardrobe(progressRead.state).character;
@@ -2295,7 +2357,7 @@
       const result=await window.StudyProgress.setWardrobe(character,hair,outfit,{expectedGen,color});
       if(!result.ok)return false;
       progressRead=window.StudyProgress.read();
-      legacyOptions();
+      syncHomeCharacter();legacyOptions();
       if(rewardsReturnScreen===$('catRoomScreen')){illustratedRoom=true;renderCatRoom()}
       return true;
     });
@@ -2545,12 +2607,13 @@
   }
   function renderEncyclopedia(){
     const packs=encyclopediaPacks(),total=packs.reduce((sum,p)=>sum+Math.min(Number(p.questionCount),new Set(savedIds(p.id)).size),0);$('encyclopediaTotal').textContent=`\u3042\u3064\u3081\u305f \u304b\u305a ${total}\u4ef6`;
+    addStamp($('encyclopediaTitle'),'book');
     const list=$('encyclopediaList');list.replaceChildren();
     const subjects=[...(subjectIndex?.subjects||[]),...ENCYCLOPEDIA_SUBJECT_LABELS].filter((value,index,array)=>array.indexOf(value)===index);
     for(const subject of subjects){const entries=packs.filter(pack=>pack.subject===subject);if(!entries.length)continue;
       const group=document.createElement('section');group.className='encyclopedia-group';const heading=document.createElement('h2');heading.textContent=subject;group.append(heading);
       for(const entry of entries){const count=Math.min(Number(entry.questionCount),new Set(savedIds(entry.id)).size),complete=count>=Number(entry.questionCount);const button=document.createElement('button');button.type='button';button.className='encyclopedia-row';
-        const title=document.createElement('span');title.className='encyclopedia-pack-title';title.textContent=entry.title||entry.id;const tally=document.createElement('span');tally.className='encyclopedia-count';tally.textContent=`${count} / ${entry.questionCount} \u4ef6`;button.append(title,tally);
+        const title=document.createElement('span');title.className='encyclopedia-pack-title';title.textContent=entry.title||entry.id;const tally=document.createElement('span');tally.className='encyclopedia-count';tally.textContent=`${count} / ${entry.questionCount} \u4ef6`;button.append(title,tally);button.style.setProperty('--collected',(100*count/entry.questionCount)+'%');
         if(complete){const mark=document.createElement('span');mark.className='encyclopedia-complete';mark.textContent='\ud83d\udc3e \u30b3\u30f3\u30d7\u30ea\u30fc\u30c8';button.append(mark)}
         button.addEventListener('click',()=>void openBook(entry.id,$('encyclopediaScreen')));group.append(button);
       }list.append(group);
@@ -2820,9 +2883,23 @@
     // Reuse the music renderer's pending job when Start is pressed.
     // Playback and AudioContext creation still require the user's gesture.
     window.HidamariMusic?.render(opts.chartId).catch(()=>{});
-    $('subjectBadge').textContent=pack.pack.title+' · 1曲';
-    $('startEyebrow').textContent=pack.pack.title+' · 1曲';
-    $('startTitle').textContent=mode==='spelling'?'意味から、つづりを組み立てよう':mode==='singlePack'?'問題を読んで、答えを選ぼう':'式を見て、答えを選ぼう';
+    const exam=paceCategoryForPack(pack)==='entrance';
+    $('subjectBadge').textContent=pack.pack.title;
+    $('startEyebrow').textContent=exam?'高校入試':pack.pack.title;
+    $('startTitle').textContent=exam?pack.pack.title.replace(/^高校入試\s*/,''):mode==='spelling'?'意味から、つづりを組み立てよう':mode==='singlePack'?'問題を読んで、答えを選ぼう':'式を見て、答えを選ぼう';
+    $('startButton').textContent=exam?'試験問題を始める':'問題を始める';
+    const timed=$('pacePicker').querySelector('[data-pace="rhythm"]');
+    timed.querySelector('.pace-option-title').textContent='時間あり';
+    const note=timed.querySelector('.pace-option-note');
+    note.textContent=exam?'1問 '+examSeconds+'秒':'時間内に答える';
+    $('pacePicker').querySelector('[data-pace="jikkuri"] .pace-option-note').textContent='時間制限なし';
+    if(!exam)fetch('audio/charts.json').then(r=>r.json()).then(charts=>{
+      if(pack!==packData)return;
+      const track=charts.find(c=>c.songId===opts.chartId&&c.difficulty===opts.difficulty);
+      if(!track)return;
+      const beats=mode==='singlePack'?Math.max(1,Math.floor(track.lengthBeats/12)):cfg.beatStep;
+      note.textContent=(mode==='spelling'?'1語':'1問')+' 約'+Math.round(beats*600/track.bpm)/10+'秒';
+    }).catch(()=>{});
     $('gradeRow').hidden=mode!=='spelling';$('grade').disabled=false;$('startError').hidden=true;$('startError').textContent='';
     refreshStartRecord();
     refreshPacePicker();
@@ -2850,7 +2927,7 @@
     return title.startsWith('高校入試')||file.startsWith('nyushi_')||id.includes('nyushi_');
   }
   function paceCategoryForPack(pack){return isEntrancePackMeta(pack)?'entrance':'regular'}
-  function playHintTail(){return isJikkuriPace()?'\u6642\u9593\u3092\u6c17\u306b\u305b\u305a\u7b54\u3048\u3089\u308c\u308b':'\u7de0\u5207\u307e\u3067\u56de\u7b54\u3067\u304d\u307e\u3059'}
+  function playHintTail(){return timedExam()?'1問につき30秒':isJikkuriPace()?'\u6642\u9593\u3092\u6c17\u306b\u305b\u305a\u7b54\u3048\u3089\u308c\u308b':'\u7de0\u5207\u307e\u3067\u56de\u7b54\u3067\u304d\u307e\u3059'}
   function playHintHeadline(){
     const digitMax=mode==='singlePack'?(isJikkuriPace()||retryAnswerActive?4:3):4;
     return mode==='singlePack'?`\u7b54\u3048\u3092\u30bf\u30c3\u30d7 \u00b7 \u30ad\u30fc1\u301c${digitMax}`:`\u30bf\u30c3\u30d7\u3067\u9078\u629e \u00b7 \u30ad\u30fc1\u301c${digitMax}`;
@@ -2932,7 +3009,9 @@
     menu=next;
     const entrance=menu.filter==='entrance';
     const catalog=menu.page==='catalog',options=menu.page==='options',today=menu.page==='today';
+    syncHomeCharacter();
     menuHost.dataset.menu=menu.page;
+    $('entranceSearch').placeholder=menu.subject==='国語'?'例：古文、敬語':'単元名で検索';
     menuHost.dataset.subject=menu.subject;
     const destination=today?'今日の課題へ':'教科選択へ';
     for(const id of ['backButton','resultBackButton','retryToSubjectsButton','dayEndToSubjectsButton'])setText($(id),destination);
@@ -2957,6 +3036,7 @@
       setText(menuCard.querySelector('.eyebrow'),options?'ひだまり学習ラボ':entrance?'高校入試':'勉強');
       setText(menuCard.querySelector('h1'),today?'今日の課題':options?'設定・学習情報':menu.subject||'入試検索');
       if(catalog){
+        addStamp(menuCard.querySelector('h1'),entrance?'fire':menu.subject==='理科'?'idea':'book');
         if(subjectIndex)renderSubjectIndex();
         else if($('retryIndexButton').hidden)setText($('loadMessage'),'教材を読み込んでいます…');
       }else renderTodayMissionCard();
@@ -3021,7 +3101,7 @@
       for(const pack of packs){
         const button=document.createElement('button');button.type='button';button.className='primary subject-button';button.dataset.pack=pack.id;button.dataset.subject=subject;button.disabled=!!selectionAbort;
         const meta=document.createElement('span');meta.className='pack-meta';meta.textContent=`${pack.gradeBand&&pack.gradeBand.length?pack.gradeBand.join('・'):'学年指定なし'} · ${pack.questionCount}問`;
-        appendPackStars(button,pack,starsById);button.append(meta);appendPackCompletion(button,pack,showEntranceOnly);button.addEventListener('click',()=>chooseSubject(pack.id));rows.append(button);
+        appendPackStars(button,pack,starsById);button.append(meta);appendPackCompletion(button,pack,showEntranceOnly);window.PackArt.decorate(button,pack);button.addEventListener('click',()=>chooseSubject(pack.id));rows.append(button);
       }
       return rows;
     };

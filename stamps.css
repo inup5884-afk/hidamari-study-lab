@@ -1,0 +1,75 @@
+@font-face{font-family:ZenRound;src:url(home/zen-bold.ttf) format('truetype');font-weight:600 950;font-display:swap}
+#game :is(.card,.card button,.card h1,.card h2,.card span,.card p,.panel #question,.choices button,#menuBack,#todayShortcut){
+  font-family:ZenRound,'Hiragino Maru Gothic ProN',sans-serif!important;
+}
+#game .mini-stamp{display:inline-block;vertical-align:middle;width:68px;height:68px;position:relative;margin-left:12px;line-height:1;overflow:visible}
+#game .mini-stamp svg{width:100%;height:100%}
+#game .mini-stamp[data-badge]::after{content:attr(data-badge);position:absolute;right:-2px;bottom:0;font-size:21px}
+#game #resultReaction .mini-stamp{margin:0;flex:none}
+#game #subjectScreen.is-catalog .card::before{display:none}
+#game #subjectScreen.is-catalog .card>h1 .mini-stamp{position:absolute;right:16px;top:7px;width:88px;height:88px}
+#game #subjectScreen.is-catalog .pack-heading-title{font-size:clamp(15px,4.2vw,20px);line-height:1.34}
+#game #subjectScreen.is-catalog .pack-meta{font-size:13px;color:#163b45}
+#game #encyclopediaScreen {padding:54px 10px 14px}
+#game .encyclopedia-card{border:3px solid #103c3c;border-radius:24px;box-shadow:0 5px #23caaa;padding:12px}
+#game .encyclopedia-card>.eyebrow{display:none}
+#game #encyclopediaTitle{margin:0;font-size:clamp(23px,6vw,32px)}
+#game .encyclopedia-total{font-size:16px;color:#185751;margin:0 0 6px}
+#game .encyclopedia-group{--accent:#97e5ff;--tint:#effbff}
+#game .encyclopedia-group:nth-child(2n){--accent:#ffb8b4;--tint:#fff3f3}
+#game .encyclopedia-group:nth-child(3n){--accent:#ffe076;--tint:#fff9e3}
+#game .encyclopedia-group:nth-child(4n){--accent:#70efd0;--tint:#eafff8}
+#game .encyclopedia-group:nth-child(5n){--accent:#cfbbff;--tint:#f6f3ff}
+#game .encyclopedia-group h2{background:var(--accent);border:2px solid #174641;border-radius:13px;padding:5px 14px;font-size:19px;position:sticky;top:0;z-index:1}
+#game .encyclopedia-row{position:relative;flex-wrap:wrap;gap:5px 10px;margin:9px 0;padding:10px 12px 18px;border:1.5px solid #679790;border-radius:14px;box-shadow:0 3px #cbe6e1;background:var(--tint);color:#123936;font-size:clamp(15px,4vw,18px);line-height:1.4}
+#game .encyclopedia-row::after{content:'';position:absolute;bottom:7px;left:12px;right:12px;height:5px;border-radius:6px;background:linear-gradient(to right,#0b9574 var(--collected),#cedfdf var(--collected))}
+#game .encyclopedia-count{font-size:14px;color:#1f5052}
+#game #encyclopediaCloseButton{background:#6af0ce;color:#123936;border:2px solid #123936;font-size:17px}
+#game #wardrobe .wardrobe-preview-art,#game #wardrobe .wardrobe-preview-art svg{height:clamp(120px,23dvh,208px);max-height:208px}
+#game #wardrobe .wardrobe-preview{grid-template-columns:48% 1fr}
+#game .cr-illustration .cr-room-cat{cursor:pointer}
+
+#game #subjectScreen.is-catalog .pack-art-tile .pack-heading{display:grid;grid-template-columns:minmax(0,1fr);gap:4px;justify-items:center;flex:none}
+#game #subjectScreen.is-catalog .pack-art-tile .pack-stars{position:static;display:block;font-size:14px;line-height:1.1}
+#game #subjectScreen.is-catalog .pack-art-tile .pack-heading-title{font-size:clamp(14px,3.9vw,19px);line-height:1.25}
+#game #subjectScreen.is-catalog .pack-art-tile {min-height:158px;justify-content:center;gap:6px}
+#game #subjectScreen.is-catalog .pack-art-icon{flex:1 1 54px;max-height:78px;min-height:28px}
+#game #subjectScreen.is-catalog #subjectSearch{border:2px solid #336764;border-radius:18px;background:#edf9ff;padding:10px 12px;margin-top:14px}
+#game #subjectScreen #subjectSearch>label:first-child{display:none}
+#game #subjectScreen #entranceSearch{font:700 16px ZenRound,sans-serif;background:white;border-radius:12px;border:1px solid #6c989a;min-height:44px}
+#game #subjectScreen .unfinished-toggle{font-size:15px;min-height:34px;margin:4px 0 0}
+#game #subjectScreen #clearEntranceSearch{background:#b1f2db;color:#123936;border-radius:12px}
+#game #question rt{font-size:.62em}
+#game.girl-home #titleMenu .home-board{--home-image:url(home/title-girl.png)}
+#game.girl-home #titleMenu::before{background-image:url(home/title-girl.png)}
+@media(orientation:portrait),(min-height:701px){
+  #game.girl-home #modeMenu .home-art::after,#game.girl-home #subjectMenu .home-art::after{
+    content:'';position:absolute;background:url(home/stamps-a.png) 50% 75% / 300% 500% no-repeat,radial-gradient(#eed1bc 1px,transparent 1px) center/14px 14px #fff8ea;
+    left:0;right:0;top:13.9%;height:42%;
+  }
+  #game.girl-home #modeMenu .home-art::after{background-size:300% 500%,14px 14px;left:11%;right:11%;height:40%;box-shadow:-70px 0 #fff8ea,70px 0 #fff8ea}
+  #game.girl-home #subjectMenu .home-art::after{left:66%;top:0;height:17.35%;background-image:url(home/stamps-b.png),radial-gradient(#eed1bc 1px,transparent 1px);background-position:50% 100%,center}
+}
+
+#game #menuBack,#game #screenBackButton,#game #encyclopediaCloseButton,#game #myRecordBackButton,#game #rewardsCloseButton{
+  width:96px;min-width:0;max-width:100%;min-height:44px;padding:4px 12px;text-align:center;
+  border-radius:24px;border:2.5px solid #123936;box-shadow:0 4px #16c9ad;background:white!important;color:#123936!important;
+  font:800 17px ZenRound,sans-serif;align-self:center;
+}
+#game #menuBack{align-self:flex-start;margin-left:max(2px,calc(50% - 280px))}
+#game #encyclopediaCloseButton::before,#game #myRecordBackButton::before,#game #rewardsCloseButton::before{content:'← ';font-weight:900}
+#game #menuBack:active,#game #screenBackButton:active{transform:translateY(3px);box-shadow:none}
+#game #startScreen .pace-option svg{width:55px}
+
+#game #startScreen .pace-option-note{font-size:14px}
+#game #myRecordScreen .mr-header{position:relative;padding:14px 95px 14px 14px;border:2px solid #173f42;border-radius:20px;background:#eff9ff!important;min-height:104px;box-shadow:0 4px #85d8ff}
+#game #myRecordScreen .mr-header .mini-stamp{position:absolute;right:6px;top:50%;transform:translateY(-50%);width:84px;height:84px}
+#game #myRecordScreen .mr-experience{border:2px solid #173f42;background:#d6fff1;box-shadow:0 4px #23c7aa}
+#game #myRecordScreen .mr-experience-fill{background:#02816c}
+#game #myRecordScreen .mr-tab-btn{border:2px solid #173f42;color:#173f42;background:#fff;min-height:44px}
+#game #myRecordScreen .mr-tab-btn[aria-selected=true]{background:#ffdf66;box-shadow:0 3px #eeae36}
+#game #myRecordScreen .mr-section{border:2px solid #41888a;border-radius:18px}
+
+#game #myRecordBackButton,#game #encyclopediaCloseButton,#game #rewardsCloseButton{width:115px;white-space:nowrap}
+#game #examClock:not([hidden]){display:block;flex:none;align-self:center;font:700 16px ZenRound,sans-serif;color:#123936;background:#ffea86;border:2px solid #174444;padding:2px 12px;margin:5px auto;border-radius:14px}
+#game:not([data-state="playing"]) #examClock,#game.retry-answer-mode #examClock{display:none!important}

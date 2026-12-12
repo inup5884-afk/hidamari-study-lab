@@ -1,5 +1,5 @@
 /* Shared notebook surface for both play speeds. Keep timing and layout in quiz_stage.css. */
-@media (orientation:portrait) {
+@media screen {
   #game[data-state="playing"], #subjectScreen[data-menu="today"] {
     --ink:#103c3c;
     background: #fff8ea radial-gradient(#f7c7a2 1px, transparent 1.2px) center / 15px 15px !important;

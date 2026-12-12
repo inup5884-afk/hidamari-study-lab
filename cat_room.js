@@ -589,7 +589,17 @@
     }
 
     render(null);
-    return { setLevel, setCatImage, destroy };
+    function nextPose(){
+      const room=art.querySelector('.cr-illustration');
+      if(!room)return;
+      const pose={wave:'rest',rest:'read',read:'wave'}[room.dataset.pose];
+      const next=roomCharacter(currentLook,pose);
+      next.setAttribute('x',200);next.setAttribute('y',80);
+      room.querySelector('.cr-room-cat').replaceWith(next);
+      room.dataset.pose=pose;
+      art.setAttribute('aria-label',{wave:'手を振る',rest:'くつろぐ',read:'本を読む'}[pose]);
+    }
+    return { setLevel, setCatImage, destroy, nextPose };
   }
 
   function renderNext(container, level, illustrated=false) {

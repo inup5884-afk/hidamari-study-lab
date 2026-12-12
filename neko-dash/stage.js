@@ -243,7 +243,12 @@ let golden=-20;
 function goldJump(at){golden=at}
 function lift(delay){const since=t-golden-delay;return since>=0&&since<.64?Math.sin(Math.PI*since/.64):0}
 let party=[],face=0,t=0,jump=-10,bonk=-10,hit=-10,win=false;
-function reset(id=0,f=0,path,short=false){walk=short;extras=0;line.forEach(o=>o.visible=false);
+const skies=[0xffe5af,0xffcddc,0x858aca,0x9ee6cf,0x85d9f6,0x514886];
+function reset(id=0,f=0,path,short=false,route=0){
+ const tint=short?skies[route]:skyColor;
+ renderer.setClearColor(tint,1);scene.fog.color.setHex(tint);
+ sky.color.setHex(short?[0xfff0c6,0xffdae2,0xe1ddff,0xe1ffbe,0xe3fbff,0xcccaff][route]:0xfff4dc);
+ walk=short;extras=0;line.forEach(o=>o.visible=false);
  golden=-20;party=[id];patAt=-10;ribbon.visible=false;face=f;t=0;jump=bonk=hit=-10;win=false;
  cats.forEach(c=>{c.root.visible=c.shadow.visible=false})
 }

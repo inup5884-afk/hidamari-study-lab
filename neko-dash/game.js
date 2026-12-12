@@ -152,33 +152,64 @@
   function renderMedals(mask){
     return '<div class="targets">'+['特別なねこ','20匹の行進','10コンボ'].map((label,i)=>'<div class="'+(mask&(1<<i)?'won':'')+'"><b>★</b>'+label+'</div>').join('')+'</div>'
   }
+  function suggestRoute(){
+    // Find a new visitor first, then missing gold frames, then starry skies.
+    const order=Array.from({length:songs.length},(_,i)=>(route+i+1)%songs.length);
+    for(const need of [i=>!cards.has(i),i=>garden.medals[i]!==7,i=>garden.starBest[i]<5]){
+      const id=order.find(need);
+      if(id!==undefined)return id
+    }
+    return order[0]
+  }
   async function showWalkResult(){
-    const earned=Math.floor(hits/3)+bonus+bonusTaps;
+    const finish=pattern.finale,stars=finish.stars,starPay=finish.bonus();
+    const base=Math.floor(hits/3),earned=base+bonus+bonusTaps+starPay;
     let dashLine='';
-    const {extra,news,fresh,mask}=await save.update(()=>{
+    const {extra,news,fresh,mask,newSky,best}=await save.update(()=>{
       if(walkPace===2){
         const rate=Math.floor(hits*100/times.length);
         garden.dashBest[route]=Math.max(garden.dashBest[route],rate);
         dashLine='<div class="dailyPrize">'+(rate>=85?'👑 ':'')+'ダッシュ '+rate+'％　ベスト '+garden.dashBest[route]+'％</div>'
       }
+      const newSky=stars===5&&garden.starBest[route]!==5;
+      const best=maxCombo>garden.comboBest[route];
+      garden.starBest[route]=Math.max(garden.starBest[route],stars);
+      garden.comboBest[route]=Math.max(garden.comboBest[route],maxCombo);
       newIds=found.filter(i=>!garden.cats.includes(i));
       const mask=(rare?1:0)|(group===20?2:0)|(maxCombo>=10?4:0);
       const old=garden.medals[route],fresh=mask&~old;
       garden.medals[route]|=mask;
       garden.cats.push(...newIds);garden.fish+=earned;garden.record=Math.max(garden.record,group);garden.runs++;
-      return {fresh,mask,...diary.finish('walk')}
+      return {fresh,mask,newSky,best,...diary.finish('walk')}
     });
-    const total=earned+extra,gained=awardLine(extra,news);
+    const total=earned+extra;
     marks.clear();playHud.hidden=true;screens.hidden=true;yard.hidden=false;
-    const list=[leader,...found];sfx('stamp');feel.chime(0,true,!!fresh);
-    const nextAim=!rare?'12回成功か、ぴったり6回で'+rareNames[route]+'に会えるよ！':group<20?'おもちゃをもっと集めて20匹の行進をめざそう！':maxCombo<10?'あと一歩！ 10回連続で3つ星だよ':'3つ星！ みんなでお祝いだね！';
-    sheet(group+'匹でゴール！','<div class="dance">'+list.map(i=>'<div>'+portraitOf(i)+(newIds.includes(i)?'<b>NEW</b>':'')+'</div>').join('')+'</div><h3>'+(newIds.length?newIds.length+'匹がお庭に仲間入り！':fresh?'新しい星をゲット！':'おかえり、'+nameOf(leader)+'！')+'</h3>'+renderMedals(mask)+
-      '<p>'+nextAim+'</p><div class="tally">成功 '+hits+'　ぴったり '+judge.perfect+'　最高 '+maxCombo+'コンボ</div>'+
-      '<p class="profit">🐟 ＋'+total+'<small>通常 '+Math.floor(hits/3)+' ・ 金の魚 '+bonus+' ・ 虹タイム '+bonusTaps+'</small></p>'+gained+
-      dashLine+cards.win(route,fresh)+'<button class="sunBtn" data-return>みんなでお庭へ</button><button data-repeat>同じ曲でもう一度</button>');
+    const list=[leader,...found];sfx('stamp');feel.chime(0,true,!!fresh||newSky);
+    const complete=garden.medals[route],next=suggestRoute();
+    const aim=!(complete&1)?'12回成功か、ぴったり6回で'+rareNames[route]+'に会えるよ！':
+      !(complete&2)?'20匹でゴールして、行進の星を集めよう！':
+      !(complete&4)?'10コンボで金の絵はがきが完成！':
+      garden.starBest[route]!==5?'最後の5回を全部決めると星空の絵はがきに！':
+      '金の絵はがきも星空も、両方そろったよ！';
+    const nextLabel=next===route?'もう一度':!cards.has(next)?rareNames[next]+'に会いに行く':garden.medals[next]!==7?'次の金の絵はがきへ':garden.starBest[next]!==5?'次の星空に挑戦':'次の曲へ';
+    const starRow=Array.from({length:5},(_,n)=>'<i class="'+(n<stars?'on':'')+'">★</i>').join('');
+    const note=newIds.length?newIds.length+'匹が仲間入り！':fresh?'新しい星をゲット！':best?'コンボ記録更新！':'おかえり、'+nameOf(leader)+'！';
+    const stamp=cards.win(route,fresh,newSky);
+    sheet(group+'匹でゴール！','<section class="walkReport"><div class="dance">'+
+      list.map(i=>'<div>'+portraitOf(i)+(newIds.includes(i)?'<b>NEW</b>':'')+'</div>').join('')+'</div>'+
+      '<h3>'+note+'</h3>'+renderMedals(mask)+
+      '<div class="tally">成功 '+hits+'　ぴったり '+judge.perfect+'　'+maxCombo+'コンボ<small>'+songs[route].title+'　最高 '+garden.comboBest[route]+'コンボ</small></div>'+
+      '<div class="nightScore"><span>星あつめ</span><strong aria-label="星あつめ '+stars+'個">'+starRow+'</strong><span>'+(starPay?'🐟 ＋'+starPay:'次は3つ！')+'</span></div>'+
+      '<div class="profit">🐟 ＋'+total+'<small>通常 '+base+' ・ 金の魚 '+bonus+' ・ 虹 '+bonusTaps+' ・ 星 '+starPay+(extra?' ・ お題 '+extra:'')+'</small></div>'+
+      (news?'<div class="dailyPrize">'+news+'</div>':'')+dashLine+
+      (stamp||'<p>'+aim+'</p>')+
+      '<button class="sunBtn goNext" data-travel="'+next+'">'+nextLabel+'<small>♪ '+songs[next].title+'</small></button>'+
+      '<div class="walkActions"><button data-return>お庭へ</button>'+(next===route?'<button data-travel="'+((route+1)%songs.length)+'">次の曲へ</button>':'<button data-repeat>もう一度</button>')+'</div></section>');
     cards.thumbnails();
     report=(newIds.length?newIds.length+'匹が仲間入り！ ':'おかえり！ ')+'お魚を'+total+'匹もらったよ';
   }
+
+
   function warmUp(){
     state='ready';
     $('callKit').hidden=false;$('callPaw').disabled=false;$('callPaw').focus({preventScroll:true});
@@ -238,7 +269,7 @@
   function gardenHome(){
     save.read();leader=garden.leader;use3D();
     playbackToken++;stopPump();clearSounds();stopSource();stopSfx();marks?.clear();
-    $('abortWalk').hidden=$('callKit').hidden=$('readyLabel').hidden=true;$('pause').disabled=false;playHud.classList.remove('rainbow','primed');$('loadingCats').hidden=true;
+    $('abortWalk').hidden=$('callKit').hidden=$('readyLabel').hidden=true;$('pause').disabled=false;playHud.classList.remove('rainbow','primed','skyRound');$('loadingCats').hidden=true;
     state='garden';walking=false;$('prize').hidden=true;document.body.classList.remove('walk');
     $('calOverlay').hidden=true;if(calibration)calibration.stop();for(const id of ['screens','playHud','title','catSelect','pauseOverlay','tutorialOverlay','songCal','yardBack'])$(id).hidden=true;
     yard.hidden=false;$('meadow').inert=false;yard.scrollTop=0;
@@ -271,7 +302,7 @@
   }
   function routes(){
     const buttons=paceNames.map((text,i)=>'<button data-pace="'+i+'" aria-pressed="'+(garden.pace===i)+'">'+text+'</button>').join('');
-    sheet('おさんぽコース','<nav class="tabrow">'+buttons+'</nav><p>'+paceInfo[garden.pace]+'</p>'+songs.map((s,i)=>'<button class="path" data-path="'+i+'" aria-pressed="'+(route===i)+'">'+portraitOf(6+i)+'<span>'+s.title+' ・ '+seconds(i)+'秒<small>'+rareNames[i]+'　'+starsOf(garden.medals[i])+'</small></span>'+(garden.pace===2?'<b>'+(garden.dashBest[i]>=85?'👑 ':'')+garden.dashBest[i]+'%</b>':'')+'</button>').join('')+'<p>★ '+countMedals()+' / 18　特別なねこ・20匹・10コンボ</p>')
+    sheet('おさんぽコース','<nav class="tabrow">'+buttons+'</nav><p>'+paceInfo[garden.pace]+'</p>'+songs.map((s,i)=>'<button class="path" data-path="'+i+'" aria-pressed="'+(route===i)+'">'+portraitOf(6+i)+'<span>'+s.title+' ・ '+seconds(i)+'秒<small>'+rareNames[i]+'　'+starsOf(garden.medals[i])+(garden.starBest[i]===5?'　☾ 星空':garden.starBest[i]?'　星 '+garden.starBest[i]+'/5':'')+'</small></span>'+(garden.pace===2?'<b>'+(garden.dashBest[i]>=85?'👑 ':'')+garden.dashBest[i]+'%</b>':'')+'</button>').join('')+'<p>★ '+countMedals()+' / 18　特別なねこ・20匹・10コンボ</p>')
   }
   function startWalk(){if(!walking)walkPace=garden.pace;report="";newIds=[];
     walking=true;selectedSong=ids[route];selectedDiff='normal';leader=garden.cats.find(i=>i<6&&i===leader)??0;
@@ -289,7 +320,7 @@
     if(ready){pattern.toys[next]=8;if(walkPace===0)$('bonusText').textContent='金の魚！ どこでもOK'}
   }
   function walkSetup(){
-    bonusTaps=0;freeUntil=0;playHud.classList.remove('rainbow');playHud.classList.add('primed');$('streak').textContent='0 連続';
+    bonusTaps=0;freeUntil=0;playHud.classList.remove('rainbow','skyRound');$('goal').removeAttribute('aria-label');playHud.classList.add('primed');$('streak').textContent='0 連続';
     $('streak').classList.remove('hot');countNode.nodeValue='';
     bonus=charge=0;prizeUntil=-1;$('prize').hidden=true;
     hits=0;group=1;found=[];rare=false;playHud.classList.remove("partyTime","beatNow");
@@ -339,7 +370,7 @@
     if(friend>=0&&!reducedControl.checked)$('crowd').animate([{transform:'scale(1.18)'},{transform:'scale(1)'}],{duration:300})
   }
   function goBack(){
-    if(state==='results'&&walking)route=(route+1)%songs.length;
+    if(state==='results'&&walking)route=suggestRoute();
     gardenHome()
   }
   $('yardBack').onclick=goBack;
@@ -348,7 +379,7 @@
   const dialog=$('yardDialog');
   let quickTap=null;
   dialog.addEventListener('pointerdown',e=>{
-    const button=e.target.closest('[data-return],[data-repeat],[data-encore]');
+    const button=e.target.closest('[data-return],[data-repeat],[data-encore],[data-travel]');
     quickTap=button&&e.isPrimary&&e.pointerType==='touch'?{button,id:e.pointerId,x:e.clientX,y:e.clientY,start:e.timeStamp}:null
   });
   dialog.addEventListener('pointercancel',()=>quickTap=null);
@@ -451,7 +482,11 @@
     }
     pattern=arrange(chart,HidamariMusic.songs[selectedSong].meter);
     if(walking){HidamariMarks.scatterToys(pattern,route);pattern.coaching=true;pattern.anywhere=walkPace===0;pattern.dash=walkPace===2}
-    times=pattern.times;if(walking)meter(0);
+    times=pattern.times;
+    if(walking){
+      const root=440*Math.pow(2,(HidamariMusic.songs[selectedSong].rootMidi-69)/12);
+      pattern.finale=createStarFinish(pattern,feel,()=>reducedControl.checked,root);meter(0)
+    }
     nonFeverNotes=pattern.enabled.slice();
     currentLength=chart.lengthBeats*pattern.beat;
     displayTimes[0]=currentLength;
@@ -459,7 +494,7 @@
     judge=new HidamariTiming.Judge(times,recordJudgement,{timingDelta:false,hitTest:marks.hitTest,enabled:pattern.enabled});
     const cat=walking?leader:profiles.indexOf(catSelect.getSelected());
     if(walking){judge.goodStart=times.map(t=>t-.215);judge.goodEnd=times.map(t=>t+.215);judge.missEnd=times.map(t=>t+.225);judge.perfectStart=times.map(t=>t-.092);judge.perfectEnd=times.map(t=>t+.092)}
-    stage.reset(cat,walking?0:catSelect.getExpression(),pattern.obstacles,walking);stage.dress(walking?garden.wear-3:-1);
+    stage.reset(cat,walking?0:catSelect.getExpression(),pattern.obstacles,walking,route);stage.dress(walking?garden.wear-3:-1);
     baseTotal=0;
     for(let i=0;i<times.length;i++)baseTotal+=pattern.enabled[i];
     combo=maxCombo=perfectStreak=comboBreaks=sounds=lastJoinPhrase=tier=0;
@@ -593,7 +628,15 @@
       playData.arrival='on';
       queueSound(3);
     }
-    if(walking)walkHit(code,friend,time,index);
+    if(walking){
+      walkHit(code,friend,time,index);
+      pattern.finale.mark(index,code,time);
+      if(index===times.length-1){
+        const pay=pattern.finale.bonus();
+        $('loot').textContent='🐟 '+(Math.floor(hits/3)+bonus+bonusTaps+pay);
+        if(pay)feel.spring($('loot'),1.15)
+      }
+    }
     marks.burst(index,code,reactionTimes,broken,milestone?combo:0);
     if(!walking)paintGoal(index);
     comboNode.nodeValue=comboStrings[combo];
@@ -771,7 +814,7 @@
     resize();
     $('start').textContent='お庭にもどる';$('start').disabled=false;
     $('catSelectBtn').disabled=false;
-    route=garden.runs%6;await runSpecial();if(state==='title'&&!location.hash.startsWith('#autoplay')&&location.hash!=='#x1-test')gardenHome();
+    route=garden.runs%6;if(garden.runs&&!garden.medals.every(v=>v===7)){route=(route+songs.length-1)%songs.length;route=suggestRoute()}await runSpecial();if(state==='title'&&!location.hash.startsWith('#autoplay')&&location.hash!=='#x1-test')gardenHome();
     requestFrame();
   }catch(e){showError(e)}
   function vectors(){const assert=(v,m)=>{if(!v)throw Error(m)};const legacy=legacyVectors();assert(legacy.startsWith('VECTORS PASS'),'legacy');const J=HidamariTiming.Judge;for(const [delta,expected] of [[-.11,2],[-.05001,2],[-.05,1],[.05,1],[.05001,2],[.11,2]]){const j=new J([1]);assert(j.tap(1+delta)===expected,'boundary')}let j=new J([1,2]);assert(j.tap(.8899)===0&&j.cursor===0,'early');const late=new J([1]);assert(late.tap(1.1101)===0&&late.miss===1,'late');j.tap(1);j.tap(1);j.tap(1.5);assert(j.perfect===1&&j.cursor===1,'duplicate rest');j.update(2.15);assert(j.miss===0,'grace');j.update(2.151);assert(j.miss===1,'miss');const fake={currentTime:0,getOutputTimestamp(){return {contextTime:1,performanceTime:1000}}};const c=new HidamariTiming.Clock(fake,{audioOffsetMs:10,inputOffsetMs:20});c.start(0);assert(Math.abs(c.songTime(1030)-1.02)<1e-7&&Math.abs(c.inputTime(1030)-1)<1e-7,'offset');for(const [n,rank] of [[95,'S'],[85,'A'],[70,'B'],[69,'C']])assert(HidamariScreens.rank({PERFECT:n,GOOD:0,MISS:100-n},100)===rank,'rank');selectedSong='hidamari-stroll';selectedDiff='hard';runSimulation(false,0);assert(marks.overflow===0,'dense_note_pool');return legacy}

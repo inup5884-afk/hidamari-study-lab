@@ -11,14 +11,16 @@ function createPostcards({garden,songs,nameOf,stage,sheet,feel}){
     ['#7dcbeb','#fbf9de','#75bfc1','#a1e5da','#286e95'],
     ['#20254f','#986298','#434179','#8873a8','#9e3858']
   ];
+  const starNames=['こねこ座','ハート座','音符座','おさかな座','おほしさま座','王冠座'];
   const has=i=>!!(garden.medals[i]&1);
+  const nightReady=i=>has(i)&&garden.starBest[i]===5;
   const count=()=>garden.medals.filter(v=>v&1).length;
   const tab=cards=>'<nav class="tabrow travelTabs"><button data-collection aria-pressed="'+!cards+'">ねこ図鑑 '+garden.cats.length+'/12</button><button data-album aria-pressed="'+cards+'">絵はがき '+count()+'/6</button></nav>';
   const read=src=>{const image=new Image();image.src=src;return image};
   const cats=stage.portraits.map(read),pins=stage.pins.map(read);
   const tau=Math.PI*2;
   const font='"Hiragino Maru Gothic ProN","Yu Gothic","Meiryo",sans-serif';
-  function paint(c,i,lead,wear,medals,hidden){
+  function paint(c,i,lead,wear,medals,hidden,starry){
     const g=c.getContext('2d'),gold=medals===7;
     const [sky,sunset,hill,field,ink]=colors[i],night=i===5||i===2;
     const paper='#fff9e7',cream='#fff9df',foils=['#fbc349','#ffef9e','#dc8930'];
@@ -137,6 +139,52 @@ function createPostcards({garden,songs,nameOf,stage,sheet,feel}){
     }
     if(i===2)for(let x=0;x<1350;x+=139)cloud(x,556+rand()*12,1.2,'#fff1fd');
     for(let j=0;j<1600;j++)oval(36+rand()*1128,36+rand()*589,rand()*2,rand()*2,'#fff4');
+    if(starry){
+      // The original landscape is still visible beneath the dusk wash.
+      const wash=g.createLinearGradient(0,35,0,625);
+      wash.addColorStop(0,'#101538');wash.addColorStop(.28,'#20265df8');
+      wash.addColorStop(.65,'#4c4189ad');wash.addColorStop(1,'#30247388');
+      rect(35,35,1130,590,wash);
+      const glow=['#ffae68','#ff99d0','#d693ff','#71e3b9','#69ccff','#ff90a9'][i];
+      function halo(x,y,r,color){
+        const shine=g.createRadialGradient(x,y,0,x,y,r);
+        shine.addColorStop(0,color);shine.addColorStop(1,color.slice(0,7)+'00');
+        rect(x-r,y-r,r*2,r*2,shine)
+      }
+      halo(377,279,359,glow+'ab');halo(883,216,291,glow+'88');
+      for(let j=0;j<220;j++){
+        const x=42+rand()*1110,y=41+rand()*417;
+        if(j%4)oval(x,y,1+rand()*1.7,1+rand()*1.7,'#fff9');
+        else star(x,y,3+rand()*9,pick([glow,'#fff8cc','#ffffff']))
+      }
+      const paths=[
+        [[-108,-42],[-61,-18],[0,-29],[62,-18],[109,-42],[93,28],[51,52],[-44,51],[-93,29],[-108,-42]],
+        [[0,59],[-83,-1],[-64,-46],[-24,-48],[0,-22],[24,-48],[64,-46],[83,-1],[0,59]],
+        [[-114,24],[-87,35],[-49,22],[-49,-42],[60,-58],[60,22],[30,15],[10,33],[33,46],[60,22]],
+        [[-102,7],[-60,-35],[0,-42],[56,-9],[116,-35],[116,33],[56,5],[0,46],[-60,39],[-102,7]],
+        [[0,-58],[23,-17],[81,-11],[43,15],[52,60],[0,34],[-52,60],[-43,15],[-81,-11],[-23,-17],[0,-58]],
+        [[-88,44],[-113,-39],[-50,7],[0,-56],[50,7],[113,-39],[88,44],[-88,44]]
+      ];
+      const points=paths[i];
+      g.save();g.translate(609,123);g.rotate(-.08);
+      g.beginPath();for(const p of points)g.lineTo(...p);
+      g.strokeStyle='#fff4c5cc';g.lineWidth=3;g.stroke();
+      for(const [x,y] of points){
+        halo(x,y,27,'#ffda6ea0');star(x,y,13,'#fff1ad');oval(x,y,4,4,'#fff')
+      }
+      g.restore();
+      for(const [x,y,dx,dy] of [[284,171,147,-83],[992,209,151,-118],[190,310,91,-61]]){
+        const trail=g.createLinearGradient(x,y,x+dx,y+dy);
+        trail.addColorStop(0,'#fff9d6');trail.addColorStop(1,'#fffaff00');
+        path(x,y,x+dx*.5,y+dy*.58,x+dx,y+dy,trail,4);
+        halo(x,y,31,glow);star(x,y,17,'#fff5b3')
+      }
+      for(let n=0;n<52;n++){
+        const x=30+rand()*1140,y=493+rand()*136;
+        halo(x,y,12+rand()*21,glow+'ab');oval(x,y,4,3,cream)
+      }
+    }
+
     if(!hidden){
       function kitten(img,x,base,w,angle,gear){
         const h=w*img.naturalHeight/img.naturalWidth;
@@ -154,7 +202,7 @@ function createPostcards({garden,songs,nameOf,stage,sheet,feel}){
     }
     for(let n=0;n<40;n++){
       const side=n%2?1:-1,x=600+side*(rand()*200+374),y=515+rand()*123;
-      if(night||i===4)star(x,y,rand()*16+7,pick(foils));
+      if(starry||night||i===4)star(x,y,rand()*16+7,pick(foils));
       else{
         path(x,y,x+11,y+24,x+9,y+41,'#599757',6);
         bloom(x,y,11+rand()*17,pick([cream,'#ff967c',i===3?'#ffce46':'#ffbcd4']))
@@ -163,7 +211,7 @@ function createPostcards({garden,songs,nameOf,stage,sheet,feel}){
     if(gold)for(const [x,y] of [[191,246],[585,184],[1024,339],[574,537],[944,212],[234,423]]){star(x,y,31,'#ee922f');star(x,y,23,'#fffcd7')}
     g.restore();
     rect(59,61,151,52,paper,26);label('NO.  0'+(i+1),134,98,30,ink,'center');
-    label(titles[i],61,701,50,ink);label(songs[i].title,63,754,33,'#876853');
+    label(starry?'星空の'+starNames[i]:titles[i],61,701,50,ink);label(songs[i].title,63,754,33,'#876853');
     for(let n=0;n<3;n++)star(704+80*n,704,35,medals&(1<<n)?'#ffa928':'#dfd2ba',5);
     g.save();g.translate(1055,689);g.rotate(-.19);
     g.strokeStyle=gold?'#ce8226':ink;g.lineWidth=6;
@@ -173,11 +221,11 @@ function createPostcards({garden,songs,nameOf,stage,sheet,feel}){
     for(const [x,y] of [[-43,-9],[-17,-36],[17,-36],[43,-9]])oval(x,y,11,16,color,x*.01);
     g.restore()
   }
-  function picture(i,width,hidden=false){
+  function picture(i,width,hidden=false,starry=nightReady(i)){
     const c=document.createElement('canvas');c.width=width;c.height=width*2/3;
     const lead=garden.leader,wear=garden.wear,medals=garden.medals[i];
     const images=hidden?[]:[cats[lead],cats[i+6],pins[wear-3]].filter(Boolean);
-    const ready=Promise.all(images.map(img=>img.decode())).then(()=>paint(c,i,lead,wear,medals,hidden));
+    const ready=Promise.all(images.map(img=>img.decode())).then(()=>paint(c,i,lead,wear,medals,hidden,starry));
     return {canvas:c,ready}
   }
   function thumbnails(){
@@ -188,20 +236,30 @@ function createPostcards({garden,songs,nameOf,stage,sheet,feel}){
     }
   }
   function grid(){
-    const list=songs.map((song,i)=>'<button class="postTile" data-view="'+i+'"><span data-print="'+i+'"></span><b>'+titles[i]+'</b><small>'+(has(i)?(garden.medals[i]===7?'金の絵はがき':'見てみる ›'):rareLabel(i)+'に会おう')+'</small></button>').join('');
-    sheet('おさんぽアルバム',tab(true)+'<p class="albumNote">特別なねこに会うと絵はがきに！<br>コースの星を3つ集めると金色になるよ。</p><div class="postGrid">'+list+'</div>');
+    const list=songs.map((song,i)=>'<button class="postTile" data-view="'+i+'"><span data-print="'+i+'"></span><b>'+titles[i]+'</b><small>'+(has(i)?(nightReady(i)?'☾ '+starNames[i]:garden.medals[i]===7?'金の絵はがき':'見てみる ›'):rareLabel(i)+'に会おう')+'</small></button>').join('');
+    const skies=songs.filter((_,i)=>nightReady(i)).length;
+    const frames=garden.medals.filter(m=>m===7).length;
+    const progress=count()?'金の絵はがき '+frames+'/6　・　星空 '+skies+'/6':'特別なねこに会うと絵はがきに！';
+    sheet('おさんぽアルバム',tab(true)+'<p class="albumNote">'+progress+'<br>星3つで金色、最後の5回を全部決めると星空に！</p><div class="postGrid">'+list+'</div>');
     thumbnails()
   }
   const rareLabel=i=>nameOf(6+i);
-  function detail(i){
+  function detail(i,starry=nightReady(i)){
+    starry=starry&&nightReady(i);
     const unlocked=has(i),mask=garden.medals[i];
     const missing=[['特別なねこに会う',1],['20匹でゴール',2],['10コンボ',4]].filter(([,bit])=>!(mask&bit)).map(([label])=>label);
     const text=unlocked?(mask===7?'星がそろった金の絵はがき！':'金色まで　'+missing.join('・')):'12回成功か「ぴったり」6回で<br>'+rareLabel(i)+'に会ってゴールしよう！';
-    sheet(titles[i],'<div class="postDetail"><div class="postArt"></div><h3>'+songs[i].title+'</h3><p>'+text+'</p>'+
-      (unlocked?'<p class="albumNote">お庭で選んだ先頭のねこと一緒に写るよ。</p><a class="postSave" hidden download="neko-0'+(i+1)+'.png">絵はがきを保存</a>':'')+
+    const skySwitch=nightReady(i)?'<nav class="skyTabs" aria-label="絵柄"><button data-sky="0" aria-pressed="'+!starry+'">いつもの</button><button data-sky="1" aria-pressed="'+starry+'">☾ 星空</button></nav>':'';
+    sheet(starry?starNames[i]:titles[i],'<div class="postDetail"><div class="photoGroup"><div class="postArt"></div>'+skySwitch+'</div><h3>'+songs[i].title+'</h3><p>'+text+'</p>'+
+      (unlocked?'<p class="albumNote">'+(nightReady(i)?'お庭の先頭のねこと一緒に写るよ。':'最後の5回を全部決めて星空にしよう！')+'</p><a class="postSave" hidden download="neko-0'+(i+1)+(starry?'-night':'')+'.png">'+(starry?'星空の絵はがきを保存':'絵はがきを保存')+'</a>':'')+
       '<button class="'+(unlocked?'':'sunBtn')+'" data-travel="'+i+'">この曲でおさんぽ ♪</button><button data-album>一覧にもどる</button></div>');
     const holder=$('sheetBody').querySelector('.postArt'),link=$('sheetBody').querySelector('.postSave');
-    const pic=picture(i,1200,!unlocked);
+    for(const button of $('sheetBody').querySelectorAll('[data-sky]'))button.onclick=()=>{
+      const next=button.dataset.sky==='1';if(next===starry)return;
+      const y=$('sheetPanel').scrollTop;detail(i,next);
+      $('sheetPanel').scrollTop=y;$('sheetBody').querySelector('[data-sky][aria-pressed=true]').focus({preventScroll:true})
+    };
+    const pic=picture(i,1200,!unlocked,starry);
     holder.append(pic.canvas);
     pic.ready.then(()=>{
       if(!holder.isConnected||!link)return;
@@ -210,13 +268,14 @@ function createPostcards({garden,songs,nameOf,stage,sheet,feel}){
       link.href=image.src;link.hidden=false
     }).catch(()=>{holder.textContent='絵はがきを開けませんでした。もう一度開いてね。'})
   }
-  function win(i,fresh){
+  function win(i,fresh,newSky){
+    if(nightReady(i)&&(newSky||(fresh&1)))return '<button class="postWin nightWin" data-view="'+i+'"><span data-print="'+i+'"></span><span>星空の絵はがき完成！<small>'+starNames[i]+'を見る ›</small></span></button>';
     if(!has(i)||!fresh||(!(fresh&1)&&garden.medals[i]!==7))return '';
     return '<button class="postWin" data-view="'+i+'"><span data-print="'+i+'"></span><span>'+(garden.medals[i]===7?'金の絵はがき完成！':'絵はがきをゲット！')+'<small>「'+titles[i]+'」を見る ›</small></span></button>'
   }
   function open(i){if(!Number.isInteger(i)||!songs[i])return;detail(i);if(has(i))feel.chime(3,true,garden.medals[i]===7)}
   return {grid,open,tab,thumbnails,win,has,refresh(){
     const active=$('sheetBody').querySelector('[data-travel]');
-    if(active)detail(Number(active.dataset.travel));else if($('sheetBody').querySelector('.postGrid'))grid()
+    if(active)detail(Number(active.dataset.travel),$('sheetBody').querySelector('[data-sky="1"]')?.getAttribute('aria-pressed')!=='false');else if($('sheetBody').querySelector('.postGrid'))grid()
   }}
 }

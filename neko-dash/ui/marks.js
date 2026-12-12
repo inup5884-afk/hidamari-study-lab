@@ -420,6 +420,7 @@
 
     function draw(sample, display, results, fever, reduced, trailCount, stumble) {
       clear();
+      chart.finale?.draw(g,width,height,sample[1],reduced,touch);
       const remaining=fever?display[1]:Math.min(1,Math.max(0,sample[1]/display[0]));
       touch(0, progressLeft, safeTop, progressWidth, 6);
       g.globalAlpha = 1;

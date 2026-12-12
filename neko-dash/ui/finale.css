@@ -1,0 +1,101 @@
+/* The sky and target layer sits between the cats and the walk controls. */
+.walk #lane{z-index:2}
+#playHud.skyRound #goal{display:flex;align-items:center;gap:9px;background:linear-gradient(115deg,#333567,#66539b);color:#fff9da;border:2px solid #fff3c5;padding:4px 14px;min-height:34px}
+#playHud.skyRound #goal em{display:flex;gap:3px}
+#playHud.skyRound #goal i,.nightScore i{display:inline-block;font:900 19px/1 sans-serif;color:#e6dcff}
+#playHud.skyRound #goal .out{color:#e2dcee}
+#playHud.skyRound #goal .lit,.nightScore .on{color:#ffdf62;text-shadow:0 2px #b85e26,0 0 8px #ffe58270}
+#sheetBody .walkReport{display:flex;flex-direction:column;gap:8px;align-items:stretch}
+#sheetPanel:has(.walkReport) h2{margin:12px 36px 14px}
+#sheetBody .walkReport :is(h3,p,.profit){margin:0}
+#sheetBody .walkReport .dance{flex-wrap:nowrap;gap:0;min-width:0;justify-content:center}
+#sheetBody .walkReport .dance div{width:min(16%,69px);margin-inline:-.7%}
+#sheetBody .walkReport .dance img{max-height:64px}
+#sheetBody .walkReport .dance b{padding:1px 3px;font-size:9px;right:0;top:-7px}
+#sheetBody .walkReport .tally{padding:5px;font-size:13px}
+#sheetBody .walkReport .targets div{padding:4px 0}
+#sheetBody .walkReport .dailyPrize{padding:3px;font-size:12px}
+#sheetBody .walkReport .nightScore{display:flex;justify-content:center;gap:12px;align-items:center;border-radius:18px;min-height:37px;background:linear-gradient(110deg,#343166,#584889);color:#fffce8;font-size:13px}
+.nightScore strong{display:flex;gap:4px}
+.nightScore i{color:#908abe}
+#sheetBody .walkReport .postWin{margin:0 auto;width:100%;min-height:52px}
+#sheetBody .walkReport .nightWin{color:#4f3888;border-color:#fff3ce;background:linear-gradient(120deg,#ece0fe,#fae8ff 65%,#fff4be)}
+#sheetBody .walkReport .nightWin small{color:#5e509c}
+#sheetBody .walkReport .goNext{width:96%;min-height:54px;margin:2px auto;font-size:18px;line-height:1.2;padding:6px 8px}
+#sheetBody .walkReport .goNext small{color:#673420;font-size:12px;text-shadow:none;margin-top:3px}
+#sheetBody .walkActions{display:flex;gap:10px;align-items:center;justify-content:center}
+#sheetBody .walkActions button{min-height:46px;flex:1;font-size:15px;padding:6px}
+#sheetBody .walkReport .walkActions{padding-top:3px}
+#sheetBody .photoGroup{min-width:0}
+#sheetBody .skyTabs{display:flex;background:#efddce;border-radius:25px;margin:9px auto 1px;max-width:288px;gap:3px;padding:3px}
+#sheetBody .skyTabs button{flex:1;min-width:0;border:0;background:none;box-shadow:none;padding:4px;min-height:40px;font-size:14px}
+#sheetBody .skyTabs button[aria-pressed=true]{background:white;box-shadow:0 3px 6px #60344430}
+#sheetBody .skyTabs [data-sky="1"][aria-pressed=true]{background:linear-gradient(110deg,#343166,#66539b);color:#fffbd0}
+@media(max-width:360px),(orientation:landscape) and (max-height:500px){
+ #playHud.skyRound #goal{gap:5px;padding:3px 7px;font-size:11px;min-height:26px}
+ #playHud.skyRound #goal i{font-size:15px}
+ #sheetBody .walkReport .nightScore{font-size:12px;gap:8px}
+}
+@media(max-height:720px){
+ #sheetBody .walkReport{gap:6px}
+ #sheetBody .walkReport .dance img{max-height:46px}
+ #sheetBody .walkReport .targets b{font-size:21px}
+ #sheetBody .walkReport .postWin [data-print]{max-width:70px}
+}
+@media(orientation:landscape) and (max-height:570px){
+ #sheetPanel:has(.walkReport){width:min(97%,740px)}
+ #sheetBody .walkReport{display:grid;grid-template-columns:46% 52%;column-gap:2%;align-content:center;align-items:center}
+ #sheetBody .walkReport>*{grid-column:2}
+ #sheetBody .walkReport .dance{grid-column:1;grid-row:1}
+ #sheetBody .walkReport h3{grid-column:1;grid-row:2}
+ #sheetBody .walkReport .targets{grid-column:1;grid-row:3}
+ #sheetBody .walkReport .tally{grid-column:1;grid-row:4}
+ #sheetBody .walkReport .nightScore{grid-column:1;grid-row:5}
+ #sheetBody .walkReport .profit{grid-column:2;grid-row:1}
+ #sheetBody .walkReport{grid-auto-flow:dense}
+ #sheetBody .walkReport .postWin{gap:6px;font-size:13px}
+ #sheetBody .walkReport .targets div{font-size:clamp(10px,1.7vw,12px)}
+ #sheetBody .postDetail .photoGroup{grid-column:1;grid-row:1/9}
+ #sheetBody .postDetail .postArt{margin:auto}
+ #sheetBody .postDetail:has(.skyTabs) .postArt{width:min(100%,calc((100dvh - 133px) * 1.5))}
+ #sheetBody .skyTabs{margin:5px auto 0}
+ #sheetBody .postDetail .skyTabs button{margin:0;min-height:35px;font-size:12px}
+}
+@media(orientation:portrait) and (max-height:608px){
+ #sheetPanel:has(.walkReport){max-height:95dvh;padding:6px 8px 10px}
+ #sheetPanel:has(.walkReport) h2{margin:8px 35px 12px;font-size:17px}
+ #sheetBody .walkReport .dance img{max-height:35px}
+ #sheetBody .walkReport .dance b{display:none}
+ #sheetBody .walkReport{gap:4px}
+ #sheetBody .walkReport .targets b{font-size:16px}
+ #sheetBody .walkReport h3{font-size:13px}
+ #sheetBody .walkReport .profit{font-size:17px}
+ #sheetBody .walkReport .nightScore{min-height:29px}
+ #sheetBody .walkReport .postWin{min-height:41px;padding:3px}
+ #sheetBody .walkReport .postWin [data-print]{max-width:51px}
+ #sheetBody .walkReport .goNext{font-size:15px;min-height:43px;padding:3px}
+ #sheetBody .walkReport .tally{font-size:12px;padding:3px}
+ #sheetBody .walkReport .dailyPrize{font-size:11px;padding:1px}
+ #sheetBody .walkReport .walkActions button{min-height:40px}
+ #sheetBody .walkReport small{font-size:10px}
+}
+@media(orientation:landscape) and (max-height:352px){
+ #sheetPanel:has(.walkReport){padding:3px 7px 7px;max-height:95dvh}
+ #sheetPanel:has(.walkReport) #sheetClose{top:1px;min-height:36px;padding:3px 9px;font-size:17px}
+ #sheetPanel:has(.walkReport) h2{margin:3px auto 6px;font-size:16px}
+ #sheetBody .walkReport{gap:3px 2%}
+ #sheetBody .walkReport .dance img{max-height:32px}
+ #sheetBody .walkReport .dance b{display:none}
+ #sheetBody .walkReport h3,#sheetBody .walkReport p{font-size:12px;line-height:1.2}
+ #sheetBody .walkReport .targets b{font-size:14px}
+ #sheetBody .walkReport .tally{font-size:11px;padding:2px}
+ #sheetBody .walkReport .profit{font-size:16px}
+ #sheetBody .walkReport small{font-size:10px}
+ #sheetBody .walkReport .nightScore{min-height:26px;gap:5px}
+ #sheetBody .walkReport .nightScore i{font-size:15px}
+ #sheetBody .walkReport .postWin{padding:2px 4px;min-height:37px}
+ #sheetBody .walkReport .postWin [data-print]{width:44px}
+ #sheetBody .walkReport .goNext{font-size:14px;min-height:41px;padding-block:3px}
+ #sheetBody .walkReport .walkActions button{min-height:36px;font-size:13px}
+ #sheetBody .walkReport .dailyPrize{font-size:11px;padding:1px}
+}

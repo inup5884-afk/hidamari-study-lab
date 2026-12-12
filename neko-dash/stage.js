@@ -92,7 +92,7 @@ function fleece(layer,rig=true){
   s.vertexShader=decl+s.vertexShader.replace('#include <begin_vertex>',`
    amount=uv.x;fiberPoint=position;
    float wave=sin(21.*position.x+8.*position.y)*cos(22.*position.y+9.*position.z);
-   vec3 transformed=position+amount*lift*(normal*(.035+.007*wave)+vec3(.009*wave,-.011*lift+.008*wave,.0));
+   vec3 transformed=position+amount*lift*(normal*(.050+.007*wave)+vec3(.009*wave,-.011*lift+.008*wave,.0));
   `);
   s.fragmentShader=decl+'uniform sampler2D nap;\n'+s.fragmentShader.replace('#include <color_fragment>',`
    #include <color_fragment>
@@ -107,15 +107,17 @@ function fleece(layer,rig=true){
    diffuseColor.rgb*=mix(1.,napValue,smoothstep(.0,.22,amount));
   `).replace('#include <tonemapping_fragment>',`
    float fuzz=smoothstep(0.,.24,amount);
-   outgoingLight=mix(outgoingLight,diffuseColor.rgb*vec3(1.08,.94,.93),.29*fuzz);
+   outgoingLight=mix(outgoingLight,diffuseColor.rgb*vec3(1.07,.92,.98),.39*fuzz);
    float luminance=dot(diffuseColor.rgb,vec3(.2126,.7152,.0722));
    float cocoa=1.-smoothstep(.06,.2,luminance);
    outgoingLight+=fuzz*cocoa*vec3(.028,.021,.019)*(.48+lift);
    outgoingLight-=fuzz*.47*max(outgoingLight-vec3(.78),vec3(0.));
    float edge=1.-max(0.,dot(normal,normalize(vViewPosition)));
    outgoingLight=mix(outgoingLight,diffuseColor.rgb,.31+.44*(1.-fuzz));
-   outgoingLight*=mix(1.,.62,smoothstep(.65,1.,edge)*fuzz);
-   outgoingLight+=amount*vec3(1.,.83,.75)*(.092+.11*lift)*pow(edge,2.);
+   outgoingLight*=mix(1.,.57,smoothstep(.65,1.,edge)*fuzz);
+   float occlusion=1.-.18*smoothstep(.8,1.48,fiberPoint.y)*fuzz*(1.-smoothstep(-.2,.42,fiberPoint.z));
+   outgoingLight*=occlusion;
+   outgoingLight+=amount*vec3(1.,.83,.75)*(.092+.146*lift)*pow(edge,2.);
    #include <tonemapping_fragment>
   `);
  };
@@ -125,73 +127,118 @@ const baseFur=fleece(0),previewFur=fleece(0,false),layers=[.21,.45,.73,1].map(k=
 
 
 const names=['Ginger','Snow','Cocoa','Calico','Misty','Tux'];
-const file=await loader.loadAsync('cats.glb?v=0.12.0');
+const file=await loader.loadAsync('cats.glb?v=0.13.0');
+const smile=await new THREE.TextureLoader().loadAsync('art/smile.webp');
+smile.flipY=false;smile.generateMipmaps=false;smile.minFilter=THREE.LinearFilter;
+const throat=new THREE.MeshBasicMaterial({color:new THREE.Color(0x853a50).convertSRGBToLinear()});
+const tongue=new THREE.MeshBasicMaterial({color:new THREE.Color(0xf9969f).convertSRGBToLinear()});
+const ballGeom=new THREE.SphereGeometry(1,18,12);
+function faceMaterial(tex){
+ tex.generateMipmaps=false;tex.minFilter=THREE.LinearFilter;
+ return new THREE.ShaderMaterial({
+  uniforms:{base:{value:tex},closed:{value:smile},eyes:{value:new THREE.Vector2()},rare:{value:new THREE.Vector3()},drift:{value:0}},
+  vertexShader:`
+    varying vec2 st;
+    varying vec3 N, local;
+    void main(){
+      local=position;st=uv;N=normalize(normalMatrix*normal);
+      gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.);
+    }`,
+  fragmentShader:`
+    varying vec2 st;
+    varying vec3 N, local;
+    uniform sampler2D base,closed;
+    uniform vec2 eyes;
+    uniform vec3 rare;
+    uniform float drift;
+    void main(){
+      vec2 px=fract(st*vec2(3.,2.))*512.;
+      vec3 n=normalize(N);
+      vec3 rgb=texture2D(base,st).rgb;
+      float right=step(264.,px.x);
+      vec2 origin=mix(vec2(181.,297.),vec2(345.,296.),right);
+      float blink=mix(eyes.x,eyes.y,right);
+      vec2 delta=px-origin;
+      float cap=1.-smoothstep(41.,66.,length(delta));
+      if(cap>0.&&local.z>.21){
+        if(blink>.001){
+          vec2 eyelid=st;
+          if(blink>1.1)eyelid.y-=delta.y/512.;
+          rgb=mix(rgb,texture2D(closed,eyelid).rgb,cap*min(blink,1.));
+        }else{
+          // The catchlight moves on the curved cornea under the same key light.
+          float r=length(delta*vec2(1.05,.90));
+          float pupil=1.-smoothstep(16.,20.,r);
+          float iris=1.-smoothstep(31.,35.,length(delta*vec2(1.,.94)));
+          float glint=smoothstep(.76,.98,min(rgb.r,min(rgb.g,rgb.b)));
+          vec3 ink=vec3(.192,.146,.225)+vec3(.061,.033,.075)*smoothstep(-12.,24.,delta.y);
+          rgb=mix(rgb,ink,(.88*pupil+.12*iris)*(1.-glint));
+          vec2 sparkle=delta-vec2(mix(8.,5.,right)+drift*3.,-19.);
+          rgb=mix(rgb,vec3(1.,.995,.977),.94*(1.-smoothstep(5.,7.4,length(sparkle))));
+          rgb+=vec3(.39,.34,.31)*(1.-smoothstep(.7,3.6,length(delta-vec2(-13.,13.))));
+        }
+      }
+      if(rare.r>0.&&cap<.67){
+        float value=dot(rgb,vec3(.299,.587,.114));
+        float dye=(1.-smoothstep(.83,1.0,value))*(1.-smoothstep(.09,.75,cap));
+        if(rare.b>.9&&rare.g>.79)dye=max(dye,smoothstep(.70,.91,value)*.7*(1.-cap));
+        rgb=mix(rgb,rare*(.45+.66*value),.72*dye);
+      }
+      float edge=pow(1.-clamp(n.z,0.,1.),2.);
+      float light=dot(n,normalize(vec3(-.6,.8,.55)));
+      vec3 rim=vec3(1.,.85,.76);
+      rgb*=.992+.046*light;
+      rgb=mix(rgb,rim,edge*(.13+.35*max(0.,light)));
+      rgb*=1.-.148*smoothstep(.61,.98,edge);
+      gl_FragColor=vec4(rgb,1.);
+    }`
+ })
+}
 const cats=names.map((name,i)=>{
  const root=file.scene.getObjectByName(name),get=k=>root.getObjectByName(k+name);
- scene.add(root);root.visible=false;root.traverse(o=>{if(o.isMesh&&!o.name.startsWith("Eye"))o.material=previewFur});
- const shadow=new THREE.Mesh(new THREE.CircleGeometry(1,32),new THREE.MeshBasicMaterial({transparent:true,color:0x795336,opacity:.21,depthWrite:false,depthTest:false}));
- shadow.rotation.x=-Math.PI/2;scene.add(shadow);shadow.visible=false;
- const head=get('Head'),eyes=[get('EyeL'),get('EyeR')];eyes.forEach(e=>{e.position.sub(head.position);head.add(e)});
- return {root,shadow,head,eyes,tail:get('Tail'),legs:['FrontL','FrontR','BackR','BackL'].map(get)};
-});
-// Separate eyelids follow the crown of the head without flattening the iris.
-const tintMaterial=hex=>new THREE.MeshBasicMaterial({color:new THREE.Color(hex).convertSRGBToLinear()});
-const lash=tintMaterial(0x432c40),throat=tintMaterial(0x9b485c),tongue=tintMaterial(0xff979f);
-const ballGeom=new THREE.SphereGeometry(1,18,12);
-function expressionParts(){
- const lids=[];
- for(const s of [-1,1]){
-  const curve=sign=>new THREE.CatmullRomCurve3(Array.from({length:11},(_,i)=>{
-    const u=i/5-1;
-    return new THREE.Vector3(s*(.337+u*.15),.045+sign*(1-u*u)*.071,.735-.071*u-.025*u*u)
-  }));
-  lids.push([1,-1].map(sign=>{
-    const line=new THREE.Mesh(new THREE.TubeGeometry(curve(sign),16,.021,7,false),lash);
-    line.visible=false;return line
-  }))
- }
+ scene.add(root);root.visible=false;
+ const head=get('Head'),bow=get('Bow'),threads=get('Whiskers');
+ root.traverse(o=>{if(o.isMesh&&o!==head)o.material=previewFur});
+ head.material=faceMaterial(head.material.map);
+ threads.material=new THREE.MeshBasicMaterial({vertexColors:true,transparent:true,opacity:.68});
+ threads.position.sub(head.position);head.add(threads);
  const mouth=new THREE.Group(),inside=new THREE.Mesh(ballGeom,throat),lip=new THREE.Mesh(ballGeom,tongue);
- inside.scale.set(.092,.09,.023);lip.scale.set(.072,.059,.018);
- lip.position.set(0,-.031,.014);mouth.position.set(0,-.266,.768);
- mouth.add(inside,lip);mouth.visible=false;
- return {lids,mouth,bind(head){head.add(...lids.flat(),mouth)}}
-}
-cats.forEach(c=>{c.art=expressionParts();c.art.bind(c.head)});
+ inside.scale.set(.075,.074,.023);lip.scale.set(.065,.05,.015);
+ lip.position.set(0,-.033,.012);mouth.position.set(0,-.306,.705);
+ mouth.add(inside,lip);mouth.visible=false;head.add(mouth);
+ const shadow=new THREE.Mesh(new THREE.CircleGeometry(1,32),new THREE.MeshBasicMaterial({transparent:true,color:0x795336,opacity:.16,depthWrite:false,depthTest:false}));
+ shadow.rotation.x=-Math.PI/2;scene.add(shadow);shadow.visible=false;
+ return {root,shadow,head,bow,mouth,tail:get('Tail'),legs:['FrontL','FrontR','BackR','BackL'].map(get)};
+});
 function pose(c,f){
- const smile=f===1||f===2,asleep=f===5;
- c.eyes.forEach((e,i)=>{
-  const closed=f===2||asleep||f===1&&!i;
-  e.scale.setScalar(closed?.00001:1);
-  if(!closed)e.scale.y=f===6?.12:f===3?1.14:1;
-  e.rotation.z=0;
-  c.art.lids[i][0].visible=closed&&!asleep;
-  c.art.lids[i][1].visible=asleep;
- });
- const mouth=c.art.mouth;
- mouth.visible=smile||f===3;mouth.scale.set(f===3?.65:1,f===1?.85:1,1);
- c.head.rotation.z=f===4?.225:f===1?-.14:asleep?.18:-.043
+ const sleepy=f===5||f===6;
+ const level=sleepy?2:f===2?1:0;
+ c.head.material.uniforms.eyes.value.set(f===1?1:level,level);
+ c.mouth.visible=f===1||f===2||f===3;
+ c.mouth.scale.set(f===3?.66:1,f===1?.85:1,1);
+ c.head.rotation.z=f===4?.23:f===1?-.134:f===5?.175:-.028
 }
-const photo=new THREE.Scene(),lens=new THREE.OrthographicCamera(-1.65,1.65,1.475,-1.475,.01,20);
-lens.position.set(-.1,1.98,7);lens.lookAt(-.1,1.34,0);photo.add(sky.clone(),sun.clone());
-renderer.setPixelRatio(1);renderer.setSize(224,200);renderer.setClearColor(0,0);
+const photo=new THREE.Scene(),lens=new THREE.OrthographicCamera(-1.80,1.80,1.605,-1.605,.01,20);
+lens.position.set(-.1,1.77,7);lens.lookAt(-.1,1.428,0);photo.add(sky.clone(),sun.clone());
+renderer.setPixelRatio(1);renderer.setSize(280,250);renderer.setClearColor(0,0);
 if(!cached)window.catIcons=cats.map((c,i)=>{
  photo.add(c.root);c.root.visible=true;c.root.position.set(0,0,0);c.root.rotation.y=-.14;
- c.legs[0].rotation.x=-.66;
+ c.legs[0].rotation.x=-.54;
  const pics=Array.from({length:7},(_,f)=>{pose(c,f);renderer.render(photo,lens);return renderer.domElement.toDataURL()});
  scene.add(c.root);c.root.visible=false;c.legs[0].rotation.x=0;return pics
 });
 
 // Bind rigid toy components to one skeleton per kitten for the running scene.
 for(const c of cats){
- const parts=[c.head,c.tail,c.root.children.find(o=>o.name.startsWith('Belly')),...c.legs,...c.eyes];
+ const parts=[c.tail,c.root.children.find(o=>o.name.startsWith('Belly')),...c.legs];
  const uv=[],pos=[],norm=[],color=[],ids=[],weights=[],indices=[],bones=[];
  for(const [i,part] of parts.entries()){
   const bone=new THREE.Bone();bone.name=part.name;
   bone.position.copy(part.position);bone.rotation.copy(part.rotation);bone.scale.copy(part.scale);
-  (i>=7?bones[0]:c.root).add(bone);bones.push(bone);
+  c.root.add(bone);bones.push(bone);
   const g=part.geometry,attr=g.attributes,offset=pos.length/3;
   const v=new THREE.Vector3(),origin=part.position.clone();
-  if(i>=7)origin.add(c.head.position);
+  
   for(let j=0;j<attr.position.count;j++){
    v.fromBufferAttribute(attr.position,j).add(origin);pos.push(v.x,v.y,v.z);
    v.fromBufferAttribute(attr.normal,j);
@@ -215,7 +262,7 @@ for(const c of cats){
   const shell=new THREE.SkinnedMesh(g,mat);shell.frustumCulled=false;
   shell.bind(mesh.skeleton,mesh.bindMatrix);c.root.add(shell);return shell
  });
- c.head=bones[0];c.art.bind(c.head);c.tail=bones[1];c.legs=bones.slice(3,7);c.eyes=bones.slice(7);
+ c.tail=bones[0];c.legs=bones.slice(2);
 }
 // Photograph the live plush meshes for the garden and the distant parade rows.
 const portraits=[],visitors=[],social=new THREE.Group();
@@ -240,8 +287,9 @@ for(let i=0;i<6;i++){
  const a=mesh.geometry.attributes.color,skin=mesh.geometry.attributes.skinIndex,original=a.array.slice();
  for(let mode=0;mode<2;mode++){
   if(mode){
+   c.head.material.uniforms.rare.value.fromArray(dyes[i]);
    for(let j=0;j<a.count;j++){
-    if(skin.getX(j)>=7||mesh.geometry.attributes.uv.getX(j)<.06)continue;
+    if(mesh.geometry.attributes.uv.getX(j)<.06)continue;
     if(Math.min(a.getX(j),a.getY(j),a.getZ(j))>.76&&i!==1)continue;
     const light=.21+.8*Math.max(a.getX(j),a.getY(j),a.getZ(j));
     a.setXYZ(j,...dyes[i].map(v=>v*light))
@@ -255,7 +303,7 @@ for(let i=0;i<6;i++){
   const map=new THREE.CanvasTexture(cn);map.encoding=THREE.sRGBEncoding;
   visitors[id]=new THREE.SpriteMaterial({map,alphaTest:.08,transparent:true})
  }
- a.array.set(original);a.needsUpdate=true;c.root.visible=false;scene.add(c.root)
+ c.head.material.uniforms.rare.value.set(0,0,0);a.array.set(original);a.needsUpdate=true;c.root.visible=false;scene.add(c.root)
 }
 }
 const line=Array.from({length:14},()=>{const o=new THREE.Sprite(visitors[0]);social.add(o);o.visible=false;return o});
@@ -346,7 +394,7 @@ function dress(id){
  ribbon.visible=!!badges[id];
  if(!ribbon.visible)return;
  const hat=id===2||id===5;
- ribbon.material=badges[id];pinAnchor.position.set(hat?0:-.49,hat?(id===5?1.04:.93):.65,.71);
+ ribbon.material=badges[id];pinAnchor.position.set(hat?0:-.478,hat?(id===5?.818:.717):.56,.55);
  cats[party[0]].head.add(pinAnchor)
 }
 let patAt=-10,direction=0,power=0;
@@ -357,40 +405,61 @@ function pat(when,side,gold){
 
 const spots=[[0,0],[-1,3],[1,3],[-1.5,7],[1.5,7],[0,8]];
 function draw(sample,playing,reduced,length,frozen=false){
+ const greet=walk&&!playing&&party.length===1&&!document.getElementById('callKit').hidden;
+ const motion=greet&&!reduced;
+ const idle=motion?performance.now()*.001:0;
  const title=!document.getElementById('title').hidden;
  if(playing)t=sample[1];
  const z=reduced?0:t*8,ratio=camera.aspect,mobile=ratio<.85;
  course.finish=length?length*8:3000;updateTown(Math.floor(z/20));
  camera.position.set(0,6.9,z+17);camera.rotation.x=-.306;
- const size=walk?Math.min(1.51,ratio*2.59):title?Math.min(2.03,ratio*3.7):Math.min(1.91,ratio*3.12),phase=reduced?0:title?performance.now()*.003:t*11;
+ const size=walk?Math.min(1.48,ratio*2.61):title?Math.min(1.91,ratio*3.52):Math.min(1.91,ratio*3.12),phase=reduced?0:title?performance.now()*.003:t*11;
  party.forEach((id,k)=>{
-  const c=cats[id];for(let m=0;m<c.coat.length;m++)c.coat[m].visible=k===0||m===1||m===3;const p=phase-k*.57,run=playing&&!reduced,scale=size*(k?.68:1);
+  const c=cats[id];for(let m=0;m<c.coat.length;m++)c.coat[m].visible=k===0||m===1||m===3;const p=phase-k*.57,run=playing&&!reduced,scale=size*(k?.68:greet?1.29:1);
   const x=title&&innerHeight<=620&&ratio>1?ratio*3.5:spots[k][0]*size*(walk?1.92:1.98),y=z-spots[k][1],d=t-jump-k*.05;
   const age=t-patAt-k*.034,anticipate=walk&&!reduced&&age>=0&&age<.53?power:0;
   const press=anticipate*(.16*Math.exp(-(((age-.045)/.045)**2))-.08*Math.exp(-(((age-.162)/.06)**2))+.095*Math.exp(-(((age-.37)/.055)**2)));
   const turn=anticipate*direction*Math.sin(Math.PI*age/.53);
   const leap=reduced?0:walk&&lift(k*.027)>0?2.45*lift(k*.027):win?.34+.25*Math.sin(phase+k):walk?(d>=.048&&d<.37?.88*Math.sin((d-.048)*9.756):0):d>=0&&d<.55?Math.sin(d*5.71)*1.23:0;
-  c.shadow.visible=c.root.visible=true;c.shadow.position.set(x,.20,y+.08);c.shadow.scale.set(scale*.86,scale*.94,1);
-  c.root.position.set(x+turn*.34,.36+leap+(run?.115*(1-Math.cos(2*p)):0),y);
-  const breath=title&&!reduced?.014*Math.sin(p):0;
+  c.shadow.visible=c.root.visible=true;c.shadow.position.set(x,.275,y+.045);
+  const contact=Math.max(.42,1-.28*leap);
+  c.shadow.material.opacity=(k?.14:.205)*contact;
+  c.shadow.scale.set(scale*.72*contact,scale*.83*contact,1);
+  c.root.position.set(x+turn*.34,.304+leap+(run?.115*(1-Math.cos(2*p)):0),y);
+  const breath=motion?.012*Math.sin(3.2*idle):title&&!reduced?.014*Math.sin(p):0;
   const cushion=run?press+.028*Math.cos(2*p-.45)+.058*Math.exp(-Math.pow((d-.565)/.075,2)):0;
   c.root.scale.set(scale*(1+cushion*.58),scale*(1+breath-cushion),scale);
-  c.head.position.y=1.68+breath*.6+(run?.037*Math.sin(2*p-.85):0);
+  c.head.position.y=1.868+breath*.6+(run?.037*Math.sin(2*p-.85):0);
   c.head.scale.set(1+cushion*.4,1-cushion*.38,1);
   c.root.rotation.y=turn*.27+(k?-x*.042:-.055)+.046*Math.sin(p);
   c.root.rotation.z=(walk&&extras===14&&!reduced?.13*Math.sin(p*.55):0)+(!reduced&&t-bonk<.29?-.115:.036*Math.sin(p));
   c.legs.forEach((l,j)=>l.rotation.x=run?(j%2?1:-1)*.69*Math.sin(p):j===0?-1.08+.09*Math.cos(p):0);
-  c.tail.rotation.z=.12+.154*Math.sin(p*.58-.4);c.tail.rotation.x=.12+.084*Math.sin(p*.36);c.head.rotation.x=-.237+.034*Math.cos(2*p-.7);
-  pose(c,t-bonk<.24?3:win?2:t-hit<.183?(walk&&lift(k*.027)>0?2:1):!reduced&&phase%37>35.6?6:k?0:face);
-  c.head.rotation.z-=turn*.23;
-  if(walk&&!playing&&!reduced)c.head.rotation.z+=.18;
-  if(run){c.head.rotation.y=turn*.126+.046*Math.sin(p*.5);c.head.rotation.z+=.055*Math.cos(p)}
-  else c.head.rotation.y=0;
+  c.tail.rotation.z=.05+.162*Math.sin(p*.58-.4);c.tail.rotation.x=.08+.084*Math.sin(p*.36);c.head.rotation.x=-.246+.034*Math.cos(2*p-.7);
+  pose(c,t-bonk<.24?3:win?2:t-hit<.22?(walk&&lift(k*.027)>0?2:1):!reduced&&phase%37>35.6?6:k?0:face);
+  c.head.rotation.z-=turn*.19;
+  c.head.material.uniforms.drift.value=Math.sin(.66*p);
+  c.bow.rotation.z=(run?.116*Math.sin(p-.6):0)+turn*.31;
+  c.bow.rotation.x=run?-.124+.13*Math.cos(2*p):0;
+  c.tail.rotation.y=run?.123*Math.sin(.7*p):0;
+  if(greet){
+    c.legs[0].rotation.z=0;
+    if(motion){
+      const cycle=idle%5.8;
+      if(cycle>4.72&&cycle<4.856)pose(c,6);
+      c.legs[0].rotation.x=-1.07+.186*Math.sin(4.1*idle);
+      c.legs[0].rotation.z=-.112+.089*Math.cos(4.1*idle);
+      c.tail.rotation.z=.05+.13*Math.sin(2.22*idle);
+      c.bow.rotation.z=.043*Math.sin(idle*3.2-.26);
+      c.head.rotation.z+=.151+.077*Math.sin(idle*1.75)
+    }else c.head.rotation.z+=.15
+  }else c.legs[0].rotation.z=0;
+  if(run){c.head.rotation.y=turn*.063+.046*Math.sin(p*.5);c.head.rotation.z+=.055*Math.cos(p)}
+  else c.head.rotation.y=motion?.042*Math.cos(idle*1.72):0;
   if(title&&!reduced)c.head.rotation.z+=.073*Math.sin(p*.55+.6);
  });
  if(ribbon.visible){
   const cap=ribbon.material===badges[5];
-  pinAnchor.getWorldPosition(ribbon.position);ribbon.scale.setScalar(size*(cap?1.09:.75));
+  pinAnchor.getWorldPosition(ribbon.position);ribbon.scale.setScalar(cats[party[0]].root.scale.x*(cap?1.01:.699));
   ribbon.material.rotation=(ribbon.material===badges[2]||cap?0:.28)+cats[party[0]].head.rotation.z
  }
  if(walk)march(size,z,phase,reduced);renderer.render(scene,camera)

@@ -218,12 +218,14 @@
     $('walkHelp').textContent='ピンクの肉球を押してね';
     $('pause').disabled=true;$('abortWalk').hidden=false;
     frameTimes[1]=0;frameTimes[3]=0;stage.draw(frameTimes,false,reducedControl.checked,currentLength,true);
+    requestFrame();
     // Load the music while the player tries the first press.
     HidamariMusic.render(selectedSong).catch(()=>{});
     marks.clear()
   }
   function callFriend(){
     if(state!=='ready')return;
+    frameDelta[0]=0;stageDirty=true;
     const b=$('callPaw'),rect=b.getBoundingClientRect();b.disabled=true;
     feel.press(rect.left+rect.width/2,rect.top+rect.height/2,'great',miniIcons[0],0,{x:innerWidth/2,y:innerHeight*.46});
     playHud.classList.remove('primed');$('callKit').hidden=true;$('abortWalk').hidden=true;
@@ -713,7 +715,15 @@
   function requestFrame(){if(stage&&!manualTest&&!document.hidden&&!frameRequest)frameRequest=requestAnimationFrame(frame)}
   function frame(p){
     frameRequest=0;
-    if(state==='ready'&&!document.hidden)stage.draw(frameTimes,false,reducedControl.checked,currentLength,true);
+    if(state==='ready'&&!document.hidden){
+        const animate=!!stage.cats&&!reducedControl.checked;
+        if(!animate||stageDirty||p-frameDelta[0]>=40){
+          stage.draw(frameTimes,false,reducedControl.checked,currentLength,true);
+          frameDelta[0]=p;stageDirty=false
+        }
+        if(animate)requestFrame();
+        return
+      }
     if(state==='mini'||state==='ready'||!yard.hidden||!screens.hidden||!$('catSelect').hidden||document.hidden){marks?.clear();frameDelta[0]=0;stageDirty=true;return}
     const last=frameDelta[0];
     frameTimes[3]=last?Math.min(.05,Math.max(0,(p-last)/1000)):0;
@@ -758,7 +768,7 @@
   function syncMotion(){stageDirty=true;requestFrame();screen.setReducedMotion(reducedControl.checked);document.body.classList.toggle('reduced-motion',reducedControl.checked)}
   reducedControl.addEventListener('change',syncMotion);syncMotion();
   async function readJson(path){
-    const response=await fetch(path+(/^(art\/(plush|faces)|ui\/cats)\.json$/.test(path)?'?v=0.12.0':''));
+    const response=await fetch(path+(/^(art\/(plush|faces)|ui\/cats)\.json$/.test(path)?'?v=0.13.0':''));
     if(!response.ok)throw Error(path);
     return response.json();
   }

@@ -57,7 +57,7 @@
    return el;
  }
  function frame(title,game=false){
-   modal.replaceChildren();header=add('header','','',modal);
+   modal.classList.remove('reading');modal.replaceChildren();header=add('header','','',modal);
    add('span',title,'',header);button('閉じる',()=>modal.close(),'',header);
    if(game){
      const hits=answers.filter(Boolean).length,misses=answers.length-hits;
@@ -132,24 +132,68 @@
  function prose(text){
    return text.replaceAll('{相棒}',name(partner)).replaceAll('{温室}','ルナ').replaceAll('{勝負}',hero==='leo'?'カイル':'レオ');
  }
+ function sceneAsset(scene){
+   const groups=[
+     [/音楽|楽器/,'music'],[/図書|読書|文庫|製本/,'library'],[/温室|園芸|飼育/,'green'],
+     [/放送|調整/,'radio'],[/舞台|上映|暗幕|体育館|天文/,'stage'],[/校庭|コース|レーン|運動|地点|ゴール/,'field'],
+     [/廊下|階段|昇降|玄関|通り/,'hall'],[/庭|石畳|正門|校門|屋上|校舎裏/,'garden'],
+     [/美術|工作|図工|理科|写真|印刷|倉庫|用具|準備|家庭|洗い/,'work']
+   ];
+   return 'home/scenes/'+(groups.find(([re])=>re.test(scene))?.[1]||'classroom')+'.webp';
+ }
+ function pagesFor(lines){
+   const out=[];
+   for(const line of lines){
+     let part='';
+     for(const sentence of prose(line).split(/(?<=[。！？」\n])/u)){
+       if(!/^[」』]/.test(sentence)&&part.length+sentence.length>82&&part.trim()){out.push(part.trim());part=''}
+       part+=sentence;
+     }
+     if(part.trim())out.push(part.trim());
+   }
+   return out;
+ }
+ function illustrated(ch,lines,idx,move,next,label){
+   const pages=pagesFor(lines);
+   const text=pages[idx];
+   const picture=sceneAsset(ch.scene);
+   modal.classList.add('reading');
+   body.style.backgroundImage='url("'+picture+'")';
+   const banner=add('div','','book-heading');
+   add('small',ch.scene+'　 ·　'+(idx+1)+' / '+pages.length,'',banner);
+   add('h2',ch.title,'',banner);
+   const panel=add('div','','reading-panel');
+   const tag=add('div','','speaker',panel);tag.append(stamp(book.hero),name(book.hero)+'の物語');
+   const paragraph=add('p',text,'novel',panel);
+   paragraph.setAttribute('aria-live','polite');
+   const nav=add('div','','turn',panel);
+   const back=button('‹ 戻る',()=>move(idx-1),'previous',nav);
+   back.disabled=idx===0;
+   const advance=idx+1<pages.length?()=>move(idx+1):next;
+   button(idx+1<pages.length?'次へ　›':label,advance,'primary',nav);
+   body.onclick=e=>{
+     if(!e.target.closest('button,.turn')&&!window.getSelection()?.toString()&&paragraph.scrollHeight<=paragraph.clientHeight+1)advance();
+   };
+ }
  function read(){
    const n=answers.length/4,ch=book.chapters[n],pages=[...ch.pages];
-   if(book===first&&n>=2)pages.splice(1,0,NovelRoutes[route][n-2+(n===4?side:0)]);
+   if(book===first&&n>=2)pages.splice(n===2?2:1,0,NovelRoutes[route][n-2+(n===4?side:0)]);
    frame(volume(book)+' ・ 第'+(n+1)+'話',true);
-   scene(book===first?[partner,hero==='leo'?'kyle':'leo','luna',partner,partner][n]:book.hero);
-   add('small',ch.scene+'　／　'+(page+1)+' of '+pages.length);
-   add('h2',ch.title);add('p',prose(pages[page]),'novel');
-   if(page+1<pages.length)button('次のページ　›',()=>{page++;read()});
-   else button('物語を進める',quiz);
-   if(page)button('前のページ',()=>{page--;read()},'');
+   illustrated(ch,pages,page,i=>{page=i;read()},quiz,'謎を解く');
  }
  function quiz(){
    const n=Math.floor(answers.length/4),i=answers.length%4,ch=book.chapters[n],q=ch.questions[i];
    frame(volume(book)+' ・ 第'+(n+1)+'話',true);
    add('small',ch.title+'　／　'+(answers.length+1)+'問目');
    if(i===0)add('small','　'+ch.scene);
+   else add('div',ch.questions[i-1].next,'log');
    add('h2',q.q);
-   q.choices.forEach((a,j)=>button(a,()=>answer(q,j===q.answer,n,i),''));
+   const order=q.choices.map((_,idx)=>idx);
+   for(let k=order.length-1;k>0;k--){
+     const j=Math.floor(Math.random()*(k+1));
+     [order[k],order[j]]=[order[j],order[k]];
+   }
+   for(const j of order)button(q.choices[j],()=>answer(q,j===q.answer,n,i),'option');
    button('手がかりを読み返す',e=>{
      e.currentTarget.disabled=true;
      for(const p of ch.pages)add('p',prose(p),'novel');
@@ -171,11 +215,11 @@
    if(i<3){button('続きを読んで進む',quiz);return}
    const score=answers.slice(-4).filter(Boolean).length;
    if(book===first){
-     add('p',book.chapters[n].outcomes[score===4?2:score>=2?1:0].replaceAll('セレナ',name(partner)));
      if(route===2||n===1)add('div',name(hero==='leo'?'kyle':'leo')+'との対決　'+score+' 対 2　'+(score===2?'引き分け':score>2?'勝利！':'惜敗'),'log');
    }
    page=0;
    if(book===first&&n===1){
+     add('p','温室のガラス戸が開いた。ルナが指先を青いインクで染めたまま、こちらに手を振っている。');
      add('h2','今、何をいちばん大切にしたい？');
      [name(partner)+'と親友になりたい',name(partner)+'に想いを伝えたい',name(hero==='leo'?'kyle':'leo')+'と勝負したい','楽譜の秘密を知りたい','最高の舞台を作りたい'].forEach((label,j)=>button(label,()=>{route=j;read()},''));
    }else if(book===first&&n===3){
@@ -203,10 +247,14 @@
    if(seq!==body||!modal.open)return;
    load();
    function ending(i){
-     frame(volume(book)+'　／　終章');scene(book.hero);
+     frame(volume(book)+'　／　終章');
+     if(i<pagesFor(lines).length){
+       illustrated({title,scene:book.chapters[4].scene},lines,i,ending,()=>ending(i+1),'読了証へ');return;
+     }
+     scene(book.hero);
      add('small',(book===first?routes[route]+'編　':'')+score+'問正解');
-     add('h2',title);add('p',prose(lines[i]),'novel');
-     if(i+1<lines.length){button('次のページ',()=>ending(i+1));return}
+     add('h2',title);
+
      if(result?.ok){
        if(!was)add('h2',name(book.hero)+'が仲間になった！');
        certificate();

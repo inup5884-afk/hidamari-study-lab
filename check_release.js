@@ -3,7 +3,7 @@
   const game = document.getElementById('game');
   let pending, checking = false;
   function apply() {
-    if (!pending || document.hidden || game.dataset.state !== 'selecting' ||
+    if (!pending || document.querySelector("dialog[open]") || document.hidden || game.dataset.state !== 'selecting' ||
         document.getElementById('subjectScreen').hidden ||
         !document.getElementById('nameScreen').hidden ||
         !['titleMenu','modeMenu','subjectMenu'].includes(document.getElementById('subjectScreen').dataset.menu || 'titleMenu')) return;
@@ -27,6 +27,7 @@
     finally {checking=false}
   }
   new MutationObserver(apply).observe(game,{subtree:true,attributes:true,attributeFilter:['hidden','data-menu','data-state']});
+  document.addEventListener('close',apply,true);
   window.addEventListener('pageshow',check);
   document.addEventListener('visibilitychange',check);
   window.addEventListener('online',check);

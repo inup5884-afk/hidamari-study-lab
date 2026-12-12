@@ -13,6 +13,8 @@ function createGardenSave(key,garden,onAvailability){
     });
     for(const k of ['fish','runs','pop','echo','link','catch','pair'])garden[k]=count(v[k]);
     Object.assign(garden,{
+      gifts:Array.from({length:12},(_,i)=>Math.min(3,count(v.gifts?.[i]))),
+      mailRead:count(v.mailRead)&4095,
       revision:count(v.revision),cats,items,record:Math.max(1,count(v.record)),
       starBest:six(i=>Math.min(5,count(v.starBest?.[i]))),comboBest:six(i=>Math.min(999,count(v.comboBest?.[i]))),
       medals:six(i=>count(v.medals?.[i])&7),dashBest:six(i=>Math.min(100,count(v.dashBest?.[i]))),

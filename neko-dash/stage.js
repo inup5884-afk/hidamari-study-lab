@@ -127,7 +127,7 @@ const baseFur=fleece(0),previewFur=fleece(0,false),layers=[.21,.45,.73,1].map(k=
 
 
 const names=['Ginger','Snow','Cocoa','Calico','Misty','Tux'];
-const file=await loader.loadAsync('cats.glb?v=0.15.0');
+const file=await loader.loadAsync('cats.glb?v=0.16.0');
 const smile=await new THREE.TextureLoader().loadAsync('art/smile.webp');
 smile.flipY=false;smile.generateMipmaps=false;smile.minFilter=THREE.LinearFilter;
 const throat=new THREE.MeshBasicMaterial({color:new THREE.Color(0x853a50).convertSRGBToLinear()});
@@ -563,7 +563,7 @@ function draw(sample,playing,reduced,length,frozen=false){
   c.head.rotation.x=-.246+.026*Math.cos(2*p-.7);
   const since=t-hit-k*.044;
   const caught=since>=.088&&since<.38&&(!k||k%2===1);
-  const happy=walk&&(gold||delivery?.perfect&&delivery.streak%3===0);
+  const happy=walk&&(gold||delivery?.gift||delivery?.perfect&&delivery.streak%3===0);
   pose(c,t-bonk<.24?3:win?2:caught?(happy?2:1):!reduced&&p%37>35.6?6:k?0:face);
   if(caught&&!happy&&hand===1&&!k)c.head.material.uniforms.eyes.value.set(0,1);
   c.head.rotation.z-=turn*.109;

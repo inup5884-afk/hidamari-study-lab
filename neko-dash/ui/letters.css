@@ -1,0 +1,130 @@
+/* The garden's existing speech bubble doubles as the current request. */
+#speech:has(.askCat){padding:0;z-index:2}
+#yard #speech .askCat{display:flex;align-items:center;justify-content:center;padding:3px 11px 3px 14px;gap:3px;min-height:43px;border:0;background:none;box-shadow:none;font:inherit;white-space:nowrap}
+#speech .askCat>span:last-child{font:900 20px/1 sans-serif;color:#af5261;margin-left:4px}
+.lovePost{width:32px;height:28px;flex:none;vertical-align:middle}
+.askCat .postHint{display:inline-flex;align-items:center;gap:3px;background:#ffe1df;border-radius:24px;font-size:.9em;color:#a43550;padding:4px 8px;margin-left:3px}
+.askCat .postHint svg{width:24px;height:20px}
+.wantToy{width:34px;height:34px;vertical-align:middle;object-fit:contain}
+#walkUI #goal .wantToy{width:26px;height:26px;margin:-5px 0 -4px}
+#book{position:relative}
+#book.newMail:after{content:"";position:absolute;right:0;top:0;background:#e23c61;border:2px solid #fff;width:12px;height:12px;border-radius:50%}
+#sheetBody .travelTabs{gap:4px}
+#sheetBody .travelTabs button{display:flex;flex-direction:column;align-items:center;justify-content:center;line-height:1.25;font-size:clamp(12px,3.45vw,15px)}
+#sheetBody .travelTabs button span{font-size:11px;opacity:.92}
+#sheetBody .travelTabs button b{font-weight:900}
+#sheetBody .mailTip,#sheetBody .chooseTip{margin:8px 0;font-size:clamp(12px,3.25vw,14px)}
+#sheetBody .mailGrid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px 7px}
+#sheetBody .mailTile{display:flex;flex-direction:column;align-items:center;justify-content:center;border-radius:18px;min-width:0;padding:4px 0;color:#73442c;background:#fffdf6;border:1px solid #efdbc4;font-size:clamp(11px,3.2vw,14px)}
+.mailTile>span{position:relative;display:block;width:92%;height:clamp(45px,7.9dvh,76px)}
+.mailTile>span>img:first-child{width:85%;height:100%;object-fit:contain}
+.mailTile .wantToy,.mailTile .lovePost{width:29px;height:28px;position:absolute;right:1%;bottom:0;filter:drop-shadow(0 2px 1px #88574042)}
+#sheetBody .mailTile:disabled{background:#f6e8d9;opacity:.75;box-shadow:none}
+#sheetBody .mailTile:disabled img{filter:saturate(.1) brightness(.38);opacity:.34}
+#sheetBody .mailTile.written{background:#ffe1df;border-color:#f6a0a1}
+#sheetBody .mailTile.leading{box-shadow:0 0 0 2px #e9824b,0 5px 0 #b566393d}
+#sheetBody .mailTile small,.lovePins{color:#bb3957;line-height:18px}
+.lovePins{white-space:nowrap;font-size:15px;letter-spacing:1px}
+.lovePins i{font-style:normal}
+#sheetBody .mailTile:disabled small{color:#805441}
+#sheetBody .postPrize{font-size:clamp(12px,3.7vw,16px);line-height:1.24;display:flex;align-items:center;justify-content:center;gap:8px;border-radius:15px;border:1px solid #eeb697;color:#8f3044;background:linear-gradient(110deg,#ffdccf,#fff0db);box-shadow:0 3px #edc796;min-height:44px;margin:0;padding:4px 5px}
+.postPrize svg{width:37px;height:31px}
+.postPrize b{display:inline-block;padding:6px 9px;background:#b63a52;color:white;border-radius:14px;font-size:.85em}
+#sheetBody .partGift{display:flex;justify-content:center;align-items:center;gap:6px;font-size:14px}
+.partGift img{width:30px;height:30px}
+#sheetPanel:has(.letterOpen) h2{margin:9px 30px 18px;font-size:clamp(16px,4vw,21px)}
+.letterPaper{display:grid;place-items:center;overflow:hidden;border-radius:12px;background:#fffbf2;box-shadow:0 4px 13px #8c574329;margin:0 auto;width:min(100%,(100dvh - 205px)*.84);aspect-ratio:960/1140;white-space:pre-line}
+.letterPaper img{display:block;width:100%;height:auto;-webkit-touch-callout:default;user-select:auto}
+.letterActs{display:flex;justify-content:center;gap:8px;margin:16px 0 0}
+#sheetBody .letterActs>*{font-size:clamp(12px,3.6vw,15px);font-weight:900;padding:8px 4px;flex:1;min-height:46px;display:flex;align-items:center;justify-content:center}
+#sheetBody .saveLetter{background:linear-gradient(#e06770,#c63859);border-radius:25px;text-decoration:none;color:white;box-shadow:0 4px #912a46}
+#sheetBody .saveLetter[hidden]{display:none}
+body:not(.reduced-motion) .letterPaper:has(img){animation:unfold .42s cubic-bezier(.2,.8,.24,1.25)}
+body:not(.reduced-motion) .postPrize svg{animation:postIn .48s ease-out .2s 2}
+@keyframes postIn{50%{transform:translateY(-4px) rotate(-10deg)}}
+@keyframes unfold{0%{transform:translateY(10px) scale(.955) rotate(-2deg);opacity:.4}}
+@media(max-width:360px),(max-height:610px){
+ #yard #speech .askCat{min-height:35px;padding:2px 8px;gap:2px;font-size:12px}
+ .askCat .postHint{padding:3px 5px}
+ .askCat .wantToy,.postPrize svg{width:26px;height:26px}
+ #sheetBody .postPrize{min-height:36px;padding:2px;gap:4px}
+ #sheetBody .mailGrid{gap:7px 5px}
+ #sheetBody .letterActs>*{min-height:42px}
+}
+@media(orientation:landscape) and (max-height:570px){
+ #sheetBody .letterOpen{display:flex;align-items:center;gap:16px;justify-content:center}
+ .letterPaper{width:min(50%,(100dvh - 100px)*.84);margin:0}
+ .letterActs{min-width:38%;flex-direction:column}
+ #sheetBody .mailGrid{grid-template-columns:repeat(4,1fr)}
+ #sheetBody .walkReport .postPrize,#sheetBody .walkReport .partGift{grid-column:1;grid-row:2}
+ #yard #speech .askCat{font-size:11px;min-height:30px}
+ #speech .postHint{font-size:0;background:none;padding:0}
+}
+@media(orientation:landscape) and (max-width:582px){
+ #speech .postHint{display:none}
+}
+
+#sheetBody .mailNext{display:inline-flex;align-items:center;justify-content:center;gap:3px;font-size:clamp(12px,3.5vw,15px);min-height:44px;background:#ffedda;padding:3px 13px;box-shadow:none;border:0;margin-top:12px}
+.mailNext img{width:38px;height:34px;object-fit:contain}
+.mailNext img.wantToy{width:28px;height:28px}
+.letterOpen:has(.mailNext) .letterPaper{width:min(100%,(100dvh - 251px)*.84)}
+@media(max-height:600px) and (orientation:portrait){
+ #sheetPanel:has(.letterOpen){padding:4px 7px 10px;max-height:96dvh}
+ #sheetPanel:has(.letterOpen) h2{font-size:14px;margin:12px 37px 18px}
+ .letterActs{margin-top:9px}
+ #sheetBody .mailNext{min-height:35px;margin-top:8px;padding-block:1px}
+ .letterOpen:has(.mailNext) .letterPaper{width:min(100%,(100dvh - 189px)*.84)}
+}
+@media(orientation:landscape) and (max-height:570px){
+ #sheetPanel:has(.letterOpen){width:min(98vw,670px);padding:5px 8px 9px;max-height:95dvh}
+ #sheetPanel:has(.letterOpen) h2{font-size:15px;margin:8px 36px 9px}
+ #sheetBody .letterOpen{display:grid;grid-template-columns:46% 52%;gap:6px 2%;align-content:center}
+ .letterPaper,.letterOpen:has(.mailNext) .letterPaper{width:min(100%,(100dvh - 94px)*.84);grid-column:1;grid-row:1/3;margin:auto}
+ .letterActs{grid-column:2;align-self:end;margin:0 6px}
+ #sheetBody .mailNext{grid-column:2;align-self:start;padding:1px 4px;font-size:12px;margin:4px 0}
+ .mailNext img{width:27px}
+}
+
+#sheetBody .wishIntro{font-size:13px}
+.wishIntro .wishPair{display:flex;align-items:center;justify-content:center;border-radius:22px;padding:12px 6px;background:radial-gradient(ellipse at 50% 94%,#fff7df,#ffdcd7)}
+.wishPair>img{width:46%;max-height:150px;object-fit:contain}
+.wishPair span{display:grid;place-items:center;background:#fff9ee;width:26%;aspect-ratio:1;position:relative;border-radius:50%;box-shadow:0 5px #e9907a55}
+.wishPair .wantToy{width:79%;height:auto}
+.wishPair b{position:absolute;right:0;top:-6%;font:900 32px/1 sans-serif;color:#eb3b66;paint-order:stroke fill;-webkit-text-stroke:5px white}
+#sheetBody .wishIntro h3{color:#a13956;margin:14px auto 6px;font-size:clamp(15px,4vw,19px)}
+#sheetBody .wishIntro p{font-size:clamp(12px,3.4vw,15px);margin:8px auto}
+#sheetBody .wishIntro button{display:block;width:96%;min-height:43px;margin:12px auto 4px}
+#sheetBody .wishIntro .sunBtn{min-height:51px;font-size:clamp(17px,4vw,21px)}
+@media(max-height:600px) and (orientation:portrait){
+ .letterOpen:has(.mailNext) .letterPaper{width:min(100%,(100dvh - 207px)*.84)}
+ #sheetPanel:has(.letterOpen) h2{margin-inline:30px 48px}
+ .wishPair>img{max-height:86px}
+ #sheetBody .wishIntro button{margin-block:7px}
+ #sheetBody .wishIntro .sunBtn{min-height:45px}
+ #sheetBody .wishIntro h3{margin:8px auto 0}
+}
+@media(max-height:540px) and (orientation:portrait){
+ #sheetPanel:has(.walkReport){padding:2px 7px 8px;max-height:96dvh}
+ #sheetPanel:has(.walkReport) h2{margin:6px 34px 10px;font-size:16px}
+ #sheetBody .walkReport{gap:3px}
+ #sheetBody .walkReport .dance{display:none}
+ #sheetBody .walkReport .targets div{padding:1px}
+ #sheetBody .walkReport .tally{padding:2px}
+ #sheetBody .walkReport .goNext{margin-block:0}
+ #sheetBody .walkReport .walkActions button{min-height:38px}
+ #sheetBody .walkReport .dailyPrize{padding:1px}
+ #sheetBody .postPrize{margin-inline:4px 42px;font-size:12px;gap:4px}
+ #sheetBody .postPrize b{padding:4px 6px}
+}
+@media(orientation:landscape) and (max-height:570px){
+ #sheetPanel:has(.letterOpen){width:min(100%,670px)}
+ #sheetPanel:has(.wishIntro){width:min(100%,700px)}
+ #sheetPanel:has(.wishIntro) h2{margin:4px 40px 13px;font-size:16px}
+ #sheetBody .wishIntro{display:grid;grid-template-columns:38% 61%;gap:5px 1%;align-items:center}
+ .wishIntro .wishPair{grid-row:1/4}
+ .wishIntro .wishPair>img{width:61%}
+ #sheetBody .wishIntro h3,#sheetBody .wishIntro p{margin:0;font-size:12px}
+ #sheetBody .wishIntro h3{font-size:15px}
+ #sheetBody .wishIntro button{grid-row:4;font-size:14px;margin:0 auto;min-height:40px}
+ #sheetBody .wishIntro .sunBtn{grid-column:2}
+}

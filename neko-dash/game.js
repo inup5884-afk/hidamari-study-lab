@@ -120,7 +120,7 @@
   let mini,miniType='',bonusTaps=0,freeUntil=-1;
   const feel=createTouchFeedback({context:()=>audio,sound:()=>sfxOn&&!simulating,quiet:()=>reducedControl.checked});
   const medalsOf=bits=>'🏅 '+[1,2,4].filter(m=>bits&m).length+'/3';
-  let diary,cards,porch;const bestFor=kind=>garden[kind]||0;
+  let diary,cards,porch,mail;const bestFor=kind=>garden[kind]||0;
   function gameOpen(type){
     unlock();state='mini';miniType=type;
     $('yardDialog').hidden=true;yard.hidden=true;report='';newIds=[];
@@ -184,7 +184,7 @@
     const finish=pattern.finale,stars=finish.stars,starPay=finish.bonus();
     const base=Math.floor(hits/3),earned=walkFish()+starPay;
     let dashLine='';
-    const {extra,news,fresh,mask,newSky,best}=await save.update(()=>{
+    const {extra,news,fresh,mask,newSky,best,delivered}=await save.update(()=>{
       if(walkPace===2){
         const rate=Math.floor(hits*100/times.length);
         garden.dashBest[route]=Math.max(garden.dashBest[route],rate);
@@ -202,7 +202,7 @@
       const old=garden.medals[route],fresh=mask&~old;
       garden.medals[route]|=mask;
       garden.cats.push(...newIds);garden.fish+=earned;garden.record=Math.max(garden.record,group);garden.runs++;
-      return {fresh,mask,newSky,best,...diary.finish('walk')}
+      return {fresh,mask,newSky,best,delivered:mail.finish(pattern),...diary.finish('walk')}
     });
     const total=earned+extra;
     marks.clear();playHud.hidden=true;screens.hidden=true;yard.hidden=false;
@@ -219,7 +219,7 @@
     const stamp=cards.win(route,fresh,newSky);
     sheet(group+'匹でゴール！','<section class="walkReport"><div class="dance">'+
       list.map(i=>'<div>'+portraitOf(i)+(newIds.includes(i)?'<b>NEW</b>':'')+'</div>').join('')+'</div>'+
-      '<h3>'+note+'</h3>'+renderMedals(mask)+
+      mail.result(pattern,delivered,note)+renderMedals(mask)+
       '<div class="tally">成功 '+hits+'　ぴったり '+judge.perfect+'　'+maxCombo+'コンボ<small>'+ (judge.perfect>cleanPerfect?'一度でぴったり '+cleanPerfect+'回':songs[route].title)+'　最高 '+garden.comboBest[route]+'コンボ</small></div>'+
       '<div class="nightScore"><span>星あつめ</span><strong aria-label="星あつめ '+stars+'個">'+starRow+'</strong><span>'+(starPay?'🐟 ＋'+starPay:'次は3つ！')+'</span></div>'+
       '<div class="profit">🐟 ＋'+total+showRibbon()+'<small>通常 '+base+' · ぴったり '+aimPay()+' · 金 '+bonus+' · 虹 '+bonusTaps+' · 星 '+starPay+(extra?' · お題 '+extra:'')+'</small></div>'+
@@ -236,6 +236,7 @@
     $('callKit').hidden=false;$('callPaw').disabled=false;$('callPaw').focus({preventScroll:true});
     $('callPaw').querySelector('img').src=miniIcons[0].toDataURL();
     $('goal').textContent=walkPace===1?(leader===6+route?'仲間を呼ぼう！ 12回成功で合流':rareNames[route]+'に会おう！ 12回成功で登場'):paceInfo[walkPace];
+    mail.prompt(pattern);
     $('walkHelp').textContent='ピンクの肉球を押してね';
     $('pause').disabled=true;$('abortWalk').hidden=false;
     frameTimes[1]=0;frameTimes[3]=0;stage.draw(frameTimes,false,reducedControl.checked,currentLength,true);
@@ -260,15 +261,21 @@
   $('callPaw').addEventListener('pointerdown',e=>{if(e.button===0){e.preventDefault();callFriend()}});
   $('callPaw').addEventListener('click',callFriend);
   $('abortWalk').onclick=gardenHome;
-  // A stray press can be corrected. After two close empty taps, wait
-  // for a short release or a new beat. A successful dash pair never arms this.
+  // Permit a player to correct a double tap. Require sustained empty presses
+  // across beats before suppressing a new press. Never count successful dash pairs.
+  const recentEmpty=[];
+  function trackEmpty(input){
+    if(recentEmpty.length===3)recentEmpty.shift();
+    recentEmpty.push(input);
+    lastEmpty=input;extraTaps++
+  }
   let emptyRun=0,lastEmpty=-Infinity,extraTaps=0,cleanPerfect=0,corrected=false;
   function resetRhythm(){emptyRun=0;lastEmpty=-Infinity;corrected=false}
   function touchBeat(p,x,y){
     const input=clock.inputTime(p),i=judge.cursor;
     if(i>=times.length)return;
-    if(emptyRun>=2&&input-lastEmpty<.40){
-      lastEmpty=input;extraTaps++;
+    if(emptyRun>=2&&input-lastEmpty<.44&&recentEmpty.length===3&&input-recentEmpty[0]<1.56){
+      trackEmpty(input);
       if(Number.isFinite(x))feel.press(x,y);
       $('walkHelp').textContent='ひとやすみ。光ったら1回だけトン！';
       return
@@ -282,7 +289,7 @@
     const song=HidamariMusic.songs[selectedSong];
     const root=440*Math.pow(2,(song.rootMidi-69)/12);
     const px=Number.isFinite(x)?x:marks.x[index],py=Number.isFinite(y)?y:marks.y[index];
-    const target={x:innerWidth*.5,y:innerHeight*.47,perfect:code===1,streak:perfectStreak+1,ringX:marks.x[index],ringY:marks.y[index]};
+    const target={gift:mail.wanted(pattern,index),x:innerWidth*.5,y:innerHeight*.47,perfect:code===1,streak:perfectStreak+1,ringX:marks.x[index],ringY:marks.y[index]};
     const side=(px/innerWidth-.5)*2;
     stage.pat(input,side,gold,reducedControl.checked?null:target);
     feel.press(px,py,gold?'gold':code===1?'great':'good',marks.toys[pattern.toys[index]],combo%8,target,root);
@@ -314,8 +321,10 @@
     const count=garden.cats.length;
     porch.display(newIds);
     $('decor').innerHTML=garden.items.filter(i=>i<3).map(i=>'<span class="item item'+i+'">'+goods[i][2]+'</span>').join('');
-    $('book').textContent='図鑑・絵はがき';$('book').setAttribute('aria-label','ねこ図鑑 '+count+'/12 と 絵はがき');$('fish').textContent='🐟 '+garden.fish+'　おみせ';
+    $('book').textContent='アルバム';$('book').setAttribute('aria-label','ねこ図鑑 '+count+'/12 と 絵はがき');$('fish').textContent='🐟 '+garden.fish+'　おみせ';
     $('speech').textContent=report||(!garden.cats.includes(leader)?nameOf(leader)+'と1回成功で仲間入り！':count>1&&$('lawn').dataset.layout==='all'?'次のおさんぽは、どの子と行く？':!garden.runs?'ねこをなでてみよう。おさんぽは下のボタン！':!cards.has(route)?rareNames[route]+'に会うと絵はがきがもらえるよ！':'みんなを呼んで、絵はがきの主役を選ぼう ♪');
+    mail.badge();
+    if(!report&&garden.cats.includes(leader))mail.hint();else if(report)mail.remind();
     setChallenge();
     $('notice').hidden=saveOK; $('yardDialog').hidden=true;report='';newIds=[];
   }
@@ -353,10 +362,10 @@
     dots.forEach((dot,i)=>dot.classList.toggle('lit',i<charge));
     $('charge').classList.toggle('ready',ready);
     $('bonusText').textContent=next>=times.length?'ゴール！':ready?'金の魚をタップ！':('金の魚まで '+(5-charge)+'回');
-    if(ready){pattern.toys[next]=8;if(walkPace===0)$('bonusText').textContent='金の魚！ どこでもOK'}
+    if(ready){mail.gold(pattern,next);pattern.toys[next]=8;if(walkPace===0)$('bonusText').textContent='金の魚！ どこでもOK'}
   }
   function walkSetup(){
-    resetRhythm();cleanPerfect=extraTaps=0;bonusTaps=0;freeUntil=0;playHud.classList.remove('rainbow','skyRound');$('goal').removeAttribute('aria-label');playHud.classList.add('primed');$('streak').textContent='0 連続';
+    recentEmpty.length=0;resetRhythm();cleanPerfect=extraTaps=0;bonusTaps=0;freeUntil=0;playHud.classList.remove('rainbow','skyRound');$('goal').removeAttribute('aria-label');playHud.classList.add('primed');$('streak').textContent='0 連続';
     $('streak').classList.remove('hot');countNode.nodeValue='';
     bonus=charge=0;prizeUntil=-1;$('prize').hidden=true;
     hits=0;group=1;found=[];rare=false;playHud.classList.remove("partyTime","beatNow");
@@ -400,6 +409,8 @@
     if(group===20&&!playHud.classList.contains("partyTime")){playHud.classList.add("partyTime");queueSound(2);msg="大行進、完成！"}
     if(!msg&&combo&&combo%10===0)msg=combo===10?'★ 10コンボ達成！':combo+'コンボ！ すごい！';
     if(!msg&&precise&&cleanPerfect%3===0)msg='ぴったりボーナス　🐟 ＋1';
+    const gift=mail.caught(pattern,index);
+    if(gift)msg=gift;
     if(msg){arrivalNode.nodeValue=msg;arrivalUntil=time*1000+980;playData.arrival='on'}
     const gap=20-group;
     const left=times.length-index-1;
@@ -443,6 +454,7 @@
       if(dialog.hidden){const top=yard.scrollTop;gardenHome();yard.scrollTop=top}
       else if(dialog.querySelector('[data-buy]'))shop();
       else if(dialog.querySelector('[data-pace]'))routes();
+      else if(dialog.querySelector('.mailGrid'))mail.grid();
       else if(dialog.querySelector('.collection'))catalog();
       else cards.refresh()
     }
@@ -452,7 +464,8 @@
   document.addEventListener('visibilitychange',syncGarden);
   yard.addEventListener('click',async e=>{
     const b=e.target.closest('button');if(!b)return;const d=b.dataset;
-    if(b.id==='gather'){porch.toggle();return}
+    if(mail.act(b))return;
+    if(b.id==='gather'){porch.toggle();if($('lawn').dataset.layout==='duo')mail.hint();return}
     if('practice'in d){
       walking=false;state='garden';report='';document.body.classList.remove('walk');
       porch.lesson(sheet,true);return
@@ -465,6 +478,7 @@
     else if(b.id==='echoMini')gameOpen('echo');
     else if('encore'in d)gameOpen(miniType);
     else if(b.id==='walkNow'||'repeat'in d)startWalk();
+    else if(b.id==='sheetClose'&&dialog.querySelector('[data-return-score]'))mail.back();
     else if(b.id==='sheetClose'||'return'in d)goBack();
     else if(b.id==='route')routes();
     else if('pace'in d){await save.update(()=>{garden.pace=+d.pace});if(!dialog.hidden&&state==='garden')routes()}
@@ -492,7 +506,7 @@
     else if('pet'in d){
       const i=+d.pet;unlock();const rect=b.getBoundingClientRect();
       if(porch.pet(b,i)){
-        await save.update(()=>{diary.pet(i)});return
+        await save.update(()=>{diary.pet(i)});mail.remind();return
       }
       leader=i;porch.pick(b,i);
       $('speech').textContent=nameOf(i)+'が次のおさんぽの先頭だよ！';
@@ -537,7 +551,7 @@
     times=pattern.times;
     if(walking){
       const root=440*Math.pow(2,(HidamariMusic.songs[selectedSong].rootMidi-69)/12);
-      pattern.finale=createStarFinish(pattern,feel,()=>reducedControl.checked,root);meter(0)
+      pattern.finale=createStarFinish(pattern,feel,()=>reducedControl.checked,root);mail.start(pattern,leader);meter(0)
     }
     nonFeverNotes=pattern.enabled.slice();
     currentLength=chart.lengthBeats*pattern.beat;
@@ -611,8 +625,8 @@
       accepted=true
     }
     if(!accepted&&judge.cursor<times.length){
-      emptyRun=input-lastEmpty<.46?emptyRun+1:1;lastEmpty=input;
-      corrected=true;extraTaps++;
+      emptyRun=input-lastEmpty<.46?emptyRun+1:1;trackEmpty(input);
+      corrected=true;
       missedPress(input,x,y);
       if(emptyRun>=2)$('walkHelp').textContent='輪が光ったら1回ずつトン！'
     }
@@ -701,7 +715,7 @@
     if(testJudgements)testJudgements(index,code,combo,earned,boosted,friend);
   }
   function stopSource(){if(source){try{source.stop()}catch(_){}source=null}for(const o of countSources){try{o.stop()}catch(_){}const i=sfxSources.indexOf(o);if(i>=0)sfxSources.splice(i,1)}countSources=[]}
-  function pause(){if(state!=='play'||!clock)return;feel.stop();stageDirty=true;stage.freeze();clock.pause(performance.now());judge.resetInput();emptyRun=0;lastEmpty=-Infinity;if(clock.savedPosition<0)clock.savedPosition=0;stopPump();clearSounds();stopSource();state='paused';sfx('pause');$('pauseOverlay').hidden=false;countNode.nodeValue='';requestFrame()}
+  function pause(){if(state!=='play'||!clock)return;feel.stop();stageDirty=true;stage.freeze();clock.pause(performance.now());judge.resetInput();emptyRun=0;lastEmpty=-Infinity;recentEmpty.length=0;if(clock.savedPosition<0)clock.savedPosition=0;stopPump();clearSounds();stopSource();state='paused';sfx('pause');$('pauseOverlay').hidden=false;countNode.nodeValue='';requestFrame()}
   function interrupt(){if(state==='loading'){$('readyLabel').hidden=true;showSongs()}else if(state==='resuming'){playbackToken++;clearSounds();stopSource();stage.freeze();judge.resetInput();clock.pause(performance.now());state='paused';stageDirty=true;$('pauseOverlay').hidden=false;countNode.nodeValue='';requestFrame()}else pause()}
   $('pause').onclick=interrupt;
   $('resume').onclick=async()=>{if(state!=='paused')return;const token=++playbackToken;state='resuming';stageDirty=true;requestFrame();try{await audio.resume();await sfxReady;if(token!==playbackToken)return;clock.sync();const when=audio.currentTime+2.8;clock.resume(when);countSound(when,2);const next=await playMusic(when,clock.savedPosition);if(token!==playbackToken){next.stop();return}source=next;sfx('resume');$('pauseOverlay').hidden=true;state='play';startPump();lastCount=-1;requestFrame()}catch(e){if(token===playbackToken){stopSource();clearSounds();clock.pause(performance.now());state='paused';showError(e)}}};
@@ -831,7 +845,7 @@
   function syncMotion(){stageDirty=true;requestFrame();screen.setReducedMotion(reducedControl.checked);document.body.classList.toggle('reduced-motion',reducedControl.checked)}
   reducedControl.addEventListener('change',syncMotion);syncMotion();
   async function readJson(path){
-    const response=await fetch(path+(/^(art\/(plush|faces)|ui\/cats)\.json$/.test(path)?'?v=0.15.0':''));
+    const response=await fetch(path+(/^(art\/(plush|faces)|ui\/cats)\.json$/.test(path)?'?v=0.16.0':''));
     if(!response.ok)throw Error(path);
     return response.json();
   }
@@ -907,6 +921,19 @@
     miniIcons=HidamariMarks.toyAtlas();
     porch=createVeranda({garden,nameOf,stage:()=>stage,feel,icons:()=>miniIcons,quiet:()=>reducedControl.checked,unlock});
     cards=createPostcards({garden,songs,nameOf,stage,sheet,feel});
+    mail=createCatMail({garden,save,icons:miniIcons,portraits:stage.portraits,nameOf,feel,sheet,tabs:cards.tab,restore:cards.thumbnails,
+      select:async id=>{
+        const origin=$('sheetBody').firstElementChild;
+        const changed=await save.update(()=>{
+          if(!garden.cats.includes(id))return false;
+          garden.leader=id;return true
+        });
+        if(changed&&origin===$('sheetBody').firstElementChild&&['garden','results'].includes(state)){
+          porch.single();
+          if(state==='results'&&walking&&!wantsPractice())route=suggestRoute();
+          report='';gardenHome()
+        }
+      }});
     diary=createDiary({garden,stage,miniIcons,feel,save,sheet,gardenHome,countMedals});
     mini=createGardenGames({collection:()=>garden.cats,catName:nameOf,root:$('arcade'),feel,portraits:stage.portraits,icons:miniIcons,sfx,quiet:()=>reducedControl.checked,getBest:bestFor,finish:miniFinish,leave:gardenHome});
     $('loadingCats').hidden=true;

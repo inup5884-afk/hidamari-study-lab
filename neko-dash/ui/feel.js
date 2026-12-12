@@ -55,7 +55,11 @@ function createTouchFeedback({context, sound, quiet}) {
         note(root*2,.057,.24,1.01,.102)
       }
       if(dest?.hand&&strong&&!bonus)note(root*(run?2.5:2),.043,.179,1.013,.205);
-      haptic(strong,bonus||run)
+      if(dest?.gift){
+        note(root*1.25,.063,.24,1.005,.113);
+        note(root*1.875,.052,.32,1.005,.188)
+      }
+      haptic(strong,bonus||run||dest?.gift)
     }
     previousNote=now;
     if(particles.length>=limit)particles.shift();
@@ -144,11 +148,11 @@ function createTouchFeedback({context, sound, quiet}) {
             const a=i*Math.PI*2/(d.double?10:6)+.4,len=(d.double?54:31)*radius;
             star(d.x+Math.cos(a)*len,d.y+Math.sin(a)*len*.81,(1-impact)*8,confetti[i%5])
           }
-          if(d.perfect||d.double){
+          if(d.perfect||d.double||d.gift){
             const s=Math.sin(Math.PI*Math.min(.97,impact*1.35))**.38;
             const hx=d.x+(d.double?1:d.hand)*radius*(d.double?44:25);
             const hy=d.y-14-18*radius;
-            g.save();g.translate(hx,hy);g.rotate(.18*d.hand);g.scale(s,s);
+            g.save();g.translate(hx,hy);g.rotate(.18*d.hand);g.scale(s*(d.gift?1.37:1),s*(d.gift?1.37:1));
             g.lineWidth=2.8;g.fillStyle=d.double?'#ffbf35':'#ff7190';g.strokeStyle='#fff9ea';g.lineJoin='round';
             g.beginPath();g.moveTo(0,10);g.bezierCurveTo(-23,-5,-6,-15,0,-6);g.bezierCurveTo(7,-15,22,-5,0,10);g.stroke();g.fill();g.restore()
           }

@@ -15,7 +15,10 @@ function createPostcards({garden,songs,nameOf,stage,sheet,feel}){
   const has=i=>!!(garden.medals[i]&1);
   const nightReady=i=>has(i)&&garden.starBest[i]===5;
   const count=()=>garden.medals.filter(v=>v&1).length;
-  const tab=cards=>'<nav class="tabrow travelTabs"><button data-collection aria-pressed="'+!cards+'">ねこ図鑑 '+garden.cats.length+'/12</button><button data-album aria-pressed="'+cards+'">絵はがき '+count()+'/6</button></nav>';
+  const tab=active=>'<nav class="tabrow travelTabs">'+
+    [['collection','ねこ図鑑',garden.cats.length,12,false],['album','絵はがき',count(),6,true],
+     ['mailbox','お手紙',garden.gifts.filter(n=>n===3).length,12,'mail']]
+    .map(([attr,label,got,total,key])=>'<button data-'+attr+' aria-pressed="'+(active===key)+'"><b>'+label+'</b><span>'+got+'/'+total+'</span></button>').join('')+'</nav>';
   const read=src=>{const image=new Image();image.src=src;return image};
   const cats=stage.portraits.map(read),pins=stage.pins.map(read);
   const tau=Math.PI*2;

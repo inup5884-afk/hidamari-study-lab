@@ -31,13 +31,16 @@
   async function pngFromSvg(source) {
     const clone=source.cloneNode(true);
     clone.setAttribute('xmlns',NS);clone.setAttribute('width',520);clone.setAttribute('height',1000);
+    const assets=new Map();
     for(const image of clone.querySelectorAll('image')) {
       const href=image.getAttribute('href') || image.getAttributeNS('http://www.w3.org/1999/xlink','href');
       if(!href || href.startsWith('data:')) continue;
-      const response=await fetch(new URL(href,document.baseURI));
-      if(!response.ok) throw new Error('image unavailable');
-      const data=await blobData(await response.blob());
-      image.setAttribute('href',data);
+      if(!assets.has(href)){
+        const response=await fetch(new URL(href,document.baseURI));
+        if(!response.ok) throw new Error('image unavailable');
+        assets.set(href,await blobData(await response.blob()));
+      }
+      image.setAttribute('href',assets.get(href));
       image.removeAttributeNS('http://www.w3.org/1999/xlink','href');
     }
     const url=URL.createObjectURL(new Blob([new XMLSerializer().serializeToString(clone)],{type:'image/svg+xml;charset=utf-8'}));
@@ -56,8 +59,8 @@
   function init() {
     const wardrobe=document.getElementById('wardrobe');
     if(!wardrobe || document.getElementById('galleryOpen')) return;
-    const open=make('button','gallery-open','🎨 キャラギャラリー'); open.id='galleryOpen';open.type='button';
-    wardrobe.after(open);
+    const open=make('button','gallery-open','ギャラリー'); open.id='galleryOpen';open.type='button';
+    wardrobe.parentElement.querySelector('.prize-header').append(open);
     const dialog=make('dialog','gallery-dialog'); dialog.id='galleryDialog';
     dialog.setAttribute('aria-labelledby','galleryTitle');
     const head=make('header','gallery-header');
@@ -70,7 +73,7 @@
     const save=make('button','gallery-save','アルバムに保存'), dl=make('button','gallery-download','PNGをダウンロード');
     save.type=dl.type='button'; actions.append(save,dl);
     const list=make('div','gallery-list');
-    content.append(make('p','gallery-intro','いまの キャラを えにして のこそう！'),preview,choices,actions,status,make('h3','gallery-list-title','保存した え'),list);
+    content.append(make('p','gallery-intro','保存した姿でポートレートを作ろう！'),preview,choices,actions,status,make('h3','gallery-list-title','保存した え'),list);
     dialog.append(head,content); document.body.append(dialog);
     let pose, wardrobeState, portrait;
     let objectUrls=[];
@@ -109,17 +112,19 @@
     save.onclick=()=>void perform(true);dl.onclick=()=>void perform(false);
     open.onclick=()=>{
       const s=state(), lv=level(s);
-      if(lv<6){open.textContent='🔒 キャラギャラリー（勉強 Lv.6）';return}
+      if(lv<6)return;
       if(!window.DressArt?.portrait || !Array.isArray(window.CatRoom?.poses)){open.textContent='ギャラリーを準備できませんでした';return}
-      open.textContent='🎨 キャラギャラリー'; wardrobeState=window.StudyProgress.readWardrobe(s);
-      const poses=window.CatRoom.poses;pose=poses.find(p=>lv>=p.level)||poses[0];
+      open.textContent='ギャラリー'; wardrobeState=window.StudyProgress.readWardrobe(s);
+      const poses=window.CatRoom.poses;let currentPose;
+      try{currentPose=localStorage.getItem('hidamari.pose.'+wardrobeState.character)}catch{}
+      pose=poses.find(p=>p.id===currentPose&&lv>=p.level)||poses[0];
       if(!pose){open.textContent='ポーズを準備できませんでした';return}
       choices.replaceChildren();
       for(const p of poses){const b=make('button','gallery-pose',p.name+(lv<p.level?` 🔒Lv.${p.level}`:''));b.type='button';b.dataset.pose=p.id;b.disabled=lv<p.level;b.onclick=()=>{pose=p;draw()};choices.append(b)}
       status.textContent='';draw();dialog.showModal();void renderList();
     };
     dialog.addEventListener('close',clearUrls);
-    const update=()=>{try{open.textContent=level(state())<6?'🔒 キャラギャラリー（勉強 Lv.6）':'🎨 キャラギャラリー'}catch{}};
+    const update=()=>{try{open.disabled=level(state())<6;open.textContent=open.disabled?'🔒 ギャラリー Lv.6':'ギャラリー'}catch{}};
     new MutationObserver(update).observe(document.getElementById('rewardsScreen'),{attributes:true,attributeFilter:['hidden']});update();
   }
   if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init,{once:true});else init();

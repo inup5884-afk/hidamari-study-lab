@@ -42,10 +42,15 @@
       hair: Object.freeze([3, 7, 10, 15]),
       outfit: Object.freeze([3, 5, 6, 7, 8, 9, 10, 11, 12, 13]),
       color: Object.freeze([3, 3, 4, 6, 8, 10, 12, 14])
+    }),
+    luna: Object.freeze({
+      hair: Object.freeze([10, 14, 18, 22]),
+      outfit: Object.freeze([10, 11, 12, 13, 14, 15, 16, 17, 18, 19]),
+      color: Object.freeze([10, 10, 11, 13, 15, 17, 19, 21])
     })
   });
   function isWardrobeCharacter(character) {
-    return character === 'cat' || character === 'girl';
+    return character === 'cat' || character === 'girl' || character === 'luna';
   }
   function validWardrobeIndex(index, levels) {
     return Number.isInteger(index) && index >= 0 && index < levels.length;
@@ -63,18 +68,19 @@
     const level = levelFromExperience(sanitizeExperienceTotal(state?.experienceTotal));
     const legacy = state?.roomLook;
     const legacyGirl = isValidRoomLook(legacy) && legacy !== DEFAULT_ROOM_LOOK && level >= ROOM_LOOK_LEVEL[legacy];
-    const character = (stored ? stored.character === 'girl' : legacyGirl) && level >= WARDROBE_LEVELS.girl.hair[0] ? 'girl' : 'cat';
+    const character = stored?.character === 'luna' && level >= WARDROBE_LEVELS.luna.hair[0] ? 'luna'
+      : (stored ? stored.character === 'girl' : legacyGirl) && level >= WARDROBE_LEVELS.girl.hair[0] ? 'girl' : 'cat';
     const unlockedIndex = (index, levels) => validWardrobeIndex(index, levels) && level >= levels[index] ? index : 0;
     const readPick = (id, legacyOutfit = 0) => ({
       hair: unlockedIndex(stored?.[id]?.hair, WARDROBE_LEVELS[id].hair),
       outfit: unlockedIndex(stored ? stored[id]?.outfit : legacyOutfit, WARDROBE_LEVELS[id].outfit),
       color: unlockedIndex(stored?.[id]?.color, WARDROBE_LEVELS[id].color)
     });
-    return {character, cat: readPick('cat'), girl: readPick('girl', legacyGirl && legacy === 'sakura' ? 1 : 0)};
+    return {character, cat: readPick('cat'), girl: readPick('girl', legacyGirl && legacy === 'sakura' ? 1 : 0), luna: readPick('luna')};
   }
   function roomLookForWardrobe(wardrobe) {
     if (wardrobe.character === 'cat') return 'cat';
-    return wardrobe.girl.outfit === 1 ? 'sakura' : 'lilac';
+    return wardrobe[wardrobe.character].outfit === 1 ? 'sakura' : 'lilac';
   }
   function readRoomLook(state) {
     return roomLookForWardrobe(readWardrobe(state));
@@ -551,7 +557,8 @@
     if (state.roomLook !== undefined && !isValidRoomLook(state.roomLook)) return false;
     if (state.wardrobe !== undefined && (!isObject(state.wardrobe) || !isWardrobeCharacter(state.wardrobe.character) ||
       !validWardrobePick('cat', state.wardrobe.cat?.hair, state.wardrobe.cat?.outfit, state.wardrobe.cat?.color) ||
-      !validWardrobePick('girl', state.wardrobe.girl?.hair, state.wardrobe.girl?.outfit, state.wardrobe.girl?.color))) return false;
+      !validWardrobePick('girl', state.wardrobe.girl?.hair, state.wardrobe.girl?.outfit, state.wardrobe.girl?.color) ||
+      state.wardrobe.luna !== undefined && !validWardrobePick('luna', state.wardrobe.luna?.hair, state.wardrobe.luna?.outfit, state.wardrobe.luna?.color))) return false;
     if (state.quizStage !== undefined && !isValidQuizStageId(state.quizStage)) return false;
     if (state.accessory !== undefined && typeof state.accessory !== 'string') return false;
     if (state.itemProgress !== undefined && !entriesMatch(state.itemProgress, row =>

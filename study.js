@@ -2343,7 +2343,17 @@
     accessorySelectBusy=true;try{const result=await window.StudyProgress.setAccessory(id,stars,{expectedGen:window.StudyProgress.currentGen()});if(result&&result.ok){progressRead=window.StudyProgress.read();syncAccessoryAppearance();renderRewardsScreen()}}finally{accessorySelectBusy=false}
   }
   function syncHomeCharacter(){
-    root.classList.toggle('girl-home',window.StudyProgress.readWardrobe(window.StudyProgress.read().state).character==='girl');
+    const wardrobe=window.StudyProgress.readWardrobe(window.StudyProgress.read().state);
+    root.classList.toggle('girl-home',wardrobe.character==='girl');
+    root.classList.toggle('luna-home',wardrobe.character==='luna');
+    for(const id of ['titleMenu','modeMenu','subjectMenu']){
+      const art=$(id).querySelector('.home-art');
+      let overlay=art.querySelector('.home-luna');
+      if(wardrobe.character!=='luna') { overlay?.remove(); continue; }
+      if(!overlay){overlay=document.createElement('div');overlay.className='home-luna';overlay.setAttribute('aria-hidden','true');art.append(overlay)}
+      const {hair,outfit,color}=wardrobe.luna;
+      overlay.replaceChildren(window.DressArt.draw('luna',hair,outfit,'wave',color));
+    }
   }
   syncHomeCharacter();
   function renderLooks(){

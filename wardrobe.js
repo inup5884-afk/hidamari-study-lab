@@ -1,8 +1,8 @@
 (() => {
-  const say = (key) => ({cat:'\u7537\u306e\u5b50',girl:'\u5973\u306e\u5b50',hair:'\u9aea\u578b',outfit:'\u8863\u88c5',color:'\u9aea\u8272'}[key] || key);
+  const say = (key) => ({cat:'ソル',girl:'セレナ',luna:'ルナ',hair:'\u9aea\u578b',outfit:'\u8863\u88c5',color:'\u9aea\u8272'}[key] || key);
   const names = () => window.DressArt?.names || {};
   const levels = () => window.StudyProgress?.WARDROBE_LEVELS || {};
-  const lengthFor = (character, kind) => names()[character]?.[kind]?.length || (kind === 'color' ? 5 : character === 'cat' ? 10 : kind === 'hair' ? 4 : 10);
+  const lengthFor = (character, kind) => names()[character]?.[kind]?.length || (kind === 'color' ? 8 : character === 'cat' ? 10 : kind === 'hair' ? 4 : 10);
   const minLevelFor = (character, kind, index) => {
     const arr = levels()[character]?.[kind];
     const value = Array.isArray(arr) ? Number(arr[index]) : 1;
@@ -21,12 +21,13 @@
     container.replaceChildren();
     const experience = window.StudyProgress?.experienceLevelView(state?.experienceTotal || 0) || {level:1};
     const currentLevel = Number.isInteger(experience.level) ? experience.level : 1;
-    const savedWardrobe = window.StudyProgress?.readWardrobe(state) || {character:'cat',cat:{hair:0,outfit:0},girl:{hair:0,outfit:0}};
+    const savedWardrobe = window.StudyProgress?.readWardrobe(state) || {character:'cat',cat:{hair:0,outfit:0,color:0},girl:{hair:0,outfit:0,color:0},luna:{hair:0,outfit:0,color:0}};
     const saved = {
       cat:{hair:safeIndex(savedWardrobe.cat?.hair,lengthFor('cat','hair')),outfit:safeIndex(savedWardrobe.cat?.outfit,lengthFor('cat','outfit')),color:safeIndex(savedWardrobe.cat?.color,lengthFor('cat','color'))},
-      girl:{hair:safeIndex(savedWardrobe.girl?.hair,lengthFor('girl','hair')),outfit:safeIndex(savedWardrobe.girl?.outfit,lengthFor('girl','outfit')),color:safeIndex(savedWardrobe.girl?.color,lengthFor('girl','color'))}
+      girl:{hair:safeIndex(savedWardrobe.girl?.hair,lengthFor('girl','hair')),outfit:safeIndex(savedWardrobe.girl?.outfit,lengthFor('girl','outfit')),color:safeIndex(savedWardrobe.girl?.color,lengthFor('girl','color'))},
+      luna:{hair:safeIndex(savedWardrobe.luna?.hair,lengthFor('luna','hair')),outfit:safeIndex(savedWardrobe.luna?.outfit,lengthFor('luna','outfit')),color:safeIndex(savedWardrobe.luna?.color,lengthFor('luna','color'))}
     };
-    let character = savedWardrobe.character === 'girl' ? 'girl' : 'cat';
+    let character = ['cat','girl','luna'].includes(savedWardrobe.character) ? savedWardrobe.character : 'cat';
     let savedCharacter = character;
     let selection = {...saved[character]};
     let tab = 'hair';
@@ -60,7 +61,7 @@
       const restore=[switcher,tabs,grid].find(group=>group.contains(focused));
       const focusIndex=restore?[...restore.children].indexOf(focused):-1;
       switcher.replaceChildren();
-      for (const id of ['cat','girl']) {
+      for (const id of ['cat','girl','luna']) {
         const button=node('button','wardrobe-character',say(id));
         button.type='button';button.setAttribute('aria-pressed',String(character===id));
         button.addEventListener('click',()=>{if(character===id)return;character=id;selection={...saved[id]};statusText='';update()});

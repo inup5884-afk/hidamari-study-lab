@@ -3,6 +3,7 @@
   const names={
     cat:{hair:['ふわふわ','スパイク','センター分け','星のピン','くせっ毛','ちょんまげ','流し前髪','マッシュ','ヘアバンド','三つ編み'],
       outfit:['黒パーカー','スポーツ','白ニット','ブレザー','サロペット','スタジャン','冒険家','花火の浴衣','白の王子','星の魔法使い'],color:colors},
+    luna:{hair:['ローズカール','ボブ','リボンツイン','編み込み'],outfit:['紫パーカー','桜の和風ドレス','セーラー服','サロペット','スポーツ','森のカフェ','花の浴衣','雪のコート','白の姫','星の魔法使い'],color:colors},
     girl:{hair:['サイドポニー','ボブ','ツインテール','編み込み'],
       outfit:['紫パーカー','桜の和風ドレス','セーラー服','サロペット','スポーツ','森のカフェ','花の浴衣','雪のコート','白の姫','星の魔法使い'],color:colors}
   };
@@ -24,7 +25,10 @@
   }
   function head(id,i,color){
     let image;
-    if(id==='girl'){
+    if(id==='luna'){
+      const left=i%2*627,top=i<2?0:627;
+      image=sprite('luna-hair',1254,1254,left+359,top+480,left,top,627,627,.68,260,350);
+    }else if(id==='girl'){
       const [cx,cy,left,top]=[[300,1044,8,622],[922,455,655,10],[337,445,8,10],[929,1050,655,622]][i];
       image=sprite('girl-hair',1254,1254,cx,cy,left,top,590+(left===8?46:0),600,.77,260,350);
     }else{
@@ -50,6 +54,7 @@
     return group;
   }
   function body(id,i){
+    if(id==='luna')id='girl';
     const girl=id==='girl',j=i%5,top=i<5?0:510;
     const cx=(girl?[183,490,776,1078,1383]:[173,468,766,1063,1364])[j]-(girl&&top?7:0);
     const collar=girl?(top?540:55):(top?584:100);
@@ -81,12 +86,16 @@
   }
   function custom(w){
     const pick=w[w.character];
-    return pick.hair!==0||pick.color!==0||pick.outfit>(w.character==='cat'?0:1);
+    return w.character==="luna"||pick.hair!==0||pick.color!==0||pick.outfit>(w.character==='cat'?0:1);
   }
   function reaction(w,happy){
     const {hair,outfit,color}=w[w.character];
     const portrait=draw(w.character,hair,outfit,'wave',color);
     portrait.setAttribute('viewBox','35 0 450 450');
+    if(w.character==='luna'){
+      if(!happy)portrait.append(svg('path',{d:'M235 296Q261 303 285 296L284 331H235Z',fill:'#ffe8e7'}),svg('path',{d:'M246 316Q260 304 274 316',stroke:'#893e45','stroke-width':3,fill:'none'}));
+      return portrait;
+    }
     const girl=w.character==='girl';
     const y=girl?324:315;
     const mood=svg('g',{transform:'translate(260 '+y+')'});

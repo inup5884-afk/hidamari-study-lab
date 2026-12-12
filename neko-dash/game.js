@@ -250,8 +250,10 @@
     const root=440*Math.pow(2,(song.rootMidi-69)/12);
     const px=Number.isFinite(x)?x:marks.x[index],py=Number.isFinite(y)?y:marks.y[index];
     const target={x:innerWidth*.5,y:innerHeight*.47,perfect:code===1,streak:perfectStreak+1,ringX:marks.x[index],ringY:marks.y[index]};
+    const side=(px/innerWidth-.5)*2;
+    stage.pat(input,side,gold,reducedControl.checked?null:target);
     feel.press(px,py,gold?'gold':code===1?'great':'good',marks.toys[pattern.toys[index]],combo%8,target,root);
-    stage.pat(input,(px/innerWidth-.5)*2,gold);
+
     if(!reducedControl.checked){feel.spring($('streak'),code===1?.93:.5);if(!gold)feel.spring(dots[charge],1.42)}
     if(magic)feel.spring($('loot'),.55)
   }
@@ -280,7 +282,7 @@
     porch.display(newIds);
     $('decor').innerHTML=garden.items.filter(i=>i<3).map(i=>'<span class="item item'+i+'">'+goods[i][2]+'</span>').join('');
     $('book').textContent='図鑑・絵はがき';$('book').setAttribute('aria-label','ねこ図鑑 '+count+'/12 と 絵はがき');$('fish').textContent='🐟 '+garden.fish+'　おみせ';
-    $('speech').textContent=report||(count>1&&$('lawn').dataset.layout==='all'?'次のおさんぽは、どの子と行く？':!garden.runs?'輪が光ったらタップ！ なかまを集めよう':!cards.has(route)?rareNames[route]+'に会うと絵はがきがもらえるよ！':'みんなを呼んで、絵はがきの主役を選ぼう ♪');
+    $('speech').textContent=report||(count>1&&$('lawn').dataset.layout==='all'?'次のおさんぽは、どの子と行く？':!garden.runs?'ねこをなでてみよう。おさんぽは下のボタン！':!cards.has(route)?rareNames[route]+'に会うと絵はがきがもらえるよ！':'みんなを呼んで、絵はがきの主役を選ぼう ♪');
     setChallenge();
     $('notice').hidden=saveOK; $('yardDialog').hidden=true;report='';newIds=[];
   }
@@ -444,6 +446,9 @@
     }
     else if('pet'in d){
       const i=+d.pet;unlock();const rect=b.getBoundingClientRect();
+      if(porch.pet(b,i)){
+        await save.update(()=>{diary.pet(i)});return
+      }
       if(i<6){leader=i;porch.pick(b,i)}
       $('speech').textContent=nameOf(i)+(i<6?'が次のおさんぽの先頭だよ！':'「にゃ〜ん、だいすき！」');
       sfx('meow');feel.spring(b);feel.press(rect.left+rect.width/2,rect.top+rect.height*.44,'great',miniIcons[3],i);
@@ -749,6 +754,12 @@
     }else if(state!=='paused'&&state!=='resuming'){frameTimes[1]=0;marks?.clear()}
     const paused=state==='paused'||state==='resuming', frozen=paused||state==='play'&&!playing;
     if(paused&&!stageDirty){frameDelta[0]=0;return}
+    if(walking&&playing&&stage.look){
+      const next=judge.cursor;
+      const distance=next<times.length?times[next]-frameTimes[1]:Infinity;
+      const focus=distance<.42?Math.min(1,(.42-distance)*5):0;
+      stage.look(focus&&Number.isFinite(marks.x[next])?focus*(2*marks.x[next]/innerWidth-1):0)
+    }
     stage.draw(frameTimes,playing,reduced,currentLength,frozen);
     if(state==='play'||state==='finishing'||paused&&stageDirty){
       const stumble=stage.stumbling(frameTimes);
@@ -768,7 +779,7 @@
   function syncMotion(){stageDirty=true;requestFrame();screen.setReducedMotion(reducedControl.checked);document.body.classList.toggle('reduced-motion',reducedControl.checked)}
   reducedControl.addEventListener('change',syncMotion);syncMotion();
   async function readJson(path){
-    const response=await fetch(path+(/^(art\/(plush|faces)|ui\/cats)\.json$/.test(path)?'?v=0.13.0':''));
+    const response=await fetch(path+(/^(art\/(plush|faces)|ui\/cats)\.json$/.test(path)?'?v=0.14.0':''));
     if(!response.ok)throw Error(path);
     return response.json();
   }

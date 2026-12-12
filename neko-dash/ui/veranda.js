@@ -7,6 +7,75 @@ function createVeranda({garden,nameOf,stage,feel,icons,quiet,unlock}) {
   const first=id=>'<img src="'+paths[id]+'" alt="'+nameOf(id)+'">';
   const pin=()=>garden.wear<3?'':'<img class="pin" alt="" src="'+stage().pins[garden.wear-3]+'">';
   const avatar=i=>'<img src="'+stage().portraits[i]+'" alt="'+nameOf(i)+'">';
+  let stroke=null,ignore=null,timer=0,serial=0,side=1;
+  const petPics=window.hidamariHappy||Array.from({length:6},(_,i)=>'art/pet-'+i+'.webp');
+  function preparePet(id){
+    stroke=null;ignore=null;clearTimeout(timer);serial++;
+    const button=lawn.querySelector('.host');
+    if(!button)return;
+    const image=button.querySelector('img'),smile=new Image();
+    button.setAttribute('aria-label',image.alt+'をなでる');
+    image.draggable=false;
+    smile.className='petSmile';smile.alt='';smile.draggable=false;
+    smile.style.maskImage='url("'+paths[id]+'")';
+    smile.onload=()=>button.classList.add('canSmile');
+    smile.src=petPics[id];image.after(smile);
+  }
+  function love(button){
+    if(quiet()||button.querySelectorAll('.petHeart').length>=4)return;
+    const heart=document.createElement('i');heart.className='petHeart';
+    heart.setAttribute('aria-hidden','true');heart.textContent='♥';
+    heart.style.left=side>0?'87%':'20%';heart.style.top=side>0?'12%':'19%';
+    button.append(heart);
+    const anim=heart.animate([{opacity:0,transform:'scale(.42)'},{opacity:1,transform:'translate(0,-6px) scale(1.13)',offset:.24},{opacity:1,transform:'translate('+(side*7)+'px,-14px) scale(.91)',offset:.66},{opacity:0,transform:'translate('+(side*13)+'px,-26px) scale(.69)'}],{duration:735,easing:'ease-out'});
+    anim.onfinish=()=>heart.remove();side=-side
+  }
+  function pleased(button){
+    button.classList.add('purring');
+    clearTimeout(timer);timer=setTimeout(()=>button.classList.remove('purring'),1350);
+  }
+  function pet(button,id){
+    if(!button.classList.contains('host'))return false;
+    const tick=++serial;
+    const replies=['ゴロゴロ…♪','そこ、きもちいいにゃ','もっとなでてにゃ','にゃ〜ん ♪','だいすき！'];
+    const idx=garden.diary.pats>=5?tick%5:garden.diary.pats;
+    speech.textContent=nameOf(id)+'「'+replies[idx]+'」';
+    pleased(button);love(button);feel.purr(id);
+    return true
+  }
+  // A stroke can continue across the fur. A stationary touch uses the native
+  // click, including assistive technology and keyboard activation.
+  lawn.addEventListener('pointerdown',e=>{
+    if(!e.isPrimary||e.button!==0)return;
+    ignore=null;
+    const b=e.target.closest('.host');if(!b)return;
+    unlock();
+    stroke={id:e.pointerId,b,x:e.clientX,y:e.clientY,path:0,last:-Infinity,active:false};
+    try{b.setPointerCapture(e.pointerId)}catch{}
+  });
+  lawn.addEventListener('pointermove',e=>{
+    const st=stroke;if(!st||e.pointerId!==st.id)return;
+    const r=st.b.getBoundingClientRect();
+    const dist=Math.hypot(e.clientX-st.x,e.clientY-st.y);
+    st.x=e.clientX;st.y=e.clientY;
+    if(st.x<r.left||st.x>r.right||st.y<r.top||st.y>r.bottom){st.path=0;return}
+    st.path+=dist;
+    if(st.active)pleased(st.b);
+    if(st.path<(st.active?34:14)||performance.now()-st.last<465)return;
+    st.active=true;st.last=performance.now();st.path=0;
+    st.b.click()
+  });
+  function finishStroke(e){
+    if(stroke?.id!==e.pointerId)return;
+    if(stroke.active)ignore={b:stroke.b,until:performance.now()+450};
+    stroke=null
+  }
+  for(const kind of ['pointerup','pointercancel','lostpointercapture'])lawn.addEventListener(kind,finishStroke);
+  lawn.addEventListener('click',e=>{
+    if(e.detail&&ignore&&ignore.b===e.target.closest('.host')&&performance.now()<ignore.until){
+      ignore=null;e.stopPropagation();e.preventDefault()
+    }
+  },true);
   function display(fresh=[]){
     const cats=garden.cats,leader=garden.leader;
     if(cats.length===1)group=false;
@@ -26,6 +95,7 @@ function createVeranda({garden,nameOf,stage,feel,icons,quiet,unlock}) {
       const friend=lawn.querySelector('#catGuide img');
       friend.onerror=()=>{friend.hidden=true}
     }
+    preparePet(leader)
   }
   function toggle(){
     group=!group;display();
@@ -70,5 +140,5 @@ function createVeranda({garden,nameOf,stage,feel,icons,quiet,unlock}) {
     tap.onclick=e=>{if(!e.detail)attempt(e)};
     requestAnimationFrame(loop)
   }
-  return {display,toggle,pick,lesson}
+  return {display,toggle,pick,lesson,pet}
 }

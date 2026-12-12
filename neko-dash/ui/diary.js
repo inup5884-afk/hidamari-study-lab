@@ -12,7 +12,7 @@ function createDiary({garden,stage,miniIcons,feel,save,sheet,gardenHome,countMed
     ['おそろい','ペア探しで全組発見',garden.pair>=6],
     ['漁師さん','キャッチで15点',garden.catch>=15],
     ['毛糸の達人','つなぐで50点',garden.link>=50],
-    ['なかよし','庭のねこを5回タップ',d.pats>=5],
+    ['なかよし','お庭でねこを5回なでる',d.pats>=5],
     ['おしゃれ','飾りを1つ買う',garden.items.length>0],
     ['ねこ博士','図鑑に8匹集める',garden.cats.length>=8],
     ['星あつめ','おさんぽで星を6つ',countMedals()>=6],

@@ -73,3 +73,12 @@ body.reduced-motion #lawn .host{animation:none}
  #sheetBody .lesson #lessonTap{width:65px;height:65px}
  #sheetBody .lessonCount{margin:5px auto}
 }
+
+#lawn .host{touch-action:none;-webkit-touch-callout:none;-webkit-user-select:none;user-select:none}
+#lawn .host img{pointer-events:none}
+#lawn .host .petSmile{position:absolute;inset:0;display:block;object-fit:contain;object-position:center bottom;mask-repeat:no-repeat;mask-size:contain;mask-position:center bottom;opacity:0}
+#lawn .host.canSmile.purring>img:first-child{opacity:0}
+#lawn .host.canSmile.purring .petSmile{opacity:1}
+#lawn .host.purring{animation-play-state:paused}
+#lawn .host .petHeart{position:absolute;display:block;font:900 clamp(17px,3.2dvh,32px)/1 Arial,sans-serif;color:#f26583;pointer-events:none;paint-order:stroke fill;-webkit-text-stroke:3px #fff9ee;text-shadow:1px 3px 2px #9930355c;z-index:2}
+#lawn .host .pin{z-index:1}

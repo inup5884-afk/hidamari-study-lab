@@ -54,6 +54,7 @@ function createTouchFeedback({context, sound, quiet}) {
         note(root*1.5,.063,.2,1.01,.047);
         note(root*2,.057,.24,1.01,.102)
       }
+      if(dest?.hand&&strong&&!bonus)note(root*(run?2.5:2),.043,.179,1.013,.205);
       haptic(strong,bonus||run)
     }
     previousNote=now;
@@ -90,7 +91,7 @@ function createTouchFeedback({context, sound, quiet}) {
     frame=0;g.clearRect(0,0,width,height);
     const still=quiet();
     for(let i=particles.length-1;i>=0;i--){
-      const e=particles[i],age=Math.max(0,p-e.now),t=age/(still?145:e.small?180:e.bonus?670:460);
+      const e=particles[i],age=Math.max(0,p-e.now),t=!still&&e.dest?.hand?Math.min(1,Math.max(age/1100,e.dest.flight||0)):age/(still?145:e.small?180:e.bonus?670:460);
       if(t>=1){particles.splice(i,1);continue}
       const ease=1-Math.pow(1-t,3),span=e.small?25:e.bonus?88:e.strong?67:52;
       g.globalAlpha=(1-t)*(e.small?.56:1);
@@ -111,6 +112,48 @@ function createTouchFeedback({context, sound, quiet}) {
         g.textAlign='center';g.globalAlpha=Math.min(1,(1-t)*2.5);
         const x=Math.min(width-27,Math.max(27,e.x+(e.x>width*.5?-32:32))),y=e.y-16-39*ease;
         g.strokeText('+'+e.points,x,y);g.fillText('+'+e.points,x,y)
+      }
+      // The game owns this clock so the arc follows the paw during a jump or turn.
+      if(e.toy&&e.dest?.hand){
+        const d=e.dest,progress=d.flight??0;
+        const u=Math.min(1,Math.max(0,(progress-.082)/.374));
+        const smooth=u*u*(3-2*u);
+        const impact=Math.min(1,Math.max(0,(progress-.456)/.544));
+        const sway=d.double?0:d.hand*Math.min(64,width*.15);
+        const x=e.x+(d.x-e.x)*smooth+Math.sin(Math.PI*u)*sway;
+        const y=e.y+(d.y-e.y)*smooth+Math.sin(Math.PI*u)*5;
+        const squash=Math.sin(Math.PI*Math.min(1,progress/.19));
+        const size=(d.double?73:58)*(1-.42*smooth)*(1-.94*Math.pow(impact,.45));
+        if(u>.08&&u<1){
+          for(let k=1;k<5;k++){
+            const a=Math.max(0,u-k*.056),v=a*a*(3-2*a);
+            g.globalAlpha=.68-k*.112;
+            star(e.x+(d.x-e.x)*v+Math.sin(Math.PI*a)*sway,e.y+(d.y-e.y)*v,8-k,d.double?'#ffdb57':'#fffdeb')
+          }
+        }
+        g.save();g.translate(x,y);g.rotate(.26*d.hand*Math.sin(u*Math.PI));
+        g.globalAlpha=1-impact;
+        const w=size*(1+.24*squash),h=size*(1-.41*squash);
+        g.drawImage(e.toy,-w/2,-h/2,w,h);g.restore();
+        if(impact>0){
+          const radius=1-(1-impact)**3;
+          g.globalAlpha=(1-impact)*.96;
+          g.lineWidth=3;g.strokeStyle=d.double?'#ffe369':'#fff4d8';
+          g.beginPath();g.arc(d.x,d.y,8+radius*(d.double?37:22),0,Math.PI*2);g.stroke();
+          for(let i=0;i<(d.double?10:6);i++){
+            const a=i*Math.PI*2/(d.double?10:6)+.4,len=(d.double?54:31)*radius;
+            star(d.x+Math.cos(a)*len,d.y+Math.sin(a)*len*.81,(1-impact)*8,confetti[i%5])
+          }
+          if(d.perfect||d.double){
+            const s=Math.sin(Math.PI*Math.min(.97,impact*1.35))**.38;
+            const hx=d.x+(d.double?1:d.hand)*radius*(d.double?44:25);
+            const hy=d.y-14-18*radius;
+            g.save();g.translate(hx,hy);g.rotate(.18*d.hand);g.scale(s,s);
+            g.lineWidth=2.8;g.fillStyle=d.double?'#ffbf35':'#ff7190';g.strokeStyle='#fff9ea';g.lineJoin='round';
+            g.beginPath();g.moveTo(0,10);g.bezierCurveTo(-23,-5,-6,-15,0,-6);g.bezierCurveTo(7,-15,22,-5,0,10);g.stroke();g.fill();g.restore()
+          }
+        }
+        continue
       }
       if(e.toy){
         // Compress at contact, spring up, then carry the toy to the kitten.
@@ -135,9 +178,28 @@ function createTouchFeedback({context, sound, quiet}) {
       {scale:'1.04 .97',offset:.74},{scale:'1'}],{duration:355,easing:'ease-out'});
     a.id='softPress'
   }
+  let lastPurr=-1000;
+  function purr(id){
+    const ctx=context(),now=performance.now();
+    if(now-lastPurr<380)return;
+    lastPurr=now;
+    haptic(false,false);
+    if(!sound()||!ctx||ctx.state==='closed')return;
+    const t=ctx.currentTime,base=23+id*.86,osc=ctx.createOscillator(),gain=ctx.createGain();
+    // A quiet, breath-shaped rumble. The upper partials also reach phone speakers.
+    const harmonics=ctx.createPeriodicWave(new Float32Array(11),new Float32Array([0,.24,.42,.46,.51,.38,.33,.2,.15,.114,.086]));
+    osc.setPeriodicWave(harmonics);
+    osc.frequency.setValueAtTime(base,t);osc.frequency.linearRampToValueAtTime(base*1.12,t+.22);osc.frequency.linearRampToValueAtTime(base*.93,t+.63);
+    gain.gain.setValueAtTime(.0001,t);
+    for(const [when,volume] of [[.06,.119],[.209,.087],[.304,.046],[.402,.11],[.52,.074],[.68,.0001]])gain.gain.linearRampToValueAtTime(volume,t+when);
+    osc.connect(gain);gain.connect(ctx.destination);notes.add(osc);
+    osc.onended=()=>{notes.delete(osc);osc.disconnect();gain.disconnect()};
+    osc.start(t);osc.stop(t+.689);
+    note(784,.037,.21,1.05,.03);note(1174,.024,.31,1.008,.095)
+  }
   function stop(){
     for(const osc of notes){try{osc.stop()}catch{}}
     notes.clear();particles.length=0;cancelAnimationFrame(frame);frame=0;g.clearRect(0,0,width,height)
   }
-  return {press,spring,chime,note,stop}
+  return {press,spring,chime,note,stop,purr}
 }

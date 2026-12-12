@@ -376,7 +376,10 @@
         if (i !== latest) continue;
         if(chart.toys){
           const label=e.stamp===1?'ぴったり！':'いいね！';
-          const lx=Math.max(55,Math.min(width-55,x+(x<width*.5?1:-1)*56)),ly=api.y[e.index]-58-(reduced?0:age*47);
+          // Keep the reward off the next falling toy, especially on adjacent lanes.
+          const nextX=api.x[e.index+1],pad=53;
+          const dir=Number.isFinite(nextX)?Math.sign(x-nextX):(x<width*.5?1:-1);
+          const lx=Math.max(pad,Math.min(width-pad,x+dir*36)),ly=api.y[e.index]-58-(reduced?0:age*39);
           touch(4,lx-62,ly-21,124,42);
           g.save();g.globalAlpha=alpha;g.textAlign='center';g.textBaseline='middle';
           g.font='900 17px "Yu Gothic",sans-serif';g.lineJoin='round';g.strokeStyle='#74362f';g.lineWidth=6;

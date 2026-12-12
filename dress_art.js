@@ -138,24 +138,31 @@
   }
   const tones={hoodie:{chaiiro:'#8b5a2b',midori:'#3e8f5c',aka:'#e06050',ao:'#4f7fd6',murasaki:'#8a5bd6',kiiro:'#e8b820'},
     pants:{midori:'#3e8f5c',kon:'#405a86',chairo:'#8b5a2b',aka:'#e06050',kuro:'#34383b',sakura:'#e89ab5'}};
-  // The head atlases end at the chin. Bridge the gap to each hoodie opening
-  // with a shaded neck, keeping the neckline fixed when the head turns.
+  function gradient(view,type,stops,attrs={}){
+    const id='shade-'+(++serial);
+    const fill=svg(type,{id,...attrs});
+    for(const [offset,color,opacity=1] of stops){
+      fill.append(svg('stop',{offset,'stop-color':color,'stop-opacity':opacity}));
+    }
+    view.append(fill);
+    return 'url(#'+id+')';
+  }
+  // The head atlas ends at the chin. Anchor the shirt and its curved ribbing
+  // to the hoodie, so tilting the head never moves the collar.
   function joinHead(view,face,chin,scale,angle,collar){
     const [halfWidth,edge,tip]=collar;
-    const key='neck-'+(++serial);
-    const gradient=svg('linearGradient',{id:key,x1:0,x2:0,y1:0,y2:1});
-    for(const [offset,shade] of [[0,'#b66867'],[.55,'#edaaa1'],[1,'#ffe3d8']]){
-      gradient.append(svg('stop',{offset,'stop-color':shade}));
-    }
-    const neck=svg('g',{transform:'translate(260 '+chin+') scale('+(halfWidth/24)+' '+(edge/26)+')'});
-    // The small undershirt follows the V in the pose artwork.
-    if(tip)neck.append(svg('path',{d:'M-24 25 Q0 33 24 25 L0 '+(tip*26/edge)+'Z',
-      fill:'#fff7f4',stroke:'#442d38','stroke-width':2}));
-    neck.append(svg('path',{d:'M-20 -24 Q-17 19 -24 26 Q0 36 24 26 Q17 19 20 -24Z',
-      fill:'url(#'+key+')',stroke:'#623c40','stroke-width':2,'stroke-linejoin':'round'}));
+    const down={x1:0,x2:0,y1:0,y2:1};
+    const skin=gradient(view,'linearGradient',[[0,'#a75b60'],[.48,'#cc7e78'],[.79,'#f8c1b3'],[1,'#ffe4da']],down);
+    const shirt=gradient(view,'linearGradient',[[0,'#d8bfbe'],[.42,'#fff6ef'],[1,'#eadcdb']],down);
+    const neck=svg('g',{transform:'translate(260 '+chin+') scale('+(halfWidth/24)+' '+(edge/26)+')','stroke-linejoin':'round'});
+    neck.append(svg('path',{d:'M-24 22 Q0 40 24 22 L0 '+(tip*26/edge)+'Z',
+      fill:shirt,stroke:'#442d38','stroke-width':2}),
+      svg('path',{d:'M-20 -24 Q-17 14 -24 22 Q0 40 24 22 Q17 14 20 -24Z',
+        fill:skin,stroke:'#653f44','stroke-width':2}),
+      svg('path',{d:'M-20 32 Q0 47 20 32',fill:'none',stroke:'#aa8385','stroke-width':1.6,opacity:.8}));
     face.setAttribute('data-head','');
     face.setAttribute('transform','translate(260 '+chin+') rotate('+angle+') scale('+scale+') translate(-260 -350)');
-    view.append(gradient,neck,face);
+    view.append(neck,face);
   }
   // Keep the same atlas, clothing, pose and dye filters in every 2D view.
   function draw(id,hair,outfit,pose='stand',color=0,pick){
@@ -188,6 +195,11 @@
     return portrait;
   }
   // Paths use the source cell coordinates. Exclude hands, books, tails and soles.
+  // The two chair poses share the same trouser outline below the knees.
+  // Follow the folds and the opening over each sneaker, inside the dark ink.
+  const seatedLegs='Q586 472 558 494 C553 508 567 513 561 541 S555 583 562 615 L569 647 '+
+    'C571 663 555 680 559 705 L567 754 Q508 720 449 751 Q393 720 327 754 L337 695 '+
+    'C338 681 324 664 327 646 L339 594 C346 561 332 538 336 518 Q344 501 338 492 Q316 475 287 465 Z';
   const garmentMasks={
     boy:{
       stand:['M120 0H530V288L495 312Q470 294 444 329L430 353Q320 324 205 353L192 322Q178 297 143 305L120 299Z',
@@ -207,14 +219,18 @@
         'M181 298Q273 285 366 307L329 380Q366 366 382 407Q409 454 350 469L302 451 310 565Q277 550 240 568L211 456Z',
         'M51 38H149L159 90 183 127Q178 167 137 170L95 137H51Z'],
       sit:['M223 0H667V373L533 385 507 374Q473 337 444 355Q404 336 385 379L357 387 239 377Z',
-        'M267 427Q315 387 383 382L450 417 508 381Q575 375 636 422L604 472 558 520 573 657 568 756Q511 723 451 754Q389 724 325 756L323 657 340 507 290 472Z'],
+        'M287 465 Q261 420 269 412 Q320 381 383 382 L450 417 508 381 Q575 378 632 418 Q633 431 615 465 '+seatedLegs],
       read:['M212 0H679V373L553 375 543 353 584 341 584 298 562 287 578 219 548 204 452 239 360 205 326 219 338 288 319 298 321 340 360 354 350 376 213 374Z',
-        'M264 422Q312 390 360 361L451 391 541 360Q592 385 636 422L608 468 562 516 577 656 567 756Q514 725 453 754Q392 724 326 756L322 655 340 512 290 472Z']
+        'M287 465 Q257 415 269 406 Q316 377 360 361 L451 391 541 360 Q592 385 632 415 Q634 430 615 465 '+seatedLegs]
     }
   };
   // The boys' standing atlas has a shorter inseam. Add length
   // between the hips and the cuffs only, keeping the hands and shoes intact.
   function lengthenLegs(body,clothes,hip,cuff,extra){
+    // Force one composited layer before clipping. Otherwise Chromium
+    // antialiases the base and dye separately, exposing a dark horizontal
+    // seam at each join. This opacity still rounds to 255 in the PNG.
+    clothes.setAttribute('opacity',.999);
     const hem=cuff+extra;
     const length=(hem-hip)/(cuff-hip);
     function band(top,bottom,part){
@@ -250,6 +266,38 @@
     const waving=pose==='wave';
     return {anchor:268,scale:427/bodyHeight,breadth:girl?(waving?1.09:1.21):1.04,headScale:waving ? .74:.77};
   }
+  // An inset keeps outstretched hands and the tip of the tail inside the
+  // exported PNG. Keep the frame behind the character, including long hair.
+  function finishPortrait(view,girl,pose,baseline){
+    const seated=pose==='sit'||pose==='read';
+    const ink=girl?'#a96777':'#417b97';
+    const frame=svg('g',{'aria-hidden':'true'});
+    const backdrop=gradient(frame,'linearGradient',girl?
+      [[0,'#f5cdd6'],[.48,'#fff7ef'],[.8,'#ffe9de'],[1,'#f0bcc7']]:
+      [[0,'#b8dced'],[.48,'#f6fbff'],[.8,'#e3f7ef'],[1,'#afdadb']],{x1:0,x2:.28,y1:0,y2:1});
+    const glow=gradient(frame,'radialGradient',[[0,'#fff'],[.7,'#fff',.68],[1,'#fff',0]]);
+    frame.append(svg('rect',{width:520,height:1000,fill:backdrop}),
+      svg('ellipse',{cx:260,cy:315,rx:340,ry:410,fill:glow}),
+      svg('rect',{x:14,y:14,width:492,height:972,rx:46,fill:'none',stroke:'#fff','stroke-width':4}),
+      svg('rect',{x:23,y:23,width:474,height:954,rx:39,fill:'none',stroke:ink,opacity:.44,'stroke-width':1.5}));
+    for(const [x,y,r] of [[68,130,14],[92,101,6],[450,265,10],[428,285,5],[59,780,8],[457,881,13],[434,907,6]]){
+      frame.append(svg('path',{d:'M0 -16Q2 -2 12 0Q2 2 0 16Q-2 2 -12 0Q-2 -2 0 -16Z',
+        transform:'translate('+x+' '+y+') scale('+(r/12)+')',fill:'#fff',stroke:ink,'stroke-opacity':.28}));
+    }
+    for(const y of [23,977]){
+      frame.append(svg('path',{d:'M-73 0H-14 M14 0H73 M-9 0L0 -9 9 0 0 9Z',
+        transform:'translate(260 '+y+')',fill:'#fff6d8',stroke:'#ba8a52','stroke-width':2}));
+    }
+    const shade=gradient(frame,'radialGradient',[[0,'#402337',.36],[.55,'#402337',.16],[1,'#402337',0]]);
+    const waving=pose==='wave';
+    const x=seated||!girl ? 268 : waving ? 256 : 260;
+    const y=seated&&!girl ? 524 : 500;
+    const scale=girl&&waving ? .89 : .94;
+    const figure=svg('g',{transform:'translate('+x+' '+y+') scale('+scale+') translate(-260 -500)'});
+    const shadow=svg('ellipse',{cx:260,cy:baseline-2,rx:seated?246:183,ry:seated?40:26,fill:shade});
+    figure.append(shadow,...Array.from(view.children));
+    view.append(frame,figure);
+  }
   function compose(w,pose,frame){
     const large=frame==='portrait';
     const id=w.character,p=w[id],girl=id!=='cat'&&!friends.get(id)?.boy;
@@ -268,9 +316,6 @@
     const file=chair?'seated':girl?'pose-girls':'pose-bodies';
     const piece=()=>sprite(file,width,height,x+cx,y+top,x,y,width/2,chair?887:girl?654:sitting?599:648,scale,260,anchor);
     const view=svg('svg',{viewBox:large?'0 0 520 1000':'0 0 520 720','data-pose':pose,'aria-hidden':'true'});
-    if(large){
-      view.append(svg('rect',{width:520,height:1000,fill:girl?'#fff0ee':'#e7f6fc'}),svg('circle',{cx:260,cy:320,r:238,fill:'#ffffff',opacity:.7}),svg('ellipse',{cx:260,cy:anchor+scale*bodyHeight,rx:185,ry:19,fill:'#573345',opacity:.13}));
-    }
     const clothes=svg('g',{id:'garment-'+(++serial)});
     clothes.append(piece());
     const body=svg('g',{transform:fit,'data-body':''});
@@ -311,6 +356,7 @@
       const hand=svg('g',{transform:fit,'clip-path':'url(#'+key+')'});
       hand.append(svg('use',{href:'#'+clothes.id}));view.append(clip,hand);
     }
+    if(large)finishPortrait(view,girl,pose,anchor+scale*bodyHeight);
     return revealTogether(view);
   }
   window.DressArt={draw,thumb,accessoryIcon:key=>Wearables.icon(key,svg),names,custom,reaction,posed,portrait:(w,pose)=>posed(w,pose,true)};

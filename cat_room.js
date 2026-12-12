@@ -438,9 +438,59 @@
   ];
   const poses=[{id:'stand',name:'立つ',level:1},{id:'sit',name:'座る',level:1},{id:'wave',name:'手を振る',level:3},{id:'read',name:'読書',level:7}];
   let selectedPose='stand';
+  // Ground contacts measured on DressArt's 520 x 720 room figures. Keep the
+  // shadows on the floor when the character bounces, and above any fitted rug.
+  let shadowSerial=0;
+  function floorShadow(figure){
+    const id=figure.dataset.guest||figure.dataset.roomId;
+    const boy=id==='cat'||window.FriendRoster?.some(f=>f.id===id&&f.boy);
+    const pose=figure.dataset.pose;
+    const seated=pose==='sit'||pose==='read';
+    const box=figure.viewBox.baseVal;
+    const width=figure.width.baseVal.value,height=figure.height.baseVal.value;
+    const scale=Math.min(width/box.width,height/box.height);
+    const x=figure.x.baseVal.value+(width-box.width*scale)/2;
+    const y=figure.y.baseVal.value+(height-box.height*scale)/2;
+    const layer=elSvg('g',{class:'cr-room-cat-shadow','pointer-events':'none','aria-hidden':'true',
+      transform:'translate('+x+' '+y+') scale('+scale+')'});
+    const key='room-shadow-'+(++shadowSerial);
+    const fade=elSvg('radialGradient',{id:key});
+    for(const [offset,opacity] of [[0,1],[.48,.75],[.8,.22],[1,0]]){
+      fade.append(elSvg('stop',{offset,'stop-color':'#482235','stop-opacity':opacity}));
+    }
+    layer.append(fade);
+    function shade(cx,cy,rx,ry,opacity){
+      layer.append(elSvg('ellipse',{cx,cy,rx,ry,fill:'url(#'+key+')',opacity}));
+    }
+    if(seated&&boy){
+      // Both seated poses share a low, round cushion.
+      const center=pose==='read'?251:255;
+      shade(center+6,657,211,58,.27);
+      shade(center,648,193,58,.44);
+    }else if(seated){
+      shade(266,671,144,40,.26);
+      for(const side of [-1,1]){
+        shade(260+side*80,671,21,7,.50); // stool foot
+        shade(260+side*22,694,31,9,.52); // toe
+      }
+    }else{
+      shade(272,690,boy?168:139,27,.26);
+      if(boy){
+        const center=pose==='wave'?261:260;
+        for(const side of [-1,1])shade(center+side*40,694,54,11,.52);
+      }else if(pose==='wave'){
+        shade(256,694,40,11,.55);
+        shade(326,681,49,18,.12); // raised sneaker
+      }else{
+        for(const side of [-1,1])shade(260+side*23,693,33,10,.53);
+      }
+    }
+    return layer;
+  }
   function roomCharacter(){
     const saved=StudyProgress.readWardrobe(StudyProgress.read().state);
     const figure=DressArt.posed(saved,selectedPose);
+    figure.dataset.roomId=saved.character;
     for(const [key,v] of Object.entries({width:360,height:380,x:220,y:44,class:'cr-room-cat'}))figure.setAttribute(key,v);
     return figure;
   }
@@ -450,13 +500,15 @@
     const room=elSvg('svg',{class:'cr-illustration',viewBox:'0 0 760 504','data-pose':selectedPose});
     room.append(elSvg('image',{href:'home/rooms.png',width:1536,height:1024,
       x:-4-(index%2)*768,y:-4-Math.floor(index/2)*512}));
-    room.append(elSvg('ellipse',{cx:380,cy:456,rx:118,ry:14,fill:'#683327',opacity:'.2'}));
     const sprite=roomCharacter(look,scene.pose);
     sprite.setAttribute('x',200);
     sprite.setAttribute('y',80);
     room.append(sprite);
     const state=StudyProgress.read().state;
     RoomLife.decorate(room,state);
+    sprite.before(floorShadow(sprite));
+    const guest=room.querySelector('.rl-guest');
+    if(guest)sprite.before(floorShadow(guest));
     CampusShop.decorate(room,state);
     return room;
   }
@@ -490,7 +542,6 @@
     drawYarn(front, level);
     drawSofa(front, level);
 
-    catLayer.append(elSvg('ellipse', { class: 'cr-room-cat-shadow', cx: 400, cy: 424, rx: 72, ry: 12, fill: '#573d32', opacity: '.2' }));
     const img = elSvg('image', {
       class: 'cr-room-cat-image',
       x: CAT_IMG.x,
@@ -501,7 +552,8 @@
       href: catHref || '',
     });
     if (!catHref) img.style.display = 'none';
-    catLayer.append(roomCharacter());
+    const figure=roomCharacter();
+    catLayer.append(floorShadow(figure),figure);
 
     for (const zone of [back, mid, front]) {
       zone.querySelectorAll('[data-cr-id]').forEach(node => {

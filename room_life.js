@@ -195,8 +195,6 @@
       const friendPose=({stand:'wave',wave:'stand',read:'sit',sit:'read'})[pose]||'stand';
       const friend=DressArt.posed({...look,character:guest},friendPose);
       partner.setAttribute('x',73);
-      room.querySelector('ellipse')?.setAttribute('cx',253);
-      const shadow=svg('ellipse',{cx:503,cy:442,rx:105,ry:13,fill:'#683327',opacity:.2});
       friend.classList.add('rl-guest');
       friend.setAttribute('data-guest',guest);
       friend.setAttribute('x',338);
@@ -205,7 +203,6 @@
       friend.setAttribute('height',346);
       friend.style.width='330px';
       friend.style.height='346px';
-      room.insertBefore(shadow,partner);
       room.append(friend);
     }
     const pot=plant(growth(total));

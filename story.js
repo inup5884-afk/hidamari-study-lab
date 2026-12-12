@@ -123,6 +123,8 @@
    bg.append(art(id));body.before(bg);
  }
  function volume(b){return '第'+(books.indexOf(b)+1)+'巻'}
+ // Break the narrow cover titles at a phrase boundary. The text itself stays intact.
+ const coverBreaks=['放課後、','朝七時、','アイリスと','最後の一冊は','返却日は','笑わない','八番レーン','氷のエースと','委員長の','','セリーヌと','ノワールの','エトワールの','','','青い傘の','赤い竜の','雲の上の','雨を聴く','会長の最後の','ソルと','明日の私に'];
  function shelf(){
    attempting=false;
    load();inFork=false;hero=preferred;frame('ひだまり学園　／　本棚');
@@ -141,18 +143,26 @@
      const tile=button('',()=>{selected=i;book=b;detail()},'cover',grid);
      tile.disabled=!available;
      tile.style.setProperty('--h',(i*67+229)%360);
-     add('small',volume(b)+'　'+name(b.hero),'',tile);
-     tile.append(stamp(b.hero));add('strong',b.title,'',tile);
+     const imprint=add('small','','',tile);
+     add('span',volume(b),'',imprint);
+     add('span',name(b.hero),'',imprint);
+     const portrait=add('span','','book-portrait',tile);
+     portrait.setAttribute('aria-hidden','true');
+     portrait.append(stamp(b.hero));
+     const title=add('strong',b.title,'',tile),prefix=coverBreaks[i];
+     if(prefix&&b.title.startsWith(prefix))title.replaceChildren(prefix,document.createElement('wbr'),b.title.slice(prefix.length));
+     const status=add('span','','book-status',tile);
      if(!available){
-       add('span','第'+i+'巻クリアで解放','book-lock',tile);
+       add('span',i+'巻クリアで解放','book-lock',status);
        tile.setAttribute('aria-label',volume(b)+' '+b.title+'　ロック中。第'+i+'巻クリアで解放');
        return;
      }
      const offset=api.firstForkEnding(b.hero);
      const seen=[...seenFor(b)];
      const other=seen.some(n=>n>=offset);
-     if(api.storyClear(state,b.hero))add('span',other&&seen.some(n=>n<offset)?'両編読了':other?'別編読了':'本編読了','seal',tile);
-     if(forkFor(b)&&api.forkAvailable(state,b.hero)&&!other)add('span','✦ 別編あり','fork-tag',tile);
+     if(api.storyClear(state,b.hero))add('span',other&&seen.some(n=>n<offset)?'両編読了':other?'別編読了':'本編読了','seal',status);
+     if(forkFor(b)&&api.forkAvailable(state,b.hero)&&!other)add('span','別編あり','fork-tag',status);
+     if(!status.childElementCount)add('span','読む','cover-read',status);
    });
    if(selected>3)grid.children[selected].scrollIntoView({block:'center'});
  }

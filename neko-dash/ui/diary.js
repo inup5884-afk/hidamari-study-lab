@@ -1,7 +1,7 @@
 function createDiary({garden,stage,miniIcons,feel,save,sheet,gardenHome,countMedals}){
   const $=id=>document.getElementById(id);
-  const games=['walk','pop','echo','link','catch','pair'];
-  const names=['おさんぽ','シャボン','ねこまねピアノ','おもちゃつなぎ','おさかなキャッチ','ねこペアさがし'];
+  const games=['walk','pop','echo','link','catch','pair','jump'];
+  const names=['おさんぽ','シャボン','ねこまねピアノ','おもちゃつなぎ','おさかなキャッチ','ねこペアさがし','ねこジャンプ'];
   const themes=['ひだまり','さくら吹雪','夕やけ','星まつり'],limits=[0,3,6,10];
   const d=garden.diary;
   const stamps=()=>[
@@ -16,7 +16,7 @@ function createDiary({garden,stage,miniIcons,feel,save,sheet,gardenHome,countMed
     ['おしゃれ','飾りを1つ買う',garden.items.length>0],
     ['ねこ博士','図鑑に8匹集める',garden.cats.length>=8],
     ['メダル名人','コースのメダルを合計6枚',countMedals()>=6],
-    ['遊びの天才','5つのミニゲームで得点',games.slice(1).every(g=>garden[g]>0)]
+    ['遊びの天才','5つのミニゲームで得点',games.slice(1,6).every(g=>garden[g]>0)]
   ];
   const count=()=>stamps().filter(a=>a[2]).length;
   let known=count(),lastStroke=-1000,featured=1;

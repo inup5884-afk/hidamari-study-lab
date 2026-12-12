@@ -127,7 +127,7 @@ const baseFur=fleece(0),previewFur=fleece(0,false),layers=[.21,.45,.73,1].map(k=
 
 
 const names=['Ginger','Snow','Cocoa','Calico','Misty','Tux'];
-const file=await loader.loadAsync('cats.glb?v=0.17.0');
+const file=await loader.loadAsync('cats.glb?v=0.18.0');
 const smile=await new THREE.TextureLoader().loadAsync('art/smile.webp');
 smile.flipY=false;smile.generateMipmaps=false;smile.minFilter=THREE.LinearFilter;
 const throat=new THREE.MeshBasicMaterial({color:new THREE.Color(0x853a50).convertSRGBToLinear()});
@@ -624,6 +624,64 @@ function draw(sample,playing,reduced,length,frozen=false){
 resize();addEventListener('resize',resize);
 renderer.domElement.hidden=true;
 document.body.prepend(renderer.domElement);
-return {pins,dress,look,pat,goldJump,portraits,parade,draw,reset,react,cheer(){win=true},freeze(){},frame(t,dt,p,r,l){draw([0,t,0,dt],p,r,l)},getFriends:()=>party.length-1,trails(a){party.forEach((id,i)=>{a[i*2]=innerWidth/2+spots[i][0]*innerWidth*.22;a[i*2+1]=innerHeight*.55});return party.length},stumbling:()=>t-bonk<.3,getDraw:()=>renderer.info.render.calls,cats,renderer,camera}
+// Reuse the live bones, fur and costume under an orthographic camera.
+function skyActor(){
+ const room=new THREE.Scene(),eye=new THREE.OrthographicCamera(-4,4,4,-4,.05,90);
+ eye.position.set(0,0,32);
+ room.add(sky.clone(),sun.clone());
+ let cat=null,lastHero=-1;
+ const canvas=renderer.domElement;
+ canvas.classList.add('jumpActor');
+ function remove(){
+   if(cat){scene.add(cat.root);cat.root.visible=false;cat=null}
+   scene.add(ribbon);ribbon.visible=false
+ }
+ function paint(m){
+   if(lastHero!==m.id){
+     remove();reset(m.id);dress(m.wear);
+     lastHero=m.id;cat=cats[m.id%6];room.add(cat.root,ribbon);
+     cat.root.visible=true;
+     cat.coat.forEach(o=>o.visible=true);
+     renderer.setClearColor(0,0)
+   }
+   const {x,y,h,w,size,t,look,squat,fly,reach,joy,spin}=m;
+   const unit=size/2.94;
+   eye.left=-w/(2*unit);eye.right=-eye.left;eye.top=h/(2*unit);eye.bottom=-eye.top;eye.updateProjectionMatrix();
+   const c=cat,breath=.015*Math.cos(4.3*t),squish=.16*squat-.044*fly;
+   c.root.position.set((x-w*.5)/unit,(h*.5-y)/unit+.038,0);
+   c.root.rotation.set(-.04*fly,.17*look,-.15*look*fly+.041*spin);
+   c.root.scale.set(1+squish*.61,1-squish+breath,1);
+   c.head.scale.set(1/(1+.61*squish),1/(1-squish),1);
+   c.head.position.y=1.86+.042*fly+.016*Math.sin(5*t)-.07*squat;
+   c.head.rotation.x=-.125-.148*fly+.035*Math.cos(4.8*t)+.10*squat;
+   c.head.rotation.y=.24*look;
+   pose(c,joy>.09?2:fly>.47?3:Math.cos(2.15*t)>.995?6:0);
+   c.head.rotation.z+=.082*look+.041*Math.sin(t*2.35);
+   c.tail.rotation.set(.055*Math.cos(t*3),-.29,-.03+.2*Math.sin(4*t));
+   c.curls[0].rotation.z=.22*Math.sin(4*t-.58);
+   c.curls[1].rotation.set(.16*Math.sin(4*t),0,.32*Math.cos(4*t-1.4));
+   c.bow.rotation.set(.25*fly,0,.09*Math.sin(t*6)-.19*look*fly);
+   for(let j=0;j<4;j++){
+     const side=j===0||j===3?-1:1,front=j<2;
+     const v=front?Math.max(fly,side*spin>0?reach:.23*reach):fly;
+     c.legs[j].rotation.set(front?-.12*squat-v*(1.32+.37*fly):.68*v+.21*squat,0,side*v*(front?.41:.17),'ZXY');
+     c.legs[j].scale.set(1,1-.075*squat,1);
+     c.wrists[j].rotation.set(front?-.19*v:.42*v,0,-side*.12*v)
+   }
+   if(ribbon.visible){
+     const hat=[2,5,8].includes(m.wear);
+     pinAnchor.getWorldPosition(ribbon.position);ribbon.scale.setScalar(hat?.96:.71);
+     ribbon.material.rotation=(hat?0:.28)+c.head.rotation.z+c.root.rotation.z
+   }
+   renderer.render(room,eye)
+ }
+ function end(){
+   remove();canvas.classList.remove('jumpActor');
+   renderer.setClearColor(skyColor,1);renderer.clear();
+   if(lastHero>=0)reset(lastHero)
+ }
+ return {paint,end}
+}
+return {pins,dress,skyActor,look,pat,goldJump,portraits,parade,draw,reset,react,cheer(){win=true},freeze(){},frame(t,dt,p,r,l){draw([0,t,0,dt],p,r,l)},getFriends:()=>party.length-1,trails(a){party.forEach((id,i)=>{a[i*2]=innerWidth/2+spots[i][0]*innerWidth*.22;a[i*2+1]=innerHeight*.55});return party.length},stumbling:()=>t-bonk<.3,getDraw:()=>renderer.info.render.calls,cats,renderer,camera}
 }catch(error){renderer.dispose();throw error}
 }

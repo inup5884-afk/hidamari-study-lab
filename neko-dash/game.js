@@ -126,6 +126,12 @@
   function gameOpen(type){
     unlock();state='mini';miniType=type;
     $('yardDialog').hidden=true;yard.hidden=true;report='';newIds=[];
+    if(type==='jump'){
+      use3D();
+      createSkyJump({stage,garden,icons:miniIcons,feel,nameOf,sfx,quiet:()=>reducedControl.checked,
+        finish:jumpFinish,leave:gardenHome});
+      return
+    }
     mini.start(type,leader)
   }
   const awardLine=(extra,news)=>(extra?'<div class="dailyPrize">うち、今日のお題 ＋'+extra+'匹</div>':'')+(news?'<div class="dailyPrize">'+news+'</div>':'');
@@ -141,7 +147,38 @@
     report=total?'お魚を'+total+'匹もらったよ！':'一緒にあそんでくれてありがとう！';
     feel.chime(3,true,better);sfx('stamp')
   }
+  async function jumpFinish(run){
+    const {score,chain,burst,hero,boss,flights}=run;
+    const earned=Math.min(26,Math.floor(score/10))+(boss?4:0);
+    const {previous,extra,news}=await save.update(()=>{
+      const previous=garden.jump;
+      garden.jump=Math.max(previous,score);
+      garden.jumpChain=Math.max(garden.jumpChain,chain);
+      garden.jumpBoss+=boss?1:0;
+      garden.fish+=earned;
+      return {previous,...diary.finish('jump')}
+    });
+    state='miniResult';yard.hidden=false;
+    const total=earned+extra,levels=[120,360,750];
+    const next=levels.find(n=>score<n);
+    const suggestion=score<20?'同じおもちゃが並んだら、ひとつタップ！':
+      run.hauls?'大漁ボーナス '+run.hauls+'回で ＋'+run.hauls*30+'点！':!flights?'力がたまったら、下のボタンを長押し！':
+      !boss?'最後の毛糸玉には、大ジャンプが効くよ！':
+      next?'あと'+(next-score)+'点で次の星！':'星3つ！ もっと大きな連鎖に挑戦しよう';
+    const record=score>previous&&previous>0;
+    sheet(record?'ベスト更新！':'ねこジャンプ', '<section class="jumpEnd"><div class="skyScore">'+
+      portraitOf(hero)+'<div><strong>'+score+'<small> 点</small></strong><div>ベスト '+garden.jump+'点</div></div></div>'+
+      '<div class="targets">'+levels.map(n=>'<div class="'+(score>=n?'won':'')+'"><b>★</b>'+n+'点</div>').join('')+'</div>'+
+      '<div class="jumpCounts"><span>最高 <b>'+chain+'連鎖</b></span><span>ひと跳び <b>'+burst+'こ</b></span><span>羽の魚 <b>'+run.wings+'匹</b></span></div>'+
+      (boss?'<div class="ballWin">大きな毛糸玉をほどいたよ！</div>':'')+
+      '<p>'+suggestion+'</p><div class="skyPay">🐟 ＋'+total+'匹</div>'+awardLine(extra,news)+
+      '<button class="sunBtn" data-encore>もう一度ジャンプ！</button><button data-return>お庭にもどる</button></section>');
+    report=nameOf(hero)+'と'+score+'点！　お魚を'+total+'匹もらったよ';
+    feel.chime(3,true,record||boss);sfx('stamp')
+  }
   function setChallenge(){
+    $('jumpIcon').src=miniIcons[8].toDataURL();
+    $('jumpNow').querySelector('small').textContent=garden.jump?'ベスト '+garden.jump+'点':'30秒で大れんさ！';
     const medal=garden.medals[route];
     $('route').innerHTML='<span>'+songs[route].title+' · '+(garden.pace===1?seconds(route)+'秒':paceNames[garden.pace])+'</span><strong aria-label="コースのメダル">'+medalsOf(medal)+'</strong> ›';
     $('popMini').querySelector('small').textContent=garden.pop?'ベスト '+garden.pop+'点':'15秒でいっぱい割ろう';
@@ -873,7 +910,7 @@
     if(!paused)requestFrame();
   }
   function showError(e){$('loadingCats').hidden=true;if($('title').hidden)alert("準備に失敗しました。再読み込みしてください。");console.error(e);$('error').textContent='準備できませんでした。再読み込みしてね。';$('selftest').textContent='SELFTEST FAIL reason='+String(e.message).replace(/\s+/g,'_')}
-  document.addEventListener('click',e=>{const b=e.target.closest('button');if(!b||b.closest('#arcade')||b.matches('[data-pet],#callPaw,#pawButton,#pause,#resume,.cal-tap,.practice-paw,.practice-skip'))return;if(!audio)unlock();const name=b.matches('[data-back],#calBack,#backSongs')?'uiBack':b.matches('[data-song],[data-start],#start,#tutorialDone,[data-retry],[data-next],#restart')?'uiSelect':'uiTap';if(sfxReady){sfxReady.then(()=>sfx(name));}});
+  document.addEventListener('click',e=>{const b=e.target.closest('button');if(!b||b.closest('#arcade,#jumpArea')||b.matches('[data-pet],#callPaw,#pawButton,#pause,#resume,.cal-tap,.practice-paw,.practice-skip'))return;if(!audio)unlock();const name=b.matches('[data-back],#calBack,#backSongs')?'uiBack':b.matches('[data-song],[data-start],#start,#tutorialDone,[data-retry],[data-next],#restart')?'uiSelect':'uiTap';if(sfxReady){sfxReady.then(()=>sfx(name));}});
   $('screens').addEventListener('animationstart',e=>{if(e.animationName==='hs-bounce'&&e.target.matches('.hs-song-card.is-selected')&&!reducedControl.checked&&sfxReady)sfxReady.then(()=>{if(e.target.isConnected&&!reducedControl.checked)sfx('cardBounce')})});
   screen=HidamariScreens.create(screens,{songs,onSelect:selected,onRetry:begin,onNext:showSongs,onCat:showCatSelect});
   reducedControl.checked=matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -882,7 +919,7 @@
   function syncMotion(){stageDirty=true;requestFrame();screen.setReducedMotion(reducedControl.checked);document.body.classList.toggle('reduced-motion',reducedControl.checked)}
   reducedControl.addEventListener('change',syncMotion);syncMotion();
   async function readJson(path){
-    const response=await fetch(path+(/^(art\/(plush|faces)|ui\/cats)\.json$/.test(path)?'?v=0.17.0':''));
+    const response=await fetch(path+(/^(art\/(plush|faces)|ui\/cats)\.json$/.test(path)?'?v=0.18.0':''));
     if(!response.ok)throw Error(path);
     return response.json();
   }

@@ -8,10 +8,10 @@ function createGardenSave(key,garden,onAvailability){
     const cats=[...new Set([4,...list(v.cats,12)])],items=[...new Set(list(v.items,9))];
     const d=v.diary||{};
     Object.assign(garden.diary,{
-      date:typeof d.date==='string'?d.date:'',played:count(d.played)&63,paid:count(d.paid)&7,
+      date:typeof d.date==='string'?d.date:'',played:count(d.played)&127,paid:count(d.paid)&7,
       theme:count(d.theme)<4?count(d.theme):0,pats:Math.min(5,count(d.pats)),unread:!!d.unread
     });
-    for(const k of ['fish','runs','pop','echo','link','catch','pair'])garden[k]=count(v[k]);
+    for(const k of ['fish','runs','pop','echo','link','catch','pair','jump','jumpChain','jumpBoss'])garden[k]=count(v[k]);
     Object.assign(garden,{
       gifts:Array.from({length:12},(_,i)=>Math.min(3,count(v.gifts?.[i]))),
       mailRead:count(v.mailRead)&4095,

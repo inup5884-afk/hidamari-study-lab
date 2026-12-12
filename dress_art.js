@@ -185,6 +185,31 @@
     portrait.append(mood);
     return portrait;
   }
+  // Paths use the source cell coordinates. Exclude hands, books, tails and soles.
+  const garmentMasks={
+    boy:{
+      stand:['M120 0H530V288L495 312Q470 294 444 329L430 353Q320 324 205 353L192 322Q178 297 143 305L120 299Z',
+        'M205 353Q320 324 430 353L473 450L437 548Q380 494 337 539H295Q270 498 202 541L176 445Z'],
+      wave:['M113 0H451L464 93Q492 120 516 108L523 220 434 354Q312 323 197 353L182 325Q158 292 133 309L113 287Z',
+        'M197 353Q312 323 434 354L463 452 428 545Q377 498 327 537H289Q248 495 194 543L165 446Z',
+        'M447 84L433 0H574V131L513 132 507 165Q461 167 441 135Z'],
+      sit:['M130 0H504V295L430 310Q414 283 376 284L353 303H284Q273 267 219 286L206 307 133 294Z',
+        'M171 306L212 308Q263 329 282 305H354Q374 330 429 307L467 305 502 365 462 427 428 496Q460 421 411 397Q335 371 323 473L309 501Q320 402 264 394Q178 375 193 493L147 408 135 353Z'],
+      read:['M112 0H508V297L430 309 426 281 444 249 425 218 435 166 405 151 312 180 219 151 193 165 201 218 183 240 199 275 215 287 196 309 122 298Z',
+        'M144 306L208 287Q257 290 314 315Q367 289 412 287L463 309 487 360 452 435 421 484Q449 393 366 391Q311 393 310 495L298 499Q311 395 243 391Q167 391 185 484L136 407 129 355Z']
+    },
+    girl:{
+      stand:['M192 0H431V290L351 302Q341 255 313 273Q283 253 269 302L194 293Z',
+        'M222 294L276 302 313 309 353 302 405 294 386 562Q356 548 317 566L310 566Q283 547 243 562Z'],
+      wave:['M157 0H473V245L375 242 353 204 323 197 339 228 367 248 366 307Q273 285 178 298L178 211 99 202 91 145 137 107Z',
+        'M181 298Q273 285 366 307L329 380Q366 366 382 407Q409 454 350 469L302 451 310 565Q277 550 240 568L211 456Z',
+        'M51 38H149L159 90 183 127Q178 167 137 170L95 137H51Z'],
+      sit:['M223 0H667V373L533 385 507 374Q473 337 444 355Q404 336 385 379L357 387 239 377Z',
+        'M267 427Q315 387 383 382L450 417 508 381Q575 375 636 422L604 472 558 520 573 657 568 756Q511 723 451 754Q389 724 325 756L323 657 340 507 290 472Z'],
+      read:['M212 0H679V373L553 375 543 353 584 341 584 298 562 287 578 219 548 204 452 239 360 205 326 219 338 288 319 298 321 340 360 354 350 376 213 374Z',
+        'M264 422Q312 390 360 361L451 391 541 360Q592 385 636 422L608 468 562 516 577 656 567 756Q514 725 453 754Q392 724 326 756L322 655 340 512 290 472Z']
+    }
+  };
   // Each pose atlas is anchored at the collar. Tint only the garment regions.
   function posed(w,pose,large=false){
     const id=w.character,p=w[id],girl=id!=='cat'&&!friends.get(id)?.boy;
@@ -194,25 +219,26 @@
     const x=right?width/2:0,y=!girl&&sitting?655:0;
     const cx=chair?448:girl?(right?283:315):right?311:320;
     const top=chair?14:girl?10:sitting?37:9;
-    const scale=(large?(sitting?535:682):(sitting?315:374))/(chair?868:girl?625:sitting?550:603);
-    const anchor=large?(sitting?368:274):(sitting?381:321);
+    const bodyHeight=chair?868:girl?625:sitting?550:603;
+    const portraitScale=girl ? (chair ? .615 : 1.045) : (sitting ? .85 : .86);
+    const scale=large ? portraitScale : (sitting?315:374)/bodyHeight;
+    const anchor=large?(girl?(chair?365:280):(sitting?368:348)):(sitting?381:321);
+    const paths=garmentMasks[girl?'girl':'boy'][pose];
+    const local='translate(260 '+anchor+') scale('+scale+') translate('+(-cx)+' '+(-top)+')';
     const file=chair?'seated':girl?'pose-girls':'pose-bodies';
     const piece=()=>sprite(file,width,height,x+cx,y+top,x,y,width/2,chair?887:girl?654:sitting?599:648,scale,260,anchor);
     const view=svg('svg',{viewBox:large?'0 0 520 1000':'0 0 520 720','data-pose':pose,'aria-hidden':'true'});
     if(large){
-      view.append(svg('rect',{width:520,height:1000,fill:girl?'#fff0ee':'#e7f6fc'}),svg('circle',{cx:260,cy:320,r:238,fill:'#ffffff',opacity:.7}),svg('ellipse',{cx:260,cy:sitting?906:956,rx:185,ry:19,fill:'#573345',opacity:.13}));
+      view.append(svg('rect',{width:520,height:1000,fill:girl?'#fff0ee':'#e7f6fc'}),svg('circle',{cx:260,cy:320,r:238,fill:'#ffffff',opacity:.7}),svg('ellipse',{cx:260,cy:anchor+scale*bodyHeight,rx:185,ry:19,fill:'#573345',opacity:.13}));
     }
-    view.append(piece());
-    const split=chair?365:girl?287:sitting?255:330;
-    const lower=chair?735:girl?534:sitting?356:505;
-    const half=chair?160:girl?96:sitting?155:139;
+    const clothes=svg('g',{id:'garment-'+(++serial)});
+    clothes.append(piece());
+    view.append(clothes);
     for(const kind of ['hoodie','pants']){
       const upper=kind==='hoodie',hex=tones[kind][p[kind]]||(upper&&p.outfit===10&&girl?'#c39bcf':null);
       if(!hex)continue;
       const key='pose-'+(++serial),clip=svg('clipPath',{id:key});
-      const extent=upper?(girl&&right&&!chair?177:chair?224:201):half;
-      const start=upper?0:split;
-      clip.append(svg('rect',{x:260-extent*scale,y:anchor+start*scale,width:extent*2*scale,height:(upper?split:lower-split)*scale}));
+      clip.append(svg('path',{d:paths[upper?0:1],transform:local}));
       const filter=svg('filter',{id:key+'c','color-interpolation-filters':'sRGB'});
       const curves=svg('feComponentTransfer');
       hex.slice(1).match(/../g).forEach((v,i)=>{
@@ -221,15 +247,22 @@
       });
       filter.append(curves);
       const paint=svg('g',{'clip-path':'url(#'+key+')','data-cloth':kind});
-      const tinted=svg('g',{filter:'url(#'+key+'c)'});tinted.append(piece());paint.append(tinted);view.append(clip,filter,paint);
+      const tinted=svg('g',{filter:'url(#'+key+'c)'});tinted.append(piece());paint.append(tinted);clothes.append(clip,filter,paint);
     }
     if(p.outfit===10){
-      const mark=svg('g',{transform:'translate(260 '+(anchor+scale*(pose==='read'?120:155))+') scale('+scale+')'});
+      const mark=svg('g',{transform:'translate(260 '+(anchor+scale*(pose==='read'?(girl?140:98):155))+') scale('+scale+')'});
       mark.append(svg('path',{d:girl?'M0 0Q-79 -56 -54 22L0 8 54 22Q79 -56 0 0':'M0 -37 10 -12 38 -9 18 10 23 37 0 23 -23 37 -18 10 -38 -9 -10 -12Z',fill:girl?'#f6d3f1':'#ffcb4f',stroke:'#fff3cf','stroke-width':5}));view.append(mark);
     }
     const face=head(id,p.hair,p.color);
-    face.setAttribute('transform','translate(260 '+(anchor+scale*55)+') rotate('+(pose==='read'?5:pose==='wave'?-6:0)+') scale('+(large ? .81 : pose==='wave' ? .84 : 1)+') translate(-260 -350)');
+    face.setAttribute('transform','translate(260 '+(anchor+scale*55)+') rotate('+(pose==='read'?5:pose==='wave'?-6:0)+') scale('+(large ? (girl ? .76 : .82) : pose==='wave' ? .88 : 1)+') translate(-260 -350)');
     view.append(face);
+    // The raised hand belongs in front of long hair.
+    if(paths[2]){
+      const key='hand-'+(++serial),clip=svg('clipPath',{id:key});
+      clip.append(svg('path',{d:paths[2],transform:local}));
+      const hand=svg('g',{'clip-path':'url(#'+key+')'});
+      hand.append(svg('use',{href:'#'+clothes.id}));view.append(clip,hand);
+    }
     return view;
   }
   window.DressArt={draw,thumb,names,custom,reaction,posed,portrait:(w,pose)=>posed(w,pose,true)};

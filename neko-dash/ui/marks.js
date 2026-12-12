@@ -247,7 +247,7 @@
       const landscape=width>height,period=2*chart.beat;
       const travel=Math.min(1.52,period*1.52);
       while(next<results.length&&(results[next]||chart.times[next]<t-.225))next++;
-      for(let i=Math.min(next+1,results.length-1);i>=next;i--){
+      for(let i=Math.min(next+(chart.dash?2:1),results.length-1);i>=next;i--){
         const delta=chart.times[i]-t;
         if(delta>travel||results[i])continue;
         const x=api.x[i],y=api.y[i],gold=chart.toys[i]===8,s=gold?(landscape?56:Math.min(82,width*.212)):landscape?44:Math.max(50,Math.min(69,Math.round(width*.162)));
@@ -256,6 +256,7 @@
         const u=Math.max(0,delta/travel),py=y-(y-top)*u;
         const near=delta<=.215,focus=i===next;
         const magic=i<chart.magnet;
+        const fast=chart.dash&&i>0&&chart.times[i]-chart.times[i-1]<chart.beat*1.5;
         const r=s*.60,rd=r*(near&&!reduced?1.07:1);
         touch(4,x-r-14,top-s*.62,2*r+28,y-top+s*1.5);
         g.save();
@@ -268,7 +269,7 @@
         if(!beside){g.beginPath();g.arc(x,y,rd,0,Math.PI*2);
         g.fillStyle=magic?'#c664b5aa':near?'#ffd346aa':'#572c2277';g.fill();
         g.strokeStyle='#92482f80';g.lineWidth=8;g.stroke();
-        g.strokeStyle=magic?'#adfff0':near?'#ffffb2':'#fff6dd';g.lineWidth=near?5:3;g.stroke();
+        g.strokeStyle=magic?'#adfff0':near?'#ffffb2':fast?'#ffb7e2':'#fff6dd';g.lineWidth=near?5:3;g.stroke();
         g.beginPath();g.arc(x,y,rd-5,-Math.PI*.5,Math.PI*(1.5-2*u));
         g.strokeStyle='#ffbd49';g.lineWidth=4;g.stroke();
         }

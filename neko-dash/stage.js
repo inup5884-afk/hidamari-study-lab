@@ -259,14 +259,31 @@ function badge(i){
    patch(p,'#fff7e1','#ffbfa9')
   }
   dot(48,48,20,'#dc7428');dot(48,48,17,'#ffcd47');dot(43,43,5,'#fff6cf')
- }else{
+ }else if(i===2){
   patch(new Path2D('M8 28L30 46L48 14L66 46L88 28L77 77Q48 85 19 77Z'),'#fff7a8','#ec8a14');
   for(const [x,y] of [[8,28],[48,14],[88,28]])dot(x,y,6,'#ffcc39');
   dot(48,60,10,'#fff5ae');dot(48,60,7,'#e44c54')
+ }else if(i===3){
+  patch(new Path2D('M46 26C-6 7 11 72 41 86Q50 93 61 82C88 55 95 11 46 26Z'),'#ff9589','#dd2352');
+  patch(new Path2D('M23 17Q33 12 42 19Q44 5 52 5L54 19Q69 12 74 20L61 27L68 38Q55 38 48 30L37 39L36 29L22 29Z'),'#bcf681','#429c69');
+  for(const [x,y] of [[27,45],[44,48],[64,44],[37,61],[56,61],[48,74]])dot(x,y,3,'#fff3a8')
+ }else if(i===4){
+  patch(new Path2D('M45 44C19 -4 -9 24 19 53C2 81 28 96 46 62C68 97 93 78 76 52C105 17 72 1 45 44Z'),'#96ecff','#7472df');
+  for(const [x,y] of [[25,38],[70,38],[28,65],[67,65]]){
+   dot(x,y,8,'#fff4dd');dot(x+1,y-1,4,'#f696b6')
+  }
+  patch(new Path2D('M39 38Q47 28 55 38L53 61Q47 71 41 61Z'),'#fff395','#ed9130')
+ }else if(i===5){
+  patch(new Path2D('M7 69Q18 -9 71 19Q86 27 85 46L63 40L73 69Z'),'#88b1ff','#6048b4');
+  const band=new Path2D('M10 59L69 59Q83 61 78 77Q74 84 60 83L13 83Q2 82 3 71Q2 62 10 59Z');
+  patch(band,'#fff9e9','#ffd9e7');
+  const pom=new Path2D();pom.arc(82,46,11,0,Math.PI*2);patch(pom,'#fff9e9','#ffd9e7');
+  patch(new Path2D('M40 25L44 33L54 35L47 42L49 51L40 47L31 51L33 42L26 35L36 33Z'),'#fff7a8','#ffb848');
+  dot(59,29,3,'#fff6dd')
  }
  return cn
 }
-const pins=[],badges=[0,1,2].map(i=>{
+const pins=[],badges=[0,1,2,3,4,5].map(i=>{
  const cn=badge(i);pins.push(cn.toDataURL());
  const map=new THREE.CanvasTexture(cn);map.encoding=THREE.sRGBEncoding;
  return new THREE.SpriteMaterial({map,transparent:true,depthWrite:false,depthTest:false,alphaTest:.1,rotation:i===2?0:.28})
@@ -277,7 +294,8 @@ ribbon.visible=false;scene.add(ribbon);
 function dress(id){
  ribbon.visible=!!badges[id];
  if(!ribbon.visible)return;
- ribbon.material=badges[id];pinAnchor.position.set(id===2?0:-.58,id===2?.93:.65,.71);
+ const hat=id===2||id===5;
+ ribbon.material=badges[id];pinAnchor.position.set(hat?0:-.58,hat?(id===5?1.04:.93):.65,.71);
  cats[party[0]].head.add(pinAnchor)
 }
 let patAt=-10,direction=0,power=0;
@@ -317,8 +335,9 @@ function draw(sample,playing,reduced,length,frozen=false){
   if(title&&!reduced)c.head.rotation.z+=.073*Math.sin(p*.55+.6);
  });
  if(ribbon.visible){
-  pinAnchor.getWorldPosition(ribbon.position);ribbon.scale.setScalar(size*.75);
-  ribbon.material.rotation=(ribbon.material===badges[2]?0:.28)+cats[party[0]].head.rotation.z
+  const cap=ribbon.material===badges[5];
+  pinAnchor.getWorldPosition(ribbon.position);ribbon.scale.setScalar(size*(cap?1.09:.75));
+  ribbon.material.rotation=(ribbon.material===badges[2]||cap?0:.28)+cats[party[0]].head.rotation.z
  }
  if(walk)march(size,z,phase,reduced);renderer.render(scene,camera)
 }

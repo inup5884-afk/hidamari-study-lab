@@ -1,13 +1,14 @@
-// Two garden games. One active session owns the timing and every pending cue.
-function createGardenGames({root,feel,portraits,icons,sfx,quiet,getBest,finish,leave}){
+// One active game owns timing and every pending cue.
+function createGardenGames({root,feel,portraits,icons,sfx,quiet,getBest,finish,leave,collection,catName}){
   let session=null;
   const el=id=>document.getElementById(id);
   function button(text,attrs){return '<button '+attrs+'>'+text+'</button>'}
-  const names={pop:'ぷちぷちシャボン',echo:'ねこまねピアノ'};
+  const names={pop:'ぷちぷちシャボン',echo:'ねこまねピアノ',link:'おもちゃつなぎ',catch:'おさかなキャッチ',pair:'ねこペアさがし'};
   const keys=['ド','ミ','ソ'],solfege=[523.25,659.25,783.99];
   function endSession(){
     if(!session)return;
     cancelAnimationFrame(session.raf);
+    session.more?.destroy();
     session=null;root.hidden=true;root.replaceChildren();feel.stop()
   }
   function start(kind,leader){
@@ -26,7 +27,15 @@ function createGardenGames({root,feel,portraits,icons,sfx,quiet,getBest,finish,l
       '<div id="arcHint">'+(pop?'金のシャボンは 3点！':'左から ド・ミ・ソ。数字キー 1〜3 でも遊べるよ')+'</div>'+
       '</section><div id="miniPause" hidden><div class="card"><h2>ひとやすみ</h2><button id="miniResume">つづける</button><button id="miniExit">お庭にもどる</button></div></div>';
     root.hidden=false;
-    if(pop){
+    if(!pop&&kind!=='echo'){
+      s.phase='play';
+      el('sequence').remove();
+      s.more=createPlayroom({s,el,root,feel,portraits,icons,sfx,quiet,collection,catName,
+        result(earned,detail,levels){
+          if(s!==session)return;
+          endSession();finish(kind,names[kind],s.points,earned,detail,levels)
+        }});
+    }else if(pop){
       const art=icons.map(c=>c.toDataURL());
       s.art=art;
       el('arcTime').textContent='15 秒';
@@ -113,7 +122,10 @@ function createGardenGames({root,feel,portraits,icons,sfx,quiet,getBest,finish,l
     if(session!==s||s.paused)return;
     if(s.phase!=='ready')s.elapsed+=Math.max(0,now-s.last);
     s.last=now;
-    if(s.pop){
+    if(s.more){
+      s.more.update(s.elapsed);
+      if(session!==s)return;
+    }else if(s.pop){
       if(s.elapsed>=15000)return complete(s);
       el('arcFill').style.width=(100-s.elapsed/150)+'%';
       el('arcTime').textContent=Math.ceil((15000-s.elapsed)/1000)+' 秒';
@@ -144,6 +156,7 @@ function createGardenGames({root,feel,portraits,icons,sfx,quiet,getBest,finish,l
   function pause(){
     if(!session||session.paused)return;
     session.paused=true;cancelAnimationFrame(session.raf);feel.stop();
+    session.more?.pause();
     root.querySelector('.arcade').inert=true;el('miniPause').hidden=false
   }
   function resume(){
@@ -172,7 +185,7 @@ function createGardenGames({root,feel,portraits,icons,sfx,quiet,getBest,finish,l
   addEventListener('keydown',e=>{
     if(!session||session.paused||e.repeat)return;
     if(e.key==='Escape'){pause();return}
-    if(/^[1-9]$/.test(e.key))action(null,(session.cells||session.pads)[+e.key-1])
+    if(!session.more&&/^[1-9]$/.test(e.key))action(null,(session.cells||session.pads)[+e.key-1])
   });
   document.addEventListener('visibilitychange',()=>{if(document.hidden)pause()});
   return {start,endSession}

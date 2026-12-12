@@ -18,3 +18,12 @@
   .cr-pop{animation:none}
   .cr-cat-bounce{animation:none}
 }
+
+#wardrobe {margin:14px 0 20px;color:#103c3c}
+.cr-art svg.cr-illustration {aspect-ratio:760/504}
+.cr-art svg.cr-room-cat {width:360px;height:380px;aspect-ratio:auto}
+#roomStyle {color:#103c3c;background:#ffe36d;border:2px solid #103c3c;margin:12px auto 0}
+#roomWardrobe {background:#68efd0;color:#113b3a;border:3px solid #113b3a;box-shadow:0 4px #08ba98;margin:12px auto 4px}
+#game :is(#rewardsScreen,#catRoomScreen,#myRecordScreen) {background:#fff8ea radial-gradient(#f6c6a0 1px,transparent 1px) center/15px 15px}
+#game :is(#rewardsScreen,#catRoomScreen,#myRecordScreen)>.card {border:3px solid #113b3a;box-shadow:0 5px #12c7a4}
+#game #myRecordBackButton {background:#76efd4;color:#113b3a;border:2px solid #113b3a}

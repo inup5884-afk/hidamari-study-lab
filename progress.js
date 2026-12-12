@@ -30,6 +30,55 @@
   const PANTS_COLOR_IDS = new Set(['midori', 'kon', 'chairo', 'aka', 'kuro', 'sakura']);
   const PANTS_UNLOCK_LEVEL = Object.freeze({midori: 1, kon: 2, chairo: 7, aka: 10, kuro: 13, sakura: 18});
   const DEFAULT_PANTS_COLOR = 'midori';
+  const ROOM_LOOK_LEVEL = Object.freeze({cat: 1, lilac: 3, sakura: 5});
+  const DEFAULT_ROOM_LOOK = 'cat';
+  const WARDROBE_LEVELS = Object.freeze({
+    cat: Object.freeze({
+      hair: Object.freeze([1, 2, 3, 4, 5, 6, 7, 8, 9, 10]),
+      outfit: Object.freeze([1, 2, 3, 4, 5, 6, 7, 8, 9, 10]),
+      color: Object.freeze([1, 2, 4, 6, 8, 10, 12, 14])
+    }),
+    girl: Object.freeze({
+      hair: Object.freeze([3, 7, 10, 15]),
+      outfit: Object.freeze([3, 5, 6, 7, 8, 9, 10, 11, 12, 13]),
+      color: Object.freeze([3, 3, 4, 6, 8, 10, 12, 14])
+    })
+  });
+  function isWardrobeCharacter(character) {
+    return character === 'cat' || character === 'girl';
+  }
+  function validWardrobeIndex(index, levels) {
+    return Number.isInteger(index) && index >= 0 && index < levels.length;
+  }
+  function validWardrobePick(character, hair, outfit, color) {
+    return isWardrobeCharacter(character) && validWardrobeIndex(hair, WARDROBE_LEVELS[character].hair) &&
+      validWardrobeIndex(outfit, WARDROBE_LEVELS[character].outfit) &&
+      (color === undefined || validWardrobeIndex(color, WARDROBE_LEVELS[character].color));
+  }
+  function isValidRoomLook(id) {
+    return typeof id === 'string' && Object.prototype.hasOwnProperty.call(ROOM_LOOK_LEVEL, id);
+  }
+  function readWardrobe(state) {
+    const stored = state?.wardrobe;
+    const level = levelFromExperience(sanitizeExperienceTotal(state?.experienceTotal));
+    const legacy = state?.roomLook;
+    const legacyGirl = isValidRoomLook(legacy) && legacy !== DEFAULT_ROOM_LOOK && level >= ROOM_LOOK_LEVEL[legacy];
+    const character = (stored ? stored.character === 'girl' : legacyGirl) && level >= WARDROBE_LEVELS.girl.hair[0] ? 'girl' : 'cat';
+    const unlockedIndex = (index, levels) => validWardrobeIndex(index, levels) && level >= levels[index] ? index : 0;
+    const readPick = (id, legacyOutfit = 0) => ({
+      hair: unlockedIndex(stored?.[id]?.hair, WARDROBE_LEVELS[id].hair),
+      outfit: unlockedIndex(stored ? stored[id]?.outfit : legacyOutfit, WARDROBE_LEVELS[id].outfit),
+      color: unlockedIndex(stored?.[id]?.color, WARDROBE_LEVELS[id].color)
+    });
+    return {character, cat: readPick('cat'), girl: readPick('girl', legacyGirl && legacy === 'sakura' ? 1 : 0)};
+  }
+  function roomLookForWardrobe(wardrobe) {
+    if (wardrobe.character === 'cat') return 'cat';
+    return wardrobe.girl.outfit === 1 ? 'sakura' : 'lilac';
+  }
+  function readRoomLook(state) {
+    return roomLookForWardrobe(readWardrobe(state));
+  }
   const QUIZ_STAGE_IDS = new Set(['hall', 'studio']);
   const DEFAULT_QUIZ_STAGE = 'hall';
   const QUIZ_STAGE_UNLOCK_LEVEL = 6;
@@ -332,6 +381,8 @@
     experienceTotal: 0,
     hoodieColor: DEFAULT_HOODIE_COLOR,
     pantsColor: DEFAULT_PANTS_COLOR,
+    roomLook: DEFAULT_ROOM_LOOK,
+    wardrobe: readWardrobe(),
     quizStage: DEFAULT_QUIZ_STAGE,
     accessory: DEFAULT_ACCESSORY,
     records: {},
@@ -497,6 +548,10 @@
     if (state.experienceTotal !== undefined && (!Number.isSafeInteger(state.experienceTotal) || state.experienceTotal < 0 || state.experienceTotal > MAX_COUNT)) return false;
     if (state.hoodieColor !== undefined && !isValidHoodieColorId(state.hoodieColor)) return false;
     if (state.pantsColor !== undefined && !isValidPantsColorId(state.pantsColor)) return false;
+    if (state.roomLook !== undefined && !isValidRoomLook(state.roomLook)) return false;
+    if (state.wardrobe !== undefined && (!isObject(state.wardrobe) || !isWardrobeCharacter(state.wardrobe.character) ||
+      !validWardrobePick('cat', state.wardrobe.cat?.hair, state.wardrobe.cat?.outfit, state.wardrobe.cat?.color) ||
+      !validWardrobePick('girl', state.wardrobe.girl?.hair, state.wardrobe.girl?.outfit, state.wardrobe.girl?.color))) return false;
     if (state.quizStage !== undefined && !isValidQuizStageId(state.quizStage)) return false;
     if (state.accessory !== undefined && typeof state.accessory !== 'string') return false;
     if (state.itemProgress !== undefined && !entriesMatch(state.itemProgress, row =>
@@ -597,6 +652,8 @@
     state.hoodieColor = sanitizeHoodieColor(state.hoodieColor, state.experienceTotal);
     if (!Object.prototype.hasOwnProperty.call(state, 'pantsColor')) state.pantsColor = DEFAULT_PANTS_COLOR;
     state.pantsColor = sanitizePantsColor(state.pantsColor, state.experienceTotal);
+    state.wardrobe = readWardrobe(state);
+    state.roomLook = roomLookForWardrobe(state.wardrobe);
     if (!Object.prototype.hasOwnProperty.call(state, 'quizStage')) state.quizStage = DEFAULT_QUIZ_STAGE;
     state.quizStage = sanitizeQuizStage(state.quizStage, state.experienceTotal);
     if (!isValidAccessoryId(state.accessory)) state.accessory = DEFAULT_ACCESSORY;
@@ -1146,6 +1203,40 @@
     });
   }
 
+  function updateWardrobe(options, requestedPick) {
+    return withWriteLock(() => {
+      const loaded = readRecovering();
+      if (loaded.archiveFailed) return {ok: false, reason: 'storage'};
+      const gen = genOf(loaded.state);
+      if (isObject(options) && typeof options.expectedGen === 'string' && options.expectedGen !== gen) return {ok: false, reason: 'changed'};
+      const level = levelFromExperience(sanitizeExperienceTotal(loaded.state.experienceTotal));
+      const wardrobe = readWardrobe(loaded.state);
+      const {character, hair, outfit, color: requestedColor} = requestedPick(wardrobe);
+      const previous = wardrobe[character];
+      const color = requestedColor === undefined ? previous.color : requestedColor;
+      const levels = WARDROBE_LEVELS[character];
+      if (level < levels.hair[hair] || level < levels.outfit[outfit] || level < levels.color[color]) return {ok: false, reason: 'locked'};
+      const unchanged = wardrobe.character === character && previous.hair === hair && previous.outfit === outfit && previous.color === color;
+      wardrobe.character = character;
+      wardrobe[character] = {hair, outfit, color};
+      const roomLook = roomLookForWardrobe(wardrobe);
+      if (unchanged) return {ok: true, unchanged: true, wardrobe, roomLook};
+      const result = writeState({...loaded.state, wardrobe, roomLook}, loaded.raw, false, false, gen);
+      return result.ok ? {ok: true, wardrobe, roomLook} : {ok: false, reason: result.changed ? 'changed' : 'storage'};
+    });
+  }
+  function setWardrobe(character, hair, outfit, options = {}) {
+    const color = options?.color;
+    if (!validWardrobePick(character, hair, outfit, color)) return Promise.resolve({ok: false, reason: 'wardrobe'});
+    return updateWardrobe(options, () => ({character, hair, outfit, color}));
+  }
+  function setRoomLook(id, options = {}) {
+    if (!isValidRoomLook(id)) return Promise.resolve({ok: false, reason: 'roomLook'});
+    return updateWardrobe(options, wardrobe => id === 'cat'
+      ? {character: 'cat', ...wardrobe.cat}
+      : {character: 'girl', hair: wardrobe.girl.hair, outfit: id === 'sakura' ? 1 : 0});
+  }
+
   function setPantsColor(id, options = {}) {
     if (!isValidPantsColorId(id)) return Promise.resolve({ok: false, reason: 'pants'});
     return withWriteLock(() => {
@@ -1676,6 +1767,8 @@
     setPacePreference, defaultPaceForCategory,
     DEFAULT_HOODIE_COLOR, HOODIE_UNLOCK_LEVEL, isValidHoodieColorId, readHoodieColor, setHoodieColor,
     DEFAULT_PANTS_COLOR, PANTS_UNLOCK_LEVEL, isValidPantsColorId, readPantsColor, setPantsColor,
+    ROOM_LOOK_LEVEL, readRoomLook, setRoomLook,
+    WARDROBE_LEVELS, readWardrobe, setWardrobe,
     DEFAULT_QUIZ_STAGE, QUIZ_STAGE_UNLOCK_LEVEL, isValidQuizStageId, readQuizStage, setQuizStage,
     DEFAULT_ACCESSORY, ACCESSORY_UNLOCK_STARS, isValidAccessoryId, readAccessory, setAccessory,
     setProfileName, importRaw, restoreBeforeImport, journalAttempts, dropJournal, BEFORE_IMPORT_KEY,

@@ -1,0 +1,29 @@
+/* White paper with quiet blue ruling. Preserve the illustrated room and title. */
+#game {
+  --notebook: repeating-linear-gradient(transparent 0 27px,#dcebf7 27px 28px) 0 6px / 100% 28px #fff;
+  --postplay-paper:#fff;
+}
+#game .screen:not([hidden]), #game[data-state="playing"],
+#game #subjectScreen.screen:not([hidden]), #game :is(#resultScreen,#pauseScreen,#startScreen,#rewardsScreen,#myRecordScreen,#catRoomScreen).screen:not([hidden]){
+  background:var(--notebook)!important;
+  --postplay-paper:#fff;
+}
+#game .screen>.card, #game #subjectScreen.screen>.card, #game #resultScreen>.card,
+#game #pauseScreen>.card, #game #wardrobe .wardrobe-preview,
+#game .mr-header, #game .mr-section, #game .reward-card:not(.is-equipped) {
+  background:#fff!important;
+}
+#game #startScreen.screen>.card {background:transparent!important}
+#game #wardrobe :is(.wardrobe-option,.wardrobe-character,.wardrobe-tab):not([aria-pressed=true],[aria-selected=true]),
+#game #startScreen .secondary, #game #todayShortcut, #game #screenBackButton,
+#game #resultScreen .secondary:not(#resultRetryWrongButton) {
+  background:#f8fcff!important;color:#103c3c!important;
+}
+#game #wardrobe .wardrobe-preview {background:linear-gradient(#ffffffad,#ffffffad),var(--notebook)!important}
+#game :is(#modeMenu,#subjectMenu) {background:var(--notebook)!important}
+#game :is(#modeMenu,#subjectMenu) .home-board {filter:brightness(1.075) saturate(.96)}
+#game[data-state="playing"] .panel:not([data-timeout-flash="1"]) {
+  background:radial-gradient(circle,#fff 3px,#41677d 3.5px 5px,transparent 5.5px) center 6px / 32px 14px repeat-x,
+    repeating-linear-gradient(#fff 0 35px,#dcebf7 35px 36px)!important;
+}
+#game #rewardsScreen {padding-top:max(56px,env(safe-area-inset-top))}

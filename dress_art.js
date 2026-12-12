@@ -1,0 +1,103 @@
+(() => {
+  const colors=['ナチュラル','はちみつ','ピーチ','ミント','空色','ラベンダー','ローズ','夜空'];
+  const names={
+    cat:{hair:['ふわふわ','スパイク','センター分け','星のピン','くせっ毛','ちょんまげ','流し前髪','マッシュ','ヘアバンド','三つ編み'],
+      outfit:['黒パーカー','スポーツ','白ニット','ブレザー','サロペット','スタジャン','冒険家','花火の浴衣','白の王子','星の魔法使い'],color:colors},
+    girl:{hair:['サイドポニー','ボブ','ツインテール','編み込み'],
+      outfit:['紫パーカー','桜の和風ドレス','セーラー服','サロペット','スポーツ','森のカフェ','花の浴衣','雪のコート','白の姫','星の魔法使い'],color:colors}
+  };
+  const dyes=['','#ffce75','#ff998d','#75e4be','#70c8ff','#bc9af8','#e9579a','#6267a3'];
+  const svg=(tag,attrs={})=>{
+    const el=document.createElementNS('http://www.w3.org/2000/svg',tag);
+    for(const [k,v] of Object.entries(attrs))el.setAttribute(k,v);
+    return el;
+  };
+  let serial=0;
+  // Crop the atlases in their native pixel coordinates, anchoring at chin and collar.
+  function sprite(file,w,h,cx,cy,left,top,width,height,scale,x,y){
+    const box=svg('g',{transform:'translate('+x+' '+y+') scale('+scale+') translate('+(-cx)+' '+(-cy)+')'});
+    const key='crop-'+(++serial);
+    const clip=svg('clipPath',{id:key});
+    clip.append(svg('rect',{x:left,y:top,width,height}));
+    box.append(clip,svg('image',{href:'home/'+file+'.png',width:w,height:h,'clip-path':'url(#'+key+')'}));
+    return box;
+  }
+  function head(id,i,color){
+    let image;
+    if(id==='girl'){
+      const [cx,cy,left,top]=[[300,1044,8,622],[922,455,655,10],[337,445,8,10],[929,1050,655,622]][i];
+      image=sprite('girl-hair',1254,1254,cx,cy,left,top,590+(left===8?46:0),600,.77,260,350);
+    }else{
+      const cx=[221,616,998,1386,1773][i%5],top=i<5?0:380;
+      image=sprite('cat-hair',1983,793,cx,top+346,cx-188,top,376,i<5?370:413,1,260,350);
+    }
+    const group=svg('g');
+    group.append(image);
+    if(color){
+      const key='dye-'+(++serial),filter=svg('filter',{id:key,'color-interpolation-filters':'sRGB'});
+      const [r,g,b]=dyes[color].slice(1).match(/../g).map(hex=>parseInt(hex,16)/248);
+      filter.append(svg('feColorMatrix',{values:[r,0,0,0,0,0,g,0,0,0,0,0,b,0,0,0,0,0,1,0].join(' ')}));
+      const clip=svg('clipPath',{id:key+'-face'});
+      clip.append(svg('path',{d:id==='cat'?'M168 248 Q205 224 242 250 L260 279 280 250 Q320 221 355 247 L338 320 Q260 383 180 318Z':'M180 275 Q208 249 249 282 L268 290 Q301 254 339 273 L314 330 Q260 370 206 332Z'}));
+      const skin=svg('g',{'clip-path':'url(#'+key+'-face)'});
+      const original=image.cloneNode(true);
+      original.querySelector('clipPath').remove();
+      skin.append(original);
+      const tinted=svg('g',{filter:'url(#'+key+')'});
+      tinted.append(image);
+      group.append(filter,clip,tinted,skin);
+    }
+    return group;
+  }
+  function body(id,i){
+    const girl=id==='girl',j=i%5,top=i<5?0:510;
+    const cx=(girl?[183,490,776,1078,1383]:[173,468,766,1063,1364])[j]-(girl&&top?7:0);
+    const collar=girl?(top?540:55):(top?584:100);
+    const left=girl?[24,331,631,929,1233,14,310,620,902,1237][i]:cx-157;
+    const right=girl?[310,625,915,1212,1520,302,611,900,1236,1525][i]:cx+139;
+    return sprite(id+'-outfit',1536,1024,cx,collar,left,top,right-left,504,girl ? .92 : 1,260,322);
+  }
+  function draw(id,hair,outfit,pose='wave',color=0){
+    const el=svg('svg',{viewBox:'0 0 520 720','aria-hidden':'true'});
+    const face=head(id,hair,color);
+    if(pose==='rest'){
+      face.setAttribute('transform','rotate(-7 260 327)');
+      el.append(svg('ellipse',{cx:260,cy:680,rx:230,ry:37,fill:'#ffbea8',stroke:'#aa6661','stroke-width':6}));
+    }
+    el.append(body(id,outfit),face);
+    if(pose==='read'){
+      const book=svg('g',{stroke:'#23443e','stroke-width':6,'stroke-linejoin':'round'});
+      book.append(svg('path',{fill:'#82dcb5',d:'M132 383 Q206 380 260 414 Q314 380 388 383 L380 514 Q303 513 260 541 Q217 513 140 514Z'}),
+        svg('path',{fill:'none',d:'M260 414V538 M155 402 L228 420 M365 402 L292 420'}));
+      for(const cx of [140,380])book.append(svg('ellipse',{cx,cy:459,rx:21,ry:27,fill:'#ffe0d8'}));
+      el.append(book);
+    }
+    return el;
+  }
+  function thumb(id,kind,i,color,hair=0){
+    const el=svg('svg',{viewBox:kind==='outfit'?'82 315 350 400':'0 0 520 470','aria-hidden':'true'});
+    el.append(kind==='outfit'?body(id,i):head(id,kind==='color'?hair:i,kind==='color'?i:color));
+    return el;
+  }
+  function custom(w){
+    const pick=w[w.character];
+    return pick.hair!==0||pick.color!==0||pick.outfit>(w.character==='cat'?0:1);
+  }
+  function reaction(w,happy){
+    const {hair,outfit,color}=w[w.character];
+    const portrait=draw(w.character,hair,outfit,'wave',color);
+    portrait.setAttribute('viewBox','35 0 450 450');
+    const girl=w.character==='girl';
+    const y=girl?324:315;
+    const mood=svg('g',{transform:'translate(260 '+y+')'});
+    mood.append(svg('ellipse',{cx:0,cy:0,rx:24,ry:10,fill:'#ffefed'}));
+    mood.append(svg('path',{d:happy?'M-20 -6 Q0 0 20 -6 Q0 35 -20 -6':'M-15 5 Q0 -8 15 5',stroke:'#8d4746','stroke-width':4,fill:happy?'#fa7c89':'none'}));
+    for(const k of [-1,1]){
+      const x=k*132;
+      mood.append(svg('path',{transform:'translate('+x+' -44)',d:happy?'M0 -40L10 -10L35 0L10 10L0 40L-10 10L-35 0L-10 -10Z':'M0 -25Q-39 25 0 29Q39 25 0 -25',fill:happy?'#ffe54b':'#76defd',stroke:happy?'#f49916':'#2571c1','stroke-width':4}));
+    }
+    portrait.append(mood);
+    return portrait;
+  }
+  window.DressArt={draw,thumb,names,custom,reaction};
+})();

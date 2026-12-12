@@ -1,0 +1,99 @@
+﻿/* Pre-play uses the same bright, outlined visual language as the menus. */
+@media (orientation: portrait) {
+  #startScreen.screen:not([hidden]) {
+    position: fixed;
+    inset: 0;
+    display: block;
+    overflow-y: auto;
+    padding: max(60px, env(safe-area-inset-top)) 12px max(20px, env(safe-area-inset-bottom));
+    background-color: #fff8ea;
+    background-image: radial-gradient(#edc5a5 1px, transparent 1px);
+    background-size: 19px 19px;
+    backdrop-filter: none;
+    color: #113b3a;
+  }
+  #startScreen .card {
+    box-sizing: border-box;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: clamp(9px,1.55dvh,16px);
+    width: min(100%, 440px);
+    max-height: none;
+    overflow: visible;
+    margin: 0 auto;
+    padding: 12px 8px 24px;
+    border: 0;
+    border-radius: 0;
+    background: transparent;
+    box-shadow: none;
+  }
+  #startScreen .card > * { grid-column: 1 / -1; }
+  #startScreen .card > [hidden] { display: none !important; }
+  #startScreen .eyebrow {
+    justify-self: center;
+    margin: 0;
+    padding: 4px 12px;
+    border: 2px solid #113b3a;
+    border-radius: 999px;
+    background: #ffe15b;
+    color: #113b3a;
+    font-weight: 900;
+  }
+  #startScreen #startTitle {
+    margin: 0;
+    font: 900 clamp(22px, 6vw, 30px)/1.25 system-ui, sans-serif;
+    color: #113b3a;
+    overflow-wrap: anywhere;
+  }
+  #startScreen #startDescription { margin: 0; font-weight: 700; line-height: 1.4; }
+  #startScreen .song-duration { margin: 0; color: #315d57; font-size: 12px; }
+  #startScreen .pace-picker {
+    gap: 10px;
+    margin: 4px 0;
+    padding: 0;
+    border: 0;
+    background: none;
+  }
+  #startScreen .pace-option {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 3px;
+    position: relative;
+    min-height: clamp(132px,20dvh,180px);
+    padding: 8px 5px;
+    border: 3px solid #113b3a;
+    border-radius: 20px;
+    color: #113b3a;
+    box-shadow: 0 5px 0 #06b994;
+  }
+  #startScreen .pace-option[data-pace="rhythm"] { background: #ffdc46; }
+  #startScreen .pace-option[data-pace="jikkuri"] { background: #66d4ef; }
+  #startScreen .pace-option[aria-pressed="true"]::after {
+    content:'✓';position:absolute;right:6px;top:6px;border-radius:50%;
+    color:white;background:#103c3c;font:bold 17px/24px system-ui;width:24px;
+  }
+  #startScreen .pace-option svg {width:clamp(44px,8dvh,76px);height:auto}
+  #startScreen #startButton::before {content:'▶';margin-right:.45em;font-size:.8em}
+  #startScreen .pace-option-title { font-size: 19px; font-weight: 900; }
+  #startScreen .pace-option-note,
+  #startScreen .pace-option[aria-pressed="true"] .pace-option-note { color: #113b3a; font-weight: 800; }
+  #startScreen .pace-option[aria-pressed="true"] { outline: 4px solid #00b992; outline-offset: 2px; }
+  #startScreen .form-row { margin: 5px 0; font-weight: 900; }
+  #startScreen .form-row select { border: 2px solid #113b3a; border-radius: 10px; color: #113b3a; }
+  #startScreen .saved-record, #startScreen .storage-note { margin: 3px 0; color: #315d57; }
+  #startScreen #startButton, #startScreen .secondary {
+    min-height: 48px;
+    margin: 0;
+    border: 3px solid #113b3a;
+    border-radius: 15px;
+    color: #113b3a;
+    font-weight: 900;
+    box-shadow: 0 4px 0 #06b994;
+  }
+  #startScreen #startButton { background: #51e7bd; font-size: 20px; }
+  #startScreen .secondary { grid-column: auto; width: 100%; padding: 7px; background: #fff8ea; font-size: 13px; }
+  #startScreen button:focus-visible { outline: 3px solid #ef9b00; outline-offset: 3px; }
+  #startScreen button:active { transform: translateY(3px); box-shadow: 0 1px 0 #06b994; }
+}

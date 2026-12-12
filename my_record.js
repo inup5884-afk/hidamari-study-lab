@@ -455,7 +455,7 @@ function activateTab(root, tabId) {
  * @param {object} packIndex
  * @param {string} today YYYY-MM-DD
  */
-export function renderMyRecord(container, state, packIndex, today) {
+export function renderMyRecord(container, state, packIndex, today, options = {}) {
   container.replaceChildren();
   const safeToday = resolveToday(today);
   const daily = isObject(state) && isObject(state.daily) ? state.daily : {};
@@ -471,6 +471,38 @@ export function renderMyRecord(container, state, packIndex, today) {
   header.append(el('h1', 'mr-title', titleText));
   header.append(el('p', 'mr-lead', 'あそんだぶんが ここに のこるよ。ゆっくり 見てね。'));
   root.append(header);
+
+  const experience = isObject(options.experience) ? options.experience : null;
+  if (experience) {
+    const level = safeInt(experience.level, 1);
+    const total = safeInt(experience.total, 0);
+    const inLevel = safeInt(experience.inLevel, 0);
+    const toNext = safeInt(experience.toNext, 0);
+    const remaining = safeInt(experience.remaining, 0);
+    const progress = toNext > 0 ? Math.max(0, Math.min(100, inLevel / toNext * 100)) : 100;
+    const card = el('section', 'mr-experience');
+    card.setAttribute('aria-label', '\u3051\u3044\u3051\u3093\u3061\u3068\u30ec\u30d9\u30eb');
+    const top = el('div', 'mr-experience-top');
+    const levelBlock = el('div', 'mr-experience-level');
+    levelBlock.append(el('p', 'mr-experience-label', '\u3044\u307e\u306e\u30ec\u30d9\u30eb'));
+    levelBlock.append(el('p', 'mr-experience-value', `Lv. ${level}`));
+    top.append(levelBlock, el('p', 'mr-experience-total', `\u3051\u3044\u3051\u3093\u3061 ${total.toLocaleString()} XP`));
+    card.append(top);
+    const meter = el('div', 'mr-experience-meter');
+    meter.setAttribute('role', 'progressbar');
+    meter.setAttribute('aria-label', '\u3064\u304e\u306e\u30ec\u30d9\u30eb\u307e\u3067');
+    meter.setAttribute('aria-valuemin', '0');
+    meter.setAttribute('aria-valuemax', String(toNext || 1));
+    meter.setAttribute('aria-valuenow', String(toNext ? Math.min(inLevel, toNext) : 1));
+    const fill = el('span', 'mr-experience-fill');
+    fill.style.width = `${progress}%`;
+    meter.append(fill);
+    card.append(meter);
+    card.append(el('p', 'mr-experience-next', remaining > 0
+      ? `\u3064\u304e\u306e\u30ec\u30d9\u30eb\u307e\u3067 \u3042\u3068 ${remaining.toLocaleString()} XP`
+      : '\u3064\u304e\u306e\u30ec\u30d9\u30eb\u307e\u3067 \u3042\u3068 0 XP'));
+    root.append(card);
+  }
 
   const recordSummary = buildRecordSummary(daily, packMap, safeToday);
   const legacyCompletions = legacyCompletedSongCount(state);

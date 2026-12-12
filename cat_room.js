@@ -430,7 +430,46 @@
     return g;
   }
 
-  function buildSvg(level, catHref, popIds) {
+  const scenes = [
+    {item:'cardboard', name:'はじまりの部屋', pose:'wave'},
+    {item:'zabuton', name:'ひなたの座布団', pose:'rest'},
+    {item:'bookshelf', name:'読書の部屋', pose:'read'},
+    {item:'sofa', name:'夕暮れのリビング', pose:'rest'}
+  ];
+  function roomCharacter(look, pose='wave') {
+    const saved=window.StudyProgress.readWardrobe(window.StudyProgress.read().state);
+    const {hair,outfit,color}=saved[saved.character];
+    if(window.DressArt.custom(saved)){
+      const figure=window.DressArt.draw(saved.character,hair,outfit,pose,color);
+      figure.setAttribute('width',360);
+      figure.setAttribute('height',380);
+      figure.setAttribute('x',220);
+      figure.setAttribute('y',44);
+      figure.setAttribute('class','cr-room-cat');
+      return figure;
+    }
+    const x={cat:64,lilac:450,sakura:840}[look]??64;
+    const [y,h]={wave:[0,422],rest:[423,407],read:[832,422]}[pose];
+    const sprite=elSvg('svg',{class:'cr-room-cat',x:220,y:44,width:360,height:380,
+      viewBox:[x,y,370,h].join(' '),overflow:'hidden',preserveAspectRatio:'xMidYMax meet'});
+    sprite.append(elSvg('image',{href:'home/room-poses.png',width:1254,height:1254}));
+    return sprite;
+  }
+  function illustratedRoom(level,look) {
+    const index=scenes.reduce((i,scene,n)=>hasItem(level,scene.item)?n:i,0);
+    const scene=scenes[index];
+    const room=elSvg('svg',{class:'cr-illustration',viewBox:'0 0 760 504','data-pose':scene.pose});
+    room.append(elSvg('image',{href:'home/rooms.png',width:1536,height:1024,
+      x:-4-(index%2)*768,y:-4-Math.floor(index/2)*512}));
+    room.append(elSvg('ellipse',{cx:380,cy:456,rx:118,ry:14,fill:'#683327',opacity:'.2'}));
+    const sprite=roomCharacter(look,scene.pose);
+    sprite.setAttribute('x',200);
+    sprite.setAttribute('y',80);
+    room.append(sprite);
+    return room;
+  }
+
+  function buildSvg(level, catHref, popIds, look) {
     const svg = elSvg('svg', {
       viewBox: `0 0 ${VIEW_W} ${VIEW_H}`,
       preserveAspectRatio: 'xMidYMid meet',
@@ -470,8 +509,11 @@
       href: catHref || '',
     });
     if (!catHref) img.style.display = 'none';
-    catLayer.append(img);
-    if (!catHref) catLayer.append(fallbackCatG());
+    if (look==='lilac'||look==='sakura') catLayer.append(roomCharacter(look));
+    else {
+      catLayer.append(img);
+      if (!catHref) catLayer.append(fallbackCatG());
+    }
 
     for (const zone of [back, mid, front]) {
       zone.querySelectorAll('[data-cr-id]').forEach(node => {
@@ -494,12 +536,18 @@
     wrap.append(art);
     container.appendChild(wrap);
 
-    let currentLevel = 1;
+    let currentLevel = 1, currentLook = 'cat', illustrated = true;
     let catHref = '';
     let destroyed = false;
 
     function render(popIds) {
-      art.replaceChildren(buildSvg(currentLevel, catHref, popIds));
+      if(illustrated){
+        const scene=scenes.filter(row=>hasItem(currentLevel,row.item)).pop();
+        art.replaceChildren(illustratedRoom(currentLevel,currentLook));
+        art.setAttribute('aria-label',scene.name+'・'+({wave:'手を振る',rest:'くつろぐ',read:'本を読む'})[scene.pose]);
+        return;
+      }
+      art.replaceChildren(buildSvg(currentLevel, catHref, popIds, currentLook));
       const lv = clampLevel(currentLevel);
       art.setAttribute('aria-label', `レベル${lv}のねこのへや。あるもの: ${ariaItemList(lv)}`);
       const title = art.querySelector('title');
@@ -511,7 +559,9 @@
       }
     }
 
-    function setLevel(level, animate = true) {
+    function setLevel(level, animate = true, look = currentLook, useIllustration = illustrated) {
+      illustrated = useIllustration;
+      currentLook = look;
       if (destroyed) return;
       const before = currentLevel;
       const after = clampLevel(level);
@@ -542,7 +592,7 @@
     return { setLevel, setCatImage, destroy };
   }
 
-  function renderNext(container, level) {
+  function renderNext(container, level, illustrated=false) {
     if (!container) return;
     const lv = clampLevel(level);
     const next = nextItem(lv);
@@ -555,6 +605,12 @@
     const count = document.createElement('p');
     count.className = 'cr-next-count';
     count.textContent = `${unlockedCount(lv)} / 20`;
+    if(illustrated){
+      const upcoming=scenes.find(scene=>!hasItem(lv,scene.item));
+      const current=scenes.filter(scene=>hasItem(lv,scene.item)).pop();
+      line.textContent=current.name;
+      count.textContent=upcoming?'Lv.'+ITEMS.find(item=>item.id===upcoming.item).level+' で「'+upcoming.name+'」を解放':'すべての部屋を解放！';
+    }
     plate.append(line, count);
     container.append(plate);
   }

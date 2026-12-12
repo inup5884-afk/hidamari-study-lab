@@ -1,0 +1,55 @@
+/* Shared notebook surface for both play speeds. Keep timing and layout in quiz_stage.css. */
+@media (orientation:portrait) {
+  #game[data-state="playing"], #subjectScreen[data-menu="today"] {
+    --ink:#103c3c;
+    background: #fff8ea radial-gradient(#f7c7a2 1px, transparent 1.2px) center / 15px 15px !important;
+    color: var(--ink);
+  }
+  #game[data-state="playing"] .panel:not([data-timeout-flash="1"]) {
+    background:
+      radial-gradient(circle,#fff8ea 3px,#285754 3.5px 5px,transparent 5.5px) center 6px / 32px 14px repeat-x,
+      linear-gradient(#fffefa 96%, #dff2f1 96%) center / 100% 36px !important;
+    border:3px solid var(--ink) !important;
+    border-radius:24px !important;
+    box-shadow:0 5px #14c7a7 !important;
+    color:var(--ink) !important;
+  }
+  #game[data-state="playing"] .panel:not([data-timeout-flash="1"]) :is(#question,#answer,#answerReveal,#questionLabel) {
+    color:var(--ink) !important;text-shadow:none !important;
+  }
+  #game[data-state="playing"]:is(.qs-long-question,[data-long-question="1"]) .panel:not([data-timeout-flash="1"]) {background:#fffefa !important}
+  #game[data-state="playing"] #question {font-weight:900 !important}
+  #game[data-state="playing"] .panel :is(#answer,#answerReveal):not(:empty) {
+    background:#e1f9ef !important; border-radius:12px; padding:6px 10px;
+  }
+  #game[data-state="playing"] :is(.qs-stat,.qs-progress-main,#combo,#score,#pauseButton,#choiceHintButton,.jikkuri-next) {
+    color:var(--ink) !important; background:#fffdf4 !important;
+    border:2px solid var(--ink) !important; border-radius:16px !important;
+    font-weight:850 !important; text-shadow:none !important;
+  }
+  #game[data-state="playing"] :is(.qs-progress-main,#score,.jikkuri-next) {background:#70f4d2 !important}
+  #game[data-state="playing"] :is(#choiceHintButton,#combo,.qs-stat:last-child) {background:#ffe168 !important}
+  #game[data-state="playing"] :is(#pauseButton,#choiceHintButton,.jikkuri-next) {
+    min-height:42px !important;box-shadow:0 3px var(--ink) !important;
+    touch-action:manipulation;
+  }
+  #game[data-state="playing"] .choices .choice {
+    --tile-fill:#80e4ff;
+    font-weight:900 !important;text-shadow:none !important;
+    touch-action:manipulation;
+  }
+  #game .choices .choice:nth-child(2 of .choice) {--tile-fill:#ffe16a}
+  #game .choices .choice:nth-child(3 of .choice) {--tile-fill:#c9b6ff}
+  #game .choices .choice:nth-child(4 of .choice) {--tile-fill:#ffb491}
+  #game[data-state="playing"] .choices .choice:not(.wrong,.correct,.correct-answer,.hint-eliminated) {
+    color:var(--ink) !important;background:var(--tile-fill) !important;
+    border:3px solid var(--ink) !important;
+    box-shadow:0 5px #108978,inset 0 3px #ffffff70 !important;
+  }
+  #game[data-state="playing"] .choices .choice:not(.wrong,.correct,.correct-answer)::before {
+    background:var(--ink);color:white;
+  }
+  #game[data-state="playing"] .choices .choice:enabled:active {
+    transform:translateY(4px) !important;box-shadow:0 1px var(--ink) !important;
+  }
+}

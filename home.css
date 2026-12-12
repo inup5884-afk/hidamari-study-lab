@@ -144,7 +144,7 @@
 #subjectScreen.screen { position:fixed; inset:0; backdrop-filter:none; }
 #subjectScreen[hidden], #subjectScreen>.card[hidden],
 #subjectScreen[data-menu="options"]>.card>:not(.eyebrow,h1,#welcomeName,#todayMissionCard,details,.version-label,#subjectStorageNote,#proverbBookButton,#loadMessage,#cancelLoadButton,#retryIndexButton) { display:none!important; }
-#subjectScreen:is(.is-catalog,[data-menu="options"]).screen:not([hidden]) {
+#subjectScreen:is(.is-catalog,[data-menu="options"],[data-menu="today"]).screen:not([hidden]) {
   display:flex; flex-direction:column; align-items:center; justify-content:flex-start;
   padding: max(8px,env(safe-area-inset-top)) 10px max(12px,env(safe-area-inset-bottom));
   gap:10px; background-color:#fff7e8;
@@ -168,3 +168,70 @@
   background:center/contain no-repeat url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cg stroke='%23053031' stroke-width='7'%3E%3Cpath d='M61 61L88 88' stroke-width='18' stroke-linecap='round'/%3E%3Cpath d='M61 61L88 88' stroke='%231fd7bd' stroke-width='7' stroke-linecap='round'/%3E%3Ccircle cx='41' cy='41' r='33' fill='%23a9effa'/%3E%3Cpath d='M21 42Q21 21 42 21' fill='none' stroke='white' stroke-linecap='round'/%3E%3C/g%3E%3C/svg%3E");
 }
 #subjectScreen.is-entrance #subjectMenu .home-tile[data-tile="6"]::after { content:"入試検索"; }
+
+/* Daily assignment shortcut sits on the notebook, above the mode choices. */
+#modeMenu #todayShortcut {
+  left: 17%;
+  top: 48%;
+  width: 66%;
+  height: 6.2%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: .65em;
+  padding: 0 .8em;
+  border: 3px solid #073c39;
+  border-radius: 999px;
+  background: #fff9e8;
+  color: #073c39;
+  box-shadow: 0 4px 0 #08b995;
+  font: 900 clamp(13px, 3.8vw, 22px)/1.1 system-ui, sans-serif;
+  white-space: nowrap;
+}
+#modeMenu #todayCount {
+  padding: .2em .55em;
+  border-radius: 999px;
+  background: #a3ebd3;
+  font-size: .85em;
+  font-variant-numeric: tabular-nums;
+}
+#modeMenu #todayShortcut::after {
+  content: '›';
+  font-size: 1.5em;
+  line-height: .8;
+}
+@media (orientation: landscape) and (max-height: 700px) {
+  #modeMenu #todayShortcut {
+    left: auto;
+    right: 2vw;
+    top: 2dvh;
+    width: auto;
+    height: 13dvh;
+    min-height: 44px;
+    max-height: 56px;
+    font-size: clamp(12px, 3dvh, 18px);
+  }
+}
+
+#subjectScreen[data-menu="today"]>.card {
+  display:block; width:min(100%,480px); overflow:auto; padding:16px;
+  background:#fffefa; color:#143f3d; border:2px solid #204b45; border-radius:24px;
+}
+#subjectScreen[data-menu="today"]>.card>:not(h1,#todayMissionCard,#todayChoices,#subjectStorageNote,#loadMessage,#cancelLoadButton,#retryIndexButton),
+#subjectScreen[data-menu="today"] .mission-card-title {display:none!important}
+#subjectScreen[data-menu="today"] h1 {font-size:24px;margin:0}
+#subjectScreen[data-menu="today"] .mission-card {padding:12px;border:none;background:#e6f8ed}
+#subjectScreen[data-menu="today"] :is(.mission-card-goal,.mission-card-progress) {display:inline;font-size:16px;margin-right:1em}
+#subjectScreen[data-menu="today"] .mission-suggestions {gap:12px;margin:12px 0 4px}
+#subjectScreen[data-menu="today"] .mission-suggestion {
+  display:grid;grid-template-columns:1fr auto;align-items:center;gap:3px;text-align:left;
+  padding:10px 14px; border:1.5px solid #27695c;box-shadow:0 3px #9bcab9;
+}
+#subjectScreen[data-menu="today"] .mission-suggestion::after {content:'›';grid-area:1/2/3/3;font-size:24px;color:#126350}
+#subjectScreen[data-menu="today"] .mission-suggestion-label {font-size:14px;color:#197053}
+#subjectScreen[data-menu="today"] .mission-suggestion-title {font-size:17px;font-weight:800;color:#153b38}
+#todayChoices:not([hidden]) {display:grid;grid-template-columns:repeat(2,minmax(0,116px));gap:14px;justify-content:center}
+#todayChoices h2 {grid-column:1/-1;font-size:17px;margin:4px 0 0}
+#todayChoices button {aspect-ratio:1.2;background:#a6efd1;border:2px solid #17493e;border-radius:20px;box-shadow:0 4px #239a7b;color:#123d38;font:900 18px system-ui;padding:4px}
+#todayChoices button:last-child {background:#213d64;box-shadow:0 4px #112947;color:white;border-color:#112947}
+#todayChoices button:active,#subjectScreen[data-menu="today"] .mission-suggestion:active {transform:translateY(3px);box-shadow:none}

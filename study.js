@@ -113,7 +113,7 @@
   let shownCombo=0;
   const unlockedThisRun=new Set();
   let roomCatImageKey='',roomCatImageData='';
-  let catRoomMount=null;
+  let catRoomMount=null,illustratedRoom=true;
   let roomCaptureFrame=0;
   let initialRoomLevel=readExperienceTotal().level;
   function ensureCatRoom(){
@@ -132,6 +132,7 @@
     roomCaptureFrame=requestAnimationFrame(()=>{roomCaptureFrame=0;if(!$('catRoomScreen').hidden)captureRoomCat()});
   }
   function captureRoomCat(){
+    if(illustratedRoom||$('catRoomArt').dataset.look!=='cat')return false;
     if(!renderer||!scene||!camera||!cat||root.dataset.modelReady!=='1')return false;
     ensureCatRoom();
     const image=document.querySelector('#catRoomArt .cr-room-cat-image'),fallback=document.querySelector('#catRoomScreen .cr-room-cat');
@@ -174,8 +175,12 @@
     setText($('catRoomDays'),`\u5b66\u3093\u3060\u65e5\u6570 ${days}\u65e5`);
     const view=readExperienceTotal();
     const mounted=ensureCatRoom();
-    mounted?.setLevel(view.level);
-    window.CatRoom?.renderNext($('catRoomNext'),view.level);
+    const look=window.StudyProgress.readRoomLook(window.StudyProgress.read().state);
+    mounted?.setLevel(view.level,true,look,illustratedRoom);
+    setText($('roomStyle'),illustratedRoom?'家具と着せ替えを見る':'イラストの部屋へ');
+    $('catRoomArt').dataset.look=look;
+    setText($('catRoomBackButton'), menu.page==='modeMenu'?'ホームへ もどる':'教科選択へ もどる');
+    window.CatRoom?.renderNext($('catRoomNext'),view.level,illustratedRoom);
     scheduleRoomCatCapture();
   }
   function roomUnlockMessage(items){
@@ -438,7 +443,7 @@
       const needed=mostMissedItemIds(state,5,{packs:index});
       Object.assign(reportState.itemCatalog,await fetchAnalysisCatalog(index,needed,controller.signal,3));
       if(renderId!==myRecordRenderId||$('myRecordScreen').hidden)return;
-      renderMyRecord($('myRecordContent'),reportState,{packs:index,subjects:subjectIndex.subjects},localDay(new Date()));
+      renderMyRecord($('myRecordContent'),reportState,{packs:index,subjects:subjectIndex.subjects},localDay(new Date()),{experience:readExperienceTotal()});
       if(Object.values(reportState.itemCatalog).some(item=>item.missing)){const retry=document.createElement('button');retry.id='myRecordRetryButton';retry.type='button';retry.className='secondary';retry.textContent='もういちど よみこむ';retry.addEventListener('click',()=>void openMyRecord(myRecordReturnTarget,true));$('myRecordContent').append(retry)}
     }catch(error){
       if(error.name==='AbortError')return;
@@ -1825,6 +1830,17 @@
     finalSpellingMissWord=mode==='spelling'&&currentWord&&wordHadError?currentWord:null;
     setProgress(100);$('resultAccessoryToast').hidden=true;$('resultQuizStageToast').hidden=true;$('resultRoomToast').hidden=true;lastBeat=chart.lengthBeats;closeAudio();
     root.dataset.state='results';
+    const reaction=$('resultReaction');
+    const happy=score>0&&score>=wrong;
+    const savedState=window.StudyProgress.read().state;
+    const wardrobe=window.StudyProgress.readWardrobe(savedState);
+    reaction.dataset.look=window.StudyProgress.readRoomLook(savedState);
+    const portrait=reaction.querySelector('span');
+    portrait.replaceChildren();
+    if(window.DressArt.custom(wardrobe))portrait.append(window.DressArt.reaction(wardrobe,happy));
+    reaction.dataset.mood=happy?'happy':'sad';
+    setText(reaction.querySelector('h1'),happy?(wrong===0?'やった！ 全問正解！':'やった！ がんばったね'):'くやしいね。もう一回！');
+    resultScreen.querySelector('.result-card-scroll').scrollTop=0;
     setText($('resultCount'),mode==='spelling'?`${score}語完成`:`${score}問正解`);
     setText($('resultDetail'),mode==='spelling'?`\u30df\u30b9 ${wrong}\u8a9e \u00b7 \u6700\u9577\u30b3\u30f3\u30dc ${bestCombo}\u30d1\u30fc\u30c4`:`\u6b63\u89e3 ${score}\u554f \u00b7 \u30df\u30b9 ${wrong}\u554f \u00b7 \u6700\u9577\u30b3\u30f3\u30dc ${bestCombo}\u554f`);
     const run=makeRunRecord();
@@ -2105,6 +2121,15 @@
       if(leveledUp){
         const newHoodies=hoodiesUnlockedBetween(levelBefore,view.level),newPants=pantsUnlockedBetween(levelBefore,view.level);
         setText(toast,newHoodies.length||newPants.length?'レベルが あがった！\nあたらしい ごほうびが ひらいたよ':'レベルが あがった！');
+        const prizes=new Set();
+        for(const [id,levels] of Object.entries(window.StudyProgress.WARDROBE_LEVELS)){
+          for(const [kind,values] of Object.entries(levels)){
+            values.forEach((level,i)=>{
+              if(level>levelBefore&&level<=view.level)prizes.add(window.DressArt.names[id][kind][i]);
+            });
+          }
+        }
+        if(prizes.size)setText(toast,'レベルアップ！ '+[...prizes].slice(0,2).join('・')+(prizes.size>2?' ほか':'')+' を解放！');
         if(celebrate)playFeedbackSfx('correct');
       }
     }
@@ -2131,7 +2156,7 @@
   }
   function missionPackMetas(){
     const rows=subjectIndex?.packs||[];
-    return rows.map(entry=>({id:entry.id,title:entry.title||entry.id,subject:entry.subject||'',file:entry.file||''}));
+    return rows.filter(entry=>!HIDDEN_PACK_IDS.has(entry.id)).map(entry=>({id:entry.id,title:entry.title||entry.id,subject:entry.subject||'',file:entry.file||''}));
   }
   function readMissionView(){
     progressRead=window.StudyProgress.read();
@@ -2153,6 +2178,7 @@
     const view=readMissionView();
     const goal=window.StudyProgress.DAILY_MISSION?.count||view.goal||2;
     const unit=view.unitLabel||'曲';
+    setText($('todayCount'),view.achieved?'達成！':view.current+' / '+goal);
     setText($('todayMissionGoal'),`きょう ${goal}${unit}`);
     const progress=$('todayMissionProgress');
     if(view.achieved){
@@ -2176,6 +2202,16 @@
     box.replaceChildren();
     const suggestions=(storedProfileName()||sessionOnlyName)&&progressRead.ok&&window.StudyProgress.buildMissionSuggestions
       ?window.StudyProgress.buildMissionSuggestions(progressRead.state,missionPackMetas(),window.StudyProgress.localDate()):[];
+    if(menu.page==='today'&&subjectIndex){
+      const packs=subjectIndex.packs;
+      for(const id of ['kiso_sugaku_seifu','kiso_eigo_tango1','kiso_rika_shokubutsu']){
+        if(suggestions.length>=3)break;
+        const pack=packs.find(p=>p.id==='study.content.'+id);
+        if(pack&&!suggestions.some(row=>row.packId===pack.id)){
+          suggestions.push({kind:'first',packId:pack.id,title:pack.title});
+        }
+      }
+    }
     if(!suggestions.length){box.hidden=true;return}
     box.hidden=false;
     for(const row of suggestions){
@@ -2183,6 +2219,10 @@
       button.type='button';button.className='mission-suggestion';
       button.dataset.pack=row.packId;
       const label=document.createElement('span');label.className='mission-suggestion-label';label.textContent=row.label;
+      if(menu.page==='today'){
+        const subject=subjectIndex.packs.find(p=>p.id===row.packId)?.subject;
+        label.textContent=[subject,row.kind==='first'?'基礎':row.label].filter(Boolean).join('  ·  ');
+      }
       const title=document.createElement('span');title.className='mission-suggestion-title';title.textContent=row.title||row.packId;
       button.append(label,title);
       button.addEventListener('click',()=>void chooseSubject(row.packId));
@@ -2244,11 +2284,30 @@
     if(accessorySelectBusy)return;const stars=totalPackStars(window.StudyProgress.read());const row=REWARD_ACCESSORIES.find(entry=>entry.id===id);if(!row||stars<row.stars)return;
     accessorySelectBusy=true;try{const result=await window.StudyProgress.setAccessory(id,stars,{expectedGen:window.StudyProgress.currentGen()});if(result&&result.ok){progressRead=window.StudyProgress.read();syncAccessoryAppearance();renderRewardsScreen()}}finally{accessorySelectBusy=false}
   }
+  function renderLooks(){
+    function legacyOptions(){
+      const active=window.StudyProgress.readWardrobe(progressRead.state).character;
+      for(const id of ['rewardsHoodieSection','rewardsPantsSection','rewardsAccessorySection'])$(id).hidden=active!=='cat';
+    }
+    legacyOptions();
+    const expectedGen=window.StudyProgress.currentGen();
+    window.Wardrobe.render($('wardrobe'),progressRead.state,async(character,hair,outfit,color)=>{
+      const result=await window.StudyProgress.setWardrobe(character,hair,outfit,{expectedGen,color});
+      if(!result.ok)return false;
+      progressRead=window.StudyProgress.read();
+      legacyOptions();
+      if(rewardsReturnScreen===$('catRoomScreen')){illustratedRoom=true;renderCatRoom()}
+      return true;
+    });
+  }
+  $('roomStyle').onclick=()=>{illustratedRoom=!illustratedRoom;renderCatRoom()};
+  $('roomWardrobe').onclick=()=>openRewards($('catRoomScreen'));
   function renderRewardsScreen(){
     progressRead=window.StudyProgress.read();
     const totalStars=totalPackStars(progressRead);
     const view=readExperienceTotal();
     const equipped=readEquippedHoodieId();
+    renderLooks();
     setText($('rewardsLevelLine'),`いまは レベル ${view.level}（けいけんち ${view.total}）`);
     const hoodies=$('rewardsHoodieList');hoodies.replaceChildren();
     for(const row of REWARD_HOODIES){
@@ -2331,7 +2390,7 @@
   }
   function openRewards(fromScreen){
     if(selectionAbort||starting)return;
-    rewardsReturnScreen=fromScreen;fromScreen.hidden=true;rewardsScreen.hidden=false;renderRewardsScreen();pushNav('rewards');resize();
+    rewardsReturnScreen=fromScreen;fromScreen.hidden=true;rewardsScreen.hidden=false;renderRewardsScreen();rewardsScreen.querySelector('.card').scrollTop=0;pushNav('rewards');resize();
   }
   function closeRewards(){
     rewardsScreen.hidden=true;
@@ -2340,6 +2399,7 @@
   }
   function openCatRoom(){
     if(selectionAbort||starting)return;
+    illustratedRoom=true;
     $('subjectScreen').hidden=true;$('catRoomScreen').hidden=false;$('catRoomScreen').scrollTop=0;document.querySelector('.cat-room-card').scrollTop=0;renderCatRoom();pushNav('catRoom');resize();
   }
   function closeCatRoom(){ $('catRoomScreen').hidden=true;$('subjectScreen').hidden=false;resize(); }
@@ -2863,7 +2923,7 @@
   const menuCard=menuHost.querySelector('.card');
   const subjectTiles=[...$('subjectMenu').querySelectorAll('.home-tile')];
   const homeActions=[
-    ()=>{if(menu.page==='subjectMenu')history.back()},
+    ()=>{if(menu.page==='subjectMenu')history.go(menu.fromToday?-2:-1)},
     openEncyclopedia,openCatRoom,()=>openRewards(menuHost),()=>openMyRecord('subjectScreen')
   ];
 
@@ -2871,12 +2931,19 @@
     const changed=menu.page!==next.page||menu.subject!==next.subject||menu.filter!==next.filter;
     menu=next;
     const entrance=menu.filter==='entrance';
-    const catalog=menu.page==='catalog',options=menu.page==='options';
+    const catalog=menu.page==='catalog',options=menu.page==='options',today=menu.page==='today';
     menuHost.dataset.menu=menu.page;
+    menuHost.dataset.subject=menu.subject;
+    const destination=today?'今日の課題へ':'教科選択へ';
+    for(const id of ['backButton','resultBackButton','retryToSubjectsButton','dayEndToSubjectsButton'])setText($(id),destination);
+    setText($('pauseBackButton'),'やめて'+destination);
+    setText(document.querySelector('.pause-note'),destination+'戻ると、今回の成績・図鑑は保存されません。');
     menuHost.classList.toggle('is-catalog',catalog);
     menuHost.classList.toggle('is-entrance',entrance);
     for(const section of menuHost.querySelectorAll('.home-screen'))section.hidden=section.id!==menu.page;
-    menuCard.hidden=$('menuBack').hidden=!(catalog||options);
+    menuCard.hidden=$('menuBack').hidden=!(catalog||options||today);
+    $('todayChoices').hidden=!today;
+    if(menu.page==='modeMenu')renderTodayMissionCard();
     $('subjectMenu').setAttribute('aria-label',entrance?'高校入試の教科を選ぶ':'勉強の教科を選ぶ');
     subjectTiles[5].setAttribute('aria-label',entrance?'入試検索':'そのほか');
     if(changed){
@@ -2886,9 +2953,9 @@
       menuCard.scrollTop=0;
       if(subjectIndex)$('loadMessage').textContent='';
     }
-    if(catalog||options){
+    if(catalog||options||today){
       setText(menuCard.querySelector('.eyebrow'),options?'ひだまり学習ラボ':entrance?'高校入試':'勉強');
-      setText(menuCard.querySelector('h1'),options?'設定・学習情報':menu.subject||'入試検索');
+      setText(menuCard.querySelector('h1'),today?'今日の課題':options?'設定・学習情報':menu.subject||'入試検索');
       if(catalog){
         if(subjectIndex)renderSubjectIndex();
         else if($('retryIndexButton').hidden)setText($('loadMessage'),'教材を読み込んでいます…');
@@ -2897,12 +2964,16 @@
   }
   function visitMenu(page,filter='all',subject=''){
     if(selectionAbort||navScreen!=='subjects')return;
-    renderMenu({page,filter,subject});
+    renderMenu({page,filter,subject,fromToday:menu.page==='today'});
     history.pushState(navState('subjects',0),'');
     if(page==='modeMenu'){nameEditorReturn='subjects';showNameGate()}
   }
   $('titleMenu').querySelector('.home-start').onclick=()=>visitMenu('modeMenu');
   $('titleMenu').querySelector('.home-settings').onclick=()=>visitMenu('options');
+  $('todayShortcut').onclick=()=>visitMenu('today');
+  for(const button of $('todayChoices').querySelectorAll('button')){
+    button.onclick=()=>visitMenu('subjectMenu',button.dataset.filter);
+  }
   $('menuBack').onclick=()=>history.back();
   for(const button of menuHost.querySelectorAll('.home-back'))button.onclick=()=>history.back();
   for(const button of $('modeMenu').querySelectorAll('.home-tile')){
@@ -3133,7 +3204,8 @@
   function refreshProgressAfterStorage(){
     if(progressStorageRefreshTimer){clearTimeout(progressStorageRefreshTimer);progressStorageRefreshTimer=0}
     progressRead=window.StudyProgress.read();pendingProgressStorageRefresh=false;refreshSubjectBadges();syncNameFromStorage();syncHoodieAppearance();syncPantsAppearance();syncAccessoryAppearance();
-    if(!$('catRoomScreen').hidden)scheduleRoomCatCapture();
+    if(!$('catRoomScreen').hidden)renderCatRoom();
+    if(!rewardsScreen.hidden)renderRewardsScreen();
     if(pendingItemAttempts.length&&root.dataset.state!=='playing')retryItemAttemptFlush();
     if(root.dataset.state==='selecting'&&!$('subjectScreen').hidden)renderTodayMissionCard();
   }

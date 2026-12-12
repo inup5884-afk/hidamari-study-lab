@@ -30,7 +30,7 @@
       if (saved >= 0) expression = saved;
     } catch (_) {}
     root.classList.add('hc-root');
-    root.innerHTML = '<div class="hc-app"><header class="hc-header"><span class="hc-sun" aria-hidden="true"></span><h1>いっしょに遊ぶねこ</h1><button class="hc-back" type="button">曲えらび</button></header><div class="hc-grid" role="group" aria-label="いっしょに遊ぶ猫"></div><section class="hc-expressions"><h2>走るときの表情</h2><div class="hc-face-grid" role="group" aria-label="走るときの表情"></div></section><button class="hc-done" type="button">この子で曲をえらぶ ♪</button></div>';
+    root.innerHTML = '<div class="hc-app"><header class="hc-header"><span class="hc-sun" aria-hidden="true"></span><h1>おさんぽ・フル演奏</h1><button class="hc-back" type="button">曲えらび</button></header><div class="hc-grid" role="group" aria-label="いっしょに遊ぶ猫"></div><section class="hc-expressions"><h2>走るときの表情</h2><div class="hc-face-grid" role="group" aria-label="走るときの表情"></div></section><button class="hc-done" type="button">この子でフル演奏 ♪</button></div>';
     const grid = root.querySelector('.hc-grid');
     const faceGrid = root.querySelector('.hc-face-grid');
     faceGrid.innerHTML = HidamariFaces.labels.map((name, i) => '<button type="button" data-face="' + i + '" aria-pressed="false"><img alt="" width="48" height="42"><span>' + name + '</span></button>').join('');

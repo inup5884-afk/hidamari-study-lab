@@ -5,7 +5,7 @@
 #arcade:is(.pair,.link,.catch) #arcHelp{margin-top:auto;line-height:1.5;max-width:100%;font-size:clamp(13px,3.7vw,19px);text-wrap:balance}
 #arcade:is(.pair,.link,.catch) #arcHint{color:var(--cocoa);font-size:clamp(11px,3.1vw,15px);text-wrap:balance}
 #arcade #arcBoard :focus-visible{outline:3px solid #5023a6;outline-offset:-1px}
-.pair .arcade{background:linear-gradient(#ffe2c8de,#fff1c9d7,#ffc487ef),url(../garden.png) center/cover}
+.pair .arcade{background:linear-gradient(#ffe2c8de,#fff1c9d7,#ffc487ef),url(../art/garden.webp) center/cover}
 .pair #arcBoard{grid-template-columns:repeat(3,1fr);grid-template-rows:repeat(4,1fr);width:min(100%,51dvh);aspect-ratio:3/4;gap:2%;padding:1%;perspective:1200px}
 #arcBoard .memo{background:none;border:none;padding:0;position:relative;width:100%;height:100%;border-radius:20%;min-width:0;min-height:0;touch-action:none}
 .memo span,.memo i,.memo em{display:grid;place-items:center;position:absolute;inset:0;border-radius:inherit}
@@ -18,7 +18,7 @@
 .memo.faceUp span{transform:rotateY(180deg)}
 .memo.paired em{background:#ddffec;box-shadow:0 4px #7dbba0}
 .memo.paired em:after{content:'✓';position:absolute;bottom:3%;right:3%;background:#41b686;color:white;border-radius:50%;font:900 15px/1.25 sans-serif;width:20px}
-.link .arcade{background:linear-gradient(#fae5f3dd,#fff2d9e8,#d2baffee),url(../garden.png) center/cover}
+.link .arcade{background:linear-gradient(#fae5f3dd,#fff2d9e8,#d2baffee),url(../art/garden.webp) center/cover}
 .link #arcFill{background:linear-gradient(90deg,#8969da,#f283b5)}
 #linkBuddy{display:flex;align-items:center;justify-content:center;position:relative;gap:6px;width:100%;height:clamp(48px,14dvh,148px);margin-top:auto}
 #linkBuddy img{height:100%;max-width:36%;object-fit:contain;filter:drop-shadow(0 4px 2px #843f7720)}

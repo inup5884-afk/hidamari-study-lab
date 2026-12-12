@@ -17,7 +17,8 @@ function createGardenSave(key,garden,onAvailability){
       starBest:six(i=>Math.min(5,count(v.starBest?.[i]))),comboBest:six(i=>Math.min(999,count(v.comboBest?.[i]))),
       medals:six(i=>count(v.medals?.[i])&7),dashBest:six(i=>Math.min(100,count(v.dashBest?.[i]))),
       wear:items.includes(v.wear)&&v.wear>=3?v.wear:-1,
-      leader:cats.includes(v.leader)&&v.leader<6?v.leader:4,
+      leader:(cats.includes(v.leader)||(Number.isInteger(v.leader)&&v.leader>=0&&v.leader<6))?v.leader:4,
+      ribbons:six(i=>count(v.ribbons?.[i])&7), retryRoute:Number.isInteger(v.retryRoute)&&v.retryRoute>=0&&v.retryRoute<6?v.retryRoute:-1,
       pace:[0,1,2].includes(v.pace)?v.pace:1
     })
   }

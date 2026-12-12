@@ -212,7 +212,18 @@ function createPostcards({garden,songs,nameOf,stage,sheet,feel}){
     g.restore();
     rect(59,61,151,52,paper,26);label('NO.  0'+(i+1),134,98,30,ink,'center');
     label(starry?'星空の'+starNames[i]:titles[i],61,701,50,ink);label(songs[i].title,63,754,33,'#876853');
-    for(let n=0;n<3;n++)star(704+80*n,704,35,medals&(1<<n)?'#ffa928':'#dfd2ba',5);
+    for(let n=0;n<3;n++){
+      const x=704+80*n,y=710,on=medals&(1<<n);
+      for(const side of [-1,1]){
+        g.save();g.translate(x,y);g.rotate(side*.44);
+        rect(-9,-42,18,39,on?(side>0?'#ed6e60':'#639aca'):'#d7ccbd',2);g.restore()
+      }
+      oval(x,y,28,28,on?'#cd7427':'#c7b9a3');
+      oval(x,y-2,26,26,on?'#ffd573':'#e1d6c4');
+      oval(x,y-2,21,21,on?'#f4a431':'#d1c6b3');
+      oval(x,y+4,10,7,'#fff4d5');
+      for(const k of [-1,0,1])oval(x+k*10,y-7+Math.abs(k)*3,3.9,4.6,'#fff4d5')
+    }
     g.save();g.translate(1055,689);g.rotate(-.19);
     g.strokeStyle=gold?'#ce8226':ink;g.lineWidth=6;
     for(const r of [72,85]){g.beginPath();g.arc(0,0,r,0,tau);g.stroke()}
@@ -240,7 +251,7 @@ function createPostcards({garden,songs,nameOf,stage,sheet,feel}){
     const skies=songs.filter((_,i)=>nightReady(i)).length;
     const frames=garden.medals.filter(m=>m===7).length;
     const progress=count()?'金の絵はがき '+frames+'/6　・　星空 '+skies+'/6':'特別なねこに会うと絵はがきに！';
-    sheet('おさんぽアルバム',tab(true)+'<p class="albumNote">'+progress+'<br>星3つで金色、最後の5回を全部決めると星空に！</p><div class="postGrid">'+list+'</div>');
+    sheet('おさんぽアルバム',tab(true)+'<p class="albumNote">'+progress+'<br>メダル3枚で金色、最後の5回を全部決めると星空に！</p><div class="postGrid">'+list+'</div>');
     thumbnails()
   }
   const rareLabel=i=>nameOf(6+i);
@@ -248,7 +259,7 @@ function createPostcards({garden,songs,nameOf,stage,sheet,feel}){
     starry=starry&&nightReady(i);
     const unlocked=has(i),mask=garden.medals[i];
     const missing=[['特別なねこに会う',1],['20匹でゴール',2],['10コンボ',4]].filter(([,bit])=>!(mask&bit)).map(([label])=>label);
-    const text=unlocked?(mask===7?'星がそろった金の絵はがき！':'金色まで　'+missing.join('・')):'12回成功か「ぴったり」6回で<br>'+rareLabel(i)+'に会ってゴールしよう！';
+    const text=unlocked?(mask===7?'メダルがそろった金の絵はがき！':'金色まで　'+missing.join('・')):'12回成功か「ぴったり」6回で<br>'+rareLabel(i)+'に会ってゴールしよう！';
     const skySwitch=nightReady(i)?'<nav class="skyTabs" aria-label="絵柄"><button data-sky="0" aria-pressed="'+!starry+'">いつもの</button><button data-sky="1" aria-pressed="'+starry+'">☾ 星空</button></nav>':'';
     sheet(starry?starNames[i]:titles[i],'<div class="postDetail"><div class="photoGroup"><div class="postArt"></div>'+skySwitch+'</div><h3>'+songs[i].title+'</h3><p>'+text+'</p>'+
       (unlocked?'<p class="albumNote">'+(nightReady(i)?'お庭の先頭のねこと一緒に写るよ。':'最後の5回を全部決めて星空にしよう！')+'</p><a class="postSave" hidden download="neko-0'+(i+1)+(starry?'-night':'')+'.png">'+(starry?'星空の絵はがきを保存':'絵はがきを保存')+'</a>':'')+

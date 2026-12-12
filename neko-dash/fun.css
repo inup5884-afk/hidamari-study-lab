@@ -77,8 +77,8 @@ button img{pointer-events:none}
  #callKit{top:68%}#callPaw{width:84px}#callPaw strong{padding:4px 10px;font-size:13px}
 }
 #arcade{position:fixed;inset:0;z-index:12;background:#b3e8e2;isolation:isolate;color:#684230;overflow:auto;touch-action:manipulation}
-#arcade .backdrop{position:absolute;inset:0;background:url(garden.png) center/cover;filter:blur(16px);opacity:.43;z-index:-1}
-.arcade{position:relative;margin:auto;height:100dvh;min-height:440px;max-width:620px;display:flex;flex-direction:column;align-items:center;justify-content:space-between;text-align:center;padding:max(14px,env(safe-area-inset-top)) 4% max(14px,env(safe-area-inset-bottom));box-shadow:0 0 40px #344a5233;background:linear-gradient(#9febeccc,#f1ffedc7 44%,#78cde2cc),url(garden.png) center/cover}
+#arcade .backdrop{position:absolute;inset:0;background:url(art/garden.webp) center/cover;filter:blur(16px);opacity:.43;z-index:-1}
+.arcade{position:relative;margin:auto;height:100dvh;min-height:440px;max-width:620px;display:flex;flex-direction:column;align-items:center;justify-content:space-between;text-align:center;padding:max(14px,env(safe-area-inset-top)) 4% max(14px,env(safe-area-inset-bottom));box-shadow:0 0 40px #344a5233;background:linear-gradient(#9febeccc,#f1ffedc7 44%,#78cde2cc),url(art/garden.webp) center/cover}
 .arcHead,.miniStatus{display:flex;align-items:center;justify-content:space-between;width:100%;gap:6px}
 .arcHead h2{font-size:clamp(16px,5.1vw,25px);margin:0;paint-order:stroke fill;-webkit-text-stroke:5px white;letter-spacing:.03em}
 #arcPause,.arcScore{border-radius:30px;padding:7px 12px;background:#fffaf0;border:2px solid white;box-shadow:0 3px #75401933}
@@ -100,7 +100,7 @@ button img{pointer-events:none}
 #arcBoard [data-bubble].gold span{background:radial-gradient(circle at 34% 30%,white,#ffea65,#ffae22);box-shadow:0 0 16px #fff479,inset 2px 4px white;border:3px solid #fff89f}
 #arcBoard .empty span{visibility:hidden}
 @keyframes drift{50%{translate:0 -4%}}
-.echo .arcade{background:linear-gradient(#ffdbc9d1,#fff1d6cc 52%,#efa7abec),url(garden.png) center/cover}
+.echo .arcade{background:linear-gradient(#ffdbc9d1,#fff1d6cc 52%,#efa7abec),url(art/garden.webp) center/cover}
 .echo #arcFill{background:linear-gradient(90deg,#ed7293,#f6af4c)}
 #sequence{display:flex;align-items:center;gap:6px;width:100%;justify-content:center;margin:auto}
 #sequence i{background:#ffe6ce;border:3px solid white;width:min(12vw,57px);aspect-ratio:1;display:grid;place-items:center;font-size:20px;color:#aa7665;font-style:normal;border-radius:50%}

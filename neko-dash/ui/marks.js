@@ -244,7 +244,7 @@
     }
 
     // Draw this only on the active target. The other rings preview later beats.
-    function readyRing(x,y,r,delta,guide,magic,gold,reduced){
+    function readyRing(x,y,r,delta,guide,magic,gold,reduced,upcoming){
       const pulse=reduced?0:Math.max(0,1-Math.abs(delta)/.215);
       const reach=r+8+4*pulse;
       touch(4,x-reach-12,y-reach-12,reach*2+24,reach*2+24);
@@ -258,7 +258,13 @@
       if(guide){
         const label=magic?'どこでも！':'いま！';
         const w=magic?84:64,h=29,side=x>width/2?-1:1;
-        const cx=Math.max(w/2+4,Math.min(width-w/2-4,x+side*(r+23))),cy=y-r-23;
+        const cy=y-r-23;
+        // A second and sometimes third toy is already visible. Clear both
+        // the descending shape and its landing ring, including the glow.
+        const clear=c=>c>=w/2+4&&c<=width-w/2-4&&upcoming.every(p=>
+          Math.abs(c-p.x)>p.r+w/2 || (Math.abs(cy-p.y)>p.r+21&&Math.abs(cy-p.dest)>p.r+21));
+        const cx=[x+side*(r+23),x-side*(r+23),x].find(clear);
+        if(cx===undefined)return;
         touch(4,cx-w/2-4,cy-h/2-4,w+8,h+15);
         g.beginPath();g.roundRect(cx-w/2,cy-h/2,w,h,14);
         g.lineWidth=4;g.strokeStyle='#fff8de';g.stroke();
@@ -270,11 +276,11 @@
     }
     function drawToys(t,results,reduced){
       const landscape=width>height,period=2*chart.beat;
-      const travel=Math.min(1.52,period*1.52);
+      const travel=Math.min(1.52,period*1.52),upcoming=[];
       while(next<results.length&&(results[next]||chart.times[next]<t-.225))next++;
       for(let i=Math.min(next+(chart.dash?2:1),results.length-1);i>=next;i--){
         const delta=chart.times[i]-t;
-        if(delta>travel||results[i])continue;
+        if(delta>travel||results[i]||(i>next&&chart.pendingGold)||(i>next+1&&chart.charge===3))continue;
         const x=api.x[i],y=api.y[i],gold=chart.toys[i]===8,s=gold?(landscape?56:Math.min(82,width*.212)):landscape?44:Math.max(50,Math.min(69,Math.round(width*.162)));
         const start=landscape?height*.48:Math.max(safeTop+90,Math.round(height*(Math.abs(chart.positions[i]-.5)<.25?.575:.43)));
         const top=Math.min(start,y-s*1.32);
@@ -298,7 +304,8 @@
         g.beginPath();g.arc(x,y,rd-5,-Math.PI*.5,Math.PI*(1.5-2*u));
         g.strokeStyle='#ffbd49';g.lineWidth=4;g.stroke();
         }
-        if(near&&focus)readyRing(x,y,rd,delta,chart.coaching,magic||chart.anywhere,gold,reduced);
+        if(!focus)upcoming.push({x,y:py,dest:y,r:r+5});
+        if(near&&focus)readyRing(x,y,rd,delta,chart.coaching,magic||chart.anywhere,gold,reduced,upcoming);
         const toy=toys[chart.toys[i]];
         g.globalAlpha=focus?.26:.14;if(!beside)g.drawImage(toy,x-s*.34,y-s*.34,s*.68,s*.68);
         g.globalAlpha=Math.min(1,(1-u)*8)*(focus?1:.9);

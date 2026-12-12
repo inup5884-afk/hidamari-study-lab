@@ -127,7 +127,7 @@ const baseFur=fleece(0),previewFur=fleece(0,false),layers=[.21,.45,.73,1].map(k=
 
 
 const names=['Ginger','Snow','Cocoa','Calico','Misty','Tux'];
-const file=await loader.loadAsync('cats.glb?v=0.14.0');
+const file=await loader.loadAsync('cats.glb?v=0.15.0');
 const smile=await new THREE.TextureLoader().loadAsync('art/smile.webp');
 smile.flipY=false;smile.generateMipmaps=false;smile.minFilter=THREE.LinearFilter;
 const throat=new THREE.MeshBasicMaterial({color:new THREE.Color(0x853a50).convertSRGBToLinear()});
@@ -304,6 +304,30 @@ const portraits=[],visitors=[],social=new THREE.Group();
 scene.add(social);
 // Reuse the same pre-rendered portraits as the garden. This avoids 54 synchronous
 // WebGL renders and readbacks during startup on phones. Regenerate if art is absent.
+const dyes=[[1,.32,.55],[.48,.84,1],[.65,.47,1],[1,.72,.29],[.43,1,.65],[1,.52,.25]];
+// Rare leaders share a rig with their ordinary coat. Restore the original
+// vertex colors before reusing the same mesh as a companion.
+let tinted=-1;
+function setCoat(i,rare){
+ const c=cats[i],a=c.coat[0].geometry.attributes;
+ const colors=a.color;
+ if(!c.natural)c.natural=colors.array.slice();
+ if(!rare){
+  c.head.material.uniforms.rare.value.set(0,0,0);
+  colors.array.set(c.natural)
+ }else{
+  const dye=dyes[i];
+  c.head.material.uniforms.rare.value.fromArray(dye);
+  for(let j=0;j<colors.count;j++){
+   if(a.uv.getX(j)<.06)continue;
+   const r=colors.getX(j),g=colors.getY(j),b=colors.getZ(j);
+   if(i!==1&&Math.min(r,g,b)>.76)continue;
+   const light=.21+.8*Math.max(r,g,b);
+   colors.setXYZ(j,dye[0]*light,dye[1]*light,dye[2]*light)
+  }
+ }
+ colors.needsUpdate=true
+}
 if(cached){
  const images=cached.images;
  await Promise.all(images.map(image=>image.decode()));
@@ -313,7 +337,7 @@ if(cached){
   visitors[id]=new THREE.SpriteMaterial({map,alphaTest:.08,transparent:true})
  }
 }else{
-const dyes=[[1,.32,.55],[.48,.84,1],[.65,.47,1],[1,.72,.29],[.43,1,.65],[1,.52,.25]];
+
 renderer.setSize(320,286);
 for(let i=0;i<6;i++){
  const c=cats[i];photo.add(c.root);c.root.visible=true;c.legs[0].rotation.x=-.66;
@@ -362,6 +386,13 @@ function lift(delay){const since=t-golden-delay;return since>=0&&since<.64?Math.
 let party=[],face=0,t=0,jump=-10,bonk=-10,hit=-10,win=false;
 const skies=[0xffe5af,0xffcddc,0x858aca,0x9ee6cf,0x85d9f6,0x514886];
 function reset(id=0,f=0,path,short=false,route=0){
+ const wanted=id>=6?id%6:-1;
+ if(tinted!==wanted){
+  if(tinted>=0)setCoat(tinted,false);
+  if(wanted>=0)setCoat(wanted,true);
+  tinted=wanted
+ }
+ id=id%6;
  const tint=short?skies[route]:skyColor;
  renderer.setClearColor(tint,1);scene.fog.color.setHex(tint);
  sky.color.setHex(short?[0xfff0c6,0xffdae2,0xe1ddff,0xe1ffbe,0xe3fbff,0xcccaff][route]:0xfff4dc);

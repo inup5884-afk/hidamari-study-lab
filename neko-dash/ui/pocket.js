@@ -4,7 +4,7 @@ function createPocketStage({portraits,pins}){
   canvas.setAttribute('aria-hidden','true');canvas.className='pocket-stage';
   document.body.prepend(canvas);
   const load=src=>{const image=new Image();image.src=src;return image};
-  const cats=portraits.map(load),hats=pins.map(load),garden=load('garden.png');
+  const cats=portraits.map(load),hats=pins.map(load),garden=load('art/garden.webp');
   let party=[0],extras=[],hat=-1,t=0,jump=-1,bonk=-1,gold=-1,win=false;
   let expression=null;
   function reset(id=0,face=0){

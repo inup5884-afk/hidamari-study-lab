@@ -15,7 +15,7 @@ function createDiary({garden,stage,miniIcons,feel,save,sheet,gardenHome,countMed
     ['なかよし','お庭でねこを5回なでる',d.pats>=5],
     ['おしゃれ','飾りを1つ買う',garden.items.length>0],
     ['ねこ博士','図鑑に8匹集める',garden.cats.length>=8],
-    ['星あつめ','おさんぽで星を6つ',countMedals()>=6],
+    ['メダル名人','コースのメダルを合計6枚',countMedals()>=6],
     ['遊びの天才','5つのミニゲームで得点',games.slice(1).every(g=>garden[g]>0)]
   ];
   const count=()=>stamps().filter(a=>a[2]).length;

@@ -1,6 +1,6 @@
 #yard{position:fixed;inset:0;z-index:7;background:#b5ded0;overflow:auto;color:#613d29;isolation:isolate}
-#yard:before{content:'';background:url(garden.png) center 45%/cover;position:fixed;inset:-30px;filter:blur(20px);opacity:.66;z-index:-1}
-#meadow{position:relative;margin:auto;max-width: min(100%,max(440px,88dvh));height:100dvh;min-height:585px;background:url(garden.png) center/100% 100%;box-shadow:0 0 38px #62593226;text-align:center}
+#yard:before{content:'';background:url(art/garden.webp) center 45%/cover;position:fixed;inset:-30px;filter:blur(20px);opacity:.66;z-index:-1}
+#meadow{position:relative;margin:auto;max-width: min(100%,max(440px,88dvh));height:100dvh;min-height:585px;background:url(art/garden.webp) center/100% 100%;box-shadow:0 0 38px #62593226;text-align:center}
 #yard button,#yardBack{background:#fff9ec;color:#673e29;border:2px solid #fffef7;border-radius:24px;box-shadow:0 3px 0 #ac753d55,0 5px 12px #5b412412;font-weight:900}
 #yard button:active{translate:0 2px}
 #meadow header{display:flex;justify-content:space-between;align-items:center;gap:6px;padding:max(12px,env(safe-area-inset-top)) 4% 0}

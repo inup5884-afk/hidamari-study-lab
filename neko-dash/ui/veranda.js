@@ -1,10 +1,37 @@
 // The welcome illustration is optional. The 3D portrait is also available offline.
+function gardenArt(){
+  return window.hidamariArt||['ginger','snow','cocoa','calico','suzu','tux','guide'].map(p=>'art/'+p+'.webp')
+}
+function prepareGarden(id){
+  const art=gardenArt(),images=[];
+  for(const src of [art[id%6],art[6],typeof localGarden==='string'?localGarden:'art/garden.webp']){
+    const img=new Image();if(src===art[id%6])img.crossOrigin='anonymous';img.fetchPriority='high';img.src=src;images.push(img)
+  }
+  return {images,ready:Promise.allSettled(images.map(img=>img.decode()))}
+}
 function createVeranda({garden,nameOf,stage,feel,icons,quiet,unlock}) {
   const lawn=document.getElementById('lawn'),speech=document.getElementById('speech');
-  const paths=window.hidamariArt||['ginger','snow','cocoa','calico','suzu','tux','guide'].map(p=>'art/'+p+'.webp');
+  const paths=gardenArt();
+  // Tint midtones in the six watercolour portraits while preserving the
+  // highlights and dark eyes. The same filter applies to both expressions.
+  const colours=[[1,.35,.58],[.49,.81,1],[.66,.46,1],[1,.68,.18],[.33,.89,.57],[1,.49,.23]];
+  const filters=document.createElementNS('http://www.w3.org/2000/svg','svg');
+  filters.setAttribute('width',0);filters.setAttribute('height',0);filters.style.position='absolute';
+  filters.setAttribute('aria-hidden','true');
+  filters.innerHTML='<defs>'+colours.map((rgb,i)=>{
+    const curves=rgb.map((tone,j)=>{
+      const values=Array.from({length:11},(_,k)=>{
+        const x=k/10,weight=Math.sin(Math.PI*x)**1.6;
+        return (x+(tone-.62)*weight*(i===1?.91:.64)).toFixed(3)
+      }).join(' ');
+      return '<feFunc'+'RGB'[j]+' type="table" tableValues="'+values+'"/>'
+    }).join('');
+    return '<filter id="rareCoat'+i+'" color-interpolation-filters="sRGB"><feColorMatrix type="saturate" values=".21"/><feComponentTransfer>'+curves+'</feComponentTransfer></filter>'
+  }).join('')+'</defs>';
+  document.body.appendChild(filters);
   const guide=paths[6];
   let group=false;
-  const first=id=>'<img src="'+paths[id]+'" alt="'+nameOf(id)+'">';
+  const first=id=>'<img crossorigin="anonymous" src="'+paths[id%6]+'" alt="'+nameOf(id)+'">';
   const pin=()=>garden.wear<3?'':'<img class="pin" alt="" src="'+stage().pins[garden.wear-3]+'">';
   const avatar=i=>'<img src="'+stage().portraits[i]+'" alt="'+nameOf(i)+'">';
   let stroke=null,ignore=null,timer=0,serial=0,side=1;
@@ -17,9 +44,10 @@ function createVeranda({garden,nameOf,stage,feel,icons,quiet,unlock}) {
     button.setAttribute('aria-label',image.alt+'をなでる');
     image.draggable=false;
     smile.className='petSmile';smile.alt='';smile.draggable=false;
-    smile.style.maskImage='url("'+paths[id]+'")';
+    if(id>=6){image.style.filter=smile.style.filter='url(#rareCoat'+(id%6)+') drop-shadow(0 4px 3px #6b402536)'}
+    smile.style.maskImage='url("'+paths[id%6]+'")';
     smile.onload=()=>button.classList.add('canSmile');
-    smile.src=petPics[id];image.after(smile);
+    smile.src=petPics[id%6];image.after(smile);
   }
   function love(button){
     if(quiet()||button.querySelectorAll('.petHeart').length>=4)return;
@@ -77,7 +105,7 @@ function createVeranda({garden,nameOf,stage,feel,icons,quiet,unlock}) {
     }
   },true);
   function display(fresh=[]){
-    const cats=garden.cats,leader=garden.leader;
+    const leader=garden.leader,cats=garden.cats.includes(leader)?garden.cats:[leader,...garden.cats];
     if(cats.length===1)group=false;
     lawn.dataset.wear=garden.wear;
     lawn.dataset.size=cats.length>6?'large':'small';
@@ -91,7 +119,12 @@ function createVeranda({garden,nameOf,stage,feel,icons,quiet,unlock}) {
       lawn.innerHTML='<button class="pet host" style="--delay:0s" data-pet="'+leader+'">'+first(leader)+pin()+'</button>'+
         '<button id="catGuide" aria-label="猫耳の子とタップの練習"><img alt="" src="'+guide+'"><b>あそび方</b></button>'+change;
       const cat=lawn.querySelector('.host img');
-      cat.onerror=()=>{cat.onerror=null;cat.src=stage().portraits[leader]};
+      cat.onerror=()=>{cat.onerror=null;cat.style.filter='none';cat.src=stage().portraits[leader]};
+      if(!cat.naturalWidth){
+        cat.classList.add('awaitArt');
+        cat.parentElement.style.setProperty('--standin','url("'+stage().portraits[leader]+'")');
+        cat.onload=()=>cat.classList.remove('awaitArt')
+      }
       const friend=lawn.querySelector('#catGuide img');
       friend.onerror=()=>{friend.hidden=true}
     }
@@ -103,15 +136,15 @@ function createVeranda({garden,nameOf,stage,feel,icons,quiet,unlock}) {
     document.getElementById('gather')?.focus({preventScroll:true})
   }
   function pick(button,id){
-    if(id>=6||!group)return;
+    if(!group)return;
     lawn.querySelectorAll('[data-pet]').forEach(el=>el.setAttribute('aria-pressed',String(el===button)));
     const badge=lawn.querySelector('.pin');if(badge)button.append(badge)
   }
-  function lesson(sheet){
+  function lesson(sheet,retry=false){
     const disk=icons()[2].toDataURL();
     sheet('タップのれんしゅう','<div class="lesson"><div class="buddyWords"><img alt="" src="'+guide+'"><p id="buddyText" role="status">星が輪に入ったら<br>輪をトン！</p></div>'+
     '<div class="demoTrack"><button id="lessonTap" aria-label="星が来たらタップ"><img src="'+disk+'" alt=""><b>トン！</b></button></div>'+
-    '<div class="lessonCount" aria-label="3回の練習">☆　☆　☆</div><button data-mode="walk" class="sunBtn">おさんぽに出発 ♪</button></div>');
+    '<div class="lessonCount" aria-label="3回の練習">☆　☆　☆</div><button data-mode="walk" class="sunBtn">'+(retry?'同じ曲でもう一度 ♪':'おさんぽに出発 ♪')+'</button></div>');
     const tap=document.getElementById('lessonTap'),text=document.getElementById('buddyText');
     const count=document.querySelector('.lessonCount'),icon=tap.querySelector('img');
     const sheetBox=document.getElementById('yardDialog');
@@ -140,5 +173,5 @@ function createVeranda({garden,nameOf,stage,feel,icons,quiet,unlock}) {
     tap.onclick=e=>{if(!e.detail)attempt(e)};
     requestAnimationFrame(loop)
   }
-  return {display,toggle,pick,lesson,pet}
+  return {display,toggle,pick,lesson,pet,single(){group=false}}
 }

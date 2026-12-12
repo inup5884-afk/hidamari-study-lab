@@ -28,7 +28,7 @@
 #arcade.link #arcHelp{margin-top:8px}
 #arcade.link #arcBoard{width:min(97%,58dvh)}
 @media(max-height:760px){#linkBuddy{height:8dvh}#arcade.link #arcBoard{width:min(97%,53dvh)}}
-@media(max-height:545px){#linkBuddy{display:none}#arcade.link #arcBoard{width:min(98%,74dvh)}}
+@media(orientation:landscape) and (max-height:545px){#linkBuddy{display:none}#arcade.link #arcBoard{width:min(98%,74dvh)}}
 .link #arcBoard{grid-template-columns:repeat(5,1fr);grid-template-rows:repeat(5,1fr);width:min(97%,61dvh);aspect-ratio:1;background:#8665a888;border-radius:9%;outline:5px solid #fff4ee;box-shadow:0 7px 0 4px #8663b767, inset 0 4px 8px #603b7b48;overflow:hidden}
 #arcBoard .linkCell{background:none;box-shadow:none;width:100%;height:100%;min-height:0;min-width:0;display:grid;place-items:center;padding:0;position:relative;border:0;touch-action:none}
 .linkCell:before{content:'';position:absolute;inset:4%;border-radius:50%;background:radial-gradient(ellipse at 50% 70%,#fff4,#fff8);box-shadow:inset 0 2px 3px #54346c2b}
@@ -66,7 +66,7 @@
  #arcade:is(.link,.catch,.pair) #arcHelp{padding:6px 9px;font-size:13px}
  .pair #arcBoard{width:min(95%,45dvh)}
 }
-@media(max-height:545px){
+@media(orientation:landscape) and (max-height:545px){
  #arcade:is(.pair,.link,.catch) .arcade{display:grid;grid-template-columns:40% 58%;grid-template-rows:auto auto auto 1fr 1fr;column-gap:2%;padding:5px 12px}
  #arcade:is(.pair,.link,.catch) .arcHead{grid-column:1 / 3}
  #arcade:is(.pair,.link,.catch) #arcBoard{grid-column:2;grid-row:2 / 6}

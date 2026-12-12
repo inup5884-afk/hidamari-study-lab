@@ -34,7 +34,7 @@ function createPlayroom({s,el,root,feel,portraits,icons,sfx,quiet,collection,cat
     let first=null,locked=false,round=0,matches=0,series=0,peak=0;
     bar.style.width='0%';time.textContent='0 / 6 組';
     help.textContent='同じねこを2枚めくろう！';
-    hint.textContent='何度まちがえても大丈夫。時間制限なし';
+    hint.textContent='時間制限なし ・ 少ない手数で高得点！';
     board.innerHTML=deck.map((id,i)=>'<button class="memo" aria-label="'+(i+1)+'枚目" data-card="'+i+'"><span><i><img alt="" src="'+art[0]+'"></i><em><img src="'+portraits[id]+'" alt=""></em></span></button>').join('');
     function open(b){
       if(!b||s.paused||locked||b.disabled||first===b)return;
@@ -44,10 +44,12 @@ function createPlayroom({s,el,root,feel,portraits,icons,sfx,quiet,collection,cat
       feel.press(x,y);
       if(!first){first=b;feel.note(392,.10,.19,1.33);help.textContent=catName(cat)+'は、もう1匹どこかな？';return}
       const a=first;first=null;round++;
-      hint.textContent=round+'回め　・　少ない回数で見つけよう！';
+      hint.textContent=round+'回め　・　あと'+(6-matches)+'組';
       if(deck[+a.dataset.card]!==cat){
         locked=true;series=0;
-        help.textContent='おしい！ 場所を覚えてね';
+        const next=Math.max(matches,matches*4-(round-matches));
+        help.textContent=next<s.points?'おしい！ −1点　場所を覚えてね':'おしい！ 場所を覚えてね';
+        if(next!==s.points)score(next);
         feel.note(329.63,.08,.24,.9);
         later(940,()=>{
           for(const c of [a,b]){
@@ -56,7 +58,7 @@ function createPlayroom({s,el,root,feel,portraits,icons,sfx,quiet,collection,cat
           locked=false;help.textContent='次はどのペアにする？'
         });return
       }
-      matches++;series++;peak=Math.max(series,peak);
+      matches++;hint.textContent=round+'回め　・　あと'+(6-matches)+'組';series++;peak=Math.max(series,peak);
       for(const c of [a,b]){c.classList.add('paired');c.disabled=true;feel.spring(c,.62)}
       score(Math.max(matches,matches*4-(round-matches)));
       time.textContent=matches+' / 6 組';bar.style.width=matches/6*100+'%';
@@ -112,7 +114,7 @@ function createPlayroom({s,el,root,feel,portraits,icons,sfx,quiet,collection,cat
     // The first layout includes an obvious long chain to try.
     const color=kinds[rng(kinds.length)];
     for(const i of [5,6,12,13,18,19])cells[i]=color;
-    sync();[5,6,12].forEach(i=>nodes[i].classList.add('clue'));help.textContent='同じおもちゃを3つ以上なぞろう';
+    sync();[5,6,12].forEach(i=>nodes[i].classList.add('clue'));help.textContent='光る3個をなぞろう！ タップでもOK';
     on(el('linkHint'),'click',showHint);
     function clear(){
       chain=[];cord.setAttribute('points','');
@@ -137,7 +139,15 @@ function createPlayroom({s,el,root,feel,portraits,icons,sfx,quiet,collection,cat
         nodes[j].classList.toggle('preview',n>=6&&cells[j]===cells[chain[0]])
       }
       cord.setAttribute('points',chain.map(k=>(k%5*20+10)+','+(Math.floor(k/5)*20+10)).join(' '));
-      help.textContent=n<3?'あと'+(3-n)+'つつなごう':n<6?n+'個！ 指をはなして消そう':'大つなぎ！ 同じ色をぜんぶ消そう'
+      const gain=pointsFor(n);
+      help.textContent=n<3?'あと'+(3-n)+'つつなごう':(n<6?'はなして消そう':'同じ色を全部消そう')+' ＋'+gain+'点'
+    }
+    function pointsFor(n){
+      const count=n<6?n:cells.filter(v=>v===cells[chain[0]]).length;
+      return count+Math.max(0,n-3)*2
+    }
+    function confirmHint(){
+      help.textContent='最後をもう一度タップで ＋'+pointsFor(chain.length)+'点'
     }
     function settle(){
       const n=chain.length;
@@ -145,7 +155,7 @@ function createPlayroom({s,el,root,feel,portraits,icons,sfx,quiet,collection,cat
       if(n<3){clear();help.textContent='3つ以上つないでみよう';return}
       locked=true;peak=Math.max(n,peak);
       const group=n>=6?cells.flatMap((v,i)=>v===cells[chain[0]]?[i]:[]):[...chain];
-      const gain=group.length+Math.max(0,n-3)*2;
+      const gain=pointsFor(n);
       if(n>=6)sweeps++;
       const [x,y]=center(nodes[chain.at(-1)]);
       feel.press(x,y,n>=6?'gold':'great',icons[cells[chain[0]]],n-3,null,523.25,gain);
@@ -198,7 +208,11 @@ function createPlayroom({s,el,root,feel,portraits,icons,sfx,quiet,collection,cat
       if(!chain.length||cells[i]!==cells[chain[0]]||(!paths[chain.at(-1)].includes(i)&&i!==chain.at(-1)))clear();
       tapAgain=chain.at(-1)===i;add(i)
     }
-    function cancel(){finger=null;clear();if(!locked)help.textContent='同じおもちゃを3つ以上つなごう'}
+    function cancel(){
+      const id=finger;finger=null;prev=null;moving=tapAgain=false;
+      if(id!==null&&board.hasPointerCapture(id))board.releasePointerCapture(id);
+      if(!locked&&chain.length>=3)confirmHint()
+    }
     on(board,'pointerdown',e=>{
       if(e.button!==0||finger!==null||locked||s.paused)return;
       e.preventDefault();finger=e.pointerId;board.setPointerCapture(finger);prev=pos(e);moving=false;start(index(prev))
@@ -208,7 +222,7 @@ function createPlayroom({s,el,root,feel,portraits,icons,sfx,quiet,collection,cat
       if(e.pointerId!==finger)return;
       visit(e);finger=null;
       if(moving||tapAgain)settle();
-      else if(chain.length>=3)help.textContent='最後の1個をもう一度押して消そう'
+      else if(chain.length>=3)confirmHint()
     });
     on(board,'pointercancel',cancel);
     on(board,'lostpointercapture',e=>{if(e.pointerId===finger)cancel()});
@@ -216,7 +230,7 @@ function createPlayroom({s,el,root,feel,portraits,icons,sfx,quiet,collection,cat
       const b=e.target.closest('[data-cell]');
       if(!e.detail&&b&&!locked&&!s.paused){
         start(+b.dataset.cell);if(tapAgain)settle();
-        else if(chain.length>=3)help.textContent='最後の1個をもう一度押して消そう'
+        else if(chain.length>=3)confirmHint()
       }
     });
     return {cancel,frame(t){if(!locked&&!chain.length&&finger===null&&hintAt&&t>hintAt){showHint();hintAt=0}}}

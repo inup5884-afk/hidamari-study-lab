@@ -1,6 +1,6 @@
-async function createStage(){
+async function createStage(cached){
 const skyColor=0xbce6ff;
-const renderer=new THREE.WebGLRenderer({antialias:true,alpha:true,preserveDrawingBuffer:false});renderer.sortObjects=false;renderer.outputEncoding=THREE.sRGBEncoding;renderer.toneMapping=THREE.NoToneMapping;renderer.setPixelRatio(Math.min(devicePixelRatio,2));renderer.setSize(innerWidth,innerHeight);renderer.setClearColor(skyColor);document.body.prepend(renderer.domElement);
+const renderer=new THREE.WebGLRenderer({antialias:true,alpha:true,preserveDrawingBuffer:false});renderer.sortObjects=false;renderer.outputEncoding=THREE.sRGBEncoding;renderer.toneMapping=THREE.NoToneMapping;renderer.setPixelRatio(Math.min(devicePixelRatio,2));renderer.setSize(innerWidth,innerHeight);renderer.setClearColor(skyColor);try{
 const scene=new THREE.Scene();scene.matrixAutoUpdate=false;scene.fog=new THREE.Fog(skyColor,75,210);const camera=new THREE.PerspectiveCamera(48,innerWidth/innerHeight,.1,350);const sky=new THREE.HemisphereLight(0xfff4dc,0x94ad9c,.91);sky.matrixAutoUpdate=false;scene.add(sky);const sun=new THREE.DirectionalLight(0xfff2e4,.49);sun.position.set(-20,50,30);sun.updateMatrix();sun.matrixAutoUpdate=false;scene.add(sun);
 const LENGTH=3000;
 const ground=new THREE.Mesh(new THREE.BoxGeometry(100,.5,LENGTH+400),new THREE.MeshLambertMaterial({color:new THREE.Color(0xaacb9c).convertSRGBToLinear()}));ground.position.set(0,-.35,LENGTH/2);ground.updateMatrix();ground.matrixAutoUpdate=false;scene.add(ground);
@@ -141,7 +141,7 @@ function pose(c,f){
 const photo=new THREE.Scene(),lens=new THREE.OrthographicCamera(-1.68,1.68,1.5,-1.5,.01,20);
 lens.position.set(.1,1.95,7);lens.lookAt(.1,1.22,0);photo.add(sky.clone(),sun.clone());
 renderer.setPixelRatio(1);renderer.setSize(224,200);renderer.setClearColor(0,0);
-window.catIcons=cats.map((c,i)=>{
+if(!cached)window.catIcons=cats.map((c,i)=>{
  photo.add(c.root);c.root.visible=true;c.root.position.set(0,0,0);c.root.rotation.y=-.14;
  c.legs[0].rotation.x=-.98;
  const pics=Array.from({length:7},(_,f)=>{pose(c,f);renderer.render(photo,lens);return renderer.domElement.toDataURL()});
@@ -187,6 +187,17 @@ for(const c of cats){
 // Photograph the live plush meshes for the garden and the distant parade rows.
 const portraits=[],visitors=[],social=new THREE.Group();
 scene.add(social);
+// Reuse the same pre-rendered portraits as the garden. This avoids 54 synchronous
+// WebGL renders and readbacks during startup on phones. Regenerate if art is absent.
+if(cached){
+ const images=cached.images;
+ await Promise.all(images.map(image=>image.decode()));
+ for(const [id,image] of images.entries()){
+  const map=new THREE.Texture(image);map.encoding=THREE.sRGBEncoding;map.needsUpdate=true;
+  portraits[id]=cached.portraits[id];
+  visitors[id]=new THREE.SpriteMaterial({map,alphaTest:.08,transparent:true})
+ }
+}else{
 const dyes=[[1,.32,.55],[.48,.84,1],[.65,.47,1],[1,.72,.29],[.43,1,.65],[1,.52,.25]];
 renderer.setSize(320,286);
 for(let i=0;i<6;i++){
@@ -212,6 +223,7 @@ for(let i=0;i<6;i++){
  }
  a.array.set(original);a.needsUpdate=true;c.root.visible=false;scene.add(c.root)
 }
+}
 const line=Array.from({length:14},()=>{const o=new THREE.Sprite(visitors[0]);social.add(o);o.visible=false;return o});
 let extras=0,walk=false;
 function parade(id){if(extras>=line.length)return;const o=line[extras++];o.material=visitors[id];o.visible=true;o.userData.at=t}
@@ -226,7 +238,7 @@ function march(size,z,phase,reduced){
 
 renderer.setClearColor(skyColor,1);
 function resize(){renderer.setPixelRatio(Math.min(devicePixelRatio,1.65));renderer.setSize(innerWidth,innerHeight);camera.aspect=innerWidth/innerHeight;camera.updateProjectionMatrix()}
-resize();addEventListener('resize',resize);
+resize();
 let golden=-20;
 function goldJump(at){golden=at}
 function lift(delay){const since=t-golden-delay;return since>=0&&since<.64?Math.sin(Math.PI*since/.64):0}
@@ -341,5 +353,9 @@ function draw(sample,playing,reduced,length,frozen=false){
  }
  if(walk)march(size,z,phase,reduced);renderer.render(scene,camera)
 }
+resize();addEventListener('resize',resize);
+renderer.domElement.hidden=true;
+document.body.prepend(renderer.domElement);
 return {pins,dress,pat,goldJump,portraits,parade,draw,reset,react,cheer(){win=true},freeze(){},frame(t,dt,p,r,l){draw([0,t,0,dt],p,r,l)},getFriends:()=>party.length-1,trails(a){party.forEach((id,i)=>{a[i*2]=innerWidth/2+spots[i][0]*innerWidth*.22;a[i*2+1]=innerHeight*.55});return party.length},stumbling:()=>t-bonk<.3,getDraw:()=>renderer.info.render.calls,cats,renderer,camera}
+}catch(error){renderer.dispose();throw error}
 }

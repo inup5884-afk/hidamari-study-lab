@@ -24,7 +24,7 @@ function createGardenGames({root,feel,portraits,icons,sfx,quiet,getBest,finish,l
       '<div class="miniStatus"><span id="arcTime"></span><span>ベスト '+getBest(kind)+'</span></div>'+
       (pop?'<div class="bubbleKit"><img id="poppet" src="'+portraits[leader]+'" alt=""><div id="chain"></div></div>':'<div id="sequence"></div>')+
       '<p id="arcHelp" role="status"></p><div id="arcBoard"></div>'+
-      '<div id="arcHint">'+(pop?'金のシャボンは 3点！':'左から ド・ミ・ソ。数字キー 1〜3 でも遊べるよ')+'</div>'+
+      '<div id="arcHint">'+(pop?'金色は3点 ・ 5れんさごとに＋2点':'左から ド・ミ・ソ。数字キー 1〜3 でも遊べるよ')+'</div>'+
       '</section><div id="miniPause" hidden><div class="card"><h2>ひとやすみ</h2><button id="miniResume">つづける</button><button id="miniExit">お庭にもどる</button></div></div>';
     root.hidden=false;
     if(!pop&&kind!=='echo'){
@@ -39,7 +39,7 @@ function createGardenGames({root,feel,portraits,icons,sfx,quiet,getBest,finish,l
       const art=icons.map(c=>c.toDataURL());
       s.art=art;
       el('arcTime').textContent='15 秒';
-      el('arcHelp').textContent='シャボンを割ろう！ 最初の1個でスタート';
+      el('arcHelp').textContent='1個割ってスタート！';
       el('arcBoard').innerHTML=Array.from({length:9},(_,i)=>button('<span><img alt=""></span>','data-bubble="'+i+'" style="--shift:-'+i*.38+'s"')).join('');
       s.cells=Array.from(root.querySelectorAll('[data-bubble]'));
       s.spawn=0;
@@ -72,7 +72,7 @@ function createGardenGames({root,feel,portraits,icons,sfx,quiet,getBest,finish,l
     if(gold)s.bonus++;
     el('arcScore').textContent=s.points;feel.spring(el('arcScore').parentElement,.55);
     el('chain').textContent=s.chain>=2?s.chain+' れんさ！':'';
-    el('arcHelp').textContent=extra?s.chain+'れんさ！ ボーナス ＋2':gold?'金のシャボン！ ＋3':s.chain>=3?'そのまま、ぽんぽん！':'5れんさごとにボーナス！';
+    el('arcHelp').textContent=extra?s.chain+'れんさ！ ボーナス ＋2':gold?'金のシャボン！ ＋3':'あと'+(5-s.chain%5)+'個つづけて ＋2点！';
     feel.press(x,y,gold||extra?'gold':'great',icons[id],(s.chain-1)%8,null,523.25,(gold?3:1)+extra);
     feel.spring(el('poppet'),gold?1:.58);
     b.disabled=true;b.classList.add('empty');
@@ -130,7 +130,7 @@ function createGardenGames({root,feel,portraits,icons,sfx,quiet,getBest,finish,l
       el('arcFill').style.width=(100-s.elapsed/150)+'%';
       el('arcTime').textContent=Math.ceil((15000-s.elapsed)/1000)+' 秒';
       for(let i=s.refills.length-1;i>=0;i--)if(s.refills[i].when<=s.elapsed){refill(s,s.refills[i].id);s.refills.splice(i,1)}
-      if(s.elapsed-s.lastPop>750&&s.chain){s.chain=0;el('chain').textContent=''}
+      if(s.elapsed-s.lastPop>750&&s.chain){s.chain=0;el('chain').textContent='';el('arcHelp').textContent='テンポよく割って、5れんさを狙おう！'}
     }else{
       if(s.dim&&s.elapsed>=s.dim){for(const p of s.pads)p.classList.remove('lit');s.dim=0}
       if(s.elapsed>=s.next){

@@ -120,7 +120,7 @@ button img{pointer-events:none}
 #miniPause{position:absolute;inset:0;display:grid;place-items:center;padding:15px;background:#42332480}
 #miniPause button{display:block;width:90%;margin:15px auto}
 #miniResume{background:#fd955d;color:white}
-@media(max-height:545px){
+@media(orientation:landscape) and (max-height:545px){
  .arcade{min-height:315px;padding:6px 4%}.arcHead h2{font-size:16px}
  .pop #arcBoard{width:min(100%,60dvh);margin-left:32%}.bubbleKit{position:absolute;width:26%;left:4%;top:42%;height:41%}
  .pop #arcHelp{position:absolute;top:32%;width:28%;left:2%;font-size:11px}

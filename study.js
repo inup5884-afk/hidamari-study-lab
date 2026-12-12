@@ -3128,7 +3128,7 @@
       if(subjectIndex)$('loadMessage').textContent='';
     }
     if(catalog||options||today){
-      setText(menuCard.querySelector('.eyebrow'),options?'ひだまり学習ラボ':entrance?'高校入試':'勉強');
+      setText(menuCard.querySelector('.eyebrow'),options?'ひだまり学園':entrance?'高校入試':'勉強');
       setText(menuCard.querySelector('h1'),today?'今日の課題':options?'設定・学習情報':menu.subject||'入試検索');
       if(catalog){
         addStamp(menuCard.querySelector('h1'),entrance?'fire':menu.subject==='理科'?'idea':'book');

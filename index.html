@@ -8,12 +8,16 @@
   <title>ひだまり学習ラボ</title>
   <link rel="preload" as="image" href="home/title.png">
   <link rel="icon" href="data:,">
-  <meta name="asset-version" content="20261212-v203">
-  <script defer src="check_release.js?v=1" data-release="2.0.3"></script>
+  <meta name="asset-version" content="20261212-v210">
+  <script defer src="check_release.js?v=1" data-release="2.1.0"></script>
   <script>
     const assetVersion=document.querySelector('meta[name="asset-version"]').content;
     for(const file of ['study.css','quiz_stage.css','parent_report.css','my_record.css','cat_room.css','home.css','catalog.css','preplay.css','postplay.css','play.css','wardrobe.css','paper.css','pack_art.css','stamps.css','gallery.css']){document.write(`<link rel="stylesheet" href="${file}?v=${encodeURIComponent(assetVersion)}">`)}
   </script>
+<link rel="stylesheet" href="story_scene.css?v=210">
+<link rel="stylesheet" href="story.css?v=210">
+<script defer src="story_data.js?v=210"></script>
+<script defer src="story.js?v=210"></script>
 </head>
 <body>
 <main class="game" id="game" data-mode="spelling" data-state="ready">
@@ -62,14 +66,14 @@
 <script src="vendor/GLTFLoader.js"></script>
 <script src="audio/music.js"></script>
 <script src="lib/math_logic.js"></script>
-<script src="pack_art.js?v=20261212-v203"></script>
-<script src="friends.js?v=20261212-v203"></script>
-<script src="friend_hair.js?v=20261212-v203"></script>
-<script src="dress_art.js?v=20261212-v203"></script>
-<script src="wardrobe.js?v=20261212-v203"></script>
-<script src="progress.js?v=20261212-v203"></script>
-<script defer src="gallery.js?v=20261212-v203"></script>
-<script defer src="notices.js?v=20261212-v203"></script>
+<script src="pack_art.js?v=20261212-v210"></script>
+<script src="friends.js?v=20261212-v210"></script>
+<script src="friend_hair.js?v=20261212-v210"></script>
+<script src="dress_art.js?v=20261212-v210"></script>
+<script src="wardrobe.js?v=20261212-v210"></script>
+<script src="progress.js?v=20261212-v210"></script>
+<script defer src="gallery.js?v=20261212-v210"></script>
+<script defer src="notices.js?v=20261212-v210"></script>
 <script src="legacy_migration.js?v=20261209-gr8-r3"></script>
 <script src="cat_pose_fix.js?v=20261206-cat1-2"></script>
 <script src="parent_lock.js?v=20261210-gr14b-1"></script>

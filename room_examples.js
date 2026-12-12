@@ -37,7 +37,7 @@
     cardboard:'段ボール箱',zabuton:'座布団',window:'窓','food-bowl':'ごはんのお皿',
     'makeover-5':'肉球の壁紙',plant:'ねこ草',curtain:'カーテン',bookshelf:'本棚',yarn:'毛糸玉',
     'makeover-10':'肉球ラグ',lamp:'ランプ',picture:'ねこの絵',clock:'ねこ時計',tower:'キャットタワー',
-    'makeover-15':'旗のかざり',goldfish:'金魚鉢',sofa:'ねこソファ',trophy:'トロフィー',
+    'makeover-15':'ひだまりの旗',goldfish:'金魚鉢',sofa:'ねこソファ',trophy:'トロフィー',
     chandelier:'シャンデリア','makeover-20':'星空のごてん'
   };
   const nameOf=item=>labels[item.id]||item.name;
@@ -48,7 +48,7 @@
     'makeover-10':['makeover-10',98,371,564,128,'rug'],
     picture:['picture',454,71,144,166],
     clock:['clock',435,54,126,179],
-    'makeover-15':['picnic',147,5,454,101],
+    'makeover-15':['hidamari',147,5,454,101],
     trophy:['trophy',164,66,138,144]
   };
   function photo(item,look){

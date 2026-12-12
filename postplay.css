@@ -116,7 +116,7 @@
 #resultReaction {display:flex;align-items:center;justify-content:center;gap:8px;margin:4px 0 8px}
 #resultReaction span {
   flex:0 0 clamp(58px,19vw,82px);aspect-ratio:1;border-radius:50%;
-  background:url("home/reactions.png") var(--look-x,0%) var(--mood-y,0%) / 300% 200%;
+  background:url("home/reactions.webp") var(--look-x,0%) var(--mood-y,0%) / 300% 200%;
   border:2px solid #103c3c;
 }
 #resultReaction[data-look="lilac"] {--look-x:50%}

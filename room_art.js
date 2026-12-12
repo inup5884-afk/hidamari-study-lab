@@ -3,6 +3,7 @@
   // Pixel bounds on the 1536 x 1024 sheets, excluding the transparent gutters.
   // A single crop works in the room, album, shop and flower progress panel.
   const crops={
+    hidamari:  ['hidamari',0,20,2172,694,2172,724],
     cardboard: ['furniture',102,40,425,274],
     plant:     ['furniture',622,3,894,274],
     'food-bowl':['furniture',1128,89,1348,231],
@@ -40,7 +41,7 @@
     return node;
   }
   function sprite(key,x,y,w,h,shadow='wall'){
-    const [sheet,left,top,right,bottom]=crops[key];
+    const [sheet,left,top,right,bottom,sourceWidth=1536,sourceHeight=1024]=crops[key];
     const id='room-art-'+(++serial);
     const group=svg('g',{'pointer-events':'none',transform:'translate('+x+' '+y+')'});
     const defs=svg('defs');
@@ -52,7 +53,7 @@
     const sx=w/(right-left),sy=h/(bottom-top);
     const art=svg('g',{'clip-path':'url(#'+id+')'});
     art.append(svg('image',{href:'home/room-'+sheet+'.webp',preserveAspectRatio:'none',
-      x:-left*sx,y:-top*sy,width:1536*sx,height:1024*sy}));
+      x:-left*sx,y:-top*sy,width:sourceWidth*sx,height:sourceHeight*sy}));
     const layer=svg('g');
     if(sheet==='shop'||shadow==='wall'||shadow==='rug'){
       const filter=svg('filter',{id:id+'-light',filterUnits:'userSpaceOnUse',

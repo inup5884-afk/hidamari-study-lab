@@ -43,7 +43,7 @@
  let state,looks,lv,hero,partner,book,body,header,route,side,answers,page,records,selected=0;
  const name=id=>Wardrobe.name(id);
  // Guard browser Back on devices which do not fire dialog.cancel on Back.
- let attempting=false,historyGuard=false;
+ let attempting=false,historyGuard=false,readingGen=null;
  const levelGoal=()=>'勉強 Lv.5 まで あと'+Math.max(0,api.totalXpForLevel(5)-(state.experienceTotal||0))+' XP';
  function guardAttempt(){
    history.pushState({...history.state,schoolAttempt:true},'');
@@ -69,6 +69,7 @@
  });
  modal.addEventListener('close',()=>{
    attempting=false;
+   readingGen=null;
    if(historyGuard&&history.state?.schoolAttempt)history.back();
    historyGuard=false;
  });
@@ -84,6 +85,16 @@
    lv=api.levelFromExperience(state.experienceTotal||0);
    records=state.storyBooks||{};
  }
+ function recordsChanged(){
+   attempting=false;readingGen=null;
+   frame('ひだまり学園　／　本棚');
+   add('h2','成績が入れ替わりました');
+   add('p','別の記録に続きが混ざらないよう、物語を閉じました。もう一度ホームから本棚を開いてください。','warning');
+   button('ホームへ',()=>modal.close());
+ }
+ window.addEventListener('storage',e=>{
+   if(modal.open&&readingGen!==null&&(e.key===null||e.key===api.STORAGE_KEY)&&api.currentGen()!==readingGen)recordsChanged();
+ });
  function add(tag,text,cls='',parent=body){
    const el=document.createElement(tag);
    el.className=cls;el.textContent=text;parent.append(el);return el;
@@ -99,7 +110,7 @@
    const el=document.createElement('span');el.className='mini-stamp';
    const w={...looks,character:id};
    if(DressArt.custom(w))el.append(DressArt.reaction(w,true));
-   else el.style.background='url(home/stamps-a.png) '+(id==='cat'?0:50)+'% 75% / 300% 500% no-repeat';
+   else el.style.background='url(home/stamps-a.webp) '+(id==='cat'?0:50)+'% 75% / 300% 500% no-repeat';
    return el;
  }
  function frame(title,game=false){
@@ -200,12 +211,17 @@
        detail();
      },'',grid);
      b.disabled=!unlocked(id);b.append(stamp(id),name(id));
-     if(b.disabled)add('small',id==='girl'?'勉強 Lv.3':volume(books.find(b=>b.hero===id))+'クリア','',b);
+     if(b.disabled){
+       const done=api.entranceTotal(state);
+       const needed=done?'入試であと'+(api.entranceGoals[id]-done):'入試'+api.entranceGoals[id];
+       add('small',id==='girl'?'勉強 Lv.3':volume(books.find(b=>b.hero===id))+'クリア または '+needed+'問正解','',b);
+     }
    }
    button('戻る',detail,'');
  }
  function start(){
    load();
+   if((state.gen||'')!==readingGen)return recordsChanged();
    if(lv<5||!api.storyBookOpen(state,book.hero))return shelf();
    inFork=false;route=side=0;answers=[];page=0;
    consulted.length=0;
@@ -267,11 +283,13 @@
      if(!e.target.closest('button,.turn')&&!window.getSelection()?.toString()&&paragraph.scrollHeight<=paragraph.clientHeight+1)advance();
    };
  }
+ let readingPages=[];
  function read(){
    const n=answers.length/4,ch=chapter(n),pages=[...ch.pages];
    if(!inFork&&book===first&&n>=2)pages.splice(n===2?2:1,0,NovelRoutes[route][n-2+(n===4?side:0)]);
    const note=partnerNote(n);
    if(note)pages.push('「'+note+'」'+(!n?'\n謎に迷ったら「'+name(partner)+'に相談」をタップ。':''));
+   readingPages=pages;
    frame(pathTitle()+' ・ 第'+(n+1)+'話',true);
    illustrated(ch,pages,page,i=>{page=i;read()},quiz,'二人で謎を解く',!!note);
  }
@@ -550,7 +568,11 @@
      :['惜しいな。答えと見比べると、見落としたところが見えてきそう。','もう少しだったね。どこで考えが分かれたか、見直そう。','そっか、そういうことか。二人ともひとつ勉強になったね。','悔しいね。わかったことを一緒に覚えておこう。'];
    pairLine(replies[(n+i)%replies.length]);
  }
- function pairTools(ch,n,i,ask){
+ function afterAnswer(n,i){
+   const text=book===first&&!inFork&&i?NovelBeats[n*3+i-1][Number(answers[n*4+i])]:chapter(n).questions[i].next;
+   return prose(text);
+ }
+ function pairTools(n,i,ask){
    const tools=add('div','','pair-tools');
    const hint=add('div','','pair-hint');
    hint.id='story-clue';hint.hidden=true;
@@ -575,8 +597,8 @@
      review.textContent=notes.hidden?'本文を読む':'本文を閉じる';
      if(notes.hidden)return;
      if(!notes.childElementCount){
-       for(const p of ch.pages)add('p',prose(p),'novel',notes);
-       for(const prev of ch.questions.slice(0,i))add('p',prose(prev.next),'',notes);
+       for(const p of readingPages)add('p',prose(p),'novel',notes);
+       for(let j=0;j<i;j++)add('p',afterAnswer(n,j),'',notes);
      }
      tools.scrollIntoView({block:'start'});
    },'pair-review',tools);
@@ -597,7 +619,7 @@
    }
    let asked=false;
    for(const j of order)button(q.choices[j],()=>answer(q,j===q.answer,n,i,asked),'option');
-   pairTools(ch,n,i,()=>{asked=true});
+   pairTools(n,i,()=>{asked=true});
  }
  function forkNotice(parent,reason){
    const box=add('div','','fork-notice',parent);
@@ -630,13 +652,15 @@
    }
    const slot=body;
    if(!known){
-     const result=await api.unlockStoryFork(book.hero,hits).catch(()=>null);
+     const result=await api.unlockStoryFork(book.hero,hits,readingGen).catch(()=>null);
      if(result?.ok)notifyShelf();
      if(body!==slot||!modal.open)return;
+     if(result?.reason==='changed'||api.currentGen()!==readingGen)return recordsChanged();
      if(!result?.ok){
-       add('p','別編の解放を保存できませんでした。','warning');
-       button('保存し直す',e=>{e.currentTarget.remove();slot.querySelector('.warning')?.remove();crossing()});
-       button('本編を続ける',mainPath,'');
+       const retry=add('div');
+       add('p','別編の解放を保存できませんでした。','warning',retry);
+       button('保存し直す',()=>{retry.remove();crossing()},'primary',retry);
+       button('本編を続ける',mainPath,'',retry);
        return;
      }
      load();
@@ -666,7 +690,7 @@
      button('第'+(retry+1)+'話から再挑戦',()=>{answers.length=consulted.length=retry*4;page=0;read()});
      button('本棚へ',shelf,'');return;
    }
-   add('p',prose(book===first&&!inFork&&i?NovelBeats[n*3+i-1][Number(ok)]:q.next),'novel');
+   add('p',afterAnswer(n,i),'novel');
    if(i<3){button('続きを読んで進む',quiz);return}
    const score=answers.slice(-4).filter(Boolean).length;
    if(book===first&&!inFork){
@@ -701,9 +725,10 @@
    frame('終章');add('p','読了証を記録中…');
    const seq=body;
    let result;
-   try{result=await api.finishStory(book.hero,score,id)}catch{}
+   try{result=await api.finishStory(book.hero,score,id,readingGen)}catch{}
    if(result?.ok)notifyShelf();
    if(seq!==body||!modal.open)return;
+   if(result?.reason==='changed'||api.currentGen()!==readingGen)return recordsChanged();
    if(result?.ok)attempting=false;
    load();
    function ending(i){
@@ -745,7 +770,7 @@
  }
  load();open.prepend(stamp(looks.character));
  open.onclick=()=>{
-   load();let saved;
+   load();readingGen=state.gen||'';let saved;
    try{saved=JSON.parse(localStorage.getItem(key))}catch{}
    legacy=Array.isArray(saved?.ends)?saved.ends:[];
    hero=api.storyRoster.includes(saved?.hero)&&unlocked(saved.hero)?saved.hero:looks.character;

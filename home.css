@@ -20,7 +20,7 @@
 #titleMenu { background: #61412a; }
 #titleMenu::before {
   content: ""; position: absolute; inset: -32px;
-  background: url("home/title.png") center / cover; filter: blur(24px) brightness(.72);
+  background: url("home/title.webp") center / cover; filter: blur(24px) brightness(.72);
 }
 .home-settings::after { content:""; position:absolute; inset:-12px; }
 #modeMenu, #subjectMenu {
@@ -33,9 +33,9 @@
   background:#223f80; padding:.2em 1em; border-radius:999px;
   font:800 3.6cqw/1.3 system-ui;
 }
-#titleMenu .home-board { --home-image: url("home/title.png"); }
-#modeMenu .home-board { --home-image: url("home/modes.png"); }
-#subjectMenu .home-board { --home-image: url("home/subjects.png"); }
+#titleMenu .home-board { --home-image: url("home/title.webp"); }
+#modeMenu .home-board { --home-image: url("home/modes.webp"); }
+#subjectMenu .home-board { --home-image: url("home/subjects.webp"); }
 .home-art {
   position: absolute;
   inset: 0;

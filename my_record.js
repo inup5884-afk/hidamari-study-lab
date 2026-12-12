@@ -198,7 +198,7 @@ function buildRecordSummary(daily, packMap, today) {
   };
   for (const [day, packs] of Object.entries(isObject(daily) ? daily : {})) {
     if (!parseYmd(day) || day > today || !isObject(packs)) continue;
-    const subjectDay = new Map(), packDay = new Map(), dayTotal = empty();
+    const subjectDay = new Map(), packDay = new Map(), dayTotal = { ...empty(), retryAnswered: 0, retryCorrect: 0 };
     let dayPlayed = false;
     const ws = weekStartMonday(day);
     if (!byWeek.has(ws)) byWeek.set(ws, { total: empty(), bySubject: new Map() });
@@ -206,6 +206,12 @@ function buildRecordSummary(daily, packMap, today) {
     for (const [packId, row] of Object.entries(packs)) {
       if (!isObject(row)) continue;
       const answered = safeInt(row.answered), correct = Math.min(safeInt(row.correct), answered);
+      const retries = safeInt(row.retryAnswered);
+      if (retries) {
+        dayPlayed = true;
+        dayTotal.retryAnswered += retries;
+        dayTotal.retryCorrect += Math.min(safeInt(row.retryCorrect), retries);
+      }
       if (answered <= 0) continue;
       dayPlayed = true;
       dayTotal.answered += answered; dayTotal.correct += correct;
@@ -480,6 +486,10 @@ export function renderMyRecord(container, state, packIndex, today, options = {})
   todayStats.append(statBlock('こたえた', `${todaySum.answered}問`, ''));
   todayStats.append(statBlock('せいかい', `${todaySum.correct}問`, ''));
   todayCard.append(todayStats);
+  const todayPractice = recordSummary.byDay.get(safeToday)?.total;
+  if (todayPractice?.retryAnswered) {
+    todayCard.append(el('p', 'mr-hint', `解き直し　${todayPractice.retryAnswered}問中 ${todayPractice.retryCorrect}問正解`));
+  }
   root.append(todayCard);
 
   const experience = isObject(options.experience) ? options.experience : null;

@@ -43,7 +43,7 @@
     const key='crop-'+(++serial);
     const clip=svg('clipPath',{id:key});
     clip.append(svg('rect',{x:left,y:top,width,height}));
-    box.append(clip,svg('image',{href:'home/'+file+'.png',width:w,height:h,'clip-path':'url(#'+key+')'}));
+    box.append(clip,svg('image',{href:'home/'+file+'.webp',width:w,height:h,'clip-path':'url(#'+key+')'}));
     return box;
   }
   // A referenced SVG layer can fire load for its own copies before the
@@ -54,19 +54,58 @@
     const img=new Image();
     img.src=file;
     if(img.complete&&img.naturalWidth)return true;
-    const pending=img.decode().then(()=>true,()=>false).finally(()=>loading.delete(file));
+    let timer;
+    const timeout=new Promise(resolve=>{timer=setTimeout(()=>resolve(false),12000)});
+    const pending=Promise.race([img.decode().then(()=>true,()=>false),timeout])
+      .finally(()=>{clearTimeout(timer);loading.delete(file)});
     loading.set(file,pending);
     return pending;
   }
+  const retries=new Set();
+  window.addEventListener('online',()=>{for(const retry of [...retries])retry()});
   function revealTogether(view){
-    const files=new Set(Array.from(view.querySelectorAll('image'),layer=>layer.href.baseVal));
-    const layers=Array.from(files,ready);
-    if(layers.some(result=>result!==true)){
-      view.setAttribute('data-art-pending','');
-      Promise.all(layers).then(results=>{
-        if(results.every(Boolean))view.removeAttribute('data-art-pending');
-      });
+    const images=[...view.querySelectorAll('image')];
+    const files=[...new Set(images.map(layer=>layer.href.baseVal))];
+    const layers=files.map(ready);
+    if(layers.every(result=>result===true))return view;
+    view.setAttribute('data-art-pending','');
+    let wait=900, badge;
+    async function reveal(checks){
+      const results=await Promise.all(checks);
+      // A lost atlas must not leave the room with only a shadow. Prefer the
+      // matching lossless sheet, including all copies used by hair masks.
+      const sources=await Promise.all(files.map(async(file,i)=>{
+        if(results[i])return file;
+        const original=file.replace(/\.webp$/,'.png');
+        return original!==file&&await ready(original)?original:null;
+      }));
+      if(sources.every(Boolean)){
+        for(const layer of images){
+          const file=layer.href.baseVal,src=sources[files.indexOf(file)];
+          if(src!==file||badge)layer.setAttribute('href',src);
+        }
+        badge?.remove();
+        view.removeAttribute('data-art-pending');
+        return;
+      }
+      if(!badge){
+        const {x,y,width,height}=view.viewBox.baseVal;
+        badge=svg('g',{'data-art-fallback':'',transform:'translate('+(x+width/2)+' '+(y+height/2)+')'});
+        badge.append(svg('path',{d:'M-98 -12L-104 -119L-33 -78Q0 -87 33 -78L104 -119L98 -12C132 131 -132 131 -98 -12Z',fill:'#fffdf6',stroke:'#365570','stroke-width':9,'stroke-linejoin':'round'}));
+        for(const cx of [-42,42])badge.append(svg('circle',{cx,cy:2,r:10,fill:'#365570'}));
+        badge.append(svg('path',{d:'M-24 27Q-10 42 0 26Q10 42 24 27',stroke:'#365570','stroke-width':7,fill:'none','stroke-linecap':'round'}));
+        view.append(badge);
+      }
+      const retry=()=>{
+        clearTimeout(timer);
+        retries.delete(retry);
+        if(view.isConnected)void reveal(files.map(ready));
+      };
+      const timer=setTimeout(retry,wait);
+      retries.add(retry);
+      wait=Math.min(wait*2,30000);
     }
+    void reveal(layers);
     return view;
   }
   // Work inside the sprite transform. Both passes share one image, crop and

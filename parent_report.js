@@ -227,14 +227,11 @@ function writeParentSettings(settings) {
   } catch (_e) { /* ignore */ }
 }
 
-function itemLastTouchDate(raw) {
-  if (!isObject(raw)) return null;
-  return parseYmd(raw.lastAttemptDate) || parseYmd(raw.lastDate);
-}
-
-function itemTouchedInRange(raw, startYmd, endYmd) {
-  const touch = itemLastTouchDate(raw);
-  if (!touch || touch < startYmd || touch > endYmd) return false;
+function itemSucceededInRange(raw, startYmd, endYmd) {
+  if (!isObject(raw)) return false;
+  // Timeouts update only lastAttemptDate. Older saves have only lastDate.
+  const success = parseYmd(raw.lastCorrectDate) || parseYmd(raw.lastDate);
+  if (!success || success < startYmd || success > endYmd) return false;
   const norm = normalizeItemRow(raw);
   return norm && norm.attempts > 0;
 }
@@ -244,39 +241,43 @@ function sumDailyWeek(daily, packMap, weekStart, today) {
   const end = weekEnd && weekEnd < today ? weekEnd : today;
   let activeDays = 0;
   let answered = 0;
+  let retryAnswered = 0;
+  let retryCorrect = 0;
   let studyMs = 0;
   let playedDayWithoutMs = false;
   const activeDaySet = new Set();
 
   if (!isObject(daily)) {
-    return { activeDays, answered, studyMs, playedDayWithoutMs, activeDaySet, weekEnd };
+    return { activeDays, answered, retryAnswered, retryCorrect, studyMs, playedDayWithoutMs, activeDaySet, weekEnd };
   }
 
   for (const [day, packs] of Object.entries(daily)) {
     if (!parseYmd(day) || day < weekStart || day > end || !isObject(packs)) continue;
     let dayAnswered = 0;
+    let dayRetries = 0;
     let dayMs = 0;
     let dayHasMsField = false;
     for (const row of Object.values(packs)) {
       if (!isObject(row)) continue;
-      const a = safeInt(row.answered);
-      const c = Math.min(safeInt(row.correct), a);
-      void c;
-      dayAnswered += a;
+      dayAnswered += safeInt(row.answered);
+      const retries = safeInt(row.retryAnswered);
+      dayRetries += retries;
+      retryCorrect += Math.min(safeInt(row.retryCorrect), retries);
       if (Number.isSafeInteger(row.studyMs) && row.studyMs >= 0) {
         dayHasMsField = true;
         dayMs += safeInt(row.studyMs);
       }
     }
-    if (dayAnswered > 0) {
+    if (dayAnswered > 0 || dayRetries > 0) {
       activeDays++;
       activeDaySet.add(day);
       answered += dayAnswered;
+      retryAnswered += dayRetries;
       studyMs += dayMs;
       if (!dayHasMsField) playedDayWithoutMs = true;
     }
   }
-  return { activeDays, answered, studyMs, playedDayWithoutMs, activeDaySet, weekEnd };
+  return { activeDays, answered, retryAnswered, retryCorrect, studyMs, playedDayWithoutMs, activeDaySet, weekEnd };
 }
 
 function weeklyMasteryAchievements(itemProgress, lookup, weekStart, today) {
@@ -288,7 +289,7 @@ function weeklyMasteryAchievements(itemProgress, lookup, weekStart, today) {
     return { spaced, self, spacedCount: 0, selfCount: 0, bySubjectSpaced, bySubjectSelf };
   }
   for (const [id, raw] of Object.entries(itemProgress)) {
-    if (!itemTouchedInRange(raw, weekStart, today)) continue;
+    if (!itemSucceededInRange(raw, weekStart, today)) continue;
     const stage = itemMasteryStage(raw);
     if (stage === MASTERY_SPACED) {
       spaced.push(id);
@@ -439,6 +440,8 @@ export function computeWeeklySummary({ daily, itemProgress, packIndex, today, we
     weekStart,
     activeDays: sums.activeDays,
     answered: sums.answered,
+    retryAnswered: sums.retryAnswered,
+    retryCorrect: sums.retryCorrect,
     studyMinutes: minutes,
     studyMsTotal: sums.studyMs,
     partialStudyTime: sums.playedDayWithoutMs,
@@ -474,6 +477,9 @@ function renderWeeklySummarySection(state, packIndex, safeToday, settings) {
   const timeText = noTimeYet ? '—' : (data.studyMsTotal > 0 && data.studyMinutes < 1) ? '1分未満' : `${data.studyMinutes}分`;
   statGrid.append(statCard('問題に取り組んだ時間', timeText, timeHint));
   sec.append(statGrid);
+  if (data.retryAnswered) {
+    sec.append(el('p', 'pr-weekly-body', `解き直し　${data.retryAnswered}問中 ${data.retryCorrect}問正解（正答率には含みません）`));
+  }
 
   const goalRow = el('div', 'pr-weekly-goal');
   goalRow.append(el('p', 'pr-weekly-goal-line', `${data.activeDays}日 / 目標${data.weeklyGoalDays}日`));
@@ -568,7 +574,7 @@ function buildDailySummary(daily, packMap, today) {
     for (const [packId, row] of Object.entries(packs)) {
       if (!isObject(row)) continue;
       const a = safeInt(row.answered), c = Math.min(safeInt(row.correct), a);
-      if (a > 0) dayPlayed = true;
+      if (a > 0 || safeInt(row.retryAnswered) > 0) dayPlayed = true;
       const subject = packMap.get(packId)?.subject || 'そのほか';
       for (const b of [dayBucket, weekBucket]) {
         b.total.answered += a; b.total.correct += c;

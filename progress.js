@@ -109,9 +109,10 @@
   const firstForkEnding=id=>id==='luna'?20:2;
   const forkTarget=6;
   const forkAvailable=(state,id)=>storyClear(state,id)||state?.storyBooks?.[id]?.fork===true;
-  function unlockStoryFork(id,correct){
+  function unlockStoryFork(id,correct,expectedGen){
     return withWriteLock(()=>{
       const loaded=readRecovering(),state=loaded.state;
+      if(expectedGen!==undefined&&expectedGen!==genOf(state))return {ok:false,reason:'changed'};
       if(loaded.archiveFailed||!storyBookOpen(state,id)||!Number.isInteger(correct)||correct<forkTarget||correct>8||
          levelFromExperience(state.experienceTotal||0)<5)return {ok:false};
       if(forkAvailable(state,id))return {ok:true,unchanged:true};
@@ -120,9 +121,10 @@
       return writeState({...state,storyBooks:{...state.storyBooks,[id]:entry}},loaded.raw,false,false,genOf(state));
     });
   }
-  function finishStory(id,score,end){
+  function finishStory(id,score,end,expectedGen){
     return withWriteLock(()=>{
       const loaded=readRecovering(),state=loaded.state;
+      if(expectedGen!==undefined&&expectedGen!==genOf(state))return {ok:false,reason:'changed'};
       if(loaded.archiveFailed||!storyBookOpen(state,id)||!Number.isInteger(score)||score<11||score>20||
          !Number.isInteger(end)||end<0||end>=firstForkEnding(id)+2||levelFromExperience(state.experienceTotal||0)<5)return {ok:false};
       if(end>=firstForkEnding(id)&&!forkAvailable(state,id))return {ok:false};
@@ -462,12 +464,15 @@
   function tryGrantMissionDailyBonus(state, day, packId) {
     const view = missionProgressView(state, day);
     if (!view.achieved || view.bonusGranted) return {xpAdded: 0, newlyGranted: false};
+    // An exam can finish the mission, but study XP belongs to a completed study set.
+    // With only exams played, leave the bonus available for today's first study set.
+    const studyPack = packId && !packId.includes('nyushi_') ? packId
+      : Object.keys(state.daily?.[day] || {}).find(id => !id.includes('nyushi_') && state.daily[day][id]?.songs > 0);
+    if (!studyPack) return {xpAdded: 0, newlyGranted: false};
     markMissionBonusGranted(state, day);
-    const xpAdded = packId?.includes('nyushi_')?0:addExperience(state, XP_RULES.MISSION_DAILY_BONUS);
+    const xpAdded = addExperience(state, XP_RULES.MISSION_DAILY_BONUS);
     if (realDay(day)) state.missionDaily[day].xpAdded = xpAdded;
-    if (xpAdded && typeof packId === 'string' && packId) {
-      addDailyExperience(state, day, packId, xpAdded);
-    }
+    if (xpAdded) addDailyExperience(state, day, studyPack, xpAdded);
     return {xpAdded, newlyGranted: true};
   }
   function packItemIdPrefix(packMeta) {
@@ -993,9 +998,10 @@
     if (!isObject(row)) return row;
     const next = {...row};
     if (next.studyMs !== undefined && (!Number.isSafeInteger(next.studyMs) || next.studyMs < 0 || next.studyMs > MAX_COUNT)) delete next.studyMs;
-    for (const field of ['xp', 'nonRetryCorrect', 'spacedCorrect', 'songs']) {
+    for (const field of ['xp', 'nonRetryCorrect', 'spacedCorrect', 'songs', 'retryAnswered', 'retryCorrect']) {
       if (next[field] !== undefined && (!Number.isSafeInteger(next[field]) || next[field] < 0 || next[field] > MAX_COUNT)) delete next[field];
     }
+    if (next.retryCorrect > (next.retryAnswered || 0)) delete next.retryCorrect;
     return next;
   }
   function sanitizeMissionDaily(missionDaily) {
@@ -1193,15 +1199,32 @@
       const {itemId, packId, correct} = attempt;
       let day = realDay(attempt.day) ? attempt.day : today;
       if (day > today) day = today;
-      const retry = attempt.retry === true;
       const timedOut = attempt.timeout === true;
-      const usedHint = attempt.hint === true;
-      const selfEligible = correct && !retry && !timedOut && !usedHint;
       const attemptMs = clampAttemptMs(attempt.ms);
+      if (attempt.runId) markApplied(state, attempt.runId, {seq: attempt.seq});
+      if (packId && itemId && attempt.confirm === true && correct && !timedOut) {
+        state.packChecks = removePackCheckId(state.packChecks, packId, itemId);
+      }
+      // Re-answering a missed question records practice time and effort only.
+      // The one-time study round bonus is handled by saveRetryRoundComplete.
+      if (attempt.retry === true) {
+        if (packId && day >= oldest) {
+          const rows = {...(state.daily[day] || {})}, totals = rows[packId] || {answered: 0, correct: 0};
+          if ((totals.retryAnswered || 0) < MAX_COUNT) {
+            rows[packId] = {...totals,
+              retryAnswered: (totals.retryAnswered || 0) + 1,
+              retryCorrect: (totals.retryCorrect || 0) + (correct && !timedOut ? 1 : 0),
+              studyMs: grow(totals.studyMs || 0, attemptMs)};
+            state.daily[day] = rows;
+          }
+        }
+        continue;
+      }
+      const usedHint = attempt.hint === true;
+      const selfEligible = correct && !timedOut && !usedHint;
       const previous = itemId ? state.itemProgress[itemId] || {} : {};
       const lastAttemptDate = itemId && (realDay(previous.lastAttemptDate) ? previous.lastAttemptDate : (realDay(previous.lastDate) ? previous.lastDate : null));
       const spacedGain = selfEligible && lastAttemptDate && dayGapDays(lastAttemptDate, day) >= 1 ? 1 : 0;
-      if (attempt.runId) markApplied(state, attempt.runId, {seq: attempt.seq});
       if (correct && !timedOut && packId) {
         const who=attempt.partner || source.wardrobe?.character;
         correctByPartner.set(who, (correctByPartner.get(who)||0)+1);
@@ -1239,15 +1262,15 @@
         : previous.hint === true ? 0 : priorCorrect;
       const priorSpacedCorrect = Number.isSafeInteger(previous.spacedCorrect) ? previous.spacedCorrect : 0;
       const streakBase = Number.isSafeInteger(previous.correctStreak) ? previous.correctStreak : oldShape ? previous.clean : 0;
-      const streak = correct && !retry ? grow(streakBase, 1) : (correct || timedOut || retry) ? streakBase : 0;
-      const gap = correct && !retry ? gaps[Math.min(streak - 1, gaps.length - 1)] : 1;
+      const streak = correct ? grow(streakBase, 1) : timedOut ? streakBase : 0;
+      const gap = correct ? gaps[Math.min(streak - 1, gaps.length - 1)] : 1;
       const keepDates = realDay(previous.lastDate) && previous.lastDate > day && realDay(previous.nextReviewDate);
       let nextReviewDate = keepDates ? previous.nextReviewDate : addDays(day, gap);
       let lastDate = keepDates ? previous.lastDate : day;
       const next = {...previous,
         lastAttemptDate: day,
-        correct: correct && !retry ? grow(priorCorrect, 1) : priorCorrect,
-        wrong: correct || retry || timedOut ? priorWrong : grow(priorWrong, 1),
+        correct: correct ? grow(priorCorrect, 1) : priorCorrect,
+        wrong: correct || timedOut ? priorWrong : grow(priorWrong, 1),
         correctStreak: streak,
         lastDate,
         nextReviewDate};
@@ -1255,11 +1278,8 @@
         if (realDay(previous.lastDate)) next.lastDate = previous.lastDate; else delete next.lastDate;
         if (realDay(previous.nextReviewDate)) next.nextReviewDate = previous.nextReviewDate; else delete next.nextReviewDate;
         if (previous.firstTryCorrect !== undefined) next.firstTryCorrect = previous.firstTryCorrect; else delete next.firstTryCorrect;
-      } else if (retry) {
-        if (realDay(previous.lastDate)) next.lastDate = previous.lastDate; else delete next.lastDate;
-        if (realDay(previous.nextReviewDate)) next.nextReviewDate = previous.nextReviewDate; else delete next.nextReviewDate;
       } else if (priorAttempts === 0 && previous.firstTryCorrect === undefined) next.firstTryCorrect = correct && !usedHint;
-      if (correct && !retry) {
+      if (correct) {
         if (usedHint) next.hint = true;
         else delete next.hint;
       } else if (previous.hint === true) next.hint = true;
@@ -1277,9 +1297,6 @@
         Number.isSafeInteger(next.due) && Number.isSafeInteger(next.lastPlay);
       if (hasReviewDates || oldShapeRow) state.itemProgress[itemId] = next;
       else if (Object.keys(previous).length) delete state.itemProgress[itemId];
-      if (packId && itemId && attempt.confirm === true && correct) {
-        state.packChecks = removePackCheckId(state.packChecks, packId, itemId);
-      }
     }
     let base=source;
     for (const [who,answers] of correctByPartner) {
@@ -1300,7 +1317,7 @@
     let ok = true;
     for (const row of attempts) {
       const attempt = {correct: row.correct};
-      for (const field of ['itemId', 'packId', 'day', 'ms', 'timeout', 'retry', 'review', 'hint', 'confirm', 'pace']) if (row[field] !== undefined) attempt[field] = row[field];
+      for (const field of ['itemId', 'packId', 'partner', 'day', 'ms', 'timeout', 'retry', 'review', 'hint', 'confirm', 'pace']) if (row[field] !== undefined) attempt[field] = row[field];
       try { localStorage.setItem(`${JOURNAL_PREFIX}${runId}.${row.seq}`, JSON.stringify({v: 2, gen, attempt})); } catch (_) { ok = false; }
     }
     return ok;
@@ -1544,13 +1561,36 @@
     });
   }
 
+  function validImportedBooks(books) {
+    if (books === undefined) return true;
+    if (!isObject(books)) return false;
+    for (const [id, entry] of Object.entries(books)) {
+      if (!storyRoster.includes(id) || !isObject(entry)) return false;
+      const {score, ends, fork} = entry;
+      // v2.2 saves have no fork flag and may have been completed out of order.
+      // From v2.3 onwards a discovered path alone is saved as {fork:true}.
+      if (fork !== undefined && typeof fork !== 'boolean') return false;
+      if (score === undefined && ends === undefined && fork === true) continue;
+      if (!Number.isInteger(score) || score < 11 || score > 20) return false;
+      const limit = firstForkEnding(id) + (fork === true ? 2 : 0);
+      if (!Array.isArray(ends) || !ends.length || ends.length > limit ||
+          !ends.every(n => Number.isInteger(n) && n >= 0 && n < limit) ||
+          new Set(ends).size !== ends.length) return false;
+    }
+    return true;
+  }
+
   // GR8: a file must not carry values the next save would trip over: real calendar days only, counts within MAX_COUNT.
   function importValuesInRange(value) {
+    if (!validImportedBooks(value.storyBooks)) return false;
     if (isObject(value.profile) && value.profile.createdDate !== undefined && !realDay(value.profile.createdDate)) return false;
     for (const [day, packs] of Object.entries(isObject(value.daily) ? value.daily : {})) {
       if (!realDay(day)) return false;
       for (const row of Object.values(packs)) {
         if (row.answered > MAX_COUNT) return false;
+        const {retryAnswered = 0, retryCorrect = 0} = row;
+        if (!Number.isSafeInteger(retryAnswered) || !Number.isSafeInteger(retryCorrect) ||
+            retryCorrect < 0 || retryCorrect > retryAnswered || retryAnswered > MAX_COUNT) return false;
         if (Number.isSafeInteger(row.studyMs) && row.studyMs > MAX_COUNT) return false;
       }
     }
@@ -1596,7 +1636,7 @@
     }
   }
 
-  function importRaw(raw) {
+  function importRaw(raw, options = {}) {
     if (!validImportRaw(raw)) return Promise.resolve({ok: false, reason: 'invalid'});
     const imported = parseRaw(raw);
     if (!imported.ok || !imported.exists) return Promise.resolve({ok: false, reason: 'invalid'});
@@ -1614,6 +1654,7 @@
       settleImportPending();
       const current = readRecovering();
       if (current.archiveFailed) return {ok: false, reason: 'storage'};
+      if (typeof options.expectedGen === 'string' && current.ok && genOf(current.state) !== options.expectedGen) return {ok:false,reason:'changed'};
       let previousMarker;
       try { previousMarker = localStorage.getItem(PROFILE_PENDING_KEY); } catch (_) { return {ok: false, reason: 'storage'}; }
       const fail = (reason, extra = {}) => (restoreItem(PROFILE_PENDING_KEY, previousMarker) ? {ok: false, reason, ...extra} : {ok: false, reason, markerLeft: true, ...extra});
@@ -1773,7 +1814,7 @@
     if (!run && !attempts.length) return Promise.resolve({ok: true});
     return withWriteLock(() => saveUnlocked(run || null, 0, attempts));
   }
-  const CHANGED_RECORDS = 'べつの がめんで きろくが いれかわったので、この きょくの きろくは ほぞんしませんでした。';
+  const CHANGED_RECORDS = '別の画面で記録が入れ替わったため、このセットの回答と成績は保存しませんでした。';
   function runUpdate(state, run) {
     const key = makeKey(run);
     const previous = state.records[key];
@@ -1927,11 +1968,11 @@
     const journals = readJournals();
     liveJournalRuns = journals.listFailed ? null : new Set(journals.map(journal => journal.runId));
     // r6: answers are marked one by one (see counted), so a key that could not be read is simply counted by a later save.
-    const currentGen = genOf(current.state);
-    const attemptsForCurrentGen = run && run.gen !== undefined && run.gen !== currentGen
-      ? attempts.map(attempt => attempt.runId === run.runId && attempt.gen === run.gen ? {...attempt, gen: currentGen} : attempt)
+    // Never transfer a stale tab's answers into a newly imported profile.
+    const runAttempts = run && run.gen !== undefined
+      ? attempts.map(attempt => attempt.gen === undefined ? {...attempt, gen: run.gen} : attempt)
       : attempts;
-    const added = applyAttempts(current.state, mergeAttempts(attemptsForCurrentGen, journals));
+    const added = applyAttempts(current.state, mergeAttempts(runAttempts, journals));
     const withAttempts = added.state;
     const update = run ? runUpdate(withAttempts, run) : {nextState: withAttempts};
     const nextState = update.error ? withAttempts : update.nextState;
@@ -1939,7 +1980,7 @@
     const blocked = 'このブラウザーでは成績を保存できません。今回の結果は画面で確認できます。';
     const full = 'この端末の保存場所がいっぱいで、今回の成績を保存できませんでした。今回の結果は画面で確認できます。';
     // r3: `answersSaved` says the given answers are in the save now (newly or from before), whatever happened to the completion.
-    const answers = {attemptsSaved: added.applied, discarded: added.discarded, answersSaved: true};
+    const answers = {attemptsSaved: added.applied, discarded: added.discarded, answersSaved: !update.changed};
     const runResult = (storage, ok = !update.error) => (ok
       ? (run ? {ok: true, record: update.record, packProgress: update.packProgress, duplicate: !!update.duplicate, ...answers, ...storage} : {ok: true, ...answers, ...storage})
       : {ok: false, reason: update.error, changed: !!update.changed, ...answers, ...storage});

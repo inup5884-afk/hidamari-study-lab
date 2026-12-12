@@ -21,8 +21,7 @@
     cloth.pose=CatRoom.poses;
     const poses=cloth.pose.filter(p=>p.level<=currentLevel);
     const savedPose=id=>{
-      let pose;
-      try{pose=localStorage.getItem('hidamari.pose.'+id)}catch{}
+      const pose=CatRoom.readPose(id,state);
       return poses.find(p=>p.id===pose)?.id||'stand';
     };
     function minLevelFor(id,kind,index){
@@ -48,15 +47,29 @@
     const filters=node('div','wardrobe-filters');
     const isBoy=id=>id==='cat'||roster.some(f=>f.id===id&&f.boy);
     let boys=isBoy(character);
+    const drafts=new Map(), recent=new Map([[boys,character]]);
+    function choose(id){
+      if(character===id||!id)return;
+      drafts.set(character,selection);
+      character=id;
+      recent.set(boys,id);
+      selection={...(drafts.get(id)||saved[id])};
+      statusText='';
+      update();
+    }
     function applyFilter(){
       [...filters.children].forEach((b,i)=>b.setAttribute('aria-pressed',String(boys===(i===0))));
-      ids.forEach((id,i)=>switcher.children[i].hidden=isBoy(id)!==boys);
+      ids.forEach((id,i)=>{
+        const button=switcher.children[i];
+        button.hidden=isBoy(id)!==boys;
+        if(!button.hidden&&!button.querySelector('svg'))button.prepend(window.DressArt.thumb(id,'hair',0,0));
+      });
       switcher.scrollTop=0;
     }
     for(const male of [true,false]){
       const button=node('button','wardrobe-tab',male?'男子':'女子');
       button.type='button';
-      button.onclick=()=>{boys=male;applyFilter()};
+      button.onclick=()=>{boys=male;applyFilter();choose(recent.get(male)||ids.find(id=>isBoy(id)===male))};
       filters.append(button);
     }
     chooser.append(filters,switcher);
@@ -94,9 +107,9 @@
       const button=node('button','wardrobe-character');
       const level=minLevelFor(id,'hair',0);
       button.type='button';
-      button.append(window.DressArt.thumb(id,'hair',0,0),node('span','',say(id)));
+      button.append(node('span','',say(id)));
       if(wardrobeLevel(state,id,currentLevel)<level)button.append(node('small','',required(id)||'Lv.'+level));
-      button.addEventListener('click',()=>{if(character===id)return;character=id;selection={...saved[id]};statusText='';update()});
+      button.addEventListener('click',()=>choose(id));
       switcher.append(button);
     }
     function update(){

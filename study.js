@@ -94,6 +94,7 @@
         soundPrefs[key]=!soundPrefs[key];
         try{localStorage.setItem('hidamari.audio.'+key,soundPrefs[key]?'on':'off')}catch{}
         syncSounds();
+        if(key==='bgm'&&soundPrefs.bgm&&output&&!source)void attachBackingTrack(output);
       };
       soundButtons.push({button,key,label});box.append(button);
     }
@@ -217,10 +218,10 @@
     const mounted=ensureCatRoom();
     const look=window.StudyProgress.readRoomLook(window.StudyProgress.read().state);
     mounted?.setLevel(view.level,true,look,illustratedRoom);
-    const key='hidamari.pose.'+StudyProgress.readWardrobe(StudyProgress.read().state).character;
+    const roomState=StudyProgress.read().state, who=StudyProgress.readWardrobe(roomState).character;
+    const key=CatRoom.poseKey(who,roomState);
     const options=CatRoom.poses,bar=$('roomPoses');
-    let chosen='stand';
-    try{chosen=localStorage.getItem(key)||chosen}catch{}
+    let chosen=CatRoom.readPose(who,roomState);
     if(!options.some(p=>p.id===chosen&&p.level<=view.level))chosen='stand';
     bar.replaceChildren();
     const select=id=>{
@@ -355,39 +356,54 @@
   $('nameEdit').addEventListener('click',()=>{$('nameConfirm').hidden=true;$('kanaInputArea').hidden=false;$('nameSubmit').hidden=false;document.querySelector('.kana-input-area').scrollTop=0});
   $('nameAccept').addEventListener('click',acceptName);
   function setParentMessage(message){if($('parentToolsMessage'))setText($('parentToolsMessage'),message);if($('parentScreenMessage'))setText($('parentScreenMessage'),message)}
-  $('exportProgressFromParent').addEventListener('click',()=>{
+  $('exportProgressFromParent').addEventListener('click',async()=>{
     const current=window.StudyProgress.read();
     if(!current.ok){setParentMessage('この端末の成績を読み込めませんでした。');return}
     try{
       const anonymousId=getAnonymousId(),version=window.studyAppVersion||'ー';
-      const blob=new Blob([JSON.stringify({...current.state,anonymousId,appVersion:version,longQuestionCatalog:readLongQuestionCatalog()},null,2)],{type:'application/json'}),url=URL.createObjectURL(blob),link=document.createElement('a');
+      const {roomAlbumId,roomPoses,...records}=current.state;
+      const longQuestionCatalog=readLongQuestionCatalog();
+      const roomArchive=await RoomArchive.exportRoom(current.state);
+      if(!roomArchive)return;
+      const blob=new Blob([JSON.stringify({...records,anonymousId,appVersion:version,longQuestionCatalog,roomArchive},null,2)],{type:'application/json'}),url=URL.createObjectURL(blob),link=document.createElement('a');
       const day=new Date(),stamp=`${day.getFullYear()}${String(day.getMonth()+1).padStart(2,'0')}${String(day.getDate()).padStart(2,'0')}`;link.href=url;link.download=`neko-study-kiroku-${stamp}.json`;link.click();setTimeout(()=>URL.revokeObjectURL(url),1000);
-      setParentMessage('成績を書き出しました。');
+      setParentMessage(roomArchive.omitted?'成績とポーズを書き出しました。画像は含まれていません。':'成績とポーズ、ギャラリーの画像'+roomArchive.portraits.length+'枚を書き出しました。');
     }catch(_){setParentMessage('ファイルを作れませんでした。')}
   });
   $('importProgressFromParent').addEventListener('click',()=>$('importProgressFile').click());
   $('importProgressFile').addEventListener('change',async event=>{
     const file=event.target.files&&event.target.files[0];event.target.value='';if(!file)return;
     try{
+      const expectedGen=StudyProgress.currentGen();
       const raw=await file.text();
       const parsed=JSON.parse(raw);
       if(!parsed||typeof parsed!=='object'||Array.isArray(parsed)){setParentMessage('このファイルは読み込めません。成績は変わっていません。');return}
       const importedCatalog=normalizeLongQuestionCatalog(parsed.longQuestionCatalog);
       if(parsed.longQuestionCatalog!==undefined&&!importedCatalog){setParentMessage('このファイルは読み込めません。成績は変わっていません。');return}
       delete parsed.longQuestionCatalog;
+      const includesRoom=parsed.roomArchive!==undefined;
+      const portraits=RoomArchive.prepareRoom(parsed);
       const progressRaw=JSON.stringify(parsed);
       if(!window.StudyProgress.isValidImportRaw(progressRaw)){setParentMessage('このファイルは読み込めません。成績は変わっていません。');return}
-      if(!window.confirm('\u3044\u307e\u306e \u304d\u308d\u304f\u3068 \u5165\u308c\u304b\u3048\u307e\u3059\u304b'))return;
-      const oldLongCatalog=localStorage.getItem(LONG_RECORD_CATALOG_KEY);
-      const priorLongBackup=localStorage.getItem(LONG_RECORD_BACKUP_KEY);
-      try{localStorage.setItem(LONG_RECORD_BACKUP_KEY,JSON.stringify({exists:oldLongCatalog!==null,raw:oldLongCatalog}))}catch(_){setParentMessage('長い問題の記録を控えられず、読み込みませんでした。');return}
-      try{if(importedCatalog&&Object.keys(importedCatalog).length)localStorage.setItem(LONG_RECORD_CATALOG_KEY,JSON.stringify(importedCatalog));if(oldLongCatalog===null)localStorage.removeItem(LONG_RECORD_CATALOG_KEY);else localStorage.setItem(LONG_RECORD_CATALOG_KEY,oldLongCatalog)}catch(_){try{if(priorLongBackup===null)localStorage.removeItem(LONG_RECORD_BACKUP_KEY);else localStorage.setItem(LONG_RECORD_BACKUP_KEY,priorLongBackup)}catch(_){}setParentMessage('長い問題の記録を保存できず、読み込みませんでした。');return}
-      const result=await window.StudyProgress.importRaw(progressRaw);
-      if(!result.ok&&result.uncertain){setParentMessage('読み込めたかどうか たしかめられませんでした。ページを開きなおして、成績を たしかめてください。');refreshRestoreButtons();return}
-      if(!result.ok){try{if(priorLongBackup===null)localStorage.removeItem(LONG_RECORD_BACKUP_KEY);else localStorage.setItem(LONG_RECORD_BACKUP_KEY,priorLongBackup)}catch(_){}setParentMessage((result.reason==='storage-full'?'この端末の保存場所がいっぱいで、読み込めませんでした。今の成績は残っています。':'成績を読み込めませんでした。今の成績は残っています。'));refreshRestoreButtons();return}
-      if(result.backupSaved){if(importedCatalog&&Object.keys(importedCatalog).length)localStorage.setItem(LONG_RECORD_CATALOG_KEY,JSON.stringify(importedCatalog));else localStorage.removeItem(LONG_RECORD_CATALOG_KEY)}else{localStorage.removeItem(LONG_RECORD_BACKUP_KEY);if(importedCatalog&&Object.keys(importedCatalog).length)localStorage.setItem(LONG_RECORD_CATALOG_KEY,JSON.stringify(importedCatalog));else localStorage.removeItem(LONG_RECORD_CATALOG_KEY)}
-      sessionOnlyName='';
-      const returnToParents=!$('parentScreen').hidden;progressRead=window.StudyProgress.read();parentGenAtOpen=window.StudyProgress.currentGen();refreshSubjectBadges();nameEditorReturn=returnToParents?'parents':'subjects';preserveImportedPreviousOnName=!storedProfileName();if(returnToParents&&!storedProfileName())cancelParentDashboardRender();showNameGate();if(!$('parentScreen').hidden)void renderParentDashboard();refreshRestoreButtons();syncHoodieAppearance();syncPantsAppearance();syncAccessoryAppearance();setParentMessage(result.backupSaved?'成績を読み込みました。まちがえたときは「読み込む前の記録に戻す」で戻せます。':'成績を読み込みました。');
+      const roomNote=includesRoom?'ポーズと画像'+portraits.length+'枚を読み込みます。':'ポーズと画像が含まれないため、初期状態で始まります。';
+      if(!window.confirm('今の記録を入れ替えますか？ '+roomNote))return;
+      let discard;
+      try{discard=await RoomArchive.stageRoom(parsed.roomAlbumId,portraits)}
+      catch{setParentMessage('ギャラリーの画像を読み込めません。画像と端末の空き容量を確認してください。今の記録は変わっていません。');return}
+      try{
+        if(StudyProgress.currentGen()!==expectedGen){setParentMessage('別の画面で記録が変わりました。もう一度確認してください。');return}
+        const oldLongCatalog=localStorage.getItem(LONG_RECORD_CATALOG_KEY);
+        const priorLongBackup=localStorage.getItem(LONG_RECORD_BACKUP_KEY);
+        try{localStorage.setItem(LONG_RECORD_BACKUP_KEY,JSON.stringify({exists:oldLongCatalog!==null,raw:oldLongCatalog}))}catch(_){setParentMessage('長い問題の記録を控えられず、読み込みませんでした。');return}
+        try{if(importedCatalog&&Object.keys(importedCatalog).length)localStorage.setItem(LONG_RECORD_CATALOG_KEY,JSON.stringify(importedCatalog));if(oldLongCatalog===null)localStorage.removeItem(LONG_RECORD_CATALOG_KEY);else localStorage.setItem(LONG_RECORD_CATALOG_KEY,oldLongCatalog)}catch(_){try{if(priorLongBackup===null)localStorage.removeItem(LONG_RECORD_BACKUP_KEY);else localStorage.setItem(LONG_RECORD_BACKUP_KEY,priorLongBackup)}catch(_){}setParentMessage('長い問題の記録を保存できず、読み込みませんでした。');return}
+        const result=await window.StudyProgress.importRaw(progressRaw,{expectedGen});
+        if(result.ok||result.uncertain)discard=null;
+        if(!result.ok&&result.uncertain){setParentMessage('読み込めたかどうか たしかめられませんでした。ページを開きなおして、成績を たしかめてください。');refreshRestoreButtons();return}
+        if(!result.ok){try{if(priorLongBackup===null)localStorage.removeItem(LONG_RECORD_BACKUP_KEY);else localStorage.setItem(LONG_RECORD_BACKUP_KEY,priorLongBackup)}catch(_){}setParentMessage((result.reason==='storage-full'?'この端末の保存場所がいっぱいで、読み込めませんでした。今の成績は残っています。':'成績を読み込めませんでした。今の成績は残っています。'));refreshRestoreButtons();return}
+        if(result.backupSaved){if(importedCatalog&&Object.keys(importedCatalog).length)localStorage.setItem(LONG_RECORD_CATALOG_KEY,JSON.stringify(importedCatalog));else localStorage.removeItem(LONG_RECORD_CATALOG_KEY)}else{localStorage.removeItem(LONG_RECORD_BACKUP_KEY);if(importedCatalog&&Object.keys(importedCatalog).length)localStorage.setItem(LONG_RECORD_CATALOG_KEY,JSON.stringify(importedCatalog));else localStorage.removeItem(LONG_RECORD_CATALOG_KEY)}
+        sessionOnlyName='';
+        const returnToParents=!$('parentScreen').hidden;progressRead=window.StudyProgress.read();parentGenAtOpen=window.StudyProgress.currentGen();refreshSubjectBadges();nameEditorReturn=returnToParents?'parents':'subjects';preserveImportedPreviousOnName=!storedProfileName();if(returnToParents&&!storedProfileName())cancelParentDashboardRender();showNameGate();if(!$('parentScreen').hidden)void renderParentDashboard();refreshRestoreButtons();syncHoodieAppearance();syncPantsAppearance();syncAccessoryAppearance();setParentMessage(result.backupSaved?'成績を読み込みました。まちがえたときは「読み込む前の記録に戻す」で戻せます。':'成績を読み込みました。');
+      }finally{if(discard)await discard().catch(()=>{})}
     }catch(_){setParentMessage('このファイルは読み込めません。成績は変わっていません。')}
   });
   // GR8: undo the last import (the save from just before it is kept apart from the normal one-step backup).
@@ -1174,9 +1190,7 @@
     const left=Math.ceil((examEnd-performance.now())/1000);
     setText(examClock,'残り '+Math.max(0,left)+' 秒');
     if(left>0)return false;
-    const beat=songPosition();
     missCurrent(true);
-    jikkuriReview={beat,nextChunk:-1,until:performance.now()+2200};
     setText(answer,'時間切れ · 正解は '+answerDisplay(currentPackItem));
     return true;
   }
@@ -1195,15 +1209,11 @@
     return queue;
   }
   function attemptRecordExtra(timeout){
-    if(retryAnswerActive){
+    if(retryAnswerActive||isJikkuriPace()){
       const started=Number(root.dataset.choiceStartMs);
-      const ms=Number.isFinite(started)?Math.min(Math.round(Math.max(0,performance.now()-started)),600000):0;
-      return {ms,timeout:false,retry:true,pace:'jikkuri'};
-    }
-    if(isJikkuriPace()){
-      const started=Number(root.dataset.choiceStartMs);
-      const ms=Number.isFinite(started)?Math.min(Math.round(Math.max(0,performance.now()-started)),600000):0;
-      return {ms,timeout:!!timeout,retry:false,pace:studyPace==='pair'?'pair':'jikkuri'};
+      const limit=timedExam()&&!retryAnswerActive?examSeconds*1000:600000;
+      const ms=Number.isFinite(started)?Math.min(Math.round(Math.max(0,performance.now()-started)),limit):0;
+      return {ms,timeout:!!timeout,retry:retryAnswerActive,pace:retryAnswerActive?'jikkuri':studyPace};
     }
     const start=Number(root.dataset.choiceStartBeat),deadline=Number(root.dataset.choiceDeadlineBeat);
     if(!Number.isFinite(start)||!Number.isFinite(deadline)||!opts.bpm)return {retry:false,pace:'rhythm'};
@@ -1217,6 +1227,8 @@
     const attempt={...row,day:localDay(new Date()),runId:runToken.id,seq:runToken.seq++,gen:runToken.gen,partner:runToken.partner};
     pendingItemAttempts.push(attempt);
     const entry={correct:attempt.correct,day:attempt.day,seq:attempt.seq};
+    if(attempt.partner)entry.partner=attempt.partner;
+    if(attempt.review)entry.review=true;
     if(attempt.itemId)entry.itemId=attempt.itemId;if(attempt.packId)entry.packId=attempt.packId;
     if(attempt.ms!==undefined)entry.ms=attempt.ms;if(attempt.timeout)entry.timeout=true;if(attempt.retry){entry.retry=true;probeRetryAttemptsQueued++}if(attempt.hint)entry.hint=true;if(attempt.confirm)entry.confirm=true;if(attempt.pace)entry.pace=attempt.pace;
     const token=runToken;token.unwritten=[...token.unwritten,entry].filter(row=>!window.StudyProgress.journalAttempts(token.id,token.gen,[row]));
@@ -1238,8 +1250,8 @@
     try{const backup=JSON.parse(localStorage.getItem(LONG_RECORD_BACKUP_KEY)||'null');if(backup&&backup.exists&&typeof backup.raw==='string')localStorage.setItem(LONG_RECORD_CATALOG_KEY,backup.raw);else localStorage.removeItem(LONG_RECORD_CATALOG_KEY);localStorage.removeItem(LONG_RECORD_BACKUP_KEY)}catch(_){}
   }
   function rememberQuestionCatalogVariant(item,correct){
-    if(!item?.id)return;
-    if(correct)return;
+    if(!item?.id||correct||retryAnswerActive)return;
+    if(runToken&&runToken.gen!==StudyProgress.currentGen())return;
     try{
       const raw=localStorage.getItem(LONG_RECORD_CATALOG_KEY),catalog=raw?JSON.parse(raw):{};
       if(!catalog||typeof catalog!=='object'||Array.isArray(catalog))return;
@@ -1574,7 +1586,8 @@
   }
   function playFeedbackSfx(kind,allowAtSongEnd=false){
     const context=audioContext,base=output&&output.sfxGain;
-    if(!base||!context||!chart||silentRun||ended||root.dataset.state!=='playing'||context.state!=='running'||context.currentTime<songStart||(!allowAtSongEnd&&songPosition()>=chart.lengthBeats))return;
+    // Feedback has its own gain. It need not wait for the music's restart lead-in.
+    if(!soundPrefs.effects||!base||!context||!chart||silentRun||ended||root.dataset.state!=='playing'||context.state!=='running'||(!allowAtSongEnd&&songPosition()>=chart.lengthBeats))return;
     const now=context.currentTime,correct=kind==='correct',peak=correct ? .3 : .22;
     const notes=correct?[[1320,0,.07],[1760,.075,.075]]:[[150,0,.12],[150,.16,.12]];
     try{
@@ -1624,12 +1637,19 @@
     showAnswerReveal(`${lead} ${currentWord.answer}`,`spelling:${wordSlotStart}:${partIndex}`);
     updateScore();
   }
+  function beginAnswerReview(kind,duration){
+    const review={beat:songPosition(),nextChunk:-1,until:performance.now()+duration};
+    jikkuriReview=review;
+    void endJikkuriHold().then(()=>{
+      if(jikkuriReview===review)playFeedbackSfx(kind);
+    });
+  }
   function missCurrent(expired){
     if(!activeQuestion)return;
     if(isJikkuriPace()&&expired&&!timedExam())return;
     stopCountdownSfx();
-    if(isJikkuriPace())void endJikkuriHold();
-    playFeedbackSfx('wrong',!!expired&&songPosition()>=chart.lengthBeats);
+    if(timedExam())beginAnswerReview('wrong',2200);
+    else playFeedbackSfx('wrong',!!expired&&songPosition()>=chart.lengthBeats);
     activeQuestion=false;freezeQuestionTimer();for(const b of choiceButtons)b.disabled=true;updateChoiceHintButton();
     if(expired&&mode!=='spelling'){
       const prompt=question.textContent;
@@ -1671,13 +1691,8 @@
     const b=choiceButtons[index],correct=valueAtPositionIsCorrect(visibleChoiceValues,index,currentCorrect);
     activeQuestion=false;stopCountdownSfx();freezeQuestionTimer();for(const c of choiceButtons)c.disabled=true;updateChoiceHintButton();
     const jikkuri=isJikkuriPace(),kind=correct?'correct':'wrong';
-    if(jikkuri){
-      const review={beat:songPosition(),nextChunk:-1,until:correct?performance.now()+650:Infinity};
-      jikkuriReview=review;
-      void endJikkuriHold().then(()=>{
-        if(jikkuriReview===review)playFeedbackSfx(kind);
-      });
-    }else playFeedbackSfx(kind);
+    if(jikkuri)beginAnswerReview(kind,correct?650:Infinity);
+    else playFeedbackSfx(kind);
     if(correct){
       combo++;bestCombo=Math.max(bestCombo,combo);updateScore();setFeedback('○ 正解');b.classList.add('correct');showJudgement('correct',b);
       if(window.QuizStage?.isActive())setRunOrQuizIdle();
@@ -1819,10 +1834,31 @@
     const gain=output&&output.destination&&output.destination.gain;
     if(gain&&context&&context.state==='running')try{gain.setValueAtTime(1,Number.isFinite(when)?when:context.currentTime)}catch(_){gain.value=1}
   }
+  // The quiz clock and sound effects work even if music is disabled or
+  // rendering slowly. A late track joins the current beat, never an old run.
+  async function attachBackingTrack(out,pending){
+    if(out.loadingMusic||source||out!==output)return;
+    out.loadingMusic=true;
+    try{
+      const buffer=await (pending||HidamariMusic.render(opts.chartId));
+      if(out!==output||source||!soundPrefs.bgm||ended)return;
+      const when=Math.max(out.currentTime+.04,songStart),offset=when-songStart;
+      if(offset>=buffer.duration)return;
+      const next=out.createBufferSource();
+      next.buffer=buffer;next.connect(out.destination);next.start(when,offset);
+      source=next;
+    }catch(_){
+      if(out===output&&soundPrefs.bgm){audioNotice.textContent='BGMを準備できませんでした。効果音は設定どおりに再生します。';audioNotice.hidden=false}
+    }finally{out.loadingMusic=false}
+  }
   function rescheduleSourceAtBeat(context,beat){
     const previous=source,buffer=previous&&previous.buffer,out=output;
-    if(!context||!buffer||!out||!out.destination)return false;
+    if(!context||!out||!out.destination)return false;
     const offset=Math.max(0,beat*60/opts.bpm),startAt=context.currentTime+AUDIO_RESUME_LEAD_SECONDS;
+    if(!buffer){
+      songStart=startAt-offset;songResumeAt=startAt;songResumeBeat=beat;lastBeat=beat;
+      return startAt;
+    }
     let next=null;
     try{
       if(offset<buffer.duration){next=out.createBufferSource();next.buffer=buffer;next.connect(out.destination);next.start(startAt,offset)}
@@ -1914,7 +1950,12 @@
     }
     if(serial!==pauseSerial||root.dataset.state!=='paused'||document.hidden)return;
     const pausedFor=performance.now()-pauseStartedAt;
-    if(timedExam())examEnd+=pausedFor;
+    // Both the recorded study time and the deadline exclude the same pause.
+    if(activeQuestion&&isJikkuriPace()){
+      const started=Number(root.dataset.choiceStartMs);
+      if(Number.isFinite(started))root.dataset.choiceStartMs=String(started+pausedFor);
+      if(timedExam())examEnd+=pausedFor;
+    }
     for(let i=0;i<answerReveals.length;i++)answerReveals[i].until+=pausedFor;
     if(jikkuriReview&&jikkuriReview.until>0)jikkuriReview.until+=pausedFor;
     if(idleSettleTimer){clearTimeout(idleSettleTimer);idleSettleTimer=0}
@@ -2127,6 +2168,8 @@
     const item=retryQueue[retryQueueIndex];
     if(!item)return finishRetryRoundSummary();
     const total=retryQueue.length;
+    setText($('retryRoundEyebrow'),'解き直し · 正解数は本番と分けて記録');
+    setText($('retryRoundTitle'),'ここを もう一度');
     setText($('retryRoundProgress'),`${retryQueueIndex+1} / ${total} 問目`);
     setText($('retryRoundPrompt'),item.prompt);
     retryRoundScreen.dataset.longQuestion=item.longVersion===true?'1':'0';
@@ -2167,13 +2210,22 @@
     startRender();
     resize();
   }
-  function startRetryRound(){
+  async function startRetryRound(){
+    // A fast tap can arrive while the original run is still being saved.
+    const token=runToken;
+    if(resultSavePromise)await resultSavePromise;
+    if(root.dataset.state!=='results'||runToken!==token)return;
+    if(token&&token.gen!==StudyProgress.currentGen()){
+      $('resultStorageNote').hidden=false;
+      setText($('resultStorageNote'),'学習記録が変わりました。教科選択に戻ってね。');
+      return;
+    }
     const queue=buildRetryQueue();
     if(mode!=='singlePack'||!queue.length)return;
     cancelFinishCheer();
     const before=readExperienceTotal();
     retryXpBefore=before.total;
-    retryLevelBefore=before.level;entranceBefore=window.StudyProgress.entranceTotal(window.StudyProgress.read().state);
+    retryLevelBefore=before.level;
     retryQueue=queue;
     retryQueueIndex=0;
     retryCorrectCount=0;probeRetryAttemptsQueued=0;
@@ -2230,25 +2282,31 @@
     clearRetryAdvanceTimer();
     const savedPackId=selectedPack,savedToken=runToken,savedXpBefore=retryXpBefore;
     const total=retryQueue.length;
+    setText($('retryRoundTitle'),'解き直しの結果');
+    setText($('retryRoundProgress'),'保存中…');
+    $('retryGrowthPanel').hidden=true;
     setText($('retrySummaryText'),`解き直し: ${total}問中 ${retryCorrectCount}問 できた`);
     $('retryExplainPanel').hidden=true;$('retrySummaryPanel').hidden=false;
     retryRoundScreen.hidden=false;
     resultScreen.hidden=true;
     root.dataset.state='retry-summary';
     navScreen='retry-summary';
-    await flushItemAttempts();
-    let xpGained=Math.max(0,readExperienceTotal().total-savedXpBefore),retrySaved=false;
-    if(savedToken&&savedPackId){
+    const attempts=await flushItemAttempts();
+    let xpGained=0,retrySaved=false;
+    if(attempts.ok&&savedToken&&savedPackId){
       try{
         const retrySave=await window.StudyProgress.saveRetryRoundComplete(savedToken.id,savedPackId,{gen:savedToken.gen,day:localDay(new Date())});
         if(retrySave&&retrySave.ok){
           progressRead=window.StudyProgress.read();
           retrySaved=!!progressRead.ok;
-          xpGained=Math.max(0,readExperienceTotal().total-savedXpBefore);
+          xpGained=retrySave.xpAdded||0;
         }
       }catch(_){}
     }
     if(root.dataset.state!=='retry-summary'||selectedPack!==savedPackId||runToken!==savedToken||retryXpBefore!==savedXpBefore)return;
+    setText($('retryRoundProgress'),retrySaved?'':'解き直しの結果を保存できませんでした。');
+    $('retryGrowthPanel').hidden=!retrySaved;
+    if(!retrySaved)return;
     renderRetryGrowth(xpGained);
     const retryRoomToast=$('retryRoomToast');
     const retryView=readExperienceTotal();
@@ -2288,11 +2346,11 @@
     const loaded=window.StudyProgress.read();
     return loaded.ok?window.StudyProgress.experienceLevelView(loaded.state.experienceTotal||0):window.StudyProgress.experienceLevelView(0);
   }
-  function renderLevelWidgets({levelLabelId,barId,nextId,xpGainId,toastId,view,xpGained,levelBefore,celebrate}){
+  function renderLevelWidgets({levelLabelId,barId,nextId,xpGainId,toastId,view,xpGained,levelBefore,celebrate,retry=false}){
     const exam=selectedPack?.includes('nyushi_');
     if(exam){
       view=StudyProgress.examView(StudyProgress.read().state);
-      levelBefore=StudyProgress.examView({entranceCorrect:entranceBefore}).level;
+      levelBefore=retry?view.level:StudyProgress.examView({entranceCorrect:entranceBefore}).level;
       xpGained=Math.max(0,view.total-entranceBefore);
     }
     const pct=view.toNext?view.inLevel/view.toNext*100:100;
@@ -2300,8 +2358,11 @@
     if($(xpGainId))setText($(xpGainId),exam?`入試正解 +${xpGained}問`:`経験値 +${Math.max(0,xpGained||0)}`);
     if($(nextId))setText($(nextId),view.remaining>0?`次のレベルまで あと ${view.remaining}${exam?"問正解":" XP"}`:'次のレベルまで あと 0');
     const bar=$(barId);if(bar){bar.style.width=`${Math.max(0,Math.min(100,pct))}%`}
+    if(retry){
+      setText($(xpGainId),exam?'入試正解は初回のみ':xpGained?'初回完了ボーナス +'+xpGained+' XP':'完了ボーナス獲得済み');
+    }
     const toast=$(toastId);if(toast){
-      const leveledUp=Number.isInteger(levelBefore)&&view.level>levelBefore;
+      const leveledUp=Number.isInteger(levelBefore)&&view.level>levelBefore&&(!retry||xpGained>0);
       toast.hidden=!leveledUp;
       if(leveledUp&&!exam){
         const newHoodies=hoodiesUnlockedBetween(levelBefore,view.level),newPants=pantsUnlockedBetween(levelBefore,view.level);
@@ -2324,7 +2385,7 @@
         if(celebrate)playFeedbackSfx('correct');
       }
       const total=window.StudyProgress.entranceTotal(window.StudyProgress.read().state);
-      const unlocked=Object.entries(window.StudyProgress.entranceGoals).filter(([id,n])=>n>entranceBefore&&n<=total&&!StudyProgress.storyClear(StudyProgress.read().state,id)).map(([id])=>window.Wardrobe.name(id));
+      const unlocked=retry?[]:Object.entries(window.StudyProgress.entranceGoals).filter(([id,n])=>n>entranceBefore&&n<=total&&!StudyProgress.storyClear(StudyProgress.read().state,id)).map(([id])=>window.Wardrobe.name(id));
       if(!exam&&leveledUp&&levelBefore<3&&view.level>=3)unlocked.unshift('セレナ');
       if(exam&&leveledUp)setText(toast,"受験レベルアップ！");
       if(unlocked.length){
@@ -2351,7 +2412,7 @@
   }
   function renderRetryGrowth(xpGained){
     const view=readExperienceTotal();
-    renderLevelWidgets({levelLabelId:'retryLevelLabel',barId:'retryLevelBar',nextId:'retryLevelNext',xpGainId:'retryXpGain',toastId:'retryLevelUpToast',view,xpGained,levelBefore:retryLevelBefore,celebrate:true});
+    renderLevelWidgets({levelLabelId:'retryLevelLabel',barId:'retryLevelBar',nextId:'retryLevelNext',xpGainId:'retryXpGain',toastId:'retryLevelUpToast',view,xpGained,levelBefore:retryLevelBefore,celebrate:true,retry:true});
   }
   function missionPackMetas(){
     const rows=subjectIndex?.packs||[];
@@ -2382,7 +2443,7 @@
     const row=index<10?index%5:index%2;
     el.classList.add('mini-stamp');
     el.dataset.stamp=kind;
-    el.style.background='url("home/'+sheet+'.png") '+(col*50)+'% '+(100*row/(rows-1))+'% / 300% '+rows*100+'% no-repeat';
+    el.style.background='url("home/'+sheet+'.webp") '+(col*50)+'% '+(100*row/(rows-1))+'% / 300% '+rows*100+'% no-repeat';
     el.replaceChildren();
     if(window.DressArt.custom(w)){
       el.style.background='none';
@@ -2407,8 +2468,8 @@
     if(view.achieved){
       if(progress)progress.textContent='';
       $('todayMissionCelebrate').hidden=false;
-      $('todayMissionBonus').hidden=!view.bonusXp;
-      if(view.bonusXp)setText($('todayMissionBonus'),'+'+view.bonusXp+' XP');
+      $('todayMissionBonus').hidden=view.bonusGranted&&!view.bonusXp;
+      setText($('todayMissionBonus'),view.bonusGranted?'+'+view.bonusXp+' XP':'今日の勉強を1セット終えると +'+StudyProgress.XP_RULES.MISSION_DAILY_BONUS+' XP');
       card.classList.add('mission-card--achieved');
       if(missionCelebratePending){
         card.classList.add('mission-card--fresh');
@@ -2510,7 +2571,8 @@
       const result=await window.StudyProgress.setWardrobe(character,hair,outfit,{expectedGen,color,hoodie,pants,accessory});
       if(!result.ok)return false;
       progressRead=window.StudyProgress.read();
-      try{localStorage.setItem('hidamari.pose.'+character,pose)}catch{}
+      if(StudyProgress.currentGen()!==expectedGen)return false;
+      try{localStorage.setItem(CatRoom.poseKey(character,progressRead.state),pose)}catch{return false}
       syncHomeCharacter();syncAccessoryAppearance();
       if(rewardsReturnScreen===$('catRoomScreen')){renderCatRoom()}
       return true;
@@ -2590,7 +2652,7 @@
     // r3: the answers count as kept when none of them is still waiting (they may have been saved at a pause before the song ended).
     const answersKept=!!(saveFailed&&(status.answersSaved||!pendingItemAttempts.length));
     note.hidden=!(saveFailed||readFailed||nearlyFull);
-    note.textContent=saveFailed?(status.changed?'べつの がめんで きろくが いれかわったので、この きょくの きろくは ほぞんしませんでした。'
+    note.textContent=saveFailed?(status.changed?'別の画面で記録が入れ替わったため、このセットの回答と成績は保存しませんでした。'
         :answersKept?(status.storageFull?'ほぞんばしょが いっぱいで、かんそうの きろくは ほぞんできませんでした。こたえの きろくは ほぞんしました。おうちの人に しらせてね。':'かんそうの きろくは ほぞんできませんでした。こたえの きろくは ほぞんしました。')
         :status.storageFull?'ほぞんばしょが いっぱいで、こんかいの きろくを ほぞんできませんでした。こたえは あとで もういちど ほぞんします。おうちの人に しらせてね。':'こんかいの きろくを ほぞんできませんでした。こたえは あとで もういちど ほぞんします。')
       :readFailed?'きろくを あたらしく はじめました':nearlyFull?'ほぞんばしょが のこり すくないです。おうちの人に しらせてね。':'';
@@ -2896,16 +2958,25 @@
       const sfxGain=ownedContext.createGain();sfxGain.gain.value=1;sfxGain.connect(gates.effects);
       const countdownGain=ownedContext.createGain();countdownGain.gain.value=COUNTDOWN.gain;countdownGain.connect(gates.effects);
       ownedOutput={gates,destination:gain,sfxGain,countdownGain,get currentTime(){return ownedContext.currentTime},get sampleRate(){return ownedContext.sampleRate},createBufferSource:ownedContext.createBufferSource.bind(ownedContext),createOscillator:ownedContext.createOscillator.bind(ownedContext),createGain:ownedContext.createGain.bind(ownedContext),createBuffer:ownedContext.createBuffer.bind(ownedContext)};attempt.setOutput(ownedOutput);
-      const rendered=await boundedAudioOperation(()=>HidamariMusic.render(opts.chartId),5000);assertStartCurrent(serial,signal);
-      if(!rendered.result.ok||ownedContext.state!=='running'){fallbackToSilent(serial,signal,attempt);return}
-      const startAt=ownedContext.currentTime+.25;
-      const played=await boundedAudioOperation(()=>HidamariMusic.play(ownedOutput,opts.chartId,startAt,0),2500);assertStartCurrent(serial,signal);
-      if(played.result.ok){ownedSource=played.result.value;attempt.setSource(ownedSource)}
-      if(!played.result.ok||ownedContext.state!=='running'){
+      const rendered=soundPrefs.bgm?await boundedAudioOperation(()=>HidamariMusic.render(opts.chartId),5000):null;
+      assertStartCurrent(serial,signal);
+      if(ownedContext.state!=='running'){fallbackToSilent(serial,signal,attempt);return}
+      let startAt=ownedContext.currentTime+.25;
+      if(rendered?.result.ok){
+        const played=await boundedAudioOperation(()=>HidamariMusic.play(ownedOutput,opts.chartId,startAt,0),2500);
+        if(played.result.ok){ownedSource=played.result.value;attempt.setSource(ownedSource)}
         if(played.result.timeout)stopLateSource(played.promise);
-        fallbackToSilent(serial,signal,attempt);return;
+        assertStartCurrent(serial,signal);
+        if(ownedContext.state!=='running'){fallbackToSilent(serial,signal,attempt);return}
+        if(!ownedSource)startAt=ownedContext.currentTime+.25;
       }
       attempt.commit();audioContext=ownedContext;output=ownedOutput;syncSounds();source=ownedSource;audioStatus=ownedContext.state;songStart=startAt;lastBeat=0;committed=true;
+      if(rendered&&!ownedSource){
+        void attachBackingTrack(ownedOutput,rendered.promise.then(result=>{
+          if(!result.ok)throw result.error;
+          return result.value;
+        }));
+      }
       ownedContext.onstatechange=()=>{
         if(audioContext!==ownedContext)return;
         if(root.dataset.state==='playing'&&ownedContext.state!=='running'&&!jikkuriBlocksAutoPause())pauseRun();
@@ -3122,7 +3193,7 @@
     const destination=today?'今日の課題へ':'教科選択へ';
     for(const id of ['backButton','resultBackButton','retryToSubjectsButton','dayEndToSubjectsButton'])setText($(id),destination);
     setText($('pauseBackButton'),'やめて'+destination);
-    setText(document.querySelector('.pause-note'),destination+'戻ると、今回の成績・図鑑は保存されません。');
+    setText(document.querySelector('.pause-note'),'ここまでの解答とコインは残ります。最後まで解くと、完走記録と図鑑も更新されます。');
     menuHost.classList.toggle('is-catalog',catalog);
     menuHost.classList.toggle('is-entrance',entrance);
     for(const section of menuHost.querySelectorAll('.home-screen'))section.hidden=section.id!==menu.page;
@@ -3438,6 +3509,8 @@
   screenBackButton.addEventListener('click',()=>{if(navScreen==='playing')pauseRun();else if(navScreen==='paused')continueRun();else if(navScreen==='retry'||navScreen==='retry-summary')returnToResultFromRetry();else history.back()});
   window.addEventListener('popstate',()=>queueMicrotask(()=>{if(root.dataset.state!=='playing'&&pendingItemAttempts.length)retryItemAttemptFlush()}));
   window.addEventListener('popstate',event=>{
+    // The deferred gallery script attaches after the main navigation listener.
+    if($('galleryDialog')?.open||event.state?.hidamariGallery)return;
     const previous=navScreen,target=event.state?.studyLabNav&&event.state.session===navSession?event.state.screen:'subjects';
     const previousDepth=navDepth,targetDepth=event.state?.studyLabNav&&event.state.session===navSession&&Number.isInteger(event.state.depth)?event.state.depth:0;
     const direction=targetDepth<previousDepth?'back':targetDepth>previousDepth?'forward':'same';navDepth=targetDepth;

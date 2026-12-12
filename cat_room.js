@@ -156,7 +156,7 @@
     return figure;
   }
   function backdrop(index){
-    const sheet=['rooms.png','room-special.webp','room-interiors.webp','room-clear.webp'][Math.floor(index/4)];
+    const sheet=['rooms.webp','room-special.webp','room-interiors.webp','room-clear.webp'][Math.floor(index/4)];
     index%=4;
     return elSvg('image',{href:'home/'+sheet,width:1536,height:1024,
       x:-4-(index%2)*768,y:-4-Math.floor(index/2)*512});
@@ -193,7 +193,7 @@
   // leave the middle aisle clear in all poses, even with every reward unlocked.
   const furnishings=[
     ['makeover-10',107,394,540,107,'rug'],
-    ['makeover-15',150,2,411,81,'wall','picnic'],
+    ['makeover-15',150,2,411,81,'wall','hidamari'],
     ['chandelier',322,-4,99,93,'none'],
     ['picture',166,94,98,110,'wall'],
     ['clock',504,85,83,118,'wall'],
@@ -348,7 +348,16 @@
     container.append(plate);
   }
 
+  // Existing installations keep their original unprefixed pose keys until an import.
+  const poseKey=(id,state)=>'hidamari.pose.'+(state.roomAlbumId?state.roomAlbumId+'.':'')+id;
+  function readPose(id,state){
+    let pose;
+    try{pose=localStorage.getItem(poseKey(id,state))}catch{}
+    pose=pose||state.roomPoses?.[id];
+    return poses.some(p=>p.id===pose)?pose:'stand';
+  }
   window.CatRoom = Object.freeze({
+    poseKey, readPose,
     ITEMS,poses,backdrop,exampleFigure,
     mount,
     newItems,

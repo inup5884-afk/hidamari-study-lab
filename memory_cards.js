@@ -82,7 +82,7 @@
     if(card.id==='cat'||card.id==='girl'){
       // The first two portraits occupy the middle square of their title sheets.
       image.classList.add('mc-title-sheet');
-      image.src=card.id==='cat'?'home/title.png':'home/title-girl.png';
+      image.src=card.id==='cat'?'home/title.webp':'home/title-girl.webp';
     }else image.src='home/portraits/'+card.id+'.webp';
     art.append(image);
     return art;

@@ -35,7 +35,7 @@
     const ribbon=svg('clipPath',{id:key+'-tie'});
     const mask=braid?window.HairGuards?.michelle?.[4]:window.HairGuards?.girl?.[2]?.[4];
     if(mask)ribbon.append(svg('path',{d:mask}));
-    const source=svg('image',{id:key+'-source',href:braid?'home/friends.png':'home/girl-hair.png',width:1254,height:1254});
+    const source=svg('image',{id:key+'-source',href:braid?'home/friends.webp':'home/girl-hair.webp',width:1254,height:1254});
     const filter=tintLock(svg,key,color,x,y,width,height,braid);
     const lock=svg('g',{id:key,'clip-path':'url(#'+shape.id+')'});
     lock.append(svg('use',{href:'#'+source.id,filter:'url(#'+filter.id+')'}),
@@ -80,7 +80,7 @@
     const piece=svg('g',{transform:'translate('+x+' '+y+') rotate('+angle+') scale(.85 '+(i===7 ? .70 : .80)+') translate('+(-cx)+' '+(-cy)+')'});
     const filter=tintLock(svg,key,color,cx-170,cy-18,340,230,false);
     const hair=svg('g',{'clip-path':'url(#'+shape.id+')'});
-    hair.append(svg('image',{href:'home/cat-hair.png',width:1983,height:793,filter:'url(#'+filter.id+')'}));
+    hair.append(svg('image',{href:'home/cat-hair.webp',width:1983,height:793,filter:'url(#'+filter.id+')'}));
     piece.append(shape,filter,hair);
     front.append(piece);
   }

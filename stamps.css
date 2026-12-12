@@ -1,4 +1,4 @@
-@font-face{font-family:ZenRound;src:url(home/zen-bold.ttf) format('truetype');font-weight:600 950;font-display:swap}
+@font-face{font-family:ZenRound;src:url(home/zen-bold.woff2) format('woff2');font-weight:600 950;font-display:swap}
 #game :is(.card,.card button,.card h1,.card h2,.card span,.card p,.panel #question,.choices button,#menuBack,#todayShortcut){
   font-family:ZenRound,'Hiragino Maru Gothic ProN',sans-serif!important;
 }
@@ -40,15 +40,15 @@
 #game #subjectScreen .unfinished-toggle{font-size:15px;min-height:34px;margin:4px 0 0}
 #game #subjectScreen #clearEntranceSearch{background:#b1f2db;color:#123936;border-radius:12px}
 #game #question rt{font-size:.62em}
-#game.girl-home #titleMenu .home-board{--home-image:url(home/title-girl.png)}
-#game.girl-home #titleMenu::before{background-image:url(home/title-girl.png)}
+#game.girl-home #titleMenu .home-board{--home-image:url(home/title-girl.webp)}
+#game.girl-home #titleMenu::before{background-image:url(home/title-girl.webp)}
 @media(orientation:portrait),(min-height:701px){
   #game.girl-home #modeMenu .home-art::after,#game.girl-home #subjectMenu .home-art::after{
-    content:'';position:absolute;background:url(home/stamps-a.png) 50% 75% / 300% 500% no-repeat,radial-gradient(#eed1bc 1px,transparent 1px) center/14px 14px #fff8ea;
+    content:'';position:absolute;background:url(home/stamps-a.webp) 50% 75% / 300% 500% no-repeat,radial-gradient(#eed1bc 1px,transparent 1px) center/14px 14px #fff8ea;
     left:0;right:0;top:13.9%;height:42%;
   }
   #game.girl-home #modeMenu .home-art::after{background-size:300% 500%,14px 14px;left:11%;right:11%;height:40%;box-shadow:-70px 0 #fff8ea,70px 0 #fff8ea}
-  #game.girl-home #subjectMenu .home-art::after{left:66%;top:0;height:17.35%;background-image:url(home/stamps-b.png),radial-gradient(#eed1bc 1px,transparent 1px);background-position:50% 100%,center}
+  #game.girl-home #subjectMenu .home-art::after{left:66%;top:0;height:17.35%;background-image:url(home/stamps-b.webp),radial-gradient(#eed1bc 1px,transparent 1px);background-position:50% 100%,center}
 }
 
 #game #menuBack,#game #screenBackButton,#game #encyclopediaCloseButton,#game #myRecordBackButton,#game #rewardsCloseButton{
@@ -104,7 +104,8 @@
 }
 
 /* Keep the slot steady until the full drawing can be displayed. */
-svg[data-art-pending] > g {opacity:0}
+svg[data-art-pending] > g:not([data-art-fallback]) {opacity:0}
+svg[data-art-pending]:has([data-art-fallback]) {background:none}
 svg[data-art-pending] {
   background: center / 34% auto no-repeat url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48' fill='%239aacbc'%3E%3Cellipse cx='8' cy='21' rx='5' ry='7'/%3E%3Cellipse cx='18' cy='11' rx='5' ry='7'/%3E%3Cellipse cx='30' cy='11' rx='5' ry='7'/%3E%3Cellipse cx='40' cy='21' rx='5' ry='7'/%3E%3Cpath d='M11 32Q24 11 37 32C42 43 32 45 24 41C16 45 6 43 11 32Z'/%3E%3C/svg%3E");
 }

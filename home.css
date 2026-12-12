@@ -235,3 +235,11 @@
 #todayChoices button {aspect-ratio:1.2;background:#a6efd1;border:2px solid #17493e;border-radius:20px;box-shadow:0 4px #239a7b;color:#123d38;font:900 18px system-ui;padding:4px}
 #todayChoices button:last-child {background:#213d64;box-shadow:0 4px #112947;color:white;border-color:#112947}
 #todayChoices button:active,#subjectScreen[data-menu="today"] .mission-suggestion:active {transform:translateY(3px);box-shadow:none}
+
+#titleMenu .home-version {
+  position:absolute; top:95%; left:50%; transform:translate(-50%,-50%);
+  z-index:5; pointer-events:none; white-space:nowrap;
+  padding:3px 12px; border-radius:20px; color:white; background:rgb(47 30 17 / 78%);
+  font:700 clamp(12px,3.5cqw,15px)/1.35 system-ui,sans-serif;
+  letter-spacing:.04em; font-variant-numeric:tabular-nums;
+}

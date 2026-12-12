@@ -2,6 +2,8 @@
   'use strict';
   const root = document.querySelector('.game');
   const APP_ASSET_VERSION=document.querySelector('meta[name="asset-version"]')?.content||'';
+  const homeVersion=document.querySelector('#titleMenu .home-version');
+  if(homeVersion) homeVersion.textContent='ver '+document.querySelector('script[data-release]').dataset.release;
   // GR8: the export buttons start disabled (index.html) and are enabled once the shared version result is known (2 s at most),
   // so an export never carries a placeholder version.
   const setVersionLabel=version=>{window.studyAppVersion=version;document.querySelectorAll('.version-label').forEach(el=>el.textContent=`ver ${version}`)};

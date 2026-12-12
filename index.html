@@ -8,8 +8,8 @@
   <title>ひだまり学習ラボ</title>
   <link rel="preload" as="image" href="home/title.png">
   <link rel="icon" href="data:,">
-  <meta name="asset-version" content="20261212-results">
-  <script defer src="check_release.js?v=1" data-release="1.50.17"></script>
+  <meta name="asset-version" content="20261212-title-version">
+  <script defer src="check_release.js?v=1" data-release="1.50.18"></script>
   <script>
     const assetVersion=document.querySelector('meta[name="asset-version"]').content;
     for(const file of ['study.css','quiz_stage.css','parent_report.css','my_record.css','cat_room.css','home.css','catalog.css','preplay.css','postplay.css','play.css','wardrobe.css','paper.css','pack_art.css','stamps.css']){document.write(`<link rel="stylesheet" href="${file}?v=${encodeURIComponent(assetVersion)}">`)}
@@ -31,7 +31,7 @@
   <section class="screen name-screen" id="nameScreen" hidden aria-modal="true" role="dialog" aria-labelledby="nameHeading"><div class="card name-card"><p class="eyebrow">&#12399;&#12376;&#12417;&#12427; &#12414;&#12360;&#12395;</p><h1 id="nameHeading">&#12394;&#12414;&#12360;&#12434; &#12356;&#12428;&#12390;&#12397;</h1><p class="name-preview" id="namePreview" aria-live="polite">&#12288;</p><p class="name-error" id="nameError" role="alert" hidden></p><div class="kana-input-area" id="kanaInputArea"><div class="kana-board" id="kanaBoard" aria-label="&#12402;&#12425;&#12364;&#12394;"></div><div class="kana-tools"><button type="button" data-kana-tool="dakuten">&#12443;</button><button type="button" data-kana-tool="handakuten">&#12444;</button><button type="button" data-kana-tool="small">&#23567;</button><button type="button" data-kana-tool="long">&#12540;</button><button type="button" data-kana-tool="delete">&#12369;&#12377;</button></div></div><button class="primary name-submit" id="nameSubmit" type="button">&#12369;&#12387;&#12390;&#12356;</button><button class="secondary name-cancel" id="nameCancel" type="button" hidden>&#12418;&#12393;&#12427;</button><section id="nameConfirm" class="name-confirm" hidden><p class="eyebrow">&#12394;&#12414;&#12360;&#12398; &#12363;&#12367;&#12395;&#12435;</p><h2 id="nameConfirmText"></h2><p>&#12371;&#12398; &#12394;&#12414;&#12360;&#12391; &#12356;&#12356;&#65311;</p><div class="name-confirm-actions"><button class="primary" id="nameAccept" type="button">&#12399;&#12356;</button><button class="secondary" id="nameEdit" type="button">&#12394;&#12362;&#12377;</button></div></section><footer class="version-label">ver &#12540;</footer></div></section>
   <section class="screen" id="subjectScreen" data-menu="titleMenu">
     <section class="home-screen" id="titleMenu" aria-label="ひだまり学習ラボ">
-      <div class="home-board"><div class="home-art" aria-hidden="true"></div><button type="button" class="home-settings" aria-label="設定"></button><button type="button" class="home-start" aria-label="はじめる"></button></div>
+      <div class="home-board"><div class="home-art" aria-hidden="true"></div><button type="button" class="home-settings" aria-label="設定"></button><button type="button" class="home-start" aria-label="はじめる"></button><span class="home-version"></span></div>
     </section>
     <section class="home-screen" id="modeMenu" aria-label="モードを選ぶ" hidden>
       <div class="home-board"><div class="home-art" aria-hidden="true"></div><button type="button" class="home-back" aria-label="戻る"></button><button type="button" id="todayShortcut">今日の課題 <span id="todayCount">0 / 2</span></button><div class="home-grid"><button type="button" class="home-tile" aria-label="勉強" data-tile="1"></button><button type="button" class="home-tile" aria-label="高校入試" data-tile="2"></button></div><nav class="home-tabs" aria-label="メニュー"><button type="button" class="home-tab" aria-label="ホーム" data-tab="1"></button><button type="button" class="home-tab" aria-label="図鑑" data-tab="2"></button><button type="button" class="home-tab" aria-label="ねこのへや" data-tab="3"></button><button type="button" class="home-tab" aria-label="ごほうび" data-tab="4"></button><button type="button" class="home-tab" aria-label="記録" data-tab="5"></button></nav></div>
@@ -62,13 +62,13 @@
 <script src="vendor/GLTFLoader.js"></script>
 <script src="audio/music.js"></script>
 <script src="lib/math_logic.js"></script>
-<script src="pack_art.js?v=20261212-results"></script>
-<script src="friends.js?v=20261212-results"></script>
-<script src="friend_hair.js?v=20261212-results"></script>
-<script src="dress_art.js?v=20261212-results"></script>
-<script src="wardrobe.js?v=20261212-results"></script>
-<script src="progress.js?v=20261212-results"></script>
-<script defer src="notices.js?v=20261212-results"></script>
+<script src="pack_art.js?v=20261212-title-version"></script>
+<script src="friends.js?v=20261212-title-version"></script>
+<script src="friend_hair.js?v=20261212-title-version"></script>
+<script src="dress_art.js?v=20261212-title-version"></script>
+<script src="wardrobe.js?v=20261212-title-version"></script>
+<script src="progress.js?v=20261212-title-version"></script>
+<script defer src="notices.js?v=20261212-title-version"></script>
 <script src="legacy_migration.js?v=20261209-gr8-r3"></script>
 <script src="cat_pose_fix.js?v=20261206-cat1-2"></script>
 <script src="parent_lock.js?v=20261210-gr14b-1"></script>

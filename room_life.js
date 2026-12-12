@@ -104,89 +104,14 @@
     return el;
   }
 
-  let sequence=0;
-  // A small glazed cat pot. The same paths are used on the floor and in the growth panel.
   function plant(stage){
-    const id='life-pot-'+(++sequence);
-    const g=svg('g',{'data-life-pot':stage,'stroke-linejoin':'round','stroke-linecap':'round','aria-hidden':'true'});
-    const gradient=(name,colors,vertical=false)=>{
-      const def=svg('linearGradient',{id:id+name,x1:0,y1:0,x2:vertical?0:1,y2:vertical?1:0});
-      colors.forEach((color,i)=>def.append(svg('stop',{offset:i/(colors.length-1),'stop-color':color})));
-      g.append(def);
-      return 'url(#'+def.id+')';
-    };
-    const ceramic=gradient('glaze',['#dfa477','#fff4d6','#fffef3','#ffe4bf','#e0a06b']);
-    const soil=gradient('soil',['#663d2e','#b36d45'],true);
-    const leaf=gradient('leaf',['#cae987','#60b75c','#2d8c5b'],true);
-    const rim=gradient('rim',['#ffaf69','#ffe3a3','#ffc674','#ea8551']);
-    const amber=gradient('amber',['#fff6a2','#ffb544','#f48527'],true);
-    const petals=[
-      gradient('peach',['#fffdec','#ffb8a4','#f36e77'],true),
-      gradient('sun',['#fffdeb','#fff397','#ffb442'],true),
-      gradient('rose',['#fff0fd','#ffb1d2','#d2588e'],true)
-    ];
-    function path(d,fill,stroke='none',width=1.8,parent=g){
-      parent.append(svg('path',{d,fill,stroke,'stroke-width':width}));
-    }
-    function bud(x,y,scale,angle,open,variant){
-      const bloom=svg('g',{transform:'translate('+x+' '+y+') rotate('+angle+') scale('+scale+')'});
-      g.append(bloom);
-      if(!open){
-        path('M0 18C-23 10 -12 -12 0 -14C12 -10 20 9 0 18Z',petals[variant],'#bd5858',2,bloom);
-        path('M0 19Q-14 13 -14 1Q-3 5 0 12Q7 3 14 3Q12 16 0 19Z',leaf,'#468040',2,bloom);
-        path('M-6 -4L-4 -7','none','#fff9cf',3,bloom);
-        return;
-      }
-      for(let i=0;i<8;i++){
-        const petal=svg('g',{transform:'rotate('+45*i+')'});
-        path('M0 -3C-18 -16 -7 -31 0 -25C8 -30 17 -16 0 -3Z',petals[variant],'#c56858',1.5,petal);
-        path('M0 -8L-1 -15','none','#ee8a70',1.2,petal);
-        bloom.append(petal);
-      }
-      bloom.append(svg('circle',{r:10,fill:amber,stroke:'#c26537','stroke-width':2}),
-        svg('ellipse',{cx:-3,cy:-4,rx:3,ry:2,fill:'#fffadc'}));
-    }
-    g.append(svg('ellipse',{cx:69,cy:161,rx:47,ry:8,fill:'#6b321e',opacity:.24}));
-    path('M22 111Q25 163 47 163Q65 168 86 163Q105 161 108 111Z',ceramic,'#96553f',2.4);
-    path('M23 112Q21 95 28 94L44 105Q65 101 86 105L102 94Q108 94 107 111Z',ceramic,'#96553f',2);
-    g.append(svg('ellipse',{cx:65,cy:111,rx:44,ry:10,fill:rim,stroke:'#9e583c','stroke-width':2.2}),
-      svg('ellipse',{cx:65,cy:110,rx:39,ry:6.3,fill:soil}));
-    path('M23 112Q62 124 107 112Q107 125 92 125Q44 131 25 122Z',rim,'#a96c4d',1.8);
-    path('M36 119Q50 123 68 122','none','#fff3d3',2.5);
-    for(const x of [48,82])g.append(svg('ellipse',{cx:x,cy:139,rx:3,ry:4,fill:'#664032'}),
-      svg('ellipse',{cx:x<60?40:90,cy:144,rx:5.5,ry:2.9,fill:'#ffac98'}));
-    path('M62 142Q65 140 68 142L65 145Z','#b16257','#875042',1.2);
-    path('M65 145Q61 151 56 146M65 145Q69 151 74 146','none','#794232',2);
-    if(!stage){
-      path('M58 111Q56 102 67 102Q77 112 58 111Z',amber,'#955230');
-      return g;
-    }
-    const stem=stage===1?'M64 111Q69 97 63 85':stage===2?'M64 111Q58 94 66 62':'M64 111Q54 84 65 35';
-    const twig=(d)=>{path(d,'none','#397344',5);path(d,'none','#93c956',2)};
-    twig(stem);
-    function sprig(x,y,side,angle,scale){
-      const piece=svg('g',{transform:'translate('+x+' '+y+') scale('+(side*scale)+' '+scale+') rotate('+angle+')'});
-      path('M0 0Q3 -26 42 -21Q35 6 0 0Z',leaf,'#437141',2,piece);
-      path('M1 -1Q15 -12 34 -18M14 -10L18 -17M19 -12L26 -10','none','#e8f49f',1.5,piece);
-      g.append(piece);
-    }
-    sprig(64,stage===1?92:102,-1,-8,.9);
-    sprig(65,stage===1?94:105,1,4,.94);
-    if(stage>=2){
-      sprig(63,74,1,-18,.82);
-      sprig(62,73,-1,9,.76);
-    }
-    if(stage>=3){
-      if(stage>=4){
-        twig('M62 96Q43 81 28 61M65 89Q83 70 103 66');
-        bud(27,55,.8,-17,stage===5,1);
-        bud(104,58,.79,16,stage===5,2);
-      }
-      bud(65,31,1.06,8,stage>=4,0);
-    }
+    const g=svg('g',{'data-life-pot':stage,'aria-hidden':'true','pointer-events':'none'});
+    const height=(stage<3?425:520)*.29;
+    g.append(RoomArt.sprite('plant-'+stage,2,162-height,126,height,'pot'));
     return g;
   }
-  function decorate(room,state){
+
+  function decorate(room,state,hasBowl=false){
     const {guest,total}=StudyProgress.campusView(state);
     const partner=room.querySelector('.cr-room-cat');
     const pose=room.dataset.pose;
@@ -206,7 +131,7 @@
       room.append(friend);
     }
     const pot=plant(growth(total));
-    pot.setAttribute('transform','translate(622 314)');
+    pot.setAttribute('transform',hasBowl?'translate(536 319)':'translate(622 314)');
     room.append(pot);
   }
 

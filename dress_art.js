@@ -46,6 +46,47 @@
     box.append(clip,svg('image',{href:'home/'+file+'.png',width:w,height:h,'clip-path':'url(#'+key+')'}));
     return box;
   }
+  // Work inside the sprite transform. Both passes share one image, crop and
+  // native coordinate system even when the pose tilts or scales the head.
+  function dyeHair(cell,id,style,color){
+    const guards=window.HairGuards?.[id];
+    const keep=friends.has(id)?guards:guards?.[style];
+    if(!keep?.length||!dyes[color])return;
+
+    const key='hair-'+(++serial);
+    const source=cell.querySelector('image');
+    const crop=cell.querySelector('clipPath rect');
+    const filter=svg('filter',{id:key,filterUnits:'userSpaceOnUse','color-interpolation-filters':'sRGB'});
+    for(const attr of ['x','y','width','height'])filter.setAttribute(attr,crop.getAttribute(attr));
+    // Map brightness to the selected dye so warm base colours do not leave
+    // orange or pink hairlines. Keep the original outline, shading and alpha.
+    const gray='.299 .587 .114 0 0 ';
+    filter.append(svg('feColorMatrix',{values:gray.repeat(3)+'0 0 0 1 0'}));
+    const curve=svg('feComponentTransfer');
+    const pivot=hairMidtones[id]??.88;
+    const rgb=dyes[color].slice(1).match(/../g);
+    rgb.forEach((hex,i)=>{
+      const tint=parseInt(hex,16)/255;
+      const ramp=Array.from({length:33},(_,j)=>{
+        const v=j/32;
+        // Dark originals need a longer shadow range to keep fine linework visible.
+        const shade=v<=pivot?tint*(v/pivot)**(pivot<.55?2:1.2):tint+(1-tint)*.55*((v-pivot)/(1-pivot))**2;
+        return shade.toFixed(4);
+      });
+      curve.append(svg('feFunc'+'RGB'[i],{type:'table',tableValues:ramp.join(' ')}));
+    });
+    filter.append(curve);
+    const clip=svg('clipPath',{id:key+'-keep',clipPathUnits:'userSpaceOnUse'});
+    for(const d of keep)clip.append(svg('path',{d}));
+    const tinted=svg('g',{filter:'url(#'+key+')'});
+    source.id=key+'-source';
+    tinted.append(source);
+    cell.append(filter,clip,tinted,svg('use',{href:'#'+source.id,'clip-path':'url(#'+clip.id+')'}));
+  }
+  // Midtone lightness of the base hair in each atlas, before dyeing.
+  const hairMidtones={cat:.93,girl:.89,luna:.71,iris:.81,michelle:.69,rio:.84,celine:.85,noir:.36,
+    shion:.34,etoile:.67,fiona:.78,arca:.8,leo:.65,kyle:.83,yuto:.34,haru:.79,ryu:.33,
+    aqua:.8,gai:.42,sora:.83,ren:.48,yulios:.34};
   function head(id,i,color){
     let image;
     const f=friends.get(id);
@@ -54,7 +95,8 @@
       image=sprite(boy?'boys':'friends',boy?1983:1254,boy?793:1254,cx,cy,x,y,right-x,bottom-y,Math.min(310/(cy-y),440/(right-x)),260,350);
     }else if(id==='luna'){
       const left=i%2*627,top=i<2?0:627;
-      image=sprite('luna-hair',1254,1254,left+359,top+480,left,top,627,627,.68,260,350);
+      const inset=i===3?8:0; // Adjacent curls extend into the last cell.
+      image=sprite('luna-hair',1254,1254,left+359,top+480,left+inset,top,627-inset,627,.68,260,350);
     }else if(id==='girl'){
       const [cx,cy,left,top]=[[300,1044,8,622],[922,455,655,10],[337,445,8,10],[929,1050,655,622]][i];
       image=sprite('girl-hair',1254,1254,cx,cy,left,top,590+(left===8?46:0),600,.77,260,350);
@@ -64,20 +106,7 @@
     }
     const group=svg('g');
     group.append(image);
-    if(color){
-      const key='dye-'+(++serial),filter=svg('filter',{id:key,'color-interpolation-filters':'sRGB'});
-      const [r,g,b]=dyes[color].slice(1).match(/../g).map(hex=>parseInt(hex,16)/248);
-      filter.append(svg('feColorMatrix',{values:[r,0,0,0,0,0,g,0,0,0,0,0,b,0,0,0,0,0,1,0].join(' ')}));
-      const clip=svg('clipPath',{id:key+'-face'});
-      clip.append(svg('path',{d:id==='cat'?'M168 248 Q205 224 242 250 L260 279 280 250 Q320 221 355 247 L338 320 Q260 383 180 318Z':'M180 275 Q208 249 249 282 L268 290 Q301 254 339 273 L314 330 Q260 370 206 332Z'}));
-      const skin=svg('g',{'clip-path':'url(#'+key+'-face)'});
-      const original=image.cloneNode(true);
-      original.querySelector('clipPath').remove();
-      skin.append(original);
-      const tinted=svg('g',{filter:'url(#'+key+')'});
-      tinted.append(image);
-      group.append(filter,clip,tinted,skin);
-    }
+    if(color)dyeHair(image,id,i,color);
     if(f){
       window.styleFriendHair(group,id,i,dyes[color]||f.tone,f.boy,svg);
       pin(group,f);
@@ -135,14 +164,31 @@
     }
     return layer;
   }
+  // The head atlases end at the chin. Bridge the gap to each hoodie opening
+  // with a shaded neck, keeping the neckline fixed when the head turns.
+  function joinHead(view,face,chin,scale,angle,collar){
+    const [halfWidth,edge,tip]=collar;
+    const key='neck-'+(++serial);
+    const gradient=svg('linearGradient',{id:key,x1:0,x2:0,y1:0,y2:1});
+    for(const [offset,shade] of [[0,'#b66867'],[.55,'#edaaa1'],[1,'#ffe3d8']]){
+      gradient.append(svg('stop',{offset,'stop-color':shade}));
+    }
+    const neck=svg('g',{transform:'translate(260 '+chin+') scale('+(halfWidth/24)+' '+(edge/26)+')'});
+    // The small undershirt follows the V in the pose artwork.
+    if(tip)neck.append(svg('path',{d:'M-24 25 Q0 33 24 25 L0 '+(tip*26/edge)+'Z',
+      fill:'#fff7f4',stroke:'#442d38','stroke-width':2}));
+    neck.append(svg('path',{d:'M-20 -24 Q-17 19 -24 26 Q0 36 24 26 Q17 19 20 -24Z',
+      fill:'url(#'+key+')',stroke:'#623c40','stroke-width':2,'stroke-linejoin':'round'}));
+    face.setAttribute('data-head','');
+    face.setAttribute('transform','translate(260 '+chin+') rotate('+angle+') scale('+scale+') translate(-260 -350)');
+    view.append(gradient,neck,face);
+  }
   function draw(id,hair,outfit,pose='wave',color=0,pick){
     const el=svg('svg',{viewBox:'0 0 520 720','aria-hidden':'true'});
-    const face=head(id,hair,color);
-    if(pose==='rest'){
-      face.setAttribute('transform','rotate(-7 260 327)');
-      el.append(svg('ellipse',{cx:260,cy:680,rx:230,ry:37,fill:'#ffbea8',stroke:'#aa6661','stroke-width':6}));
-    }
-    el.append(dressed(id,outfit,pick),face);
+    if(pose==='rest')el.append(svg('ellipse',{cx:260,cy:680,rx:230,ry:37,fill:'#ffbea8',stroke:'#aa6661','stroke-width':6}));
+    el.append(dressed(id,outfit,pick));
+    const lilac=outfit===10&&id!=='cat'&&!friends.get(id)?.boy;
+    joinHead(el,head(id,hair,color),312,.91,pose==='rest'?-7:0,lilac?[16,15]:[22,18]);
     if(pose==='read'){
       const book=svg('g',{stroke:'#23443e','stroke-width':6,'stroke-linejoin':'round'});
       book.append(svg('path',{fill:'#82dcb5',d:'M132 383 Q206 380 260 414 Q314 380 388 383 L380 514 Q303 513 260 541 Q217 513 140 514Z'}),
@@ -165,12 +211,13 @@
     const {hair,outfit,color}=w[w.character];
     const portrait=draw(w.character,hair,outfit,'wave',color,w[w.character]);
     portrait.setAttribute('viewBox','35 0 450 450');
+    const face=portrait.querySelector('[data-head]');
     if(friends.has(w.character)){
-      if(!happy)portrait.append(svg('path',{d:'M355 277Q322 323 355 326Q389 323 355 277',fill:'#8cdfff',stroke:'#3f7392','stroke-width':3}));
+      if(!happy)face.append(svg('path',{d:'M355 277Q322 323 355 326Q389 323 355 277',fill:'#8cdfff',stroke:'#3f7392','stroke-width':3}));
       return portrait;
     }
     if(w.character==='luna'){
-      if(!happy)portrait.append(svg('path',{d:'M235 296Q261 303 285 296L284 331H235Z',fill:'#ffe8e7'}),svg('path',{d:'M246 316Q260 304 274 316',stroke:'#893e45','stroke-width':3,fill:'none'}));
+      if(!happy)face.append(svg('path',{d:'M235 296Q261 303 285 296L284 331H235Z',fill:'#ffe8e7'}),svg('path',{d:'M246 316Q260 304 274 316',stroke:'#893e45','stroke-width':3,fill:'none'}));
       return portrait;
     }
     const girl=w.character==='girl';
@@ -182,7 +229,7 @@
       const x=k*132;
       mood.append(svg('path',{transform:'translate('+x+' -44)',d:happy?'M0 -40L10 -10L35 0L10 10L0 40L-10 10L-35 0L-10 -10Z':'M0 -25Q-39 25 0 29Q39 25 0 -25',fill:happy?'#ffe54b':'#76defd',stroke:happy?'#f49916':'#2571c1','stroke-width':4}));
     }
-    portrait.append(mood);
+    face.append(mood);
     return portrait;
   }
   // Paths use the source cell coordinates. Exclude hands, books, tails and soles.
@@ -253,9 +300,13 @@
       const mark=svg('g',{transform:'translate(260 '+(anchor+scale*(pose==='read'?(girl?140:98):155))+') scale('+scale+')'});
       mark.append(svg('path',{d:girl?'M0 0Q-79 -56 -54 22L0 8 54 22Q79 -56 0 0':'M0 -37 10 -12 38 -9 18 10 23 37 0 23 -23 37 -18 10 -38 -9 -10 -12Z',fill:girl?'#f6d3f1':'#ffcb4f',stroke:'#fff3cf','stroke-width':5}));view.append(mark);
     }
-    const face=head(id,p.hair,p.color);
-    face.setAttribute('transform','translate(260 '+(anchor+scale*55)+') rotate('+(pose==='read'?5:pose==='wave'?-6:0)+') scale('+(large ? (girl ? .76 : .82) : pose==='wave' ? .88 : 1)+') translate(-260 -350)');
-    view.append(face);
+    // Local measurements from the top of each collar: chin, half-width,
+    // shirt edge and the tip of the V. The body scale also scales the neck.
+    const [lift,half,edge,tip]=chair?[-11,41,26,70]:!girl?[large?3:-3,35,29,65]:
+      right?[large?7:0,25,28,52]:[large?1:-6,25,22,46];
+    const headScale=large?(girl ? .76 : .82):pose==='wave' ? .87 : sitting ? 1 : .93;
+    joinHead(view,head(id,p.hair,p.color),anchor+scale*lift,headScale,pose==='read'?5:pose==='wave'?-6:0,
+      [half*scale,(edge-lift)*scale,(tip-lift)*scale]);
     // The raised hand belongs in front of long hair.
     if(paths[2]){
       const key='hand-'+(++serial),clip=svg('clipPath',{id:key});

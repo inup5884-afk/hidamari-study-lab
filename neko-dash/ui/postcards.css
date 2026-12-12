@@ -1,0 +1,54 @@
+#yard{--jam:#ae4733;--leaf:#296c60;--honey:#ffcc65}
+#yard #book{letter-spacing:-.04em}
+#sheetBody .travelTabs{margin:0 auto 11px}
+#sheetBody .travelTabs button{min-height:44px}
+#sheetBody .postGrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 11px}
+#sheetBody .postTile{min-width:0;padding:5px 5px 8px;display:grid;justify-items:center;gap:2px;border-radius:16px;line-height:1.4;background:#fffdf4;box-shadow:0 3px #dfbc94}
+#sheetBody [data-print],#sheetBody canvas,#sheetBody .postArt img{display:block;width:100%;height:auto}
+#sheetBody [data-print],#sheetBody .postArt{aspect-ratio:3/2;position:relative;border-radius:7px;overflow:hidden}
+#sheetBody .postTile b{font-size:clamp(12px,3.55vw,15px)}
+#sheetBody .postTile small{color:var(--leaf);font-size:clamp(10px,3vw,12px)}
+#sheetBody .albumNote{font-size:13px;margin:10px 0 16px}
+#sheetBody .postArt{box-shadow:0 5px 12px #945c3538;user-select:auto;-webkit-touch-callout:default}
+#sheetBody .postDetail h3{margin:16px 0 6px}
+#sheetBody .postDetail p{margin:5px 0}
+#sheetBody .postDetail button,#sheetBody .postSave{display:block;margin:13px auto 0;width:92%;min-height:48px;font-size:16px}
+#sheetBody .postSave{display:grid;place-items:center;border-radius:28px;box-shadow:0 4px #b45124;background:linear-gradient(#ffab46,#e66831);color:white;text-decoration:none;text-shadow:0 2px #af3c1f;font-weight:900}
+#sheetBody .postSave:active{translate:0 3px;box-shadow:none}
+#sheetBody .postSave[hidden]{display:none}
+#sheetBody .postWin{position:relative;display:flex;align-items:center;justify-content:center;gap:15px;padding:6px 8px;background:linear-gradient(125deg,#fff5c4,#ffdeb1);color:var(--jam);font-size:clamp(14px,4vw,18px);line-height:1.5}
+#sheetBody .postWin [data-print]{width:24%;border-radius:3px;box-shadow:0 2px 4px #945c3555;rotate:-6deg}
+#sheetBody .postWin small{font-size:12px;color:var(--leaf)}
+@media(prefers-reduced-motion:no-preference){
+ body:not(.reduced-motion) #sheetBody .postWin [data-print]{animation:mailDrop .52s cubic-bezier(.17,.87,.35,1.42) both}
+ body:not(.reduced-motion) .postArt{animation:mailOpen .32s ease-out}
+}
+@keyframes mailDrop{from{scale:.55;translate:12px -12px;rotate:17deg}}
+@keyframes mailOpen{from{opacity:.4;rotate:-4deg;scale:.88}}
+@media(max-height:570px) and (orientation:landscape){
+ #sheetPanel:has(.postDetail),#sheetPanel:has(.postGrid){width:min(97%,750px)}
+ #sheetBody .postDetail{display:grid;grid-template-columns:51% 47%;gap:2px 2%;align-items:center}
+ #sheetBody .postDetail .postArt{grid-row:1/8;width:100%}
+ #sheetBody .postGrid{grid-template-columns:repeat(3,minmax(0,1fr))}
+ #sheetBody .postDetail h3,#sheetBody .postDetail p{font-size:12px;margin:0}
+ #sheetBody .postDetail button,#sheetBody .postSave{min-height:42px;margin:5px auto;font-size:14px}
+}
+@media(max-width:359px){
+ #meadow header{gap:2px;padding-inline:6px}
+ #meadow header button{font-size:11px;padding-inline:5px}
+}
+#sheetPanel:has(.postWin) h3,#sheetPanel:has(.postWin) p{margin:8px auto}
+#sheetPanel:has(.postWin) h2{margin-bottom:12px}
+@media(orientation:landscape) and (max-height:420px){
+ #sheetPanel:has(.postDetail){width:min(98%,710px);padding:6px 9px 10px}
+ #sheetPanel:has(.postDetail) h2{margin:3px 46px 7px;font-size:16px}
+ #sheetPanel:has(.postDetail) #sheetClose{top:2px;right:3px;min-height:42px;min-width:42px;padding:0}
+ #sheetBody .postDetail{grid-template-columns:48% 50%}
+ #sheetBody .postDetail .albumNote{display:none}
+ #sheetBody .postDetail .postArt{width:min(100%,calc((100dvh - 81px) * 1.5));justify-self:center}
+ #sheetBody .postDetail h3{margin-inline:20px}
+ #sheetBody .postDetail button,#sheetBody .postSave{min-height:41px;margin-top:4px;padding-block:4px}
+ #sheetPanel:has(.postGrid) h2{margin-block:3px 10px}
+ #sheetPanel:has(.postGrid) .albumNote{line-height:1.4;margin:5px 0 9px;font-size:12px}
+ #sheetPanel:has(.postGrid) .albumNote br{display:none}
+}

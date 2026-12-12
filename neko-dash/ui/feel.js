@@ -48,7 +48,13 @@ function createTouchFeedback({context, sound, quiet}) {
     if(small){
       if(now-previousNote>55)note(197,.055,.07,1.8);
     }else{
-      chime(step,strong,bonus,root);haptic(strong,bonus)
+      chime(step,strong,bonus,root);
+      const run=dest?.perfect&&dest.streak>=3&&dest.streak%3===0;
+      if(run&&!bonus){
+        note(root*1.5,.063,.2,1.01,.047);
+        note(root*2,.057,.24,1.01,.102)
+      }
+      haptic(strong,bonus||run)
     }
     previousNote=now;
     if(particles.length>=limit)particles.shift();
@@ -62,6 +68,23 @@ function createTouchFeedback({context, sound, quiet}) {
     g.quadraticCurveTo(x-r*.22,y+r*.12,x-r*.87,y);
     g.quadraticCurveTo(x-r*.14,y-r*.22,x,y-r);g.fill()
   }
+  function pawPrint(e,age,still){
+    const a=e.dest,t=age/320;
+    if(t>=1)return;
+    const size=e.bonus?1.24:a.perfect?.99:.82;
+    const k=size*(still?1:t<.19?.63+t*2.9:1+.182*Math.cos((t-.19)*10)*Math.exp(-6*(t-.19)));
+    g.save();g.translate(a.ringX,a.ringY);g.rotate(-.17);g.scale(k,k);
+    g.globalAlpha=still?.65:Math.min(1,(1-t)*1.65);
+    g.beginPath();g.arc(0,0,33,0,Math.PI*2);
+    g.fillStyle='#fff8e8';g.fill();g.lineWidth=4;
+    g.fillStyle=g.strokeStyle=e.bonus?'#e69220':a.perfect?'#ef7389':'#50b2ae';g.stroke();
+    g.beginPath();g.ellipse(0,10,15,11,0,0,Math.PI*2);g.fill();
+    for(let j=0;j<4;j++){
+      const x=(j-1.5)*12;
+      g.beginPath();g.ellipse(x,Math.abs(x)*.6-18,5.3,7.4,x*.022,0,Math.PI*2);g.fill()
+    }
+    g.restore()
+  }
   const confetti=['#ffb433','#fffaf2','#fc7770','#71eed1','#ffe655'];
   function paint(p){
     frame=0;g.clearRect(0,0,width,height);
@@ -74,6 +97,7 @@ function createTouchFeedback({context, sound, quiet}) {
       g.lineWidth=e.small?2:e.strong?5:3;g.strokeStyle=e.strong?'#ffe26d':'#fffdf0';
       g.beginPath();g.arc(e.x,e.y,still?21:8+span*ease,0,Math.PI*2);g.stroke();
       g.fillStyle=e.bonus?'#ffcf4c77':'#fffaf133';g.fill();
+      if(Number.isFinite(e.dest?.ringX))pawPrint(e,age,still);
       if(still||e.small)continue;
       const n=e.bonus?22:e.strong?12:7;
       for(let j=0;j<n;j++){

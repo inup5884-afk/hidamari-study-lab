@@ -113,7 +113,7 @@
   let mini,miniType='',bonusTaps=0,freeUntil=-1;
   const feel=createTouchFeedback({context:()=>audio,sound:()=>sfxOn&&!simulating,quiet:()=>reducedControl.checked});
   const starsOf=bits=>[1,2,4].map(m=>bits&m?'★':'☆').join('');
-  let diary;const bestFor=kind=>garden[kind]||0;
+  let diary,cards;const bestFor=kind=>garden[kind]||0;
   function gameOpen(type){
     unlock();state='mini';miniType=type;
     $('yardDialog').hidden=true;yard.hidden=true;report='';newIds=[];
@@ -168,14 +168,15 @@
     sheet(group+'匹でゴール！','<div class="dance">'+list.map(i=>'<div>'+portraitOf(i)+(newIds.includes(i)?'<b>NEW</b>':'')+'</div>').join('')+'</div><h3>'+(newIds.length?newIds.length+'匹がお庭に仲間入り！':fresh?'新しい星をゲット！':'おかえり、'+nameOf(leader)+'！')+'</h3>'+renderMedals(mask)+
       '<p>'+nextAim+'</p><div class="tally">成功 '+hits+'　ぴったり '+judge.perfect+'　最高 '+maxCombo+'コンボ</div>'+
       '<p class="profit">🐟 ＋'+total+'<small>通常 '+Math.floor(hits/3)+' ・ 金の魚 '+bonus+' ・ 虹タイム '+bonusTaps+'</small></p>'+gained+
-      dashLine+'<button class="sunBtn" data-return>みんなでお庭へ</button><button data-repeat>同じ曲でもう一度</button>');
+      dashLine+cards.win(route,fresh)+'<button class="sunBtn" data-return>みんなでお庭へ</button><button data-repeat>同じ曲でもう一度</button>');
+    cards.thumbnails();
     report=(newIds.length?newIds.length+'匹が仲間入り！ ':'おかえり！ ')+'お魚を'+total+'匹もらったよ';
   }
   function warmUp(){
     state='ready';
     $('callKit').hidden=false;$('callPaw').disabled=false;$('callPaw').focus({preventScroll:true});
     $('callPaw').querySelector('img').src=miniIcons[0].toDataURL();
-    $('goal').textContent=walkPace===1?'なかまを呼んで出発！':paceInfo[walkPace];
+    $('goal').textContent=walkPace===1?rareNames[route]+'に会おう！ 12回成功で登場':paceInfo[walkPace];
     $('walkHelp').textContent='ピンクの肉球を押してね';
     $('pause').disabled=true;$('abortWalk').hidden=false;
     frameTimes[1]=0;frameTimes[3]=0;stage.draw(frameTimes,false,reducedControl.checked,currentLength,true);
@@ -208,10 +209,10 @@
     const song=HidamariMusic.songs[selectedSong];
     const root=440*Math.pow(2,(song.rootMidi-69)/12);
     const px=Number.isFinite(x)?x:marks.x[index],py=Number.isFinite(y)?y:marks.y[index];
-    const target={x:innerWidth*.5,y:innerHeight*.47};
+    const target={x:innerWidth*.5,y:innerHeight*.47,perfect:code===1,streak:perfectStreak+1,ringX:marks.x[index],ringY:marks.y[index]};
     feel.press(px,py,gold?'gold':code===1?'great':'good',marks.toys[pattern.toys[index]],combo%8,target,root);
     stage.pat(input,(px/innerWidth-.5)*2,gold);
-    if(!reducedControl.checked)feel.spring($('streak'),.72);
+    if(!reducedControl.checked){feel.spring($('streak'),code===1?.93:.5);if(!gold)feel.spring(dots[charge],1.42)}
     if(magic)feel.spring($('loot'),.55)
   }
   function missedPress(input,x,y){
@@ -240,8 +241,8 @@
     $('lawn').style.setProperty('--cols',count<=1?1:count<=4?2:count<=9?3:4);
     $('lawn').innerHTML=garden.cats.map((i,j)=>'<button data-pet="'+i+'" class="pet '+(newIds.includes(i)?'fresh':'')+'" style="--delay:-'+j*.41+'s">'+portraitOf(i)+(i===leader&&garden.wear>=3?'<img class="pin" alt="" src="'+stage.pins[garden.wear-3]+'">':'')+'</button>').join('');
     $('decor').innerHTML=garden.items.filter(i=>i<3).map(i=>'<span class="item item'+i+'">'+goods[i][2]+'</span>').join('');
-    $('book').textContent='ねこ図鑑 '+count+'/12';$('fish').textContent='🐟 '+garden.fish+'　おみせ';
-    $('speech').textContent=report||(!garden.runs?'おもちゃをタップして、ねこを20匹集めよう！':'ねこを押すと、先頭を選べるよ ♪');
+    $('book').textContent='図鑑・絵はがき';$('book').setAttribute('aria-label','ねこ図鑑 '+count+'/12 と 絵はがき');$('fish').textContent='🐟 '+garden.fish+'　おみせ';
+    $('speech').textContent=report||(!garden.runs?'輪が光ったらタップ！ なかまを集めよう':!cards.has(route)?rareNames[route]+'に会うと絵はがきがもらえるよ！':'ねこを押して、絵はがきの主役を選ぼう ♪');
     setChallenge();
     $('notice').hidden=saveOK; $('yardDialog').hidden=true;report='';newIds=[];
   }
@@ -250,7 +251,7 @@
     $('yardDialog').hidden=false;$('sheetPanel').scrollTop=0;$('sheetClose').focus()
   }
   function catalog(){
-    sheet('ねこ図鑑　'+garden.cats.length+'/12','<p>おさんぽで出会ったねこを、お庭に連れて帰ろう。</p><div class="collection">'+
+    sheet('おさんぽアルバム',cards.tab(false)+'<p>おさんぽで出会ったねこを、お庭に連れて帰ろう。</p><div class="collection">'+
       Array.from({length:12},(_,i)=>'<div class="'+(garden.cats.includes(i)?'known':'unknown')+'">'+portraitOf(i)+'<strong>'+nameOf(i)+'</strong><small>'+(i<6?'まちのねこ':'★ '+songs[i-6].title)+'</small></div>').join('')+'</div><p>★ は曲ごとの特別なねこ。12回成功か、ぴったり6回で会えるよ。</p><p>いちばん長い行進　'+garden.record+'匹</p>')
   }
   function shop(){
@@ -278,7 +279,7 @@
     dots.forEach((dot,i)=>dot.classList.toggle('lit',i<charge));
     $('charge').classList.toggle('ready',ready);
     $('bonusText').textContent=next>=times.length?'ゴール！':ready?'金の魚をタップ！':('金の魚まで '+(5-charge)+'回');
-    if(ready)pattern.toys[next]=8;
+    if(ready){pattern.toys[next]=8;if(walkPace===0)$('bonusText').textContent='金の魚！ どこでもOK'}
   }
   function walkSetup(){
     bonusTaps=0;freeUntil=0;playHud.classList.remove('rainbow');playHud.classList.add('primed');$('streak').textContent='0 連続';
@@ -306,6 +307,7 @@
     meter(index+1);
     pattern.magnet=freeUntil;
     const free=freeUntil-index-1;
+    pattern.coaching=hits<2||code===3;
     playHud.classList.toggle('rainbow',free>0);
     if(free>0)$('bonusText').textContent='虹タイム　あと'+free+'回';
     if(code===3){$('walkHelp').textContent=gold&&walkPace!==0?'もう一度チャンス！ 金の魚をねらおう':free>0?'虹タイム！ 拍に合わせてどこでもタップ':walkPace===0?paceInfo[0]:'次は光った輪をねらおう！';return}
@@ -318,9 +320,13 @@
     if(group===20&&!playHud.classList.contains("partyTime")){playHud.classList.add("partyTime");queueSound(2);msg="大行進、完成！"}
     if(!msg&&combo&&combo%10===0)msg=combo===10?'★ 10コンボ達成！':combo+'コンボ！ すごい！';
     if(msg){arrivalNode.nodeValue=msg;arrivalUntil=time*1000+980;playData.arrival='on'}
-    $('goal').textContent=rare?(group<20?'あと'+(20-group)+'回で20匹の大行進！':'20匹そろった！ みんなで踊ろう♪'):'★ '+rareNames[route]+'　成功 '+hits+'/12 ・ ぴったり '+judge.perfect+'/6';
+    const gap=20-group;
+    const left=times.length-index-1;
+    if(!rare)$('goal').textContent=rareNames[route]+'まで　成功 '+hits+'/12 か ぴったり '+judge.perfect+'/6';
+    else if(!gap)$('goal').textContent=maxCombo<10&&combo+left>=10?'最後は10コンボに挑戦！':'20匹そろった！ みんなで踊ろう♪';
+    else $('goal').textContent=cards.has(route)?'あと'+gap+'匹で大行進！':'ゴールで絵はがき！ 行進 '+group+'/20匹';
     $('crowd').textContent='行進  '+group+'匹';$('loot').textContent='🐟 '+(Math.floor(hits/3)+bonus+bonusTaps);
-    $('walkHelp').textContent=free>0?'虹タイム！ 拍に合わせてどこでもタップ　🐟＋1':charge===5?'金の魚でみんながジャンプ！　🐟 +3':hits<3?'その調子！ 次の輪をタップ':code===1?'ぴったり！ ♪':'いいね！ ♪';
+    $('walkHelp').textContent=free>0?'虹タイム！ 拍に合わせてどこでもタップ　🐟＋1':charge===5?'金の魚でみんながジャンプ！　🐟 +3':hits<3?'その調子！ 次の輪をタップ':code===1?(perfectStreak>=3?'ぴったり '+perfectStreak+'回連続！':'ぴったり！ ♪'):'いいね！ ♪';
     if(free<=0&&walkPace===0)$('walkHelp').textContent=(charge===5?'金の魚！ 🐟＋3　':'その調子！ ')+'拍に合わせてどこでもタップ';
     if(walkPace===2&&free<=0&&times[index+2]-times[index+1]<pattern.beat*1.5)$('walkHelp').textContent='次はトン、トン！ 2つ続けて押そう';
     if(friend>=0&&!reducedControl.checked)$('crowd').animate([{transform:'scale(1.18)'},{transform:'scale(1)'}],{duration:300})
@@ -356,7 +362,8 @@
       if(dialog.hidden){const top=yard.scrollTop;gardenHome();yard.scrollTop=top}
       else if(dialog.querySelector('[data-buy]'))shop();
       else if(dialog.querySelector('[data-pace]'))routes();
-      else if(dialog.querySelector('.collection'))catalog()
+      else if(dialog.querySelector('.collection'))catalog();
+      else cards.refresh()
     }
     diary.refresh(changed)
   }
@@ -374,7 +381,10 @@
     else if(b.id==='sheetClose'||'return'in d)goBack();
     else if(b.id==='route')routes();
     else if('pace'in d){await save.update(()=>{garden.pace=+d.pace});if(!dialog.hidden&&state==='garden')routes()}
-    else if(b.id==='book')catalog();
+    else if(b.id==='book'||'collection'in d)catalog();
+    else if('album'in d)cards.grid();
+    else if('view'in d)cards.open(+d.view);
+    else if('travel'in d){route=+d.travel;walkPace=garden.pace;startWalk()}
     else if(b.id==='fish')shop();
     else if('path'in d){route=+d.path;gardenHome()}
     else if('buy'in d){
@@ -433,7 +443,7 @@
       chart={...chart,lengthBeats:end,notes};walkSetup()
     }
     pattern=arrange(chart,HidamariMusic.songs[selectedSong].meter);
-    if(walking){HidamariMarks.scatterToys(pattern,route);pattern.dash=walkPace===2}
+    if(walking){HidamariMarks.scatterToys(pattern,route);pattern.coaching=true;pattern.anywhere=walkPace===0;pattern.dash=walkPace===2}
     times=pattern.times;if(walking)meter(0);
     nonFeverNotes=pattern.enabled.slice();
     currentLength=chart.lengthBeats*pattern.beat;
@@ -746,6 +756,7 @@
     await loadStage();
     catSelect=HidamariCats.create($('catSelect'),{cats:profiles,onDone:showSongs,reducedMotion:()=>reducedControl.checked});
     miniIcons=HidamariMarks.toyAtlas();
+    cards=createPostcards({garden,songs,nameOf,stage,sheet,feel});
     diary=createDiary({garden,stage,miniIcons,feel,save,sheet,gardenHome,countMedals});
     mini=createGardenGames({collection:()=>garden.cats,catName:nameOf,root:$('arcade'),feel,portraits:stage.portraits,icons:miniIcons,sfx,quiet:()=>reducedControl.checked,getBest:bestFor,finish:miniFinish,leave:gardenHome});
     $('loadingCats').hidden=true;

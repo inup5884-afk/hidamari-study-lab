@@ -133,6 +133,40 @@
       return writeState({...state,storyBooks:{...state.storyBooks,[id]:entry}},loaded.raw,false,false,genOf(state));
     });
   }
+  // The council match is a separate challenge, not a volume or a story fork.
+  function councilOpen(state) {
+    return storyClear(state, 'luna') && sanitizeExperienceTotal(state.experienceTotal) >= totalXpForLevel(5);
+  }
+  function councilEnding(score) {
+    if (!Number.isInteger(score) || score < 11 || score > 20) return -1;
+    return score < 15 ? 0 : score < 19 ? 1 : 2;
+  }
+  function validCouncilMatch(entry) {
+    if (entry === undefined) return true;
+    if (!isObject(entry)) return false;
+    const {score, ends} = entry, best = councilEnding(score);
+    // A lower-scoring clear can add an ending but cannot erase a better one.
+    return best >= 0 && Array.isArray(ends) && ends.length <= 3 && ends.includes(best) &&
+      ends.every(n => Number.isInteger(n) && n >= 0 && n <= best) && new Set(ends).size === ends.length;
+  }
+  function finishCouncil(score, expectedGen = window.StudyProgress.currentGen()) {
+    const end = councilEnding(score);
+    if (end < 0) return Promise.resolve({ok: false, reason: 'score'});
+    return withWriteLock(() => {
+      const loaded = readRecovering(), state = loaded.state;
+      if (loaded.archiveFailed) return {ok: false, reason: 'storage'};
+      if (genOf(state) !== expectedGen) return {ok: false, reason: 'changed'};
+      if (!councilOpen(state)) return {ok: false, reason: 'locked'};
+      const previous = state.councilMatch;
+      if (previous && previous.score >= score && previous.ends.includes(end)) return {ok: true, unchanged: true};
+      const councilMatch = {
+        score: Math.max(score, previous?.score ?? 0),
+        ends: [...new Set([...(previous?.ends ?? []), end])]
+      };
+      const saved = writeState({...state, councilMatch}, loaded.raw, false, false, expectedGen);
+      return saved.ok ? saved : {...saved, reason: saved.changed ? 'changed' : 'storage'};
+    });
+  }
   function wardrobeLevel(state,id,level){
     if(!entranceGoals[id])return level;
     return storyClear(state,id)||entranceTotal(state)>=entranceGoals[id]?Math.max(level,WARDROBE_LEVELS[id].hair[0]):0;
@@ -847,6 +881,8 @@
     if (!Object.prototype.hasOwnProperty.call(state, 'badges')) state.badges = [];
     if (!Object.prototype.hasOwnProperty.call(state, 'legacy')) state.legacy = {};
     if (Object.prototype.hasOwnProperty.call(state, 'pacePrefs')) state.pacePrefs = sanitizePacePrefs(state.pacePrefs);
+    // Damage to an optional match record must not erase the rest of a device's progress.
+    if (!validCouncilMatch(state.councilMatch)) delete state.councilMatch;
 
     const legacy = state.legacy;
     const legacyTypes = {
@@ -1582,7 +1618,7 @@
 
   // GR8: a file must not carry values the next save would trip over: real calendar days only, counts within MAX_COUNT.
   function importValuesInRange(value) {
-    if (!validImportedBooks(value.storyBooks)) return false;
+    if (!validImportedBooks(value.storyBooks) || !validCouncilMatch(value.councilMatch)) return false;
     if (isObject(value.profile) && value.profile.createdDate !== undefined && !realDay(value.profile.createdDate)) return false;
     for (const [day, packs] of Object.entries(isObject(value.daily) ? value.daily : {})) {
       if (!realDay(day)) return false;
@@ -2047,6 +2083,7 @@
     DEFAULT_PANTS_COLOR, PANTS_UNLOCK_LEVEL, isValidPantsColorId, readPantsColor, setPantsColor,
     ROOM_LOOK_LEVEL, readRoomLook, setRoomLook,
     packStars, earnedStars, WARDROBE_LEVELS, outfitChoices, readWardrobe, setWardrobe, storyRoster, storyClear, storyBookOpen, finishStory, firstForkEnding, forkTarget, forkAvailable, unlockStoryFork, entranceGoals, entranceTotal, wardrobeLevel, examView,
+    councilOpen, councilEnding, finishCouncil,
     DEFAULT_QUIZ_STAGE, QUIZ_STAGE_UNLOCK_LEVEL, isValidQuizStageId, readQuizStage, setQuizStage,
     DEFAULT_ACCESSORY, ACCESSORY_UNLOCK_STARS, isValidAccessoryId, readAccessory, setAccessory,
     setProfileName, importRaw, restoreBeforeImport, journalAttempts, dropJournal, BEFORE_IMPORT_KEY,

@@ -223,3 +223,67 @@
  #school .has-clue .novel {margin:6px 0 9px}
  #school .has-clue .clue-window {flex-basis:106px}
 }
+
+/* The invitation, the debate room and the signed certificate share the
+   student council's navy and brass palette. */
+#school {--night:#202644;--brass:#fdd890;--jade:#0a766d}
+#school .council-tile,#school .council-cover {
+  isolation:isolate;position:relative;overflow:hidden;display:grid;
+  text-align:left;align-content:center;
+  background:var(--night);border:2px solid #aa7648;border-radius:16px;
+  box-shadow:0 3px #493345;color:white;
+  padding:11px 16px;margin:14px 0;
+}
+#school .council-tile::after,#school .council-cover::after {
+  content:"";position:absolute;z-index:-1;right:-1px;top:50%;transform:translateY(-50%);
+  background:url(home/scenes/council.webp) 0 100% / 200% 300%;
+  width:51%;aspect-ratio:1.2;mask-image:linear-gradient(to right,transparent,#000 48%);
+}
+#school .council-tile strong,#school .council-cover h2 {font-size:clamp(17px,4.7vw,21px);line-height:1.55;margin:0}
+#school .council-tile small,#school .council-cover small {
+  letter-spacing:.09em;font-size:13px;color:var(--brass);
+}
+#school .council-tile span {font-size:13px;color:#e2eefc}
+#school .council-tile:disabled {opacity:1;box-shadow:none;border-color:#706c78;cursor:default}
+#school .council-tile:disabled::after {opacity:.65;filter:saturate(.6)}
+#school .council-officers {
+  display:grid;grid-template-columns:repeat(5,minmax(0,1fr));margin:14px 0;
+  color:#34304f;font-size:clamp(11px,3vw,14px);white-space:nowrap;text-align:center;
+}
+#school .council-officers .mini-stamp,#school .council-face .mini-stamp {
+  display:block;width:min(14vw,58px);height:auto;aspect-ratio:1;margin:0 auto 3px;
+  box-sizing:border-box;overflow:hidden;border-radius:50%;border:2px solid #e2bc81;background-color:#fffbf3;
+}
+#school .council-officers svg,#school .council-face svg {width:100%;height:100%;display:block}
+#school.in-duel header {background:var(--night)}
+#school.in-duel .risk span {color:var(--brass)}
+#school.in-duel .risk strong {font-size:13px}
+#school.in-duel .risk i.used {background:#cc6077}
+#school.in-duel .log {white-space:pre-line;background:#f6f6ff;border-color:#7774b1;border-radius:3px 11px 11px 3px}
+#school.in-duel:not(.reading) .primary {background:#354075;border-color:#354075;box-shadow:0 3px #1a234b}
+#school.in-duel .option {text-align:left;color:#202644;border-color:#bcc8e7;font-size:16px}
+#school.in-duel .option:active {background:#edf1ff}
+#school.in-duel article:not(.has-clue) h2 {font-size:clamp(17px,4.5vw,20px);line-height:1.6;white-space:pre-line}
+#school .council-face {display:flex;align-items:center;gap:9px;margin:5px 0 10px;font-size:15px;color:#534583}
+#school .council-face .mini-stamp {margin:0;width:48px}
+#school .duel-good {color:var(--jade)}
+#school .duel-miss,#school .council-loss {color:#a02e44}
+#school .duel-verdict {background:var(--night);color:white;padding:14px;border-radius:16px;margin:8px 0 12px}
+#school .duel-verdict strong {display:block;margin-bottom:5px;color:var(--brass)}
+#school .council-proof {
+  margin:12px 0;text-align:center;background:linear-gradient(145deg,#fff6de,#fff 55%,#fff6de);
+  color:#352649;border:4px double #ae8746;border-radius:17px;padding:22px 10px;
+}
+#school .council-proof h2 {font-size:21px;color:#765119;letter-spacing:.06em}
+#school .council-proof strong {display:block;border-block:1px solid #d7b475;padding:7px 0;margin-bottom:10px}
+#school .council-proof div {font-size:15px;line-height:1.9}
+@media(max-width:350px){
+ #school.in-duel header {padding-inline:10px}
+ #school.in-duel article:not(.has-clue) {padding:12px}
+ #school.in-duel .risk {font-size:13px}
+ #school .council-tile::after,#school .council-cover::after {width:48%}
+}
+#school .council-evidence {
+  background:#fbfcff;border:1px solid #ccd4e7;border-radius:13px;margin:10px 0;
+}
+#school .council-evidence svg {display:block;width:100%;max-width:350px;margin:auto;font:700 16px ZenRound,sans-serif}

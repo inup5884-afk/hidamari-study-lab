@@ -191,12 +191,38 @@
     const out=(svg,alt,hint,why)=>({svg,alt,caption:solved&&why?why:hint});
     const row=(x,y,c,s)=>line(x,y,x+13,y,c,4)+text(x+22,y,s,c,15,'start');
     const ellipse=(x,y,r,h,stroke,fill='none')=>path('M'+(x-r)+' '+y+'a'+r+' '+h+' 0 1 1 '+(2*r)+' 0a'+r+' '+h+' 0 1 1 '+(-2*r)+' 0Z',stroke,fill,2);
-    const angle=(x,y,start,span,r=20,c=blue)=>path(wedge(x,y,r,start,span),c,c===warm?gold:pale,1.8);
+    const angle=(x,y,start,span,r=20,c=blue)=>path(wedge(x,y,r,start,span),c,c===warm?gold:c===mint?sea:pale,1.8);
     const tri=(left,right,apex)=>path(polygon([left,right,apex]),ink,pale);
     const ifDone=s=>solved?s:'';
+    const pi=n=>(n===1?'':n)+'π';
+    // The rectangle keeps the actual circumference : height ratio. Its green
+    // edge is exactly as tall as the seam on the cylinder alongside it.
+    function cylinderNet(r,h,turned=false){
+      const factor=Math.min(128/(2*Math.PI*r),64/h);
+      const radius=r*factor,w=2*Math.PI*radius,height=h*factor;
+      const left=203-w/2,right=203+w/2,top=64-height/2,bottom=64+height/2;
+      const circumference=pi(2*r),x=54-radius,y=54+radius,e=Math.max(4,radius*.36);
+      const rim='M'+x+' '+bottom+'a'+radius+' '+e+' 0 0 ';
+      const s=path('M'+x+' '+top+'V'+bottom+'H'+y+'V'+top+'Z',ink,gold)+
+        ellipse(54,top,radius,e,blue,white)+line(54,top,y,top,blue,2.4)+circle(54,top,2,blue,blue,1)+
+        ellipse(54,bottom,radius,e,'none',gold)+
+        path(rim+'1 '+(radius*2)+' 0',blue,'none',1.7,true)+
+        path(rim+'0 '+(radius*2)+' 0',blue,'none',2.7)+
+        line(y,top,y,bottom,mint,3.5)+tag(54,118,'半径 '+r+'cm',blue)+
+        arrow(92,64,125,64,warm,3)+
+        path(polygon([[left,top],[right,top],[right,bottom],[left,bottom]]),mint,gold,3.5)+
+        line(left,top,right,top,blue,3.5)+line(left,bottom,right,bottom,blue,3.5)+
+        tag(203,17,'円周 '+circumference+'cm',blue)+tag(203,64,'側面',ink)+
+        tag(right+24,54,'高さ',mint)+tag(right+24,74,h+'cm',mint)+
+        tag(205,118,circumference+' × '+h+' = '+pi(2*r*h)+'cm²',warm);
+      return out(s,'円柱の側面を開いた長方形。横は底面の円周'+circumference+'cm、縦は高さ'+h+'cm。',
+        turned?'回す前の横 '+r+'cm が半径。開いた側面の横は底面の円周になる。':
+          '青い辺は底面を1周した長さ。直径 '+(2*r)+'cm に π をかけるよ。');
+    }
     // A base is blue, a perpendicular height green and a slant length orange.
+    const rimHeight=(r,h)=>Math.min(15,r*.32,h*.2);
     function roundSolid(x,y,r,h,cone=false,slant=false,side=false){
-      const e=Math.min(15,r*.32,h*.4),a=y-h/2,b=y+h/2;
+      const e=rimHeight(r,h),a=y-h/2,b=y+h/2;
       const base='M'+(x-r)+' '+b+'a'+r+' '+e+' 0 0 1 '+(2*r)+' 0';
       const front='M'+(x-r)+' '+b+'a'+r+' '+e+' 0 0 0 '+(2*r)+' 0';
       const edge=cone?'L'+x+' '+a:'V'+a+'H'+(x-r);
@@ -214,9 +240,14 @@
         path('M'+(x-r)+' '+y+'a'+r+' '+(r*.31)+' 0 0 0 '+(2*r)+' 0',blue,'none',2)+
         circle(x-r*.44,y-r*.52,r*.13,'none',white)+(withRadius?line(x,y,x+r,y,warm,3)+dot(x,y,warm):'');
     }
-    function pyramid(x){
-      const pts=[[x-73,117],[x+34,117],[x+73,80],[x-34,80]],t=[x,14];
-      return path(polygon([pts[0],t,pts[2],pts[1]]),ink,pale)+
+    function pyramid(x,compare=false){
+      const pts=[[x-73,117],[x+34,117],[x+73,80],[x-34,80]],t=[x,compare?31:14];
+      let guide='';
+      if(compare){
+        const upper=pts.map(([a,b])=>[a,b-67.5]);
+        guide=path(polygon(upper),warm,'none',1.8,true)+pts.map((p,i)=>dash(...p,...upper[i],warm)).join('');
+      }
+      return guide+path(polygon([pts[0],t,pts[2],pts[1]]),ink,pale)+
         path(polygon([t,pts[2],pts[1]]),ink,tint)+
         path(polygon(pts),'none',solved?sea:'#e3f4ff')+join(pts[0],pts[1],blue,3)+join(pts[1],pts[2],blue,3)+
         path('M'+pts[2]+'L'+pts[3]+'L'+pts[0],blue,'none',2,true)+dash(...pts[3],...t);
@@ -232,7 +263,8 @@
         (findAngle?tag(x,y-36,solved?theta+'°':'?',ink):'');
       return out(s,'底半径'+radius+'cm、母線'+slant+'cmの円錐と広げた側面。',
         'オレンジは母線。青い弧を底面のふちに合わせよう。',
-        findAngle?'中心角は 360° × 底半径 ÷ 母線。':'側面は半径が母線、弧が底面の円周の扇形。');
+        findAngle?'青い弧は円周の '+radius+'/'+slant+'。中心角も 360° × '+radius+' ÷ '+slant+'。':
+          '扇形の面積は、弧 '+pi(2*radius)+' × 半径 '+slant+' ÷ 2。');
     }
     if(solid){
       let m=q.match(/^底辺(\d+)cm・高さ(\d+)cmの三角形を底面、長さ(\d+)cmの三角柱の体積は？$/);
@@ -240,29 +272,42 @@
         const [,a,b,c]=m.map(Number);
         const h=Math.max(27,Math.min(68,b/a*86)),dx=Math.min(55,24+c*2),dy=28;
         const A=[16,115],B=[105,115],T=[55,115-h],D=[16+dx,115-dy],E=[105+dx,115-dy],F=[55+dx,115-h-dy];
+        const key=solved?row(174,24,blue,'底辺 '+a+'cm')+row(174,49,mint,'高さ '+b+'cm')+
+          row(174,74,warm,'長さ '+c+'cm')+tag(236,109,'底面積 '+(a*b/2)+'cm²',blue):
+          row(176,33,blue,'底辺 '+a+'cm')+row(176,68,mint,'高さ '+b+'cm')+row(176,103,warm,'長さ '+c+'cm');
         const s=path(polygon([A,D,F,T]),ink,'#eef9ff')+path(polygon([T,F,E,B]),ink,tint)+
           path(polygon([A,B,T]),blue,solved?gold:pale)+line(55,115,...T,mint,2.5,true)+square(55,115,7)+
-          join(A,B,blue,3.5)+join(B,E,warm,3.5)+
-          row(176,33,blue,'底辺 '+a+'cm')+row(176,68,mint,'高さ '+b+'cm')+row(176,103,warm,'長さ '+c+'cm');
+          join(A,B,blue,3.5)+join(B,E,warm,3.5)+key;
         return out(s,'手前の三角形は底辺'+a+'cm、高さ'+b+'cm。柱の長さ'+c+'cm。',
-          '手前の三角形が底面。緑の高さと柱の長さを区別しよう。','底面積は '+a+' × '+b+' ÷ 2。これに長さ '+c+' をかける。');
+          '手前の三角形が底面。緑の高さと柱の長さを区別しよう。','黄色の三角形は '+a+' × '+b+' ÷ 2。柱の長さ '+c+' をかけよう。');
       }
       m=q.match(/^半径(\d+)cm高さ(\d+)cmの(円柱|円錐)の(体積|側面積)は？$/);
       if(m){
         const r=+m[1],h=+m[2],cone=m[3]==='円錐',side=m[4]==='側面積';
         if(cone&&side)return null;
+        if(side&&solved)return cylinderNet(r,h);
         const ry=Math.max(34,Math.min(82,68*Math.sqrt(h/(2*r)))),rx=Math.max(18,Math.min(65,45*Math.sqrt(2*r/h)));
-        let s=roundSolid(87,65,rx,ry,cone,false,side)+row(174,35,blue,'半径 '+r+'cm')+row(174,67,mint,'高さ '+h+'cm');
-        if(solved)s+=tag(236,103,side?'側面を広げる':cone?'底面積 × 高さ ÷ 3':'底面積 × 高さ',warm);
+        const y=65-ry/2,e=rimHeight(rx,ry);
+        let s='';
+        if(solved&&cone)s=path('M'+(87-rx)+' '+(y+ry)+'v-'+ry+'a'+rx+' '+e+' 0 0 1 '+(2*rx)+' 0v'+ry,warm,'none',1.8,true)+
+          path('M'+(87-rx)+' '+y+'a'+rx+' '+e+' 0 0 0 '+(2*rx)+' 0',warm,'none',1.8,true);
+        s+=roundSolid(87,65,rx,ry,cone,false,side);
+        if(solved&&!cone){
+          for(const t of ry<50?[.5]:[1/3,2/3])s+=path('M'+(87-rx)+' '+(y+ry*t)+'a'+rx+' '+e+' 0 0 0 '+(2*rx)+' 0',blue,'none',1.5,true);
+        }
+        if(solved)s+=row(171,22,blue,'半径 '+r+'cm')+row(171,49,mint,'高さ '+h+'cm')+
+          tag(235,81,'底面積 '+pi(r*r)+'cm²',blue)+tag(235,109,pi(r*r)+' × '+h+(cone?' ÷ 3':''),warm);
+        else s+=row(174,35,blue,'半径 '+r+'cm')+row(174,67,mint,'高さ '+h+'cm');
         return out(s,'半径'+r+'cm、高さ'+h+'cmの'+m[3]+'。緑の破線は底面に垂直。',
           side?'黄色の側面を切って平らに広げてみよう。':'青は底面の半径。緑の破線が高さ。',
-          side?'側面を広げた長方形の横は底面の円周、縦は高さ。':cone?'同じ底面と高さの円柱の体積を3で割ろう。':'底面の円の面積に高さをかけよう。');
+          cone?'円錐の体積は、同じ底面と高さの円柱（破線）の3分の1。':'同じ円が高さの分だけ重なるよ。底面積 × 高さで求めよう。');
       }
       m=q.match(/^底面積(\d+)cm²、高さ(\d+)cmの四角錐の体積は？$/);
       if(m){
-        const s=pyramid(89)+dash(89,14,89,98.5,mint)+dot(89,98.5,mint)+ifDone(square(89,98.5))+
-          row(173,42,blue,'底面積 '+m[1]+'cm²')+row(173,80,mint,'高さ '+m[2]+'cm');
-        return out(s,'底面積'+m[1]+'cm²、高さ'+m[2]+'cmの四角錐。','高さは頂点から底面にまっすぐ下ろした長さ。','同じ底面と高さの角柱の体積を3で割ろう。');
+        const s=pyramid(89,solved)+dash(89,solved?31:14,89,98.5,mint)+dot(89,98.5,mint)+ifDone(square(89,98.5))+
+          row(173,solved?28:42,blue,'底面積 '+m[1]+'cm²')+row(173,solved?63:80,mint,'高さ '+m[2]+'cm')+
+          ifDone(tag(237,102,m[1]+' × '+m[2]+' ÷ 3',warm));
+        return out(s,'底面積'+m[1]+'cm²、高さ'+m[2]+'cmの四角錐。','高さは頂点から底面にまっすぐ下ろした長さ。','破線の角柱と底面も高さも同じ。四角錐の体積はその3分の1。');
       }
       m=q.match(/^半径(\d+)cmの球の(体積|表面積)は？$/);
       if(m){
@@ -344,6 +389,7 @@
       const turn=turns.find(row=>row[0]===no);
       if(turn){
         const [,kind,w,h,extra]=turn,a=63,b=106,width=w?76*w/h:48,top=kind==='trap'?76*extra/h:width;
+        if(solved&&no===131)return cylinderNet(w,h,true);
         let s=kind==='half'?path('M63 30A38 38 0 0 1 63 106Z',blue,pale):
           path(polygon([[a,b],[a+width,b],[a+(kind==='tri'?0:top),30],[a,30]]),blue,pale);
         s+=line(a,12,a,114,mint,3)+path('M39 22C36 11 91 11 86 22Q82 27 71 25M76 20L71 25L78 29',warm);
@@ -361,7 +407,16 @@
           if(no===137)s+=path('M210 107L250 29L290 107Z',warm,gold);
           if(no===138)s+=line(250-radius,107,250+radius,107,warm,3.5);
         }
-        return out(s,'元の平面図形を左側の緑の軸のまわりに回す。','軸から横に測った長さに注目しよう。',no===136||no===137?'オレンジが切り口。切る向きに注目しよう。':'軸から離れた点が円を描くよ。');
+        const reason={
+          130:'横の3cmが半径。底面積 9π に高さ5をかける。',
+          132:'底辺の3cmが半径。底面積 9π × 高さ4 ÷ 3。',
+          133:'母線は斜辺の13cm。側面積は π × 半径5 × 母線13。',
+          135:'軸から外の辺までの3cmが半径。底面積は π × 3²。',
+          136:'軸に垂直に切ると、底面と同じ円が現れる。',
+          137:'軸を通る切り口では、左右の斜めの辺の長さが同じ。',
+          138:'横の4cmは半径。直径はその2倍。'
+        };
+        return out(s,'元の平面図形を左側の緑の軸のまわりに回す。','軸から横に測った長さに注目しよう。',reason[no]||'軸から離れた点が円を描くよ。');
       }
       const width=[140,142,148].includes(no)?63:102;
       const A=[56,115],B=[56+width,115],C=[103+width,82],D=[103,82],E=[56,52],F=[56+width,52],G=[103+width,19],H=[103,19];
@@ -414,9 +469,17 @@
       const [,r,d,ask]=sec,edge=ask==='弧の長さは';
       let s=sector(90,68,53,+d,edge)+tag(225,67,'中心角 '+d+'°',ink);
       if(r)s+=tag(225,34,'半径 '+r+'cm',blue);
-      if(solved)s+=tag(225,101,d+' ÷ 360',warm);
+      let a=360,b=+d;
+      while(b)[a,b]=[b,a%b];
+      const parts=360/a,fraction=parts===1?'1':(+d/a)+'/'+parts;
+      if(solved){
+        if(parts<=12)for(let i=1;i<parts;i++){
+          if(i*a!==+d)s+=dash(...at(90,68,10,i*a),...at(90,68,52,i*a),light);
+        }
+        s+=tag(225,101,d+' ÷ 360 = '+fraction,warm);
+      }
       return out(s,(r?'半径'+r+'cm、':'')+'中心角'+d+'°の扇形。',edge?'オレンジの弧は円周のどれだけかな？':'色のついた部分を円全体と比べよう。',
-        (edge?'円周':r?'円の面積':'円全体')+'に中心角の割合をかけよう。');
+        r?(edge?'円周 '+pi(2*r)+'cm':'円の面積 '+pi(r*r)+'cm²')+' に中心角の割合 '+fraction+' をかける。':'1周360°のうち'+d+'°。約分すると '+fraction+'。');
     }
     if(flatPrompts[no]!==q)return null;
     const C=circle(144,68,48,ink,pale),O=dot(144,68),radius=line(144,68,192,68,blue,3);
@@ -456,8 +519,8 @@
         const full=no===7||no===93,d=no===93?90:full?58:40,x=144,y=106;
         const s=angle(x,y,0,d,34)+angle(x,y,d,(full?180:90)-d,34,warm)+line(x,y,259,y)+
           line(x,y,full?45:x,full?y:17)+line(x,y,...at(x,y,86,d));
-        return out(s+(no===39?tag(208,86,'40°',blue):''),'ひとつの角を青とオレンジの2つに分けた図。',
-          '2つの角を合わせて考えよう。',full?'一直線が作る角は180°。':'直角は90°。');
+        return out(s+(no===39?tag(208,86,'40°',blue)+tag(169,53,solved?'50°':'？',warm):''),'ひとつの角を青とオレンジの2つに分けた図。',
+          '2つの角を合わせて考えよう。',no===39?'2つで直角。オレンジの角は 90° − 40° ＝ 50°。':full?'一直線が作る角は180°。':'直角は90°。');
       }
       case 9:case 12:case 13:case 14:case 15:case 16:case 19:case 72:case 82:case 91:{
         const degrees=no===15?105:no===16?65:60;
@@ -467,19 +530,30 @@
           if(solved)s+=tag(209,25,'A')+tag(133,117,'B',warm)+tag(274,110,'C');
           return out(s,'2本の線と3つの点。','2本の線が出会う点はどこかな？','角の名前の真ん中の文字が頂点を表すよ。');
         }
-        if([15,16,82].includes(no))s+=tag(84,65,degrees+'°',blue);
+        if(no===15||no===16){
+          s+=tag(84,65,degrees+'°',blue)+ifDone(dash(147,109,147,14,mint)+square(147,109,13));
+          return out(s,degrees+'°の開きを示した角。','直角と比べてみよう。',no===15?'緑の破線の90°より大きく、180°より小さいので鈍角。':'緑の破線の90°より小さく、0°より大きいので鋭角。');
+        }
+        if(no===82){
+          s+=tag(84,65,'60°',blue);
+          if(solved)s+=angle(147,109,30,30,31,warm)+tag(206,49,'30°',warm)+tag(227,88,'30°',blue);
+          return out(s,'60°の角を同じ大きさに分けた図。','2つの角は同じ大きさ。','60° ÷ 2 ＝ 30°。どちらも30°になるよ。');
+        }
         if(no===72)s+=dot(...at(147,109,63,30),warm)+ifDone(dash(201.56,77.5,201.56,109,mint)+dash(201.56,77.5,174.28,61.75,mint));
-        return out(s,'同じ点から2本の線が伸びる図。','2本の線が作る開きに注目。',no===82?'60°を2等分しよう。':no===72?'2辺に垂線を下ろして比べよう。':'角の大きさは線の開きで決まる。');
+        return out(s,'同じ点から2本の線が伸びる図。','2本の線が作る開きに注目。',no===72?'2辺に垂線を下ろして比べよう。':'角の大きさは線の開きで決まる。');
       }
       case 10:case 11:{
         const d=no===10?90:180;
-        return out(sector(160,68,53,d)+ifDone(line(107,68,213,68,blue)+line(160,15,160,121,blue)),'円の一部を色で表示。','1周を何等分した角かな？','1周は360°。');
+        const s=solved?sector(91,68,53,d)+(no===10?line(38,68,91,68,blue)+line(91,68,91,121,blue):'')+
+          tag(224,48,'360° ÷ '+360/d)+tag(224,84,'= '+d+'°',warm):sector(160,68,53,d);
+        return out(s,'円の一部を色で表示。','1周を何等分した角かな？','1周360°を'+360/d+'等分した1つ分。');
       }
       case 17:{
         const left=at(160,23,98,250),right=at(160,23,98,290);
         return out(tri(left,right,[160,23])+angle(160,23,250,40,23,warm)+tag(220,39,'40°',warm)+
-          tag(104,109,'？',blue)+tag(217,109,'？',blue)+ifDone(dash(160,23,160,left[1],mint)),
-          '頂角が40°の二等辺三角形。','下の2つの角は同じ大きさ。','180°から40°を引いて2等分しよう。');
+          tag(104,109,solved?'70°':'？',blue)+tag(217,109,solved?'70°':'？',blue)+
+          ifDone(angle(...left,0,70,18)+angle(...right,110,70,18)+dash(160,23,160,left[1],mint)),
+          '頂角が40°の二等辺三角形。','下の2つの角は同じ大きさ。','残りを2等分。（180° − 40°）÷ 2 ＝ 70°。');
       }
       case 20:case 26:case 27:case 40:case 44:{
         let s=path('M59 34H259M59 101H259',blue);
@@ -492,8 +566,9 @@
       case 21:case 25:
         return out(line(74,68,246,68)+line(160,15,160,121,blue)+square(160,68,16),'縦横に交わる2本の直線。','小さな四角の印に注目。','向かいの角も隣の角も90°。');
       case 22:
-        return out(tri([61,110],[260,110],[122,23])+angle(61,110,0,54.96)+angle(260,110,147.77,32.23,24,warm)+angle(122,23,234.98,92.79,19,mint)+ifDone(dash(56,23,255,23,blue)),
-          '三角形の3つの内角を色で表示。','色のついた3つの角に注目。','頂点を通って底辺と平行な線を引くと、3つの角が並ぶ。');
+        return out(tri([61,110],[260,110],[122,23])+angle(61,110,0,54.96)+angle(260,110,147.77,32.23,24,warm)+angle(122,23,234.98,92.79,23,mint)+
+          ifDone(dash(56,23,255,23,blue)+angle(122,23,180,54.98,23)+angle(122,23,327.77,32.23,23,warm)),
+          '三角形の3つの内角を色で表示。','色のついた3つの角に注目。','破線と底辺は平行。同じ色の角は等しく、上に並べると180°。');
       case 23:{
         let s=rect;
         for(const [x,y,t] of [[82,27,90],[238,27,0],[238,109,270],[82,109,180]]){
@@ -552,14 +627,19 @@
         if(!destination[u])return null;
         const [a,b]=destination[u];
         const dy=Math.max(0,b,y),low=Math.min(0,b,y),r=Math.min(22,88/(dy-low),121/Math.max(x,Math.abs(a)));
-        const origin=68+(dy+low)*r/2,pt=(p,t)=>[148+p*r,origin-t*r];
+        const origin=u===59?80:68+(dy+low)*r/2,pt=(p,t)=>[148+p*r,origin-t*r];
         let s='';
         for(let p=-Math.floor(125/r);p<=Math.floor(125/r);p++)s+=line(148+p*r,15,148+p*r,121,tint,1.2);
         for(let t=-Math.floor((120-origin)/r);t<=Math.floor((origin-15)/r);t++)s+=line(20,origin-t*r,276,origin-t*r,tint,1.2);
         s+=arrow(16,origin,286,origin,u===60?mint:ink,1.9)+arrow(148,123,148,12,u===61?mint:ink,1.9)+
           tag(302,origin,'x')+tag(134,18,'y')+dot(...pt(x,y),blue);
-        if(solved||u<58)s+=arrow(...pt(x,y),...pt(a,b),warm,2.5)+dot(...pt(a,b),warm);
-        return out(s,'1目盛り1の座標平面。青い出発点は（'+x+'，'+y+'）。','1目盛りは1。青が出発点。','移動先はオレンジ。横がx座標、縦がy座標。');
+        const rotation=u===58||u===59;
+        if(solved&&rotation){
+          const t=u===58?90:180;
+          s+=path(arc(148,origin,x*r,0,t-7),warm)+arrow(...at(148,origin,x*r,t-7),...pt(a,b),warm)+dot(...pt(a,b),warm);
+        }else if(solved||u<58)s+=arrow(...pt(x,y),...pt(a,b),warm,2.5)+dot(...pt(a,b),warm);
+        return out(s,'1目盛り1の座標平面。青い出発点は（'+x+'，'+y+'）。','1目盛りは1。青が出発点。',
+          (rotation?'原点との距離を変えずに回転。':'横がx座標、縦がy座標。')+'移動先は（'+a+'，'+b+'）。');
       }
       case 45:case 71:case 73:case 74:case 81:case 84:case 86:case 89:case 90:{
         const s=line(92,68,228,68)+dot(92,68)+dot(228,68)+tag(76,69,'A')+tag(245,69,'B')+

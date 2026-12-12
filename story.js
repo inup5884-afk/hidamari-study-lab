@@ -26,9 +26,11 @@
  const books=[first,...Vol234,...Vol567,...Vol8910,...Vol111213,...Vol141516,...Vol171819,...Vol20,...Vol21,...Vol22];
  window.SchoolBookTitles=Object.fromEntries(books.map(b=>[b.hero,b.title]));
  const forkFor=b=>window.SchoolForks?.[b.hero];
+ const council=window.CouncilEpisode;
+ const inDuel=()=>!!council&&book===council;
  let inFork=false;
  const chapter=n=>inFork&&n>=2?forkFor(book).chapters[n-2]:book.chapters[n];
- const pathTitle=()=>volume(book)+(inFork?' 別編':'');
+ const chapterTitle=n=>inDuel()?'生徒会対決　'+(n===4?'最終戦':'第'+(n+1)+'戦'):volume(book)+(inFork?' 別編':'')+' ・ 第'+(n+1)+'話';
  const endingsFor=b=>[...b.ends,...(forkFor(b)?.ends||[])];
  const seenFor=b=>{
    const ends=records[b.hero]?.ends;
@@ -57,7 +59,7 @@
    ask.setAttribute('aria-label','物語を閉じますか？');
    ask.style.cssText='width:min(82vw,320px);margin:auto;padding:18px;box-sizing:border-box';
    add('strong','物語を閉じますか？','',ask);
-   add('p',answers.length+' / 20問 回答済み。今閉じると、次回は第1話からです。','',ask);
+   add('p',answers.length+' / 20問 回答済み。今閉じると、次回は'+(inDuel()?'第1戦':'第1話')+'からです。','',ask);
    button('物語を続ける',()=>ask.close(),'primary',ask);
    button('閉じてホームへ',()=>{ask.close();modal.close()},'',ask);
    ask.onclose=()=>ask.remove();
@@ -114,6 +116,7 @@
    return el;
  }
  function frame(title,game=false){
+   modal.classList.toggle('in-duel',inDuel());
    modal.classList.remove('reading');modal.replaceChildren();header=add('header','','',modal);
    add('span',title,'',header);button('閉じる',leave,'',header);
    if(game){
@@ -121,7 +124,10 @@
      const label=misses>=10?'挑戦失敗':hits>=11?(answers.length===20?'結末を読むと記録':'合格ライン達成！'):misses===9?'次にミスすると失敗！':'あと'+(10-misses)+'回のミスで失敗';
      const box=add('div','','risk'+(misses>=8&&hits<11?' danger':''),header);box.setAttribute('role','status');
      box.innerHTML='<div><span>'+answers.length+'/20問・'+hits+'正解</span><strong>'+label+'</strong></div><div aria-hidden="true">'+Array.from({length:10},(_,i)=>'<i class="'+(i<misses?'used':'')+'"></i>').join('')+'</div>';
-     if(answers.length<8&&forkFor(book)&&!api.forkAvailable(state,book.hero)){
+     if(inDuel()){
+       box.querySelector('span').textContent='自分 '+hits+' 対 '+misses+' 生徒会';
+       box.querySelector('strong').textContent=misses>=10?'敗退':hits>=11?(answers.length===20?'結末を読むと記録':'勝利確定！'):misses===9?'次のミスで敗退！':'あと'+(10-misses)+'ミスで敗退';
+     }else if(answers.length<8&&forkFor(book)&&!api.forkAvailable(state,book.hero)){
        const need=api.forkTarget-hits;
        add('div',need<=0?'✦ 別編の条件達成！ 第2話の後で選べます':need>8-answers.length?'✦ この巻をクリアして別編を解放しよう':'✦ 第2話までにあと'+need+'問正解で別編解放','',box);
      }
@@ -136,7 +142,173 @@
  function volume(b){return '第'+(books.indexOf(b)+1)+'巻'}
  // Break the narrow cover titles at a phrase boundary. The text itself stays intact.
  const coverBreaks=['放課後、','朝七時、','アイリスと','最後の一冊は','返却日は','笑わない','八番レーン','氷のエースと','委員長の','','セリーヌと','ノワールの','エトワールの','','','青い傘の','赤い竜の','雲の上の','雨を聴く','会長の最後の','ソルと','明日の私に'];
+ // A standalone challenge. Keep its record, route and ending ids outside
+ // the numbered volumes; the reading controls and partner notes are shared.
+ function councilTile(){
+   if(!council)return;
+   const available=api.councilOpen(state);
+   const tile=button('',councilIntro,'council-tile');
+   tile.id='councilOpen';
+   tile.disabled=!available;
+   add('small','番外編　生徒会対決','',tile);
+   add('strong',council.title,'',tile);
+   const best=state.councilMatch;
+   add('span',!available?'勉強Lv.5 ＋ 第1巻クリアで解放':best?'最高 '+best.score+' 点　結末 '+best.ends.length+' / 3':'5人の役員に挑む　›','',tile);
+ }
+ function councilIntro(){
+   load();
+   if(!api.councilOpen(state))return shelf();
+   book=council;inFork=false;
+   hero=preferred==='girl'?'girl':'cat';
+   partner='luna';
+   frame('番外編　／　生徒会対決');
+   const cover=add('div','','council-cover');
+   add('small','生徒会からの通告','',cover);
+   add('h2',council.title,'',cover);
+   add('p','放課後の自習室がなくなる。ルナと二人で、閉鎖を決めた生徒会に異議を申し立てよう。');
+   const line=add('div','','council-officers');
+   for(const ch of book.chapters){
+     const member=add('div','','',line);
+     member.append(stamp(ch.opponent));
+     add('span',name(ch.opponent),'',member);
+   }
+   add('div','全5戦・20問。正解でこちらに1点、ミスで生徒会に1点。11点で勝利、10回ミスで敗退です。','log');
+   button('生徒会に挑む',beginDuel).id='councilStart';
+   button('本棚に戻る',shelf,'');
+   if(state.councilMatch)proof();
+ }
+ function beginDuel(){
+   load();
+   if(api.currentGen()!==readingGen)return recordsChanged();
+   if(!api.councilOpen(state))return shelf();
+   answers=[];consulted.length=0;page=0;
+   attempting=true;
+   if(!historyGuard)guardAttempt();
+   read();
+ }
+ function councilFace(ch){
+   const badge=add('div','','council-face');
+   badge.append(stamp(ch.opponent));
+   add('span',ch.role+'　'+name(ch.opponent),'',badge);
+ }
+ // One worked diagram per round. Keep it off the question and hint pages.
+ function councilEvidence(key){
+   if(!key)return;
+   const row=(count,draw)=>Array.from({length:count},(_,i)=>draw(i)).join('');
+   const label=(x,y,txt,color='#273453')=>`<text x="${x}" y="${y}" fill="${color}">${txt}</text>`;
+   let alt,graphic;
+   switch(key){
+     case 'attendance':
+       alt='月曜から順に8、12、9、11、10人。平均の10人を破線で示す。';
+       graphic=[8,12,9,11,10].map((v,i)=>{
+         const x=24+i*43;
+         return `<rect x="${x-13}" y="${90-v*5}" width="26" height="${v*5}" rx="3" fill="#86dbce"/>`+
+           label(x,81,v)+label(x,108,'月火水木金'[i]);
+       }).join('')+`<path d="M4 40H229" stroke="#a62e43" stroke-width="2" stroke-dasharray="5 3"/>
+         <path d="M4 90H224" stroke="#33496b"/>`+label(259,34,'平均','#a62e43')+label(259,54,'10人','#a62e43');
+       break;
+     case 'lamps':
+       alt='ランプ6台の下に2席ずつ。全部で12席。';
+       graphic=row(6,i=>`<g transform="translate(${25+46*i} 12)">
+         <path d="M0 0V8" stroke="#273453" stroke-width="2"/>
+         <path d="M-9 19L-21 64H21L9 19" fill="#ffedb9"/>
+         <circle cy="19" r="5" fill="#eea420"/>
+         <path d="M-13 18Q0 -8 13 18Z" fill="#24796b" stroke="#195a50"/>
+         <g fill="#3e4c80"><rect x="-18" y="39" rx="4" width="16" height="19"/>
+         <rect x="2" y="39" rx="4" width="16" height="19"/></g></g>`)+label(140,99,'2席ずつ × 6台 ＝ 12席');
+       break;
+     case 'desks':
+       alt='窓際は4席。残る2列には2人組が2組ずつ座れる。';
+       graphic=label(51,26,'窓際の席')+label(51,62,'相談席')+label(51,94,'相談席')+
+         row(4,i=>`<rect x="${101+i*44}" y="9" width="37" height="23" rx="4" fill="#d4ddeb"/>`)+
+         row(4,i=>`<g transform="translate(${101+(i%2)*88} ${39+32*Math.floor(i/2)})">
+           <rect width="81" height="28" rx="7" fill="#d7f5ec" stroke="#297865"/>
+           <g fill="#217260"><circle cx="11" cy="14" r="5"/><circle cx="70" cy="14" r="5"/></g>
+           ${label(40,20,(i+1)+'組目','#19483b')}</g>`);
+       break;
+     case 'votes':
+       alt='青の18枚と黄色の12枚を合わせると、50枚中30枚が残したいと回答。';
+       graphic=[['青',18,20,'#649fe8'],['黄',12,30,'#f2bf50'],['計',30,50,'#5ac4b5']].map(([name,n,total,color],i)=>{
+         const y=i*32+12;
+         return label(15,y+16,name)+`<rect x="34" y="${y}" width="${total*3.25}" height="20" rx="3" fill="#dbe2ee"/>
+           <rect x="34" y="${y}" width="${n*3.25}" height="20" rx="3" fill="${color}"/>`+label(241,y+16,n+' / '+total);
+       }).join('');
+       break;
+     case 'rule':
+       alt='机に猫を出した人は、着席した人の一部。座っても猫を出さない人がいてよい。';
+       graphic=`<rect x="5" y="7" width="270" height="96" rx="20" fill="#eef1ff" stroke="#515889"/>
+          <rect x="26" y="42" width="228" height="47" rx="20" fill="#d4f6ec" stroke="#227265"/>`+
+          label(140,30,'着席した人')+label(140,71,'机に猫を出した人','#185745');
+       break;
+     default:return;
+   }
+   const el=add('div','','council-evidence');
+   el.innerHTML=`<svg viewBox="0 0 280 114" role="img" aria-label="${alt}" text-anchor="middle">${graphic}</svg>`;
+ }
+ function duelResult(q,ok,n,i,asked){
+   const failed=answers.filter(a=>!a).length>=10;
+   const ch=chapter(n);
+   councilFace(ch);
+   add('strong',ok?'正解　こちらに1点':'生徒会に1点',ok?'duel-good':'duel-miss');
+   add('div','正解　'+q.choices[q.answer]+'\n'+q.hint,'log');
+   councilEvidence(q.evidence);
+   if(failed){
+     add('h2','採決の結果、閉鎖が決定','council-loss');
+     add('p',council.failure,'novel');
+     button('第1戦から再挑戦',beginDuel).id='councilRetry';
+     button('本棚へ',shelf,'');
+     return;
+   }
+   add('p',afterAnswer(n,i),'novel');
+   if(asked)partnerReaction(n,i,ok,true,false);
+   if(i<3){button('次の問いへ',quiz);return}
+   const pts=answers.slice(-4).filter(Boolean).length;
+   const verdict=add('div','','duel-verdict');
+   add('strong','第'+(n+1)+'戦　'+pts+' 対 '+(4-pts)+'　'+(pts>2?'勝ち':pts===2?'引き分け':'負け'),'',verdict);
+   add('div',pts>2?ch.won:pts===2?ch.draw:ch.lost,'',verdict);
+   page=0;
+   if(n===4)button('結末を読む',finishDuel);
+   else button(n===3?'最終戦　会長に挑む':'第'+(n+2)+'戦へ',read);
+ }
+ function proof(){
+   const match=state.councilMatch;
+   const card=add('section','','council-proof');
+   add('small','ひだまり学園　／　生徒会対決','',card);
+   add('h2','自習室の鍵　勝利証','',card);
+   add('strong','最高 '+match.score+' 点　・　結末 '+match.ends.length+' / 3','',card);
+   council.ends.forEach(([title],index)=>add('div',match.ends.includes(index)?'✦ '+title:'◇ '+[11,15,19][index]+'点からの結末','',card));
+ }
+ async function finishDuel(){
+   const score=answers.filter(Boolean).length;
+   if(answers.length!==20||score<11)return;
+   const end=api.councilEnding(score);
+   const [title,...lines]=council.ends[end];
+   frame('採決');add('p','勝利証を記録しています…');
+   const seq=body;
+   let result;
+   try{result=await api.finishCouncil(score,readingGen)}catch{}
+   if(seq!==body||!modal.open)return;
+   if(result?.reason==='changed'||api.currentGen()!==readingGen)return recordsChanged();
+   if(!result?.ok){
+     frame('採決');add('p','勝利証を記録できませんでした。','warning');
+     button('保存し直す',finishDuel);button('本棚へ',shelf,'');return;
+   }
+   load();attempting=false;
+   function ending(i){
+     frame('生徒会対決　／　終章');
+     if(i<pagesFor(lines).length){
+       illustrated({title,scene:'夕暮れの自習室'},lines,i,ending,()=>ending(i+1),'勝利証へ');
+       return;
+     }
+     add('h2','勝利！　'+score+' 対 '+(20-score));
+     add('p',title);
+     proof();
+     button('本棚に戻る',shelf);
+   }
+   ending(0);
+ }
  function shelf(){
+   book=null;
    attempting=false;
    load();inFork=false;hero=preferred;frame('ひだまり学園　／　本棚');
    add('small','勉強 Lv.'+lv+'　　読了 '+books.filter(b=>api.storyClear(state,b.hero)).length+' / 22');
@@ -148,6 +320,7 @@
      add('strong',volume(next)+'・第1話「'+next.chapters[0].title+'」','',entry);
      add('span','本編か別編をクリアすると、次の巻が開きます。','',entry);
    }else add('p','全22巻を読了！　別編や、まだ見ぬ結末を探そう。');
+   councilTile();
    const grid=add('div','','shelves');
    books.forEach((b,i)=>{
      const available=api.storyBookOpen(state,b.hero);
@@ -276,6 +449,10 @@
  ];
  function clueFor(ch,text,idx){
    const n=book.chapters.indexOf(ch);
+   if(inDuel()){
+     const slot=n<0?5:n;
+     return ['council',2,slot,['生徒会の封蝋と出席簿','ランプと予算の帳簿','通路に置かれた椅子','放課後の投書箱','生徒会の議場','夕焼けの自習室'][slot]];
+   }
    if(n<0)return null;
    if(book===first){
      const scene=[
@@ -321,7 +498,9 @@
    const panel=add('div','','reading-panel');
    const tag=add('div','','speaker',panel);
    if(partnerPage&&idx===pages.length-1)tag.append(stamp(partner),name(partner)+'の手がかり帳');
-   else tag.append(stamp(book.hero),inFork?forkFor(book).title:name(book.hero)+'の物語');
+   else if(inDuel()){
+     tag.append(stamp(ch.opponent||partner),ch.opponent?'対戦相手　'+ch.role+' '+name(ch.opponent):'ルナと迎えた結末');
+   }else tag.append(stamp(book.hero),inFork?forkFor(book).title:name(book.hero)+'の物語');
    const paragraph=add('p',text,'novel',panel);
    paragraph.setAttribute('aria-live','polite');
    const nav=add('div','','turn',panel);
@@ -337,11 +516,11 @@
  function read(){
    const n=answers.length/4,ch=chapter(n),pages=[...ch.pages];
    if(!inFork&&book===first&&n>=2)pages.splice(n===2?2:1,0,NovelRoutes[route][n-2+(n===4?side:0)]);
-   const note=partnerNote(n);
+   const note=inDuel()?'':partnerNote(n);
    if(note)pages.push('「'+note+'」'+(!n?'\n謎に迷ったら「'+name(partner)+'に相談」をタップ。':''));
    readingPages=pages;
-   frame(pathTitle()+' ・ 第'+(n+1)+'話',true);
-   illustrated(ch,pages,page,i=>{page=i;read()},quiz,'二人で謎を解く',!!note);
+   frame(chapterTitle(n),true);
+   illustrated(ch,pages,page,i=>{page=i;read()},quiz,inDuel()?'反論する':'二人で謎を解く',!!note);
  }
  // 各巻とも本編の第1〜5話、別編の第3〜5話。各行は出題順で、選択肢のシャッフルに依存しない。
  const partnerClues={
@@ -619,6 +798,10 @@
    pairLine(replies[(n+i)%replies.length]);
  }
  function afterAnswer(n,i){
+   if(inDuel()){
+     const q=chapter(n).questions[i];
+     return !answers[n*4+i]&&q.miss?q.miss:q.next;
+   }
    const text=book===first&&!inFork&&i?NovelBeats[n*3+i-1][Number(answers[n*4+i])]:chapter(n).questions[i].next;
    return prose(text);
  }
@@ -632,7 +815,7 @@
      help.setAttribute('aria-expanded',String(!hint.hidden));
      if(hint.hidden)return;
      ask();
-     const clue=partnerClues[book.hero]?.[inFork&&n>=2?n+3:n]?.[i];
+     const clue=inDuel()?chapter(n).questions[i].clue:partnerClues[book.hero]?.[inFork&&n>=2?n+3:n]?.[i];
      hint.textContent='「'+(clue||'一つずつ当てはめて、今の場面と合うか確かめてみよう。')+'」';
      hint.scrollIntoView({block:'nearest'});
    },'pair-help',tools);
@@ -657,9 +840,10 @@
  }
  function quiz(){
    const n=Math.floor(answers.length/4),i=answers.length%4,ch=chapter(n),q=ch.questions[i];
-   frame(pathTitle()+' ・ 第'+(n+1)+'話',true);
+   frame(chapterTitle(n),true);
    add('small',ch.title+'　／　'+(answers.length+1)+'問目');
-   if(i===0)add('small','　'+ch.scene);
+   if(inDuel())councilFace(ch);
+   else if(i===0)add('small','　'+ch.scene);
    else add('div',ch.questions[i-1].next,'log');
    add('h2',q.q);
    const order=q.choices.map((_,idx)=>idx);
@@ -726,7 +910,8 @@
  }
  function answer(q,ok,n,i,asked){
    consulted.push(asked);
-   answers.push(ok);frame(pathTitle()+' ・ 第'+(n+1)+'話',true);
+   answers.push(ok);frame(chapterTitle(n),true);
+   if(inDuel())return duelResult(q,ok,n,i,asked);
    add('div',(ok?'正解':'おしい！ 正解は')+'　'+q.choices[q.answer]+'　'+q.hint,'log');
    const failed=answers.filter(x=>!x).length>=10;
    partnerReaction(n,i,ok,asked,failed);
@@ -771,6 +956,7 @@
    const justUnlocked=forkFor(book)&&!api.forkAvailable(state,book.hero);
    const was=unlocked(book.hero);
    const nextBook=books[selected+1];
+   const opensCouncil=council&&book===first&&!api.councilOpen(state);
    const opensNext=nextBook&&!api.storyBookOpen(state,nextBook.hero);
    frame('終章');add('p','読了証を記録中…');
    const seq=body;
@@ -782,7 +968,7 @@
    if(result?.ok)attempting=false;
    load();
    function ending(i){
-     frame(pathTitle()+'　／　終章');
+     frame(volume(book)+(inFork?' 別編':'')+'　／　終章');
      if(i<pagesFor(lines).length){
        illustrated({title,scene:chapter(4).scene},lines,i,ending,()=>ending(i+1),'読了証へ');return;
      }
@@ -804,6 +990,10 @@
          button(volume(nextBook)+'を開く',()=>{
            selected++;book=nextBook;hero=preferred;inFork=false;detail();
          },'primary next-volume',note);
+       }
+       if(opensCouncil&&api.councilOpen(state)){
+         add('strong','番外編「生徒会対決」が解放されました！').setAttribute('role','status');
+         councilTile();
        }
        if(justUnlocked){
          const note=forkNotice(body,'新しい物語が解放されました！');

@@ -478,13 +478,12 @@
       const needed=mostMissedItemIds(state,5,{packs:index});
       Object.assign(reportState.itemCatalog,await fetchAnalysisCatalog(index,needed,controller.signal,3));
       if(renderId!==myRecordRenderId||$('myRecordScreen').hidden)return;
-      renderMyRecord($('myRecordContent'),reportState,{packs:index,subjects:subjectIndex.subjects},localDay(new Date()),{experience:readExperienceTotal()});
+      const exam=StudyProgress.examView(reportState);
+      const next=Object.entries(StudyProgress.entranceGoals).find(([,n])=>n>exam.total);
+      renderMyRecord($('myRecordContent'),reportState,{packs:index,subjects:subjectIndex.subjects},localDay(new Date()),{
+        experience:readExperienceTotal(),exam,nextName:next?Wardrobe.name(next[0]):'',nextRemaining:next?next[1]-exam.total:0
+      });
       const header=$('myRecordContent').querySelector('.mr-header');
-      if(header){
-        const label=document.createElement('p');
-        label.textContent='勉強 Lv.'+readExperienceTotal().level+'　受験 Lv.'+StudyProgress.examView(reportState).level;
-        header.append(label);
-      }
       if(header)addStamp(header,reportState.experienceTotal?'star':'hello');
       if(Object.values(reportState.itemCatalog).some(item=>item.missing)){const retry=document.createElement('button');retry.id='myRecordRetryButton';retry.type='button';retry.className='secondary';retry.textContent='もういちど よみこむ';retry.addEventListener('click',()=>void openMyRecord(myRecordReturnTarget,true));$('myRecordContent').append(retry)}
     }catch(error){
@@ -1913,6 +1912,10 @@
     setText($('resultCount'),mode==='spelling'?`${score}語完成`:`${score}問正解`);
     setText($('resultDetail'),mode==='spelling'?`\u30df\u30b9 ${wrong}\u8a9e \u00b7 \u6700\u9577\u30b3\u30f3\u30dc ${bestCombo}\u30d1\u30fc\u30c4`:`\u6b63\u89e3 ${score}\u554f \u00b7 \u30df\u30b9 ${wrong}\u554f \u00b7 \u6700\u9577\u30b3\u30f3\u30dc ${bestCombo}\u554f`);
     const run=makeRunRecord();
+    const percent=run.answered?Math.round(100*score/run.answered):0;
+    $('resultCount').style.setProperty('--rate',percent+'%');
+    $('resultCount').textContent=score+' / '+run.answered+(mode==='spelling'?' 語完成':' 問正解');
+    $('resultCount').dataset.rate=percent+'%';
     starsBeforeRun=packStars(selectedPack,progressRead);
     totalStarsBeforeRun=totalPackStars(progressRead);
     renderResultPackStars(starsBeforeRun,false);

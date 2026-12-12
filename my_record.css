@@ -506,3 +506,69 @@
 .my-record-back{position:static;flex:0 0 auto;width:min(100%,600px);min-width:92px;min-height:48px;margin:0;background:#776249}
 .my-record-screen .mr-root{padding-top:6px}
 @media(orientation:landscape) and (max-height:500px){.my-record-screen{padding:5px}.my-record-card{width:min(100%,920px);padding:7px 12px}.my-record-screen .my-record-back{width:min(100%,920px);min-height:48px}}
+
+/* Record notebook: a quick daily summary followed by the two level tracks. */
+#game #myRecordScreen .mr-root {
+  max-width: 540px;
+  padding: 4px 2px 32px;
+  color: #173e3b;
+}
+#game #myRecordScreen .mr-header {
+  margin-bottom: 12px;
+  background: #fff !important;
+  border-color: #173e3b;
+  box-shadow: 0 4px 0 #93ddc8;
+}
+#game #myRecordScreen .mr-title { color: #173e3b; font-size: clamp(22px, 6vw, 30px); }
+#game #myRecordScreen .mr-lead { color: #4d7069; font-size: 13px; }
+#game #myRecordScreen .mr-today,
+#game #myRecordScreen .mr-experience,
+#game #myRecordScreen .mr-section {
+  margin: 0 0 12px;
+  padding: 14px;
+  border: 2px solid #173e3b;
+  border-radius: 18px;
+  background: #fff !important;
+  box-shadow: 0 4px 0 #bfe6d8;
+}
+#game #myRecordScreen .mr-today-title,
+#game #myRecordScreen .mr-section-title {
+  margin: 0 0 9px;
+  color: #173e3b;
+  font-size: 18px;
+  font-weight: 900;
+}
+#game #myRecordScreen .mr-today-stats { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
+#game #myRecordScreen .mr-today .mr-stat {
+  padding: 8px 5px;
+  border: 0;
+  border-radius: 12px;
+  background: #e1f9ed;
+}
+#game #myRecordScreen .mr-today .mr-stat:nth-child(2) { background: #fff1c7; }
+#game #myRecordScreen .mr-today .mr-stat-label { color: #315b55; font-size: 12px; }
+#game #myRecordScreen .mr-today .mr-stat-main { margin: 2px 0 0; color: #173e3b; font-size: 24px; }
+#game #myRecordScreen .mr-today .mr-stat-sub { display: none; }
+#game #myRecordScreen .mr-experience { background: #e5f9ee !important; }
+#game #myRecordScreen .mr-exam { background: #e6f2ff !important; box-shadow: 0 4px 0 #9bccea; }
+#game #myRecordScreen .mr-experience-label { color: #315b55; font-size: 14px; }
+#game #myRecordScreen .mr-experience-value { color: #173e3b; font-size: 29px; }
+#game #myRecordScreen .mr-experience-total,
+#game #myRecordScreen .mr-experience-next { color: #315b55; font-size: 13px; }
+#game #myRecordScreen .mr-experience-meter { height: 12px; margin: 8px 0 5px; border-color: #173e3b; }
+#game #myRecordScreen .mr-experience-fill { background: #08b993; }
+#game #myRecordScreen .mr-exam .mr-experience-fill { background: #488fd8; }
+#game #myRecordScreen .mr-character-goal {
+  margin: 9px 0 0;
+  padding: 8px 10px;
+  border: 1px solid #d6b866;
+  border-radius: 10px;
+  background: #fff3c8;
+  color: #493d19;
+  font-size: 13px;
+  font-weight: 900;
+}
+#game #myRecordScreen .mr-tabs { gap: 6px; margin: 16px 0 10px; }
+#game #myRecordScreen .mr-tab-btn { min-height: 44px; border: 2px solid #173e3b; border-radius: 12px; background: #fff; color: #173e3b; font-size: 13px; font-weight: 900; }
+#game #myRecordScreen .mr-tab-btn[aria-selected="true"] { background: #78e3c4; box-shadow: 0 3px 0 #11ae90; }
+#game #myRecordScreen .mr-tab-btn:focus-visible { outline: 3px solid #e99500; outline-offset: 2px; }

@@ -472,6 +472,16 @@ export function renderMyRecord(container, state, packIndex, today, options = {})
   header.append(el('p', 'mr-lead', 'あそんだぶんが ここに のこるよ。ゆっくり 見てね。'));
   root.append(header);
 
+  const recordSummary = buildRecordSummary(daily, packMap, safeToday);
+  const todaySum = summaryRange(recordSummary, safeToday, safeToday);
+  const todayCard = el('section', 'mr-today');
+  todayCard.append(el('h2', 'mr-today-title', 'きょうの がんばり'));
+  const todayStats = el('div', 'mr-today-stats');
+  todayStats.append(statBlock('こたえた', `${todaySum.answered}問`, ''));
+  todayStats.append(statBlock('せいかい', `${todaySum.correct}問`, ''));
+  todayCard.append(todayStats);
+  root.append(todayCard);
+
   const experience = isObject(options.experience) ? options.experience : null;
   if (experience) {
     const level = safeInt(experience.level, 1);
@@ -484,7 +494,7 @@ export function renderMyRecord(container, state, packIndex, today, options = {})
     card.setAttribute('aria-label', '\u3051\u3044\u3051\u3093\u3061\u3068\u30ec\u30d9\u30eb');
     const top = el('div', 'mr-experience-top');
     const levelBlock = el('div', 'mr-experience-level');
-    levelBlock.append(el('p', 'mr-experience-label', '\u3044\u307e\u306e\u30ec\u30d9\u30eb'));
+    levelBlock.append(el('p', 'mr-experience-label', '勉強レベル'));
     levelBlock.append(el('p', 'mr-experience-value', `Lv. ${level}`));
     top.append(levelBlock, el('p', 'mr-experience-total', `\u3051\u3044\u3051\u3093\u3061 ${total.toLocaleString()} XP`));
     card.append(top);
@@ -504,7 +514,34 @@ export function renderMyRecord(container, state, packIndex, today, options = {})
     root.append(card);
   }
 
-  const recordSummary = buildRecordSummary(daily, packMap, safeToday);
+
+  const exam = isObject(options.exam) ? options.exam : null;
+  if (exam) {
+    const level = safeInt(exam.level, 1), total = safeInt(exam.total);
+    const inLevel = safeInt(exam.inLevel), toNext = safeInt(exam.toNext), remaining = safeInt(exam.remaining);
+    const card = el('section', 'mr-experience mr-exam');
+    card.setAttribute('aria-label', '高校入試レベル');
+    const top = el('div', 'mr-experience-top');
+    const block = el('div', 'mr-experience-level');
+    block.append(el('p', 'mr-experience-label', '高校入試レベル'), el('p', 'mr-experience-value', `Lv. ${level}`));
+    top.append(block, el('p', 'mr-experience-total', `せいかい ${total.toLocaleString()}問`));
+    const meter = el('div', 'mr-experience-meter');
+    meter.setAttribute('role', 'progressbar');
+    meter.setAttribute('aria-label', 'つぎの入試レベルまで');
+    meter.setAttribute('aria-valuemin', '0'); meter.setAttribute('aria-valuemax', String(toNext || 1));
+    meter.setAttribute('aria-valuenow', String(toNext ? Math.min(inLevel, toNext) : 1));
+    const fill = el('span', 'mr-experience-fill');
+    fill.style.width = `${toNext ? Math.min(100, inLevel / toNext * 100) : 100}%`;
+    meter.append(fill);
+    card.append(top, meter, el('p', 'mr-experience-next', `つぎのレベルまで あと ${remaining.toLocaleString()}問`));
+    if (typeof options.nextName === 'string' && options.nextName) {
+      const goal = el('p', 'mr-character-goal');
+      const remainingGoal = safeInt(options.nextRemaining);
+      goal.textContent = `次のキャラ「${options.nextName}」まで あと ${remainingGoal.toLocaleString()}問`;
+      card.append(goal);
+    }
+    root.append(card);
+  }
   const legacyCompletions = legacyCompletedSongCount(state);
   if (!recordSummary.playDates.length && !(isObject(itemProgress) && Object.keys(itemProgress).length)) {
     const empty = el('section', 'mr-section mr-empty');
@@ -512,14 +549,12 @@ export function renderMyRecord(container, state, packIndex, today, options = {})
       ? `日ごとの きろくは この版から です。前の きろく: ${legacyCompletions}曲 完走`
       : 'まだ きろくが ありません。あそぶと ここに たまるよ'));
     root.append(empty);
-    container.append(root);
-    return;
   }
 
   const playDates = recordSummary.playDates;
   const streak = currentStreak(playDates, safeToday);
   const start7 = weekStartMonday(safeToday);
-  const todaySum = summaryRange(recordSummary, safeToday, safeToday);
+
   const weekSum = recordSummary.byWeek.get(start7)?.total || { answered: 0, correct: 0 };
   const thisWeekBySub = recordSummary.byWeek.get(start7)?.bySubject || new Map();
   const due = reviewDueCount(itemProgress, safeToday, packIndex);

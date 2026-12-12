@@ -1513,7 +1513,7 @@ export function renderParentReport(container, state, packIndex, today) {
   grid.append(statCard('この30日', `${w30.answered}問`, formatRate(w30.answered, w30.correct)));
   summary.append(grid);
   summary.append(el('p', 'pr-compare', compareWeeksMessage(thisWeek, lastWeek)));
-  root.append(summary);
+  root.append(summary, entranceTrend(daily,safeToday));
 
   const strengthSec = el('section', 'pr-section pr-strength');
   strengthSec.append(el('h2', 'pr-section-title', 'つよみ と のびしろ'));
@@ -1706,4 +1706,52 @@ export function renderParentReport(container, state, packIndex, today) {
   renderParentWeakSection(root,state,state.itemCatalog||{},safeToday,packIndex);
 
   container.append(root);
+}
+
+function entranceTrend(daily,today){
+  const box=el('section','pr-section pr-exam-trend');
+  box.append(el('h2','pr-section-title','高校入試の正答率'),el('p','pr-caption','直近7日間 ・ 解答のない日は空白'));
+  const chart=el('div','exam-plot'),readout=el('p','exam-focus','まだ入試の解答がありません');
+  readout.setAttribute('aria-live','polite');
+  const ns='http://www.w3.org/2000/svg',svg=document.createElementNS(ns,'svg');
+  svg.setAttribute('viewBox','0 0 280 100');svg.setAttribute('preserveAspectRatio','none');svg.setAttribute('aria-hidden','true');
+  chart.append(svg);
+  let d='',previous=false,latest;
+  for(let i=0;i<7;i++){
+    const day=addDays(today,i-6),label=Number(day.slice(5,7))+'/'+Number(day.slice(8));
+    let n=0,c=0;
+    for(const [id,row] of Object.entries(daily[day]||{})){
+      if(id.includes('nyushi_')){n+=row.answered||0;c+=row.correct||0}
+    }
+    const col=el('button','exam-day');col.type='button';
+    col.append(el('span','',label));chart.append(col);
+    if(!n){col.disabled=true;previous=false;continue}
+    const rate=Math.round(100*c/n);
+    d+=(previous?'L':'M')+(20+i*40)+' '+(100-rate)+' ';previous=true;
+    col.style.setProperty('--point',(100-rate)+'%');
+    const detail=label+'　'+n+'問中 '+c+'問正解（'+rate+'%）';
+    col.setAttribute('aria-label',detail);
+    col.onclick=()=>{
+      for(const btn of chart.querySelectorAll('button'))btn.setAttribute('aria-pressed',String(btn===col));
+      readout.textContent=detail;
+    };
+    latest=col;
+  }
+  const path=document.createElementNS(ns,'path');path.setAttribute('d',d);path.setAttribute('stroke','#007d78');path.setAttribute('stroke-width','3');path.setAttribute('fill','none');svg.append(path);
+  latest?.click();
+  const calc=el('details','mock-score');
+  calc.append(el('summary','','模試の推定偏差値を計算'));
+  calc.append(el('p','','同じ模試・教科の数値を入力してください。入力内容は保存されません。'));
+  const inputs=['本人の得点','平均点','標準偏差'].map(name=>{
+    const label=el('label','',name),field=el('input','');
+    field.type='number';field.min='0';field.step='any';field.inputMode='decimal';
+    label.append(field);calc.append(label);return field;
+  });
+  const result=el('output','','推定偏差値　—');calc.append(result);
+  calc.oninput=()=>{
+    const [score,mean,sd]=inputs.map(f=>f.valueAsNumber);
+    result.textContent='推定偏差値　'+(score>=0&&mean>=0&&sd>0&&Number.isFinite((score-mean)/sd)?(50+10*(score-mean)/sd).toFixed(1):'—');
+  };
+  box.append(chart,readout,calc);
+  return box;
 }

@@ -54,7 +54,10 @@
   let missionBonusBeforeRun=false,missionCelebratePending=false;
   const navSession=`${Date.now()}-${Math.random().toString(36).slice(2)}`;
   let navScreen='subjects',navDepth=0,navReturning=false,navResumePopPending=false,navRestoreStartBeforePause=false,navHistoryRestorePending=false,navIgnoreStaleForward=false,navSelectorGeneration=0;
-  function navState(screen,depth=navDepth){return {studyLabNav:true,session:navSession,screen,depth,selectorGeneration:navSelectorGeneration}}
+  // The illustrated menus share the existing subject selector's history anchor.
+  // A run can still return to its originating list by going back navDepth steps.
+  let menu={page:'titleMenu',filter:'all',subject:''};
+  function navState(screen,depth=navDepth){return {studyLabNav:true,menu,session:navSession,screen,depth,selectorGeneration:navSelectorGeneration}}
   function pushNav(screen){navDepth++;navScreen=screen;screenBackButton.hidden=screen==='subjects';root.classList.toggle('has-screen-back',screen!=='subjects');history.pushState(navState(screen),'')}
   history.replaceState(navState('subjects',0),'',location.pathname+location.search);
   const question=$('question'),answer=$('answer'),feedback=$('feedback'),answerReveal=$('answerReveal'),previousAnswer=$('previousAnswer'),previousAnswerText=$('previousAnswerText'),audioNotice=$('audioNotice'),panel=document.querySelector('.panel'),timeoutBadge=$('timeoutBadge');
@@ -73,8 +76,7 @@
   const SMALL_CHEER={durationMs:480,liftPx:10,peakAt:.4};
   let smallCheerAnimation=null,smallCheerPending=0;
   let items=[],shortPackItems=[],chart,wordPool=[],runItems=[],currentWord=null,currentPackItem=null,packData=null,selectedPack=null,subjectIndex=null,subjectIndexPromise=null,selectionAbort=null,selectionSerial=0,migrationReady=false;
-  let subjectCatalog=null,subjectFilter='all',subjectReturnPosition=null,renderedSearchQuery='';
-  const expandedSubjects=new Set();
+  let subjectCatalog=null,subjectReturnPosition=null,renderedSearchQuery='';
   let visibleChoiceValues=[];
   let visibleChoiceDisplays=[];
   let allocationProbeTarget='',allocationProbeSink=[];
@@ -87,6 +89,15 @@
   let questionHintUsed=false,hintEliminatedIndex=-1;
   let songStart=0,songResumeAt=0,songResumeBeat=0,lastBeat=0,answerDeadline=0,wordSlotStart=0,chunkStart=0;
   let studyPace='rhythm',jikkuriHold=false,jikkuriHoldBeat=0,jikkuriHoldGen=0,jikkuriResuming=false,jikkuriAudioPromise=Promise.resolve(true),paceCategory='regular';
+  let jikkuriReview=null;
+  const jikkuriNextButton=document.createElement('button');
+  jikkuriNextButton.type='button';
+  jikkuriNextButton.className='jikkuri-next';
+  jikkuriNextButton.hidden=true;
+  jikkuriNextButton.addEventListener('click',()=>{
+    if(root.dataset.state==='playing'&&jikkuriReview)jikkuriReview.until=0;
+  });
+  root.querySelector('.choices').append(jikkuriNextButton);
   let countdownRedBeat=null,countdownYellowBeat=null,countdownCueDeadline=-1;
   let timer=0,finishTimer=0,barResumeTimer=0,frame=0,lastFrame=0,drawCount=0,renderCalls=0,tickCalls=0,lastProgress=-1,renderActive=false,idleSettleTimer=0;
   let pendingItemAttempts=[],itemAttemptFlushTimer=0,itemAttemptFlushPromise=null;
@@ -828,7 +839,10 @@
     if(now-lastFrame>=33.333){let dt=(now-lastFrame)/1000;if(lastFrame===0)dt=0;lastFrame=now;if(dt>.1)dt=.1;if(mixer)mixer.update(dt);if(renderer&&scene){renderer.render(scene,camera);drawCount++}}
     frame=requestAnimationFrame(render);
   }
-  function startRender(){if(renderActive)return;renderActive=true;lastFrame=0;frame=requestAnimationFrame(render)}
+  function startRender(){
+    // Question screens have no visible 3D scene. The quiz clock runs independently.
+    if(root.dataset.state==='playing'||retryAnswerActive||renderActive)return;
+    renderActive=true;lastFrame=0;frame=requestAnimationFrame(render)}
   function stopRender(){renderActive=false;if(frame){cancelAnimationFrame(frame);frame=0}}
   function cancelFinishCheer(){
     finishCheerSerial++;if(finishCheerTimer){clearTimeout(finishCheerTimer);finishCheerTimer=0}finishCheerPending=false;
@@ -1292,7 +1306,7 @@
       const b=choiceButtons[i],choice=choices[i];b.hidden=!choice;
       if(!choice){b.disabled=true;continue}
       const v=String(choice.display);visibleChoiceValues[i]=choice.value;visibleChoiceDisplays[i]=v;
-      b.className='choice';b.disabled=false;b.style.setProperty('--fall-time',fall+'s');
+      b.className='choice';b.disabled=false;b.removeAttribute('aria-disabled');b.style.setProperty('--fall-time',fall+'s');
       if(b.textContent!==v){b.textContent=v;b.lang=/^[A-Za-z][A-Za-z -]*$/.test(v)?'en':'ja'}
       b.dataset.index=String(i);b.setAttribute('aria-label',`選択肢 ${i+1}: ${v}`);
     }
@@ -1357,6 +1371,7 @@
   function openQuestion(index){
     if(ended||index>=questionLimit)return;
     questionIndex=index;root.dataset.question=String(questionIndex);
+    setText($('rhythmCount'),`${index+1} / ${questionLimit}`);
     if(mode!=='spelling'){setText(answer,'');clearAnswerReveal()}
     if(mode==='math100')openMath();else if(mode==='singlePack'){activeQuestion=true;answerDeadline=(questionIndex+1)*questionStep;paintChoices(singlePackQuestion(),answerDeadline)}else spellingWord();
     expireAnswerReveals(performance.now());
@@ -1486,26 +1501,32 @@
     panel.dataset.timeoutFlash=timeout&&mode!=='spelling'?'1':'';
     setText(feedback,timeout?'':text);
   }
-  async function select(index){
+  function select(index){
     if(retryAnswerActive)return void selectRetryAnswer(index);
     if(root.dataset.state!=='playing'||ended||!activeQuestion||index<0||index>=visibleChoiceValues.length)return;
     if(choiceButtons[index]?.classList.contains('hint-eliminated'))return;
     if(!isJikkuriPace()&&songPosition()>=answerDeadline){missCurrent(true);return}
-    const b=choiceButtons[index],answerRun=runToken,answerItem=currentPackItem,answerQuestion=questionIndex,answerCorrect=currentCorrect;
+    const b=choiceButtons[index],correct=valueAtPositionIsCorrect(visibleChoiceValues,index,currentCorrect);
     activeQuestion=false;stopCountdownSfx();freezeQuestionTimer();for(const c of choiceButtons)c.disabled=true;updateChoiceHintButton();
-    if(isJikkuriPace()){
-      await endJikkuriHold();
-      if(root.dataset.state!=='playing'||ended||runToken!==answerRun||currentPackItem!==answerItem||questionIndex!==answerQuestion)return;
-    }
-    if(valueAtPositionIsCorrect(visibleChoiceValues,index,answerCorrect)){
-      playFeedbackSfx('correct');
+    const jikkuri=isJikkuriPace(),kind=correct?'correct':'wrong';
+    if(jikkuri){
+      const review={beat:songPosition(),nextChunk:-1,until:correct?performance.now()+650:Infinity};
+      jikkuriReview=review;
+      void endJikkuriHold().then(()=>{
+        if(jikkuriReview===review)playFeedbackSfx(kind);
+      });
+    }else playFeedbackSfx(kind);
+    if(correct){
       combo++;bestCombo=Math.max(bestCombo,combo);updateScore();setFeedback('○ 正解');b.classList.add('correct');showJudgement('correct',b);
       if(window.QuizStage?.isActive())setRunOrQuizIdle();
       else if(combo>=5&&combo%5===0)celebrateCombo();else playSmallCheer();
       if(mode==='spelling'){
         const next=Number(question.dataset.nextChunk)+1;
         const chunks=currentWord.sequence.parts.map(part=>part.answer);
-        if(next<chunks.length){setText(answer,chunks.slice(0,next).join('')+' · '+gradeName(currentWord.grade));openChunk(next)}
+        if(next<chunks.length){
+          setText(answer,chunks.slice(0,next).join('')+' · '+gradeName(currentWord.grade));
+          if(jikkuri)jikkuriReview.nextChunk=next;else openChunk(next);
+        }
         else{answered++;if(!wordCounted)queueDailyAttempt(!wordHadError);if(!wordHadError){score++;unlockedThisRun.add(currentWord.id)}wordCounted=true;setText(answer,currentWord.answer+' · '+gradeName(currentWord.grade));updateScore()}
       }else if(mode==='singlePack'){
         score++;answered++;unlockedThisRun.add(currentPackItem.id);queueItemAttempt(currentPackItem.id,true);speedGain=Math.min(opts.maxSpeedGain,combo*opts.successSpeedGain);updateScore();
@@ -1514,7 +1535,6 @@
         score++;answered++;queueDailyAttempt(true);speedGain=Math.min(opts.maxSpeedGain,combo*opts.successSpeedGain);updateScore();
       }
     }else{
-      playFeedbackSfx('wrong');
       b.classList.add('wrong');wordHadError=true;
       const correctIndex=visibleChoiceValues.indexOf(currentCorrect);
       if(correctIndex>=0&&choiceButtons[correctIndex])choiceButtons[correctIndex].classList.add('correct-answer');
@@ -1523,7 +1543,8 @@
         countWordMiss();setFeedback('× ミス');
       }else if(mode==='singlePack'){
         answered++;wrong++;combo=0;speedGain=0;noteRunMiss(currentPackItem.id);queueItemAttempt(currentPackItem.id,false);
-        const reveal=`正解: ${answerDisplay(currentPackItem)}${shortExplanation(currentPackItem)?' · '+shortExplanation(currentPackItem):''}`;
+        const explanation=jikkuri?fullExplanation(currentPackItem):shortExplanation(currentPackItem);
+        const reveal=`正解: ${answerDisplay(currentPackItem)}${explanation?' · '+explanation:''}`;
         setText(answer,reveal);setFeedback('× ミス');updateScore();
       }else{
         answered++;wrong++;combo=0;speedGain=0;queueDailyAttempt(false);setFeedback('× ミス');
@@ -1531,9 +1552,36 @@
         setText(answer,reveal);showAnswerReveal(reveal,`math:${questionIndex}`);updateScore();
       }
       setRunOrQuizIdle();
+      if(jikkuri){
+        jikkuriNextButton.textContent=questionIndex+1<questionLimit?'次の問題へ':'結果を見る';
+        jikkuriNextButton.hidden=false;
+        answer.scrollTop=0;
+        jikkuriNextButton.focus({preventScroll:true});
+      }
     }
   }
+  function advanceJikkuriReview(){
+    const review=jikkuriReview;
+    const restoreFocus=document.activeElement===jikkuriNextButton;
+    jikkuriNextButton.hidden=true;
+    if(review.nextChunk>=0){
+      review.beat=answerDeadline;
+      openChunk(review.nextChunk);
+      setFeedback('');
+    }else if(questionIndex+1<questionLimit){
+      review.beat=(questionIndex+1)*questionStep;
+      if(mode==='spelling')clearAnswerReveal();
+      openQuestion(questionIndex+1);
+    }else{
+      jikkuriReview=null;
+      finish();
+      return;
+    }
+    jikkuriReview=null;
+    if(restoreFocus)choiceButtons.find(button=>!button.hidden&&!button.disabled)?.focus({preventScroll:true});
+  }
   function songPosition(){
+    if(jikkuriReview)return jikkuriReview.beat;
     if(jikkuriHold)return jikkuriHoldBeat;
     if(root.dataset.state==='paused')return pauseBeat;
     if(silentRun)return Math.max(0,(performance.now()-songStart)*opts.bpm/60000);
@@ -1556,7 +1604,11 @@
     if(!jikkuriHold)return;
     const beat=jikkuriHoldBeat,gen=jikkuriHoldGen;
     jikkuriResuming=true;
-    const releaseHold=()=>{if(gen===jikkuriHoldGen)jikkuriHold=false;jikkuriResuming=false};
+    const releaseHold=()=>{
+      if(gen!==jikkuriHoldGen)return;
+      jikkuriHold=false;
+      jikkuriResuming=false;
+    };
     if(!audioContext||silentRun){
       if(root.dataset.state==='playing'){songStart=performance.now()-beat*60000/opts.bpm;lastBeat=beat}
       releaseHold();
@@ -1571,8 +1623,8 @@
     if(gen!==jikkuriHoldGen||!jikkuriHold||root.dataset.state!=='playing'){releaseHold();return}
     if(audioContext.state==='running'){
       const resumeAudioAt=rescheduleSourceAtBeat(audioContext,beat);
-      if(Number.isFinite(resumeAudioAt))restorePausedAudioOutput(audioContext,resumeAudioAt);
-      songResumeAt=0;lastBeat=beat;
+      if(Number.isFinite(resumeAudioAt)&&jikkuriReview?.until!==Infinity)restorePausedAudioOutput(audioContext,resumeAudioAt);
+      lastBeat=beat;
     }
     releaseHold();
   }
@@ -1631,7 +1683,7 @@
     const beat=Number.isFinite(preservedBeat)?Math.max(0,preservedBeat):Math.max(lastBeat,songPosition());
     audioContext=null;source=null;output=null;silentRun=true;audioStatus='silent';songResumeAt=0;lastBeat=beat;
     songStart=performance.now()-beat*60000/opts.bpm;
-    setText(feedback,'音声を使わずにプレイ中');
+    if(!jikkuriReview)setText(feedback,'音声を使わずにプレイ中');
     stopOwnedAudio(oldContext,oldSource,oldOutput);
   }
   function pauseRun(fromHistory=false){
@@ -1640,7 +1692,7 @@
     if(!fromHistory)pushNav('paused');
     if(finishTimer){clearTimeout(finishTimer);finishTimer=0}
     const context=audioContext,pauseAudioTime=context&&!silentRun&&context.state!=='closed'?context.currentTime:null;
-    pauseBeat=Number.isFinite(pauseAudioTime)?songPositionAtAudioTime(context,pauseAudioTime):songPosition();
+    pauseBeat=jikkuriHold||jikkuriReview||!Number.isFinite(pauseAudioTime)?songPosition():songPositionAtAudioTime(context,pauseAudioTime);
     stopFeedbackSfx();stopCountdownSfx(pauseAudioTime);
     pauseStartedAt=performance.now();pauseSerial++;pauseResumePending=false;pauseAudioViolated=false;pauseResumeExpectedSerial=-1;
     pauseScreen.hidden=false;pauseButton.hidden=true;root.dataset.state='paused';retryItemAttemptFlush();if(pendingProgressStorageRefresh)scheduleProgressStorageRefresh();$('pauseMessage').textContent='';$('continueButton').disabled=false;
@@ -1652,7 +1704,9 @@
     if(root.dataset.state!=='paused'||pauseResumePending||document.hidden)return;
     const serial=++pauseSerial,beat=pauseBeat,context=audioContext;clearSmallCheer();pauseResumePending=true;$('continueButton').disabled=true;
     let audioReady=true,barResumeDelayMs=0;
-    if(context&&!silentRun){
+    if(context&&!silentRun&&jikkuriHold&&!jikkuriReview){
+      jikkuriAudioPromise=pauseAudioPromise;
+    }else if(context&&!silentRun){
       if(pauseAudioViolated){
         switchToSilentClock(beat);audioNotice.textContent='音声を再開できないため、無音で続けます';audioNotice.hidden=false;pauseAudioViolated=false;
       }else{
@@ -1683,7 +1737,8 @@
         if(audioReady)barResumeDelayMs=Math.max(0,(resumeAudioAt-context.currentTime)*1000);
       }
       if(audioReady&&context.state==='running'){
-        audioStatus='running';pauseResumeExpectedSerial=-1;restorePausedAudioOutput(context,resumeAudioAt);
+        audioStatus='running';pauseResumeExpectedSerial=-1;
+        if(jikkuriReview?.until!==Infinity)restorePausedAudioOutput(context,resumeAudioAt);
         if(activeQuestion&&!silentRun)scheduleCountdownSfx(beat,answerDeadline,true);
       }else{
         pauseResumeExpectedSerial=-1;
@@ -1697,12 +1752,14 @@
     if(serial!==pauseSerial||root.dataset.state!=='paused'||document.hidden)return;
     const pausedFor=performance.now()-pauseStartedAt;
     for(let i=0;i<answerReveals.length;i++)answerReveals[i].until+=pausedFor;
+    if(jikkuriReview&&jikkuriReview.until>0)jikkuriReview.until+=pausedFor;
     if(idleSettleTimer){clearTimeout(idleSettleTimer);idleSettleTimer=0}
     pauseScreen.hidden=true;pauseButton.hidden=false;root.dataset.state='playing';navScreen='playing';pauseResumePending=false;setRunOrQuizIdle();syncQuizStagePresentation();
     resumeQuestionTimer(barResumeDelayMs);
     for(let i=0;i<choiceButtons.length;i++)choiceButtons[i].disabled=!(activeQuestion&&!choiceButtons[i].hidden&&i<visibleChoiceValues.length);
     if(!fromHistory&&history.state?.studyLabNav&&history.state.screen==='paused'){navResumePopPending=true;history.back()}
-    startRender();timer=window.setInterval(tick,TICK_INTERVAL_MS);pauseButton.focus();
+    startRender();timer=window.setInterval(tick,TICK_INTERVAL_MS);
+    if(jikkuriReview&&!jikkuriNextButton.hidden)jikkuriNextButton.focus({preventScroll:true});else pauseButton.focus();
   }
   function handleVisibilityChange(){
     if(document.hidden){
@@ -1720,6 +1777,10 @@
     if(root.dataset.state!=='playing')return;
     if(audioContext&&audioContext.state!=='running'&&!jikkuriBlocksAutoPause()&&!silentRun){pauseRun();return}
     tickCalls++;if(ended||!chart||(!audioContext&&!silentRun))return;
+    if(jikkuriReview){
+      if(!jikkuriResuming&&performance.now()>=jikkuriReview.until)advanceJikkuriReview();
+      return;
+    }
     expireAnswerReveals(performance.now());
     const now=silentRun?performance.now():audioContext.currentTime;if(now<songStart)return;
     const beat=songPosition();if(!jikkuriHold&&beat<lastBeat)return;lastBeat=beat;updateProgress(beat);if(activeQuestion&&!isJikkuriPace())updateTimeBarColor(beat,answerDeadline);
@@ -1757,6 +1818,7 @@
   function finish(){
     if(ended)return;
     clearSmallCheer();
+    jikkuriReview=null;jikkuriNextButton.hidden=true;
     ended=true;pauseSerial++;pauseResumePending=false;pauseScreen.hidden=true;pauseButton.hidden=true;activeQuestion=false;clearInterval(timer);timer=0;
     for(const b of choiceButtons)b.disabled=true;
     if(mode==='spelling'&&currentWord&&!wordCounted&&questionIndex>=0){countWordMiss();if(!wordCounted){answered++;wordCounted=true;updateScore()}}
@@ -2112,7 +2174,7 @@
     }
     const box=$('todayMissionSuggestions');if(!box)return;
     box.replaceChildren();
-    const suggestions=progressRead.ok&&window.StudyProgress.buildMissionSuggestions
+    const suggestions=(storedProfileName()||sessionOnlyName)&&progressRead.ok&&window.StudyProgress.buildMissionSuggestions
       ?window.StudyProgress.buildMissionSuggestions(progressRead.state,missionPackMetas(),window.StudyProgress.localDate()):[];
     if(!suggestions.length){box.hidden=true;return}
     box.hidden=false;
@@ -2436,7 +2498,7 @@
   }
   async function openEncyclopedia(){
     if(selectionAbort||starting)return;
-    if(!subjectIndex)try{await loadSubjectIndex()}catch(_){$('loadMessage').textContent='\u305a\u304b\u3093\u4e00\u89a7\u3092\u8aad\u307f\u8fbc\u3081\u307e\u305b\u3093\u3067\u3057\u305f';return}
+    if(!subjectIndex)try{await loadSubjectIndex()}catch(_){visitMenu('options');$('loadMessage').textContent='\u305a\u304b\u3093\u4e00\u89a7\u3092\u8aad\u307f\u8fbc\u3081\u307e\u305b\u3093\u3067\u3057\u305f';return}
     if(selectionAbort||starting)return;
     renderEncyclopedia();$('subjectScreen').hidden=true;$('encyclopediaScreen').hidden=false;pushNav('encyclopedia');resize();
   }
@@ -2616,7 +2678,7 @@
       const sfxGain=ownedContext.createGain();sfxGain.gain.value=1;sfxGain.connect(ownedContext.destination);
       const countdownGain=ownedContext.createGain();countdownGain.gain.value=COUNTDOWN.gain;countdownGain.connect(ownedContext.destination);
       ownedOutput={destination:gain,sfxGain,countdownGain,get currentTime(){return ownedContext.currentTime},get sampleRate(){return ownedContext.sampleRate},createBufferSource:ownedContext.createBufferSource.bind(ownedContext),createOscillator:ownedContext.createOscillator.bind(ownedContext),createGain:ownedContext.createGain.bind(ownedContext),createBuffer:ownedContext.createBuffer.bind(ownedContext)};attempt.setOutput(ownedOutput);
-      const rendered=await boundedAudioOperation(()=>HidamariMusic.render(opts.chartId),2500);assertStartCurrent(serial,signal);
+      const rendered=await boundedAudioOperation(()=>HidamariMusic.render(opts.chartId),5000);assertStartCurrent(serial,signal);
       if(!rendered.result.ok||ownedContext.state!=='running'){fallbackToSilent(serial,signal,attempt);return}
       const startAt=ownedContext.currentTime+.25;
       const played=await boundedAudioOperation(()=>HidamariMusic.play(ownedOutput,opts.chartId,startAt,0),2500);assertStartCurrent(serial,signal);
@@ -2637,6 +2699,7 @@
     }finally{if(timeoutId)clearTimeout(timeoutId);if(!committed)attempt.discard()}
   }
   function resetRun(){
+    jikkuriReview=null;jikkuriNextButton.hidden=true;
     cancelFinishCheer();
     clearSmallCheer();
     for(const timerId of actionCleanupTimers.values())clearTimeout(timerId);
@@ -2646,8 +2709,8 @@
     score=combo=bestCombo=answered=wrong=usedWords=questionIndex=0;questionIndex=-1;shownCombo=0;comboEl.classList.remove('combo-pop','combo-break','combo-milestone');
     runToken=null;runXpBefore=null;runLevelBefore=null;retryXpBefore=null;retryLevelBefore=null;unlockedThisRun.clear();timedOutQuestions.length=0;runMissedItemIds.length=0;retryQueue=[];retryQueueIndex=0;retryCorrectCount=0;probeRetryAttemptsQueued=0;clearRetryAdvanceTimer();exitRetryAnswerMode();retryRoundScreen.hidden=true;$('retryExplainPanel').hidden=false;$('retrySummaryPanel').hidden=true;if($('resultRetryWrongButton'))$('resultRetryWrongButton').hidden=true;if($('resultRetryNote'))$('resultRetryNote').hidden=true;if($('resultLevelUpToast'))$('resultLevelUpToast').hidden=true;if($('retryLevelUpToast'))$('retryLevelUpToast').hidden=true;if($('retryRoomToast'))$('retryRoomToast').hidden=true;if($('resultQuizStageToast'))$('resultQuizStageToast').hidden=true;const resultDetailEl=$('resultDetail');if(resultDetailEl)delete resultDetailEl.dataset.qsAcc;if(window.QuizStage)window.QuizStage.detach();feedbackUntil=0;feedback.dataset.kind='';setText(timeoutBadge,'× 時間切れ');timeoutBadge.hidden=true;panel.dataset.timeoutFlash='';$('timeoutReviewList').replaceChildren();$('timeoutReview').hidden=true;
     currentWord=null;currentPackItem=null;currentCorrect=-1;activeQuestion=false;wordHadError=false;wordCounted=false;finalSpellingMissWord=null;pendingChunk=-1;
-    speedGain=0;songStart=0;songResumeAt=0;songResumeBeat=0;lastBeat=0;answerDeadline=0;wordSlotStart=0;chunkStart=0;countdownRedBeat=null;countdownYellowBeat=null;countdownCueDeadline=-1;countdownCueBeats.length=0;countdownCueSeconds.length=0;ended=false;lastProgress=-1;silentRun=false;jikkuriHold=false;jikkuriHoldBeat=0;jikkuriHoldGen=0;jikkuriResuming=false;jikkuriAudioPromise=Promise.resolve(true);delete root.dataset.choiceStartMs;
-    setText(question,'—');setText(answer,mode==='spelling'?'落ちてくる文字のかたまりを選ぼう':'落ちてくる答えを選ぼう');
+    speedGain=0;songStart=0;songResumeAt=0;songResumeBeat=0;lastBeat=0;answerDeadline=0;wordSlotStart=0;chunkStart=0;countdownRedBeat=null;countdownYellowBeat=null;countdownCueDeadline=-1;countdownCueBeats.length=0;countdownCueSeconds.length=0;ended=false;lastProgress=-1;silentRun=false;jikkuriHold=false;jikkuriHoldBeat=0;jikkuriHoldGen++;jikkuriResuming=false;jikkuriAudioPromise=Promise.resolve(true);delete root.dataset.choiceStartMs;
+    setText(question,'—');setText(answer,mode==='spelling'?'文字のかたまりを選ぼう':'答えを選ぼう');
     setText(feedback,'');audioNotice.hidden=true;audioNotice.textContent='';clearAnswerReveal();updateScore();setProgress(0);root.dataset.score='0';root.dataset.combo='0';
     for(let i=0;i<choiceButtons.length;i++){const b=choiceButtons[i];b.disabled=true;b.hidden=mode==='singlePack'&&i>=3;b.className='choice';if(b.textContent)b.textContent=''}
     if(choiceHintButton){choiceHintButton.hidden=true;choiceHintButton.disabled=true}
@@ -2694,6 +2757,9 @@
     Object.assign(opts,window.ModeLabMath.defaults);
     if(mode==='math100')Object.assign(opts,pack.pack.settings);
     if(mode==='spelling'){opts.chartId=cfg.song;opts.difficulty='easy'}
+    // Reuse the music renderer's pending job when Start is pressed.
+    // Playback and AudioContext creation still require the user's gesture.
+    window.HidamariMusic?.render(opts.chartId).catch(()=>{});
     $('subjectBadge').textContent=pack.pack.title+' · 1曲';
     $('startEyebrow').textContent=pack.pack.title+' · 1曲';
     $('startTitle').textContent=mode==='spelling'?'意味から、つづりを組み立てよう':mode==='singlePack'?'問題を読んで、答えを選ぼう':'式を見て、答えを選ぼう';
@@ -2793,46 +2859,78 @@
     }
     return index.subjects.map(subject=>bySubject.get(subject));
   }
-  function setSubjectFilter(filter){
-    if(filter!=='all'&&filter!=='entrance')return;
-    if(filter===subjectFilter)return;
-    if($('showAllSubjects').disabled||$('showEntranceSubjects').disabled)return;
-    for(const group of document.querySelectorAll('#subjectList > .subject-group')){
-      const subject=group.querySelector(':scope > summary')?.textContent?.replace(/（\d+）$/,'');
-      if(!subject)continue;
-      if(group.open)expandedSubjects.add(subject);else expandedSubjects.delete(subject);
+  const menuHost=$('subjectScreen');
+  const menuCard=menuHost.querySelector('.card');
+  const subjectTiles=[...$('subjectMenu').querySelectorAll('.home-tile')];
+  const homeActions=[
+    ()=>{if(menu.page==='subjectMenu')history.back()},
+    openEncyclopedia,openCatRoom,()=>openRewards(menuHost),()=>openMyRecord('subjectScreen')
+  ];
+
+  function renderMenu(next){
+    const changed=menu.page!==next.page||menu.subject!==next.subject||menu.filter!==next.filter;
+    menu=next;
+    const entrance=menu.filter==='entrance';
+    const catalog=menu.page==='catalog',options=menu.page==='options';
+    menuHost.dataset.menu=menu.page;
+    menuHost.classList.toggle('is-catalog',catalog);
+    menuHost.classList.toggle('is-entrance',entrance);
+    for(const section of menuHost.querySelectorAll('.home-screen'))section.hidden=section.id!==menu.page;
+    menuCard.hidden=$('menuBack').hidden=!(catalog||options);
+    $('subjectMenu').setAttribute('aria-label',entrance?'高校入試の教科を選ぶ':'勉強の教科を選ぶ');
+    subjectTiles[5].setAttribute('aria-label',entrance?'入試検索':'そのほか');
+    if(changed){
+      $('subjectList').replaceChildren();
+      $('entranceSearch').value='';
+      $('unfinishedOnly').checked=false;
+      menuCard.scrollTop=0;
+      if(subjectIndex)$('loadMessage').textContent='';
     }
-    subjectFilter=filter;
-    $('entranceSearch').value='';
-    $('unfinishedOnly').checked=false;
-    $('showAllSubjects').setAttribute('aria-pressed',String(filter==='all'));
-    $('showEntranceSubjects').setAttribute('aria-pressed',String(filter==='entrance'));
-    $('showAllSubjects').classList.toggle('selected',filter==='all');
-    $('showEntranceSubjects').classList.toggle('selected',filter==='entrance');
-    $('showAllSubjects').textContent=filter==='all'?'すべて（選択中）':'すべて';
-    $('showEntranceSubjects').textContent=filter==='entrance'?'高校入試だけ（選択中）':'高校入試だけ';
-    if(subjectIndex)renderSubjectIndex();
+    if(catalog||options){
+      setText(menuCard.querySelector('.eyebrow'),options?'ひだまり学習ラボ':entrance?'高校入試':'勉強');
+      setText(menuCard.querySelector('h1'),options?'設定・学習情報':menu.subject||'入試検索');
+      if(catalog){
+        if(subjectIndex)renderSubjectIndex();
+        else if($('retryIndexButton').hidden)setText($('loadMessage'),'教材を読み込んでいます…');
+      }else renderTodayMissionCard();
+    }
+  }
+  function visitMenu(page,filter='all',subject=''){
+    if(selectionAbort||navScreen!=='subjects')return;
+    renderMenu({page,filter,subject});
+    history.pushState(navState('subjects',0),'');
+    if(page==='modeMenu'){nameEditorReturn='subjects';showNameGate()}
+  }
+  $('titleMenu').querySelector('.home-start').onclick=()=>visitMenu('modeMenu');
+  $('titleMenu').querySelector('.home-settings').onclick=()=>visitMenu('options');
+  $('menuBack').onclick=()=>history.back();
+  for(const button of menuHost.querySelectorAll('.home-back'))button.onclick=()=>history.back();
+  for(const button of $('modeMenu').querySelectorAll('.home-tile')){
+    button.onclick=()=>visitMenu('subjectMenu',button.dataset.tile==='2'?'entrance':'all');
+  }
+  for(const button of subjectTiles){
+    button.onclick=()=>visitMenu('catalog',menu.filter,
+      menu.filter==='entrance'&&button.dataset.tile==='6'?'':button.dataset.subject);
+  }
+  for(const button of menuHost.querySelectorAll('.home-tab')){
+    button.addEventListener('click',homeActions[Number(button.dataset.tab)-1]);
   }
   function renderSubjectIndex(refreshBooks=true){
     if(!subjectCatalog)return;
+    if(menu.page!=='catalog'){if(refreshBooks)refreshBookButtons();return}
     const starsById=packStars(null);
-    const list=$('subjectList');list.replaceChildren();
-    const showEntranceOnly=subjectFilter==='entrance';
+    const list=$('subjectList');
+    const expanded=new Set([...list.querySelectorAll('details[open] > summary')].map(el=>el.dataset.subject));
+    list.replaceChildren();
+    const showEntranceOnly=menu.filter==='entrance';
     const search=$('entranceSearch'),query=showEntranceOnly?search.value.trim():'';
     const unfinishedOnly=showEntranceOnly&&$('unfinishedOnly').checked&&progressRead.ok;
     renderedSearchQuery=query;
     $('subjectSearch').hidden=!showEntranceOnly;
     const hasEntrancePacks=subjectCatalog.some(packs=>packs.entrance.length>0);
-    const matches=[];
-    const visibleBySubject=subjectCatalog.map(packs=>({subject:packs.subject,packs:showEntranceOnly
+    const visibleBySubject=subjectCatalog.filter(group=>!menu.subject||group.subject===menu.subject).map(packs=>({subject:packs.subject,packs:showEntranceOnly
       ?packs.entrance.filter(pack=>(!unfinishedOnly||!completedEntrancePackIds.has(pack.id))&&(!query||pack.title.includes(query)))
-      :packs.entrance.concat(packs.regular)}));
-    if(query)for(const pack of subjectIndex.packs){
-      if(HIDDEN_PACK_IDS.has(pack.id))continue;
-      if(!String(pack.title||'').trim().startsWith('高校入試')||!pack.title.includes(query))continue;
-      if(unfinishedOnly&&completedEntrancePackIds.has(pack.id))continue;
-      matches.push({subject:pack.subject,pack});
-    }
+      :packs.regular}));
     const searching=showEntranceOnly&&query.length>0;
     const noVisibleEntrance=showEntranceOnly&&!visibleBySubject.some(group=>group.packs.length);
     const empty=showEntranceOnly&&(!hasEntrancePacks||noVisibleEntrance);
@@ -2847,15 +2945,6 @@
     $('clearUnfinishedFilter').hidden=!(empty&&unfinishedOnly);
     list.hidden=empty;
     if(empty)return;
-    if(searching&&matches.length){
-      const rows=document.createElement('div');rows.className='subject-pack-list subject-search-results';
-      for(const {subject,pack} of matches){
-        const button=document.createElement('button');button.type='button';button.className='primary subject-button';button.dataset.pack=pack.id;button.dataset.subject=subject;button.disabled=!!selectionAbort;
-        const meta=document.createElement('span');meta.className='pack-meta';meta.textContent=`${subject} · ${pack.gradeBand&&pack.gradeBand.length?pack.gradeBand.join('・'):'学年指定なし'} · ${pack.questionCount}問`;
-        appendPackStars(button,pack,starsById);button.append(meta);appendPackCompletion(button,pack,true);button.addEventListener('click',()=>chooseSubject(pack.id));rows.append(button);
-      }
-      list.append(rows);return;
-    }
     const createPackRows=(packs,subject)=>{
       const rows=document.createElement('div');rows.className='subject-pack-list';
       for(const pack of packs){
@@ -2865,24 +2954,16 @@
       }
       return rows;
     };
-    for(const groupData of visibleBySubject){
-      const packs=subjectCatalog.find(item=>item.subject===groupData.subject);
-      if(showEntranceOnly&&!groupData.packs.length)continue;
-      const subject=groupData.subject;
-      const group=document.createElement('details');group.className='subject-group';
-      group.open=expandedSubjects.has(subject);
-      group.addEventListener('toggle',()=>{if(group.open)expandedSubjects.add(subject);else expandedSubjects.delete(subject)});
-      const visiblePacks=groupData.packs;
-      const summary=document.createElement('summary');summary.dataset.subject=subject;summary.textContent=`${subject}（${visiblePacks.length}）`;group.append(summary);
-      if(showEntranceOnly){
-        group.append(createPackRows(visiblePacks,subject));
-      }else if(packs.entrance.length){
-        const entrance=document.createElement('details');entrance.className='entrance-group';
-        const entranceSummary=document.createElement('summary');entranceSummary.textContent=`高校入試（${packs.entrance.length}）`;
-        entrance.append(entranceSummary,createPackRows(packs.entrance,subject));group.append(entrance);
+    for(const {subject,packs} of visibleBySubject){
+      if(!packs.length)continue;
+      const rows=createPackRows(packs,subject);
+      if(menu.subject)list.append(rows);
+      else{
+        const group=document.createElement('details');group.className='subject-group';
+        const summary=document.createElement('summary');summary.dataset.subject=subject;summary.textContent=`${subject}（${packs.length}）`;
+        group.open=searching||unfinishedOnly||expanded.has(subject);
+        group.append(summary,rows);list.append(group);
       }
-      if(!showEntranceOnly)group.append(createPackRows(packs.regular,subject));
-      list.append(group);
     }
     if(refreshBooks)refreshBookButtons();
   }
@@ -2898,20 +2979,20 @@
     if(starting||root.dataset.state==='playing')return;
     const list=$('subjectList'),row=list.querySelector(`[data-pack="${CSS.escape(id)}"]`);
     if(row){
-      const listRect=list.getBoundingClientRect(),rowRect=row.getBoundingClientRect(),visibleRows=Array.from(list.querySelectorAll('.subject-button')).filter(button=>{const rect=button.getBoundingClientRect();return rect.width>0&&rect.height>0});
+      const rowRect=row.getBoundingClientRect(),visibleRows=Array.from(list.querySelectorAll('.subject-button')).filter(button=>{const rect=button.getBoundingClientRect();return rect.width>0&&rect.height>0});
       const entry=subjectIndex&&subjectIndex.packs.find(pack=>pack.id===id),subject=entry&&entry.subject||row.dataset.subject||'';
       const sameSubjectRows=visibleRows.filter(button=>button.dataset.subject===subject),subjectRowIndex=sameSubjectRows.indexOf(row);
-      const groups=Array.from(list.querySelectorAll(':scope > .subject-group')),groupIndex=groups.findIndex(group=>group.querySelector(':scope > summary')?.dataset.subject===subject);
-      subjectReturnPosition={id,subject,rowIndex:visibleRows.indexOf(row),subjectRowIndex,groupIndex,scrollTop:list.scrollTop,rowOffset:rowRect.top-listRect.top,width:window.innerWidth,height:window.innerHeight}
+      const groups=Array.from(list.querySelectorAll(':scope > .subject-group')),groupIndex=groups.indexOf(row.closest('.subject-group'));
+      subjectReturnPosition={id,subject,rowIndex:visibleRows.indexOf(row),subjectRowIndex,groupIndex,scrollTop:menuCard.scrollTop,rowOffset:rowRect.top-menuCard.getBoundingClientRect().top,width:window.innerWidth,height:window.innerHeight}
     }
     if(selectionAbort)selectionAbort.abort();
     const controller=new AbortController(),serial=++selectionSerial;selectionAbort=controller;
     let failed=false;
-    $('showAllSubjects').disabled=true;$('showEntranceSubjects').disabled=true;document.querySelectorAll('.my-record-open,#openParentScreen').forEach(button=>button.disabled=true);
+    document.querySelectorAll('.my-record-open,#openParentScreen').forEach(button=>button.disabled=true);
     $('entranceSearch').disabled=true;$('clearEntranceSearch').disabled=true;
     $('unfinishedOnly').disabled=true;$('clearEntranceEmptySearch').disabled=true;$('clearUnfinishedFilter').disabled=true;
     for(const button of document.querySelectorAll('.subject-button'))button.disabled=true;
-    $('proverbBookButton').disabled=true;$('openRewardsFromSubject').disabled=true;$('openCatRoomFromSubject').disabled=true;
+    $('proverbBookButton').disabled=true;
     $('loadMessage').textContent='教科の問題を読み込んでいます…';$('cancelLoadButton').hidden=false;
     try{
       if(!subjectIndex)await loadSubjectIndex();
@@ -2933,7 +3014,7 @@
     }catch(error){
       if(error.name!=='AbortError'&&serial===selectionSerial){subjectReturnPosition=null;failed=true;$('loadMessage').textContent='読み込みに失敗しました。教科を選び直してください。'}
     }finally{
-       if(serial===selectionSerial){for(const button of document.querySelectorAll('.subject-button'))button.disabled=false;document.querySelectorAll('.my-record-open,#openParentScreen').forEach(button=>button.disabled=false);$('proverbBookButton').disabled=false;$('openRewardsFromSubject').disabled=false;$('openCatRoomFromSubject').disabled=false;$('showAllSubjects').disabled=false;$('showEntranceSubjects').disabled=false;$('entranceSearch').disabled=false;$('clearEntranceSearch').disabled=false;selectionAbort=null;$('unfinishedOnly').disabled=!progressRead.ok;$('clearEntranceEmptySearch').disabled=false;$('clearUnfinishedFilter').disabled=false;if(failed){$('cancelLoadButton').hidden=true;if(!subjectIndex)$('retryIndexButton').hidden=false;else renderSubjectIndex(false)}}
+       if(serial===selectionSerial){for(const button of document.querySelectorAll('.subject-button'))button.disabled=false;document.querySelectorAll('.my-record-open,#openParentScreen').forEach(button=>button.disabled=false);$('proverbBookButton').disabled=false;$('entranceSearch').disabled=false;$('clearEntranceSearch').disabled=false;selectionAbort=null;$('unfinishedOnly').disabled=!progressRead.ok;$('clearEntranceEmptySearch').disabled=false;$('clearUnfinishedFilter').disabled=false;if(failed){$('cancelLoadButton').hidden=true;if(!subjectIndex)$('retryIndexButton').hidden=false;else renderSubjectIndex(false)}}
     }
   }
   function returnToSubjects(fromHistory=false,invalidateForward=false){
@@ -2942,8 +3023,8 @@
     startSerial++;pauseSerial++;pauseResumePending=false;if(startAbort){startAbort.abort();startAbort=null}
     selectionSerial++;if(selectionAbort){selectionAbort.abort();selectionAbort=null}
     for(const button of document.querySelectorAll('.subject-button'))button.disabled=false;document.querySelectorAll('.my-record-open,#openParentScreen').forEach(button=>button.disabled=false);
-    $('showAllSubjects').disabled=false;$('showEntranceSubjects').disabled=false;$('entranceSearch').disabled=false;$('clearEntranceSearch').disabled=false;$('unfinishedOnly').disabled=!progressRead.ok;$('clearEntranceEmptySearch').disabled=false;$('clearUnfinishedFilter').disabled=false;
-    $('startButton').disabled=false;$('startBookButton').disabled=false;$('proverbBookButton').disabled=!migrationReady;$('openRewardsFromSubject').disabled=false;$('openCatRoomFromSubject').disabled=false;$('grade').disabled=false;
+    $('entranceSearch').disabled=false;$('clearEntranceSearch').disabled=false;$('unfinishedOnly').disabled=!progressRead.ok;$('clearEntranceEmptySearch').disabled=false;$('clearUnfinishedFilter').disabled=false;
+    $('startButton').disabled=false;$('startBookButton').disabled=false;$('proverbBookButton').disabled=!migrationReady;$('grade').disabled=false;
     starting=false;activeRunIdentity=null;cancelFinishCheer();closeAudio();clearInterval(timer);timer=0;stopRender();resetRun();
     settlePausedCat();
     items.length=0;shortPackItems.length=0;runItems.length=0;singlePackReviewIds=new Set();singlePackCheckIds=new Set();questionHintUsed=false;hintEliminatedIndex=-1;wordPool.length=0;packData=null;selectedPack=null;currentWord=null;chart=null;visibleChoiceValues.length=0;visibleChoiceDisplays.length=0;
@@ -2952,7 +3033,7 @@
     const returnPosition=subjectReturnPosition;subjectReturnPosition=null;
     if(subjectIndex)renderSubjectIndex(false);
     if(returnPosition){
-      const list=$('subjectList');list.scrollTop=returnPosition.scrollTop;
+      const list=$('subjectList');menuCard.scrollTop=returnPosition.scrollTop;
       const rows=Array.from(list.querySelectorAll('.subject-button')).filter(button=>{const rect=button.getBoundingClientRect();return rect.width>0&&rect.height>0});
       let row=rows.find(button=>button.dataset.pack===returnPosition.id);
       const sameSubjectRows=rows.filter(button=>button.dataset.subject===returnPosition.subject);
@@ -2963,11 +3044,11 @@
         row=summaries.find(summary=>summary.dataset.subject===returnPosition.subject)||summaries[Math.min(Math.max(0,returnPosition.groupIndex||0),summaries.length-1)];
       }
       if(row){
-        const listRect=list.getBoundingClientRect(),rowRect=row.getBoundingClientRect();
+        const listRect=menuCard.getBoundingClientRect(),rowRect=row.getBoundingClientRect();
         if(returnPosition.width===window.innerWidth&&returnPosition.height===window.innerHeight){
-          list.scrollTop+=rowRect.top-listRect.top-returnPosition.rowOffset;
-        }else if(rowRect.top<listRect.top)list.scrollTop-=listRect.top-rowRect.top+1;
-        else if(rowRect.bottom>listRect.bottom)list.scrollTop+=rowRect.bottom-listRect.bottom+1;
+          menuCard.scrollTop+=rowRect.top-listRect.top-returnPosition.rowOffset;
+        }else if(rowRect.top<listRect.top)menuCard.scrollTop-=listRect.top-rowRect.top+1;
+        else if(rowRect.bottom>listRect.bottom)menuCard.scrollTop+=rowRect.bottom-listRect.bottom+1;
       }
     }
     if(invalidateForward){navDepth=0;navScreen='subjects';navSelectorGeneration++;history.replaceState(navState('subjects',0),'')}
@@ -2977,7 +3058,23 @@
     }
   }
 
-  choiceButtons.forEach((b,i)=>b.addEventListener('click',()=>{void select(i)}));
+  const choicePresses=new WeakMap();
+  choiceButtons.forEach((b,i)=>{
+    b.addEventListener('pointerdown',event=>{
+      if(event.button!==0||b.disabled||!activeQuestion||root.dataset.state!=='playing')return;
+      choicePresses.set(b,{beat:root.dataset.choiceStartBeat,run:runToken});b.classList.add('is-pressed');
+    });
+    const clearPressed=()=>b.classList.remove('is-pressed');
+    const cancelPress=()=>{choicePresses.delete(b);clearPressed()};
+    b.addEventListener('pointerleave',clearPressed);b.addEventListener('pointercancel',cancelPress);b.addEventListener('blur',clearPressed);
+    b.addEventListener('pointerup',clearPressed);
+    b.addEventListener('click',event=>{
+      const press=event.detail?choicePresses.get(b):null;cancelPress();
+      if(press&&(press.beat!==root.dataset.choiceStartBeat||press.run!==runToken))return;
+      void select(i);
+    });
+  });
+  window.addEventListener('blur',()=>choiceButtons.forEach(b=>{choicePresses.delete(b);b.classList.remove('is-pressed')}));
   choiceHintButton?.addEventListener('click',()=>applyChoiceHint());
   $('startButton').addEventListener('click',start);
   $('pacePicker')?.addEventListener('click',event=>{
@@ -2988,9 +3085,7 @@
   $('startBookButton').addEventListener('click',()=>openBook(selectedPack,startScreen));
   $('resultBookButton').addEventListener('click',()=>{cancelFinishCheer();stopRender();openBook(selectedPack,resultScreen)});
   $('proverbBookButton').addEventListener('click',()=>openBook(PROVERB_PACK_ID,$('subjectScreen')));
-  $('openEncyclopediaFromSubject').addEventListener('click',()=>void openEncyclopedia());
   $('encyclopediaCloseButton').addEventListener('click',()=>history.back());
-  $('openMyRecordSubject').addEventListener('click',()=>void openMyRecord('subjectScreen'));
   $('openMyRecordStart').addEventListener('click',()=>void openMyRecord('startScreen'));
   $('openMyRecordResult').addEventListener('click',()=>void openMyRecord('resultScreen'));
   $('myRecordBackButton').addEventListener('click',()=>history.back());
@@ -3010,13 +3105,11 @@
   window.addEventListener('parent-lock-fallback-open',()=>{if(navScreen!=='parentLock')pushNav('parentLock');showParentPasswordResetNotice();parentGenAtOpen=window.StudyProgress.currentGen();$('subjectScreen').hidden=true;$('parentScreen').hidden=false;navScreen='parents';history.replaceState(navState('parents'),'');void renderParentDashboard()});
   $('parentBackButton').addEventListener('click',()=>history.back());
   $('changeProfileName').addEventListener('click',openNameEditor);
-  $('showAllSubjects').addEventListener('click',()=>setSubjectFilter('all'));
-  $('showEntranceSubjects').addEventListener('click',()=>setSubjectFilter('entrance'));
-  $('unfinishedOnly').addEventListener('change',()=>{if(!selectionAbort&&subjectIndex&&subjectFilter==='entrance')renderSubjectIndex(false)});
-  $('entranceSearch').addEventListener('input',event=>{if(!selectionAbort&&!event.isComposing&&subjectIndex&&subjectFilter==='entrance'&&$('entranceSearch').value.trim()!==renderedSearchQuery)renderSubjectIndex(false)});
+  $('unfinishedOnly').addEventListener('change',()=>{if(!selectionAbort&&subjectIndex&&menu.filter==='entrance')renderSubjectIndex(false)});
+  $('entranceSearch').addEventListener('input',event=>{if(!selectionAbort&&!event.isComposing&&subjectIndex&&menu.filter==='entrance'&&$('entranceSearch').value.trim()!==renderedSearchQuery)renderSubjectIndex(false)});
   function refreshSubjectBadges(){
     refreshCompletedEntrancePackIds();renderSubjectStorageNote();
-    if(subjectIndex&&!selectionAbort){if(subjectFilter==='entrance')renderSubjectIndex(false);else syncRenderedCompletionBadges()}
+    if(subjectIndex&&!selectionAbort){if(menu.filter==='entrance')renderSubjectIndex(false);else syncRenderedCompletionBadges()}
   }
   // GR8: another tab changed the save (import, restore, a new name): bring the name, the open screens and the undo button up to date.
   function syncNameFromStorage(){
@@ -3033,7 +3126,7 @@
       if(staleName&&!stored)showNameGate();
     }
     if(stored){setText($('welcomeName'),`${stored}さん、おかえり`);if(!$('nameScreen').hidden&&!nameSaving&&nameEditorReturn!=='parents')closeNameScreen()}
-    else if(!sessionOnlyName&&root.dataset.state==='selecting'&&$('nameScreen').hidden&&progressRead.ok&&progressRead.exists){nameEditorReturn=$('parentScreen').hidden?'subjects':'parents';showNameGate()}
+    else if(!sessionOnlyName&&menu.page!=='titleMenu'&&root.dataset.state==='selecting'&&$('nameScreen').hidden&&progressRead.ok&&progressRead.exists){nameEditorReturn=$('parentScreen').hidden?'subjects':'parents';showNameGate()}
     if(!$('parentScreen').hidden)void renderParentDashboard();
     refreshRestoreButtons();
   }
@@ -3058,10 +3151,10 @@
     if(root.dataset.state==='playing'){pendingProgressStorageRefresh=true;return}
     scheduleProgressStorageRefresh();
   });
-  $('entranceSearch').addEventListener('compositionend',()=>{if(!selectionAbort&&subjectIndex&&subjectFilter==='entrance'&&$('entranceSearch').value.trim()!==renderedSearchQuery)renderSubjectIndex(false)});
-  $('clearEntranceSearch').addEventListener('click',()=>{if(selectionAbort||!$('entranceSearch').value)return;$('entranceSearch').value='';if(subjectIndex&&subjectFilter==='entrance')renderSubjectIndex(false);$('entranceSearch').focus()});
-  $('clearEntranceEmptySearch').addEventListener('click',()=>{if(selectionAbort)return;$('entranceSearch').value='';if(subjectIndex&&subjectFilter==='entrance')renderSubjectIndex(false);$('entranceSearch').focus()});
-  $('clearUnfinishedFilter').addEventListener('click',()=>{if(selectionAbort)return;$('unfinishedOnly').checked=false;if(subjectIndex&&subjectFilter==='entrance')renderSubjectIndex(false);$('unfinishedOnly').focus()});
+  $('entranceSearch').addEventListener('compositionend',()=>{if(!selectionAbort&&subjectIndex&&menu.filter==='entrance'&&$('entranceSearch').value.trim()!==renderedSearchQuery)renderSubjectIndex(false)});
+  $('clearEntranceSearch').addEventListener('click',()=>{if(selectionAbort||!$('entranceSearch').value)return;$('entranceSearch').value='';if(subjectIndex&&menu.filter==='entrance')renderSubjectIndex(false);$('entranceSearch').focus()});
+  $('clearEntranceEmptySearch').addEventListener('click',()=>{if(selectionAbort)return;$('entranceSearch').value='';if(subjectIndex&&menu.filter==='entrance')renderSubjectIndex(false);$('entranceSearch').focus()});
+  $('clearUnfinishedFilter').addEventListener('click',()=>{if(selectionAbort)return;$('unfinishedOnly').checked=false;if(subjectIndex&&menu.filter==='entrance')renderSubjectIndex(false);$('unfinishedOnly').focus()});
   $('bookCloseButton').addEventListener('click',()=>history.back());
   $('grade').addEventListener('change',refreshStartRecord);
   $('backButton').addEventListener('click',()=>history.back());$('pauseBackButton').addEventListener('click',()=>returnToSubjects());$('pauseButton').addEventListener('click',()=>pauseRun());$('continueButton').addEventListener('click',()=>continueRun());$('retryButton').addEventListener('click',()=>history.back());$('resultBackButton').addEventListener('click',()=>returnToSubjects());$('cancelLoadButton').addEventListener('click',()=>returnToSubjects());$('retryIndexButton').addEventListener('click',retrySubjectIndex);
@@ -3072,8 +3165,6 @@
   $('finishTodayButton')?.addEventListener('click',()=>openDayEnd());
   $('retryFinishTodayButton')?.addEventListener('click',()=>openDayEnd());
   $('dayEndToSubjectsButton')?.addEventListener('click',()=>returnToSubjects());
-  $('openRewardsFromSubject')?.addEventListener('click',()=>openRewards($('subjectScreen')));
-  $('openCatRoomFromSubject')?.addEventListener('click',openCatRoom);
   function bounceRoomCat(){
     if(window.matchMedia('(prefers-reduced-motion: reduce)').matches)return;
     const image=document.querySelector('#catRoomArt .cr-room-cat-image'),fallback=document.querySelector('#catRoomScreen .cr-room-cat');
@@ -3090,6 +3181,15 @@
     const previous=navScreen,target=event.state?.studyLabNav&&event.state.session===navSession?event.state.screen:'subjects';
     const previousDepth=navDepth,targetDepth=event.state?.studyLabNav&&event.state.session===navSession&&Number.isInteger(event.state.depth)?event.state.depth:0;
     const direction=targetDepth<previousDepth?'back':targetDepth>previousDepth?'forward':'same';navDepth=targetDepth;
+    if(previous==='subjects'&&target==='subjects'&&targetDepth===0&&!navReturning&&!navIgnoreStaleForward&&event.state?.session===navSession){
+      if(selectionAbort)returnToSubjects(true);
+      if(!$('nameScreen').hidden&&nameEditorReturn!=='parents'){
+        $('nameScreen').hidden=true;menuHost.hidden=false;
+      }
+      renderMenu(event.state.menu||{page:'titleMenu',filter:'all',subject:''});
+      if(menu.page==='modeMenu')showNameGate();
+      return;
+    }
     const previousBookReturnScreen=previous==='book'?bookReturnScreen:null;
     if(direction==='forward'&&['parentLock','parents','name','myRecord'].includes(target)){navIgnoreStaleForward=true;history.back();return}
     if(previous==='parentLock'){
@@ -3148,6 +3248,7 @@
   });
   for(const button of document.querySelectorAll('.subject-button'))button.addEventListener('click',()=>chooseSubject(button.dataset.pack));
   document.addEventListener('keydown',e=>{
+    if(e.repeat||e.altKey||e.ctrlKey||e.metaKey||e.shiftKey)return;
     if(retryAnswerActive){const max=visiblePlayableChoiceCount();if(e.key>='1'&&Number(e.key)<=max){e.preventDefault();void selectRetryAnswer(Number(e.key)-1)}return}
     if(root.dataset.state!=='playing')return;
     const max=visiblePlayableChoiceCount();if(e.key>='1'&&Number(e.key)<=max){e.preventDefault();void select(Number(e.key)-1)}
@@ -3295,7 +3396,9 @@
   if(new URLSearchParams(location.search).get('uni4check')==='1')window.__modeLab.finish=finish;
   if(new URLSearchParams(location.search).get('cu37')==='1')window.__studyLab.finishRunForProbe=finish;
   window.addEventListener('error',e=>{if(/lock/i.test(e.message||''))root.dataset.accountLock='1'});
-  showNameGate();refreshRestoreButtons();
+  root.dataset.state='selecting';
+  if(storedProfileName())showNameGate();
+  refreshRestoreButtons();
   loadSubjectIndex().catch(error=>{if(error.name!=='AbortError'){$('loadMessage').textContent='教科一覧を読み込めません。通信を確認して、もう一度お試しください。';$('retryIndexButton').hidden=false}});
   refreshCompletedEntrancePackIds();renderSubjectStorageNote();renderTodayMissionCard();
   initScene();

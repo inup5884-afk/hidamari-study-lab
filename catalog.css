@@ -1,0 +1,179 @@
+/* Single-subject pack picker: notebook paper and one page-level scroll area. */
+#subjectScreen.is-catalog.screen:not([hidden]){
+  overflow:hidden;
+  background-color:#f5efd9;
+  background-image:radial-gradient(#b7c9b5 0.8px,transparent 0.8px);
+  background-size:18px 18px;
+  backdrop-filter:none;
+  text-align:left;
+}
+#subjectScreen.is-catalog .card{
+  width:min(100%,560px);
+  max-height:100%;
+  min-height:0;
+  overflow-x:hidden;
+  overflow-y:auto;
+  overscroll-behavior:contain;
+  padding:24px clamp(16px,5vw,28px) 30px;
+  border:2px solid #174d4b;
+  border-radius:22px;
+  background-color:#fffdf4;
+  background-image:radial-gradient(#d7e1ce 0.65px,transparent 0.65px);
+  background-size:20px 20px;
+  box-shadow:0 8px 0 #174d4b20,0 16px 32px #173f3422;
+  scrollbar-color:#83b9a4 #f4efd9;
+}
+#subjectScreen.is-catalog .card>:not(h1):not(.eyebrow):not(.subject-filter):not(#subjectSearch):not(#subjectList):not(#entranceEmpty):not(#entranceEmptyActions):not(#loadMessage):not(#retryIndexButton):not(#cancelLoadButton):not(#subjectStorageNote){display:none!important}
+#subjectScreen.is-catalog .card>.eyebrow{
+  align-self:flex-start;
+  margin:0 0 8px;
+  padding:5px 11px;
+  border:1px solid #78a997;
+  border-radius:999px;
+  background:#e3f2e8;
+  color:#174d4b;
+  font-size:13px;
+  font-weight:850;
+  letter-spacing:.03em;
+}
+#subjectScreen.is-catalog .card>h1{
+  margin:2px 0 14px;
+  color:#173e3e;
+  font-size:clamp(25px,7vw,34px);
+  line-height:1.18;
+  overflow-wrap:anywhere;
+}
+#subjectScreen.is-catalog .subject-search-controls input:focus-visible,
+#subjectScreen.is-catalog .subject-search-controls button:focus-visible,
+#subjectScreen.is-catalog .subject-empty-actions button:focus-visible,
+#subjectScreen.is-catalog .subject-button:focus-visible{
+  outline:3px solid #d47a38;
+  outline-offset:3px;
+}
+#subjectScreen.is-catalog #subjectSearch{
+  flex:none;
+  margin:0 0 12px;
+  padding:12px;
+  border:1.5px solid #a6c7b3;
+  border-radius:15px;
+  background:#f0f7e9;
+  color:#234a43;
+}
+#subjectScreen.is-catalog #subjectSearch[hidden]{display:none!important}
+#subjectScreen.is-catalog .subject-search>label{font-size:14px}
+#subjectScreen.is-catalog .subject-search-controls input{
+  min-height:50px;
+  border:1.5px solid #679985;
+  border-radius:12px;
+  background:#fffef8;
+}
+#subjectScreen.is-catalog .subject-search-controls button,
+#subjectScreen.is-catalog .subject-empty-actions button{
+  min-height:48px;
+  border:1.5px solid #5e927d;
+  border-radius:12px;
+  background:#d8eee0;
+  color:#174d4b;
+  font-weight:800;
+}
+#subjectScreen.is-catalog .subject-list{
+  display:block;
+  flex:none;
+  width:100%;
+  min-height:0;
+  max-height:none;
+  margin:0;
+  padding:0 1px 8px;
+  overflow:visible;
+  overscroll-behavior:auto;
+}
+#subjectScreen.is-catalog .subject-list[hidden]{display:none!important}
+#subjectScreen.is-catalog .subject-pack-list{
+  display:grid;
+  grid-template-columns:minmax(0,1fr);
+  gap:10px;
+  padding:10px 0;
+}
+#subjectScreen.is-catalog .subject-group,
+#subjectScreen.is-catalog .entrance-group{
+  margin:8px 0;
+  border:1.5px solid #6b9c87;
+  border-radius:15px;
+  background:#f1f7e9;
+}
+#subjectScreen.is-catalog .subject-group>summary,
+#subjectScreen.is-catalog .entrance-group>summary{
+  min-height:48px;
+  padding:13px 15px;
+  color:#174d4b;
+  font-size:16px;
+  font-weight:850;
+}
+#subjectScreen.is-catalog .subject-group[open]>summary,
+#subjectScreen.is-catalog .entrance-group[open]>summary{border-bottom:1px solid #b5ceba}
+#subjectScreen.is-catalog .entrance-group{
+  margin:8px 10px;
+  border-color:#c5a85e;
+  background:#fff5d9;
+}
+#subjectScreen.is-catalog .entrance-group>summary{color:#654b1c}
+#subjectScreen.is-catalog .subject-pack-list .subject-button{
+  display:flex;
+  flex-direction:column;
+  align-items:stretch;
+  justify-content:center;
+  gap:5px;
+  width:100%;
+  min-height:68px;
+  padding:12px 15px;
+  border:2px solid #247565;
+  border-radius:15px;
+  background:#cfeadd;
+  color:#153e3c;
+  box-shadow:0 3px 0 #174d4b30;
+  text-align:left;
+  white-space:normal;
+  overflow-wrap:anywhere;
+  font-size:17px;
+  line-height:1.3;
+  transition:transform .12s ease,background-color .12s ease,box-shadow .12s ease;
+}
+#subjectScreen.is-catalog .subject-pack-list .subject-button:hover{background:#bce2cd}
+#subjectScreen.is-catalog .subject-pack-list .subject-button:active{transform:translateY(2px);box-shadow:0 1px 0 #174d4b30}
+#subjectScreen.is-catalog .subject-pack-list .subject-button:disabled{opacity:.58}
+#subjectScreen.is-catalog .subject-pack-list .pack-meta{
+  color:#365d55;
+  font-size:13px;
+  font-weight:700;
+  line-height:1.35;
+}
+#subjectScreen.is-catalog #entranceEmpty{
+  margin:4px 0 12px;
+  padding:14px;
+  border:1.5px dashed #8eaa94;
+  border-radius:14px;
+  background:#f3f5e8;
+  color:#365d55;
+  line-height:1.5;
+}
+#subjectScreen.is-catalog #entranceEmpty[hidden],
+#subjectScreen.is-catalog #entranceEmptyActions[hidden],
+#subjectScreen.is-catalog #retryIndexButton[hidden],
+#subjectScreen.is-catalog #cancelLoadButton[hidden]{display:none!important}
+#subjectScreen.is-catalog #entranceEmptyActions{display:flex;gap:8px;margin:0 0 10px}
+#subjectScreen.is-catalog #loadMessage,
+#subjectScreen.is-catalog #subjectStorageNote{flex:none;margin:8px 0;color:#4c6558;line-height:1.45}
+#subjectScreen.is-catalog #retryIndexButton,
+#subjectScreen.is-catalog #cancelLoadButton{flex:none;min-height:48px;margin:6px 0;border:1.5px solid #5e927d;border-radius:13px;background:#d8eee0;color:#174d4b}
+@media(max-width:380px){
+  #subjectScreen.is-catalog .card{padding:17px 13px 24px;border-radius:18px}
+  #subjectScreen.is-catalog .subject-pack-list .subject-button{min-height:64px;padding:10px 12px;font-size:16px}
+}
+@media(prefers-reduced-motion:reduce){
+  #subjectScreen.is-catalog .subject-pack-list .subject-button{transition:none}
+}
+
+#subjectScreen.is-catalog .pack-stars{color:#84530c;font-size:14px}
+#subjectScreen.is-catalog .pack-stars[aria-label="まだ 星"]{color:#466f6a;opacity:1}
+#subjectScreen.is-catalog #loadMessage:not(:empty){order:-2}
+#subjectScreen.is-catalog #cancelLoadButton{order:-1}

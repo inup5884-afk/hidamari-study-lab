@@ -1,0 +1,70 @@
+#catSelect #yardBack{position:static;min-height:44px;padding:5px 12px;font-size:14px;z-index:auto}
+#catSelect .hc-back{min-height:44px;padding:5px 12px;font-size:14px}
+#catSelect .hc-header{padding-top:env(safe-area-inset-top)}
+@media(max-width:500px){
+ #catSelect .hc-sun{display:none}
+ #catSelect .hc-header h1{min-width:100px;font-size:clamp(14px,4.4vw,18px)}
+ #catSelect #yardBack,#catSelect .hc-back{padding:4px 9px}
+}
+/* Keep the reward target next to the party rather than over the notes. */
+#partyCount:has(#feverGoal:not([hidden])){text-align:center;border-radius:17px}
+#feverGoal:not([hidden]){display:block;white-space:nowrap;color:#844026;font-size:11px;line-height:1.5}
+#feverGoal:after{content:"";display:block;height:5px;margin-top:3px;border-radius:6px;background:linear-gradient(to right,#ec713f,#ffb635 var(--filled),#efdac0 var(--filled))}
+#feverGoal.close{color:#bf4823}
+#feverGoal.close:after{box-shadow:0 0 6px #ffad29}
+@media(max-width:355px){#feverGoal:not([hidden]){font-size:10px}}
+@media(max-height:550px) and (orientation:portrait){
+ #meadow{min-height:475px;--deck:186px}
+ #meadow footer{gap:4px}
+ #yard #meadow #fullMode{min-height:27px}
+ #speech{top:28%;padding:6px 9px;font-size:12px}
+ #lawn{top:36%}
+ #walkUI #goal{top:max(57px,calc(env(safe-area-inset-top) + 49px));padding:4px 8px;font-size:12px}
+ #walkUI #charge{top:max(90px,calc(env(safe-area-inset-top) + 82px));padding:4px 9px;font-size:11px}
+ .walk #arrival{top:max(122px,calc(env(safe-area-inset-top) + 115px))}
+}
+@media(orientation:landscape) and (max-height:545px){
+ #arcade:is(.echo,.pop) .arcade{display:grid;grid-template-columns:35% 63%;gap:3px 2%;grid-template-rows:44px 8px 22px 1fr auto auto;justify-items:center;padding-inline:max(12px,env(safe-area-inset-left)) max(12px,env(safe-area-inset-right))}
+ #arcade:is(.echo,.pop) .arcHead{grid-column:1/-1}
+ #arcade:is(.echo,.pop) #arcTrack{grid-column:1/-1;height:8px;margin:0}
+ #arcade:is(.echo,.pop) .miniStatus{grid-column:1/-1;padding:0 4px;font-size:12px}
+ #arcade:is(.echo,.pop) #arcHelp{grid-row:5;position:static;margin:0;padding:5px 9px;font-size:12px;width:auto}
+ #arcade:is(.echo,.pop) #arcHint{grid-row:6;margin:2px 0 4px;gap:3px}
+ #arcade.echo #arcHint{flex-direction:column}
+ #arcade.echo #hearAgain{min-height:36px;padding:4px 10px;font-size:13px}
+ #arcade.pop #arcBoard{grid-column:2;grid-row:4/7;width:min(98%,calc(100dvh - 108px - env(safe-area-inset-bottom)));margin:0}
+ #arcade.echo #arcBoard{grid-column:2;grid-row:4/7;width:98%;height:min(90%,55dvh);margin:0}
+ #arcade .bubbleKit{position:relative;inset:auto;width:88%;height:100%;grid-row:4}
+ #arcade #poppet{position:absolute;inset:0}
+ #arcade #chain{font-size:16px;right:0}
+ #arcade #sequence{position:static;grid-row:4;flex-direction:row;gap:2px;width:100%;margin:0}
+ #arcade #sequence i{width:min(15%,36px);border-width:1px}
+}
+@media(orientation:landscape) and (max-height:315px){
+ #meadow{min-height:265px}
+ #meadow footer{bottom:2px;gap:3px}
+ #yard #meadow #walkNow{min-height:44px;font-size:16px;padding:0 15px}
+ #yard #meadow #fullMode{min-height:26px}
+ #arcade .arcHead h2{font-size:16px}
+ #arcade #arcPause,#arcade .arcScore{padding:4px 10px;min-height:42px}
+ #arcade .miniStatus{padding-block:3px}
+ #arcade #arcTrack{margin-top:5px}
+}
+#title #retry3D{font-size:14px;color:#68432e;background:#fff1bf}
+@media(orientation:portrait) and (max-height:585px){
+ #arcade .arcade{min-height:0;padding-block:7px max(7px,env(safe-area-inset-bottom))}
+ #arcade #arcHint{margin-block:6px;font-size:12px}
+ #arcade #arcHelp{padding:4px 9px;margin-block:5px;font-size:13px}
+ #linkBuddy{display:none}
+ #arcade.link #arcBoard{width:min(97%,53dvh)}
+ #arcade.pair #arcBoard{width:min(96%,46dvh)}
+ .echo #arcBoard{margin:5dvh 0 0;height:38dvh}
+ .echo #arcHint{gap:4px}
+}
+@media(orientation:landscape) and (max-height:545px){
+ #arcade .arcade{min-height:0;padding-block:5px max(5px,env(safe-area-inset-bottom))}
+ #arcade.link #arcBoard{width:min(97%,74dvh,calc(100dvh - 80px - env(safe-area-inset-bottom)))}
+ #arcade.pair #arcBoard{width:min(98%,98dvh,calc(133dvh - 101px - env(safe-area-inset-bottom)));justify-self:center}
+ #arcade.pop #arcBoard{width:min(62%,60dvh);margin-left:30%}
+ #arcade #arcHint{font-size:11px}
+}

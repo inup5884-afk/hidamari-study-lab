@@ -120,7 +120,7 @@
   let mini,miniType='',bonusTaps=0,freeUntil=-1;
   const feel=createTouchFeedback({context:()=>audio,sound:()=>sfxOn&&!simulating,quiet:()=>reducedControl.checked});
   const starsOf=bits=>[1,2,4].map(m=>bits&m?'★':'☆').join('');
-  let diary,cards;const bestFor=kind=>garden[kind]||0;
+  let diary,cards,porch;const bestFor=kind=>garden[kind]||0;
   function gameOpen(type){
     unlock();state='mini';miniType=type;
     $('yardDialog').hidden=true;yard.hidden=true;report='';newIds=[];
@@ -275,12 +275,10 @@
     yard.hidden=false;$('meadow').inert=false;yard.scrollTop=0;
     $('backSongs').textContent='曲えらび';
     const count=garden.cats.length;
-    $('lawn').dataset.wear=garden.wear;
-    $('lawn').style.setProperty('--cols',count<=1?1:count<=4?2:count<=9?3:4);
-    $('lawn').innerHTML=garden.cats.map((i,j)=>'<button data-pet="'+i+'" class="pet '+(newIds.includes(i)?'fresh':'')+'" style="--delay:-'+j*.41+'s">'+portraitOf(i)+(i===leader&&garden.wear>=3?'<img class="pin" alt="" src="'+stage.pins[garden.wear-3]+'">':'')+'</button>').join('');
+    porch.display(newIds);
     $('decor').innerHTML=garden.items.filter(i=>i<3).map(i=>'<span class="item item'+i+'">'+goods[i][2]+'</span>').join('');
     $('book').textContent='図鑑・絵はがき';$('book').setAttribute('aria-label','ねこ図鑑 '+count+'/12 と 絵はがき');$('fish').textContent='🐟 '+garden.fish+'　おみせ';
-    $('speech').textContent=report||(!garden.runs?'輪が光ったらタップ！ なかまを集めよう':!cards.has(route)?rareNames[route]+'に会うと絵はがきがもらえるよ！':'ねこを押して、絵はがきの主役を選ぼう ♪');
+    $('speech').textContent=report||(count>1&&$('lawn').dataset.layout==='all'?'次のおさんぽは、どの子と行く？':!garden.runs?'輪が光ったらタップ！ なかまを集めよう':!cards.has(route)?rareNames[route]+'に会うと絵はがきがもらえるよ！':'みんなを呼んで、絵はがきの主役を選ぼう ♪');
     setChallenge();
     $('notice').hidden=saveOK; $('yardDialog').hidden=true;report='';newIds=[];
   }
@@ -409,6 +407,8 @@
   document.addEventListener('visibilitychange',syncGarden);
   yard.addEventListener('click',async e=>{
     const b=e.target.closest('button');if(!b)return;const d=b.dataset;
+    if(b.id==='gather'){porch.toggle();return}
+    if(b.id==='catGuide'){porch.lesson(sheet);return}
     if('mode' in d){if(d.mode==='walk')startWalk();else gameOpen(d.mode)}
     else if(b.id==='diary'||'page' in d)diary.show(d.page);
     else if('garden'in d)diary.setTheme(+d.garden);
@@ -442,7 +442,7 @@
     }
     else if('pet'in d){
       const i=+d.pet;unlock();const rect=b.getBoundingClientRect();
-      if(i<6){leader=i;const pin=$('lawn').querySelector('.pin');if(pin)b.append(pin)}
+      if(i<6){leader=i;porch.pick(b,i)}
       $('speech').textContent=nameOf(i)+(i<6?'が次のおさんぽの先頭だよ！':'「にゃ〜ん、だいすき！」');
       sfx('meow');feel.spring(b);feel.press(rect.left+rect.width/2,rect.top+rect.height*.44,'great',miniIcons[3],i);
       await save.update(()=>{if(i<6)garden.leader=i;diary.pet(i)})
@@ -758,7 +758,7 @@
   function syncMotion(){stageDirty=true;requestFrame();screen.setReducedMotion(reducedControl.checked);document.body.classList.toggle('reduced-motion',reducedControl.checked)}
   reducedControl.addEventListener('change',syncMotion);syncMotion();
   async function readJson(path){
-    const response=await fetch(path);
+    const response=await fetch(path+(/^(art\/(plush|faces)|ui\/cats)\.json$/.test(path)?'?v=0.12.0':''));
     if(!response.ok)throw Error(path);
     return response.json();
   }
@@ -806,6 +806,7 @@
     await loadStage();
     catSelect=HidamariCats.create($('catSelect'),{cats:profiles,onDone:showSongs,reducedMotion:()=>reducedControl.checked});
     miniIcons=HidamariMarks.toyAtlas();
+    porch=createVeranda({garden,nameOf,stage:()=>stage,feel,icons:()=>miniIcons,quiet:()=>reducedControl.checked,unlock});
     cards=createPostcards({garden,songs,nameOf,stage,sheet,feel});
     diary=createDiary({garden,stage,miniIcons,feel,save,sheet,gardenHome,countMedals});
     mini=createGardenGames({collection:()=>garden.cats,catName:nameOf,root:$('arcade'),feel,portraits:stage.portraits,icons:miniIcons,sfx,quiet:()=>reducedControl.checked,getBest:bestFor,finish:miniFinish,leave:gardenHome});

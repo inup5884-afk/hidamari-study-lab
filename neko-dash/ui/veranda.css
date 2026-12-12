@@ -1,0 +1,75 @@
+#meadow{--rose:#9c4556;--plum:#633d4b;--porcelain:#fff9ee}
+#lawn[data-layout]{display:flex;justify-content:center;align-items:end;gap:1%;padding-bottom:9px;box-sizing:border-box}
+#lawn .host,#lawn #catGuide{position:relative;display:block;width:auto;max-width:55%;height:94%;aspect-ratio:684/890;background:none;padding:0;border:0;box-shadow:none}
+#lawn .host img:first-child,#catGuide img{width:100%;height:100%;object-fit:contain;object-position:center bottom;filter:drop-shadow(0 4px 3px #6b402536)}
+#lawn .host:before,#catGuide:before{content:"";position:absolute;inset:91% 7% 0 12%;background:#5a511b63;filter:blur(5px);border-radius:50%}
+#lawn #catGuide{height:100%;aspect-ratio:500/950;max-width:43%;min-height:0;transition:transform .18s ease}
+#lawn #catGuide:active{transform:translateY(3px) rotate(3deg)}
+#catGuide b,#yard #lawn #gather{position:absolute;white-space:nowrap;font-size:clamp(11px,3.05vw,14px);font-weight:bold;line-height:1.3;background:var(--porcelain);color:var(--plum);padding:5px 11px;border:2px solid white;border-radius:18px;box-shadow:0 2px 0 #915c3c69;min-height:0}
+#catGuide b{bottom:-1%;left:46%;transform:translateX(-50%);background:#4a3744;color:#fff6db}
+#yard #lawn #gather{top:1%;left:0;min-height:34px;background:#fff6ef;color:var(--rose);z-index:1}
+#yard #lawn[data-layout=all] #gather{top:auto;bottom:7px;left:50%;transform:translateX(-50%)}
+#lawn .allCats{position:absolute;inset:0 0 42px;display:grid;grid-template-columns:repeat(var(--cols),1fr);grid-template-rows:repeat(var(--rows),1fr);place-items:center}
+#lawn .allCats .pet[aria-pressed=true]:before{inset:1% 7%;background:#ffefa879;filter:none;border:2px dashed #fffdf3}
+#lawn .allCats .pet{width:100%;height:100%;min-width:0;min-height:0}
+#lawn .host .pin{left:24%;top:15%;width:32%;height:25%}
+#lawn:is([data-wear="5"],[data-wear="8"]) .host .pin{left:42%;top:0;width:38%}
+#lawn[data-layout=duo] .host{animation-name:softHello}
+@keyframes softHello{from{translate:0 -2px}to{translate:0 2px}}
+#sheetBody .buddyWords{display:flex;justify-content:center;align-items:center;gap:12px}
+#sheetBody .buddyWords img{width:62px;height:113px;object-fit:contain}
+#sheetBody .buddyWords p{max-width:60%;padding:16px;color:var(--rose,#944454);font-size:16px;line-height:1.5;background:white;border-radius:22px;box-shadow:0 2px 0 #eacabe}
+#sheetBody .demoTrack{position:relative;height:178px;background:linear-gradient(#ffecdf80,#ffd6c499);border-radius:32px;display:flex;justify-content:center;align-items:end;padding-bottom:14px}
+#sheetBody #lessonTap{width:79px;height:79px;min-height:0;border-radius:50%;position:relative;background:#fff2f2;border:5px solid #d57886;box-shadow:0 0 0 4px #fff;padding:0;margin:0;overflow:visible;touch-action:none}
+#sheetBody #lessonTap.now,#sheetBody #lessonTap.done{border-color:#fac243;background:#fff8b9;box-shadow:0 0 0 4px white,0 0 16px 6px #ffc55c;opacity:1}
+#lessonTap b{position:absolute;right:-58px;bottom:38%;color:#b8424c;display:none}
+#lessonTap.now b{display:block}
+#lessonTap img{width:100%;height:100%;object-fit:contain;pointer-events:none;translate:0 -88px}
+.lessonCount{font-size:27px;color:#e7982b;margin:10px auto 12px}
+@media(max-height:590px){
+ #lawn .host,#lawn #catGuide{height:98%}
+ #lawn .allCats{bottom:36px}
+ #yard #lawn #gather{min-height:30px;padding:3px 8px}
+ #catGuide b{padding:3px 8px}
+ #sheetBody .buddyWords img{height:81px}
+ #sheetBody .buddyWords p{font-size:14px;padding:8px}
+}
+body.reduced-motion #lawn .host{animation:none}
+@media(prefers-reduced-motion:reduce){#lawn .host{animation:none}}
+/* Keep the bottom row and the group toggle outside the walk button. */
+#lawn .allCats .pet{max-width:100%;aspect-ratio:auto;container-type:size}
+#lawn .allCats .pet .pin{width:28cqmin;height:27cqmin;left:calc(50% - 31cqmin);top:calc(50% - 43cqmin)}
+#lawn:is([data-wear="5"],[data-wear="8"]) .allCats .pet .pin{left:calc(50% - 13cqmin);top:calc(50% - 49cqmin);width:35cqmin;height:35cqmin}
+@media(max-height:615px) and (orientation:portrait){
+ #lawn[data-size=large] .allCats{grid-template-columns:repeat(6,1fr);grid-template-rows:repeat(2,1fr);bottom:34px}
+ #lawn .allCats .pet.fresh:after{font-size:8px;padding:1px 4px;right:0}
+ #lawn .allCats .pet img{max-height:100%}
+ #lawn .pet.fresh:before{display:none}
+ #yard #lawn #gather{padding:4px 6px;font-size:11px}
+}
+@media(max-height:575px) and (orientation:landscape){
+ #yard #lawn[data-layout=duo] #gather{top:0;left:-4%;font-size:10px;padding:4px 7px}
+ #sheetBody .lesson{display:grid;grid-template-columns:44% 54%;align-items:center;gap:2px 2%}
+ #sheetBody .lesson .buddyWords{display:block;grid-column:1;grid-row:1}
+ #sheetBody .buddyWords img{height:80px}
+ #sheetBody .lesson .buddyWords p{font-size:13px;max-width:none;margin:4px;padding:4px}
+ #sheetBody .lesson .demoTrack{grid-column:2;grid-row:1}
+ #sheetBody .lesson .lessonCount{font-size:21px;white-space:nowrap}
+ #sheetBody .lesson .sunBtn{font-size:14px;padding:3px}
+ #lessonTap b{right:auto;left:50%;bottom:120%;transform:translateX(-50%);white-space:nowrap}
+}
+
+@media(orientation:landscape) and (max-height:340px){
+ #sheetPanel:has(.lesson){padding:5px 10px}
+ #yardDialog #sheetPanel:has(.lesson) h2{margin:5px auto 6px;font-size:15px;line-height:1.4}
+ #sheetBody .lesson .demoTrack{height:clamp(106px,45dvh,144px);padding-bottom:9px}
+ #sheetBody .lesson #lessonTap{width:60px;height:60px}
+ #sheetBody .lesson .buddyWords img{height:60px}
+ #sheetBody .lesson .sunBtn{margin:3px auto 7px;min-height:34px}
+ #sheetBody .lessonCount{margin:3px auto}
+}
+@media(orientation:portrait) and (max-height:520px){
+ #sheetBody .lesson .demoTrack{height:148px}
+ #sheetBody .lesson #lessonTap{width:65px;height:65px}
+ #sheetBody .lessonCount{margin:5px auto}
+}

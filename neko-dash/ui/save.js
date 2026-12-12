@@ -5,7 +5,7 @@ function createGardenSave(key,garden,onAvailability){
   const count=n=>Number.isSafeInteger(n)&&n>=0?n:0;
   const list=(a,max)=>Array.isArray(a)?a.filter(n=>Number.isInteger(n)&&n>=0&&n<max):[];
   function hydrate(v){
-    const cats=[...new Set([0,...list(v.cats,12)])],items=[...new Set(list(v.items,9))];
+    const cats=[...new Set([4,...list(v.cats,12)])],items=[...new Set(list(v.items,9))];
     const d=v.diary||{};
     Object.assign(garden.diary,{
       date:typeof d.date==='string'?d.date:'',played:count(d.played)&63,paid:count(d.paid)&7,
@@ -17,7 +17,7 @@ function createGardenSave(key,garden,onAvailability){
       starBest:six(i=>Math.min(5,count(v.starBest?.[i]))),comboBest:six(i=>Math.min(999,count(v.comboBest?.[i]))),
       medals:six(i=>count(v.medals?.[i])&7),dashBest:six(i=>Math.min(100,count(v.dashBest?.[i]))),
       wear:items.includes(v.wear)&&v.wear>=3?v.wear:-1,
-      leader:cats.includes(v.leader)&&v.leader<6?v.leader:0,
+      leader:cats.includes(v.leader)&&v.leader<6?v.leader:4,
       pace:[0,1,2].includes(v.pace)?v.pace:1
     })
   }

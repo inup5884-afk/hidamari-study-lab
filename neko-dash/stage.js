@@ -92,7 +92,7 @@ function fleece(layer,rig=true){
   s.vertexShader=decl+s.vertexShader.replace('#include <begin_vertex>',`
    amount=uv.x;fiberPoint=position;
    float wave=sin(21.*position.x+8.*position.y)*cos(22.*position.y+9.*position.z);
-   vec3 transformed=position+amount*lift*(normal*(.090+.010*wave)+vec3(.009*wave,-.011*lift+.008*wave,.0));
+   vec3 transformed=position+amount*lift*(normal*(.035+.007*wave)+vec3(.009*wave,-.011*lift+.008*wave,.0));
   `);
   s.fragmentShader=decl+'uniform sampler2D nap;\n'+s.fragmentShader.replace('#include <color_fragment>',`
    #include <color_fragment>
@@ -103,26 +103,29 @@ function fleece(layer,rig=true){
    if(lift>0. && (amount<.08 || fluff*.80+tuft*.20 < .11+.31*lift))discard;
    if(lift>0.) diffuseColor.a=(1.-.53*lift)*smoothstep(.09+.30*lift,.41+.32*lift,fluff*.80+tuft*.20);
    float grain=texture2D(nap,coord*1.27+vec2(.17,-.19)*lift).r;
-   float napValue=.15*(grain-.5)+.81+.51*(fluff-.5)+.28*(tuft-.5)+.25*lift;
+   float napValue=.056*(grain-.5)+.984+.15*(fluff-.5)+.12*(tuft-.5)+.11*lift;
    diffuseColor.rgb*=mix(1.,napValue,smoothstep(.0,.22,amount));
   `).replace('#include <tonemapping_fragment>',`
    float fuzz=smoothstep(0.,.24,amount);
-   outgoingLight=mix(outgoingLight,diffuseColor.rgb*vec3(1.13,.91,.79),.19*fuzz);
+   outgoingLight=mix(outgoingLight,diffuseColor.rgb*vec3(1.08,.94,.93),.29*fuzz);
    float luminance=dot(diffuseColor.rgb,vec3(.2126,.7152,.0722));
    float cocoa=1.-smoothstep(.06,.2,luminance);
    outgoingLight+=fuzz*cocoa*vec3(.028,.021,.019)*(.48+lift);
    outgoingLight-=fuzz*.47*max(outgoingLight-vec3(.78),vec3(0.));
-   outgoingLight+=amount*vec3(1.,.83,.63)*(.041+.15*lift)*pow(1.-max(0.,dot(normal,normalize(vViewPosition))),2.);
+   float edge=1.-max(0.,dot(normal,normalize(vViewPosition)));
+   outgoingLight=mix(outgoingLight,diffuseColor.rgb,.31+.44*(1.-fuzz));
+   outgoingLight*=mix(1.,.62,smoothstep(.65,1.,edge)*fuzz);
+   outgoingLight+=amount*vec3(1.,.83,.75)*(.092+.11*lift)*pow(edge,2.);
    #include <tonemapping_fragment>
   `);
  };
  return m
 }
-const baseFur=fleece(0),previewFur=fleece(0,false),layers=[.16,.34,.52,.71,.88,1].map(k=>fleece(k));
+const baseFur=fleece(0),previewFur=fleece(0,false),layers=[.21,.45,.73,1].map(k=>fleece(k));
 
 
 const names=['Ginger','Snow','Cocoa','Calico','Misty','Tux'];
-const file=await loader.loadAsync('cats.glb');
+const file=await loader.loadAsync('cats.glb?v=0.12.0');
 const cats=names.map((name,i)=>{
  const root=file.scene.getObjectByName(name),get=k=>root.getObjectByName(k+name);
  scene.add(root);root.visible=false;root.traverse(o=>{if(o.isMesh&&!o.name.startsWith("Eye"))o.material=previewFur});
@@ -131,19 +134,49 @@ const cats=names.map((name,i)=>{
  const head=get('Head'),eyes=[get('EyeL'),get('EyeR')];eyes.forEach(e=>{e.position.sub(head.position);head.add(e)});
  return {root,shadow,head,eyes,tail:get('Tail'),legs:['FrontL','FrontR','BackR','BackL'].map(get)};
 });
-function pose(c,f){
- c.eyes.forEach((e,i)=>{
-  e.scale.y=f===2||f===6||f===1&&!i?.13:f===5?.52:f===3?1.25:1;
-  e.rotation.z=(i?1:-1)*(f===2?.25:f===5?-.22:0)
- });
- c.head.rotation.z=f===4?.18:f===1?-.12:0
+// Separate eyelids follow the crown of the head without flattening the iris.
+const tintMaterial=hex=>new THREE.MeshBasicMaterial({color:new THREE.Color(hex).convertSRGBToLinear()});
+const lash=tintMaterial(0x432c40),throat=tintMaterial(0x9b485c),tongue=tintMaterial(0xff979f);
+const ballGeom=new THREE.SphereGeometry(1,18,12);
+function expressionParts(){
+ const lids=[];
+ for(const s of [-1,1]){
+  const curve=sign=>new THREE.CatmullRomCurve3(Array.from({length:11},(_,i)=>{
+    const u=i/5-1;
+    return new THREE.Vector3(s*(.337+u*.15),.045+sign*(1-u*u)*.071,.735-.071*u-.025*u*u)
+  }));
+  lids.push([1,-1].map(sign=>{
+    const line=new THREE.Mesh(new THREE.TubeGeometry(curve(sign),16,.021,7,false),lash);
+    line.visible=false;return line
+  }))
+ }
+ const mouth=new THREE.Group(),inside=new THREE.Mesh(ballGeom,throat),lip=new THREE.Mesh(ballGeom,tongue);
+ inside.scale.set(.092,.09,.023);lip.scale.set(.072,.059,.018);
+ lip.position.set(0,-.031,.014);mouth.position.set(0,-.266,.768);
+ mouth.add(inside,lip);mouth.visible=false;
+ return {lids,mouth,bind(head){head.add(...lids.flat(),mouth)}}
 }
-const photo=new THREE.Scene(),lens=new THREE.OrthographicCamera(-1.68,1.68,1.5,-1.5,.01,20);
-lens.position.set(.1,1.95,7);lens.lookAt(.1,1.22,0);photo.add(sky.clone(),sun.clone());
+cats.forEach(c=>{c.art=expressionParts();c.art.bind(c.head)});
+function pose(c,f){
+ const smile=f===1||f===2,asleep=f===5;
+ c.eyes.forEach((e,i)=>{
+  const closed=f===2||asleep||f===1&&!i;
+  e.scale.setScalar(closed?.00001:1);
+  if(!closed)e.scale.y=f===6?.12:f===3?1.14:1;
+  e.rotation.z=0;
+  c.art.lids[i][0].visible=closed&&!asleep;
+  c.art.lids[i][1].visible=asleep;
+ });
+ const mouth=c.art.mouth;
+ mouth.visible=smile||f===3;mouth.scale.set(f===3?.65:1,f===1?.85:1,1);
+ c.head.rotation.z=f===4?.225:f===1?-.14:asleep?.18:-.043
+}
+const photo=new THREE.Scene(),lens=new THREE.OrthographicCamera(-1.65,1.65,1.475,-1.475,.01,20);
+lens.position.set(-.1,1.98,7);lens.lookAt(-.1,1.34,0);photo.add(sky.clone(),sun.clone());
 renderer.setPixelRatio(1);renderer.setSize(224,200);renderer.setClearColor(0,0);
 if(!cached)window.catIcons=cats.map((c,i)=>{
  photo.add(c.root);c.root.visible=true;c.root.position.set(0,0,0);c.root.rotation.y=-.14;
- c.legs[0].rotation.x=-.98;
+ c.legs[0].rotation.x=-.66;
  const pics=Array.from({length:7},(_,f)=>{pose(c,f);renderer.render(photo,lens);return renderer.domElement.toDataURL()});
  scene.add(c.root);c.root.visible=false;c.legs[0].rotation.x=0;return pics
 });
@@ -182,7 +215,7 @@ for(const c of cats){
   const shell=new THREE.SkinnedMesh(g,mat);shell.frustumCulled=false;
   shell.bind(mesh.skeleton,mesh.bindMatrix);c.root.add(shell);return shell
  });
- c.head=bones[0];c.tail=bones[1];c.legs=bones.slice(3,7);c.eyes=bones.slice(7);
+ c.head=bones[0];c.art.bind(c.head);c.tail=bones[1];c.legs=bones.slice(3,7);c.eyes=bones.slice(7);
 }
 // Photograph the live plush meshes for the garden and the distant parade rows.
 const portraits=[],visitors=[],social=new THREE.Group();
@@ -201,14 +234,15 @@ if(cached){
 const dyes=[[1,.32,.55],[.48,.84,1],[.65,.47,1],[1,.72,.29],[.43,1,.65],[1,.52,.25]];
 renderer.setSize(320,286);
 for(let i=0;i<6;i++){
- const c=cats[i];photo.add(c.root);c.root.visible=true;c.legs[0].rotation.x=-1.05;
- c.head.rotation.x=-.07;c.root.rotation.y=-.13;
+ const c=cats[i];photo.add(c.root);c.root.visible=true;c.legs[0].rotation.x=-.66;
+ pose(c,0);c.head.rotation.x=-.07;c.root.rotation.y=-.092;
  const mesh=c.root.children.find(o=>o.isSkinnedMesh);
  const a=mesh.geometry.attributes.color,skin=mesh.geometry.attributes.skinIndex,original=a.array.slice();
  for(let mode=0;mode<2;mode++){
   if(mode){
    for(let j=0;j<a.count;j++){
     if(skin.getX(j)>=7||mesh.geometry.attributes.uv.getX(j)<.06)continue;
+    if(Math.min(a.getX(j),a.getY(j),a.getZ(j))>.76&&i!==1)continue;
     const light=.21+.8*Math.max(a.getX(j),a.getY(j),a.getZ(j));
     a.setXYZ(j,...dyes[i].map(v=>v*light))
    }
@@ -312,7 +346,7 @@ function dress(id){
  ribbon.visible=!!badges[id];
  if(!ribbon.visible)return;
  const hat=id===2||id===5;
- ribbon.material=badges[id];pinAnchor.position.set(hat?0:-.58,hat?(id===5?1.04:.93):.65,.71);
+ ribbon.material=badges[id];pinAnchor.position.set(hat?0:-.49,hat?(id===5?1.04:.93):.65,.71);
  cats[party[0]].head.add(pinAnchor)
 }
 let patAt=-10,direction=0,power=0;
@@ -328,10 +362,10 @@ function draw(sample,playing,reduced,length,frozen=false){
  const z=reduced?0:t*8,ratio=camera.aspect,mobile=ratio<.85;
  course.finish=length?length*8:3000;updateTown(Math.floor(z/20));
  camera.position.set(0,6.9,z+17);camera.rotation.x=-.306;
- const size=walk?Math.min(1.47,ratio*2.38):title?Math.min(2.03,ratio*3.7):Math.min(1.91,ratio*3.12),phase=reduced?0:title?performance.now()*.003:t*11;
+ const size=walk?Math.min(1.51,ratio*2.59):title?Math.min(2.03,ratio*3.7):Math.min(1.91,ratio*3.12),phase=reduced?0:title?performance.now()*.003:t*11;
  party.forEach((id,k)=>{
   const c=cats[id];for(let m=0;m<c.coat.length;m++)c.coat[m].visible=k===0||m===1||m===3;const p=phase-k*.57,run=playing&&!reduced,scale=size*(k?.68:1);
-  const x=title&&innerHeight<=620&&ratio>1?ratio*3.5:spots[k][0]*size*(walk?2.06:1.98),y=z-spots[k][1],d=t-jump-k*.05;
+  const x=title&&innerHeight<=620&&ratio>1?ratio*3.5:spots[k][0]*size*(walk?1.92:1.98),y=z-spots[k][1],d=t-jump-k*.05;
   const age=t-patAt-k*.034,anticipate=walk&&!reduced&&age>=0&&age<.53?power:0;
   const press=anticipate*(.16*Math.exp(-(((age-.045)/.045)**2))-.08*Math.exp(-(((age-.162)/.06)**2))+.095*Math.exp(-(((age-.37)/.055)**2)));
   const turn=anticipate*direction*Math.sin(Math.PI*age/.53);
@@ -341,14 +375,17 @@ function draw(sample,playing,reduced,length,frozen=false){
   const breath=title&&!reduced?.014*Math.sin(p):0;
   const cushion=run?press+.028*Math.cos(2*p-.45)+.058*Math.exp(-Math.pow((d-.565)/.075,2)):0;
   c.root.scale.set(scale*(1+cushion*.58),scale*(1+breath-cushion),scale);
-  c.head.position.y=1.41+breath*.6+(run?.037*Math.sin(2*p-.85):0);
+  c.head.position.y=1.68+breath*.6+(run?.037*Math.sin(2*p-.85):0);
   c.head.scale.set(1+cushion*.4,1-cushion*.38,1);
-  c.root.rotation.y=turn*.27+(k?-x*.042:-.12)+.046*Math.sin(p);
-  c.root.rotation.z=(walk&&extras===14&&!reduced?.13*Math.sin(p*.55):0)+(!reduced&&t-bonk<.29?-.19:.036*Math.sin(p));
+  c.root.rotation.y=turn*.27+(k?-x*.042:-.055)+.046*Math.sin(p);
+  c.root.rotation.z=(walk&&extras===14&&!reduced?.13*Math.sin(p*.55):0)+(!reduced&&t-bonk<.29?-.115:.036*Math.sin(p));
   c.legs.forEach((l,j)=>l.rotation.x=run?(j%2?1:-1)*.69*Math.sin(p):j===0?-1.08+.09*Math.cos(p):0);
-  c.tail.rotation.z=.139*Math.sin(p*.58-.4);c.head.rotation.x=-.18+.034*Math.cos(2*p-.7);
-  pose(c,t-bonk<.28?5:win?2:t-hit<.13?1:!reduced&&phase%37>35.6?6:k?0:face);
+  c.tail.rotation.z=.12+.154*Math.sin(p*.58-.4);c.tail.rotation.x=.12+.084*Math.sin(p*.36);c.head.rotation.x=-.237+.034*Math.cos(2*p-.7);
+  pose(c,t-bonk<.24?3:win?2:t-hit<.183?(walk&&lift(k*.027)>0?2:1):!reduced&&phase%37>35.6?6:k?0:face);
   c.head.rotation.z-=turn*.23;
+  if(walk&&!playing&&!reduced)c.head.rotation.z+=.18;
+  if(run){c.head.rotation.y=turn*.126+.046*Math.sin(p*.5);c.head.rotation.z+=.055*Math.cos(p)}
+  else c.head.rotation.y=0;
   if(title&&!reduced)c.head.rotation.z+=.073*Math.sin(p*.55+.6);
  });
  if(ribbon.visible){

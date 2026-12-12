@@ -23,7 +23,7 @@
     if (!root || !root.appendChild) throw new TypeError('HidamariCats.create needs a DOM root');
     const opts = options || {}, cats = Array.isArray(opts.cats) ? opts.cats : [];
     const savedId = safeRead();
-    let selected = cats.find(cat => cat.id === savedId) || cats[0];
+    let selected = cats.find(cat => cat.id === savedId) || cats[4] || cats[0];
     let expression = 0;
     try {
       const saved = HidamariFaces.names.indexOf(global.localStorage.getItem(FACE_KEY));

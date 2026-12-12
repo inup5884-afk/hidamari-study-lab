@@ -54,6 +54,7 @@
   let quizStageSelectBusy=false;
   let entranceBefore=0;
   let rewardsReturnScreen=null,dayEndReturnScreen=null,runXpBefore=null,runLevelBefore=null,retryXpBefore=null,retryLevelBefore=null;
+  let badgesAtStart=new Set();
   let missionBonusBeforeRun=false,missionCelebratePending=false;
   const navSession=`${Date.now()}-${Math.random().toString(36).slice(2)}`;
   let navScreen='subjects',navDepth=0,navReturning=false,navResumePopPending=false,navRestoreStartBeforePause=false,navHistoryRestorePending=false,navIgnoreStaleForward=false,navSelectorGeneration=0;
@@ -516,7 +517,7 @@
     if(!isRetry)pushNav('myRecord');
     $(myRecordReturnTarget).hidden=true;
     screenBackButton.hidden=true;
-    $('myRecordContent').replaceChildren();
+    $('myRecordContent').textContent='記録を読み込んでいます…';
     $('myRecordScreen').hidden=false;
     const renderId=++myRecordRenderId;
     if(myRecordAbort)myRecordAbort.abort();
@@ -541,7 +542,11 @@
         experience:readExperienceTotal(),exam,nextName:next?Wardrobe.name(next[0]):'',nextRemaining:next?next[1]-exam.total:0
       });
       const header=$('myRecordContent').querySelector('.mr-header');
-      if(header)addStamp(header,reportState.experienceTotal?'star':'hello');
+      const album=StudyBadges.render($('myRecordContent'),reportState);
+      if(header){
+        addStamp(header,reportState.experienceTotal?'star':'hello');
+        header.after(album);
+      }
       if(Object.values(reportState.itemCatalog).some(item=>item.missing)){const retry=document.createElement('button');retry.id='myRecordRetryButton';retry.type='button';retry.className='secondary';retry.textContent='もういちど よみこむ';retry.addEventListener('click',()=>void openMyRecord(myRecordReturnTarget,true));$('myRecordContent').append(retry)}
     }catch(error){
       if(error.name==='AbortError')return;
@@ -1975,6 +1980,7 @@
     $('resultCount').dataset.rate=percent+'%';
     starsBeforeRun=packStars(selectedPack,progressRead);
     totalStarsBeforeRun=totalPackStars(progressRead);
+    $('resultStickers')?.remove();
     renderResultPackStars(starsBeforeRun,false);
     $('resultCurrentRecord').textContent=formatCount(run);
     $('resultRecord').textContent='';$('resultStorageNote').hidden=true;$('resultStorageNote').textContent='';
@@ -1998,6 +2004,16 @@
     renderResultPackStars(starsAfterRun,!!(lastSaveStatus&&lastSaveStatus.ok&&starsAfterRun>starsBeforeRun));
     renderRecord('resultRecord','resultStorageNote',run,latestRecord,lastSaveStatus);
     renderResultGrowth();
+    if(lastSaveStatus.ok&&progressRead.ok){
+      StudyMotivation.result($('resultGrowthPanel'),progressRead.state,badgesAtStart,async()=>{
+        await openMyRecord('resultScreen');
+        const album=$('myRecordContent').querySelector('.study-album');
+        if(album&&!$('myRecordScreen').hidden){
+          album.open=true;
+          album.scrollIntoView({block:'start'});
+        }
+      });
+    }
     const newAccessory=REWARD_ACCESSORIES.find(row=>row.stars>totalStarsBeforeRun&&row.stars<=totalPackStars(progressRead));
     const accessoryToast=$('resultAccessoryToast');if(accessoryToast){accessoryToast.hidden=!newAccessory;if(newAccessory){setText(accessoryToast,newAccessory.name+' を解放！');playFeedbackSfx('correct')}}
     const view=readExperienceTotal();
@@ -2248,8 +2264,8 @@
     const pct=view.toNext?view.inLevel/view.toNext*100:100;
     setText($(levelLabelId),`${exam?"受験":"勉強"}レベル ${view.level}`);
     if($(xpGainId))setText($(xpGainId),exam?`入試正解 +${xpGained}問`:`経験値 +${Math.max(0,xpGained||0)}`);
-    if($(nextId))setText($(nextId),view.remaining>0?`次のレベルまで あと ${view.remaining}${exam?"問正解":""}`:'次のレベルまで あと 0');
-    const bar=$(barId);if(bar){bar.style.width=`${Math.max(4,Math.min(100,pct))}%`}
+    if($(nextId))setText($(nextId),view.remaining>0?`次のレベルまで あと ${view.remaining}${exam?"問正解":" XP"}`:'次のレベルまで あと 0');
+    const bar=$(barId);if(bar){bar.style.width=`${Math.max(0,Math.min(100,pct))}%`}
     const toast=$(toastId);if(toast){
       const leveledUp=Number.isInteger(levelBefore)&&view.level>levelBefore;
       toast.hidden=!leveledUp;
@@ -2309,13 +2325,13 @@
   }
   function readMissionView(){
     progressRead=window.StudyProgress.read();
-    if(!progressRead.ok||!window.StudyProgress.missionProgressView)return {goal:2,current:0,rawCurrent:0,achieved:false,bonusGranted:false,unitLabel:'曲'};
+    if(!progressRead.ok||!window.StudyProgress.missionProgressView)return {goal:2,current:0,rawCurrent:0,achieved:false,bonusGranted:false,unitLabel:'セット'};
     return window.StudyProgress.missionProgressView(progressRead.state,window.StudyProgress.localDate());
   }
   function missionStatusText(view){
     if(!view)return '';
-    if(view.achieved)return 'きょうの ミッション たっせい！';
-    return `きょうの ミッション ${view.current}/${view.goal}`;
+    if(view.achieved)return '今日の学習 '+view.goal+'セット達成！';
+    return `今日の学習　${view.current} / ${view.goal} セット`;
   }
   function renderMissionStatusLine(elementId,okNoteId=null){
     const view=readMissionView(),line=$(elementId);
@@ -2349,15 +2365,16 @@
     const card=$('todayMissionCard');if(!card)return;
     const view=readMissionView();
     const goal=window.StudyProgress.DAILY_MISSION?.count||view.goal||2;
-    const unit=view.unitLabel||'曲';
+    StudyMotivation.goal(card,progressRead.ok?progressRead.state:null);
     setText($('todayCount'),view.achieved?'達成！':view.current+' / '+goal);
     if(menu.page==='today')addStamp(menuCard.querySelector('h1'),view.achieved?'heart':view.current?'fire':'hello');
-    setText($('todayMissionGoal'),`きょう ${goal}${unit}`);
+    setText($('todayMissionGoal'),`今日の学習`);
     const progress=$('todayMissionProgress');
     if(view.achieved){
       if(progress)progress.textContent='';
       $('todayMissionCelebrate').hidden=false;
-      $('todayMissionBonus').hidden=!view.bonusGranted;
+      $('todayMissionBonus').hidden=!view.bonusXp;
+      if(view.bonusXp)setText($('todayMissionBonus'),'+'+view.bonusXp+' XP');
       card.classList.add('mission-card--achieved');
       if(missionCelebratePending){
         card.classList.add('mission-card--fresh');
@@ -2366,7 +2383,7 @@
         window.setTimeout(()=>card.classList.remove('mission-card--fresh'),1200);
       }
     }else{
-      if(progress)progress.textContent=`${view.rawCurrent||0} / ${goal}`;
+      if(progress)progress.textContent=`${view.rawCurrent||0} / ${goal} セット`;
       $('todayMissionCelebrate').hidden=true;
       $('todayMissionBonus').hidden=true;
       card.classList.remove('mission-card--achieved');
@@ -2406,7 +2423,9 @@
     progressRead=window.StudyProgress.read();
     const today=window.StudyProgress.localDate();
     const totals=progressRead.ok?window.StudyProgress.sumTodayStudy(progressRead.state,today):{answered:0,correct:0,xp:0};
-    setText($('dayEndStats'),`きょうの もんだい ${totals.answered}問 · せいかい ${totals.correct}問 · けいけんち\u00a0${totals.xp}`);
+    StudyMotivation.note($('dayEndTitle'),progressRead.ok?progressRead.state:null,totals,addStamp);
+    const earned=totals.xp>0?' · 勉強 +'+totals.xp+' XP':'';
+    setText($('dayEndStats'),'解答 '+totals.answered+'問 · 正解 '+totals.correct+'問'+earned);
     renderMissionStatusLine('dayEndMissionStatus','dayEndOkNote');
   }
   async function selectEquippedQuizStage(id){
@@ -2546,6 +2565,7 @@
       :'\u4fdd\u5b58\u6210\u7e3e\uff1a\u672a\u8a18\u9332';
     const note=$('startStorageNote'),error=!!(latestRecord&&latestRecord.error||!progressRead.ok);note.hidden=!error;note.textContent=error?'きろくを あたらしく はじめました':'';
     $('startRecord').dataset.scope=identity.scope;
+    RunGoal.beforeStart(startScreen,{mode,packId:selectedPack,record:latestRecord,error,itemCount:shortPackItems.length,beatStep:cfg.beatStep,chartId:opts.chartId,difficulty:opts.difficulty});
   }
   function renderSubjectStorageNote(){
     const note=$('subjectStorageNote'),lines=[];
@@ -2888,6 +2908,7 @@
       resetRun();runToken=newRunToken();
       const beforeXp=readExperienceTotal();runXpBefore=beforeXp.total;runLevelBefore=beforeXp.level;entranceBefore=window.StudyProgress.entranceTotal(window.StudyProgress.read().state);
       const loadedForMission=window.StudyProgress.read();
+      badgesAtStart=new Set(StudyBadges.list(loadedForMission.state).filter(b=>b.earned).map(b=>b.id));
       missionBonusBeforeRun=loadedForMission.ok&&window.StudyProgress.missionProgressView
         ?window.StudyProgress.missionProgressView(loadedForMission.state,window.StudyProgress.localDate()).bonusGranted:false;
       audioAttempt=createAudioAttempt(controller.signal);await loadGameData(serial,controller.signal,activeRunIdentity.scope);assertStartCurrent(serial,controller.signal);await beginMusic(serial,controller.signal,audioAttempt);assertStartCurrent(serial,controller.signal);
@@ -3137,7 +3158,7 @@
       for(const pack of packs){
         const button=document.createElement('button');button.type='button';button.className='primary subject-button';button.dataset.pack=pack.id;button.dataset.subject=subject;button.disabled=!!selectionAbort;
         const meta=document.createElement('span');meta.className='pack-meta';meta.textContent=`${pack.gradeBand&&pack.gradeBand.length?pack.gradeBand.join('・'):'学年指定なし'} · ${pack.questionCount}問`;
-        appendPackStars(button,pack,starsById);button.append(meta);appendPackCompletion(button,pack,showEntranceOnly);window.PackArt.decorate(button,pack);button.addEventListener('click',()=>chooseSubject(pack.id));rows.append(button);
+        appendPackStars(button,pack,starsById);button.append(meta);appendPackCompletion(button,pack,showEntranceOnly);window.PackArt.decorate(button,pack);RunGoal.tile(button,pack);button.addEventListener('click',()=>chooseSubject(pack.id));rows.append(button);
       }
       return rows;
     };

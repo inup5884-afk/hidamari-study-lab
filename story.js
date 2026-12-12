@@ -42,6 +42,42 @@
  document.body.append(modal);
  let state,looks,lv,hero,partner,book,body,header,route,side,answers,page,records,selected=0;
  const name=id=>Wardrobe.name(id);
+ // Guard browser Back on devices which do not fire dialog.cancel on Back.
+ let attempting=false,historyGuard=false;
+ const levelGoal=()=>'勉強 Lv.5 まで あと'+Math.max(0,api.totalXpForLevel(5)-(state.experienceTotal||0))+' XP';
+ function guardAttempt(){
+   history.pushState({...history.state,schoolAttempt:true},'');
+   historyGuard=true;
+ }
+ function leave(){
+   if(!attempting){modal.close();return}
+   const current=modal.querySelector('dialog[open]');
+   if(current){current.close();return}
+   const ask=add('dialog','','fork-info',modal);
+   ask.setAttribute('aria-label','物語を閉じますか？');
+   ask.style.cssText='width:min(82vw,320px);margin:auto;padding:18px;box-sizing:border-box';
+   add('strong','物語を閉じますか？','',ask);
+   add('p',answers.length+' / 20問 回答済み。今閉じると、次回は第1話からです。','',ask);
+   button('物語を続ける',()=>ask.close(),'primary',ask);
+   button('閉じてホームへ',()=>{ask.close();modal.close()},'',ask);
+   ask.onclose=()=>ask.remove();
+   ask.showModal();
+ }
+ modal.addEventListener('cancel',e=>{
+   if(e.target!==modal)return;
+   e.preventDefault();leave();
+ });
+ modal.addEventListener('close',()=>{
+   attempting=false;
+   if(historyGuard&&history.state?.schoolAttempt)history.back();
+   historyGuard=false;
+ });
+ window.addEventListener('popstate',e=>{
+   if(!historyGuard||!modal.open||e.state?.schoolAttempt)return;
+   historyGuard=false;
+   if(attempting)guardAttempt();
+   leave();
+ });
  const unlocked=id=>api.wardrobeLevel(state,id,lv)>=api.WARDROBE_LEVELS[id].hair[0];
  function load(){
    state=api.read().state;looks=api.readWardrobe(state);
@@ -68,12 +104,16 @@
  }
  function frame(title,game=false){
    modal.classList.remove('reading');modal.replaceChildren();header=add('header','','',modal);
-   add('span',title,'',header);button('閉じる',()=>modal.close(),'',header);
+   add('span',title,'',header);button('閉じる',leave,'',header);
    if(game){
      const hits=answers.filter(Boolean).length,misses=answers.length-hits;
-     const label=misses>=10?'挑戦失敗':hits>=11?'クリア確定！':misses===9?'次にミスすると失敗！':'あと'+(10-misses)+'回のミスで失敗';
-     const box=add('div','','risk'+(misses>=8?' danger':''),header);box.setAttribute('role','status');
-     box.innerHTML='<div><span>正解 '+hits+' / 20</span><strong>'+label+'</strong></div><div aria-hidden="true">'+Array.from({length:10},(_,i)=>'<i class="'+(i<misses?'used':'')+'"></i>').join('')+'</div>';
+     const label=misses>=10?'挑戦失敗':hits>=11?(answers.length===20?'結末を読むと記録':'合格ライン達成！'):misses===9?'次にミスすると失敗！':'あと'+(10-misses)+'回のミスで失敗';
+     const box=add('div','','risk'+(misses>=8&&hits<11?' danger':''),header);box.setAttribute('role','status');
+     box.innerHTML='<div><span>'+answers.length+'/20問・'+hits+'正解</span><strong>'+label+'</strong></div><div aria-hidden="true">'+Array.from({length:10},(_,i)=>'<i class="'+(i<misses?'used':'')+'"></i>').join('')+'</div>';
+     if(answers.length<8&&forkFor(book)&&!api.forkAvailable(state,book.hero)){
+       const need=api.forkTarget-hits;
+       add('div',need<=0?'✦ 別編の条件達成！ 第2話の後で選べます':need>8-answers.length?'✦ この巻をクリアして別編を解放しよう':'✦ 第2話までにあと'+need+'問正解で別編解放','',box);
+     }
    }
    body=add('article','','',modal);modal.scrollTop=0;
  }
@@ -84,13 +124,14 @@
  }
  function volume(b){return '第'+(books.indexOf(b)+1)+'巻'}
  function shelf(){
+   attempting=false;
    load();inFork=false;hero=preferred;frame('ひだまり学園　／　本棚');
    add('small','勉強 Lv.'+lv+'　　読了 '+books.filter(b=>api.storyClear(state,b.hero)).length+' / 22');
    add('h2','放課後の物語');
    const next=books.find(b=>api.storyBookOpen(state,b.hero)&&!api.storyClear(state,b.hero));
    if(next){
      const entry=add('div','','start-book');
-     add('small',lv<5?'勉強 Lv.5 から挑戦':'次に読む物語', '',entry);
+     add('small',lv<5?levelGoal():'次に読む物語', '',entry);
      add('strong',volume(next)+'・第1話「'+next.chapters[0].title+'」','',entry);
      add('span','本編か別編をクリアすると、次の巻が開きます。','',entry);
    }else add('p','全22巻を読了！　別編や、まだ見ぬ結末を探そう。');
@@ -119,7 +160,7 @@
    if(!api.storyBookOpen(state,book.hero))return shelf();
    frame(volume(book)+'　'+name(book.hero));scene(book.hero);
    add('h2',book.title);add('p',book.chapters[0].pages[0]);
-   add('div','全5話・20問　11問正解でクリア。10回ミスで失敗。閉じると最初から。','log');
+   add('div','全5話・20問。11問以上正解して「結末を読む」でクリア。10回ミスで失敗。閉じると最初から。','log');
    const openPath=api.forkAvailable(state,book.hero);
    const info=add('div','','fork-info');
    if(!forkFor(book))add('span','別編を読み込めませんでした。本編は遊べます。','',info);
@@ -128,7 +169,7 @@
    add('span',openPath?'第2話の終わりで本編と別編を選べます。':'第2話までに8問中'+api.forkTarget+'問正解、またはこの巻をクリアすると解放。','',info);
    }
    if(hero===book.hero)add('small','この巻では'+name(hero==='cat'?'girl':'cat')+'の視点で読みます。');
-   button(lv<5?'勉強 Lv.5 で解放':'第1話「'+book.chapters[0].title+'」から読む',start).disabled=lv<5;
+   button(lv<5?levelGoal():'第1話「'+book.chapters[0].title+'」から読む',start).disabled=lv<5;
    button('主人公を変更　・　'+name(hero),pick,'');
    button('本棚に戻る',shelf,'');
    if(api.storyClear(state,book.hero))certificate();
@@ -157,6 +198,8 @@
    load();
    if(lv<5||!api.storyBookOpen(state,book.hero))return shelf();
    inFork=false;route=side=0;answers=[];page=0;
+   attempting=true;
+   if(!historyGuard)guardAttempt();
    if(hero===book.hero)hero=hero==='cat'?'girl':'cat';
    if(book!==first){partner=book.hero;return read()}
    frame('第1巻　／　出会い');scene('luna');add('h2','音楽室の前で');
@@ -295,6 +338,8 @@
      add('p',book===first&&!inFork?'ベルが鳴った。幕は上がらない。ルナが乾いた楽譜を抱きしめ、私に一枚差し出した。「次は、私も最初から一緒に探すよ」':'10回目のミス。'+name(book.hero)+'と私は、忘れたくない手がかりをノートに書き残した。');
      let retry=n;
      while(retry&&answers.slice(0,retry*4).filter(x=>!x).length>8)retry--;
+     const kept=answers.slice(0,retry*4),hits=kept.filter(Boolean).length;
+     add('div','第'+(retry+1)+'話の最初に戻り、それまでの正解'+hits+'問・ミス'+(kept.length-hits)+'回を引き継ぎます。','log');
      button('第'+(retry+1)+'話から再挑戦',()=>{answers.length=retry*4;page=0;read()});
      button('本棚へ',shelf,'');return;
    }
@@ -336,6 +381,7 @@
    try{result=await api.finishStory(book.hero,score,id)}catch{}
    if(result?.ok)notifyShelf();
    if(seq!==body||!modal.open)return;
+   if(result?.ok)attempting=false;
    load();
    function ending(i){
      frame(pathTitle()+'　／　終章');

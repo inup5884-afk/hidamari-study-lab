@@ -1,0 +1,109 @@
+/* Keep the daily shortcut above the dressed partner, clear of their shoes. */
+#game #modeMenu #todayShortcut { z-index:4; }
+#game #modeMenu .home-luna svg { height:79%; align-self:flex-start; }
+
+.daily-target,.sticker-receipt,.partner-note {
+  --ink:#17504e;
+  --pale:#e9faf4;
+  --accent:#0a735f;
+  --edge:#84c7b0;
+  --fill:#41c2a0;
+}
+.is-floral {
+  --ink:#653653;
+  --pale:#fff0f5;
+  --accent:#a83266;
+  --edge:#e9a9c1;
+  --fill:#eb75a2;
+}
+#game #subjectScreen[data-menu=today] #todayMissionCard {
+  padding:0; margin-block:6px 10px; background:none; box-shadow:none;
+}
+#game #todayMissionCard .daily-target {
+  margin:0 0 14px;
+  background:radial-gradient(#ffffffcf 1.25px,transparent 1.6px) 0 0 / 13px 13px,var(--pale);
+  box-shadow:0 3px var(--edge);
+  border:1.5px solid var(--edge);
+  border-radius:18px;
+  padding:9px 12px 12px;
+  color:var(--ink);
+}
+#game .daily-target .goal-title { display:flex; align-items:center; gap:5px; font-size:16px; font-weight:900; }
+#game .daily-target .goal-progress { margin-left:auto; font-size:14px; font-variant-numeric:tabular-nums; }
+.goal-pin { display:block; width:32px; flex:none; line-height:0; transform:rotate(-9deg); }
+.goal-pin svg { width:100%; filter:drop-shadow(0 2px 0 white); }
+.goal-meter { margin:6px 0; height:9px; border-radius:8px; background:#fff; box-shadow:inset 0 1px 2px #31274135; }
+.goal-meter i { display:block; height:100%; background:repeating-linear-gradient(115deg,transparent 0 8px,#ffffff44 8px 12px),var(--fill); border-radius:inherit; }
+#game .goal-message { text-align:center; margin:6px 0; font-size:14px; font-weight:800; }
+.goal-choices {display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:9px;}
+#game #todayMissionCard .goal-choices button {
+  min-height:44px; margin:0; padding:4px 0; font-size:16px; font-weight:900; color:var(--ink);
+  background:#fff; border:1.5px solid var(--edge); border-radius:13px; box-shadow:0 2px var(--edge);
+}
+#game #todayMissionCard .goal-choices button[aria-pressed=true] { background:var(--accent); color:white; border-color:var(--accent); }
+#game .goal-choices button[aria-pressed=true]::before { content:'✓ '; }
+#game #todayMissionCard :is(.mission-card-goal,.mission-card-progress,.mission-card-celebrate,.mission-card-bonus):not([hidden]) {
+  display:inline; font-size:15px; font-weight:900; color:#185958; margin-right:8px;
+}
+#game #todayMissionCard .mission-suggestions { margin-top:8px; }
+#game #resultScreen #resultStickers {
+  display:flex; width:100%; align-items:center; text-align:left; gap:9px; padding:8px 10px;
+  border:1.5px solid var(--edge); border-radius:16px; background:linear-gradient(108deg,#fff,var(--pale));
+  box-shadow:0 3px var(--edge); color:var(--ink); margin:9px 0 13px; line-height:1.45;
+}
+.receipt-pile { display:flex; align-items:center; flex:none; }
+.receipt-pile>svg { width:clamp(27px,8.5vw,38px); height:auto; transform:rotate(-12deg); }
+.receipt-pile>svg+svg { margin-left:-10px; transform:translateY(-3px) rotate(7deg); }
+.receipt-pile>svg:nth-child(3) { transform:rotate(14deg); }
+#game #resultStickers .receipt-label strong { display:block; font-size:15px; }
+#game #resultStickers .receipt-label small { display:block; font-size:12px; font-weight:700; }
+#game #resultStickers .receipt-arrow { margin-left:auto; font-size:25px; color:var(--accent); }
+#game #todayMissionCard .goal-choices button:active,#game #resultScreen #resultStickers:active { transform:translateY(2px); box-shadow:none; }
+@media (prefers-reduced-motion:no-preference) {
+  .goal-meter i { transition:width .22s ease-out; }
+  .receipt-pile>svg { animation:hand-sticker .36s ease-out; }
+  @keyframes hand-sticker { from { opacity:0; scale:.7; } 65% { scale:1.15; } to { opacity:1; scale:1; } }
+}
+@media (max-width:355px) {
+  #game .daily-target .goal-title { font-size:14px; }
+  #game .daily-target .goal-progress { font-size:12px; }
+  #game #resultScreen #resultStickers { padding-inline:6px; gap:6px; }
+  #game #resultStickers .receipt-label strong { font-size:14px; }
+}
+#game #todayShortcut>svg,.goal-title>svg { width:31px; height:31px; transform:rotate(-12deg); flex:none; }
+#game #todayShortcut>svg { position:absolute; left:-6px; width:40px; height:40px; }
+#game .study-album .sticker-hint {
+  font:700 13px/1.5 ZenRound,sans-serif; text-align:center;
+  color:#824464; background:#fff8fa; margin:0; padding:7px 6px;
+}
+#game .study-album li.earned { padding:0; border:none; display:flex; }
+#game .study-album li.earned button {
+  width:100%; display:grid; justify-items:center; align-content:center; margin:0;
+  border:1.5px solid #8ccaba; color:#173e3b; background:#e4f8f1; padding:8px 1px;
+  font:700 14px/1.45 ZenRound,sans-serif; border-radius:14px; box-shadow:0 2px #8ccaba;
+}
+#game .study-album li.earned button b { font-size:12px; text-decoration:underline; text-underline-offset:2px; }
+#game .study-album li.earned button[aria-pressed=true] {
+  background:#fff2f7; border-color:#bd4d80; box-shadow:0 2px #e9a9c1; color:#693651;
+}
+#game .study-album li.earned button[aria-pressed=true] b { color:#92355f; text-decoration:none; }
+#game .partner-note {
+  display:flex; align-items:center; text-align:left; gap:12px; position:relative; padding:14px 16px 14px 10px;
+  color:var(--ink); border:1.5px solid var(--edge); border-radius:16px; box-shadow:0 4px var(--edge);
+  background:repeating-linear-gradient(transparent 0 25px,#7799bb19 25px 26px),linear-gradient(120deg,var(--pale),#fff);
+  margin:18px auto; max-width:340px; font:700 15px/1.6 ZenRound,sans-serif;
+}
+#game .partner-note b { color:var(--accent); font-size:14px; }
+#game .partner-note .mini-stamp { margin:0; flex:none; }
+#game .partner-note .goal-pin { position:absolute; top:-13px; right:9px; width:36px; transform:rotate(12deg); }
+
+#game #resultScreen #resultReaction h1 { white-space:normal!important; overflow:visible!important; height:auto; text-wrap:balance; line-height:1.35!important; }
+#game #dayEndScreen .card { border:2px solid #174641; box-shadow:0 5px #64d4bc; }
+#game #dayEndToSubjectsButton { background:#5ee6c2; color:#123936; border:2px solid #123936; box-shadow:0 3px #169c85; margin-top:12px; }
+#game #dayEndScreen .partner-note div { text-wrap:pretty; }
+#game #modeMenu .home-luna { left:4%; width:92%; }
+@media (max-width:355px) {
+  #game #dayEndScreen .card { padding:16px 12px; }
+  #game #dayEndScreen .partner-note { padding-inline:6px; gap:7px; font-size:14px; }
+  #game #dayEndScreen .partner-note .mini-stamp { width:54px; height:54px; }
+}

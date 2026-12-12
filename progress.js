@@ -345,7 +345,7 @@
     const current = countDailyMissionUnits(state, safeDay);
     const goal = DAILY_MISSION.count;
     const achieved = current >= goal;
-  const unitLabel = DAILY_MISSION.unit === 'songs' ? '曲' : '問';
+    const unitLabel = DAILY_MISSION.unit === 'songs' ? 'セット' : '問';
     return {
       day: safeDay,
       unit: DAILY_MISSION.unit,
@@ -354,6 +354,7 @@
       current: Math.min(current, goal),
       rawCurrent: current,
       achieved,
+      bonusXp: missionDailyRow(state, safeDay)?.xpAdded || 0,
       bonusGranted: isMissionBonusGranted(state, safeDay)
     };
   }
@@ -379,6 +380,7 @@
     if (!view.achieved || view.bonusGranted) return {xpAdded: 0, newlyGranted: false};
     markMissionBonusGranted(state, day);
     const xpAdded = packId?.includes('nyushi_')?0:addExperience(state, XP_RULES.MISSION_DAILY_BONUS);
+    if (realDay(day)) state.missionDaily[day].xpAdded = xpAdded;
     if (xpAdded && typeof packId === 'string' && packId) {
       addDailyExperience(state, day, packId, xpAdded);
     }
@@ -1706,6 +1708,8 @@
     } : priorBest;
     const record = {
       ...(previous || {}),
+      peakCombo: Math.max(previous?.peakCombo || 0, priorBest?.maxCombo || 0, previous?.latest?.maxCombo || 0, run.maxCombo || 0),
+      hadPerfect: previous?.hadPerfect === true || [priorBest, previous?.latest, run].some(r => r?.answered > 0 && r.answered === r.correctCount),
       packId: run.packId,
       songId: run.songId,
       difficulty: run.difficulty,

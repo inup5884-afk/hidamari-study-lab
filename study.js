@@ -2345,14 +2345,15 @@
   function syncHomeCharacter(){
     const wardrobe=window.StudyProgress.readWardrobe(window.StudyProgress.read().state);
     root.classList.toggle('girl-home',wardrobe.character==='girl');
-    root.classList.toggle('luna-home',wardrobe.character==='luna');
+    const illustrated=!['cat','girl'].includes(wardrobe.character);
+    root.classList.toggle('luna-home',illustrated);
     for(const id of ['titleMenu','modeMenu','subjectMenu']){
       const art=$(id).querySelector('.home-art');
       let overlay=art.querySelector('.home-luna');
-      if(wardrobe.character!=='luna') { overlay?.remove(); continue; }
+      if(!illustrated) { overlay?.remove(); continue; }
       if(!overlay){overlay=document.createElement('div');overlay.className='home-luna';overlay.setAttribute('aria-hidden','true');art.append(overlay)}
-      const {hair,outfit,color}=wardrobe.luna;
-      overlay.replaceChildren(window.DressArt.draw('luna',hair,outfit,'wave',color));
+      const {hair,outfit,color}=wardrobe[wardrobe.character];
+      overlay.replaceChildren(window.DressArt.draw(wardrobe.character,hair,outfit,'wave',color));
     }
   }
   syncHomeCharacter();

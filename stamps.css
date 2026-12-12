@@ -102,3 +102,9 @@
 @media (orientation: landscape) and (max-height: 700px) {
   #game #modeMenu .home-luna, #game #subjectMenu .home-luna { display: none; }
 }
+
+/* Keep the slot steady until the full drawing can be displayed. */
+svg[data-art-pending] > g {opacity:0}
+svg[data-art-pending] {
+  background: center / 34% auto no-repeat url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48' fill='%239aacbc'%3E%3Cellipse cx='8' cy='21' rx='5' ry='7'/%3E%3Cellipse cx='18' cy='11' rx='5' ry='7'/%3E%3Cellipse cx='30' cy='11' rx='5' ry='7'/%3E%3Cellipse cx='40' cy='21' rx='5' ry='7'/%3E%3Cpath d='M11 32Q24 11 37 32C42 43 32 45 24 41C16 45 6 43 11 32Z'/%3E%3C/svg%3E");
+}

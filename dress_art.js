@@ -46,6 +46,29 @@
     box.append(clip,svg('image',{href:'home/'+file+'.png',width:w,height:h,'clip-path':'url(#'+key+')'}));
     return box;
   }
+  // A referenced SVG layer can fire load for its own copies before the
+  // other atlas has arrived. Check each distinct file in the image cache.
+  const loading=new Map();
+  function ready(file){
+    if(loading.has(file))return loading.get(file);
+    const img=new Image();
+    img.src=file;
+    if(img.complete&&img.naturalWidth)return true;
+    const pending=img.decode().then(()=>true,()=>false).finally(()=>loading.delete(file));
+    loading.set(file,pending);
+    return pending;
+  }
+  function revealTogether(view){
+    const files=new Set(Array.from(view.querySelectorAll('image'),layer=>layer.href.baseVal));
+    const layers=Array.from(files,ready);
+    if(layers.some(result=>result!==true)){
+      view.setAttribute('data-art-pending','');
+      Promise.all(layers).then(results=>{
+        if(results.every(Boolean))view.removeAttribute('data-art-pending');
+      });
+    }
+    return view;
+  }
   // Work inside the sprite transform. Both passes share one image, crop and
   // native coordinate system even when the pose tilts or scales the head.
   function dyeHair(cell,id,style,color){
@@ -147,7 +170,7 @@
     }
     const el=svg('svg',{viewBox:'0 0 520 470','aria-hidden':'true'});
     el.append(head(id,kind==='color'?hair:i,kind==='color'?i:color));
-    return el;
+    return revealTogether(el);
   }
   function custom(w){
     const pick=w[w.character];
@@ -288,7 +311,7 @@
       const hand=svg('g',{transform:fit,'clip-path':'url(#'+key+')'});
       hand.append(svg('use',{href:'#'+clothes.id}));view.append(clip,hand);
     }
-    return view;
+    return revealTogether(view);
   }
   window.DressArt={draw,thumb,accessoryIcon:key=>Wearables.icon(key,svg),names,custom,reaction,posed,portrait:(w,pose)=>posed(w,pose,true)};
 })();

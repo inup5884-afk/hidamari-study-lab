@@ -143,7 +143,7 @@
 
 #subjectScreen.screen { position:fixed; inset:0; backdrop-filter:none; }
 #subjectScreen[hidden], #subjectScreen>.card[hidden],
-#subjectScreen[data-menu="options"]>.card>:not(.eyebrow,h1,#welcomeName,#todayMissionCard,details,.version-label,#subjectStorageNote,#proverbBookButton,#loadMessage,#cancelLoadButton,#retryIndexButton) { display:none!important; }
+#subjectScreen[data-menu="options"]>.card>:not(.sound-prefs,.eyebrow,h1,#welcomeName,#todayMissionCard,details,.version-label,#subjectStorageNote,#proverbBookButton,#loadMessage,#cancelLoadButton,#retryIndexButton) { display:none!important; }
 #subjectScreen:is(.is-catalog,[data-menu="options"],[data-menu="today"]).screen:not([hidden]) {
   display:flex; flex-direction:column; align-items:center; justify-content:flex-start;
   padding: max(8px,env(safe-area-inset-top)) 10px max(12px,env(safe-area-inset-bottom));

@@ -50,6 +50,7 @@
     {id:'studio',level:6,name:'よるの クイズスタジオ'}
   ];
   let quizStageSelectBusy=false;
+  let entranceBefore=0;
   let rewardsReturnScreen=null,dayEndReturnScreen=null,runXpBefore=null,runLevelBefore=null,retryXpBefore=null,retryLevelBefore=null;
   let missionBonusBeforeRun=false,missionCelebratePending=false;
   const navSession=`${Date.now()}-${Math.random().toString(36).slice(2)}`;
@@ -68,6 +69,35 @@
   const opts={...window.ModeLabMath.defaults,chartId:cfg.song};
   let renderer,scene,camera,mixer,cat,actions={},runAction,runActionName='idle',source,output,audioContext,audioStatus='not-started',preparingAudioContext=null,lastDiscardedAudioState='none',silentRun=false;
   const activeSfxOscillators=[];
+  const soundPrefs={bgm:true,effects:true};
+  const soundButtons=[];
+  for(const k of Object.keys(soundPrefs)){
+    try{soundPrefs[k]=localStorage.getItem('hidamari.audio.'+k)!=='off'}catch{}
+  }
+  function syncSounds(){
+    for(const {button,key,label} of soundButtons){
+      button.textContent=label+(soundPrefs[key]?' ON':' OFF');
+      button.setAttribute('aria-pressed',String(soundPrefs[key]));
+    }
+    if(output?.gates)for(const [key,gate] of Object.entries(output.gates))gate.gain.value=Number(soundPrefs[key]);
+  }
+  function soundPanel(){
+    const box=document.createElement('div');box.className='sound-prefs';
+    for(const [key,label] of [['bgm','BGM'],['effects','効果音']]){
+      const button=document.createElement('button');button.type='button';
+      button.onclick=()=>{
+        soundPrefs[key]=!soundPrefs[key];
+        try{localStorage.setItem('hidamari.audio.'+key,soundPrefs[key]?'on':'off')}catch{}
+        syncSounds();
+      };
+      soundButtons.push({button,key,label});box.append(button);
+    }
+    syncSounds();return box;
+  }
+  document.getElementById('startButton').after(soundPanel());
+  document.getElementById('pauseTitle').after(soundPanel());
+  const optionSounds=soundPanel();
+  document.getElementById('subjectList').before(optionSounds);
   const activeCountdownOscillators=[];
   const countdownCueBeats=[];
   const countdownCueSeconds=[];
@@ -450,6 +480,11 @@
       if(renderId!==myRecordRenderId||$('myRecordScreen').hidden)return;
       renderMyRecord($('myRecordContent'),reportState,{packs:index,subjects:subjectIndex.subjects},localDay(new Date()),{experience:readExperienceTotal()});
       const header=$('myRecordContent').querySelector('.mr-header');
+      if(header){
+        const label=document.createElement('p');
+        label.textContent='勉強 Lv.'+readExperienceTotal().level+'　受験 Lv.'+StudyProgress.examView(reportState).level;
+        header.append(label);
+      }
       if(header)addStamp(header,reportState.experienceTotal?'star':'hello');
       if(Object.values(reportState.itemCatalog).some(item=>item.missing)){const retry=document.createElement('button');retry.id='myRecordRetryButton';retry.type='button';retry.className='secondary';retry.textContent='もういちど よみこむ';retry.addEventListener('click',()=>void openMyRecord(myRecordReturnTarget,true));$('myRecordContent').append(retry)}
     }catch(error){
@@ -1903,8 +1938,8 @@
     renderResultPackStars(starsAfterRun,!!(lastSaveStatus&&lastSaveStatus.ok&&starsAfterRun>starsBeforeRun));
     renderRecord('resultRecord','resultStorageNote',run,latestRecord,lastSaveStatus);
     renderResultGrowth();
-    const newAccessory=REWARD_ACCESSORIES.some(row=>row.stars>totalStarsBeforeRun&&row.stars<=totalPackStars(progressRead));
-    const accessoryToast=$('resultAccessoryToast');if(accessoryToast){accessoryToast.hidden=!newAccessory;if(newAccessory)playFeedbackSfx('correct')}
+    const newAccessory=REWARD_ACCESSORIES.find(row=>row.stars>totalStarsBeforeRun&&row.stars<=totalPackStars(progressRead));
+    const accessoryToast=$('resultAccessoryToast');if(accessoryToast){accessoryToast.hidden=!newAccessory;if(newAccessory){setText(accessoryToast,newAccessory.name+' を解放！');playFeedbackSfx('correct')}}
     const view=readExperienceTotal();
     const newRoomItems=lastSaveStatus?.ok&&progressRead?.ok&&window.CatRoom&&Number.isInteger(runLevelBefore)
       ?window.CatRoom.newItems(runLevelBefore,view.level):[];
@@ -2028,7 +2063,7 @@
     cancelFinishCheer();
     const before=readExperienceTotal();
     retryXpBefore=before.total;
-    retryLevelBefore=before.level;
+    retryLevelBefore=before.level;entranceBefore=window.StudyProgress.entranceTotal(window.StudyProgress.read().state);
     retryQueue=queue;
     retryQueueIndex=0;
     retryCorrectCount=0;probeRetryAttemptsQueued=0;
@@ -2144,19 +2179,26 @@
     return loaded.ok?window.StudyProgress.experienceLevelView(loaded.state.experienceTotal||0):window.StudyProgress.experienceLevelView(0);
   }
   function renderLevelWidgets({levelLabelId,barId,nextId,xpGainId,toastId,view,xpGained,levelBefore,celebrate}){
+    const exam=selectedPack?.includes('nyushi_');
+    if(exam){
+      view=StudyProgress.examView(StudyProgress.read().state);
+      levelBefore=StudyProgress.examView({entranceCorrect:entranceBefore}).level;
+      xpGained=Math.max(0,view.total-entranceBefore);
+    }
     const pct=view.toNext?view.inLevel/view.toNext*100:100;
-    setText($(levelLabelId),`レベル ${view.level}`);
-    if($(xpGainId))setText($(xpGainId),`経験値 +${Math.max(0,xpGained||0)}`);
-    if($(nextId))setText($(nextId),view.remaining>0?`次のレベルまで あと ${view.remaining}`:'次のレベルまで あと 0');
+    setText($(levelLabelId),`${exam?"受験":"勉強"}レベル ${view.level}`);
+    if($(xpGainId))setText($(xpGainId),exam?`入試正解 +${xpGained}問`:`経験値 +${Math.max(0,xpGained||0)}`);
+    if($(nextId))setText($(nextId),view.remaining>0?`次のレベルまで あと ${view.remaining}${exam?"問正解":""}`:'次のレベルまで あと 0');
     const bar=$(barId);if(bar){bar.style.width=`${Math.max(4,Math.min(100,pct))}%`}
     const toast=$(toastId);if(toast){
       const leveledUp=Number.isInteger(levelBefore)&&view.level>levelBefore;
       toast.hidden=!leveledUp;
-      if(leveledUp){
+      if(leveledUp&&!exam){
         const newHoodies=hoodiesUnlockedBetween(levelBefore,view.level),newPants=pantsUnlockedBetween(levelBefore,view.level);
         setText(toast,newHoodies.length||newPants.length?'レベルが あがった！\nあたらしい ごほうびが ひらいたよ':'レベルが あがった！');
         const prizes=new Set();
         for(const [id,levels] of Object.entries(window.StudyProgress.WARDROBE_LEVELS)){
+          if(window.StudyProgress.entranceGoals[id] && entranceBefore<window.StudyProgress.entranceGoals[id])continue;
           for(const [kind,values] of Object.entries(levels)){
             values.forEach((level,i)=>{
               if(level>levelBefore&&level<=view.level)prizes.add(window.DressArt.names[id][kind][i]);
@@ -2165,6 +2207,14 @@
         }
         if(prizes.size)setText(toast,'レベルアップ！ '+[...prizes].slice(0,2).join('・')+(prizes.size>2?' ほか':'')+' を解放！');
         if(celebrate)playFeedbackSfx('correct');
+      }
+      const total=window.StudyProgress.entranceTotal(window.StudyProgress.read().state);
+      const unlocked=Object.entries(window.StudyProgress.entranceGoals).filter(([,n])=>n>entranceBefore&&n<=total).map(([id])=>window.Wardrobe.name(id));
+      if(!exam&&leveledUp&&levelBefore<3&&view.level>=3)unlocked.unshift('セレナ');
+      if(exam&&leveledUp)setText(toast,"受験レベルアップ！");
+      if(unlocked.length){
+        toast.hidden=false;
+        setText(toast,unlocked.join('・')+' が仲間になったよ！');
       }
     }
   }
@@ -2381,7 +2431,7 @@
     const view=readExperienceTotal();
     const equipped=readEquippedHoodieId();
     renderLooks();
-    setText($('rewardsLevelLine'),`いまは レベル ${view.level}（けいけんち ${view.total}）`);
+    setText($('rewardsLevelLine'),`勉強 Lv.${view.level}　受験 Lv.${StudyProgress.examView(progressRead.state).level}`);
     const hoodies=$('rewardsHoodieList');hoodies.replaceChildren();
     for(const row of REWARD_HOODIES){
       const unlocked=view.level>=row.level;
@@ -2808,10 +2858,14 @@
       if(!resumed||ownedContext.state!=='running'){
         fallbackToSilent(serial,signal,attempt);return;
       }
-      const gain=ownedContext.createGain();gain.connect(ownedContext.destination);
-      const sfxGain=ownedContext.createGain();sfxGain.gain.value=1;sfxGain.connect(ownedContext.destination);
-      const countdownGain=ownedContext.createGain();countdownGain.gain.value=COUNTDOWN.gain;countdownGain.connect(ownedContext.destination);
-      ownedOutput={destination:gain,sfxGain,countdownGain,get currentTime(){return ownedContext.currentTime},get sampleRate(){return ownedContext.sampleRate},createBufferSource:ownedContext.createBufferSource.bind(ownedContext),createOscillator:ownedContext.createOscillator.bind(ownedContext),createGain:ownedContext.createGain.bind(ownedContext),createBuffer:ownedContext.createBuffer.bind(ownedContext)};attempt.setOutput(ownedOutput);
+      const gates={bgm:ownedContext.createGain(),effects:ownedContext.createGain()};
+      for(const [key,gate] of Object.entries(gates)){
+        gate.gain.value=Number(soundPrefs[key]);gate.connect(ownedContext.destination);
+      }
+      const gain=ownedContext.createGain();gain.connect(gates.bgm);
+      const sfxGain=ownedContext.createGain();sfxGain.gain.value=1;sfxGain.connect(gates.effects);
+      const countdownGain=ownedContext.createGain();countdownGain.gain.value=COUNTDOWN.gain;countdownGain.connect(gates.effects);
+      ownedOutput={gates,destination:gain,sfxGain,countdownGain,get currentTime(){return ownedContext.currentTime},get sampleRate(){return ownedContext.sampleRate},createBufferSource:ownedContext.createBufferSource.bind(ownedContext),createOscillator:ownedContext.createOscillator.bind(ownedContext),createGain:ownedContext.createGain.bind(ownedContext),createBuffer:ownedContext.createBuffer.bind(ownedContext)};attempt.setOutput(ownedOutput);
       const rendered=await boundedAudioOperation(()=>HidamariMusic.render(opts.chartId),5000);assertStartCurrent(serial,signal);
       if(!rendered.result.ok||ownedContext.state!=='running'){fallbackToSilent(serial,signal,attempt);return}
       const startAt=ownedContext.currentTime+.25;
@@ -2821,7 +2875,7 @@
         if(played.result.timeout)stopLateSource(played.promise);
         fallbackToSilent(serial,signal,attempt);return;
       }
-      attempt.commit();audioContext=ownedContext;output=ownedOutput;source=ownedSource;audioStatus=ownedContext.state;songStart=startAt;lastBeat=0;committed=true;
+      attempt.commit();audioContext=ownedContext;output=ownedOutput;syncSounds();source=ownedSource;audioStatus=ownedContext.state;songStart=startAt;lastBeat=0;committed=true;
       ownedContext.onstatechange=()=>{
         if(audioContext!==ownedContext)return;
         if(root.dataset.state==='playing'&&ownedContext.state!=='running'&&!jikkuriBlocksAutoPause())pauseRun();
@@ -2864,7 +2918,7 @@
       $('startError').hidden=true;$('startError').textContent='';
       await legacyMigrationPromise;
       resetRun();runToken=newRunToken();
-      const beforeXp=readExperienceTotal();runXpBefore=beforeXp.total;runLevelBefore=beforeXp.level;
+      const beforeXp=readExperienceTotal();runXpBefore=beforeXp.total;runLevelBefore=beforeXp.level;entranceBefore=window.StudyProgress.entranceTotal(window.StudyProgress.read().state);
       const loadedForMission=window.StudyProgress.read();
       missionBonusBeforeRun=loadedForMission.ok&&window.StudyProgress.missionProgressView
         ?window.StudyProgress.missionProgressView(loadedForMission.state,window.StudyProgress.localDate()).bonusGranted:false;
@@ -3021,6 +3075,7 @@
     const entrance=menu.filter==='entrance';
     const catalog=menu.page==='catalog',options=menu.page==='options',today=menu.page==='today';
     syncHomeCharacter();
+    optionSounds.hidden=!options;
     menuHost.dataset.menu=menu.page;
     $('entranceSearch').placeholder=menu.subject==='国語'?'例：古文、敬語':'単元名で検索';
     menuHost.dataset.subject=menu.subject;

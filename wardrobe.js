@@ -50,7 +50,10 @@
     const save = node('button','wardrobe-save','\u3053\u306e\u3059\u304c\u305f\u3067\u4fdd\u5b58');
     save.type = 'button';
 
-    function unlocked(kind,index){return currentLevel>=minLevelFor(character,kind,index)}
+    const {entranceGoals,entranceTotal,wardrobeLevel}=window.StudyProgress;
+    const total=entranceTotal(state);
+    const required=id=>entranceGoals[id]&&!wardrobeLevel(state,id,currentLevel)?'入試 '+entranceGoals[id]+'問':'';
+    function unlocked(kind,index){return wardrobeLevel(state,character,currentLevel)>=minLevelFor(character,kind,index)}
     function canSave(){return unlocked('hair',selection.hair)&&unlocked('color',selection.color)&&unlocked('outfit',selection.outfit)}
     function itemName(kind,index){const value=names()[character]?.[kind]?.[index];return typeof value==='string'&&value.trim()?value:`${index+1}`}
     for(const id of ids){
@@ -58,7 +61,7 @@
       const level=minLevelFor(id,'hair',0);
       button.type='button';
       button.append(window.DressArt.thumb(id,'hair',0,0),node('span','',say(id)));
-      if(currentLevel<level)button.append(node('small','', 'Lv.'+level));
+      if(wardrobeLevel(state,id,currentLevel)<level)button.append(node('small','',required(id)||'Lv.'+level));
       button.addEventListener('click',()=>{if(character===id)return;character=id;selection={...saved[id]};statusText='';update()});
       switcher.append(button);
     }
@@ -73,7 +76,7 @@
       const kinds=['hair','color','outfit'];
       previewCaption.replaceChildren(...kinds.map(kind=>node('span','wardrobe-detail',itemName(kind,selection[kind]))));
       const needed=Math.max(...kinds.map(kind=>minLevelFor(character,kind,selection[kind])));
-      if(!canSave())previewCaption.append(node('span','wardrobe-trial','試着中 · Lv.'+needed+' で解放'));
+      if(!canSave())previewCaption.append(node('span','wardrobe-trial',required(character)?'入試であと'+(entranceGoals[character]-total)+'問正解':'試着中 · Lv.'+needed+' で解放'));
       tabs.replaceChildren();
       for(const kind of ['hair','color','outfit']){
         const button=node('button','wardrobe-tab',say(kind));
@@ -89,7 +92,7 @@
         const artThumb=window.DressArt.thumb(character,tab,i,selection.color,selection.hair);
         if(artThumb instanceof Node){const thumb=node('span','wardrobe-thumb');thumb.append(artThumb);button.append(thumb)}
         const label=node('span','wardrobe-option-label',`${i+1}`);button.append(label);
-        if(!isOpen){const lock=node('span','wardrobe-lock',`Lv.${minLevelFor(character,tab,i)}`);button.append(lock)}
+        if(!isOpen){const lock=node('span','wardrobe-lock',required(character)||`Lv.${minLevelFor(character,tab,i)}`);button.append(lock)}
         button.addEventListener('click',()=>{selection={...selection,[tab]:i};statusText='';update()});
         grid.append(button);
       }
@@ -109,11 +112,11 @@
       }catch{statusText='\u4fdd\u5b58\u3067\u304d\u306a\u304b\u3063\u305f\u3088\u3002\u3082\u3046\u3044\u3061\u3069\u305f\u3081\u3057\u3066\u306d'}
       finally{saving=false;update()}
     });
-    root.append(node('strong','wardrobe-heading','キャラクター　← 左右にスライド →'),switcher,preview,tabs,grid,save,status);
+    root.append(node('strong','wardrobe-heading','入試 '+total+'問正解　← 左右にスライド →'),switcher,preview,tabs,grid,save,status);
     container.append(root);
     switcher.scrollLeft=Math.max(0,switcher.children[ids.indexOf(character)].offsetLeft-switcher.clientWidth/2);
     update();
   }
 
-  window.Wardrobe = {render};
+  window.Wardrobe = {render,name:say};
 })();

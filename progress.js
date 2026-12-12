@@ -23,7 +23,7 @@
   const PACE_PREF_KEYS = new Set(['regular', 'entrance']);
   const PACE_VALUES = new Set(['rhythm', 'jikkuri']);
   const DAILY_MISSION = Object.freeze({unit: 'songs', count: 2});
-  const XP_RULES = Object.freeze({SONG_COMPLETE: 10, CORRECT: 1, REVIEW_BONUS: 1, RETRY_ROUND_COMPLETE: 5, MISSION_DAILY_BONUS: 5});
+  const XP_RULES = Object.freeze({SONG_COMPLETE: 2, CORRECT: 4, REVIEW_BONUS: 1, RETRY_ROUND_COMPLETE: 5, MISSION_DAILY_BONUS: 5});
   const HOODIE_COLOR_IDS = new Set(['chaiiro', 'midori', 'aka', 'ao', 'murasaki', 'kiiro']);
   const HOODIE_UNLOCK_LEVEL = Object.freeze({chaiiro: 1, midori: 3, aka: 5, ao: 8, murasaki: 12, kiiro: 16});
   const DEFAULT_HOODIE_COLOR = 'chaiiro';
@@ -78,20 +78,40 @@
   function isValidRoomLook(id) {
     return typeof id === 'string' && Object.prototype.hasOwnProperty.call(ROOM_LOOK_LEVEL, id);
   }
+  const entranceGoals = Object.freeze(Object.fromEntries(['luna',...friendRoster.slice().sort((a,b)=>a.level-b.level).map(f=>f.id)]
+    .map((id,i)=>[id,[5,12,24,36,48,60,75,90,110,130,150,175,200,230,260,300,350,400,450,500][i]])));
+  function entranceTotal(state){
+    if(Number.isSafeInteger(state?.entranceCorrect))return state.entranceCorrect;
+    let total=0;
+    for(const packs of Object.values(state?.daily||{}))
+      for(const [id,row] of Object.entries(packs))if(id.includes('nyushi_'))total=Math.min(MAX_COUNT,total+row.correct);
+    return total;
+  }
+  function examView(state){
+    const total=entranceTotal(state),steps=[0,...Object.values(entranceGoals)];
+    const last=steps.at(-1);
+    const level=steps.filter(n=>n<=total).length+Math.floor(Math.max(0,total-last)/50);
+    const floor=steps[level-1]??last+(level-steps.length)*50,next=steps[level]??floor+50;
+    return {level,total,inLevel:total-floor,toNext:next-floor,remaining:next-total};
+  }
+  function wardrobeLevel(state,id,level){
+    if(!entranceGoals[id])return level;
+    return entranceTotal(state)>=entranceGoals[id]?Math.max(level,WARDROBE_LEVELS[id].hair[0]):0;
+  }
   function readWardrobe(state) {
     const stored = state?.wardrobe;
     const level = levelFromExperience(sanitizeExperienceTotal(state?.experienceTotal));
     const legacy = state?.roomLook;
     const legacyGirl = isValidRoomLook(legacy) && legacy !== DEFAULT_ROOM_LOOK && level >= ROOM_LOOK_LEVEL[legacy];
     const requestedCharacter = stored?.character;
-    const character = isWardrobeCharacter(requestedCharacter) && level >= WARDROBE_LEVELS[requestedCharacter].hair[0]
+    const character = isWardrobeCharacter(requestedCharacter) && wardrobeLevel(state,requestedCharacter,level) >= WARDROBE_LEVELS[requestedCharacter].hair[0]
       ? requestedCharacter
       : !stored && legacyGirl && level >= WARDROBE_LEVELS.girl.hair[0] ? 'girl' : 'cat';
-    const unlockedIndex = (index, levels) => validWardrobeIndex(index, levels) && level >= levels[index] ? index : 0;
+    const unlockedIndex = (id,index, levels) => validWardrobeIndex(index, levels) && wardrobeLevel(state,id,level) >= levels[index] ? index : 0;
     const readPick = (id, legacyOutfit = 0) => ({
-      hair: unlockedIndex(stored?.[id]?.hair, WARDROBE_LEVELS[id].hair),
-      outfit: unlockedIndex(stored ? stored[id]?.outfit : legacyOutfit, WARDROBE_LEVELS[id].outfit),
-      color: unlockedIndex(stored?.[id]?.color, WARDROBE_LEVELS[id].color)
+      hair: unlockedIndex(id,stored?.[id]?.hair, WARDROBE_LEVELS[id].hair),
+      outfit: unlockedIndex(id,stored ? stored[id]?.outfit : legacyOutfit, WARDROBE_LEVELS[id].outfit),
+      color: unlockedIndex(id,stored?.[id]?.color, WARDROBE_LEVELS[id].color)
     });
     return {character,...Object.fromEntries(Object.keys(WARDROBE_LEVELS).map(id => [id,readPick(id,id==='girl'&&legacyGirl&&legacy==='sakura'?1:0)]))};
   }
@@ -281,7 +301,7 @@
     const view = missionProgressView(state, day);
     if (!view.achieved || view.bonusGranted) return {xpAdded: 0, newlyGranted: false};
     markMissionBonusGranted(state, day);
-    const xpAdded = addExperience(state, XP_RULES.MISSION_DAILY_BONUS);
+    const xpAdded = packId?.includes('nyushi_')?0:addExperience(state, XP_RULES.MISSION_DAILY_BONUS);
     if (xpAdded && typeof packId === 'string' && packId) {
       addDailyExperience(state, day, packId, xpAdded);
     }
@@ -575,6 +595,7 @@
     if (state.missionDaily !== undefined && (!isObject(state.missionDaily) || !Object.entries(state.missionDaily).every(([date, row]) =>
       /^\d{4}-\d{2}-\d{2}$/.test(date) && isObject(row) &&
       (row.bonusGranted === undefined || typeof row.bonusGranted === 'boolean')))) return false;
+    if (state.entranceCorrect !== undefined && (!Number.isSafeInteger(state.entranceCorrect) || state.entranceCorrect < 0 || state.entranceCorrect > MAX_COUNT)) return false;
     if (state.experienceTotal !== undefined && (!Number.isSafeInteger(state.experienceTotal) || state.experienceTotal < 0 || state.experienceTotal > MAX_COUNT)) return false;
     if (state.hoodieColor !== undefined && !isValidHoodieColorId(state.hoodieColor)) return false;
     if (state.pantsColor !== undefined && !isValidPantsColorId(state.pantsColor)) return false;
@@ -680,6 +701,7 @@
     state.hoodieColor = sanitizeHoodieColor(state.hoodieColor, state.experienceTotal);
     if (!Object.prototype.hasOwnProperty.call(state, 'pantsColor')) state.pantsColor = DEFAULT_PANTS_COLOR;
     state.pantsColor = sanitizePantsColor(state.pantsColor, state.experienceTotal);
+    state.entranceCorrect = entranceTotal(state);
     state.wardrobe = readWardrobe(state);
     state.roomLook = roomLookForWardrobe(state.wardrobe);
     if (!Object.prototype.hasOwnProperty.call(state, 'quizStage')) state.quizStage = DEFAULT_QUIZ_STAGE;
@@ -1016,7 +1038,8 @@
       const lastAttemptDate = itemId && (realDay(previous.lastAttemptDate) ? previous.lastAttemptDate : (realDay(previous.lastDate) ? previous.lastDate : null));
       const spacedGain = selfEligible && lastAttemptDate && dayGapDays(lastAttemptDate, day) >= 1 ? 1 : 0;
       if (attempt.runId) markApplied(state, attempt.runId, {seq: attempt.seq});
-      const xp = xpFromAttempt(attempt);
+      if(correct && !timedOut && packId?.includes('nyushi_')) state.entranceCorrect=grow(entranceTotal(state),1);
+      const xp = packId?.includes('nyushi_')?0:xpFromAttempt(attempt);
       if (xp) {
         const added = addExperience(state, xp);
         if (added && packId) addDailyExperience(state, day, packId, added, {
@@ -1031,6 +1054,10 @@
           const studyMs = Number.isSafeInteger(totals.studyMs) ? totals.studyMs : 0;
           const nextRow = {...totals, answered: totals.answered + 1, correct: totals.correct + (correct ? 1 : 0),
             studyMs: grow(studyMs, attemptMs)};
+          if(!xp && selfEligible && packId.includes('nyushi_')){
+            nextRow.nonRetryCorrect=grow(totals.nonRetryCorrect||0,1);
+            if(spacedGain)nextRow.spacedCorrect=grow(totals.spacedCorrect||0,1);
+          }
           rows[packId] = nextRow;
         }
         state.daily[day] = rows;
@@ -1243,7 +1270,8 @@
       const previous = wardrobe[character];
       const color = requestedColor === undefined ? previous.color : requestedColor;
       const levels = WARDROBE_LEVELS[character];
-      if (level < levels.hair[hair] || level < levels.outfit[outfit] || level < levels.color[color]) return {ok: false, reason: 'locked'};
+      const available=wardrobeLevel(loaded.state,character,level);
+      if (available < levels.hair[hair] || available < levels.outfit[outfit] || available < levels.color[color]) return {ok: false, reason: 'locked'};
       const unchanged = wardrobe.character === character && previous.hair === hair && previous.outfit === outfit && previous.color === color;
       wardrobe.character = character;
       wardrobe[character] = {hair, outfit, color};
@@ -1642,7 +1670,7 @@
       const hadRun = isObject(state.applied) && state.applied[run.runId]?.run === true;
       markApplied(nextState, run.runId, {run: true});
       if (!hadRun) {
-        xpAdded = addExperience(nextState, XP_RULES.SONG_COMPLETE);
+        xpAdded = run.packId.includes('nyushi_')?0:addExperience(nextState, XP_RULES.SONG_COMPLETE);
         if (xpAdded) addDailyExperience(nextState, songDay, run.packId, xpAdded);
         growDailySongs(nextState, songDay, run.packId);
         tryGrantMissionDailyBonus(nextState, songDay, run.packId);
@@ -1690,7 +1718,7 @@
         nextState.daily[day] = dayRows;
       }
       markApplied(nextState, runId, {retryRound: true});
-      const xpAdded = addExperience(nextState, XP_RULES.RETRY_ROUND_COMPLETE);
+      const xpAdded = packId.includes('nyushi_')?0:addExperience(nextState, XP_RULES.RETRY_ROUND_COMPLETE);
       if (xpAdded) addDailyExperience(nextState, day, packId, xpAdded);
       if (nextState === loaded.state) return {ok: true, xpAdded: 0};
       const result = writeState(nextState, loaded.raw, false, false, genOf(loaded.state));
@@ -1796,7 +1824,7 @@
     DEFAULT_HOODIE_COLOR, HOODIE_UNLOCK_LEVEL, isValidHoodieColorId, readHoodieColor, setHoodieColor,
     DEFAULT_PANTS_COLOR, PANTS_UNLOCK_LEVEL, isValidPantsColorId, readPantsColor, setPantsColor,
     ROOM_LOOK_LEVEL, readRoomLook, setRoomLook,
-    WARDROBE_LEVELS, readWardrobe, setWardrobe,
+    WARDROBE_LEVELS, readWardrobe, setWardrobe, entranceGoals, entranceTotal, wardrobeLevel, examView,
     DEFAULT_QUIZ_STAGE, QUIZ_STAGE_UNLOCK_LEVEL, isValidQuizStageId, readQuizStage, setQuizStage,
     DEFAULT_ACCESSORY, ACCESSORY_UNLOCK_STARS, isValidAccessoryId, readAccessory, setAccessory,
     setProfileName, importRaw, restoreBeforeImport, journalAttempts, dropJournal, BEFORE_IMPORT_KEY,

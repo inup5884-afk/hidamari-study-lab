@@ -1210,25 +1210,40 @@
     }
     return queue;
   }
+  // Wall-clock timestamps identify the attempt. Monotonic segments measure only time available to answer.
+  let attemptStartedAt=null,attemptAnsweredAt=null,attemptSegmentStart=null,attemptElapsedMs=0;
+  function resetAttemptClock(){
+    attemptStartedAt=null;attemptAnsweredAt=null;attemptSegmentStart=null;attemptElapsedMs=0;
+  }
+  function resumeAttemptClock(){
+    if(document.hidden||attemptSegmentStart!==null)return;
+    attemptStartedAt??=Date.now();
+    attemptSegmentStart=performance.now();
+  }
+  function suspendAttemptClock(){
+    if(attemptSegmentStart===null)return;
+    attemptElapsedMs+=Math.max(0,performance.now()-attemptSegmentStart);
+    attemptSegmentStart=null;
+  }
+  function markAttemptAnswered(){
+    attemptAnsweredAt=Date.now();
+    suspendAttemptClock();
+  }
   function attemptRecordExtra(timeout){
-    if(retryAnswerActive||isJikkuriPace()){
-      const started=Number(root.dataset.choiceStartMs);
-      const limit=timedExam()&&!retryAnswerActive?examSeconds*1000:600000;
-      const ms=Number.isFinite(started)?Math.min(Math.round(Math.max(0,performance.now()-started)),limit):0;
-      return {ms,timeout:!!timeout,retry:retryAnswerActive,pace:retryAnswerActive?'jikkuri':studyPace};
-    }
-    const start=Number(root.dataset.choiceStartBeat),deadline=Number(root.dataset.choiceDeadlineBeat);
-    if(!Number.isFinite(start)||!Number.isFinite(deadline)||!opts.bpm)return {retry:false,pace:'rhythm'};
-    const limitMs=Math.min(Math.round(Math.max(0,deadline-start)*60000/opts.bpm),600000);
-    if(timeout)return {ms:limitMs,timeout:true,retry:false,pace:'rhythm'};
-    const beat=Math.min(songPosition(),deadline);
-    return {ms:Math.min(Math.round(Math.max(0,beat-start)*60000/opts.bpm),limitMs),timeout:false,retry:false,pace:'rhythm'};
+    suspendAttemptClock();
+    const startedAt=attemptStartedAt??attemptAnsweredAt??Date.now();
+    const endedAt=Math.max(startedAt,attemptAnsweredAt??Date.now());
+    const limit=timedExam()&&!retryAnswerActive?examSeconds*1000:600000;
+    const ms=Math.min(Math.round(attemptElapsedMs),limit);
+    resetAttemptClock();
+    return {ms,startedAt,endedAt,timeout:!!timeout,retry:retryAnswerActive,pace:retryAnswerActive?'jikkuri':studyPace};
   }
   function queueAttempt(row){
     if(!runToken)runToken=newRunToken();
-    const attempt={...row,day:localDay(new Date()),runId:runToken.id,seq:runToken.seq++,gen:runToken.gen,partner:runToken.partner};
+    const attempt={...row,day:localDay(new Date(row.endedAt)),runId:runToken.id,seq:runToken.seq++,gen:runToken.gen,partner:runToken.partner};
     pendingItemAttempts.push(attempt);
     const entry={correct:attempt.correct,day:attempt.day,seq:attempt.seq};
+    entry.startedAt=attempt.startedAt;entry.endedAt=attempt.endedAt;
     if(attempt.partner)entry.partner=attempt.partner;
     if(attempt.review)entry.review=true;
     if(attempt.itemId)entry.itemId=attempt.itemId;if(attempt.packId)entry.packId=attempt.packId;
@@ -1455,11 +1470,12 @@
     root.dataset.choiceStartBeat=String(beat);root.dataset.choiceDeadlineBeat=String(deadline);
     if(barResumeTimer){clearTimeout(barResumeTimer);barResumeTimer=0}
     if(isJikkuriPace()){
-      root.dataset.choiceStartMs=String(performance.now());
       timeBarFill.classList.remove('is-running','is-locked','is-red','is-yellow');
       timeBarFill.style.removeProperty('--accept-time');
       assignChoiceButtons(choices,fall);
       for(let i=0;i<4;i++)choiceButtons[i].classList.add('falling');
+      resumeAttemptClock();
+      if(timedExam())examEnd=performance.now()+examSeconds*1000;
       beginJikkuriHold();
       return;
     }
@@ -1471,6 +1487,7 @@
     updateTimeBarColor(laidOutBeat,deadline);
     timeBarFill.classList.add('is-running');
     for(let i=0;i<4;i++)choiceButtons[i].classList.add('falling');
+    resumeAttemptClock();
     scheduleCountdownSfx(laidOutBeat,deadline);
   }
   function assignChoiceButtons(choices,fall=1){
@@ -1543,9 +1560,9 @@
   }
   function openQuestion(index){
     if(ended||index>=questionLimit)return;
+    resetAttemptClock();
     if(mode!=='singlePack')window.StudyFigures?.present(null);
     examClock.hidden=!timedExam();
-    examEnd=performance.now()+examSeconds*1000;
     setText(examClock,'残り '+examSeconds+' 秒');
     questionIndex=index;root.dataset.question=String(questionIndex);
     setText($('rhythmCount'),`${index+1} / ${questionLimit}`);
@@ -1652,6 +1669,7 @@
   function missCurrent(expired){
     if(!activeQuestion)return;
     if(isJikkuriPace()&&expired&&!timedExam())return;
+    markAttemptAnswered();
     stopCountdownSfx();
     if(timedExam())beginAnswerReview('wrong',2200);
     else playFeedbackSfx('wrong',!!expired&&songPosition()>=chart.lengthBeats);
@@ -1689,11 +1707,12 @@
   }
   function select(index){
     if(retryAnswerActive)return void selectRetryAnswer(index);
-    if(root.dataset.state!=='playing'||ended||!activeQuestion||index<0||index>=visibleChoiceValues.length)return;
+    if(document.hidden||root.dataset.state!=='playing'||ended||!activeQuestion||index<0||index>=visibleChoiceValues.length)return;
     if(choiceButtons[index]?.classList.contains('hint-eliminated'))return;
     if(checkExamClock())return;
     examClock.hidden=true;
     if(!isJikkuriPace()&&songPosition()>=answerDeadline){missCurrent(true);return}
+    markAttemptAnswered();
     const b=choiceButtons[index],correct=valueAtPositionIsCorrect(visibleChoiceValues,index,currentCorrect);
     activeQuestion=false;stopCountdownSfx();freezeQuestionTimer();for(const c of choiceButtons)c.disabled=true;updateChoiceHintButton();
     const jikkuri=isJikkuriPace(),kind=correct?'correct':'wrong';
@@ -1895,6 +1914,7 @@
     window.StudyFigures?.dismiss();
     if(pairAdvice.open)pairAdvice.close();
     if(root.dataset.state!=='playing'||ended)return;
+    suspendAttemptClock();
     clearSmallCheer();
     if(!fromHistory)pushNav('paused');
     if(finishTimer){clearTimeout(finishTimer);finishTimer=0}
@@ -1958,23 +1978,22 @@
     }
     if(serial!==pauseSerial||root.dataset.state!=='paused'||document.hidden)return;
     const pausedFor=performance.now()-pauseStartedAt;
-    // Both the recorded study time and the deadline exclude the same pause.
-    if(activeQuestion&&isJikkuriPace()){
-      const started=Number(root.dataset.choiceStartMs);
-      if(Number.isFinite(started))root.dataset.choiceStartMs=String(started+pausedFor);
-      if(timedExam())examEnd+=pausedFor;
-    }
+    if(activeQuestion&&timedExam())examEnd+=pausedFor;
     for(let i=0;i<answerReveals.length;i++)answerReveals[i].until+=pausedFor;
     if(jikkuriReview&&jikkuriReview.until>0)jikkuriReview.until+=pausedFor;
     if(idleSettleTimer){clearTimeout(idleSettleTimer);idleSettleTimer=0}
     pauseScreen.hidden=true;pauseButton.hidden=false;root.dataset.state='playing';navScreen='playing';pauseResumePending=false;setRunOrQuizIdle();syncQuizStagePresentation();
     resumeQuestionTimer(barResumeDelayMs);
     for(let i=0;i<choiceButtons.length;i++)choiceButtons[i].disabled=!(activeQuestion&&!choiceButtons[i].hidden&&i<visibleChoiceValues.length);
+    if(activeQuestion)resumeAttemptClock();
     if(!fromHistory&&history.state?.studyLabNav&&history.state.screen==='paused'){navResumePopPending=true;history.back()}
     startRender();timer=window.setInterval(tick,TICK_INTERVAL_MS);
     if(jikkuriReview&&!jikkuriNextButton.hidden)jikkuriNextButton.focus({preventScroll:true});else pauseButton.focus();
   }
   function handleVisibilityChange(){
+    if(retryAnswerActive&&activeQuestion){
+      if(document.hidden)suspendAttemptClock();else resumeAttemptClock();
+    }
     if(document.hidden){
       if(root.dataset.state==='playing')pauseRun();
       else if(root.dataset.state==='results'){cancelFinishCheer();stopRender()}
@@ -1988,6 +2007,7 @@
   function tick(){
     if(allocationProbeTarget==='tick')allocationProbeSink.push(new Array(8192).fill(0));
     if(root.dataset.state!=='playing')return;
+    if(document.hidden){pauseRun();return}
     if(audioContext&&audioContext.state!=='running'&&!jikkuriBlocksAutoPause()&&!silentRun){pauseRun();return}
     tickCalls++;if(ended||!chart||(!audioContext&&!silentRun))return;
     if(checkExamClock())return;
@@ -2163,6 +2183,7 @@
   }
   function clearRetryAdvanceTimer(){if(retryAdvanceTimer){clearTimeout(retryAdvanceTimer);retryAdvanceTimer=0}}
   function exitRetryAnswerMode(){
+    resetAttemptClock();
     retryAnswerActive=false;
     activeQuestion=false;
     root.classList.remove('retry-answer-mode');
@@ -2206,12 +2227,13 @@
     window.StudyFigures?.present(item);
     setText(answer,item.category&&!categoryIsAnswerClue(item)?item.category:'答えを選ぼう');
     const choices=presentNumericChoices(item,items,Math.random,false,true);
-    root.dataset.choiceStartMs=String(performance.now());
+    resetAttemptClock();
     timeBarFill.classList.remove('is-running','is-locked','is-red','is-yellow');
     timeBarFill.style.removeProperty('--accept-time');
     assignChoiceButtons(choices,1);
     for(let i=0;i<choiceButtons.length;i++)choiceButtons[i].classList.remove('falling');
     retryAnswerActive=true;activeQuestion=true;
+    resumeAttemptClock();
     setText($('questionLabel'),'解き直し · 時間を気にせず答えられる');
     const control=$('controlHint');if(control)control.textContent='答えをタップ · 時間を気にせず答えられる';
     setText(feedback,'');
@@ -2255,9 +2277,10 @@
     paintRetryChoices(item);
   }
   async function selectRetryAnswer(index){
-    if(!retryAnswerActive||!activeQuestion||index<0||index>=visibleChoiceValues.length)return;
+    if(document.hidden||!retryAnswerActive||!activeQuestion||index<0||index>=visibleChoiceValues.length)return;
     const item=retryQueue[retryQueueIndex];
     if(!item)return;
+    markAttemptAnswered();
     activeQuestion=false;
     for(const b of choiceButtons)b.disabled=true;
     const b=choiceButtons[index];
@@ -3011,7 +3034,7 @@
     score=combo=bestCombo=answered=wrong=usedWords=questionIndex=0;questionIndex=-1;shownCombo=0;comboEl.classList.remove('combo-pop','combo-break','combo-milestone');
     runToken=null;runXpBefore=null;runLevelBefore=null;retryXpBefore=null;retryLevelBefore=null;unlockedThisRun.clear();timedOutQuestions.length=0;runMissedItemIds.length=0;runMistakes.clear();retryQueue=[];retryQueueIndex=0;retryCorrectCount=0;probeRetryAttemptsQueued=0;clearRetryAdvanceTimer();exitRetryAnswerMode();retryRoundScreen.hidden=true;$('retryExplainPanel').hidden=false;$('retrySummaryPanel').hidden=true;if($('resultRetryWrongButton'))$('resultRetryWrongButton').hidden=true;if($('resultRetryNote'))$('resultRetryNote').hidden=true;if($('resultLevelUpToast'))$('resultLevelUpToast').hidden=true;if($('retryLevelUpToast'))$('retryLevelUpToast').hidden=true;if($('retryRoomToast'))$('retryRoomToast').hidden=true;if($('resultQuizStageToast'))$('resultQuizStageToast').hidden=true;const resultDetailEl=$('resultDetail');if(resultDetailEl)delete resultDetailEl.dataset.qsAcc;if(window.QuizStage)window.QuizStage.detach();feedbackUntil=0;feedback.dataset.kind='';setText(timeoutBadge,'× 時間切れ');timeoutBadge.hidden=true;panel.dataset.timeoutFlash='';$('timeoutReviewList').replaceChildren();$('timeoutReview').hidden=true;
     currentWord=null;currentPackItem=null;currentCorrect=-1;activeQuestion=false;wordHadError=false;wordCounted=false;finalSpellingMissWord=null;pendingChunk=-1;
-    speedGain=0;songStart=0;songResumeAt=0;songResumeBeat=0;lastBeat=0;answerDeadline=0;wordSlotStart=0;chunkStart=0;countdownRedBeat=null;countdownYellowBeat=null;countdownCueDeadline=-1;countdownCueBeats.length=0;countdownCueSeconds.length=0;ended=false;lastProgress=-1;silentRun=false;jikkuriHold=false;jikkuriHoldBeat=0;jikkuriHoldGen++;jikkuriResuming=false;jikkuriAudioPromise=Promise.resolve(true);delete root.dataset.choiceStartMs;
+    speedGain=0;songStart=0;songResumeAt=0;songResumeBeat=0;lastBeat=0;answerDeadline=0;wordSlotStart=0;chunkStart=0;countdownRedBeat=null;countdownYellowBeat=null;countdownCueDeadline=-1;countdownCueBeats.length=0;countdownCueSeconds.length=0;ended=false;lastProgress=-1;silentRun=false;jikkuriHold=false;jikkuriHoldBeat=0;jikkuriHoldGen++;jikkuriResuming=false;jikkuriAudioPromise=Promise.resolve(true);
     setText(question,'—');setText(answer,mode==='spelling'?'文字のかたまりを選ぼう':'答えを選ぼう');
     setText(feedback,'');audioNotice.hidden=true;audioNotice.textContent='';clearAnswerReveal();updateScore();setProgress(0);root.dataset.score='0';root.dataset.combo='0';
     for(let i=0;i<choiceButtons.length;i++){const b=choiceButtons[i];b.disabled=true;b.hidden=mode==='singlePack'&&i>=3;b.className='choice';if(b.textContent)b.textContent=''}

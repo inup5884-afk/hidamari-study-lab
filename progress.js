@@ -773,6 +773,39 @@
     return true;
   }
 
+  // Detailed session rows are optional for saves made before timing was recorded.
+  const STUDY_LOG_LIMIT = 200;
+  function validStudyLogRow(row) {
+    return isObject(row) && typeof row.runId === 'string' && ID_PATTERN.test(row.runId) &&
+      realDay(row.day) && typeof row.packId === 'string' && row.packId.length > 0 && row.packId.length <= 512 &&
+      Number.isSafeInteger(row.startedAt) && row.startedAt >= 0 && row.startedAt <= 8640000000000000 &&
+      Number.isSafeInteger(row.endedAt) && row.endedAt >= row.startedAt && row.endedAt <= 8640000000000000 &&
+      ['answered','correct','timeouts','studyMs'].every(key => Number.isSafeInteger(row[key]) && row[key] >= 0 && row[key] <= MAX_COUNT) &&
+      row.answered > 0 && row.correct <= row.answered && row.timeouts <= row.answered && typeof row.retry === 'boolean';
+  }
+  function validStoryDaily(value) {
+    return isObject(value) && Object.keys(value).length <= 400 && Object.entries(value).every(([day,row]) =>
+      realDay(day) && isObject(row) && Number.isSafeInteger(row.studyMs) && row.studyMs >= 0 && row.studyMs <= 86400000 &&
+      Number.isSafeInteger(row.answered) && row.answered >= 0 && row.answered <= MAX_COUNT &&
+      Number.isSafeInteger(row.correct) && row.correct >= 0 && row.correct <= row.answered);
+  }
+  // Mutates only the supplied state; callers commit it under the normal write lock.
+  function mergeStudyLog(state, row) {
+    if (!isObject(state) || !validStudyLogRow(row)) return false;
+    const list = Array.isArray(state.studyLog) ? state.studyLog.slice() : [];
+    const index = list.findIndex(entry => entry.runId === row.runId && entry.day === row.day && entry.packId === row.packId && entry.retry === row.retry);
+    let next = {...row};
+    if (index >= 0) {
+      const previous = list.splice(index, 1)[0];
+      next = {...previous, startedAt: Math.min(previous.startedAt, row.startedAt), endedAt: Math.max(previous.endedAt, row.endedAt),
+        answered: grow(previous.answered, row.answered), correct: grow(previous.correct, row.correct),
+        timeouts: grow(previous.timeouts, row.timeouts), studyMs: grow(previous.studyMs, row.studyMs)};
+    }
+    list.push(next);
+    list.sort((a,b) => b.endedAt - a.endedAt || b.startedAt - a.startedAt);
+    state.studyLog = list.slice(0, STUDY_LOG_LIMIT);
+    return true;
+  }
   function validSharedState(state) {
     if (Object.prototype.hasOwnProperty.call(state, 'profile') &&
       (!isObject(state.profile) || !validProfileName(state.profile.name) ||
@@ -788,6 +821,7 @@
       if (!/^\d{4}-\d{2}-\d{2}$/.test(date) || !isObject(packs)) return false;
       return Object.values(packs).every(row => isObject(row) && Number.isSafeInteger(row.answered) && row.answered >= 0 &&
         Number.isSafeInteger(row.correct) && row.correct >= 0 && row.correct <= row.answered &&
+        (row.timeouts === undefined || Number.isSafeInteger(row.timeouts) && row.timeouts >= 0 && row.timeouts <= row.answered) &&
         (row.studyMs === undefined || Number.isSafeInteger(row.studyMs) && row.studyMs >= 0) &&
         (row.xp === undefined || Number.isSafeInteger(row.xp) && row.xp >= 0) &&
         (row.nonRetryCorrect === undefined || Number.isSafeInteger(row.nonRetryCorrect) && row.nonRetryCorrect >= 0) &&
@@ -797,6 +831,8 @@
     if (state.missionDaily !== undefined && (!isObject(state.missionDaily) || !Object.entries(state.missionDaily).every(([date, row]) =>
       /^\d{4}-\d{2}-\d{2}$/.test(date) && isObject(row) &&
       (row.bonusGranted === undefined || typeof row.bonusGranted === 'boolean')))) return false;
+    if (state.studyLog !== undefined && (!Array.isArray(state.studyLog) || state.studyLog.length > STUDY_LOG_LIMIT || !state.studyLog.every(validStudyLogRow))) return false;
+    if (state.storyDaily !== undefined && !validStoryDaily(state.storyDaily)) return false;
     if (state.entranceCorrect !== undefined && (!Number.isSafeInteger(state.entranceCorrect) || state.entranceCorrect < 0 || state.entranceCorrect > MAX_COUNT)) return false;
     if (state.experienceTotal !== undefined && (!Number.isSafeInteger(state.experienceTotal) || state.experienceTotal < 0 || state.experienceTotal > MAX_COUNT)) return false;
     if (state.hoodieColor !== undefined && !isValidHoodieColorId(state.hoodieColor)) return false;
@@ -1238,6 +1274,10 @@
       const timedOut = attempt.timeout === true;
       const attemptMs = clampAttemptMs(attempt.ms);
       if (attempt.runId) markApplied(state, attempt.runId, {seq: attempt.seq});
+      if (attempt.runId && packId && Number.isSafeInteger(attempt.startedAt) && Number.isSafeInteger(attempt.endedAt)) {
+        mergeStudyLog(state, {runId: attempt.runId, day, packId, startedAt: attempt.startedAt, endedAt: attempt.endedAt,
+          answered: 1, correct: correct && !timedOut ? 1 : 0, timeouts: timedOut ? 1 : 0, studyMs: attemptMs, retry: attempt.retry === true});
+      }
       if (packId && itemId && attempt.confirm === true && correct && !timedOut) {
         state.packChecks = removePackCheckId(state.packChecks, packId, itemId);
       }
@@ -1281,6 +1321,7 @@
           const studyMs = Number.isSafeInteger(totals.studyMs) ? totals.studyMs : 0;
           const nextRow = {...totals, answered: totals.answered + 1, correct: totals.correct + (correct ? 1 : 0),
             studyMs: grow(studyMs, attemptMs)};
+          if(timedOut)nextRow.timeouts=grow(Number.isSafeInteger(totals.timeouts)?totals.timeouts:0,1);
           if(!xp && selfEligible && packId.includes('nyushi_')){
             nextRow.nonRetryCorrect=grow(totals.nonRetryCorrect||0,1);
             if(spacedGain)nextRow.spacedCorrect=grow(totals.spacedCorrect||0,1);
@@ -1353,7 +1394,7 @@
     let ok = true;
     for (const row of attempts) {
       const attempt = {correct: row.correct};
-      for (const field of ['itemId', 'packId', 'partner', 'day', 'ms', 'timeout', 'retry', 'review', 'hint', 'confirm', 'pace']) if (row[field] !== undefined) attempt[field] = row[field];
+      for (const field of ['itemId', 'packId', 'partner', 'day', 'ms', 'timeout', 'retry', 'review', 'hint', 'confirm', 'pace', 'startedAt', 'endedAt']) if (row[field] !== undefined) attempt[field] = row[field];
       try { localStorage.setItem(`${JOURNAL_PREFIX}${runId}.${row.seq}`, JSON.stringify({v: 2, gen, attempt})); } catch (_) { ok = false; }
     }
     return ok;
@@ -2098,6 +2139,7 @@
       try { localStorage.setItem(key, '1'); localStorage.removeItem(key); return 'ok'; } catch (error) { return isQuotaError(error) ? 'full' : 'blocked'; }
     },
     localDate, isRealDay: realDay,
+    mergeStudyLog,
     isValidName: validProfileName,
     isValidRaw: raw => parseRaw(raw).ok,
     isValidImportRaw: validImportRaw,

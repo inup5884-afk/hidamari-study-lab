@@ -587,8 +587,12 @@ details p{margin:7px 0;line-height:1.4}
 @media (orientation:landscape) and (min-height:501px){.panel{top:8%}}
 @media (orientation:landscape) and (max-height:500px){.choice.falling.answer-bounce{animation-name:fall-landscape,answer-bounce}.choice.falling.answer-shake{animation-name:fall-landscape,answer-shake}}
 
-.parent-tools{margin:20px 0 4px;font-size:11px;color:#687568}
-.parent-tools>summary{font-size:12px;color:#667366}
+#subjectScreen .parent-tools{margin:14px 0 4px;font-size:14px;color:#24485b;border:1px solid #accbdc;border-radius:16px;background:#f2f9ff;text-align:left}
+#subjectScreen .parent-tools>summary{font-size:15px;color:#174a65;cursor:pointer;padding:14px 12px;line-height:1.45;font-weight:700}
+#subjectScreen .parent-tools>summary::after{content:'学習時間・履歴';float:right;font-size:12px;line-height:1.8}
+#subjectScreen .parent-tools[open]>summary::after{display:none}
+#subjectScreen .parent-tools>p{margin:0 12px 10px;line-height:1.6}
+#subjectScreen #openParentScreen{display:block;width:calc(100% - 20px);margin:0 10px 12px;color:white;background:#215b79;border-radius:12px}
 .parent-screen{z-index:20;padding:12px;display:flex;flex-direction:column;align-items:center;justify-content:flex-start;gap:8px;overflow:hidden;}
 .parent-card{width:min(100%,880px);min-height:0;max-height:none;flex:1 1 auto;overflow:auto;text-align:left;}
 .parent-screen>.parent-back{flex:0 0 auto;width:auto;min-width:min(100%,260px);min-height:48px;margin:0;background:#776249;}

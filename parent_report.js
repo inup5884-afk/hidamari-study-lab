@@ -467,6 +467,7 @@ function renderWeeklySummarySection(state, packIndex, safeToday, settings) {
   });
 
   const sec = el('section', 'pr-section pr-weekly');
+  sec.append(el('p','pr-weekly-scope','勉強と高校入試の記録です。物語と生徒会戦は上の「勉強時間と記録」に含まれます。'));
   sec.append(el('h2', 'pr-section-title', '今週の まとめ'));
 
   const statGrid = el('div', 'pr-weekly-stats');
@@ -1452,6 +1453,173 @@ function replaceSection(container, selector, section) {
  * @param {object} packIndex
  * @param {string} today YYYY-MM-DD
  */
+function reportStudyMsByDay(daily, storyDaily, day) {
+  let total = 0;
+  const packs = daily?.[day];
+  if (isObject(packs)) {
+    for (const [packId, row] of Object.entries(packs)) {
+      if (!isObject(row) || packId.startsWith('story:')) continue;
+      total += safeInt(row.studyMs);
+    }
+  }
+  const story = storyDaily?.[day];
+  if (isObject(story)) total += safeInt(story.studyMs);
+  return total;
+}
+
+function reportDayStats(daily, storyDaily, day) {
+  const result = {studyMs:reportStudyMsByDay(daily,storyDaily,day),answered:0,correct:0,retryAnswered:0,retryCorrect:0,timeouts:0,storyAnswered:0,storyCorrect:0};
+  const packs = daily?.[day];
+  if (isObject(packs)) for (const [packId,row] of Object.entries(packs)) {
+    if (!isObject(row) || packId.startsWith('story:')) continue;
+    const answered=safeInt(row.answered);result.answered+=answered;result.correct+=Math.min(answered,safeInt(row.correct));
+    const retry=safeInt(row.retryAnswered);result.retryAnswered+=retry;result.retryCorrect+=Math.min(retry,safeInt(row.retryCorrect));result.timeouts+=safeInt(row.timeouts);
+  }
+  const story=storyDaily?.[day];
+  if(isObject(story)){const answered=safeInt(story.answered);result.storyAnswered=answered;result.storyCorrect=Math.min(answered,safeInt(story.correct));}
+  return result;
+}
+
+function formatStudyTime(ms) {
+  const minutes=Math.floor(safeInt(ms)/60000);
+  if(ms>0&&ms<1000)return '1秒未満';
+  if(minutes===0&&safeInt(ms)>0)return `${Math.floor(safeInt(ms)/1000)}秒`;
+  if(minutes<60)return `${minutes}分`;
+  return `${Math.floor(minutes/60)}時間 ${minutes%60}分`;
+}
+
+function studyTimeSeries(daily,storyDaily,today,days=14) {
+  const series=[];
+  for(let offset=days-1;offset>=0;offset--){
+    const day=addDays(today,-offset);series.push({day,...reportDayStats(daily,storyDaily,day)});
+  }
+  return series;
+}
+
+function drawStudyTimeChart(svg,series) {
+  const NS='http://www.w3.org/2000/svg',width=340,height=140,pad={left:8,right:8,top:14,bottom:26};
+  svg.setAttribute('viewBox',`0 0 ${width} ${height}`);svg.setAttribute('role','img');
+  svg.setAttribute('aria-label','この14日の日別学習時間');
+  const max=Math.max(60000,...series.map(row=>row.studyMs));
+  const plotW=width-pad.left-pad.right,plotH=height-pad.top-pad.bottom,slot=plotW/Math.max(1,series.length),barW=Math.max(4,slot*.58);
+  const axis=document.createElementNS(NS,'line');axis.setAttribute('x1',String(pad.left));axis.setAttribute('x2',String(width-pad.right));axis.setAttribute('y1',String(pad.top+plotH));axis.setAttribute('y2',String(pad.top+plotH));axis.setAttribute('class','pr-time-axis');svg.append(axis);
+  for(let i=0;i<series.length;i++){
+    const row=series[i],x=pad.left+i*slot+(slot-barW)/2,h=row.studyMs?Math.max(2,row.studyMs/max*plotH):0;
+    if(h){const rect=document.createElementNS(NS,'rect');rect.setAttribute('x',String(x));rect.setAttribute('y',String(pad.top+plotH-h));rect.setAttribute('width',String(barW));rect.setAttribute('height',String(h));rect.setAttribute('rx','3');rect.setAttribute('class','pr-time-bar');const title=document.createElementNS(NS,'title');title.textContent=`${row.day}: ${formatStudyTime(row.studyMs)}`;rect.append(title);svg.append(rect)}
+    if(i%2===0||i===series.length-1){const label=document.createElementNS(NS,'text');label.setAttribute('x',String(pad.left+i*slot+slot/2));label.setAttribute('y',String(height-7));label.setAttribute('text-anchor','middle');label.setAttribute('class','pr-time-label');label.textContent=row.day.slice(8);svg.append(label)}
+  }
+  if(!series.some(row=>row.studyMs>0)){const empty=document.createElementNS(NS,'text');empty.setAttribute('x',String(width/2));empty.setAttribute('y',String(height/2));empty.setAttribute('text-anchor','middle');empty.setAttribute('class','pr-svg-empty');empty.textContent='時間の記録はまだありません';svg.append(empty)}
+  // Let small touch screens inspect the same dates as desktop and keyboard users.
+  const focus=el('output','pr-time-focus');
+  focus.setAttribute('aria-live','polite');
+  const cursor=document.createElementNS(NS,'rect');
+  cursor.setAttribute('y','2');cursor.setAttribute('width',slot);
+  cursor.setAttribute('height',height-3);cursor.setAttribute('rx','6');
+  cursor.setAttribute('fill','#d4ebfa');svg.prepend(cursor);
+  const slider=el('input','pr-time-slider');
+  slider.type='range';slider.min='0';slider.max=String(series.length-1);
+  slider.setAttribute('aria-label','学習時間を確認する日');
+  function selectDay(index){
+    const row=series[index];
+    slider.value=String(index);
+    cursor.setAttribute('x',pad.left+slot*index);
+    const attempts=row.answered+row.storyAnswered+row.retryAnswered;
+    const correct=row.correct+row.storyCorrect+row.retryCorrect;
+    const description=Number(row.day.slice(5,7))+'月'+Number(row.day.slice(8))+'日　'+
+      (attempts||row.studyMs?formatStudyTime(row.studyMs)+'・'+attempts+'問中'+correct+'問正解':'記録なし');
+    focus.textContent=description;
+    slider.setAttribute('aria-valuetext',description);
+  }
+  slider.oninput=()=>selectDay(Number(slider.value));
+  svg.onclick=event=>{
+    const rect=svg.getBoundingClientRect();
+    const index=Math.floor(((event.clientX-rect.left)*width/rect.width-pad.left)/slot);
+    selectDay(Math.max(0,Math.min(index,series.length-1)));
+  };
+  const panel=svg.parentElement;
+  panel.append(slider,focus);
+  selectDay(series.length-1);
+}
+
+function studyLogTitle(row,packMap) {
+  if(typeof row.packId==='string'&&row.packId.startsWith('story:')){
+    const id=row.packId.slice(6);
+    return id==='council'?'生徒会戦':window.SchoolBookTitles?.[id]||id;
+  }
+  return packMap.get(row.packId)?.title||row.packId||'学習';
+}
+
+function renderStudyActivitySection(state,packMap,today) {
+  const daily=isObject(state?.daily)?state.daily:{},storyDaily=isObject(state?.storyDaily)?state.storyDaily:{};
+  const logs=Array.isArray(state?.studyLog)?state.studyLog.filter(row=>isObject(row)&&parseYmd(row.day)).slice().sort((a,b)=>safeInt(b.startedAt)-safeInt(a.startedAt)).slice(0,200):[];
+  const hasData=Object.keys(daily).length||Object.keys(storyDaily).length||logs.length;
+  if(!hasData){
+    const empty=el('section','pr-section pr-study-activity');
+    empty.append(el('h2','pr-section-title','勉強時間と記録'),el('p','pr-muted','最初の1問に答えると、ここに解答時間と履歴が表示されます。'));
+    return empty;
+  }
+  const sec=el('section','pr-section pr-study-activity');
+  sec.append(el('h2','pr-section-title','勉強時間と記録'));
+  const weekStart=addDays(today,-6),monthStart=addDays(today,-29);
+  const sumRange=start=>{
+    let ms=0,days=0;
+    for(let day=start;day<=today;day=addDays(day,1)){const value=reportStudyMsByDay(daily,storyDaily,day);ms+=value;if(value>0)days++}
+    return {ms,days};
+  };
+  const week=sumRange(weekStart),month=sumRange(monthStart);
+  const stats=el('div','pr-time-stats'),todayStats=reportDayStats(daily,storyDaily,today);
+  const todayHint=(todayStats.answered+todayStats.storyAnswered+todayStats.retryAnswered)+'問解答';
+  stats.append(statCard('今日',formatStudyTime(todayStats.studyMs),todayHint));
+  stats.append(statCard('過去7日',formatStudyTime(week.ms),`${week.days}日学習`));
+  stats.append(statCard('過去30日',formatStudyTime(month.ms),`${month.days}日学習`));
+  sec.append(stats);
+  const series=studyTimeSeries(daily,storyDaily,today,14),chart=el('div','pr-time-chart');
+  sec.append(el('h3','pr-time-subhead','過去14日の日別時間'));
+  const svg=document.createElementNS('http://www.w3.org/2000/svg','svg');svg.classList.add('pr-svg','pr-time-svg');chart.append(svg);drawStudyTimeChart(svg,series);
+  sec.append(chart);
+  sec.append(el('p','pr-time-note','解き直し・物語・生徒会戦も含む合計です。回答した日に1問最大10分を記録し、休止中や物語を読む時間は除きます。'));
+
+  const days=el('details','pr-day-details'),daySummary=el('summary',null,'日ごとの学習記録');
+  days.append(daySummary);
+  const dayList=el('div','pr-day-list');
+  const daySet=new Set([...Object.keys(daily),...Object.keys(storyDaily)].filter(day=>parseYmd(day)&&day<=today));
+  const dayRows=[...daySet].sort((a,b)=>b.localeCompare(a)).slice(0,60);
+  if(!dayRows.length)dayList.append(el('p','pr-muted','日ごとの記録はまだありません'));
+  for(const day of dayRows){const row=reportDayStats(daily,storyDaily,day),item=el('div','pr-day-row');item.append(el('time','pr-day-date',day.replace(/-/g,'/')));item.append(el('span','pr-day-metrics',`勉強・入試 ${row.answered}問・${row.correct}正解`));item.append(el('strong','pr-day-time',formatStudyTime(row.studyMs)));if(row.storyAnswered)item.append(el('span','pr-day-story',`物語 ${row.storyAnswered}問・${row.storyCorrect}正解`));if(row.retryAnswered)item.append(el('span','pr-day-retry',`解き直し ${row.retryCorrect}/${row.retryAnswered}問`));if(row.timeouts)item.append(el('span','pr-day-timeouts',`時間切れ ${row.timeouts}回`));dayList.append(item)}
+  days.append(dayList);sec.append(days);
+
+  const history=el('details','pr-history'),summary=el('summary',null,`プレイ履歴（${logs.length}件）`);
+  history.append(summary);
+  const tools=el('div','pr-history-tools'),filter=el('select','pr-history-filter');filter.setAttribute('aria-label','履歴を絞り込む');
+  for(const [value,label] of [['all','すべて'],['study','学習・入試'],['retry','解き直し'],['story','物語・生徒会戦'],['timeout','時間切れがある']]){const option=el('option',null,label);option.value=value;filter.append(option)}
+  tools.append(el('label','pr-history-label','種類'),filter);history.append(tools);
+  const list=el('div','pr-history-list');
+  const sorted=logs.slice().sort((a,b)=>safeInt(b.startedAt)-safeInt(a.startedAt)||String(b.day).localeCompare(String(a.day)));
+  if(!sorted.length)list.append(el('p','pr-muted','プレイ履歴はまだありません'));
+  for(const row of sorted){
+    const story=typeof row.packId==='string'&&row.packId.startsWith('story:'),retry=row.retry===true,timeouts=safeInt(row.timeouts),answered=safeInt(row.answered),correct=Math.min(answered,safeInt(row.correct));
+    const entry=el('article','pr-log-entry');entry.dataset.kind=story?'story':retry?'retry':'study';entry.dataset.timeout=timeouts>0?'1':'0';
+    const formatClock=stamp=>{if(!Number.isSafeInteger(stamp)||stamp<=0)return '';const date=new Date(stamp);return Number.isFinite(date.getTime())?new Intl.DateTimeFormat('ja-JP',{hour:'2-digit',minute:'2-digit'}).format(date):''};
+    const clockRange=[formatClock(row.startedAt),formatClock(row.endedAt)].filter(Boolean).join('〜');
+    const head=el('div','pr-log-head');head.append(el('time','pr-log-clock',`${row.day.slice(5).replace('-','/')} ${clockRange||''}`.trim()));head.append(el('strong','pr-log-title',studyLogTitle(row,packMap)));if(retry)head.append(el('span','pr-log-tag','解き直し'));if(story)head.append(el('span','pr-log-tag pr-log-tag--story','物語'));
+    entry.append(head);
+    const meta=packMap.get(row.packId),subject=meta?.subject||'';if(subject)entry.append(el('p','pr-log-subject',subject));
+    const data=el('div','pr-log-data');data.append(el('span',null,`${correct}/${answered}問正解`));data.append(el('span',null,formatStudyTime(safeInt(row.studyMs))));data.append(el('span',null,`時間切れ ${timeouts}回`));entry.append(data);list.append(entry);
+  }
+  const noMatches=el('p','pr-muted','この種類の履歴はありません。');
+  noMatches.hidden=true;
+  list.append(noMatches);
+  filter.addEventListener('change',()=>{
+    for(const entry of list.querySelectorAll('.pr-log-entry')){
+      const value=filter.value;entry.hidden=value==='all'?false:value==='timeout'?entry.dataset.timeout!=='1':value==='story'?entry.dataset.kind!=='story':value==='retry'?entry.dataset.kind!=='retry':entry.dataset.kind==='story'||entry.dataset.kind==='retry';
+    }
+    noMatches.hidden=!sorted.length||!!list.querySelector('.pr-log-entry:not([hidden])');
+  });
+  history.append(list);sec.append(history);
+  sec.append(el('p','pr-time-cap-note','日別は直近60日分、履歴は記録開始から最新200件です。'));
+  return sec;
+}
+
 export function renderParentReport(container, state, packIndex, today) {
   container.replaceChildren();
   const safeToday = parseYmd(today) || parseYmd(new Date().toISOString().slice(0, 10)) || '2026-12-08';
@@ -1476,6 +1644,9 @@ export function renderParentReport(container, state, packIndex, today) {
   header.append(printBtn);
   root.append(header);
 
+  const activitySection=renderStudyActivitySection(state,packMap,safeToday);
+  if(activitySection)root.append(activitySection);
+
   const parentSettings = readParentSettings();
   root.append(renderWeeklySummarySection(state, packIndex, safeToday, parentSettings));
 
@@ -1485,7 +1656,9 @@ export function renderParentReport(container, state, packIndex, today) {
 
   const summaryData = buildDailySummary(daily, packMap, safeToday);
   const legacyCompletions = legacyCompletedSongCount(state);
-  if (!summaryData.playDates.length && !(isObject(state?.itemProgress) && Object.keys(state.itemProgress).length)) {
+  const hasStudyLogs=Array.isArray(state?.studyLog)&&state.studyLog.some(row=>isObject(row)&&parseYmd(row.day));
+  const hasStoryDaily=isObject(state?.storyDaily)&&Object.entries(state.storyDaily).some(([day,row])=>parseYmd(day)&&isObject(row));
+  if (!summaryData.playDates.length && !(isObject(state?.itemProgress) && Object.keys(state.itemProgress).length) && !hasStudyLogs && !hasStoryDaily) {
     const empty = el('section', 'pr-section pr-empty');
     empty.append(el('p', 'pr-empty-msg', legacyCompletions
       ? `日ごとの きろくは この版から です。前の きろく: ${legacyCompletions}曲 完走`

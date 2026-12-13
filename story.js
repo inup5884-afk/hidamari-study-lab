@@ -47,6 +47,45 @@
  // Guard browser Back on devices which do not fire dialog.cancel on Back.
  let attempting=false,historyGuard=false,readingGen=null;
  const levelGoal=()=>'勉強 Lv.5 まで あと'+Math.max(0,api.totalXpForLevel(5)-(state.experienceTotal||0))+' XP';
+ // Log answered questions only. Reading pages, decisions, exit prompts and
+ // background time do not count. Story answers must not grant study XP.
+ let storyRun,questionClock;
+ function newStoryRun(){
+   storyRun=crypto.randomUUID?.()||Array.from(crypto.getRandomValues(new Uint8Array(16)),n=>n.toString(16).padStart(2,'0')).join('');
+   questionClock=null;
+ }
+ function syncStoryClock(){
+   const clock=questionClock;
+   if(!clock)return;
+   const now=performance.now();
+   if(clock.since!==null)clock.elapsed+=Math.max(0,now-clock.since);
+   clock.since=modal.open&&!document.hidden&&!modal.querySelector('dialog[open]')?now:null;
+ }
+ document.addEventListener('visibilitychange',syncStoryClock);
+ function recordStoryAnswer(ok){
+   if(!questionClock)return;
+   syncStoryClock();
+   const {startedAt,elapsed}=questionClock;
+   questionClock=null;
+   const generation=readingGen,endedAt=Date.now(),day=api.localDate(new Date(endedAt));
+   const row={day,runId:storyRun,packId:'story:'+(inDuel()?'council':book.hero),retry:false,
+     startedAt:Math.min(startedAt,endedAt),endedAt,answered:1,correct:Number(ok),timeouts:0,
+     studyMs:Math.min(600000,Math.round(elapsed))};
+   api.withLockedState(({read,write})=>{
+     const snapshot=read(),next=snapshot.state;
+     if(snapshot.archiveFailed||(next.gen||'')!==generation)return;
+     const days=next.storyDaily??={},prev=days[day]||{answered:0,correct:0,studyMs:0};
+     days[day]={answered:prev.answered+1,correct:prev.correct+row.correct,studyMs:Math.min(86400000,prev.studyMs+row.studyMs)};
+     for(const old of Object.keys(days).sort().slice(0,-400))delete days[old];
+     api.mergeStudyLog(next,row);
+     const saved=write(next,snapshot.raw,false,false,generation);
+     if(!saved.ok&&!saved.changed)throw Error('story activity');
+   }).catch(()=>{
+     if(modal.open&&storyRun===row.runId&&!modal.querySelector('.log-error')){
+       add('p','今回の学習ログを保存できませんでした。','warning log-error').setAttribute('role','status');
+     }
+   });
+ }
  function guardAttempt(){
    history.pushState({...history.state,schoolAttempt:true},'');
    historyGuard=true;
@@ -62,8 +101,8 @@
    add('p',answers.length+' / 20問 回答済み。今閉じると、次回は'+(inDuel()?'第1戦':'第1話')+'からです。','',ask);
    button('物語を続ける',()=>ask.close(),'primary',ask);
    button('閉じてホームへ',()=>{ask.close();modal.close()},'',ask);
-   ask.onclose=()=>ask.remove();
-   ask.showModal();
+   ask.onclose=()=>{ask.remove();syncStoryClock()};
+   ask.showModal();syncStoryClock();
  }
  modal.addEventListener('cancel',e=>{
    if(e.target!==modal)return;
@@ -71,7 +110,7 @@
  });
  modal.addEventListener('close',()=>{
    attempting=false;
-   readingGen=null;
+   questionClock=null;readingGen=null;
    if(historyGuard&&history.state?.schoolAttempt)history.back();
    historyGuard=false;
  });
@@ -88,7 +127,7 @@
    records=state.storyBooks||{};
  }
  function recordsChanged(){
-   attempting=false;readingGen=null;
+   questionClock=null;attempting=false;readingGen=null;
    frame('ひだまり学園　／　本棚');
    add('h2','成績が入れ替わりました');
    add('p','別の記録に続きが混ざらないよう、物語を閉じました。もう一度ホームから本棚を開いてください。','warning');
@@ -182,7 +221,7 @@
    if(api.currentGen()!==readingGen)return recordsChanged();
    if(!api.councilOpen(state))return shelf();
    answers=[];consulted.length=0;page=0;
-   attempting=true;
+   newStoryRun();attempting=true;
    if(!historyGuard)guardAttempt();
    read();
  }
@@ -398,7 +437,7 @@
    if(lv<5||!api.storyBookOpen(state,book.hero))return shelf();
    inFork=false;route=side=0;answers=[];page=0;
    consulted.length=0;
-   attempting=true;
+   newStoryRun();attempting=true;
    if(!historyGuard)guardAttempt();
    if(hero===book.hero)hero=hero==='cat'?'girl':'cat';
    if(book!==first){partner=book.hero;return read()}
@@ -854,6 +893,7 @@
    let asked=false;
    for(const j of order)button(q.choices[j],()=>answer(q,j===q.answer,n,i,asked),'option');
    pairTools(n,i,()=>{asked=true});
+   questionClock={startedAt:Date.now(),elapsed:0,since:null};syncStoryClock();
  }
  function forkNotice(parent,reason){
    const box=add('div','','fork-notice',parent);
@@ -909,6 +949,7 @@
      modal.scrollTop+=notice.getBoundingClientRect().top-header.getBoundingClientRect().bottom-10;
  }
  function answer(q,ok,n,i,asked){
+   recordStoryAnswer(ok);
    consulted.push(asked);
    answers.push(ok);frame(chapterTitle(n),true);
    if(inDuel())return duelResult(q,ok,n,i,asked);

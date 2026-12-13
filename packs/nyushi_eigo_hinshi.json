@@ -864,22 +864,22 @@
       "grade": "中3",
       "difficulty": null,
       "category": "名詞化",
-      "prompt": "fail → 名詞",
+      "prompt": "fail → 「失敗」を表す名詞",
       "meaning": null,
       "hint": null,
       "explanation": "failの名詞failure。",
       "choices": [
         {
+          "value": "failure",
+          "display": "failure"
+        },
+        {
           "value": "failed",
           "display": "failed"
         },
         {
-          "value": "failing",
-          "display": "failing"
-        },
-        {
-          "value": "failure",
-          "display": "failure"
+          "value": "unsuccessful",
+          "display": "unsuccessful"
         },
         {
           "value": "fails",
@@ -2124,10 +2124,10 @@
       "grade": "中3",
       "difficulty": null,
       "category": "形容詞化",
-      "prompt": "count → 形容詞",
+      "prompt": "count → 「数え切れない」を表す形容詞",
       "meaning": null,
       "hint": null,
-      "explanation": "countの形容詞countless。",
+      "explanation": "countless は「数え切れないほど多い」という意味です。",
       "choices": [
         {
           "value": "count",
@@ -2474,26 +2474,26 @@
       "grade": "中3",
       "difficulty": null,
       "category": "形容詞化",
-      "prompt": "poverty → 形容詞",
+      "prompt": "poverty（貧困）に対応する「貧しい」という意味の形容詞",
       "meaning": null,
       "hint": null,
-      "explanation": "povertyからpoor。",
+      "explanation": "「貧困」は名詞 poverty、「貧しい」は形容詞 poor です。",
       "choices": [
-        {
-          "value": "poverty",
-          "display": "poverty"
-        },
         {
           "value": "poor",
           "display": "poor"
         },
         {
-          "value": "poorly",
-          "display": "poorly"
+          "value": "poverty",
+          "display": "poverty"
         },
         {
-          "value": "poorness",
-          "display": "poorness"
+          "value": "rich",
+          "display": "rich"
+        },
+        {
+          "value": "wealth",
+          "display": "wealth"
         }
       ],
       "answer": "poor",
@@ -3629,10 +3629,10 @@
       "grade": "中3",
       "difficulty": null,
       "category": "比較級・最上級",
-      "prompt": "little の比較級",
+      "prompt": "little（量が少ない）の比較級",
       "meaning": null,
       "hint": null,
-      "explanation": "littleの比較級less。",
+      "explanation": "量を表す little の比較級は less です。数を表す few の比較級は fewer です。",
       "choices": [
         {
           "value": "least",
@@ -3664,10 +3664,10 @@
       "grade": "中3",
       "difficulty": null,
       "category": "比較級・最上級",
-      "prompt": "far の比較級",
+      "prompt": "far（距離が遠い）の比較級",
       "meaning": null,
       "hint": null,
-      "explanation": "farの比較級farther。",
+      "explanation": "距離については farther と further の両方が使えます。選択肢では farther が正解です。",
       "choices": [
         {
           "value": "farther",
@@ -3737,7 +3737,7 @@
       "prompt": "fast の比較級",
       "meaning": null,
       "hint": null,
-      "explanation": "fastは-ER比較級。",
+      "explanation": "fast の比較級は語尾に -er をつけた faster です。",
       "choices": [
         {
           "value": "fastest",
@@ -3842,7 +3842,7 @@
       "prompt": "big の比較級",
       "meaning": null,
       "hint": null,
-      "explanation": "短母音の語は最後の子音を重ねて bigger。",
+      "explanation": "big は短母音の後に子音字が一つ続くので、g を重ねて bigger とします。",
       "choices": [
         {
           "value": "biggest",
@@ -4297,7 +4297,7 @@
       "prompt": "This bag is as ___ as that one. (丈夫)",
       "meaning": null,
       "hint": null,
-      "explanation": "原級比較は原形。",
+      "explanation": "as … as の間には形容詞の原級 strong を入れます。",
       "choices": [
         {
           "value": "strong",
@@ -4399,26 +4399,26 @@
       "grade": "中3",
       "difficulty": null,
       "category": "語形の意味",
-      "prompt": "He spoke ___.(明らかに)",
+      "prompt": "He spoke ___.（はっきりと）",
       "meaning": null,
       "hint": null,
-      "explanation": "副詞で修飾。",
+      "explanation": "話し方を表す副詞 clearly（はっきりと）を使います。",
       "choices": [
         {
           "value": "clearly",
           "display": "clearly"
         },
         {
-          "value": "clear",
-          "display": "clear"
-        },
-        {
           "value": "clearness",
           "display": "clearness"
         },
         {
-          "value": "clearer",
-          "display": "clearer"
+          "value": "clarify",
+          "display": "clarify"
+        },
+        {
+          "value": "clarity",
+          "display": "clarity"
         }
       ],
       "answer": "clearly",
@@ -4507,7 +4507,7 @@
       "prompt": "The news was ___.(驚くべき)",
       "meaning": null,
       "hint": null,
-      "explanation": "物事はsurprising。",
+      "explanation": "驚きを引き起こすニュースを表すので surprising を使います。",
       "choices": [
         {
           "value": "surprising",
@@ -4542,7 +4542,7 @@
       "prompt": "I am ___ at the news.(驚いた)",
       "meaning": null,
       "hint": null,
-      "explanation": "人はsurprised。",
+      "explanation": "驚きを感じた状態を表すので surprised を使います。",
       "choices": [
         {
           "value": "surprising",
@@ -4612,7 +4612,7 @@
       "prompt": "He looked ___.(疲れた)",
       "meaning": null,
       "hint": null,
-      "explanation": "人はtired。",
+      "explanation": "疲れを感じている様子を表すので tired を使います。",
       "choices": [
         {
           "value": "tired",
@@ -4647,7 +4647,7 @@
       "prompt": "It was a ___ trip.(疲れさせる)",
       "meaning": null,
       "hint": null,
-      "explanation": "物事はtiring。",
+      "explanation": "人を疲れさせる旅行なので tiring を使います。",
       "choices": [
         {
           "value": "tired",
@@ -4962,7 +4962,7 @@
       "prompt": "I was deeply ___.(感動した)",
       "meaning": null,
       "hint": null,
-      "explanation": "人はmoved。",
+      "explanation": "感動した気持ちを表すので moved を使います。",
       "choices": [
         {
           "value": "moving",
@@ -5032,7 +5032,7 @@
       "prompt": "The ___ news spread.",
       "meaning": null,
       "hint": null,
-      "explanation": "物事はexciting。",
+      "explanation": "わくわくさせるニュースなので exciting を使います。",
       "choices": [
         {
           "value": "exciting",
@@ -5067,7 +5067,7 @@
       "prompt": "She felt ___.(興奮した)",
       "meaning": null,
       "hint": null,
-      "explanation": "人はexcited。",
+      "explanation": "興奮している気持ちを表すので excited を使います。",
       "choices": [
         {
           "value": "exciting",
@@ -5172,7 +5172,7 @@
       "prompt": "This is ___.(可能だ)",
       "meaning": null,
       "hint": null,
-      "explanation": "It is possible。",
+      "explanation": "This is possible. は「これは可能です」という意味です。",
       "choices": [
         {
           "value": "possibly",

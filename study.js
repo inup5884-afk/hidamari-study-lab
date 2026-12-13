@@ -119,11 +119,11 @@
   let score=0,combo=0,bestCombo=0,answered=0,wrong=0,questionIndex=-1,usedWords=0;
   let currentCorrect=-1,activeQuestion=false,wordHadError=false,wordCounted=false;
   let finalSpellingMissWord=null;
-  let speedGain=0,questionStep=cfg.beatStep,questionLimit=0,pendingChunk=-1;
+  let speedGain=0,questionStep=cfg.beatStep,questionLimit=0;
   let singlePackReviewIds=new Set();
   let singlePackCheckIds=new Set();
   let questionHintUsed=false,hintEliminatedIndex=-1;
-  let songStart=0,songResumeAt=0,songResumeBeat=0,lastBeat=0,answerDeadline=0,wordSlotStart=0,chunkStart=0;
+  let songStart=0,songResumeAt=0,songResumeBeat=0,lastBeat=0,answerDeadline=0,wordSlotStart=0;
   let studyPace='rhythm',jikkuriHold=false,jikkuriHoldBeat=0,jikkuriHoldGen=0,jikkuriResuming=false,jikkuriAudioPromise=Promise.resolve(true),paceCategory='regular';
   let jikkuriReview=null;
   const jikkuriNextButton=document.createElement('button');
@@ -1189,9 +1189,7 @@
   }
   function partnerTip(){
     if(mode==='singlePack')return PartnerAdvice.tip(selectedPack,currentPackItem);
-    if(mode==='spelling')return Number(question.dataset.nextChunk)>0
-      ?'ここまでのつづりを声に出してみよう。次に聞こえる音はどれかな？'
-      :'意味から英単語を思い出して、最初の音に合うつづりを探そう。';
+    if(mode==='spelling')return '意味から英単語を思い出して、母音や同じ文字が続くところを確かめよう。';
     const prompt=question.textContent;
     if(/[×*]/.test(prompt))return 'かける数を十の位と一の位に分けて、それぞれかけた答えを足してみよう。';
     if(/[÷/]/.test(prompt))return '選んだ数に、割る数をかけてみて。最初の数に戻るかな？';
@@ -1505,25 +1503,39 @@
     resetQuestionHintState();
     if(usedWords>=wordPool.length){shuffle(wordPool);usedWords=0}
     currentWord=wordPool[usedWords++];wordHadError=false;wordCounted=false;
-    const chunks=currentWord.sequence.parts.map(part=>part.answer);
-    question.dataset.answer=currentWord.answer;question.dataset.chunks=JSON.stringify(chunks);question.dataset.nextChunk='0';
+    question.dataset.answer=currentWord.answer;
     setText(question,currentWord.meaning||currentWord.prompt);setText(answer,(currentWord.category||'')+' · '+gradeName(currentWord.grade));
-    wordSlotStart=questionIndex*questionStep;paintAnswerReveals();openChunk(0);
+    wordSlotStart=questionIndex*questionStep;
+    paintAnswerReveals();
+    answerDeadline=wordSlotStart+questionStep;
+    currentCorrect=currentWord.answer;
+    activeQuestion=true;
+    paintChoices(spellingChoices(currentWord),answerDeadline);
   }
-  function makeChunkChoices(word,index){
-    const part=word.sequence.parts[index],values=part.choices.slice();
-    for(let rowIndex=0;rowIndex<items.length&&values.length<4;rowIndex++){
-      const parts=items[rowIndex].sequence.parts;
-      for(let partIndex=0;partIndex<parts.length&&values.length<4;partIndex++){
-        const choices=parts[partIndex].choices;
-        for(let choiceIndex=0;choiceIndex<choices.length&&values.length<4;choiceIndex++){
-          const candidate=choices[choiceIndex];
-          if(candidate.value!==part.answer&&!values.some(value=>value.value===candidate.value))values.push(candidate);
-        }
+  function spellingChoices(word){
+    const answer=word.answer,wrong=new Set();
+    // Replace one part at a time, keeping the rest of the word visible.
+    let offset=0;
+    for(const part of word.sequence.parts){
+      const end=offset+part.answer.length;
+      for(const choice of part.choices){
+        const candidate=answer.slice(0,offset)+choice.value+answer.slice(end);
+        if(candidate!==answer)wrong.add(candidate);
       }
+      offset=end;
     }
-    if(values.length!==4)throw Error('文字候補を4種類作れません');
-    shuffle(values);currentCorrect=part.answer;return values;
+    // Include transpositions so the shortest option isn't always correct.
+    const swaps=[];
+    for(let i=answer[0]===answer[0].toUpperCase()?2:1;i<answer.length;i++){
+      if(answer[i]===answer[i-1])continue;
+      const swapped=answer.slice(0,i-1)+answer[i]+answer[i-1]+answer.slice(i+1);
+      if(!wrong.has(swapped))swaps.push(swapped);
+    }
+    const alternatives=shuffle([...wrong]);
+    const distractors=shuffle(swaps).slice(0,1);
+    distractors.push(...alternatives.slice(0,3-distractors.length));
+    if(distractors.length!==3)throw Error('つづりの候補が足りません');
+    return shuffle([answer,...distractors]).map(value=>({value,display:value}));
   }
   function fitVisibleChoiceLabels(){
     if(!activeQuestion)return;
@@ -1650,17 +1662,6 @@
     activeQuestion=true;answerDeadline=(questionIndex+1)*questionStep;
     paintChoices(mathQuestion(),answerDeadline);
   }
-  function openChunk(index){
-    const chunks=currentWord.sequence.parts.map(part=>part.answer),count=chunks.length;
-    const step=questionStep/count;
-    chunkStart=wordSlotStart+index*step;
-    answerDeadline=wordSlotStart+(index+1)*step;
-    question.dataset.nextChunk=String(index);
-    question.dataset.expectedChunk=chunks[index];
-    pendingChunk=index;
-    if(songPosition()<chunkStart)return;
-    pendingChunk=-1;activeQuestion=true;paintChoices(makeChunkChoices(currentWord,index),answerDeadline);
-  }
   function openQuestion(index){
     if(ended||index>=questionLimit)return;
     resetAttemptClock();
@@ -1679,7 +1680,7 @@
   }
   function updateScore(){
     setText(scoreEl,mode==='spelling'?`完成 ${score}語`:`正解 ${score}問`);
-    setText(comboEl,mode==='spelling'?`コンボ ${combo}パーツ`:`コンボ ${combo}`);root.dataset.score=String(score);root.dataset.combo=String(combo);
+    setText(comboEl,mode==='spelling'?`コンボ ${combo}語`:`コンボ ${combo}`);root.dataset.score=String(score);root.dataset.combo=String(combo);
     const milestone=combo>=5&&combo%5===0;
     comboEl.dataset.active=combo>=2?'1':'0';comboEl.dataset.milestone=milestone?'1':'0';
     if(combo!==shownCombo){
@@ -1756,14 +1757,13 @@
     if(wordCounted)return;
     wrong++;wordHadError=true;combo=0;speedGain=0;
     setText(answer,'');
-    const partIndex=Number(question.dataset.nextChunk||0);
-    pendingChunk=-1;wordCounted=true;answered++;queueDailyAttempt(false,expired);
+    wordCounted=true;answered++;queueDailyAttempt(false,expired);
     const lead=expired?'時間切れ: 正しいつづりは':'正しいつづりは';
-    showAnswerReveal(`${lead} ${currentWord.answer}`,`spelling:${wordSlotStart}:${partIndex}`);
+    showAnswerReveal(`${lead} ${currentWord.answer}`,`spelling:${wordSlotStart}`);
     updateScore();
   }
   function beginAnswerReview(kind,duration){
-    const review={beat:songPosition(),nextChunk:-1,until:performance.now()+duration};
+    const review={beat:songPosition(),until:performance.now()+duration};
     jikkuriReview=review;
     void endJikkuriHold().then(()=>{
       if(jikkuriReview===review)playFeedbackSfx(kind);
@@ -1827,13 +1827,13 @@
       if(window.QuizStage?.isActive())setRunOrQuizIdle();
       else if(combo>=5&&combo%5===0)celebrateCombo();else playSmallCheer();
       if(mode==='spelling'){
-        const next=Number(question.dataset.nextChunk)+1;
-        const chunks=currentWord.sequence.parts.map(part=>part.answer);
-        if(next<chunks.length){
-          setText(answer,chunks.slice(0,next).join('')+' · '+gradeName(currentWord.grade));
-          if(jikkuri)jikkuriReview.nextChunk=next;else openChunk(next);
-        }
-        else{answered++;if(!wordCounted)queueDailyAttempt(!wordHadError);if(!wordHadError){score++;unlockedThisRun.add(currentWord.id)}wordCounted=true;setText(answer,currentWord.answer+' · '+gradeName(currentWord.grade));updateScore()}
+        answered++;
+        queueDailyAttempt(true);
+        score++;
+        unlockedThisRun.add(currentWord.id);
+        wordCounted=true;
+        setText(answer,currentWord.answer+' · '+gradeName(currentWord.grade));
+        updateScore();
       }else if(mode==='singlePack'){
         score++;answered++;unlockedThisRun.add(currentPackItem.id);queueItemAttempt(currentPackItem.id,true);speedGain=Math.min(opts.maxSpeedGain,combo*opts.successSpeedGain);updateScore();
         const explanation=shortExplanation(currentPackItem);setText(answer,explanation?`正解 · ${explanation}`:'正解！');
@@ -1870,11 +1870,7 @@
     const review=jikkuriReview;
     const restoreFocus=document.activeElement===jikkuriNextButton;
     jikkuriNextButton.hidden=true;
-    if(review.nextChunk>=0){
-      review.beat=answerDeadline;
-      openChunk(review.nextChunk);
-      setFeedback('');
-    }else if(questionIndex+1<questionLimit){
+    if(questionIndex+1<questionLimit){
       review.beat=(questionIndex+1)*questionStep;
       if(mode==='spelling')clearAnswerReveal();
       openQuestion(questionIndex+1);
@@ -2123,13 +2119,7 @@
     const beat=songPosition();if(!jikkuriHold&&beat<lastBeat)return;lastBeat=beat;updateProgress(beat);if(activeQuestion&&!isJikkuriPace())updateTimeBarColor(beat,answerDeadline);
     if(feedbackUntil&&performance.now()>=feedbackUntil){feedbackUntil=0;if(feedback.dataset.kind==='timeout'){feedback.dataset.kind='';timeoutBadge.hidden=true;panel.dataset.timeoutFlash='';setText(feedback,'')}}
     if(activeQuestion&&beat>=answerDeadline&&!isJikkuriPace())missCurrent(true);
-    if(mode==='spelling'&&pendingChunk>=0&&beat>=chunkStart){const index=pendingChunk;pendingChunk=-1;activeQuestion=true;paintChoices(makeChunkChoices(currentWord,index),answerDeadline)}
     const scheduled=Math.floor(beat/questionStep);
-    if(!isJikkuriPace()&&mode==='spelling'&&currentWord&&!wordCounted&&!activeQuestion){
-      const nextChunk=Number(question.dataset.nextChunk)+1;
-      const chunkCount=currentWord.sequence.parts.length;
-      if(nextChunk<chunkCount&&beat>=wordSlotStart+nextChunk*(questionStep/chunkCount))openChunk(nextChunk);
-    }
     if(!activeQuestion&&scheduled>questionIndex&&scheduled<questionLimit)openQuestion(scheduled);
     if(beat>=chart.lengthBeats){
       if(isJikkuriPace()&&activeQuestion)return;
@@ -2177,7 +2167,7 @@
     setText(reaction.querySelector('h1'),message);
     resultScreen.querySelector('.result-card-scroll').scrollTop=0;
     setText($('resultCount'),mode==='spelling'?`${score}語完成`:`${score}問正解`);
-    setText($('resultDetail'),mode==='spelling'?`\u30df\u30b9 ${wrong}\u8a9e \u00b7 \u6700\u9577\u30b3\u30f3\u30dc ${bestCombo}\u30d1\u30fc\u30c4`:`\u6b63\u89e3 ${score}\u554f \u00b7 \u30df\u30b9 ${wrong}\u554f \u00b7 \u6700\u9577\u30b3\u30f3\u30dc ${bestCombo}\u554f`);
+    setText($('resultDetail'),mode==='spelling'?`\u30df\u30b9 ${wrong}\u8a9e \u00b7 \u6700\u9577\u30b3\u30f3\u30dc ${bestCombo}語`:`\u6b63\u89e3 ${score}\u554f \u00b7 \u30df\u30b9 ${wrong}\u554f \u00b7 \u6700\u9577\u30b3\u30f3\u30dc ${bestCombo}\u554f`);
     const run=makeRunRecord();
     const percent=run.answered?Math.round(100*score/run.answered):0;
     $('resultCount').style.setProperty('--rate',percent+'%');
@@ -3136,9 +3126,9 @@
     pauseSerial++;pauseResumePending=false;pauseAudioViolated=false;pauseResumeExpectedSerial=-1;pauseAudioPromise=Promise.resolve(true);pauseScreen.hidden=true;pauseButton.hidden=true;
     score=combo=bestCombo=answered=wrong=usedWords=questionIndex=0;questionIndex=-1;shownCombo=0;comboEl.classList.remove('combo-pop','combo-break','combo-milestone');
     runToken=null;runXpBefore=null;runLevelBefore=null;retryXpBefore=null;retryLevelBefore=null;unlockedThisRun.clear();timedOutQuestions.length=0;runMissedItemIds.length=0;runMistakes.clear();retryQueue=[];retryQueueIndex=0;retryCorrectCount=0;probeRetryAttemptsQueued=0;clearRetryAdvanceTimer();exitRetryAnswerMode();retryRoundScreen.hidden=true;$('retryExplainPanel').hidden=false;$('retrySummaryPanel').hidden=true;if($('resultRetryWrongButton'))$('resultRetryWrongButton').hidden=true;if($('resultRetryNote'))$('resultRetryNote').hidden=true;if($('resultLevelUpToast'))$('resultLevelUpToast').hidden=true;if($('retryLevelUpToast'))$('retryLevelUpToast').hidden=true;if($('retryRoomToast'))$('retryRoomToast').hidden=true;if($('resultQuizStageToast'))$('resultQuizStageToast').hidden=true;const resultDetailEl=$('resultDetail');if(resultDetailEl)delete resultDetailEl.dataset.qsAcc;if(window.QuizStage)window.QuizStage.detach();feedbackUntil=0;feedback.dataset.kind='';setText(timeoutBadge,'× 時間切れ');timeoutBadge.hidden=true;panel.dataset.timeoutFlash='';$('timeoutReviewList').replaceChildren();$('timeoutReview').hidden=true;
-    currentWord=null;currentPackItem=null;currentCorrect=-1;activeQuestion=false;wordHadError=false;wordCounted=false;finalSpellingMissWord=null;pendingChunk=-1;
-    speedGain=0;songStart=0;songResumeAt=0;songResumeBeat=0;lastBeat=0;answerDeadline=0;wordSlotStart=0;chunkStart=0;countdownRedBeat=null;countdownYellowBeat=null;countdownCueDeadline=-1;countdownCueBeats.length=0;countdownCueSeconds.length=0;ended=false;lastProgress=-1;silentRun=false;jikkuriHold=false;jikkuriHoldBeat=0;jikkuriHoldGen++;jikkuriResuming=false;jikkuriAudioPromise=Promise.resolve(true);
-    setText(question,'—');setText(answer,mode==='spelling'?'文字のかたまりを選ぼう':'答えを選ぼう');
+    currentWord=null;currentPackItem=null;currentCorrect=-1;activeQuestion=false;wordHadError=false;wordCounted=false;finalSpellingMissWord=null;
+    speedGain=0;songStart=0;songResumeAt=0;songResumeBeat=0;lastBeat=0;answerDeadline=0;wordSlotStart=0;countdownRedBeat=null;countdownYellowBeat=null;countdownCueDeadline=-1;countdownCueBeats.length=0;countdownCueSeconds.length=0;ended=false;lastProgress=-1;silentRun=false;jikkuriHold=false;jikkuriHoldBeat=0;jikkuriHoldGen++;jikkuriResuming=false;jikkuriAudioPromise=Promise.resolve(true);
+    setText(question,'—');setText(answer,mode==='spelling'?'正しいつづりを選ぼう':'答えを選ぼう');
     setText(feedback,'');audioNotice.hidden=true;audioNotice.textContent='';clearAnswerReveal();updateScore();setProgress(0);root.dataset.score='0';root.dataset.combo='0';
     for(let i=0;i<choiceButtons.length;i++){const b=choiceButtons[i];b.disabled=true;b.hidden=mode==='singlePack'&&i>=3;b.className='choice';if(b.textContent)b.textContent=''}
     if(choiceHintButton){choiceHintButton.hidden=true;choiceHintButton.disabled=true}
@@ -3193,7 +3183,7 @@
     const exam=paceCategoryForPack(pack)==='entrance';
     $('subjectBadge').textContent=pack.pack.title;
     $('startEyebrow').textContent=exam?'高校入試':pack.pack.title;
-    $('startTitle').textContent=exam?pack.pack.title.replace(/^高校入試\s*/,''):mode==='spelling'?'意味から、つづりを組み立てよう':mode==='singlePack'?'問題を読んで、答えを選ぼう':'式を見て、答えを選ぼう';
+    $('startTitle').textContent=exam?pack.pack.title.replace(/^高校入試\s*/,''):mode==='spelling'?'意味に合う正しいつづりを選ぼう':mode==='singlePack'?'問題を読んで、答えを選ぼう':'式を見て、答えを選ぼう';
     $('startButton').textContent=exam?'試験問題を始める':'問題を始める';
     const timed=$('pacePicker').querySelector('[data-pace="rhythm"]');
     timed.querySelector('.pace-option-title').textContent='時間あり';
@@ -3262,7 +3252,7 @@
     const startDesc=$('startDescription');
     if(startDesc){
       if(studyPace==='pair')setHintLines(startDesc,partnerName()+'と一緒に解こう。','時間制限なし · 「相談」でヒント');
-      else if(mode==='spelling')startDesc.textContent=`\u30d1\u30fc\u30c4\u3092\u30bf\u30c3\u30d7\u3002${tail}\u3002`;
+      else if(mode==='spelling')startDesc.textContent=`正しいつづりを1つ選ぼう。${tail}\u3002`;
       else if(mode==='singlePack')setHintLines(startDesc,`\u7b54\u3048\u3092\u30bf\u30c3\u30d7\u3002`,`${tail}\u3002`);
       else startDesc.textContent=isJikkuriPace()?`\u0034\u629e\u3092\u30bf\u30c3\u30d7\u3002${tail}\u3002`:'\u0034\u629e\u3092\u30bf\u30c3\u30d7\u30022\u6841\u8a08\u7b97\u306f\u7d048\u79d2\u3002\u7de0\u5207\u307e\u3067\u56de\u7b54\u3067\u304d\u307e\u3059\u3002';
     }

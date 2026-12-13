@@ -210,25 +210,25 @@
       "grade": "中2",
       "difficulty": null,
       "category": "不定詞の動詞",
-      "prompt": "〜するつもりだ",
+      "prompt": "〜する計画を立てる",
       "meaning": null,
       "hint": null,
-      "explanation": "plan は「〜するつもりだ」です。",
+      "explanation": "plan to … は「…する計画を立てる」です。We plan to visit Kyoto.",
       "choices": [
         {
-          "value": "remember",
-          "display": "remember"
+          "value": "refuse to",
+          "display": "refuse to"
         },
         {
-          "value": "forget",
-          "display": "forget"
+          "value": "forget to",
+          "display": "forget to"
         },
         {
-          "value": "plan",
-          "display": "plan"
+          "value": "plan to",
+          "display": "plan to"
         }
       ],
-      "answer": "plan",
+      "answer": "plan to",
       "encyclopedia": {},
       "source": {
         "sourceNote": "中2英語・教科書基本語（下書きNSU2）",
@@ -275,22 +275,22 @@
       "prompt": "〜すると約束する",
       "meaning": null,
       "hint": null,
-      "explanation": "promise は「〜すると約束する」です。",
+      "explanation": "promise to … は「…すると約束する」です。I promise to help you.",
       "choices": [
         {
-          "value": "agree",
-          "display": "agree"
+          "value": "refuse to",
+          "display": "refuse to"
         },
         {
-          "value": "forget",
-          "display": "forget"
+          "value": "forget to",
+          "display": "forget to"
         },
         {
-          "value": "promise",
-          "display": "promise"
+          "value": "promise to",
+          "display": "promise to"
         }
       ],
-      "answer": "promise",
+      "answer": "promise to",
       "encyclopedia": {},
       "source": {
         "sourceNote": "中2英語・教科書基本語（下書きNSU2）",
@@ -337,22 +337,22 @@
       "prompt": "〜するのを忘れる",
       "meaning": null,
       "hint": null,
-      "explanation": "forget は「〜するのを忘れる」です。",
+      "explanation": "forget to … は「…するのを忘れる」です。I forgot to call him.",
       "choices": [
         {
-          "value": "enjoy",
-          "display": "enjoy"
+          "value": "want to",
+          "display": "want to"
         },
         {
-          "value": "forget",
-          "display": "forget"
+          "value": "forget to",
+          "display": "forget to"
         },
         {
-          "value": "remember",
-          "display": "remember"
+          "value": "remember to",
+          "display": "remember to"
         }
       ],
-      "answer": "forget",
+      "answer": "forget to",
       "encyclopedia": {},
       "source": {
         "sourceNote": "中2英語・教科書基本語（下書きNSU2）",
@@ -396,25 +396,25 @@
       "grade": "中2",
       "difficulty": null,
       "category": "不定詞の動詞",
-      "prompt": "〜することを覚えている",
+      "prompt": "忘れずに〜する",
       "meaning": null,
       "hint": null,
-      "explanation": "remember は覚えている意味です。",
+      "explanation": "remember to … は「忘れずに…する」です。Remember to lock the door.",
       "choices": [
         {
-          "value": "stop",
-          "display": "stop"
+          "value": "need to",
+          "display": "need to"
         },
         {
-          "value": "start",
-          "display": "start"
+          "value": "forget to",
+          "display": "forget to"
         },
         {
-          "value": "remember",
-          "display": "remember"
+          "value": "remember to",
+          "display": "remember to"
         }
       ],
-      "answer": "remember",
+      "answer": "remember to",
       "encyclopedia": {},
       "source": {
         "sourceNote": "中2英語・教科書基本語（下書きNSU2）",
@@ -523,22 +523,22 @@
       "prompt": "〜しようとする",
       "meaning": null,
       "hint": null,
-      "explanation": "try は「〜しようとする」です。",
+      "explanation": "try to … は「…しようとする」です。I tried to open the door.",
       "choices": [
         {
-          "value": "finish",
-          "display": "finish"
+          "value": "forget to",
+          "display": "forget to"
         },
         {
-          "value": "keep",
-          "display": "keep"
+          "value": "refuse to",
+          "display": "refuse to"
         },
         {
-          "value": "try",
-          "display": "try"
+          "value": "try to",
+          "display": "try to"
         }
       ],
-      "answer": "try",
+      "answer": "try to",
       "encyclopedia": {},
       "source": {
         "sourceNote": "中2英語・教科書基本語（下書きNSU2）",
@@ -551,10 +551,10 @@
       "grade": "中2",
       "difficulty": null,
       "category": "よく使う動詞",
-      "prompt": "〜を作る",
+      "prompt": "（机などを）作る",
       "meaning": null,
       "hint": null,
-      "explanation": "make は「〜を作る」の意味です。",
+      "explanation": "make a desk は「机を作る」という意味です。",
       "choices": [
         {
           "value": "order",
@@ -565,8 +565,8 @@
           "display": "make"
         },
         {
-          "value": "cook",
-          "display": "cook"
+          "value": "break",
+          "display": "break"
         }
       ],
       "answer": "make",
@@ -678,7 +678,7 @@
       "prompt": "enjoy",
       "meaning": null,
       "hint": null,
-      "explanation": "enjoy の後は動名詞 enjoy doing。",
+      "explanation": "enjoy は「〜を楽しむ」で、動作には enjoy doing を使います。I enjoy reading.",
       "choices": [
         {
           "value": "〜を終える",
@@ -712,12 +712,12 @@
       "explanation": "finish は「〜を終える」です。",
       "choices": [
         {
-          "value": "start",
-          "display": "start"
+          "value": "repeat",
+          "display": "repeat"
         },
         {
-          "value": "stop",
-          "display": "stop"
+          "value": "start",
+          "display": "start"
         },
         {
           "value": "finish",
@@ -833,15 +833,15 @@
       "prompt": "〜するのをやめる",
       "meaning": null,
       "hint": null,
-      "explanation": "stop は「〜するのをやめる」です。",
+      "explanation": "stop doing は「〜するのをやめる」です。He stopped talking.",
       "choices": [
+        {
+          "value": "enjoy",
+          "display": "enjoy"
+        },
         {
           "value": "keep",
           "display": "keep"
-        },
-        {
-          "value": "finish",
-          "display": "finish"
         },
         {
           "value": "stop",
@@ -1140,18 +1140,18 @@
       "grade": "中2",
       "difficulty": null,
       "category": "不定詞の動詞",
-      "prompt": "〜を好む",
+      "prompt": "（ほかのものより）〜を好む",
       "meaning": null,
       "hint": null,
-      "explanation": "prefer は「〜を好む」の意味です。",
+      "explanation": "prefer A to B は「B より A を好む」です。I prefer tea to coffee.",
       "choices": [
-        {
-          "value": "enjoy",
-          "display": "enjoy"
-        },
         {
           "value": "finish",
           "display": "finish"
+        },
+        {
+          "value": "avoid",
+          "display": "avoid"
         },
         {
           "value": "prefer",
@@ -1267,7 +1267,7 @@
       "prompt": "〜が恋しい",
       "meaning": null,
       "hint": null,
-      "explanation": "miss は miss doing も可。",
+      "explanation": "miss は、会えない人などを「恋しく思う」という意味です。I miss my family.",
       "choices": [
         {
           "value": "mind",
@@ -1329,7 +1329,7 @@
       "prompt": "〜を提案する",
       "meaning": null,
       "hint": null,
-      "explanation": "suggest doing で提案します。",
+      "explanation": "suggest doing は「〜することを提案する」です。She suggested taking a break.",
       "choices": [
         {
           "value": "imagine",
@@ -1450,7 +1450,7 @@
       "grade": "中2",
       "difficulty": null,
       "category": "不定詞の動詞",
-      "prompt": "We left early to ___ the bus.",
+      "prompt": "We left early to ___ the bus.（バスに間に合うように）",
       "meaning": null,
       "hint": null,
       "explanation": "catch the bus で「バスに間に合う（乗る）」という意味です。",
@@ -1481,25 +1481,25 @@
       "grade": "中2",
       "difficulty": null,
       "category": "不定詞の動詞",
-      "prompt": "〜したいと望む",
+      "prompt": "〜することを望む",
       "meaning": null,
       "hint": null,
-      "explanation": "hope は「〜したいと望む」の意味です。",
+      "explanation": "hope to … は「…することを望む」です。I hope to see you again.",
       "choices": [
         {
-          "value": "hope",
-          "display": "hope"
+          "value": "hope to",
+          "display": "hope to"
         },
         {
-          "value": "learn",
-          "display": "learn"
+          "value": "learn to",
+          "display": "learn to"
         },
         {
-          "value": "need",
-          "display": "need"
+          "value": "need to",
+          "display": "need to"
         }
       ],
-      "answer": "hope",
+      "answer": "hope to",
       "encyclopedia": {},
       "source": {
         "sourceNote": "中2英語・教科書基本語（下書きNSU2）",
@@ -1794,7 +1794,7 @@
       "prompt": "more important",
       "meaning": null,
       "hint": null,
-      "explanation": "important は more important。",
+      "explanation": "important の比較級は more important（より重要な）です。",
       "choices": [
         {
           "value": "より簡単な",
@@ -1980,7 +1980,7 @@
       "prompt": "the most popular",
       "meaning": null,
       "hint": null,
-      "explanation": "popular は most popular。",
+      "explanation": "popular の最上級は most popular です。",
       "choices": [
         {
           "value": "一番難しい",
@@ -2070,10 +2070,10 @@
       "grade": "中2",
       "difficulty": null,
       "category": "天気",
-      "prompt": "晴れ",
+      "prompt": "晴れた",
       "meaning": null,
       "hint": null,
-      "explanation": "晴れは sunny です。",
+      "explanation": "sunny は「晴れた」という意味の形容詞です。",
       "choices": [
         {
           "value": "sunny",
@@ -2132,10 +2132,10 @@
       "grade": "中2",
       "difficulty": null,
       "category": "天気",
-      "prompt": "曇り",
+      "prompt": "曇った",
       "meaning": null,
       "hint": null,
-      "explanation": "曇りは cloudy です。",
+      "explanation": "cloudy は「曇った」という意味の形容詞です。",
       "choices": [
         {
           "value": "snowy",
@@ -2194,10 +2194,10 @@
       "grade": "中2",
       "difficulty": null,
       "category": "天気",
-      "prompt": "雨",
+      "prompt": "雨の降る",
       "meaning": null,
       "hint": null,
-      "explanation": "雨は rainy です。",
+      "explanation": "rainy は「雨の降る」という意味の形容詞です。",
       "choices": [
         {
           "value": "sunny",
@@ -2225,25 +2225,25 @@
       "grade": "中2",
       "difficulty": null,
       "category": "天気",
-      "prompt": "clear",
+      "prompt": "clear（a clear sky）",
       "meaning": null,
       "hint": null,
-      "explanation": "clear は雲のない晴れた空のことです。",
+      "explanation": "a clear sky は「晴れ渡った空」です。",
       "choices": [
         {
           "value": "曇った",
           "display": "曇った"
         },
         {
-          "value": "快晴",
-          "display": "快晴"
+          "value": "晴れ渡った",
+          "display": "晴れ渡った"
         },
         {
           "value": "暗い",
           "display": "暗い"
         }
       ],
-      "answer": "快晴",
+      "answer": "晴れ渡った",
       "encyclopedia": {},
       "source": {
         "sourceNote": "中2英語・教科書基本語（下書きNSU2）",
@@ -2256,10 +2256,10 @@
       "grade": "中2",
       "difficulty": null,
       "category": "天気",
-      "prompt": "雪",
+      "prompt": "雪の降る",
       "meaning": null,
       "hint": null,
-      "explanation": "雪は snowy です。",
+      "explanation": "snowy は「雪の降る」という意味の形容詞です。",
       "choices": [
         {
           "value": "sunny",
@@ -2290,11 +2290,11 @@
       "prompt": "thunder",
       "meaning": null,
       "hint": null,
-      "explanation": "thunder は「雷」です。",
+      "explanation": "thunder は雷の音を指します。稲妻は lightning です。",
       "choices": [
         {
-          "value": "雷",
-          "display": "雷"
+          "value": "雷鳴",
+          "display": "雷鳴"
         },
         {
           "value": "虹",
@@ -2305,7 +2305,7 @@
           "display": "雲"
         }
       ],
-      "answer": "雷",
+      "answer": "雷鳴",
       "encyclopedia": {},
       "source": {
         "sourceNote": "中2英語・教科書基本語（下書きNSU2）",
@@ -2442,10 +2442,10 @@
       "grade": "中2",
       "difficulty": null,
       "category": "天気",
-      "prompt": "蒸し暑い",
+      "prompt": "湿気の多い",
       "meaning": null,
       "hint": null,
-      "explanation": "humid は湿気が多い。",
+      "explanation": "humid は「湿気の多い」という意味の形容詞です。",
       "choices": [
         {
           "value": "cold",
@@ -2817,7 +2817,7 @@
       "prompt": "パン職人",
       "meaning": null,
       "hint": null,
-      "explanation": "baker はパン屋。",
+      "explanation": "baker はパンや菓子を焼く職人です。店は bakery といいます。",
       "choices": [
         {
           "value": "baker",
@@ -3186,10 +3186,10 @@
       "grade": "中2",
       "difficulty": null,
       "category": "感情",
-      "prompt": "誇りに思う",
+      "prompt": "誇らしい",
       "meaning": null,
       "hint": null,
-      "explanation": "proud は「誇りに思う」の意味です。",
+      "explanation": "proud は「誇りに思っている」という意味の形容詞です。",
       "choices": [
         {
           "value": "kind",
@@ -3313,7 +3313,7 @@
       "prompt": "がっかりした",
       "meaning": null,
       "hint": null,
-      "explanation": "disappointed は失望。",
+      "explanation": "disappointed は「がっかりした」という意味の形容詞です。",
       "choices": [
         {
           "value": "disappointed",
@@ -3403,10 +3403,10 @@
       "grade": "中2",
       "difficulty": null,
       "category": "感情",
-      "prompt": "怖い",
+      "prompt": "怖がっている",
       "meaning": null,
       "hint": null,
-      "explanation": "afraid は「怖い」の意味です。",
+      "explanation": "afraid は「怖がっている」という意味の形容詞です。",
       "choices": [
         {
           "value": "happy",
@@ -3499,7 +3499,7 @@
       "prompt": "疲れた",
       "meaning": null,
       "hint": null,
-      "explanation": "tired は疲労。",
+      "explanation": "tired は「疲れた」という意味の形容詞です。",
       "choices": [
         {
           "value": "sleepy",
@@ -3561,7 +3561,7 @@
       "prompt": "心配している",
       "meaning": null,
       "hint": null,
-      "explanation": "worried は不安。",
+      "explanation": "worried は「心配している」という意味の形容詞です。",
       "choices": [
         {
           "value": "worried",
@@ -4336,22 +4336,22 @@
       "prompt": "switch on",
       "meaning": null,
       "hint": null,
-      "explanation": "switch on は電源などを「つける」動作です。",
+      "explanation": "switch on は「電源を入れる」です。",
       "choices": [
         {
-          "value": "電源を消す",
-          "display": "電源を消す"
+          "value": "電源を切る",
+          "display": "電源を切る"
         },
         {
-          "value": "電源をつける",
-          "display": "電源をつける"
+          "value": "電源を入れる",
+          "display": "電源を入れる"
         },
         {
           "value": "音量を上げる",
           "display": "音量を上げる"
         }
       ],
-      "answer": "電源をつける",
+      "answer": "電源を入れる",
       "encyclopedia": {},
       "source": {
         "sourceNote": "中2英語・教科書基本語（下書きNSU2）",
@@ -4367,22 +4367,22 @@
       "prompt": "switch off",
       "meaning": null,
       "hint": null,
-      "explanation": "switch off は電源などを「消す」動作です。",
+      "explanation": "switch off は「電源を切る」です。",
       "choices": [
-        {
-          "value": "電源をつける",
-          "display": "電源をつける"
-        },
         {
           "value": "音量を下げる",
           "display": "音量を下げる"
         },
         {
-          "value": "電源を消す",
-          "display": "電源を消す"
+          "value": "電源を入れる",
+          "display": "電源を入れる"
+        },
+        {
+          "value": "電源を切る",
+          "display": "電源を切る"
         }
       ],
-      "answer": "電源を消す",
+      "answer": "電源を切る",
       "encyclopedia": {},
       "source": {
         "sourceNote": "中2英語・教科書基本語（下書きNSU2）",
@@ -4426,18 +4426,18 @@
       "grade": "中2",
       "difficulty": null,
       "category": "熟語",
-      "prompt": "pick up",
+      "prompt": "pick up（pick up a coin from the floor）",
       "meaning": null,
       "hint": null,
-      "explanation": "pick up は拾う・迎え。",
+      "explanation": "pick up a coin は「硬貨を拾う」です。",
       "choices": [
         {
           "value": "〜を拾う",
           "display": "〜を拾う"
         },
         {
-          "value": "〜を取る",
-          "display": "〜を取る"
+          "value": "〜を落とす",
+          "display": "〜を落とす"
         },
         {
           "value": "〜を置く",
@@ -4522,7 +4522,7 @@
       "prompt": "talk about",
       "meaning": null,
       "hint": null,
-      "explanation": "talk about は話題。",
+      "explanation": "talk about … は「…について話す」です。",
       "choices": [
         {
           "value": "〜について話す",
@@ -4643,10 +4643,10 @@
       "grade": "中2",
       "difficulty": null,
       "category": "熟語",
-      "prompt": "help ... with",
+      "prompt": "help 人 with …",
       "meaning": null,
       "hint": null,
-      "explanation": "help with は「〜を手伝う」の意味です",
+      "explanation": "help 人 with … は「人の…を手伝う」です。I helped my sister with her homework.",
       "choices": [
         {
           "value": "〜に反対する",

@@ -27,7 +27,7 @@
       "prompt": "biodiversity",
       "meaning": null,
       "hint": null,
-      "explanation": "生き物の種の豊かさ。",
+      "explanation": "生物や生態系の多様さを指します。",
       "choices": [
         {
           "value": "人口密度",
@@ -97,7 +97,7 @@
       "prompt": "endangered",
       "meaning": null,
       "hint": null,
-      "explanation": "種が危ない状態。",
+      "explanation": "endangered species は「絶滅のおそれがある種」です。",
       "choices": [
         {
           "value": "絶滅危惧の",
@@ -272,15 +272,15 @@
       "prompt": "deforestation",
       "meaning": null,
       "hint": null,
-      "explanation": "森を切り倒すこと。",
+      "explanation": "森林が伐採などによって失われることです。",
       "choices": [
         {
           "value": "収穫",
           "display": "収穫"
         },
         {
-          "value": "森林伐採",
-          "display": "森林伐採"
+          "value": "森林破壊・森林の消失",
+          "display": "森林破壊・森林の消失"
         },
         {
           "value": "植林",
@@ -291,7 +291,7 @@
           "display": "砂漠化"
         }
       ],
-      "answer": "森林伐採",
+      "answer": "森林破壊・森林の消失",
       "encyclopedia": {},
       "source": {
         "sourceNote": "入試・環境",
@@ -412,7 +412,7 @@
       "prompt": "pesticide",
       "meaning": null,
       "hint": null,
-      "explanation": "害虫を退治する薬。",
+      "explanation": "作物を害虫や雑草などから守るために使う薬剤です。",
       "choices": [
         {
           "value": "農薬",
@@ -482,7 +482,7 @@
       "prompt": "wetland",
       "meaning": null,
       "hint": null,
-      "explanation": "水に湿った土地。",
+      "explanation": "湿地など、水に覆われたり土壌に水分が多く含まれたりする土地です。",
       "choices": [
         {
           "value": "氷河",
@@ -517,7 +517,7 @@
       "prompt": "erosion",
       "meaning": null,
       "hint": null,
-      "explanation": "土砂が流されること。",
+      "explanation": "水や風などが土や岩を削ることです。",
       "choices": [
         {
           "value": "侵食",
@@ -552,7 +552,7 @@
       "prompt": "biodegradable",
       "meaning": null,
       "hint": null,
-      "explanation": "自然で分解できる。",
+      "explanation": "微生物の働きで分解される性質を表します。",
       "choices": [
         {
           "value": "永久不変の",
@@ -727,7 +727,7 @@
       "prompt": "生物多様性",
       "meaning": null,
       "hint": null,
-      "explanation": "生き物の種の豊かさ。",
+      "explanation": "生物や生態系の多様さを指します。",
       "choices": [
         {
           "value": "biodiversity",
@@ -797,7 +797,7 @@
       "prompt": "絶滅危惧の",
       "meaning": null,
       "hint": null,
-      "explanation": "種が危ない状態。",
+      "explanation": "endangered species は「絶滅のおそれがある種」です。",
       "choices": [
         {
           "value": "enclosed",
@@ -969,10 +969,10 @@
       "grade": "中3",
       "difficulty": null,
       "category": "環境",
-      "prompt": "森林伐採",
+      "prompt": "森林破壊・森林の消失",
       "meaning": null,
       "hint": null,
-      "explanation": "森を切り倒すこと。",
+      "explanation": "森林が伐採などによって失われることです。",
       "choices": [
         {
           "value": "declaration",
@@ -1112,7 +1112,7 @@
       "prompt": "農薬",
       "meaning": null,
       "hint": null,
-      "explanation": "害虫を退治する薬。",
+      "explanation": "作物を害虫や雑草などから守るために使う薬剤です。",
       "choices": [
         {
           "value": "wetland",
@@ -1182,7 +1182,7 @@
       "prompt": "湿地",
       "meaning": null,
       "hint": null,
-      "explanation": "水に湿った土地。",
+      "explanation": "湿地など、水に覆われたり土壌に水分が多く含まれたりする土地です。",
       "choices": [
         {
           "value": "highland",
@@ -1217,7 +1217,7 @@
       "prompt": "侵食",
       "meaning": null,
       "hint": null,
-      "explanation": "土砂が流されること。",
+      "explanation": "水や風などが土や岩を削ることです。",
       "choices": [
         {
           "value": "erosive",
@@ -1252,7 +1252,7 @@
       "prompt": "生分解性の",
       "meaning": null,
       "hint": null,
-      "explanation": "自然で分解できる。",
+      "explanation": "微生物の働きで分解される性質を表します。",
       "choices": [
         {
           "value": "biodegradable",
@@ -1497,7 +1497,7 @@
       "prompt": "digital",
       "meaning": null,
       "hint": null,
-      "explanation": "電子データの。",
+      "explanation": "digital data は「デジタルデータ」です。",
       "choices": [
         {
           "value": "手作りの",
@@ -1602,7 +1602,7 @@
       "prompt": "password",
       "meaning": null,
       "hint": null,
-      "explanation": "ログイン文字列。",
+      "explanation": "enter a password は「パスワードを入力する」です。",
       "choices": [
         {
           "value": "住所",
@@ -1672,7 +1672,7 @@
       "prompt": "battery",
       "meaning": null,
       "hint": null,
-      "explanation": "携帯電源。",
+      "explanation": "a battery for a clock は「時計用の電池」です。",
       "choices": [
         {
           "value": "電池",
@@ -1812,7 +1812,7 @@
       "prompt": "server",
       "meaning": null,
       "hint": null,
-      "explanation": "情報を提供する機械。",
+      "explanation": "a web server は「ウェブサーバー」です。",
       "choices": [
         {
           "value": "客",
@@ -2197,7 +2197,7 @@
       "prompt": "デジタルの",
       "meaning": null,
       "hint": null,
-      "explanation": "電子データの。",
+      "explanation": "digital data は「デジタルデータ」です。",
       "choices": [
         {
           "value": "digital",
@@ -2302,7 +2302,7 @@
       "prompt": "パスワード",
       "meaning": null,
       "hint": null,
-      "explanation": "ログイン文字列。",
+      "explanation": "enter a password は「パスワードを入力する」です。",
       "choices": [
         {
           "value": "password",
@@ -2372,7 +2372,7 @@
       "prompt": "電池",
       "meaning": null,
       "hint": null,
-      "explanation": "携帯電源。",
+      "explanation": "a battery for a clock は「時計用の電池」です。",
       "choices": [
         {
           "value": "robotics",
@@ -2512,7 +2512,7 @@
       "prompt": "サーバー",
       "meaning": null,
       "hint": null,
-      "explanation": "情報を提供する機械。",
+      "explanation": "a web server は「ウェブサーバー」です。",
       "choices": [
         {
           "value": "server",
@@ -2827,7 +2827,7 @@
       "prompt": "nutrition",
       "meaning": null,
       "hint": null,
-      "explanation": "食から得る成分。",
+      "explanation": "good nutrition は「良好な栄養状態」です。",
       "choices": [
         {
           "value": "栄養",
@@ -2897,7 +2897,7 @@
       "prompt": "vaccine",
       "meaning": null,
       "hint": null,
-      "explanation": "感染予防の注射。",
+      "explanation": "a flu vaccine は「インフルエンザワクチン」です。",
       "choices": [
         {
           "value": "鎮痛剤",
@@ -3002,7 +3002,7 @@
       "prompt": "immune",
       "meaning": null,
       "hint": null,
-      "explanation": "病に抵抗する。",
+      "explanation": "be immune to … は「…に対して免疫がある」です。",
       "choices": [
         {
           "value": "外傷の",
@@ -3037,7 +3037,7 @@
       "prompt": "infection",
       "meaning": null,
       "hint": null,
-      "explanation": "病原体の侵入。",
+      "explanation": "a viral infection は「ウイルス感染」です。",
       "choices": [
         {
           "value": "感染",
@@ -3072,7 +3072,7 @@
       "prompt": "fatigue",
       "meaning": null,
       "hint": null,
-      "explanation": "体の疲れ。",
+      "explanation": "mental fatigue は「精神的な疲労」です。",
       "choices": [
         {
           "value": "活力",
@@ -3142,7 +3142,7 @@
       "prompt": "pulse",
       "meaning": null,
       "hint": null,
-      "explanation": "心臓の鼓動。",
+      "explanation": "take a pulse は「脈を測る」です。",
       "choices": [
         {
           "value": "脈",
@@ -3387,7 +3387,7 @@
       "prompt": "chronic",
       "meaning": null,
       "hint": null,
-      "explanation": "長く続く病気。",
+      "explanation": "a chronic illness は「慢性の病気」です。",
       "choices": [
         {
           "value": "急性の",
@@ -3489,10 +3489,10 @@
       "grade": "中3",
       "difficulty": null,
       "category": "健康",
-      "prompt": "sanitizer",
+      "prompt": "hand sanitizer",
       "meaning": null,
       "hint": null,
-      "explanation": "手を消毒する液。",
+      "explanation": "hand sanitizer は「手指消毒剤」です。",
       "choices": [
         {
           "value": "絆創膏",
@@ -3503,15 +3503,15 @@
           "display": "体温計"
         },
         {
-          "value": "手指消毒液",
-          "display": "手指消毒液"
+          "value": "手指消毒剤",
+          "display": "手指消毒剤"
         },
         {
           "value": "うがい薬",
           "display": "うがい薬"
         }
       ],
-      "answer": "手指消毒液",
+      "answer": "手指消毒剤",
       "encyclopedia": {},
       "source": {
         "sourceNote": "入試・健康",
@@ -3527,7 +3527,7 @@
       "prompt": "栄養",
       "meaning": null,
       "hint": null,
-      "explanation": "食から得る成分。",
+      "explanation": "good nutrition は「良好な栄養状態」です。",
       "choices": [
         {
           "value": "notion",
@@ -3597,7 +3597,7 @@
       "prompt": "ワクチン",
       "meaning": null,
       "hint": null,
-      "explanation": "感染予防の注射。",
+      "explanation": "a flu vaccine は「インフルエンザワクチン」です。",
       "choices": [
         {
           "value": "medicine",
@@ -3702,7 +3702,7 @@
       "prompt": "免疫がある",
       "meaning": null,
       "hint": null,
-      "explanation": "病に抵抗する。",
+      "explanation": "be immune to … は「…に対して免疫がある」です。",
       "choices": [
         {
           "value": "dehydration",
@@ -3737,7 +3737,7 @@
       "prompt": "感染",
       "meaning": null,
       "hint": null,
-      "explanation": "病原体の侵入。",
+      "explanation": "a viral infection は「ウイルス感染」です。",
       "choices": [
         {
           "value": "pulse",
@@ -3772,7 +3772,7 @@
       "prompt": "疲労",
       "meaning": null,
       "hint": null,
-      "explanation": "体の疲れ。",
+      "explanation": "mental fatigue は「精神的な疲労」です。",
       "choices": [
         {
           "value": "fatigue",
@@ -3842,7 +3842,7 @@
       "prompt": "脈",
       "meaning": null,
       "hint": null,
-      "explanation": "心臓の鼓動。",
+      "explanation": "take a pulse は「脈を測る」です。",
       "choices": [
         {
           "value": "bandage",
@@ -4087,7 +4087,7 @@
       "prompt": "慢性の",
       "meaning": null,
       "hint": null,
-      "explanation": "長く続く病気。",
+      "explanation": "a chronic illness は「慢性の病気」です。",
       "choices": [
         {
           "value": "chronic",
@@ -4189,29 +4189,29 @@
       "grade": "中3",
       "difficulty": null,
       "category": "健康",
-      "prompt": "手指消毒液",
+      "prompt": "手指消毒剤",
       "meaning": null,
       "hint": null,
-      "explanation": "手を消毒する液。",
+      "explanation": "hand hand sanitizer は「手指消毒剤」です。",
       "choices": [
         {
-          "value": "sanitizer",
-          "display": "sanitizer"
+          "value": "hand sanitizer",
+          "display": "hand sanitizer"
         },
         {
-          "value": "immune",
-          "display": "immune"
+          "value": "hand cream",
+          "display": "hand cream"
         },
         {
-          "value": "infection",
-          "display": "infection"
+          "value": "hand soap",
+          "display": "hand soap"
         },
         {
-          "value": "satellite",
-          "display": "satellite"
+          "value": "hand towel",
+          "display": "hand towel"
         }
       ],
-      "answer": "sanitizer",
+      "answer": "hand sanitizer",
       "encyclopedia": {},
       "source": {
         "sourceNote": "入試・健康",
@@ -4297,11 +4297,11 @@
       "prompt": "immigration",
       "meaning": null,
       "hint": null,
-      "explanation": "他国へ移り住むこと（入国する側から見た移住）。",
+      "explanation": "immigration は外国から人が移り住んでくることです。",
       "choices": [
         {
-          "value": "入国・移住",
-          "display": "入国・移住"
+          "value": "外国からの移住",
+          "display": "外国からの移住"
         },
         {
           "value": "観光",
@@ -4316,7 +4316,7 @@
           "display": "輸出・輸入"
         }
       ],
-      "answer": "入国・移住",
+      "answer": "外国からの移住",
       "encyclopedia": {},
       "source": {
         "sourceNote": "入試・社会",
@@ -4542,7 +4542,7 @@
       "prompt": "refugee",
       "meaning": null,
       "hint": null,
-      "explanation": "逃れた人々。",
+      "explanation": "a refugee は紛争や迫害などから逃れた人を指します。",
       "choices": [
         {
           "value": "観光客",
@@ -4717,7 +4717,7 @@
       "prompt": "currency",
       "meaning": null,
       "hint": null,
-      "explanation": "お金の単位。",
+      "explanation": "国や地域で流通するお金を指します。",
       "choices": [
         {
           "value": "通貨",
@@ -4787,7 +4787,7 @@
       "prompt": "inflation",
       "meaning": null,
       "hint": null,
-      "explanation": "物価が上がること。",
+      "explanation": "物価が全体として継続的に上がることです。",
       "choices": [
         {
           "value": "割引",
@@ -5043,8 +5043,8 @@
           "display": "collection"
         },
         {
-          "value": "erection",
-          "display": "erection"
+          "value": "selection",
+          "display": "selection"
         },
         {
           "value": "elevation",
@@ -5242,7 +5242,7 @@
       "prompt": "難民",
       "meaning": null,
       "hint": null,
-      "explanation": "逃れた人々。",
+      "explanation": "a refugee は紛争や迫害などから逃れた人を指します。",
       "choices": [
         {
           "value": "refugee",
@@ -5417,7 +5417,7 @@
       "prompt": "通貨",
       "meaning": null,
       "hint": null,
-      "explanation": "お金の単位。",
+      "explanation": "国や地域で流通するお金を指します。",
       "choices": [
         {
           "value": "immigration",
@@ -5487,7 +5487,7 @@
       "prompt": "インフレ",
       "meaning": null,
       "hint": null,
-      "explanation": "物価が上がること。",
+      "explanation": "物価が全体として継続的に上がることです。",
       "choices": [
         {
           "value": "census",
@@ -5662,7 +5662,7 @@
       "prompt": "embarrassed",
       "meaning": null,
       "hint": null,
-      "explanation": "人前で赤面する。",
+      "explanation": "人前で失敗するなどして、恥ずかしく感じる様子です。",
       "choices": [
         {
           "value": "恥ずかしい",
@@ -5942,7 +5942,7 @@
       "prompt": "nostalgic",
       "meaning": null,
       "hint": null,
-      "explanation": "昔を思い出す。",
+      "explanation": "feel nostalgic は「懐かしく思う」です。",
       "choices": [
         {
           "value": "無味乾燥な",
@@ -6082,7 +6082,7 @@
       "prompt": "envy",
       "meaning": null,
       "hint": null,
-      "explanation": "ほかを羨む気持ち。",
+      "explanation": "他の人をうらやむ気持ちです。",
       "choices": [
         {
           "value": "羨望",
@@ -6187,7 +6187,7 @@
       "prompt": "optimistic",
       "meaning": null,
       "hint": null,
-      "explanation": "よい方へ期待する。",
+      "explanation": "物事をよい方向に考える様子です。",
       "choices": [
         {
           "value": "楽観的な",
@@ -6362,7 +6362,7 @@
       "prompt": "恥ずかしい",
       "meaning": null,
       "hint": null,
-      "explanation": "人前で赤面する。",
+      "explanation": "人前で失敗するなどして、恥ずかしく感じる様子です。",
       "choices": [
         {
           "value": "embarked",
@@ -6639,22 +6639,22 @@
       "grade": "中3",
       "difficulty": null,
       "category": "感情",
-      "prompt": "懐かしい",
+      "prompt": "昔を懐かしく思う",
       "meaning": null,
       "hint": null,
-      "explanation": "昔を思い出す。",
+      "explanation": "feel nostalgic は「懐かしく思う」です。",
       "choices": [
+        {
+          "value": "nostalgic",
+          "display": "nostalgic"
+        },
         {
           "value": "timid",
           "display": "timid"
         },
         {
-          "value": "homesick",
-          "display": "homesick"
-        },
-        {
-          "value": "nostalgic",
-          "display": "nostalgic"
+          "value": "nervous",
+          "display": "nervous"
         },
         {
           "value": "nautical",
@@ -6782,7 +6782,7 @@
       "prompt": "羨望",
       "meaning": null,
       "hint": null,
-      "explanation": "ほかを羨む気持ち。",
+      "explanation": "他の人をうらやむ気持ちです。",
       "choices": [
         {
           "value": "grief",
@@ -6887,7 +6887,7 @@
       "prompt": "楽観的な",
       "meaning": null,
       "hint": null,
-      "explanation": "よい方へ期待する。",
+      "explanation": "物事をよい方向に考える様子です。",
       "choices": [
         {
           "value": "automatic",

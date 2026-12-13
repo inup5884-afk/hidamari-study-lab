@@ -357,66 +357,169 @@
   $('nameEdit').addEventListener('click',()=>{$('nameConfirm').hidden=true;$('kanaInputArea').hidden=false;$('nameSubmit').hidden=false;document.querySelector('.kana-input-area').scrollTop=0});
   $('nameAccept').addEventListener('click',acceptName);
   function setParentMessage(message){if($('parentToolsMessage'))setText($('parentToolsMessage'),message);if($('parentScreenMessage'))setText($('parentScreenMessage'),message)}
-  $('exportProgressFromParent').addEventListener('click',async()=>{
-    const current=window.StudyProgress.read();
-    if(!current.ok){setParentMessage('この端末の成績を読み込めませんでした。');return}
+  const transferSnapshots=new WeakMap();
+  let transferQueue=Promise.resolve();
+  function transferError(code,message){return Object.assign(new Error(message),{code})}
+  function transferChanged(){return transferError('changed','別の画面で記録が変わりました。もう一度確認してください。')}
+  function transferSnapshot(){
+    return {raw:localStorage.getItem(StudyProgress.STORAGE_KEY),backup:localStorage.getItem(StudyProgress.BEFORE_IMPORT_KEY),catalog:localStorage.getItem(LONG_RECORD_CATALOG_KEY)};
+  }
+  function sameTransferSnapshot(a,b){return a.raw===b.raw&&a.backup===b.backup&&a.catalog===b.catalog}
+  function rememberTransferSnapshot(data,snapshot=transferSnapshot()){
+    transferSnapshots.set(data,{snapshot,gen:StudyProgress.currentGen()});
+    return data;
+  }
+  async function readTransferData(allowEmpty=false){
+    await legacyMigrationPromise;
+    const version=await appVersionPromise;
+    const current=StudyProgress.read();
+    if(!current.ok)throw transferError('storage','この端末の成績を読み込めませんでした。');
+    if(!current.exists&&!allowEmpty)return null;
+    const snapshot=transferSnapshot();
+    const {roomAlbumId,roomPoses,...records}=current.state;
+    const longQuestionCatalog=readLongQuestionCatalog();
+    const roomArchive=await RoomArchive.exportRoom(current.state);
+    if(!roomArchive)return null;
+    if(!sameTransferSnapshot(snapshot,transferSnapshot()))throw transferChanged();
+    return rememberTransferSnapshot({...records,anonymousId:getAnonymousId(),appVersion:version,longQuestionCatalog,roomArchive},snapshot);
+  }
+  function prepareTransferData(data){
     try{
-      const anonymousId=getAnonymousId(),version=window.studyAppVersion||'ー';
-      const {roomAlbumId,roomPoses,...records}=current.state;
-      const longQuestionCatalog=readLongQuestionCatalog();
-      const roomArchive=await RoomArchive.exportRoom(current.state);
-      if(!roomArchive)return;
-      const blob=new Blob([JSON.stringify({...records,anonymousId,appVersion:version,longQuestionCatalog,roomArchive},null,2)],{type:'application/json'}),url=URL.createObjectURL(blob),link=document.createElement('a');
-      const day=new Date(),stamp=`${day.getFullYear()}${String(day.getMonth()+1).padStart(2,'0')}${String(day.getDate()).padStart(2,'0')}`;link.href=url;link.download=`neko-study-kiroku-${stamp}.json`;link.click();setTimeout(()=>URL.revokeObjectURL(url),1000);
+      if(!data||typeof data!=='object'||Array.isArray(data))throw new Error();
+      const {longQuestionCatalog,...records}=data;
+      const catalog=normalizeLongQuestionCatalog(longQuestionCatalog);
+      if(longQuestionCatalog!==undefined&&!catalog)throw new Error();
+      const includesRoom=records.roomArchive!==undefined;
+      const portraits=RoomArchive.prepareRoom(records);
+      const raw=JSON.stringify(records);
+      if(!StudyProgress.isValidImportRaw(raw))throw new Error();
+      return {raw,album:records.roomAlbumId,catalog,includesRoom,portraits};
+    }catch(_){throw transferError('invalid','このファイルは読み込めません。成績は変わっていません。')}
+  }
+  function verifyTransferExpected(expected){
+    const now=transferSnapshot();
+    if(expected===null){
+      if(now.raw!==null)throw transferChanged();
+      return StudyProgress.currentGen();
+    }
+    const saved=transferSnapshots.get(expected);
+    if(!saved||!sameTransferSnapshot(saved.snapshot,now))throw transferChanged();
+    return saved.gen;
+  }
+  function withTransferLock(task){
+    if(navigator.locks?.request)return navigator.locks.request('hidamari.study.transfer.v1',task);
+    const next=transferQueue.then(task,task);
+    transferQueue=next.catch(()=>{});
+    return next;
+  }
+  function setTransferStorage(key,raw){
+    if(raw===null)localStorage.removeItem(key);else localStorage.setItem(key,raw);
+  }
+  function applyPreparedTransfer(prepared,expected){
+    return withTransferLock(async()=>{
+      const expectedGen=verifyTransferExpected(expected);
+      const {raw,album,catalog,portraits}=prepared;
+      let discard;
+      try{discard=await RoomArchive.stageRoom(album,portraits)}
+      catch{throw transferError('portrait','ギャラリーの画像を読み込めません。画像と端末の空き容量を確認してください。今の記録は変わっていません。')}
+      try{
+        verifyTransferExpected(expected);
+        const oldCatalog=localStorage.getItem(LONG_RECORD_CATALOG_KEY);
+        const oldBackup=localStorage.getItem(LONG_RECORD_BACKUP_KEY);
+        const newCatalog=catalog&&Object.keys(catalog).length?JSON.stringify(catalog):null;
+        let result;
+        try{
+          localStorage.setItem(LONG_RECORD_BACKUP_KEY,JSON.stringify({exists:oldCatalog!==null,raw:oldCatalog}));
+          setTransferStorage(LONG_RECORD_CATALOG_KEY,newCatalog);
+          result=await StudyProgress.importRaw(raw,{expectedGen});
+        }catch(_){result={ok:false,reason:'storage'}}
+        if(result.ok||result.uncertain)discard=null;
+        if(!result.ok){
+          if(result.uncertain)throw transferError('uncertain','読み込めたかどうか たしかめられませんでした。ページを開きなおして、成績を たしかめてください。');
+          try{setTransferStorage(LONG_RECORD_CATALOG_KEY,oldCatalog);setTransferStorage(LONG_RECORD_BACKUP_KEY,oldBackup)}catch(_){}
+          if(result.reason==='changed')throw transferChanged();
+          throw transferError(result.reason,result.reason==='storage-full'
+            ?'この端末の保存場所がいっぱいで、読み込めませんでした。今の成績は残っています。'
+            :'成績を読み込めませんでした。今の成績は残っています。');
+        }
+        if(!result.backupSaved)try{localStorage.removeItem(LONG_RECORD_BACKUP_KEY)}catch(_){}
+        return result;
+      }finally{if(discard)await discard().catch(()=>{})}
+    });
+  }
+  function undoTransfer(expected){
+    return withTransferLock(async()=>{
+      const expectedGen=verifyTransferExpected(expected);
+      const result=await StudyProgress.restoreBeforeImport({expectedGen});
+      if(!result.ok){
+        if(result.reason==='changed')throw transferChanged();
+        throw transferError(result.reason,result.reason==='storage-full'
+          ?'この端末の保存場所がいっぱいで、戻せませんでした。今の記録は変わっていません。'
+          :'戻せませんでした。今の記録は変わっていません。');
+      }
+      restoreLongQuestionCatalogBackup();
+      return true;
+    });
+  }
+  window.StudyTransfer=Object.freeze({
+    read:()=>readTransferData(),
+    validate(data){try{prepareTransferData(data);return true}catch(_){return false}},
+    summary(data){
+      if(!data)return '保存された学習記録はありません。';
+      const name=StudyProgress.isValidName(data.profile?.name)?data.profile.name:'名前なし';
+      return name+' · レベル '+StudyProgress.experienceLevelView(data.experienceTotal).level;
+    },
+    async apply(data,expected){await applyPreparedTransfer(prepareTransferData(data),expected);return true},
+    undo:undoTransfer,
+    hasUndo:()=>StudyProgress.hasBeforeImport()
+  });
+  $('exportProgressFromParent').addEventListener('click',async()=>{
+    try{
+      const data=await readTransferData(true);
+      if(!data)return;
+      const {roomArchive}=data;
+      const blob=new Blob([JSON.stringify(data,null,2)],{type:'application/json'}),url=URL.createObjectURL(blob),link=document.createElement('a');
+      const day=new Date(),stamp=[day.getFullYear(),String(day.getMonth()+1).padStart(2,'0'),String(day.getDate()).padStart(2,'0')].join('');
+      link.href=url;link.download='neko-study-kiroku-'+stamp+'.json';link.click();setTimeout(()=>URL.revokeObjectURL(url),1000);
       setParentMessage(roomArchive.omitted?'成績とポーズを書き出しました。画像は含まれていません。':'成績とポーズ、ギャラリーの画像'+roomArchive.portraits.length+'枚を書き出しました。');
-    }catch(_){setParentMessage('ファイルを作れませんでした。')}
+    }catch(error){setParentMessage(error.code?error.message:'ファイルを作れませんでした。')}
   });
   $('importProgressFromParent').addEventListener('click',()=>$('importProgressFile').click());
   $('importProgressFile').addEventListener('change',async event=>{
     const file=event.target.files&&event.target.files[0];event.target.value='';if(!file)return;
     try{
-      const expectedGen=StudyProgress.currentGen();
-      const raw=await file.text();
-      const parsed=JSON.parse(raw);
-      if(!parsed||typeof parsed!=='object'||Array.isArray(parsed)){setParentMessage('このファイルは読み込めません。成績は変わっていません。');return}
-      const importedCatalog=normalizeLongQuestionCatalog(parsed.longQuestionCatalog);
-      if(parsed.longQuestionCatalog!==undefined&&!importedCatalog){setParentMessage('このファイルは読み込めません。成績は変わっていません。');return}
-      delete parsed.longQuestionCatalog;
-      const includesRoom=parsed.roomArchive!==undefined;
-      const portraits=RoomArchive.prepareRoom(parsed);
-      const progressRaw=JSON.stringify(parsed);
-      if(!window.StudyProgress.isValidImportRaw(progressRaw)){setParentMessage('このファイルは読み込めません。成績は変わっていません。');return}
-      const roomNote=includesRoom?'ポーズと画像'+portraits.length+'枚を読み込みます。':'ポーズと画像が含まれないため、初期状態で始まります。';
+      const expected=rememberTransferSnapshot({});
+      const prepared=prepareTransferData(JSON.parse(await file.text()));
+      const roomNote=prepared.includesRoom?'ポーズと画像'+prepared.portraits.length+'枚を読み込みます。':'ポーズと画像が含まれないため、初期状態で始まります。';
       if(!window.confirm('今の記録を入れ替えますか？ '+roomNote))return;
-      let discard;
-      try{discard=await RoomArchive.stageRoom(parsed.roomAlbumId,portraits)}
-      catch{setParentMessage('ギャラリーの画像を読み込めません。画像と端末の空き容量を確認してください。今の記録は変わっていません。');return}
-      try{
-        if(StudyProgress.currentGen()!==expectedGen){setParentMessage('別の画面で記録が変わりました。もう一度確認してください。');return}
-        const oldLongCatalog=localStorage.getItem(LONG_RECORD_CATALOG_KEY);
-        const priorLongBackup=localStorage.getItem(LONG_RECORD_BACKUP_KEY);
-        try{localStorage.setItem(LONG_RECORD_BACKUP_KEY,JSON.stringify({exists:oldLongCatalog!==null,raw:oldLongCatalog}))}catch(_){setParentMessage('長い問題の記録を控えられず、読み込みませんでした。');return}
-        try{if(importedCatalog&&Object.keys(importedCatalog).length)localStorage.setItem(LONG_RECORD_CATALOG_KEY,JSON.stringify(importedCatalog));if(oldLongCatalog===null)localStorage.removeItem(LONG_RECORD_CATALOG_KEY);else localStorage.setItem(LONG_RECORD_CATALOG_KEY,oldLongCatalog)}catch(_){try{if(priorLongBackup===null)localStorage.removeItem(LONG_RECORD_BACKUP_KEY);else localStorage.setItem(LONG_RECORD_BACKUP_KEY,priorLongBackup)}catch(_){}setParentMessage('長い問題の記録を保存できず、読み込みませんでした。');return}
-        const result=await window.StudyProgress.importRaw(progressRaw,{expectedGen});
-        if(result.ok||result.uncertain)discard=null;
-        if(!result.ok&&result.uncertain){setParentMessage('読み込めたかどうか たしかめられませんでした。ページを開きなおして、成績を たしかめてください。');refreshRestoreButtons();return}
-        if(!result.ok){try{if(priorLongBackup===null)localStorage.removeItem(LONG_RECORD_BACKUP_KEY);else localStorage.setItem(LONG_RECORD_BACKUP_KEY,priorLongBackup)}catch(_){}setParentMessage((result.reason==='storage-full'?'この端末の保存場所がいっぱいで、読み込めませんでした。今の成績は残っています。':'成績を読み込めませんでした。今の成績は残っています。'));refreshRestoreButtons();return}
-        if(result.backupSaved){if(importedCatalog&&Object.keys(importedCatalog).length)localStorage.setItem(LONG_RECORD_CATALOG_KEY,JSON.stringify(importedCatalog));else localStorage.removeItem(LONG_RECORD_CATALOG_KEY)}else{localStorage.removeItem(LONG_RECORD_BACKUP_KEY);if(importedCatalog&&Object.keys(importedCatalog).length)localStorage.setItem(LONG_RECORD_CATALOG_KEY,JSON.stringify(importedCatalog));else localStorage.removeItem(LONG_RECORD_CATALOG_KEY)}
-        sessionOnlyName='';
-        const returnToParents=!$('parentScreen').hidden;progressRead=window.StudyProgress.read();parentGenAtOpen=window.StudyProgress.currentGen();refreshSubjectBadges();nameEditorReturn=returnToParents?'parents':'subjects';preserveImportedPreviousOnName=!storedProfileName();if(returnToParents&&!storedProfileName())cancelParentDashboardRender();showNameGate();if(!$('parentScreen').hidden)void renderParentDashboard();refreshRestoreButtons();syncHoodieAppearance();syncPantsAppearance();syncAccessoryAppearance();setParentMessage(result.backupSaved?'成績を読み込みました。まちがえたときは「読み込む前の記録に戻す」で戻せます。':'成績を読み込みました。');
-      }finally{if(discard)await discard().catch(()=>{})}
-    }catch(_){setParentMessage('このファイルは読み込めません。成績は変わっていません。')}
+      const result=await applyPreparedTransfer(prepared,expected);
+      refreshAfterTransfer(true);
+      setParentMessage(result.backupSaved?'成績を読み込みました。まちがえたときは「読み込む前の記録に戻す」で戻せます。':'成績を読み込みました。');
+    }catch(error){setParentMessage(error.code?error.message:'このファイルは読み込めません。成績は変わっていません。');refreshRestoreButtons()}
   });
-  // GR8: undo the last import (the save from just before it is kept apart from the normal one-step backup).
-  function refreshRestoreButtons(){const has=window.StudyProgress.hasBeforeImport();for(const id of ['restoreBeforeImportFromParent']){const button=$(id);if(button)button.hidden=!has}}
-  async function restoreBeforeImportClicked(){
-    const expectedGen=window.StudyProgress.currentGen();
-    if(!window.confirm('読み込む前の記録に戻しますか？ いまの記録は、ひとつ前の控えに残ります。'))return;
-    let result;try{result=await window.StudyProgress.restoreBeforeImport({expectedGen})}catch(_){result={ok:false}}
-    if(!result||!result.ok){setParentMessage(result&&result.reason==='changed'?'べつの がめんで 記録が かわったので、戻しませんでした。もういちど たしかめてください。':result&&result.reason==='storage-full'?'この端末の保存場所がいっぱいで、戻せませんでした。今の記録は変わっていません。':'戻せませんでした。今の記録は変わっていません。');refreshRestoreButtons();if(result&&result.reason==='changed')refreshProgressAfterStorage();return}
+  function refreshRestoreButtons(){$('restoreBeforeImportFromParent').hidden=!StudyProgress.hasBeforeImport()}
+  function refreshAfterTransfer(imported){
     sessionOnlyName='';
-    restoreLongQuestionCatalogBackup();
-    const returnToParents=!$('parentScreen').hidden;progressRead=window.StudyProgress.read();parentGenAtOpen=window.StudyProgress.currentGen();refreshSubjectBadges();nameEditorReturn=returnToParents?'parents':'subjects';preserveImportedPreviousOnName=false;if(returnToParents&&!storedProfileName())cancelParentDashboardRender();showNameGate();if(!$('parentScreen').hidden)void renderParentDashboard();refreshRestoreButtons();syncHoodieAppearance();syncPantsAppearance();syncAccessoryAppearance();setParentMessage('読み込む前の記録に戻しました。');
+    const returnToParents=!$('parentScreen').hidden;
+    progressRead=StudyProgress.read();parentGenAtOpen=StudyProgress.currentGen();refreshSubjectBadges();
+    nameEditorReturn=returnToParents?'parents':'subjects';preserveImportedPreviousOnName=imported&&!storedProfileName();
+    if(returnToParents&&!storedProfileName())cancelParentDashboardRender();
+    showNameGate();
+    if(!$('parentScreen').hidden)void renderParentDashboard();
+    refreshRestoreButtons();syncHoodieAppearance();syncPantsAppearance();syncAccessoryAppearance();
+  }
+  async function restoreBeforeImportClicked(){
+    try{
+      const expected=rememberTransferSnapshot({});
+      if(!window.confirm('読み込む前の記録に戻しますか？ いまの記録は、ひとつ前の控えに残ります。'))return;
+      await undoTransfer(expected);
+      refreshAfterTransfer(false);
+      setParentMessage('読み込む前の記録に戻しました。');
+    }catch(error){
+      setParentMessage(error.code?error.message:'戻せませんでした。今の記録は変わっていません。');
+      refreshRestoreButtons();
+      if(error.code==='changed')refreshProgressAfterStorage();
+    }
   }
   $('restoreBeforeImportFromParent').addEventListener('click',()=>void restoreBeforeImportClicked());
   function getAnonymousId(){

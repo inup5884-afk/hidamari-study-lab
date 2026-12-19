@@ -174,7 +174,8 @@
       c.links[pair]=count(c.links[pair])+1;
       message=pairLine(id,v.guest,c.links[pair],value);
     }else if(kind==='band'&&Array.isArray(value)&&value.length===5&&new Set(value).size===5&&value.every(k=>[id,...v.visitors].includes(k))){
-      c.band=value;c.party.band=1;message='5人のバンドを結成！';
+      message=c.band.length===5?'バンドの編成を保存したよ！':'5人のバンドを結成！';
+      c.band=value;c.party.band=1;
     }else if(kind==='live'&&st.practice>=12&&c.band.length===5&&c.band.every(k=>[id,...v.visitors].includes(k))){
       c.shows++;message='第'+c.shows+'回公演！';
     }else if(kind==='contest'&&between(value,3)){

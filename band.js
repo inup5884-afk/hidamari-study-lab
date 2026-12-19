@@ -3,6 +3,7 @@
   'use strict';
   const roles=['ボーカル','ギター','ベース','ドラム','キーボード'];
   const paths={
+    mic:'M8.5 6a3.5 3.5 0 0 1 7 0v5a3.5 3.5 0 0 1-7 0V6ZM5 10v1a7 7 0 0 0 14 0v-1M12 18v4M8 22h8',
     close:'M6 6l12 12M18 6 6 18',prev:'M15 5l-7 7 7 7',next:'M9 5l7 7-7 7',
     full:'M3 9V4h6M15 4h6v5M21 15v5h-6M9 20H3v-5',
     back:'M9 3v6H3M21 9h-6V3M15 21v-6h6M3 15h6v6',
@@ -39,6 +40,7 @@
   function face(who,w){
     const el=node('span','band-face');
     el.append(who?head(who,w):icon('add'));
+    if(who===w.character)el.append(node('span','band-me','自分'));
     return el;
   }
   // Keep joint centres in the 512px costume atlas. Only the display layers move.
@@ -156,7 +158,7 @@
     for(const player of players)player.onclick=()=>show(Number(player.dataset.part));
     return show;
   }
-  function stage({action,shows,band,wardrobe,name}){
+  function stage({action,shows,band,wardrobe,name,choose}){
     const art=node('div','town-band'+(action?' playing':''));
     // Drop the low-opacity halo outside the rock atlas without darkening the ink.
     if(!document.getElementById('rock-alpha')){
@@ -183,9 +185,22 @@
     for(const k of [3,4,1,2,0]){
       if(band[k]||k>2)art.append(performer(band[k],k,wardrobe,name,songs[track].style,!!action));
     }
-    const badge=node('div','band-badge',action==='live'?'LIVE':action?'REHEARSAL':'STANDBY');
-    if(action==='live')badge.append(node('span','','#'+String(shows).padStart(2,'0')));
-    art.append(badge);
+    const me=wardrobe.character;
+    if(action){
+      const badge=node('div','band-badge',action==='live'?'LIVE':'REHEARSAL');
+      if(action==='live')badge.append(node('span','','#'+String(shows).padStart(2,'0')));
+      art.append(badge);
+    }else if(band[0]===me){
+      const lead=node('span','band-lead');
+      lead.append(icon('mic'),name(me)+'がボーカル');
+      art.append(lead);
+    }else{
+      const sing=button('band-sing','自分をボーカルに',()=>choose(0,me));
+      sing.prepend(face(me,wardrobe));
+      sing.setAttribute('aria-label','自分をボーカルに');
+      sing.title=name(me)+'をボーカルにする';
+      art.append(sing);
+    }
     return art;
   }
   function lineup(opts,focus){
@@ -203,7 +218,8 @@
       slot.disabled=!!action&&!who;
       if(action)slot.setAttribute('aria-pressed','false');
       slot.append(face(who,wardrobe),node('b','',who?name(who):'さがす'),node('small','',role));
-      slot.setAttribute('aria-label',role+'　'+(who?name(who)+(action?'のカメラ':''):'仲間をさがす'));
+      const label=who?name(who)+(who===wardrobe.character?'（自分）':''):'仲間をさがす';
+      slot.setAttribute('aria-label',role+'　'+label+(action&&who?'のカメラ':''));
       list.append(slot);
     });
     section.append(title,list);return section;
@@ -229,7 +245,7 @@
         const meter=node('div','band-meter');
         for(let i=0;i<12;i++)meter.append(node('i',i<practice?'lit':''));
         line.append(meter);
-        const main=button('town-main',ready?'ライブを開催する':'この5人で結成',confirm,'star');
+        const main=button('town-main',ready?'ライブを開催する':opts.formed?'編成を保存':'この5人で結成',confirm,'star');
         main.disabled=ready&&practice<12;
         actions.append(main);
       }

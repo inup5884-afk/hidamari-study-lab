@@ -57,6 +57,32 @@
 .band-badge:before{content:"";background:#6cf1e1;color:#6cf1e1;width:6px;height:6px;box-shadow:0 0 9px;border-radius:50%}
 #town[data-show="live"] .band-badge{background:#e42260;border-color:#ffadcf}
 #town[data-show="live"] .band-badge:before{color:#fff;background:#fff}
+/* Keep the singer shortcut on the stage when the member heading collapses. */
+#town.is-band .band-lead,#town.is-band button.band-sing{
+  position:absolute;z-index:3;top:9px;left:9px;display:flex;align-items:center;gap:5px;
+  white-space:nowrap;line-height:1.25;border-radius:18px;letter-spacing:0;
+}
+#town.is-band .band-lead{
+  background:#0d1030dc;border:1px solid #ffdc9185;color:var(--gold);font-size:11px;padding:6px 9px;
+}
+.band-lead .band-icon,.band-lead svg{width:15px;height:15px}
+#town.is-band button.band-sing{
+  background:linear-gradient(105deg,#ffe9ab,#ffbc93);color:#341c41;border:1px solid #ffe4ad;
+  box-shadow:0 2px 0 #ab5379,0 3px 12px #12092680;padding:3px 10px 3px 4px;min-height:36px;
+  font-size:12px;font-weight:800;
+}
+#town.is-band .band-sing .band-face{width:27px;margin:0;background:#442959;color:#fff0cc}
+.band-me{
+  position:absolute;bottom:-2px;right:-4px;line-height:1.15;padding:1px 4px;border-radius:8px;
+  color:#2b1839;background:#ffe49c;border:1px solid #443152;font-size:10px;font-weight:800;
+}
+.band-sing .band-me{display:none}
+@media(max-width:355px),(max-height:620px){
+  #town.is-band .band-lead,#town.is-band button.band-sing{top:4px;left:5px;font-size:10px;gap:3px}
+  #town.is-band button.band-sing{min-height:32px;padding:2px 7px 2px 3px}
+  #town.is-band .band-sing .band-face{width:23px}
+  .band-me{font-size:9px;padding:1px 3px}
+}
 .band-player{position:absolute;aspect-ratio:1;pointer-events:none;translate:-50% 0}
 .band-player:before{
   content:"";position:absolute;inset:86% 4% -3%;border-radius:50%;

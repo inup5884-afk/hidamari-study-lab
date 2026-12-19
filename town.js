@@ -224,7 +224,7 @@
     band=[...new Set([...(band.length?band:c.band),...pool])].filter(k=>pool.includes(k)).slice(0,5);
     const ready=band.join()===c.band.join();
     stop=LiveBand.mount({
-      sheet,body,feedback,wardrobe:w,name,pool,band,ready,action,shows:c.shows,practice:s.practice,
+      sheet,body,feedback,wardrobe:w,name,pool,band,ready,action,formed:c.band.length===5,shows:c.shows,practice:s.practice,
       choose(i,who){
         const j=band.indexOf(who);
         if(j>=0)band[j]=band[i];

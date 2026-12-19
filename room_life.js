@@ -24,6 +24,7 @@
     gai:    ['歯が立たない問題、どうする？','思い切ってヒントを見る。次はヒントなしで勝負だ！','ほのお。小さくても、ちゃんと力があるだろ。'],
     sora:   ['考えがまとまらないとき、どうしてる？','窓の外を見て、ゆっくり息を吐くよ。それからもう一度読むんだ。','わたぐも。のんびり大きくなってほしいな。'],
     ren:    ['解けない問題があったら、どう調べる？','簡単な例で試してみる。数字を小さくすると、仕組みがわかるよ。','ルーペ。毎日ちょっとずつ変わるところを観察したいな。'],
+    takuya: ['勉強の前に、気分を変えるなら何をする？','机を指先でトントン。リズムが決まったら、そのまま一問目に行こう！','ビート。葉っぱが風に揺れると、手拍子してるみたいだろ？'],
     yulios: ['難しい一問を前にしたら、君ならどうする？','人に教えるつもりで解いてみる。説明に詰まったところが鍵だよ。','クラウン。毎日頑張っている君に、花の冠を贈りたい。']
   };
   // Owners and guests can swap places. Dialogue keeps its original speaker order.
@@ -165,8 +166,84 @@
     panel.append(art,info);
     return panel;
   }
+  // Invitation, arrival, and a friendly goodbye for each visitor.
+  const greetings={
+    cat:['ひなたぼっこしようよ！','わあ、ここ、ぽかぽかだね。','また晴れた日に来るね。'],
+    girl:['ねえ、入ってもいい？','ありがとう！ 隣、いい？','うん、またお話しようね。'],
+    luna:['ちょっとひと休みしない？','ふう、ここは落ち着くなあ。','じゃあ、また放課後にね！'],
+    iris:['少しだけ、話せる？','聞いてほしいことがあるの。','ええ、また今度ね。'],
+    michelle:['えっと…入ってもいい？','ありがとう。ほっとしたよ。','うん、また図書室でね。'],
+    rio:['休けいしよ！ 入っていい？','よーし、ひと休み！','じゃ、もう一周走ってくる！'],
+    celine:['おじゃましてもよろしくて？','すてきなお部屋ですわね。','では、またの機会に。'],
+    noir:['ふふっ、入っていい？','ふふっ、おじゃまします。','ふふ、また今度ね。'],
+    shion:['少し時間、あるかな。','ここならゆっくり話せるね。','わかった。また明日。'],
+    etoile:['ねえ、入ってもいいかな？','おじゃましまーす！','また会えるの、楽しみ！'],
+    fiona:['一緒にお花を見てもいい？','どんな名前が似合うかな。','また一緒に眺めようね。'],
+    arca:['発見があるの！ 今いい？','さっそく聞いてくれる？','次に会うまでのお楽しみ！'],
+    leo:['なあ、今から遊べる？','よしっ、おじゃまするぞ！','また今度、遊ぼうな！'],
+    kyle:['今、寄ってもいいか？','ありがとな。少し休もう。','了解。またな。'],
+    yuto:['一緒に勉強しない？','ありがとう。ここ、座るね。','じゃあ、続きは今度ね。'],
+    haru:['新しい歌、聴いてくれる？','ふふん、ふーん♪','また練習してくるね♪'],
+    ryu:['少し、隣にいてもいい？','…ここ、落ち着くな。','うん。また会おう。'],
+    aqua:['ちょっと息抜きしない？','わあ、いい光が入るね。','またゆっくりね！'],
+    gai:['今いいか？ 遊ぼうぜ！','ありがとな！ 元気が出るよ。','おう、またな！'],
+    sora:['窓から一緒に空を見ない？','あの雲、何に見える？','また今度、空を見ようね。'],
+    ren:['お花を見に来ていい？','葉っぱを数えてみよう。','うん、観察はまた今度。'],
+    takuya:['新しいメロディーができたんだ。ちょっと聴いてくれる？','ありがとう！　手拍子、頼んだよ。','わかった。次に会うまでに、続きを作っておくよ。'],
+    yulios:['君と少し話せるかな？','ありがとう。会えてうれしいよ。','また会える日を楽しみにしているよ。']
+  };
+  function visitReply(who,accepted){
+    const reply=node('div','rl-reply-note');
+    reply.setAttribute('role','status');
+    reply.append(node('strong','',names[who]),node('span','','「'+greetings[who][accepted?1:2]+'」'));
+    if(!accepted)reply.append(node('small','','今日のお誘いはお休みです。自分からは招待できます。'));
+    return reply;
+  }
+  function invitationCard(view,state,onChange){
+    const who=view.invitation;
+    const card=node('section','rl-knock');
+    card.setAttribute('aria-label',names[who]+'からのお部屋訪問のお誘い');
+    const pick=StudyProgress.readWardrobe(state)[who];
+    const face=DressArt.thumb(who,'hair',pick.hair,pick.color);
+    face.setAttribute('viewBox','20 0 480 416');
+    face.setAttribute('aria-hidden','true');
+    const message=node('div','rl-knock-text');
+    message.append(node('strong','',names[who]+'がドアの前にいるよ'),node('div','','「'+greetings[who][0]+'」'));
+    const actions=node('div','rl-knock-actions');
+    const report=node('div','rl-report');
+    report.setAttribute('role','status');
+    async function reply(action){
+      if(card.getAttribute('aria-busy')==='true')return;
+      card.setAttribute('aria-busy','true');
+      for(const b of actions.children)b.disabled=true;
+      let result;
+      try{result=await StudyProgress.campusAction(action,who,view.id)}catch{}
+      if(result?.ok||result?.reason==='changed'){
+        onChange(result.ok?visitReply(who,action==='acceptVisit'):null);
+        return;
+      }
+      card.removeAttribute('aria-busy');
+      for(const b of actions.children)b.disabled=false;
+      report.textContent='保存できなかったよ。もう一度試してね。';
+    }
+    actions.append(button('どうぞ！',()=>reply('acceptVisit')),button('今日は断る',()=>reply('declineVisit')));
+    const preview=pairFor(view.id,who);
+    if(preview)message.append(node('small','','挿絵つき「'+preview.title+'」'));
+    card.append(face,message,actions,report);
+    // Reuse the shared wave timing on the customized portrait, without moving the buttons.
+    if(window.SolSerena&&face.animate&&!matchMedia('(prefers-reduced-motion: reduce)').matches){
+      const seconds=SolSerena.durations.wave;
+      const frames=Array.from({length:31},(_,i)=>{
+        const f=SolSerena.frame({who:who==='girl'?'serena':'sol',motion:'wave',time:seconds*i/30});
+        return {transform:'translateY('+(-100*f.rise)+'%) rotate('+f.tilt+'rad)'};
+      });
+      face.animate(frames,{duration:seconds*1000});
+    }
+    return card;
+  }
   function render(host,state,onChange){
-    const {id,guest,bond,visitors,total}=StudyProgress.campusView(state);
+    const view=StudyProgress.campusView(state);
+    const {id,guest,bond,visitors,total}=view;
     const target=StudyProgress.bondTargets.visit;
     const wardrobe=StudyProgress.readWardrobe(state);
     const panel=node('div','room-life');
@@ -194,7 +271,7 @@
       panel.setAttribute('aria-busy','true');
       report.textContent='';
       let result;
-      try{result=await StudyProgress.campusAction('visit',who)}catch{}
+      try{result=await StudyProgress.campusAction('visit',who,id)}catch{}
       panel.removeAttribute('aria-busy');
       if(!host.contains(panel))return;
       if(result?.ok){onChange();return}
@@ -226,14 +303,16 @@
       controls.append(button('話題を変える',()=>{topic=(topic+1)%(special?3:2);chat()}),button('またね',()=>visit('none')));
       controls.lastChild.setAttribute('aria-label',names[guest]+'を見送る');
       panel.append(heading,talk,controls);
+    }else if(view.invitation){
+      panel.append(invitationCard(view,state,onChange));
     }else{
       talk.append(line(id,voices[id][1]));
       panel.append(heading,talk);
     }
-    const options=visitors.filter(who=>who!==guest);
+    const options=visitors.filter(who=>who!==guest&&who!==view.invitation);
     if(bond<target||!visitors.length){
-      const condition=bond<target?'親密度があと'+(target-bond)+'上がると、解放した友達が遊びに来るよ。':
-        '次の仲間を解放すると、部屋に遊びに来るよ。';
+      const condition=bond<target?'親密度があと'+(target-bond)+'上がると、解放した友達からお誘いが届くよ。':
+        '次の仲間を解放すると、お誘いが届くよ。';
       panel.append(node('div','rl-notice',condition));
     }else if(options.length){
       const invitations=node('div','rl-invite');
@@ -266,5 +345,5 @@
     panel.append(report,garden(total));
     host.replaceChildren(panel);
   }
-  window.RoomLife={decorate,render,pairs};
+  window.RoomLife={decorate,render,pairs,invitationCard};
 })();

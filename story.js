@@ -417,7 +417,7 @@
  function pick(){
    frame('主人公を選ぶ');
    const grid=add('div','','actors');
-   for(const id of api.storyRoster.slice(-2).concat(api.storyRoster.slice(0,20))){
+   for(const id of ['cat','girl',...api.roomRoster(state).filter(id=>id!=='cat'&&id!=='girl')]){
      const b=button('',()=>{
        preferred=hero=id;try{localStorage.setItem(key,JSON.stringify({hero,ends:legacy}))}catch{}
        detail();
@@ -442,7 +442,7 @@
    if(hero===book.hero)hero=hero==='cat'?'girl':'cat';
    if(book!==first){partner=book.hero;return read()}
    frame('第1巻　／　出会い');scene('luna');add('h2','音楽室の前で');
-   add('p','二人の生徒が私を呼び止めた。\n「ねえ、一緒に楽譜を探してくれない？」');
+   add('p','こつ、こつ。\n戸を二度たたく音に、思わず振り向いた。廊下に立っていた二人が、空っぽの譜面台を指さす。\n「開演まで、あと一時間。ねえ、一緒に楽譜を探してくれない？」');
    for(const id of [hero==='cat'?'yuto':'cat',hero==='girl'?'michelle':'girl']){
      button(name(id)+'と探す',()=>{partner=id;read()});
    }
@@ -510,9 +510,9 @@
    const [sheet,cols,slot]=i<6?['clues-02',2,i]:i<12?['clues-08',2,i-6]:['clues-14',3,i-12];
    return [sheet,cols,slot,openings[i][0]];
  }
- function addClue([sheet,cols,slot,alt]){
-   body.classList.add('has-clue');
-   const frame=add('div','','clue-window');
+ function addClue([sheet,cols,slot,alt],parent=body){
+   if(parent===body)body.classList.add('has-clue');
+   const frame=add('div','','clue-window',parent);
    frame.setAttribute('role','img');frame.setAttribute('aria-label',alt);
    const cell=add('div','','clue-cell',frame);
    cell.style.backgroundImage='url("home/scenes/'+sheet+'.webp")';
@@ -524,6 +524,23 @@
      add('span','','clue-clock',cell);
    }
  }
+ function storyText(text,parent){
+   const paragraph=add('p','','novel',parent);
+   for(const part of text.split(/(「[^」]*」|こつ、こつ。)/u)){
+     if(part.startsWith('「'))add('span',part,'spoken',paragraph);
+     else if(part==='こつ、こつ。')add('span',part,'knock',paragraph);
+     else paragraph.append(part);
+   }
+   return paragraph;
+ }
+ document.addEventListener('keydown',e=>{
+   if(!modal.open||!modal.classList.contains('reading')||modal.querySelector('dialog[open]')||
+      e.repeat||e.altKey||e.ctrlKey||e.metaKey||e.shiftKey)return;
+   const dir=e.key==='ArrowRight'?'.primary':e.key==='ArrowLeft'?'.previous':'';
+   if(!dir)return;
+   e.preventDefault();
+   body.querySelector('.turn '+dir)?.click();
+ });
  function illustrated(ch,lines,idx,move,next,label,partnerPage=false){
    const pages=pagesFor(lines);
    const text=pages[idx];
@@ -540,14 +557,34 @@
    else if(inDuel()){
      tag.append(stamp(ch.opponent||partner),ch.opponent?'対戦相手　'+ch.role+' '+name(ch.opponent):'ルナと迎えた結末');
    }else tag.append(stamp(book.hero),inFork?forkFor(book).title:name(book.hero)+'の物語');
-   const paragraph=add('p',text,'novel',panel);
+   const track=add('span','','page-track',tag);
+   track.setAttribute('aria-hidden','true');
+   const fill=add('span','','',track);
+   fill.style.width=((idx+1)/pages.length*100)+'%';
+   const paragraph=storyText(text,panel);
    paragraph.setAttribute('aria-live','polite');
    const nav=add('div','','turn',panel);
    const back=button('‹ 戻る',()=>move(idx-1),'previous',nav);
    back.disabled=idx===0;
    const advance=idx+1<pages.length?()=>move(idx+1):next;
    button(idx+1<pages.length?'次へ　›':label,advance,'primary',nav);
+   let start=null,swiped=false;
+   body.addEventListener('touchstart',e=>{
+     start=e.touches.length===1&&!e.target.closest('button,.turn')?e.touches[0]:null;
+     swiped=false;
+   },{passive:true});
+   body.addEventListener('touchend',e=>{
+     if(!start||window.getSelection()?.toString())return;
+     const dx=e.changedTouches[0].clientX-start.clientX,dy=e.changedTouches[0].clientY-start.clientY;
+     start=null;
+     if(Math.abs(dx)<55||Math.abs(dx)<2*Math.abs(dy))return;
+     swiped=true;
+     if(e.cancelable)e.preventDefault();
+     if(dx>0&&idx>0)move(idx-1);
+     if(dx<0&&idx+1<pages.length)move(idx+1);
+   },{passive:false});
    body.onclick=e=>{
+     if(swiped){swiped=false;return}
      if(!e.target.closest('button,.turn')&&!window.getSelection()?.toString()&&paragraph.scrollHeight<=paragraph.clientHeight+1)advance();
    };
  }
@@ -869,8 +906,22 @@
      review.textContent=notes.hidden?'本文を読む':'本文を閉じる';
      if(notes.hidden)return;
      if(!notes.childElementCount){
-       for(const p of readingPages)add('p',prose(p),'novel',notes);
+       const seen=new Set(),ch=chapter(n);
+       add('h3',ch.title,'recap-title',notes);
+       for(const [idx,text] of pagesFor(readingPages).entries()){
+         const clue=clueFor(ch,text,idx);
+         if(clue&&!seen.has(clue[3])){
+           seen.add(clue[3]);
+           addClue(clue,notes);
+         }
+         storyText(text,notes);
+       }
        for(let j=0;j<i;j++)add('p',afterAnswer(n,j),'',notes);
+       button('問題に戻る',()=>{
+         review.click();
+         body.querySelector('h2').scrollIntoView({block:'center'});
+         review.focus({preventScroll:true});
+       },'pair-review',notes);
      }
      tools.scrollIntoView({block:'start'});
    },'pair-review',tools);
@@ -1054,7 +1105,7 @@
    load();readingGen=state.gen||'';let saved;
    try{saved=JSON.parse(localStorage.getItem(key))}catch{}
    legacy=Array.isArray(saved?.ends)?saved.ends:[];
-   hero=api.storyRoster.includes(saved?.hero)&&unlocked(saved.hero)?saved.hero:looks.character;
+   hero=api.roomRoster(state).includes(saved?.hero)&&unlocked(saved.hero)?saved.hero:looks.character;
    preferred=hero;selected=0;modal.showModal();shelf();
  };
 })();

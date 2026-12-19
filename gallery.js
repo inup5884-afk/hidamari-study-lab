@@ -32,7 +32,7 @@
     .filter(row=>(row.album||'')===album);
 
   async function exportRoom(s){
-    const poses=Object.fromEntries(StudyProgress.storyRoster.map(id=>[id,CatRoom.readPose(id,s)]));
+    const poses=Object.fromEntries(StudyProgress.roomRoster(s).map(id=>[id,CatRoom.readPose(id,s)]));
     const portraits=[];
     try{
       for(const row of await albumRows(s.roomAlbumId||'')){
@@ -56,7 +56,7 @@
     if(room?.version!==1||!room.poses||typeof room.poses!=='object'||Array.isArray(room.poses)||
        !Array.isArray(room.portraits))throw new Error('invalid room archive');
     for(const [id,pose] of Object.entries(room.poses)){
-      if(!StudyProgress.storyRoster.includes(id)||!validPose(pose))throw new Error('invalid pose');
+      if(!StudyProgress.roomRoster(parsed).includes(id)||!validPose(pose))throw new Error('invalid pose');
       parsed.roomPoses[id]=pose;
     }
     for(const row of room.portraits){

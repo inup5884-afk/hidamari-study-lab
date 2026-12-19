@@ -22,3 +22,9 @@ window.FriendRoster = [
 ].map(([id,name,tone,x,y,right,bottom,cx,cy,charm],i)=>({
   id,name,tone,x,y,right,bottom,cx,cy,charm,boy:i>=9,level:i<9?12+i*2:11+(i-9)*2
 }));
+
+// A separate portrait keeps the secret guest outside the exam atlas and its ordering.
+window.FriendRoster.push({
+  id:'takuya',name:'タクヤ',tone:'#262338',boy:true,level:1,secret:true,
+  sprite:'takuya',x:0,y:13,right:400,bottom:400,cx:201,cy:388
+});

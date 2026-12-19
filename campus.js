@@ -67,9 +67,16 @@
     body.replaceChildren(at);
     content.replaceChildren(body,help);
     if(saved.ok){
-      sections[key][1]().render(at,saved.state,()=>{
+      sections[key][1]().render(at,saved.state,reply=>{
         refreshRoom();
-        if(dialog.open && tab===key)switchSection(key,true);
+        if(dialog.open && tab===key){
+          switchSection(key,true);
+          if(key==='life'&&reply){
+            content.querySelector('.room-life')?.prepend(reply);
+            content.scrollTop=0;
+            reply.tabIndex=-1;reply.focus({preventScroll:true});
+          }
+        }
       });
     }else{
       at.textContent='記録が読み込めません。閉じてもう一度開いてね。';
@@ -148,7 +155,27 @@
     else status.textContent='「友達とお花」から仲間を呼べるよ';
     if(view.bond<card)status.textContent+=' · カードまであと'+(card-view.bond);
     if(view.guest&&RoomLife.pairs.some(p=>[p.first,p.second].includes(view.id)&&[p.first,p.second].includes(view.guest)))status.textContent=Wardrobe.name(view.guest)+'と「友達とお花」でお話を読もう';
-    host.append(status);
+    if(view.invitation){
+      host.append(RoomLife.invitationCard(view,state,reply=>{
+        refreshRoom();
+        if(dialog.open)switchSection(tab,true);
+        else if(reply&&!host.hidden&&api.campusView(api.read().state).id===view.id){
+          host.querySelector('.campus-caption')?.replaceWith(reply);
+          reply.tabIndex=-1;reply.focus({preventScroll:true});
+          const guest=byId('catRoomArt').querySelector('.rl-guest');
+          if(guest?.animate&&!matchMedia('(prefers-reduced-motion: reduce)').matches)
+            guest.animate([{opacity:0,transform:'translateX(38px)'},{opacity:1,transform:'translateX(0)'}],{duration:400,easing:'ease-out'});
+        }
+      }));
+    }else{
+      host.append(status);
+      if(view.guest){
+        const chat=el('button','campus-chat',Wardrobe.name(view.guest)+'と話す');
+        chat.type='button';
+        chat.onclick=()=>show('life');
+        host.append(chat);
+      }
+    }
   }
   function result(anchor,state,before){
     if(!before)return;
@@ -164,8 +191,8 @@
     let key='shop',label='学園ショップで部屋を飾ろう';
     if(bond>=card && before.bond<card){
       key='cards';label='限定カードと手紙が届いたよ！';
-    }else if(!before.guest&&view.guest){
-      key='life';label=Wardrobe.name(view.guest)+'が部屋に遊びに来たよ！';
+    }else if(view.invitation&&view.invitation!==before.invitation){
+      key='life';label=Wardrobe.name(view.invitation)+'からお誘いが届いたよ！';
     }else if(bond<card){
       key='cards';label='思い出カードまで 親密度あと'+(card-bond);
     }else if(view.total>=60&&before.total<60){

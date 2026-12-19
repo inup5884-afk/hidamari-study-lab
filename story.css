@@ -287,3 +287,21 @@
   background:#fbfcff;border:1px solid #ccd4e7;border-radius:13px;margin:10px 0;
 }
 #school .council-evidence svg {display:block;width:100%;max-width:350px;margin:auto;font:700 16px ZenRound,sans-serif}
+
+/* Story pages and the illustrated chapter recap */
+#school.reading:not(.in-duel) header .risk { display:none }
+#school .page-track { margin-left:auto; width:22%; height:4px; border-radius:6px; background:#ffffff35; overflow:hidden }
+#school .page-track span { display:block; height:100%; background:#ffd88b; border-radius:inherit }
+#school.reading .novel .spoken { color:#ffe2ab }
+#school.reading .knock { color:#ffcf81; letter-spacing:.12em; display:inline-block }
+#school .pair-notes .clue-window { width:100%; aspect-ratio:1.65; border-radius:14px; margin:14px 0; background:#191e37 }
+#school .pair-notes .clue-window::after { display:none }
+#school .pair-notes .clue-cell { mask-image:none }
+#school .pair-notes .spoken { color:#673e7d }
+#school .recap-title { margin:16px 0 8px }
+@media(prefers-reduced-motion:no-preference) {
+ #school .speaker .mini-stamp { animation:story-nod .46s ease-out }
+ #school .knock { animation:story-knock .9s ease-out }
+ @keyframes story-nod { 0% {transform:translateY(4px) rotate(-5deg)} 55% {transform:translateY(-2px) rotate(3deg)} 100% {transform:none} }
+ @keyframes story-knock { 0%,36%,78%,100% {transform:none} 14%,53% {transform:translateY(-3px);text-shadow:0 0 10px #ffcf81} }
+}

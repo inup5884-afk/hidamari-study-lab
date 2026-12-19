@@ -25,6 +25,7 @@
     gai:     ['#b63448','#682034'],
     sora:    ['#c6d7ff','#f8fbff'],
     ren:     ['#898763','#dcd0aa'],
+    takuya:  ['#242336','#74738c'],
     yulios:  ['#634464','#ead6e7']
   };
   // Leave the image alpha to trace the outside. Trace the inside precisely

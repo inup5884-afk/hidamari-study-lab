@@ -24,11 +24,12 @@
   const PACE_VALUES = new Set(['rhythm', 'jikkuri', 'pair']);
   const DAILY_MISSION = Object.freeze({unit: 'songs', count: 2});
   const XP_RULES = Object.freeze({SONG_COMPLETE: 2, CORRECT: 4, REVIEW_BONUS: 1, RETRY_ROUND_COMPLETE: 5, MISSION_DAILY_BONUS: 5});
-  const HOODIE_COLOR_IDS = new Set(['chaiiro', 'midori', 'aka', 'ao', 'murasaki', 'kiiro']);
-  const HOODIE_UNLOCK_LEVEL = Object.freeze({chaiiro: 1, midori: 3, aka: 5, ao: 8, murasaki: 12, kiiro: 16});
+  const extraDyes={mint:4,coral:9,ice:15};
+  const HOODIE_UNLOCK_LEVEL = Object.freeze({chaiiro:1,midori:3,aka:5,ao:8,murasaki:12,kiiro:16,kon:2,kuro:13,sakura:18,...extraDyes});
+  const PANTS_UNLOCK_LEVEL = Object.freeze({midori:1,kon:2,chairo:7,aka:10,kuro:13,sakura:18,ao:8,murasaki:12,kiiro:16,...extraDyes});
+  const HOODIE_COLOR_IDS = new Set(Object.keys(HOODIE_UNLOCK_LEVEL));
+  const PANTS_COLOR_IDS = new Set(Object.keys(PANTS_UNLOCK_LEVEL));
   const DEFAULT_HOODIE_COLOR = 'chaiiro';
-  const PANTS_COLOR_IDS = new Set(['midori', 'kon', 'chairo', 'aka', 'kuro', 'sakura']);
-  const PANTS_UNLOCK_LEVEL = Object.freeze({midori: 1, kon: 2, chairo: 7, aka: 10, kuro: 13, sakura: 18});
   const DEFAULT_PANTS_COLOR = 'midori';
   const ROOM_LOOK_LEVEL = Object.freeze({cat: 1, lilac: 3, sakura: 5});
   const DEFAULT_ROOM_LOOK = 'cat';
@@ -73,13 +74,13 @@
   }
   function validWardrobePick(character, hair, outfit, color) {
     return isWardrobeCharacter(character) && validWardrobeIndex(hair, WARDROBE_LEVELS[character].hair) &&
-      validWardrobeIndex(outfit, WARDROBE_LEVELS[character].outfit) &&
+      outfitChoices.includes(outfit) &&
       (color === undefined || validWardrobeIndex(color, WARDROBE_LEVELS[character].color));
   }
   function isValidRoomLook(id) {
     return typeof id === 'string' && Object.prototype.hasOwnProperty.call(ROOM_LOOK_LEVEL, id);
   }
-  const entranceGoals = Object.freeze(Object.fromEntries(['luna',...friendRoster.slice().sort((a,b)=>a.level-b.level).map(f=>f.id)]
+  const entranceGoals = Object.freeze(Object.fromEntries(['luna',...friendRoster.filter(f=>!f.secret).sort((a,b)=>a.level-b.level).map(f=>f.id)]
     .map((id,i)=>[id,[5,12,24,36,48,60,75,90,110,130,150,175,200,230,260,300,350,400,450,500][i]])));
   function entranceTotal(state){
     if(Number.isSafeInteger(state?.entranceCorrect))return state.entranceCorrect;
@@ -96,6 +97,10 @@
     return {level,total,inLevel:total-floor,toNext:next-floor,remaining:next-total};
   }
   const storyRoster='luna leo iris yuto michelle haru rio kyle shion arca celine noir etoile fiona ryu aqua gai sora ren yulios cat girl'.split(' ');
+  // A hidden guest has no book or entrance milestone. Only expose him after the encore.
+  const encoreFound=state=>state?.campus?.encore===true;
+  const roomRoster=state=>encoreFound(state)?[...storyRoster,'takuya']:storyRoster;
+  const liveRock=i=>Number.isInteger(i)&&i>=125&&i<135;
   function storyClear(state,id){
     const score=state?.storyBooks?.[id]?.score;
     return Number.isInteger(score)&&score>=11&&score<=20;
@@ -168,11 +173,101 @@
     });
   }
   function wardrobeLevel(state,id,level){
+    if(id==='takuya'&&!encoreFound(state))return 0;
     if(!entranceGoals[id])return level;
     return storyClear(state,id)||entranceTotal(state)>=entranceGoals[id]?Math.max(level,WARDROBE_LEVELS[id].hair[0]):0;
   }
-  // Keep retired indices 1–9 valid in older backups without equipping them.
-  const outfitChoices=Object.freeze([0,10]);
+  // Stable save IDs. The original two hoodies stay at the front of the closet.
+  const outfitGoals=[
+    '正解1',
+    '正解5','星2','物語1','入試5',
+    '正解10','星3','正解25','入試10','物語2','正解50','星6','入試15','物語3','星9',
+    '正解30','入試3','星5','物語4','物語5','正解80','入試25','星12','正解120','物語6',
+    '正解15','入試50','星8','正解75','物語7','正解100',
+    '星18','物語10','入試150','星21','正解300','物語12','入試200','正解500',
+    // Quiz prizes, seasonal collection and hobbies.
+    '完走1','連続3','完走5','連続8',
+    '勉強2','勉強6','勉強12','勉強20','勉強35','勉強55','勉強90','勉強150',
+    '連続5','完走3','勉強8','完走10','勉強45','勉強70','勉強25','勉強250',
+    // Sport, school uniforms, alternative fashion and band costumes.
+    '勉強4','完走2','勉強18','連続6','勉強32','完走8','勉強65','星11','勉強125','完走16',
+    '勉強3','完走4','勉強15','星7','勉強28','連続7','勉強50','完走12','勉強110','星20',
+    '勉強10','完走6','勉強22','星10','勉強38','完走14','勉強80','星16','勉強135','完走22',
+    '勉強14','完走7','勉強27','星13','勉強48','完走15','勉強95','星19','勉強175','完走25',
+    // Technopop, street and Ura-Harajuku.
+    '勉強16','完走11','勉強60','星22','勉強200',
+    '勉強7','完走9','勉強40','星14','勉強85',
+    '勉強24','完走13','勉強75','星17','勉強160',
+    '勉強5','連続4','勉強19','完走18','勉強42','星15','勉強100','完走20','勉強180','勉強300',
+    '完走2','勉強11','星6','連続6','勉強33','完走9','勉強66','星18','勉強140','完走30',
+    // Photo collections. The same design is shared by both body types.
+    '勉強9','連続5','完走4','勉強23','星8','勉強36','完走8','勉強53','星16','勉強99',
+    '勉強13','星4','勉強29','完走6','勉強46','完走10','連続7','勉強82','星21','勉強165',
+    '勉強6','完走3','連続3','勉強21','星5','勉強44','完走12','勉強71','星12','勉強115',
+    '勉強10','完走5','連続6','勉強26','星7','勉強51','完走11','勉強87','星17','勉強130',
+    '完走1','勉強17','星9','連続5','勉強37','完走7','勉強48','星14','勉強90','完走16'
+  ];
+  const outfitChoices=Object.freeze([0,10,...Array.from({length:9},(_,i)=>i+1),...outfitGoals.map((_,i)=>i+11)]);
+  const sharedDyes={kon:'正解2',ao:'入試2',murasaki:'物語1',kiiro:'正解40',kuro:'星4',sakura:'正解60',
+    mint:'完走1',coral:'連続4',ice:'勉強30'};
+  const dyeGoals={
+    hoodie:{...sharedDyes,midori:'正解3',aka:'星1'},
+    pants:{...sharedDyes,chairo:'入試1',aka:'物語2'}
+  };
+  const goalLabels={
+    Lv:['勉強レベル','段階','「勉強」で正解したり、セットを最後まで終えたりして経験値を集めよう。'],
+    正解:['累計正解','問','「勉強」と「高校入試」の正解を合計。解き直しは含みません。コインを使っても減りません。'],
+    勉強:['勉強で正解','問','ホームの「勉強」から好きな教科を選ぼう。全教科の正解を合計します。高校入試と解き直しは対象外です。'],
+    星:['獲得した星','個','各パックの最高評価を合計。完走で星1個、正解率70%以上で2個、90%以上で3個です。'],
+    物語:['物語をクリア','巻','ひだまり学園の物語で20問中11問以上正解しよう。同じ巻は1回だけ数えます。'],
+    入試:['高校入試で正解','問','「高校入試」で好きな教科に挑戦しよう。解き直しを除く正解数の合計です。'],
+    完走:['クイズを完走','セット','「勉強」か「高校入試」で最後まで答えて結果を保存しよう。同じパックの再挑戦も数えます。'],
+    連続:['クイズで連続正解','問','「勉強」か「高校入試」で、1セット内の最高コンボに挑戦。最後まで答えて記録を残そう。']
+  };
+  // Read the existing counters so old saves earn the same prizes. A quiz
+  // completion and its combo are counted only when the run record is saved.
+  function clothingGoals(state={}){
+    const totals={Lv:levelFromExperience(sanitizeExperienceTotal(state.experienceTotal))};
+    function value(key){
+      if(key in totals)return totals[key];
+      if(key==='完走'||key==='連続'){
+        totals.完走=totals.連続=0;
+        for(const row of Object.values(state.records||{})){
+          if(!campusCount(row?.completions))continue;
+          totals.完走+=row.completions;
+          totals.連続=Math.max(totals.連続,campusCount(row.peakCombo),campusCount(row.best?.maxCombo),campusCount(row.latest?.maxCombo));
+        }
+        return totals[key];
+      }
+      return totals[key]=key==='星'?earnedStars(state):key==='入試'?entranceTotal(state):
+        key==='物語'?storyRoster.filter(id=>storyClear(state,id)).length:
+        key==='勉強'?Math.max(0,value('正解')-value('入試')):
+        state.campus?.total===undefined?oldCorrectTotal(state):campusCount(state.campus.total);
+    }
+    function describe(code){
+      const [,key,n]=code.match(/^(\D+)(\d+)$/);
+      const [label,unit,hint]=goalLabels[key],now=value(key),target=Number(n);
+      return {key,label,unit,hint,now,target,remaining:Math.max(0,target-now)};
+    }
+    return (id,kind,i)=>{
+      if(kind==='outfit'){
+        if(i>=11)return [describe(outfitGoals[i-11])];
+        return i===0?[]:[describe('Lv'+WARDROBE_LEVELS[id].outfit[i])];
+      }
+      if(i==='natural')return [];
+      const n=(kind==='hoodie'?HOODIE_UNLOCK_LEVEL:PANTS_UNLOCK_LEVEL)[i];
+      const goal=dyeGoals[kind][i];
+      return [describe('Lv'+n),...(goal?[describe(goal)]:[])];
+    };
+  }
+  function clothingLocks(state){
+    const goals=clothingGoals(state);
+    return (id,kind,i)=>{
+      const rows=goals(id,kind,i);
+      if(rows.some(r=>!r.remaining))return '';
+      return rows.map(r=>r.key==='Lv'?'Lv.'+r.target:r.key+' '+r.target+r.unit).join(' または ');
+    };
+  }
   // The journal's existing run/sequence checks guard both the study record
   // and these rewards. A restored backup carries the balance and room with it.
   const bondTargets = Object.freeze({visit:6, card:12});
@@ -188,10 +283,11 @@
   function campusState(state) {
     const data=state.campus || {};
     const total=data.total===undefined ? oldCorrectTotal(state) : campusCount(data.total);
-    const bonds={},guests={},equipped={};
-    for (const id of storyRoster) {
+    const bonds={},guests={},visitDays={},equipped={};
+    for (const id of roomRoster(state)) {
       const points=campusCount(data.bonds?.[id]);
       if (points) bonds[id]=points;
+      if(realDay(data.visitDays?.[id]))visitDays[id]=data.visitDays[id];
       const friend=data.guests?.[id];
       if (friend==='none' || (isWardrobeCharacter(friend) && friend!==id)) guests[id]=friend;
     }
@@ -201,7 +297,8 @@
       owned.push(item.id);
       if (data.equipped?.[item.slot]===item.id) equipped[item.slot]=item.id;
     }
-    return {total, spent:Math.min(total,campusCount(data.spent)), bonds, guests, owned, equipped};
+    return {total, spent:Math.min(total,campusCount(data.spent)), bonds, guests, visitDays, owned, equipped,
+      ...(encoreFound(state)?{encore:true}:{})};
   }
   function campusUnlocked(state,id) {
     const level=levelFromExperience(sanitizeExperienceTotal(state.experienceTotal));
@@ -211,14 +308,17 @@
     const data=campusState(state);
     const id=state.wardrobe?.character && campusUnlocked(state,state.wardrobe.character) ? state.wardrobe.character : 'cat';
     const bond=data.bonds[id]||0;
-    const visitors=storyRoster.filter(who=>who!==id && campusUnlocked(state,who));
+    const visitors=roomRoster(state).filter(who=>who!==id && campusUnlocked(state,who));
     const favorite={cat:'leo',leo:'cat',girl:'luna',luna:'girl'}[id];
     const choice=data.guests[id];
     const match=(window.RoomLife?.pairs||[]).find(p=>p.first===id&&visitors.includes(p.second)||p.second===id&&visitors.includes(p.first));
     const automatic=visitors.includes(favorite)?favorite:match?(match.first===id?match.second:match.first):visitors[0];
-    const guest=bond<bondTargets.visit || choice==='none' ? null :
-      (visitors.includes(choice)?choice:automatic)||null;
-    return {...data,id,bond,visitors,guest,coins:data.total-data.spent};
+    // A saved name (including older saves) is only a suggestion until today's reply.
+    const eligible=bond>=bondTargets.visit && visitors.length>0;
+    const replied=data.visitDays[id]===localDate();
+    const guest=eligible&&replied&&visitors.includes(choice)?choice:null;
+    const invitation=eligible&&!replied?(visitors.includes(choice)?choice:automatic):null;
+    return {...data,id,bond,visitors,guest,invitation,coins:data.total-data.spent};
   }
   function campusEarn(next, previous, who, answers, completed) {
     const data=campusState(previous);
@@ -227,17 +327,25 @@
     data.bonds[id]=grow(data.bonds[id]||0,answers+(completed?2:0));
     next.campus=data;
   }
-  function campusAction(action,id) {
-    const generation=window.StudyProgress.currentGen();
+  function campusAction(action,id,owner,generation=window.StudyProgress.currentGen()) {
     return withWriteLock(()=>{
       const loaded=readRecovering(),state=loaded.state;
       if (loaded.archiveFailed) return {ok:false,reason:'storage'};
       if (generation!==genOf(state)) return {ok:false,reason:'changed'};
       const view=campusView(state),data=campusState(state);
-      if (action==='visit') {
+      if (action==='encore') {
+        if (!liveRock(id)||!campusUnlocked(state,owner)||clothingLocks(state)(owner,'outfit',id))
+          return {ok:false,reason:'locked'};
+        if (data.encore) return {ok:true,unchanged:true};
+        data.encore=true;
+      } else if (action==='visit'||action==='acceptVisit'||action==='declineVisit') {
+        if ((owner!==undefined&&owner!==view.id)||
+            (action!=='visit'&&(!view.invitation||id!==view.invitation)))
+          return {ok:false,reason:'changed'};
         if (view.bond<bondTargets.visit || (id!=='none' && !view.visitors.includes(id)))
           return {ok:false,reason:'locked'};
-        data.guests[view.id]=id;
+        data.guests[view.id]=action==='declineVisit'?'none':id;
+        data.visitDays[view.id]=localDate();
       } else {
         const item=window.CampusShop.items.find(item=>item.id===id);
         if (!item) return {ok:false,reason:'invalid'};
@@ -280,6 +388,7 @@
     return total;
   }
   function readWardrobe(state) {
+    const locked=clothingLocks(state);
     const stored = state?.wardrobe;
     const level = levelFromExperience(sanitizeExperienceTotal(state?.experienceTotal));
     const legacy = state?.roomLook;
@@ -292,7 +401,7 @@
     function readCloth(kind,id,levels,original){
       const legacyColor=id==='cat'?state?.[kind+'Color']:null;
       const chosen=stored?.[id]?.[kind]??(legacyColor!==original?legacyColor:null);
-      return Object.hasOwn(levels,chosen)&&level>=levels[chosen]?chosen:'natural';
+      return Object.hasOwn(levels,chosen)&&!locked(id,kind,chosen)?chosen:'natural';
     }
     // Sol's accessory predates the wardrobe. Keep his original save key.
     let stars;
@@ -307,10 +416,10 @@
       hoodie: readCloth('hoodie',id,HOODIE_UNLOCK_LEVEL,'chaiiro'),
       pants: readCloth('pants',id,PANTS_UNLOCK_LEVEL,'midori'),
       hair: unlockedIndex(id,stored?.[id]?.hair, WARDROBE_LEVELS[id].hair),
-      outfit: stored?.[id]?.outfit===10 && level>=5 ? 10 : 0,
+      outfit: outfitChoices.includes(stored?.[id]?.outfit)&&!locked(id,'outfit',stored[id].outfit)?stored[id].outfit:0,
       color: unlockedIndex(id,stored?.[id]?.color, WARDROBE_LEVELS[id].color)
     });
-    return {character,...Object.fromEntries(Object.keys(WARDROBE_LEVELS).map(id => [id,readPick(id)]))};
+    return {character,...Object.fromEntries(Object.keys(WARDROBE_LEVELS).filter(id=>id!=='takuya'||encoreFound(state)).map(id => [id,readPick(id)]))};
   }
   function roomLookForWardrobe(wardrobe) {
     if (wardrobe.character === 'cat') return 'cat';
@@ -1535,13 +1644,15 @@
       const wardrobe = readWardrobe(loaded.state);
       const {character, hair, outfit, color: requestedColor} = requestedPick(wardrobe);
       const previous = wardrobe[character];
+      if (!previous) return {ok:false,reason:'locked'};
       const color = requestedColor === undefined ? previous.color : requestedColor;
       const levels = WARDROBE_LEVELS[character];
       const available=wardrobeLevel(loaded.state,character,level);
-      if (!outfitChoices.includes(outfit) || (outfit===10 && level<5) || available < levels.hair[hair] || available < levels.outfit[outfit] || available < levels.color[color]) return {ok: false, reason: 'locked'};
+      const locked=clothingLocks(loaded.state);
+      if (!outfitChoices.includes(outfit) || locked(character,'outfit',outfit) || available < levels.hair[hair] || available < levels.color[color]) return {ok: false, reason: 'locked'};
       const hoodie=options?.hoodie??previous.hoodie,pants=options?.pants??previous.pants;
-      if((hoodie!=='natural'&&(!isValidHoodieColorId(hoodie)||level<HOODIE_UNLOCK_LEVEL[hoodie]))||
-         (pants!=='natural'&&(!isValidPantsColorId(pants)||level<PANTS_UNLOCK_LEVEL[pants])))return {ok:false,reason:'locked'};
+      if((hoodie!=='natural'&&(!isValidHoodieColorId(hoodie)||locked(character,'hoodie',hoodie)))||
+         (pants!=='natural'&&(!isValidPantsColorId(pants)||locked(character,'pants',pants))))return {ok:false,reason:'locked'};
       const accessory=options?.accessory??previous.accessory;
       if(!isValidAccessoryId(accessory)|| (accessory!=='none'&&earnedStars(loaded.state)<ACCESSORY_UNLOCK_STARS[accessory]))return {ok:false,reason:'locked'};
       const unchanged = accessory===previous.accessory && hoodie===previous.hoodie && pants===previous.pants && wardrobe.character === character && previous.hair === hair && previous.outfit === outfit && previous.color === color;
@@ -2115,7 +2226,7 @@
     recover: () => withWriteLock(() => readRecovering()),
     withLockedState: task => withWriteLock(() => task({read: readRecovering, write: writeState})),
     save, saveRunWithAttempts, saveRetryRoundComplete, saveItemAttempt, saveItemAttempts, listPackChecks, addPackCheck,
-    getRecord, makeKey, STORAGE_KEY, campusView, campusAction, bondTargets,
+    getRecord, makeKey, STORAGE_KEY, campusView, campusAction, bondTargets, roomRoster, liveRock, encoreFound,
     XP_RULES, DAILY_MISSION, xpCostLevelUp, totalXpForLevel, levelFromExperience, experienceLevelView, sumTodayStudy,
     countDailyMissionUnits, missionProgressView, buildMissionSuggestions, hasPlayHistory, tryGrantMissionDailyBonus,
     getPacePreference: category => { const loaded = read(); return loaded.ok ? pacePreference(loaded.state, category) : defaultPaceForCategory(category); },
@@ -2123,7 +2234,7 @@
     DEFAULT_HOODIE_COLOR, HOODIE_UNLOCK_LEVEL, isValidHoodieColorId, readHoodieColor, setHoodieColor,
     DEFAULT_PANTS_COLOR, PANTS_UNLOCK_LEVEL, isValidPantsColorId, readPantsColor, setPantsColor,
     ROOM_LOOK_LEVEL, readRoomLook, setRoomLook,
-    packStars, earnedStars, WARDROBE_LEVELS, outfitChoices, readWardrobe, setWardrobe, storyRoster, storyClear, storyBookOpen, finishStory, firstForkEnding, forkTarget, forkAvailable, unlockStoryFork, entranceGoals, entranceTotal, wardrobeLevel, examView,
+    packStars, earnedStars, WARDROBE_LEVELS, outfitChoices, clothingLocks, clothingGoals, readWardrobe, setWardrobe, storyRoster, storyClear, storyBookOpen, finishStory, firstForkEnding, forkTarget, forkAvailable, unlockStoryFork, entranceGoals, entranceTotal, wardrobeLevel, examView,
     councilOpen, councilEnding, finishCouncil,
     DEFAULT_QUIZ_STAGE, QUIZ_STAGE_UNLOCK_LEVEL, isValidQuizStageId, readQuizStage, setQuizStage,
     DEFAULT_ACCESSORY, ACCESSORY_UNLOCK_STARS, isValidAccessoryId, readAccessory, setAccessory,

@@ -72,3 +72,47 @@
 }
 .room-life .rl-pair-hint strong {color:#813f21}
 .room-life .rl-pair-hint:empty {display:none}
+
+.rl-knock {
+  flex:1 0 100%; display:grid; grid-template-columns:52px minmax(0,1fr);
+  gap:7px 8px; align-items:center; padding:10px; box-sizing:border-box;
+  background:linear-gradient(115deg,#fff4cd,#fffdf6 75%); border:1px solid #eac779;
+  border-radius:15px; text-align:left; font:700 14px/1.45 ZenRound,sans-serif; color:#183e40;
+}
+#game #campusStatus .rl-knock { margin-top:6px; padding:8px; }
+.rl-knock > svg { width:52px; height:48px; border-radius:50%; background:#fff; transform-origin:50% 90%; }
+.rl-knock-text strong { color:#8a4714; font-size:13px; }
+.rl-knock-actions { grid-column:1/-1; display:grid; gap:8px; grid-template-columns:1fr 1fr; }
+#game #catRoomScreen .rl-knock button, #campusDialog .rl-knock button {
+  margin:0; padding:6px 3px; width:100%; min-height:44px; cursor:pointer;
+  border:2px solid #164541; border-radius:13px; font:800 14px/1.3 ZenRound,sans-serif;
+  color:#143f40; background:#79f0ce; box-shadow:0 2px #175551;
+}
+#game #catRoomScreen .rl-knock button:last-child, #campusDialog .rl-knock button:last-child {
+  background:white; border-color:#837360; box-shadow:0 2px #bdac95;
+}
+.rl-knock .rl-report { grid-column:1/-1; }
+.rl-knock button:disabled { opacity:.6; }
+.rl-knock button:focus-visible { outline:3px solid #cc7200; outline-offset:2px; }
+
+.rl-knock-text { line-break:strict; text-wrap:balance; }
+.rl-knock-text small { display:block; color:#74501a; font-size:12px; }
+.rl-reply-note {
+  flex:1 0 100%; box-sizing:border-box; margin:5px 0 0; padding:8px;
+  text-align:center; font:700 14px/1.45 ZenRound,sans-serif; color:#183e40;
+  background:#fffefa; border:1px solid #dec793; border-radius:12px;
+}
+.rl-reply-note strong { color:#914a19; margin-inline-end:4px; }
+.rl-reply-note small { display:block; margin-top:3px; font-size:12px; color:#415c55; text-wrap:balance; }
+#game #campusStatus .campus-chat {
+  margin:6px 0 2px; width:auto; min-height:42px; padding:6px 20px;
+  font:800 14px/1.3 ZenRound,sans-serif; background:#baf5e3; color:#174642;
+  border:2px solid #174642; border-radius:20px; box-shadow:0 2px #51897b;
+}
+
+@media (max-height:620px) {
+  #game #campusStatus .rl-knock { row-gap:4px; padding:5px 7px 7px; margin-top:3px; }
+  #game #campusStatus .rl-knock-text { font-size:13px; line-height:1.35; }
+  #game #campusStatus .rl-knock-text strong { font-size:12px; }
+  #game #catRoomScreen:has(.rl-knock) #catRoomArt { max-width:44dvh; margin-inline:auto !important; justify-self:center; }
+}

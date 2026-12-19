@@ -2656,3 +2656,81 @@ main.game[data-quiz-stage][data-state="playing"] .panel #answer:not(:empty) {
 main.game[data-quiz-stage][data-state="playing"] .panel:not([data-timeout-flash="1"]) {
   padding-inline: clamp(12px, 4vw, 32px) !important;
 }
+
+main.game[data-study-pace][data-mode="spelling"] .choices[data-qs-choice-count="4"] {
+  --columns: 2;
+  --tile: clamp(56px, 14dvh, 126px);
+  width: min(94vw, 620px) !important;
+  max-width: 100% !important;
+}
+/* Keep whole English words on one line, with room for the key number. */
+main.game[data-study-pace][data-mode="spelling"] .choices[data-qs-choice-count="4"] > .choice:not([hidden]) {
+  font-size: clamp(16px, 4.8vw, 22px) !important;
+  font-family: "Segoe UI", Arial, sans-serif;
+  font-variant-ligatures: none;
+  letter-spacing: .025em;
+  hyphens: none;
+}
+@media (max-width: 540px) and (orientation: portrait) {
+  main.game[data-study-pace][data-mode="spelling"] .choices.long-spelling[data-qs-choice-count="4"] {
+    --columns: 1;
+    --tile: clamp(46px, 7.8dvh, 72px);
+    max-width: min(94vw, 490px) !important;
+    gap: 9px !important;
+  }
+  main.game[data-study-pace][data-mode="spelling"] .choices.long-spelling[data-qs-choice-count="4"] > .choice:not([hidden]) {
+    padding: 6px 30px !important;
+    border-radius: 14px !important;
+  }
+  main.game[data-study-pace][data-mode="spelling"] .choices.long-spelling[data-qs-choice-count="4"] > .choice:not([hidden])::before {
+    top: calc(50% - 10px);
+    left: 10px;
+  }
+}
+main.game[data-mode="spelling"] #answerReveal:has(.spelling-comparison) {
+  background: transparent !important;
+  padding: 0 !important;
+  width: min(100%, 460px);
+  margin-inline: auto !important;
+  max-height: none !important;
+}
+.spelling-comparison {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 7px 10px;
+  border-radius: 12px;
+  background: #ffede5;
+  color: #823d26;
+  font-size: 12px;
+}
+.spelling-comparison + .spelling-comparison { margin-top: 6px; background: #dff8ee; color: #075740; }
+.spelling-comparison > span { flex: 0 0 5em; text-align: center; font-weight: 800; }
+.spelling-comparison b { font: 700 clamp(16px,4.8vw,23px)/1.4 "Segoe UI",Arial,sans-serif; letter-spacing: .025em; }
+main.game[data-mode="spelling"] #answerReveal .spelling-comparison mark { color: #103c3c; background: #ffab8e; box-shadow: 0 2px #a33c20; border-radius: 4px; padding: 0 2px; }
+main.game[data-mode="spelling"] #answerReveal .spelling-comparison + .spelling-comparison mark { background: #75e7bd; box-shadow: 0 2px #087554; }
+.spelling-comparison mark:empty { display: inline-block; padding: 0; width: 3px; height: 1em; vertical-align: -.12em; }
+
+@media (orientation: landscape) and (max-height: 500px) {
+  main.game[data-study-pace][data-mode="spelling"] .choices[data-qs-choice-count="4"] {
+    --tile: clamp(40px, 12dvh, 56px);
+    gap: 8px !important;
+  }
+  main.game[data-study-pace][data-mode="spelling"] .choices[data-qs-choice-count="4"] > .choice:not([hidden]) {
+    padding: 4px 25px !important;
+    font-size: clamp(15px, 2.25vw, 19px) !important;
+  }
+  .spelling-comparison { padding: 3px 8px; }
+  .spelling-comparison b { font-size: 17px; }
+}
+@media (max-width: 360px) {
+  .spelling-comparison { padding: 6px; gap: 5px; font-size: 11px; }
+  .spelling-comparison b { font-size: 15px; }
+}
+
+#game[data-mode="spelling"] #answerReveal .spell-again {
+  display:block; margin:9px auto 2px; min-height:42px; padding:6px 18px;
+  background:#fff9dc; border:2px solid #174642; border-radius:14px;
+  box-shadow:0 2px #174642; font:800 15px/1.3 system-ui,sans-serif; cursor:pointer;
+}
+#game[data-mode="spelling"] #answerReveal .spell-again:active { transform:translateY(2px); box-shadow:none; }

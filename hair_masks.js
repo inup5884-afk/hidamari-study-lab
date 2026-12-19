@@ -2,6 +2,14 @@
 // an independent overlap-safe part of the clip. Sol, Serena and Luna have
 // separate cells per hairstyle. Friends share one cell with vector accents.
 window.HairGuards={
+  takuya:[
+    // The swept fringe crosses the right eyelid. Keep its edge over the wink as well as the dye.
+    'M87 244L98 259L88 254L98 264L88 258L96 269L87 264L96 274L88 271L90 286L96 294L91 290L105 327L114 361L164 394H233L277 367L294 333L291 336Q298 325 298 315L294 319Q305 300 278 279Q264 268 240 269L227 271L206 259L222 273L208 264L221 282L181 254L194 272L164 245L176 259L157 244L164 255L151 242L139 228L151 249L128 227L142 247L122 225L133 245L114 229L102 224L113 245L92 231L105 250L91 240L103 254Z',
+    'M72 277Q61 276 57 293L53 341L110 343L91 301Q80 278 72 277Z',
+    'M332 279Q343 287 343 308L338 342L291 340L312 315L321 299L321 304L327 287Z',
+    'M39 26Q10 104 51 176Q63 146 99 119Q78 50 39 26Z',
+    'M355 23Q393 111 346 170L298 115Q320 39 355 23Z'
+  ],
   // ソル — in cat-hair.png order. Keep the pink inner ears, jewellery and headband.
   cat:[
     [ // ふわふわ

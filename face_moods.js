@@ -22,6 +22,7 @@
     gai:[633,718,34,17,-14,566,671,673,643],
     sora:[1025,715,24,12,-11,958,664,1065,644],
     ren:[1421,718,26,14,-10,1355,663,1463,645],
+    takuya:[201,345,28,5,0,145,286,257,286],
     yulios:[1810,725,26,16,-10,1745,675,1852,655]
   };
   const serena=[
@@ -42,7 +43,7 @@
     }
     return friends[id];
   }
-  const shades={cat:'#fff4f2',girl:'#fff0f0',luna:'#ffe7e4'};
+  const shades={cat:'#fff4f2',girl:'#fff0f0',luna:'#ffe7e4',takuya:'#ffe4da'};
   const glasses=new Set(['michelle','yuto','ren','aqua']);
   // These base sprites have a wink or closed, smiling eyes.
   const cheerfulEyes=new Set(['rio','noir','etoile','fiona','aqua','haru']);

@@ -48,6 +48,8 @@
     ['yulios','金色の封ろう','#764057','#f7e1e8','crown',
       '大事な手紙には、金色の封ろうを使うことにしている。今日は少し力が入って、印が斜めになった。\nどうか笑ってくれ。君に感謝を伝えるのは、少し緊張するんだ。']
   ];
+  const encoreCard=['takuya','八つ目の音','#36355e','#ebeaff','music',
+    '君が机を八回たたいた日、最後の一音に合わせて、僕もペンを鳴らした。気づいた？\nノートのすみに、あのリズムを残しておいたよ。次はふたりで、続きを作ろう。'];
   const charms={
     paw:'<ellipse cx="7" cy="15" rx="3" ry="4"/><ellipse cx="15" cy="9" rx="3" ry="4"/><ellipse cx="24" cy="9" rx="3" ry="4"/><ellipse cx="32" cy="15" rx="3" ry="4"/><path d="M10 25Q20 8 30 25C36 35 26 35 20 32C14 35 4 35 10 25Z"/>',
     flower:'<path d="M20 9C22 -3 35 4 29 15C41 13 39 28 28 26C33 38 17 40 17 29C10 39 0 26 10 21C-1 16 8 4 16 13Z"/><circle cx="20" cy="20" r="4" fill="var(--mc-ink)"/>',
@@ -94,7 +96,8 @@
   function render(host,state){
     const goal=StudyProgress.bondTargets.card;
     const {id:partner,bonds={}}=StudyProgress.campusView(state);
-    const cards=entries.map(([id,title,ink,paper,kind,letter],n)=>{
+    const album=StudyProgress.encoreFound(state)?[...entries,encoreCard]:entries;
+    const cards=album.map(([id,title,ink,paper,kind,letter],n)=>{
       const bond=bonds[id]||0;
       return {id,title,ink,paper,kind,letter,bond,open:bond>=goal,name:Wardrobe.name(id),num:String(n+1).padStart(2,'0')};
     });

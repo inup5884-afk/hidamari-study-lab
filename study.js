@@ -26,22 +26,11 @@
       .then(result=>Promise.resolve(window.StudyProgress.recoverPending()).catch(()=>null).then(()=>result));
   })();
   const startScreen=$('startScreen'),resultScreen=$('resultScreen'),pauseScreen=$('pauseScreen'),pauseButton=$('pauseButton'),screenBackButton=$('screenBackButton'),retryRoundScreen=$('retryRoundScreen'),dayEndScreen=$('dayEndScreen'),rewardsScreen=$('rewardsScreen');
-  const REWARD_HOODIES=[
-    {id:'chaiiro',level:1,name:'ちゃいろ',color:'#8B5A2B'},
-    {id:'midori',level:3,name:'みどり',color:'#3E8F5C'},
-    {id:'aka',level:5,name:'あか',color:'#E06050'},
-    {id:'ao',level:8,name:'あお',color:'#4F7FD6'},
-    {id:'murasaki',level:12,name:'むらさき',color:'#8A5BD6'},
-    {id:'kiiro',level:16,name:'きいろ',color:'#E8B820'}
-  ];
-  const REWARD_PANTS=[
-    {id:'midori',level:1,name:'みどり',color:'#3E8F5C'},
-    {id:'kon',level:2,name:'こん',color:'#405A86'},
-    {id:'chairo',level:7,name:'ちゃいろ',color:'#8B5A2B'},
-    {id:'aka',level:10,name:'あか',color:'#E06050'},
-    {id:'kuro',level:13,name:'くろ',color:'#34383B'},
-    {id:'sakura',level:18,name:'さくら',color:'#E89AB5'}
-  ];
+  const dyeNames={chaiiro:'ちゃいろ',chairo:'ちゃいろ',midori:'みどり',aka:'あか',ao:'あお',
+    murasaki:'むらさき',kiiro:'きいろ',kon:'こん',kuro:'くろ',sakura:'さくら',mint:'ミント',coral:'コーラル',ice:'アイスブルー'};
+  const dyePalette=levels=>Object.entries(levels).map(([id,level])=>({id,level,name:dyeNames[id],color:DressArt.tones[id]}));
+  const REWARD_HOODIES=dyePalette(StudyProgress.HOODIE_UNLOCK_LEVEL);
+  const REWARD_PANTS=dyePalette(StudyProgress.PANTS_UNLOCK_LEVEL);
   const hoodieTintEntries=[];
   const pantsTintEntries=[];
   const REWARD_ACCESSORIES=[{id:'none',name:'\u306a\u3057',stars:0},{id:'scarf',name:'\u30de\u30d5\u30e9\u30fc',stars:3},{id:'ribbon',name:'\u30ea\u30dc\u30f3',stars:8},{id:'star-badge',name:'\u307b\u3057\u306e \u30d0\u30c3\u30b8',stars:15},{id:'flower',name:'\u306f\u306a\u304b\u3056\u308a',stars:25}];
@@ -54,7 +43,7 @@
   let quizStageSelectBusy=false;
   let entranceBefore=0;
   let rewardsReturnScreen=null,dayEndReturnScreen=null,runXpBefore=null,runLevelBefore=null,retryXpBefore=null,retryLevelBefore=null;
-  let badgesAtStart=new Set(),campusAtStart;
+  let badgesAtStart=new Set(),campusAtStart,prizesAtStart;
   let missionBonusBeforeRun=false,missionCelebratePending=false;
   const navSession=`${Date.now()}-${Math.random().toString(36).slice(2)}`;
   let navScreen='subjects',navDepth=0,navReturning=false,navResumePopPending=false,navRestoreStartBeforePause=false,navHistoryRestorePending=false,navIgnoreStaleForward=false,navSelectorGeneration=0;
@@ -118,7 +107,7 @@
   let allocationProbeTarget='',allocationProbeSink=[];
   let score=0,combo=0,bestCombo=0,answered=0,wrong=0,questionIndex=-1,usedWords=0;
   let currentCorrect=-1,activeQuestion=false,wordHadError=false,wordCounted=false;
-  let finalSpellingMissWord=null;
+  const spellingMisses=[];
   let speedGain=0,questionStep=cfg.beatStep,questionLimit=0;
   let singlePackReviewIds=new Set();
   let singlePackCheckIds=new Set();
@@ -1230,7 +1219,7 @@
   function updateChoiceHintButton(){
     if(!choiceHintButton)return;
     const paired=studyPace==='pair';
-    const show=root.dataset.state==='playing'&&activeQuestion&&!retryAnswerActive&&
+    const show=root.dataset.state==='playing'&&activeQuestion&&!retryAnswerActive&&!jikkuriReview?.practicing&&
       (paired||(mode==='singlePack'&&!questionHintUsed&&visiblePlayableChoiceCount()>2));
     choiceHintButton.setAttribute('aria-label',paired?'相棒に相談':'ヒント（まちがいを1つけす）');
     choiceHintButton.hidden=!show;
@@ -1512,30 +1501,105 @@
     activeQuestion=true;
     paintChoices(spellingChoices(currentWord),answerDeadline);
   }
+  // Common traps and short words where a vowel swap can form another word.
+  const spellingExamples={
+    garden:['gardin','gardan','gaden','gardne'],
+    February:['Febuary','Feburary','Febrary','Februery'],
+    beautiful:['beautifull','beutiful','beauitful','beauteful'],
+    congratulate:['congradulate','congratullate','congratulete','congragulate'],
+    necessary:['neccessary','necesary','nessesary','necesarry'],
+    different:['diferent','diffrent','diffarent','differant'],
+    receive:['recieve','receve','receeve','reseive'],
+    friend:['freind','frend','friand','frient'],
+    beginning:['begining','begginning','beggining','beginneng'],
+    practice:['pracktice','practic','practece','practcie'],
+    cat:['kat','catt','cta'],dog:['dogg','dgo','daug'],sun:['sunn','suun','snu'],
+    red:['redd','rehd','rde'],egg:['eg','egge','eeg'],
+    bed:['bedd','beed','bde'],bag:['bagg','baag','bga'],hot:['hott','haut','hto'],
+    run:['runn','ruun','rnu'],leg:['legg','leeg','lge'],arm:['arrm','arme','amr'],
+    sky:['skie','skai','skye'],eye:['ey','eey','eyee'],key:['kee','kye','keyy']
+  };
   function spellingChoices(word){
-    const answer=word.answer,wrong=new Set();
-    // Replace one part at a time, keeping the rest of the word visible.
-    let offset=0;
-    for(const part of word.sequence.parts){
-      const end=offset+part.answer.length;
-      for(const choice of part.choices){
-        const candidate=answer.slice(0,offset)+choice.value+answer.slice(end);
-        if(candidate!==answer)wrong.add(candidate);
+    const answer=word.answer;
+    const candidates=spellingExamples[answer];
+    let distractors;
+    if(candidates){
+      distractors=shuffle(candidates.slice()).slice(0,3);
+    }else{
+      // Keep each error local. Preserve capitalization and avoid arbitrary chunks.
+      const vowels={a:'eo',e:'ia',i:'ey',o:'au',u:'oa',y:'i'};
+      const variants=new Set(),swaps=[],lengthChanges=[];
+      for(let i=1;i<answer.length;i++){
+        const prev=answer[i-1],ch=answer[i],prefix=answer.slice(0,i),suffix=answer.slice(i+1);
+        for(const v of vowels[ch]||'')variants.add(prefix+v+suffix);
+        if(ch===prev)lengthChanges.push(prefix+suffix);
+        else if(prev===prev.toLowerCase() && (vowels[ch]||vowels[prev]))
+          swaps.push(answer.slice(0,i-1)+ch+prev+suffix);
+        if(/[bdgklmnprst]/.test(ch)&&vowels[prev]&&vowels[answer[i+1]])
+          lengthChanges.push(prefix+ch+ch+suffix);
       }
-      offset=end;
+      const options=shuffle([...variants].filter(value=>!/(.)\1\1/.test(value)));
+      const transpositions=shuffle(swaps.filter(value=>!/(.)\1\1/.test(value)));
+      const other=shuffle([...lengthChanges,...options.slice(1)]);
+      distractors=[...options.slice(0,1),...transpositions.slice(0,1),...other,...transpositions.slice(1)].slice(0,3);
     }
-    // Include transpositions so the shortest option isn't always correct.
-    const swaps=[];
-    for(let i=answer[0]===answer[0].toUpperCase()?2:1;i<answer.length;i++){
-      if(answer[i]===answer[i-1])continue;
-      const swapped=answer.slice(0,i-1)+answer[i]+answer[i-1]+answer.slice(i+1);
-      if(!wrong.has(swapped))swaps.push(swapped);
-    }
-    const alternatives=shuffle([...wrong]);
-    const distractors=shuffle(swaps).slice(0,1);
-    distractors.push(...alternatives.slice(0,3-distractors.length));
-    if(distractors.length!==3)throw Error('つづりの候補が足りません');
+    if(distractors.length!==3)throw Error('つづりの候補が足りません: '+answer);
     return shuffle([answer,...distractors]).map(value=>({value,display:value}));
+  }
+  function compareSpelling(selected,correct){
+    let start=0,end=0;
+    while(start<selected.length&&selected[start]===correct[start])start++;
+    while(end<Math.min(selected.length,correct.length)-start&&selected.at(-1-end)===correct.at(-1-end))end++;
+    answerReveal.replaceChildren();
+    for(const [label,value] of [['選んだ答え',selected],['正解',correct]]){
+      const row=document.createElement('span'),tag=document.createElement('span');
+      const text=document.createElement('b'),mark=document.createElement('mark');
+      row.className='spelling-comparison';
+      tag.textContent=label;text.lang='en';
+      const stop=value.length-end;
+      mark.textContent=value.slice(start,stop);
+      text.append(value.slice(0,start),mark,value.slice(stop));
+      row.append(tag,text);answerReveal.append(row);
+    }
+    const retry=document.createElement('button');
+    retry.type='button';retry.className='spell-again';retry.textContent='もう一度解く';
+    retry.onclick=practiceSpelling;
+    answerReveal.append(retry);
+    answerReveal.hidden=false;
+  }
+  // Practice stays inside the paused review. No new attempt or score is recorded.
+  function practiceSpelling(){
+    if(root.dataset.state!=='playing'||!jikkuriReview||jikkuriReview.until!==Infinity)return;
+    const choices=visibleChoiceValues.map(value=>({value,display:value}));
+    const old=visibleChoiceValues.indexOf(currentCorrect);
+    shuffle(choices);
+    if(choices[old].value===currentCorrect){
+      const other=(old+1+Math.floor(Math.random()*3))%4;
+      [choices[old],choices[other]]=[choices[other],choices[old]];
+    }
+    clearAnswerReveal();setFeedback('');
+    setText(answer,'練習中 · 点数は変わりません');
+    jikkuriReview.practicing=true;activeQuestion=true;
+    assignChoiceButtons(choices);
+    choiceButtons[0].focus({preventScroll:true});
+  }
+  function gradePractice(index){
+    const ok=visibleChoiceValues[index]===currentCorrect;
+    activeQuestion=false;jikkuriReview.practicing=false;
+    for(const b of choiceButtons)b.disabled=true;
+    choiceButtons[index].classList.add(ok?'correct':'wrong');
+    playFeedbackSfx(ok?'correct':'wrong');
+    if(ok){
+      spellingMisses.at(-1).mastered=true;
+      setText(answer,'解き直し正解！　'+currentWord.answer);
+      playSmallCheer();
+      jikkuriNextButton.focus({preventScroll:true});
+    }else{
+      choiceButtons[visibleChoiceValues.indexOf(currentCorrect)].classList.add('correct-answer');
+      setText(answer,'');
+      compareSpelling(visibleChoiceDisplays[index],currentCorrect);
+      answerReveal.querySelector('button').focus({preventScroll:true});
+    }
   }
   function fitVisibleChoiceLabels(){
     if(!activeQuestion)return;
@@ -1568,6 +1632,7 @@
     const container=root.querySelector('.choices');if(!container)return;
     const buttons=choiceButtons.filter(button=>!button.hidden);
     container.dataset.qsChoiceCount=String(buttons.length);
+    container.classList.toggle('long-spelling',mode==='spelling'&&buttons.some(b=>b.textContent.length>=9));
     if(buttons.length!==4){delete container.dataset.qsChoiceLayout;return}
     container.dataset.qsChoiceLayout='two-by-two';
     const wraps=button=>{
@@ -1753,11 +1818,16 @@
     }catch(_){stopCountdownSfx()}
     updateTimeBarColor(fromBeat,deadlineBeat);
   }
-  function countWordMiss(expired=false){
+  function countWordMiss(expired=false,selected=''){
     if(wordCounted)return;
+    spellingMisses.push({word:currentWord,expired,mastered:false});
     wrong++;wordHadError=true;combo=0;speedGain=0;
     setText(answer,'');
     wordCounted=true;answered++;queueDailyAttempt(false,expired);
+    if(selected&&isJikkuriPace()){
+      compareSpelling(selected,currentWord.answer);
+      updateScore();return;
+    }
     const lead=expired?'時間切れ: 正しいつづりは':'正しいつづりは';
     showAnswerReveal(`${lead} ${currentWord.answer}`,`spelling:${wordSlotStart}`);
     updateScore();
@@ -1811,6 +1881,7 @@
   function select(index){
     if(retryAnswerActive)return void selectRetryAnswer(index);
     if(document.hidden||root.dataset.state!=='playing'||ended||!activeQuestion||index<0||index>=visibleChoiceValues.length)return;
+    if(jikkuriReview?.practicing)return gradePractice(index);
     if(choiceButtons[index]?.classList.contains('hint-eliminated'))return;
     if(checkExamClock())return;
     examClock.hidden=true;
@@ -1846,7 +1917,7 @@
       if(correctIndex>=0&&choiceButtons[correctIndex])choiceButtons[correctIndex].classList.add('correct-answer');
       showJudgement('wrong',b);
       if(mode==='spelling'){
-        countWordMiss();setFeedback('× ミス');
+        countWordMiss(false,visibleChoiceDisplays[index]);setFeedback('× ミス');
       }else if(mode==='singlePack'){
         answered++;wrong++;combo=0;speedGain=0;noteRunMiss(currentPackItem.id,index);queueItemAttempt(currentPackItem.id,false);
         const explanation=jikkuri?fullExplanation(currentPackItem):shortExplanation(currentPackItem);
@@ -1868,6 +1939,7 @@
   }
   function advanceJikkuriReview(){
     const review=jikkuriReview;
+    if(review.practicing)activeQuestion=false;
     const restoreFocus=document.activeElement===jikkuriNextButton;
     jikkuriNextButton.hidden=true;
     if(questionIndex+1<questionLimit){
@@ -2149,7 +2221,6 @@
     ended=true;pauseSerial++;pauseResumePending=false;pauseScreen.hidden=true;pauseButton.hidden=true;activeQuestion=false;clearInterval(timer);timer=0;
     for(const b of choiceButtons)b.disabled=true;
     if(mode==='spelling'&&currentWord&&!wordCounted&&questionIndex>=0){countWordMiss();if(!wordCounted){answered++;wordCounted=true;updateScore()}}
-    finalSpellingMissWord=mode==='spelling'&&currentWord&&wordHadError?currentWord:null;
     setProgress(100);$('resultAccessoryToast').hidden=true;$('resultQuizStageToast').hidden=true;$('resultRoomToast').hidden=true;lastBeat=chart.lengthBeats;closeAudio();
     root.dataset.state='results';
     window.StudyFigures?.review(mode==='singlePack'?runItems.slice(0,questionLimit):[],runMistakes);
@@ -2175,6 +2246,7 @@
     $('resultCount').dataset.rate=percent+'%';
     starsBeforeRun=packStars(selectedPack,progressRead);
     totalStarsBeforeRun=totalPackStars(progressRead);
+    $('resultPrizes')?.remove();
     $('resultCampus')?.remove();
     $('resultStickers')?.remove();
     renderResultPackStars(starsBeforeRun,false);
@@ -2202,6 +2274,12 @@
     renderResultGrowth();
     if(lastSaveStatus.ok&&progressRead.ok){
       Campus.result($('resultGrowthPanel'),progressRead.state,campusAtStart);
+      if(prizesAtStart)Wardrobe.result($('resultGrowthPanel'),progressRead.state,prizesAtStart,dyeNames,firstTab=>{
+        if(!selectionAbort&&!starting){
+          window.QuizStage?.detach();
+          openRewards(resultScreen,firstTab);
+        }
+      });
       StudyMotivation.result($('resultGrowthPanel'),progressRead.state,badgesAtStart,async()=>{
         await openMyRecord('resultScreen');
         const album=$('myRecordContent').querySelector('.study-album');
@@ -2236,11 +2314,11 @@
     renderSubjectStorageNote();renderTodayMissionCard();refreshBookButtons();
   }
   function renderTimeoutReview(){
-    const section=$('timeoutReview'),list=$('timeoutReviewList'),spellingMiss=finalSpellingMissWord;
+    const section=$('timeoutReview'),list=$('timeoutReviewList');
     list.replaceChildren();
-    section.hidden=timedOutQuestions.length===0&&!spellingMiss;
+    section.hidden=timedOutQuestions.length===0&&!spellingMisses.length;
     if(section.hidden)return;
-    setText(section.querySelector('h2'),spellingMiss?'最後の語の振り返り':'時間切れの問題の振り返り');
+    setText(section.querySelector('h2'),spellingMisses.length?'つづりの振り返り（'+spellingMisses.length+'語）':'時間切れの問題の振り返り');
     for(let i=0;i<timedOutQuestions.length;i++){
       const entry=timedOutQuestions[i],row=document.createElement('article');row.className='timeout-review-item';
       const title=document.createElement('p');title.className='timeout-review-label';title.textContent=`${i+1}. 時間切れ`;
@@ -2248,9 +2326,9 @@
       const answerText=document.createElement('p');answerText.className='timeout-review-answer';answerText.textContent=`正解: ${entry.answer}`;
       row.append(title,prompt,answerText);list.append(row);
     }
-    if(spellingMiss){
+    for(const {word:spellingMiss,expired,mastered} of spellingMisses){
       const row=document.createElement('article');row.className='timeout-review-item';
-      const title=document.createElement('p');title.className='timeout-review-label';title.textContent='最後の語';
+      const title=document.createElement('p');title.className='timeout-review-label';title.textContent=mastered?'解き直し正解':expired?'時間切れ':'もう一度覚えよう';
       const prompt=document.createElement('p');prompt.className='timeout-review-prompt';prompt.textContent=spellingMiss.meaning||spellingMiss.prompt;
       const answerText=document.createElement('p');answerText.className='timeout-review-answer';answerText.textContent=`正しいつづりは ${spellingMiss.answer}`;
       row.append(title,prompt,answerText);list.append(row);
@@ -2693,7 +2771,7 @@
     }
   }
   syncHomeCharacter();
-  function renderLooks(){
+  function renderLooks(firstTab){
     const expectedGen=window.StudyProgress.currentGen();
     window.Wardrobe.render($('wardrobe'),progressRead.state,async(character,hair,outfit,color,hoodie,pants,accessory,pose)=>{
       const result=await window.StudyProgress.setWardrobe(character,hair,outfit,{expectedGen,color,hoodie,pants,accessory});
@@ -2702,9 +2780,8 @@
       if(StudyProgress.currentGen()!==expectedGen)return false;
       try{localStorage.setItem(CatRoom.poseKey(character,progressRead.state),pose)}catch{return false}
       syncHomeCharacter();syncAccessoryAppearance();
-      if(rewardsReturnScreen===$('catRoomScreen')){renderCatRoom()}
       return true;
-    },{hoodie:REWARD_HOODIES,pants:REWARD_PANTS,accessory:REWARD_ACCESSORIES});
+    },{hoodie:REWARD_HOODIES,pants:REWARD_PANTS,accessory:REWARD_ACCESSORIES},firstTab);
   }
   Campus.init(()=>{
     if(!$('catRoomScreen').hidden){
@@ -2714,10 +2791,10 @@
   });
   $('roomStyle').onclick=()=>{illustratedRoom=!illustratedRoom;renderCatRoom()};
   $('roomWardrobe').onclick=()=>openRewards($('catRoomScreen'));
-  function renderRewardsScreen(){
+  function renderRewardsScreen(firstTab){
     progressRead=window.StudyProgress.read();
     const view=readExperienceTotal();
-    renderLooks();
+    renderLooks(firstTab);
     setText($('rewardsLevelLine'),`勉強 Lv.${view.level}　受験 Lv.${StudyProgress.examView(progressRead.state).level}`);
     renderRewardStages(view);
   }
@@ -2744,14 +2821,18 @@
       }
     }
   }
-  function openRewards(fromScreen){
+  function openRewards(fromScreen,firstTab){
     if(selectionAbort||starting)return;
-    rewardsReturnScreen=fromScreen;fromScreen.hidden=true;rewardsScreen.hidden=false;renderRewardsScreen();rewardsScreen.querySelector('.card').scrollTop=0;pushNav('rewards');resize();
+    rewardsReturnScreen=fromScreen;fromScreen.hidden=true;rewardsScreen.hidden=false;renderRewardsScreen(firstTab);rewardsScreen.querySelector('.card').scrollTop=0;pushNav('rewards');resize();
   }
   function closeRewards(){
     rewardsScreen.hidden=true;
     const target=rewardsReturnScreen||$('subjectScreen');
-    target.hidden=false;rewardsReturnScreen=null;resize();
+    target.hidden=false;rewardsReturnScreen=null;
+    if(target===resultScreen)syncQuizStagePresentation();
+    // A new visitor can join even when the player keeps the current outfit.
+    if(target===$('catRoomScreen'))renderCatRoom();
+    resize();
   }
   function openCatRoom(){
     if(selectionAbort||starting)return;
@@ -3126,7 +3207,7 @@
     pauseSerial++;pauseResumePending=false;pauseAudioViolated=false;pauseResumeExpectedSerial=-1;pauseAudioPromise=Promise.resolve(true);pauseScreen.hidden=true;pauseButton.hidden=true;
     score=combo=bestCombo=answered=wrong=usedWords=questionIndex=0;questionIndex=-1;shownCombo=0;comboEl.classList.remove('combo-pop','combo-break','combo-milestone');
     runToken=null;runXpBefore=null;runLevelBefore=null;retryXpBefore=null;retryLevelBefore=null;unlockedThisRun.clear();timedOutQuestions.length=0;runMissedItemIds.length=0;runMistakes.clear();retryQueue=[];retryQueueIndex=0;retryCorrectCount=0;probeRetryAttemptsQueued=0;clearRetryAdvanceTimer();exitRetryAnswerMode();retryRoundScreen.hidden=true;$('retryExplainPanel').hidden=false;$('retrySummaryPanel').hidden=true;if($('resultRetryWrongButton'))$('resultRetryWrongButton').hidden=true;if($('resultRetryNote'))$('resultRetryNote').hidden=true;if($('resultLevelUpToast'))$('resultLevelUpToast').hidden=true;if($('retryLevelUpToast'))$('retryLevelUpToast').hidden=true;if($('retryRoomToast'))$('retryRoomToast').hidden=true;if($('resultQuizStageToast'))$('resultQuizStageToast').hidden=true;const resultDetailEl=$('resultDetail');if(resultDetailEl)delete resultDetailEl.dataset.qsAcc;if(window.QuizStage)window.QuizStage.detach();feedbackUntil=0;feedback.dataset.kind='';setText(timeoutBadge,'× 時間切れ');timeoutBadge.hidden=true;panel.dataset.timeoutFlash='';$('timeoutReviewList').replaceChildren();$('timeoutReview').hidden=true;
-    currentWord=null;currentPackItem=null;currentCorrect=-1;activeQuestion=false;wordHadError=false;wordCounted=false;finalSpellingMissWord=null;
+    currentWord=null;currentPackItem=null;currentCorrect=-1;activeQuestion=false;wordHadError=false;wordCounted=false;spellingMisses.length=0;
     speedGain=0;songStart=0;songResumeAt=0;songResumeBeat=0;lastBeat=0;answerDeadline=0;wordSlotStart=0;countdownRedBeat=null;countdownYellowBeat=null;countdownCueDeadline=-1;countdownCueBeats.length=0;countdownCueSeconds.length=0;ended=false;lastProgress=-1;silentRun=false;jikkuriHold=false;jikkuriHoldBeat=0;jikkuriHoldGen++;jikkuriResuming=false;jikkuriAudioPromise=Promise.resolve(true);
     setText(question,'—');setText(answer,mode==='spelling'?'正しいつづりを選ぼう':'答えを選ぼう');
     setText(feedback,'');audioNotice.hidden=true;audioNotice.textContent='';clearAnswerReveal();updateScore();setProgress(0);root.dataset.score='0';root.dataset.combo='0';
@@ -3151,6 +3232,7 @@
       const beforeXp=readExperienceTotal();runXpBefore=beforeXp.total;runLevelBefore=beforeXp.level;entranceBefore=window.StudyProgress.entranceTotal(window.StudyProgress.read().state);
       const loadedForMission=window.StudyProgress.read();
       campusAtStart=loadedForMission.ok?StudyProgress.campusView(loadedForMission.state):null;
+      prizesAtStart=loadedForMission.ok?Wardrobe.prizes(loadedForMission.state):null;
       badgesAtStart=new Set(StudyBadges.list(loadedForMission.state).filter(b=>b.earned).map(b=>b.id));
       missionBonusBeforeRun=loadedForMission.ok&&window.StudyProgress.missionProgressView
         ?window.StudyProgress.missionProgressView(loadedForMission.state,window.StudyProgress.localDate()).bonusGranted:false;

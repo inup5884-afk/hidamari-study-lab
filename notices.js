@@ -70,15 +70,20 @@
     const ids=goals.filter(([id,n])=>n<=total||api.storyClear(state,id)).reverse().map(([id])=>id);
     if(level>=3)ids.push('girl');
     ids.push('cat');
+    if(api.encoreFound(state))ids.unshift('takuya');
+    const locked=api.clothingLocks(state);
     for(const id of ids){
       const row=document.createElement('article');
       row.append(DressArt.thumb(id,'hair',0,0),Wardrobe.name(id)+(id==='cat'?' は最初の仲間':' を解放！'));
       const detail=document.createElement('small');
-      detail.textContent=api.storyClear(state,id)?'物語 第'+(api.storyRoster.indexOf(id)+1)+'巻クリア':api.entranceGoals[id]?'入試 '+api.entranceGoals[id]+'問正解':id==='cat'?'スタート':'Lv.3';
+      detail.textContent=id==='takuya'?'ひみつのアンコール':api.storyClear(state,id)?'物語 第'+(api.storyRoster.indexOf(id)+1)+'巻クリア':api.entranceGoals[id]?'入試 '+api.entranceGoals[id]+'問正解':id==='cat'?'スタート':'Lv.3';
       row.append(detail);list.append(row);
       const available=api.wardrobeLevel(state,id,level);
       const line=document.createElement('p');
-      line.textContent=Wardrobe.name(id)+'　'+Object.entries(api.WARDROBE_LEVELS[id]).flatMap(([kind,levels])=>levels.flatMap((n,i)=>i&&n<=available&&(kind!=='outfit'||(api.outfitChoices.includes(i)&&level>=n))?[DressArt.names[id][kind][i]]:[])).join('・');
+      const unlocked=api.outfitChoices.filter(i=>!locked(id,'outfit',i));
+      const styles=Object.entries(api.WARDROBE_LEVELS[id]).flatMap(([kind,levels])=>
+        kind==='outfit'?[]:levels.flatMap((n,i)=>i&&n<=available?[DressArt.names[id][kind][i]]:[]));
+      line.textContent=Wardrobe.name(id)+'　衣装 '+unlocked.length+'/'+api.outfitChoices.length+'着　'+styles.join('・');
       if(line.textContent.trim()!==Wardrobe.name(id))items.append(line);
     }
     for(const prize of [...CatRoom.poses.filter(p=>p.level>1),{name:'キャラギャラリー',level:6}]){

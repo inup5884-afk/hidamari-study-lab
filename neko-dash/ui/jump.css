@@ -144,3 +144,12 @@ canvas.jumpActor{z-index:12;pointer-events:none;background:transparent}
  #sheetBody .jumpEnd .dailyPrize{padding:2px;margin:1px}
  #sheetBody .jumpEnd button{min-height:40px;padding-block:2px}
 }
+
+#jGoal.chase{white-space:pre;line-height:1.12;text-align:center;color:#ba3453;font-size:12px}
+.jumpEnd .jDiff{color:#a32c50;font-weight:bold}
+@media(max-width:360px){
+ .jScore{min-width:0;gap:2px;padding-inline:6px}
+ .jScore img{width:23px}
+ .jScore strong{padding-left:4px;margin-left:2px}
+ .jScore b{font-size:21px}
+}

@@ -123,12 +123,13 @@
   const feel=createTouchFeedback({context:()=>audio,sound:()=>sfxOn&&!simulating,quiet:()=>reducedControl.checked});
   const medalsOf=bits=>'🏅 '+[1,2,4].filter(m=>bits&m).length+'/3';
   let diary,cards,porch,mail;const bestFor=kind=>garden[kind]||0;
-  function gameOpen(type){
+  let lastJump=null;
+  function gameOpen(type,retry=false){
     unlock();state='mini';miniType=type;
     $('yardDialog').hidden=true;yard.hidden=true;report='';newIds=[];
     if(type==='jump'){
       use3D();
-      createSkyJump({stage,garden,icons:miniIcons,feel,nameOf,sfx,quiet:()=>reducedControl.checked,
+      createSkyJump({stage,replay:retry?lastJump:null,garden,icons:miniIcons,feel,nameOf,sfx,quiet:()=>reducedControl.checked,
         finish:jumpFinish,leave:gardenHome});
       return
     }
@@ -149,6 +150,7 @@
   }
   async function jumpFinish(run){
     const {score,chain,burst,hero,boss,flights}=run;
+    lastJump={seed:run.seed,hero,score};
     const earned=Math.min(26,Math.floor(score/10))+(boss?4:0);
     const {previous,extra,news}=await save.update(()=>{
       const previous=garden.jump;
@@ -161,18 +163,21 @@
     state='miniResult';yard.hidden=false;
     const total=earned+extra,levels=[120,360,750];
     const next=levels.find(n=>score<n);
-    const suggestion=score<20?'同じおもちゃが並んだら、ひとつタップ！':
+    const gap=previous+1-score;
+    const suggestion=previous&&gap>0&&gap<=60?'あと'+gap+'点でベスト更新！ '+(gap<=40?'羽の魚は＋40点':'ひと跳びで8こ取ると＋30点'):
+      score<20?'同じおもちゃが並んだら、ひとつタップ！':
       run.hauls?'大漁ボーナス '+run.hauls+'回で ＋'+run.hauls*30+'点！':!flights?'力がたまったら、下のボタンを長押し！':
       !boss?'最後の毛糸玉には、大ジャンプが効くよ！':
       next?'あと'+(next-score)+'点で次の星！':'星3つ！ もっと大きな連鎖に挑戦しよう';
     const record=score>previous&&previous>0;
     sheet(record?'ベスト更新！':'ねこジャンプ', '<section class="jumpEnd"><div class="skyScore">'+
-      portraitOf(hero)+'<div><strong>'+score+'<small> 点</small></strong><div>ベスト '+garden.jump+'点</div></div></div>'+
+      portraitOf(hero)+'<div><strong>'+score+'<small> 点</small></strong><div>ベスト '+garden.jump+'点</div>'+
+      (run.lastScore!=null?'<div class="jDiff">前回比 '+(score>run.lastScore?'＋':'')+(score-run.lastScore)+'点</div>':'')+'</div></div>'+
       '<div class="targets">'+levels.map(n=>'<div class="'+(score>=n?'won':'')+'"><b>★</b>'+n+'点</div>').join('')+'</div>'+
       '<div class="jumpCounts"><span>最高 <b>'+chain+'連鎖</b></span><span>ひと跳び <b>'+burst+'こ</b></span><span>羽の魚 <b>'+run.wings+'匹</b></span></div>'+
       (boss?'<div class="ballWin">大きな毛糸玉をほどいたよ！</div>':'')+
       '<p>'+suggestion+'</p><div class="skyPay">🐟 ＋'+total+'匹</div>'+awardLine(extra,news)+
-      '<button class="sunBtn" data-encore>もう一度ジャンプ！</button><button data-return>お庭にもどる</button></section>');
+      '<button class="sunBtn" data-encore>同じ空でもう一度！</button><button data-return>お庭にもどる</button></section>');
     report=nameOf(hero)+'と'+score+'点！　お魚を'+total+'匹もらったよ';
     feel.chime(3,true,record||boss);sfx('stamp')
   }
@@ -527,7 +532,7 @@
     else if('garden'in d)diary.setTheme(+d.garden);
     else if(b.id==='popMini')gameOpen('pop');
     else if(b.id==='echoMini')gameOpen('echo');
-    else if('encore'in d)gameOpen(miniType);
+    else if('encore'in d)gameOpen(miniType,true);
     else if(b.id==='walkNow'||'repeat'in d)startWalk();
     else if(b.id==='sheetClose'&&dialog.querySelector('[data-return-score]'))mail.back();
     else if(b.id==='sheetClose'||'return'in d)goBack();
@@ -919,7 +924,7 @@
   function syncMotion(){stageDirty=true;requestFrame();screen.setReducedMotion(reducedControl.checked);document.body.classList.toggle('reduced-motion',reducedControl.checked)}
   reducedControl.addEventListener('change',syncMotion);syncMotion();
   async function readJson(path){
-    const response=await fetch(path+(/^(art\/(plush|faces)|ui\/cats)\.json$/.test(path)?'?v=0.18.0':''));
+    const response=await fetch(path+(/^(art\/(plush|faces)|ui\/cats)\.json$/.test(path)?'?v=0.19.0':''));
     if(!response.ok)throw Error(path);
     return response.json();
   }

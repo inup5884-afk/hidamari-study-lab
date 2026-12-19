@@ -1,5 +1,5 @@
 // A self-contained 30-second round. All motion, timeouts and hits use active play time.
-function createSkyJump({stage,garden,icons,feel,nameOf,sfx,quiet,finish,leave}){
+function createSkyJump({stage,replay,garden,icons,feel,nameOf,sfx,quiet,finish,leave}){
   const el=id=>document.getElementById(id);
   const make=(tag,id)=>Object.assign(document.createElement(tag),{id});
   const area=make('section','jumpArea'),sky=make('canvas','skyPaper');
@@ -7,11 +7,15 @@ function createSkyJump({stage,garden,icons,feel,nameOf,sfx,quiet,finish,leave}){
   const art=icons.map(i=>i.toDataURL());
   const clamp=(v,a=0,b=1)=>Math.min(b,Math.max(a,v)),tau=Math.PI*2;
   const ease=v=>{v=clamp(v);return v*v*(3-2*v)};
-  const pick=a=>a[Math.floor(Math.random()*a.length)];
+  // A rematch replays the drop schedule. Wings and art have independent streams.
+  const seed=replay?.seed??Math.floor(Math.random()*4294967296);
+  let state=seed,wingSeed=seed^0x673ca4d9;
+  const random=()=>((state=Math.imul(state,1664525)+1013904223>>>0)/4294967296);
+  const pick=a=>a[Math.floor(random()*a.length)];
   const skills=['毛糸の幅がアップ','ジャンプが早くたまる','金の魚が高得点','ハートで広く集める','ねらうとスロー','鈴のひびきが広がる'];
-  let hero=garden.leader,skill=hero%6;
+  let hero=garden.cats.includes(replay?.hero)?replay.hero:garden.leader,skill=hero%6;
   const friends=[...new Set([hero,...garden.cats])];
-  const run={score:0,chain:0,burst:0,hauls:0,wings:0,hero,boss:false,flights:0};
+  const run={seed,lastScore:replay?.score,score:0,chain:0,burst:0,hauls:0,wings:0,hero,boss:false,flights:0};
   area.setAttribute('aria-label','ねこジャンプ');
   area.innerHTML=`<canvas id="jumpField" tabindex="0" aria-label="空のおもちゃをタップ。キーボードは左右で選んでエンター"></canvas>
   <div id="jumpHud">
@@ -33,7 +37,9 @@ function createSkyJump({stage,garden,icons,feel,nameOf,sfx,quiet,finish,leave}){
   let active=false,paused=false,disposed=false,over=false,exitAsk=false,frame=0,last=performance.now();
   let t=0,clock=0,atEnd=0,nextDrop=.46,lane=0,nextId=0,prevKind=1,repeat=0,beat=0;
   let power=0,limit=6,aim=null,leap=null,land=-2,petAt=-2,petSide=1,faceTo=.1;
-  let wingSide=0;
+  let wingSide=0,cheerAt=-2,surpriseAt=-2;
+  const best=garden.jump||0;
+  const lanes=[];
   let bannerUntil=0,focus=0,keys=false,boss=null;
   const assist=quiet(),rush=pick([4,6,3]);
   const X=x=>cx+(x-195)*s,Y=y=>top+y/460*depth;
@@ -88,53 +94,61 @@ function createSkyJump({stage,garden,icons,feel,nameOf,sfx,quiet,finish,leave}){
     el('jumpScore').textContent=run.score;
     const goal=[120,360,750].find(v=>v>run.score);
     const prev=!goal?750:goal===120?0:goal===360?120:360;
-    el('jGoal').textContent=goal?'★ '+goal:'★★★';
+    const gap=best+1-run.score;
+    const chase=best>0&&gap<=100;
+    const goalEl=el('jGoal');
+    goalEl.textContent=chase?(gap<=0?'新記録！':'更新まで\nあと'+gap+'点'):goal?'★ '+goal:'★★★';
+    goalEl.classList.toggle('chase',chase);
+    if(best&&gap<=0&&gap+n>0){
+      cheerAt=clock;feel.chime(3,true,true);
+      if(!assist)spray(195,32,24,212)
+    }
     el('jStarBar').style.transform='scaleX('+(goal?(run.score-prev)/(goal-prev):1)+')';
-    if(n>=10)feel.spring(el('jumpScore'),.9)
+    if(n>=10&&!assist)feel.spring(el('jumpScore'),.9)
   }
+  let fxSeed=27031;
+  const scatter=()=>((fxSeed=Math.imul(fxSeed,1664525)+1013904223>>>0)/4294967296);
   function add(k,x,y,v=86,scale=1){
-    const o={k,x,y,v,sz:scale,id:++nextId,phase:Math.random()*tau};
+    const o={k,x,y,v,sz:scale,id:++nextId,phase:scatter()*tau};
     targets.push(o);return o
   }
   // Open on a real, guaranteed three-toy chain. The clock waits for the first catch.
   add(1,67,104,76);add(3,184,87,78);add(4,319,108,78);
   add(6,114,224,79);add(6,196,200,79);add(6,276,225,79);
   add(2,48,314,82);add(8,341,311,86,1.15);
-  function spawn(){
-    if(targets.length>20)return;
-    let cols=[37,115,195,275,353];
-    const choices=cols.filter(x=>targets.every(o=>o.y>41||Math.abs(o.x-x)>57));
-    if(!choices.length)return;
-    lane=pick(choices);
+  function spawn(at){
+    // Reserve each lane by scheduled time, independent of what the player collected.
+    const cols=[37,115,195,275,353];
+    lane=pick(cols.filter((x,i)=>lanes[i]==null||at-lanes[i]>.79));
+    lanes[cols.indexOf(lane)]=at;
     if(!repeat){
-      prevKind=pick(t>17&&t<21?[8,8,8,1]:[6,1,1,3,4,2,6,8,2,1,4]);
+      prevKind=pick(at>17&&at<21?[8,8,8,1]:[6,1,1,3,4,2,6,8,2,1,4]);
       repeat=prevKind===8?1:pick([1,2,2,3])
     }
     repeat--;
-    const y=-24,v=79+Math.random()*14+t*.81;
-    add(prevKind,lane+Math.random()*11-5,y,v,prevKind===8?1.13:1)
+    const v=79+random()*14+at*.81;
+    add(prevKind,lane+random()*11-5,-24,v,prevKind===8?1.13:1)
   }
   function popup(x,y,str,col='#b44f2d',big=false){
     if(popups.length>7)popups.shift();
     popups.push({x,y,str,col,big,start:clock})
   }
   // Cosmetic effects never advance the random sequence for drops.
-  let fxSeed=27031;
-  const scatter=()=>((fxSeed=Math.imul(fxSeed,1664525)+1013904223>>>0)/4294967296);
+
   const sparkleColors=['#fffcb3','#ffffff','#ff88a1','#ffe349','#9ffff1'];
-  function spray(x,y,n,range=115){
+  function spray(x,y,n,range=115,start=clock){
     const size=assist?2:n;
     for(let j=0;j<size&&sparks.length<106;j++){
       const a=scatter()*tau,speed=(.28+scatter())*range;
       sparks.push({x,y,vx:Math.cos(a)*speed,vy:Math.sin(a)*speed-70,
-        col:sparkleColors[Math.floor(scatter()*5)],start:clock,ttl:.3+scatter()*.3,r:2+scatter()*6})
+        col:sparkleColors[Math.floor(scatter()*5)],start,ttl:.3+scatter()*.3,r:2+scatter()*6})
     }
   }
   function linkable(a,b){return a.k===b.k&&Math.hypot(a.x-b.x,a.y-b.y)<121}
   function collect(seeds,jump=false){
     if(!seeds.length)return;
     // Flood from the tapped toy. Let hit bells and yarn trigger one another, once per object.
-    const set=new Set(seeds),queue=[...set];
+    const set=new Set(seeds),queue=[...set],depths=new Map(queue.map(o=>[o,0]));
     for(let i=0;i<queue.length;i++){
       const a=queue[i];
       for(const b of targets){
@@ -144,7 +158,9 @@ function createSkyJump({stage,garden,icons,feel,nameOf,sfx,quiet,finish,leave}){
           a.k===6&&Math.abs(a.y-b.y)<(skill===0?54:35)||
           a.k===3&&distance<(skill===3?147:97)){
           queue.push(b);set.add(b);
-          ribbons.push({a,b,start:clock})
+          const level=depths.get(a)+1;
+          depths.set(b,level);
+          if(!assist)ribbons.push({a,b,start:clock+Math.min(4,level-1)*.054})
         }
       }
     }
@@ -152,9 +168,12 @@ function createSkyJump({stage,garden,icons,feel,nameOf,sfx,quiet,finish,leave}){
     for(const o of queue){
       value+=o.k===8?(skill===2?10:7):2;
       targets.splice(targets.indexOf(o),1);
-      bursts.push({...o,start:clock});
-      spray(o.x,o.y,o.k===8?12:6);
-      if(o.k===4||o.k===6||o.k===3)waves.push({...o,start:clock})
+      const start=clock+(assist?0:.054*Math.min(5,depths.get(o)));
+      if(!assist){
+        bursts.push({...o,start});
+        if(o.k===4||o.k===6||o.k===3)waves.push({...o,start})
+      }
+      spray(o.x,o.y,o.k===8?12:6,115,start)
     }
     const n=set.size,first=seeds[0];
     run.chain=Math.max(n,run.chain);
@@ -167,14 +186,18 @@ function createSkyJump({stage,garden,icons,feel,nameOf,sfx,quiet,finish,leave}){
       power=Math.min(limit,power+n);
       if(power!==old)gauge();
       if(power===limit&&old<limit){
-        wingSide=pick([-1,1]);
+        wingSeed=Math.imul(wingSeed,1664525)+1013904223>>>0;
+        wingSide=wingSeed<2147483648?-1:1;
         feel.chime(2,true,true);
         if(!boss)show(run.flights?'8こまとめて取ると ＋30点！':'力が満タン！ 下のボタンを長押し',1.52,'gold')
       }
     }
     updateScore(value);
     popup(first.x,first.y,(n>1?n+'連鎖  ':'')+'+'+value,jump?'#b34aa4':n>1?'#bb481e':'#266b91',n>1);
-    if(n>1||first.k===8)feel.note(784,.053,.26,1.07,.075)
+    if(n>=3){
+      cheerAt=clock;
+      [659,784,988,1175,1568].slice(0,Math.min(n,5)).forEach((hz,i)=>feel.note(hz,.048,.22,1.01,.052*i))
+    }else if(n>1||first.k===8)feel.note(784,.053,.26,1.07,.075)
   }
   function hitBall(n){
     if(!boss)return;
@@ -182,7 +205,7 @@ function createSkyJump({stage,garden,icons,feel,nameOf,sfx,quiet,finish,leave}){
     updateScore(n);spray(boss.x,boss.y,8);
     feel.note(216+47*(8-boss.hp),.104,.18,.64);
     if(boss.hp){gauge();return}
-    run.boss=true;
+    run.boss=true;cheerAt=clock;
     popup(boss.x,boss.y,'ほどけた！ +24','#bf4c82',true);
     updateScore(24);
     spray(boss.x,boss.y,55,310);
@@ -277,7 +300,7 @@ function createSkyJump({stage,garden,icons,feel,nameOf,sfx,quiet,finish,leave}){
     }
     if(v===1){
       if(a.n>=8){
-        run.hauls++;updateScore(30);
+        run.hauls++;cheerAt=clock;updateScore(30);
         popup(195,329,'大漁！ '+a.n+'こ ＋30','#af315a',true);
         feel.chime(2,true,true);spray(195,345,24,210)
       }else if(a.n)popup(195,344,a.n+'こキャッチ！','#b03263',true);
@@ -312,7 +335,7 @@ function createSkyJump({stage,garden,icons,feel,nameOf,sfx,quiet,finish,leave}){
         if(o.y>458)targets.splice(i,1)
       }
       if(t>=nextDrop&&t<25){
-        spawn();nextDrop=t+(t>17&&t<21?.205:t<7?.43:.342)
+        spawn(nextDrop);nextDrop+=nextDrop>17&&nextDrop<21?.205:nextDrop<7?.43:.342
       }
       if(prev<9&&t>=9){
         const line=rush===6?'毛糸で横いちれつキャッチ！':rush===3?'ハートが大集合！':'鈴を鳴らして大れんさ！';
@@ -325,7 +348,7 @@ function createSkyJump({stage,garden,icons,feel,nameOf,sfx,quiet,finish,leave}){
       }
       if(prev<24&&t>=24)show('もうすぐ大きな毛糸玉！',1);
       if(prev<25&&t>=25){
-        boss={x:195,y:182,hp:8,hit:-1};gauge();
+        surpriseAt=clock;boss={x:195,y:182,hp:8,hit:-1};gauge();
         targets.splice(0,targets.length);
         show('毛糸玉を連打！ 大ジャンプも効くよ',5,'boss');
         feel.note(262,.09,.47,.52);feel.note(392,.12,.43,.74,.14)
@@ -437,7 +460,15 @@ function createSkyJump({stage,garden,icons,feel,nameOf,sfx,quiet,finish,leave}){
   function segment(x,y,x2,y2,width,color){
     g.strokeStyle=color;g.lineWidth=width;g.beginPath();g.moveTo(x,y);g.lineTo(x2,y2);g.stroke()
   }
+  // Emotes only drive the rig and sparkles, never the catch radius or flight.
+  function reaction(){
+    const age=clock-cheerAt;
+    const cheer=assist||aim||leap?0:Math.sin(Math.PI*clamp(age/.56));
+    const surprise=assist?0:Math.sin(Math.PI*clamp((clock-surpriseAt)/.43));
+    return {cheer,surprise,tilt:[.18,-.22,.11,-.14,.23,-.18][skill]*cheer}
+  }
   function drawHero(){
+    const mood=reaction();
     const a=leap?clamp((t-leap.start)/.84):0;
     const pos=leap?pathAt(leap.to,leap.q,a):null;
     const lift=pos?.lift||0,k=clock-petAt;
@@ -445,18 +476,25 @@ function createSkyJump({stage,garden,icons,feel,nameOf,sfx,quiet,finish,leave}){
     const desired=aim?aim.to:leap?leap.to:null;
     const look=desired===null?faceTo*clamp(1-k)+.11*Math.sin(clock*3):(desired-195)/140;
     const squat=assist?0:aim?.86*strength():Math.sin(Math.PI*clamp((clock-land)/.22));
-    const y=pos?Y(pos.y)+petSize*.5:base-petSize*.088*hop;
+    const y=pos?Y(pos.y)+petSize*.5:base-petSize*(.088*hop+.053*mood.cheer+.043*mood.surprise);
     const x=pos?X(pos.x):cx+look*7*hop;
     const size=petSize*(1-.21*lift);
     if(actor){
       actor.paint({id:hero,wear:garden.wear-3,w,h,x,y,size,t:assist?.45:clock,look:assist?0:look,squat,fly:assist?0:lift,
-        reach:hop,spin:petSide*hop,joy:k<.308||over?1:0})
+        ...mood,reach:hop,spin:petSide*hop,joy:k<.308||over||mood.cheer>.15?1:0})
     }else{
       const img=portraits[hero];
       if(img.naturalWidth)g.drawImage(img,x-size*.568,y-size*1.127,size*1.136,size*1.136);
       if(pin?.naturalWidth){
         const cap=[5,8,11].includes(garden.wear);
         g.drawImage(pin,x-size*(cap?.2:.37),y-size*(cap?1.16:1.06),size*.39,size*.39)
+      }
+    }
+    if(mood.cheer>.02){
+      for(const side of [-1,1]){
+        const dx=side*size*(.42+.15*mood.cheer);
+        shine(x+dx,y-size*(side>0?.68:.53),size*.105*mood.cheer,'#ffbf32');
+        shine(x+dx,y-size*(side>0?.68:.53),size*.062*mood.cheer,'white')
       }
     }
     if(leap&&!assist){
@@ -580,11 +618,17 @@ function createSkyJump({stage,garden,icons,feel,nameOf,sfx,quiet,finish,leave}){
     function fx(list,life,paintOne){
       for(let j=list.length-1;j>=0;j--){
         const o=list[j],v=(at-o.start)/(o.ttl||life);
+        if(v<0&&list!==bursts)continue;
         if(v>=1){list.splice(j,1);continue}
-        g.save();g.globalAlpha=1-v;paintOne(o,v);g.restore()
+        g.save();g.globalAlpha=1-clamp(v);paintOne(o,clamp(v));g.restore()
       }
     }
-    fx(ribbons,.29,({a,b})=>segment(X(a.x),Y(a.y),X(b.x),Y(b.y),7*s,'#fffdd5'));
+    fx(ribbons,.29,({a,b},v)=>{
+      const f=ease(v*4),x=X(a.x+(b.x-a.x)*f),y=Y(a.y+(b.y-a.y)*f);
+      segment(X(a.x),Y(a.y),x,y,10*s,'#ffc445');
+      segment(X(a.x),Y(a.y),x,y,5*s,'#fffde0');
+      shine(x,y,16*s,'#fff')
+    });
     if(!assist){
       fx(waves,.32,(o,f)=>{
         const x=X(o.x),y=Y(o.y),r=(1-(1-f)**3)*s;
@@ -605,7 +649,15 @@ function createSkyJump({stage,garden,icons,feel,nameOf,sfx,quiet,finish,leave}){
     });
     fx(popups,.79,(o,v)=>{
       g.globalAlpha=clamp(3-3*v);
-      label(o.str,X(o.x),Math.max(top+25,Y(o.y)-10-47*ease(v)),clamp((o.big?23:19)*s,15,29),o.col)
+      let px=X(o.x),py=Math.max(top+25,Y(o.y)-10-47*ease(v));
+      if(leap){
+        const cat=pathAt(leap.to,leap.q,clamp((t-leap.start)/.84));
+        const x=X(cat.x),y=Y(cat.y);
+        if(Math.abs(px-x)<petSize*.88&&Math.abs(py-y)<petSize*.56){
+          px=x+(x>=cx?-1:1)*Math.min(strip*.37,petSize*.93+22)
+        }
+      }
+      label(o.str,px,py,clamp((o.big?23:19)*s,15,29),o.col)
     })
   }
   function loop(now){
@@ -617,6 +669,7 @@ function createSkyJump({stage,garden,icons,feel,nameOf,sfx,quiet,finish,leave}){
     if(disposed)return;
     paint();frame=requestAnimationFrame(loop)
   }
-  resize();pickHero();show('30秒で 120点をめざそう！',Infinity);
+  resize();pickHero();updateScore(0);
+  show(replay?'同じ順番で再挑戦！ 前回 '+replay.score+'点':best?'ベスト '+best+'点をこえよう！':'30秒で 120点をめざそう！',Infinity);
   field.focus({preventScroll:true});frame=requestAnimationFrame(loop)
 }

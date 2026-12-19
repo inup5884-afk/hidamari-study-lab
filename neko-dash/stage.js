@@ -127,7 +127,7 @@ const baseFur=fleece(0),previewFur=fleece(0,false),layers=[.21,.45,.73,1].map(k=
 
 
 const names=['Ginger','Snow','Cocoa','Calico','Misty','Tux'];
-const file=await loader.loadAsync('cats.glb?v=0.18.0');
+const file=await loader.loadAsync('cats.glb?v=0.19.0');
 const smile=await new THREE.TextureLoader().loadAsync('art/smile.webp');
 smile.flipY=false;smile.generateMipmaps=false;smile.minFilter=THREE.LinearFilter;
 const throat=new THREE.MeshBasicMaterial({color:new THREE.Color(0x853a50).convertSRGBToLinear()});
@@ -655,15 +655,15 @@ function skyActor(){
    c.head.position.y=1.86+.042*fly+.016*Math.sin(5*t)-.07*squat;
    c.head.rotation.x=-.125-.148*fly+.035*Math.cos(4.8*t)+.10*squat;
    c.head.rotation.y=.24*look;
-   pose(c,joy>.09?2:fly>.47?3:Math.cos(2.15*t)>.995?6:0);
-   c.head.rotation.z+=.082*look+.041*Math.sin(t*2.35);
-   c.tail.rotation.set(.055*Math.cos(t*3),-.29,-.03+.2*Math.sin(4*t));
+   pose(c,m.surprise>.16?3:joy>.09?2:fly>.47?3:Math.cos(2.15*t)>.995?6:0);
+   c.head.rotation.z+=m.tilt+.082*look+.041*Math.sin(t*2.35);
+   c.tail.rotation.set(.055*Math.cos(t*3),-.29,-.03+.2*Math.sin(4*t)+m.cheer*.46);
    c.curls[0].rotation.z=.22*Math.sin(4*t-.58);
    c.curls[1].rotation.set(.16*Math.sin(4*t),0,.32*Math.cos(4*t-1.4));
    c.bow.rotation.set(.25*fly,0,.09*Math.sin(t*6)-.19*look*fly);
    for(let j=0;j<4;j++){
      const side=j===0||j===3?-1:1,front=j<2;
-     const v=front?Math.max(fly,side*spin>0?reach:.23*reach):fly;
+     const v=front?Math.max(fly,m.cheer*(m.id%3===0?1:side*m.tilt>0?1:.54),m.surprise*.63,side*spin>0?reach:.23*reach):fly;
      c.legs[j].rotation.set(front?-.12*squat-v*(1.32+.37*fly):.68*v+.21*squat,0,side*v*(front?.41:.17),'ZXY');
      c.legs[j].scale.set(1,1-.075*squat,1);
      c.wrists[j].rotation.set(front?-.19*v:.42*v,0,-side*.12*v)

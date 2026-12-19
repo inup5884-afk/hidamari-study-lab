@@ -228,6 +228,7 @@
       svg('path',{d:'M-20 32 Q0 47 20 32',fill:'none',stroke:'#aa8385','stroke-width':1.6,opacity:.8}));
     face.setAttribute('data-head','');
     face.setAttribute('transform','translate(260 '+chin+') rotate('+angle+') scale('+scale+') translate(-260 -350)');
+    neck.setAttribute('data-neck','');
     view.append(neck,face);
   }
   // Keep the same atlas, clothing, pose and dye filters in every 2D view.
@@ -237,8 +238,11 @@
   }
   function thumb(id,kind,i,color,hair=0,pick){
     if(kind==='outfit'){
-      const outfit=draw(id,hair,i,'stand',color,{...pick,accessory:'none'});
-      outfit.setAttribute('viewBox','76 280 368 424');
+      // Show the garment, without the current hairstyle, hat or shoes
+      // spilling into the tile. Match the full-length WebP thumbnails.
+      const outfit=draw(id,0,i,'stand',0,{accessory:'none'});
+      outfit.querySelectorAll('[data-head],[data-neck]').forEach(part=>part.remove());
+      outfit.setAttribute('viewBox','0 257 520 450');
       return outfit;
     }
     const el=svg('svg',{viewBox:'0 0 520 470','aria-hidden':'true'});
@@ -383,6 +387,134 @@
     const model=i>=125?'u':id==='cat'||friends.get(id)?.boy?'b':'g';
     return 'home/looks/'+model+i+'.webp';
   }
+  // Clip only the old shoes. The garment, both dyes and the leg sections
+  // share this clip, while the replacement shoes remain outside it.
+  function changeShoes(body,shoe,feet,outline,underlay){
+    const key='ankle-'+(++serial);
+    const clip=svg('clipPath',{id:key});
+    clip.append(svg('path',{d:outline,'clip-rule':'evenodd'}));
+    const legs=svg('g',{'clip-path':'url(#'+key+')'});
+    legs.append(...body.children);
+    body.append(clip);
+    if(underlay)body.append(underlay);
+    body.append(legs,Boutique.shoes(svg,shoe,feet));
+  }
+  function socks(feet,depth=.84){
+    const pair=svg('g');
+    const rib=gradient(pair,'linearGradient',[[0,'#b6a8ad'],[.42,'#fffaf6'],[.72,'#f6efed'],[1,'#bfabb3']]);
+    feet.forEach(([x,y,w,angle=0],i)=>{
+      const side=i?-1:1;
+      const foot=svg('g',{transform:'translate('+x+' '+y+') rotate('+angle+') scale('+(side*w/100)+' '+w/100+')'});
+      const top=-100*depth;
+      foot.append(svg('path',{d:'M-12 '+top+'H36L32 -24H-9Z',fill:rib,stroke:'#5c4855','stroke-width':2.4}),
+        svg('path',{d:'M-10 '+(top+11)+'Q10 '+(top+16)+' 34 '+(top+11),fill:'none',stroke:'#91818e','stroke-width':2}));
+      pair.append(foot);
+    });
+    return pair;
+  }
+  function costumeShoes(source,shoe,fit){
+    const [,,,center,gap,cuff]=fit;
+    const w=Math.max(67,Math.min(95,gap*2+9));
+    const feet=[-1,1].map(side=>[center+side*(w/2+1),447,w]);
+    const group=svg('g');
+    source.before(group);group.append(source);
+    group.id=source.id;source.id=group.id+'-top';
+    const contour=cuff>400?
+      'M0 0V450H'+(center-87)+'L'+(center-77)+' '+cuff+'H'+(center+77)+'L'+(center+87)+' 450H360V0Z':
+      'M0 0V'+cuff+'H360V0Z';
+    changeShoes(group,shoe,feet,contour,socks(feet,(454-cuff)/w));
+  }
+  function originalShoes(body,shoe,girl,pose,local,extension,inverse){
+    const seated=pose==='sit'||pose==='read';
+    // These coordinates belong to each original pose atlas, before the
+    // portrait scale, width correction and (for the boys) trouser extension.
+    const layer=svg('g',{transform:local});
+    const art=svg('g',{transform:inverse});
+    art.append(...body.children);layer.append(art);body.append(layer);
+    if(seated&&!girl){
+      const cx=pose==='read'?310:318;
+      const feet=[[cx-71,568,138],[cx+71,568,138]];
+      const cushion=svg('g');
+      const shade=gradient(cushion,'linearGradient',[[0,'#c57a6d'],[.62,'#ffc4a2'],[1,'#b36f63']],{x1:0,x2:0,y1:0,y2:1});
+      const knit=gradient(cushion,'linearGradient',[[0,'#322938'],[.48,'#4d414c'],[.8,'#332b39'],[1,'#170f19']]);
+      cushion.append(svg('rect',{x:cx-138,y:378,width:276,height:204,fill:shade}),socks(feet,1.17));
+      for(const side of [-1,1]){
+        const ankle=svg('g',{transform:'translate('+(cx+side*65)+' 416) rotate('+(side*7)+')'});
+        ankle.append(svg('path',{d:'M-64 -45V5Q-65 24 -50 30L-49 46Q-8 61 49 45L50 31Q64 21 64 0V-45',fill:knit,stroke:'#211923','stroke-width':4}),
+          svg('path',{d:'M-50 31Q0 44 50 31',fill:'none',stroke:'#211923','stroke-width':3}));
+        cushion.append(ankle);
+      }
+      changeShoes(layer,shoe,feet,
+        'M0 0H627V599H0Z M'+(cx-134)+' 578V437Q'+(cx-132)+' 370 '+cx+' 399Q'+(cx+132)+' 370 '+(cx+134)+' 437V578Z',cushion);
+    }else if(seated){
+      const feet=[[382,872,130],[514,872,130]];
+      changeShoes(layer,shoe,feet,'M0 0H887V887H0Z M316 743H581V884H316Z',socks(feet,1.13));
+    }else if(girl&&pose==='wave'){
+      const feet=[[277,635,96],[437,451,93,-72]];
+      changeShoes(layer,shoe,feet,'M0 0H627V392H378Q384 450 335 471L335 563H0Z',socks(feet,.93));
+    }else{
+      const cx=girl?315:pose==='wave'?311:320;
+      const foot=girl?625:612+extension;
+      const width=girl?90:136;
+      const feet=[-1,1].map(side=>[cx+side*(width/2+1),foot,width]);
+      changeShoes(layer,shoe,feet,'M0 0H627V'+(foot-(girl?64:84))+'H0Z',socks(feet));
+    }
+  }
+  function waveSleeve(view,body,defs,key,fit){
+    const [seam,x,y,,,,bare]=fit;
+    const edge='M'+seam+' 137Q'+seam+' '+(y-18)+' '+x+' '+y;
+    const cut=svg('clipPath',{id:key+'-arm'});
+    cut.append(svg('path',{d:edge+'H360V460H0V0H360V83L'+seam+' 128Z'}));
+    defs.append(cut);
+    body.append(svg('use',{href:'#'+key,'clip-path':'url(#'+cut.id+')'}),
+      svg('path',{d:edge,fill:'none',stroke:'#493344','stroke-width':2.5}));
+    // Take just the hand from the waving pose. Draw the elbow in the same
+    // fabric as the raised sleeve, with a separate path for bare forearms.
+    const arm=svg('g',{transform:body.getAttribute('transform')+' translate('+seam+' 0)','data-wave':''});
+    const palm=svg('clipPath',{id:key+'-palm'});
+    palm.append(svg('path',{d:'M1073 84V32H1169V111H1129Q1091 113 1073 84Z'}));
+    defs.append(palm);
+    const skin=gradient(defs,'linearGradient',[[0,'#ffdfce'],[.58,'#ffecdd'],[1,'#e4a08a']]);
+    const sleeve=bare?'M-4 112Q2 121 19 127L37 85Q51 95 66 98Q64 127 45 153Q28 174 0 158':
+      'M-8 108Q3 118 13 122L32 80Q45 94 72 101Q72 137 49 162Q30 188 -5 167';
+    const cloth=svg('clipPath',{id:key+'-sleeve'});
+    cloth.append(svg('path',{d:sleeve+(bare?'L-6 147Z':'L-13 157Z')}));defs.append(cloth);
+    const textile=svg('g',{'clip-path':'url(#'+cloth.id+')'});
+    if(bare)textile.append(svg('rect',{x:-16,y:76,width:94,height:105,fill:skin}));
+    else {
+      textile.append(svg('use',{href:'#'+key,transform:'translate(31 130) scale(1.85) translate(-'+(seam-12)+' -115)'}));
+      const shade=gradient(defs,'linearGradient',[[0,'#251326',.28],[.5,'#fff',.08],[1,'#210f20',.4]],{x1:0,y1:0,x2:.35,y2:1});
+      textile.append(svg('path',{d:sleeve,fill:shade}),
+        svg('path',{d:'M28 89Q43 103 72 110 M13 122L12 146L19 131',stroke:'#35283a','stroke-opacity':.55,'stroke-width':2.5,fill:'none'}));
+    }
+    arm.append(svg('image',{href:'home/pose-bodies.webp',width:1254,height:1254,transform:'translate(52 91) scale(.83) translate(-1104 -96)','clip-path':'url(#'+palm.id+')'}),
+      textile,svg('path',{d:sleeve,fill:'none',stroke:'#452d3b','stroke-width':2.6,'stroke-linecap':'round'}));
+    view.append(arm);
+  }
+  // Bare knees and elbows must not be tinted by a cloth dye. Hem heights
+  // are in the native outfit sheet, before any seated or portrait transform.
+  const shortHem={
+    b16:268,b21:279,b22:282,b27:280,b51:284,b56:280,b57:269,b62:267,b63:257,
+    b70:217,b71:215,b74:245,b75:252,b76:240,b77:222,b80:262,
+    g2:220,g3:203,g5:231,g7:231,g21:230,g22:276,g27:228,g33:328,g36:248,g38:251,
+    g41:248,g50:226,g51:224,g54:234,g55:244,g56:231,g57:228,g58:223,g60:252,
+    g62:223,g63:222,g65:217,g67:221,g70:212,g71:215,g74:221,g75:235,g76:212,g77:220,
+    g80:219,g81:220,g83:228,g84:215,g85:225,g86:231,g88:228,g89:254,g96:200,
+    g101:225,g102:231,g103:226,g115:212,g116:210,g117:222,g121:230,g122:210,g123:223,
+    u136:298,u146:320,u147:325,u148:311,u151:298,u152:325,u153:307,u163:310,u164:316,
+    u167:278,u169:278,u170:289,u172:306,u199:290
+  };
+  function protectEdges(mask,model,fit){
+    const [seam,,,,,cuff,bare]=fit;
+    for(const cx of [53,307])mask.append(svg('ellipse',{cx,cy:222,rx:66,ry:61,fill:'black'}));
+    if(bare){
+      const inset=Math.min(133,369-seam);
+      const d='M0 75H'+inset+'L'+(inset-4)+' 158L116 233V250H0Z';
+      mask.append(svg('path',{d,fill:'black'}),svg('path',{d,fill:'black',transform:'translate(360 0) scale(-1 1)'}));
+    }
+    if(CostumeTailCuts[model])mask.append(svg('path',{d:CostumeTailCuts[model],fill:'black'}));
+    mask.append(svg('rect',{y:shortHem[model]||cuff,width:360,height:460,fill:'black'}));
+  }
   // Paper doll sets share a 360 x 460 canvas. The collar is at (180,13).
   function costume(id,p,girl,pose,frame){
     const large=frame==='portrait',seated=pose==='sit'||pose==='read';
@@ -394,20 +526,28 @@
       transform:'translate(260 '+anchor+') scale('+scale+') translate(-180 -13)'});
     const key='look-'+(++serial);
     const source=svg('g',{id:key,'data-tail':id});
-    source.append(svg('image',{href:outfitFile(id,p.outfit),width:360,height:460}));
+    const file=outfitFile(id,p.outfit),model=file.split('/').pop().split('.')[0];
+    const fit=CostumeFit[model];
+    source.append(svg('image',{id:key+'-base',href:file,width:360,height:460}));
     const defs=svg('defs');
     defs.append(source);view.append(defs,body);
+    if(model==='u225'){
+      // The atlas has a sliver of the neighbouring tile at x=12..14.
+      const trim=svg('clipPath',{id:key+'-trim'});
+      trim.append(svg('rect',{x:18,y:0,width:342,height:460}));
+      defs.append(trim);source.setAttribute('clip-path','url(#'+trim.id+')');
+    }
     // Preserve the drawing's ink, highlights and embroidery under the two dyes.
     for(const kind of ['hoodie','pants']){
       const hex=tones[p[kind]];
       if(!hex)continue;
       const fid=key+kind,mask=svg('mask',{id:fid+'-mask',maskUnits:'userSpaceOnUse',x:0,y:0,width:360,height:460});
+      const waist=shortHem[model] ? .32 : .4;
       const fade=gradient(defs,'linearGradient',kind==='hoodie'?
-        [[0,'white'],[.34,'white'],[.47,'black'],[1,'black']]:
-        [[0,'black'],[.36,'black'],[.49,'white'],[.78,'white'],[.91,'black'],[1,'black']],{x1:0,x2:0,y1:0,y2:1});
+        [[0,'white'],[waist-.06,'white'],[waist+.06,'black'],[1,'black']]:
+        [[0,'black'],[waist-.04,'black'],[waist+.07,'white'],[.78,'white'],[.91,'black'],[1,'black']],{x1:0,x2:0,y1:0,y2:1});
       mask.append(svg('rect',{width:360,height:460,fill:fade}));
-      // Leave space for the hands and curled tail on either side of the waist.
-      for(const cx of [53,307])mask.append(svg('ellipse',{cx,cy:224,rx:62,ry:73,fill:'black'}));
+      protectEdges(mask,model,fit);
       const filter=svg('filter',{id:fid,'color-interpolation-filters':'sRGB'});
       filter.append(svg('feColorMatrix',{type:'saturate',values:0.23}));
       const curves=svg('feComponentTransfer');
@@ -418,28 +558,22 @@
       filter.append(curves);
       const paint=svg('g',{'data-cloth':kind,mask:'url(#'+mask.id+')'});
       paint.append(svg('use',{href:'#'+key+'-base',filter:'url(#'+fid+')',opacity:.84}));
-      source.firstChild.id=key+'-base';
       defs.append(mask,filter);source.append(paint);
     }
-    if(p.fur||p.outfit>=195){
-      const model=outfitFile(id,p.outfit).split('/').pop().split('.')[0];
+    if(p.fur||p.outfit>=195||seated){
       Salon.hideTail(source,CostumeTailCuts[model],0,0,svg);
-      Salon.tail(view,p.fur||(girl?3:2),anchor,bottom,false,seated,svg,p.furCharm);
+      Salon.tail(view,p.fur||(p.outfit>=195&&!girl?2:3),anchor,bottom,false,seated,svg,p.furCharm);
     }
+    if(p.extra?.shoe)costumeShoes(source,p.extra.shoe,fit);
     if(seated){
       body.append(svg('rect',{x:27,y:101,width:306,height:136,rx:45,fill:'#986244',stroke:'#563d37','stroke-width':5}),
         svg('rect',{x:16,y:197,width:328,height:51,rx:24,fill:'#da9470',stroke:'#563d37','stroke-width':5}));
       for(const x of [39,293])body.append(svg('rect',{x,y:246,width:28,height:104,rx:9,fill:'#956142',stroke:'#563d37','stroke-width':4}));
-      for(const [y,h,to,sy] of [[0,181,0,1],[180,121,180,.4],[300,160,228,.91]]){
+      for(const [y,h,to,sy] of [[0,181,0,1],[180,121,180,.4],[300,160,228,135/147]]){
         const part=svg('svg',{x:0,y:to,width:360,height:h*sy,viewBox:'0 '+y+' 360 '+h,preserveAspectRatio:'none',overflow:'hidden'});
         part.append(svg('use',{href:'#'+key}));body.append(part);
       }
-    }else if(pose==='wave'){
-      const cut=svg('clipPath',{id:key+'-arm'});
-      cut.append(svg('path',{d:'M0 0H360V88L256 123L245 215L253 246L360 292V460H0Z'}));
-      defs.append(cut);
-      body.append(svg('use',{href:'#'+key,'clip-path':'url(#'+cut.id+')'}));
-    }else body.append(svg('use',{href:'#'+key}));
+    }else if(pose!=='wave')body.append(svg('use',{href:'#'+key}));
     if(pose==='read'){
       const book=svg('g',{transform:'translate(180 183)',stroke:'#603f35','stroke-width':4,'stroke-linejoin':'round'});
       book.append(svg('path',{d:'M0 -28Q-40 -56 -105 -51L-96 38Q-30 37 0 57Q30 37 96 38L105 -51Q40 -56 0 -28Z',fill:'#fff4ce'}),
@@ -452,19 +586,7 @@
       [20*scale,11*scale,22*scale]);
     if(p.accessory&&p.accessory!=='none')Wearables.equip(view,view.querySelector('[data-head]'),p.accessory,id,anchor,scale*(girl?.73:.61),girl,'stand',svg);
     if(pose==='wave'){
-      // Reuse the original raised hand, above the hair and the costume sleeve.
-      const arm=svg('g',{transform:body.getAttribute('transform'),'data-wave':''});
-      const edge=svg('clipPath',{id:key+'-cuff'});
-      edge.append(svg('path',{d:'M1026 134L1056 100L1064 22H1175V130L1140 146Q1136 205 1076 230L1042 229Z'}));
-      const raised=svg('g',{transform:'translate(238 38) scale(.78) translate(-1026 -30)'});
-      raised.append(edge,svg('image',{href:'home/pose-bodies.webp',width:1254,height:1254,'clip-path':'url(#'+edge.id+')'}));
-      const sleeve=svg('path',{d:'M240 118Q252 103 264 98L277 79Q294 98 320 99Q326 122 305 147Q279 178 241 173Z'});
-      const cuff=svg('clipPath',{id:key+'-textile'});
-      cuff.append(sleeve);defs.append(cuff);
-      const textile=svg('g',{'clip-path':'url(#'+cuff.id+')'});
-      textile.append(svg('use',{href:'#'+key,transform:'translate(133 25)',opacity:.93}));
-      arm.append(raised,textile,svg('path',{d:'M277 79Q294 98 320 99Q326 122 305 147Q279 178 241 173',fill:'none',stroke:'#4b3441','stroke-width':2.5}));
-      view.append(arm);
+      waveSleeve(view,body,defs,key,fit);
       view.append(svg('path',{d:'M428 214l24 -29 M440 238l39 -12 M445 263l29 9',fill:'none',stroke:'#eb9940','stroke-width':10,'stroke-linecap':'round'}));
     }
     Boutique.body(view,id,p,pose,anchor,large,svg);
@@ -531,6 +653,8 @@
       const hand=svg('g',{transform:fit,'clip-path':'url(#'+key+')'});
       hand.append(svg('use',{href:'#'+clothes.id}));view.append(clip,hand);
     }
+    if(p.extra?.shoe)originalShoes(body,p.extra.shoe,girl,pose,local,extension,
+      'translate('+cx+' '+top+') scale('+(1/scale)+') translate(-260 '+(-anchor)+')');
     Boutique.body(view,id,p,pose,anchor,large,svg);
     if(large)finishPortrait(view,girl,pose,anchor+scale*bodyHeight);
     return revealTogether(view);

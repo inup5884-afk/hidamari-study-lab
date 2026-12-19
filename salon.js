@@ -183,13 +183,18 @@
   function hideTail(node,d,x,y,svg){
     if(!d)return;
     const key='tail-cut-'+(++serial);
-    const clip=svg('clipPath',{id:key});
-    clip.append(svg('path',{d:'M-10 -10H1800V1800H-10Z '+d,transform:'translate('+x+' '+y+')','clip-rule':'evenodd'}));
     if(node.tagName==='g'){
-      node.before(clip);
-      node.setAttribute('clip-path','url(#'+key+')');
+      // Allow for the anti-aliased ink outside the traced fur. Otherwise
+      // the old tail leaves a dotted outline when a new tail is worn.
+      const mask=svg('mask',{id:key,maskUnits:'userSpaceOnUse',x:0,y:0,width:360,height:460});
+      mask.append(svg('rect',{width:360,height:460,fill:'white'}),
+        svg('path',{d,fill:'black',stroke:'black','stroke-width':6,'stroke-linejoin':'round'}));
+      node.before(mask);
+      node.setAttribute('mask','url(#'+key+')');
       return;
     }
+    const clip=svg('clipPath',{id:key});
+    clip.append(svg('path',{d:'M-10 -10H1800V1800H-10Z '+d,transform:'translate('+x+' '+y+')','clip-rule':'evenodd'}));
     const wrap=svg('g',{'clip-path':'url(#'+key+')'});
     node.replaceWith(clip,wrap);
     wrap.append(node);

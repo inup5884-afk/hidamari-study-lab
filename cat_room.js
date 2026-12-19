@@ -124,7 +124,14 @@
     function shade(cx,cy,rx,ry,opacity){
       layer.append(elSvg('ellipse',{cx,cy,rx,ry,fill:'url(#'+key+')',opacity}));
     }
-    if(seated&&boy){
+      if(figure.querySelector('[data-costume]')){
+        // Paper-doll outfits have two planted feet and a four-legged chair.
+        shade(260,691,seated?171:119,22,.28);
+        for(const side of [-1,1]){
+          if(seated)shade(260+side*114,684,18,6,.46);
+          shade(260+side*36,694,43,9,.5);
+        }
+      }else if(seated&&boy){
       // Both seated poses share a low, round cushion.
       const center=pose==='read'?251:255;
       shade(center+6,657,211,58,.27);

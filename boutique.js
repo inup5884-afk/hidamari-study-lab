@@ -132,6 +132,20 @@
       group.append(gear(svg,f,color,260-width/2,top,width,height));
     }
   }
+  // Place each shoe by its sole in the same coordinate system as the leg.
+  // Do this before folding a seated costume or scaling it for a portrait.
+  function shoePair(svg,index,feet){
+    const pair=svg('g',{'data-shoes':index});
+    const n=(index-1)%10,tone=Math.floor((index-1)/10);
+    const ratio=[.91,1.08,.71,.75,.67,.73,.93,.94,.88,.99][n];
+    feet.forEach(([x,y,w,angle=0],i)=>{
+      const h=w*ratio;
+      const foot=svg('g',{transform:'translate('+x+' '+y+') rotate('+angle+') scale('+(i?-1:1)+' 1)'});
+      foot.append(gear(svg,15+n,tone,-w/2,-h,w,h));
+      pair.append(foot);
+    });
+    return pair;
+  }
   function body(view,id,p,pose,y,large,svg){
     const e=p.extra||{},sit=pose==='read'||pose==='sit';
     const skill=Festival.combination(p),stage=p.evolution||0;
@@ -166,25 +180,23 @@
       const key='fabric-'+(++serial),pat=svg('pattern',{id:key,width:44,height:44,patternUnits:'userSpaceOnUse'});
       const paths=['M4 0V44M0 9H44 M28 0V44M0 25H44','M0 0L23 2L18 15L32 32L10 40L0 29Z','M1 20L14 4L6 39L41 5L25 38','M13 10h1 M35 33h1','M-4 4L5 -4M-3 43L44 -4M37 47L48 36','M21 3L26 15L40 16L29 25L33 39L21 31L7 40L12 24L1 14L16 15Z','M22 22Q4 -4 23 3Q42 0 23 22Q52 7 39 30Q33 40 23 22Q32 49 13 41Q-3 34 22 22Q-4 35 3 13Q10 1 22 22','M28 2L8 25H20L14 43L38 17H25Z','M22 0L0 22L22 44L44 22Z','M0 0H11L24 13V0L44 22H29L44 37V44L22 27V44L0 22H16Z'];
       pat.append(svg('path',{d:paths[e.print-1],stroke:'#fff0c3','stroke-width':e.print===4?10:4,'stroke-linecap':'round',fill:[2,5,8].includes(e.print)?'#30254088':'none'}));
-      const g=svg('g',{transform:'translate(260 '+y+') scale('+Math.min(scale,1.16)+')'});
-      const cut=sit?'M-72 34Q0 62 72 34L63 98L28 104L0 112L-65 91Z':
-        'M-76 36Q-46 28 -25 55L0 62L25 55Q46 28 76 36L85 69L71 80L77 171Q0 186 -77 171L-71 80L-85 69Z';
+      const costume=view.querySelector('[data-costume]');
+      const g=svg('g',{'data-print':e.print,transform:costume?'translate(180 13)':
+        'translate(260 '+y+') scale('+Math.min(scale,1.16)+')'});
+      // A narrow chest panel leaves the arms, the collar and the book clear.
+      const cut=costume?'M-37 33Q0 56 37 33L42 123Q0 130 -42 123Z':
+        sit?'M-63 34Q0 62 63 34L59 89Q0 105 -59 89Z':
+        'M-69 36Q0 80 69 36L69 161Q0 178 -69 161Z';
       g.append(pat,svg('path',{d:cut,fill:'url(#'+key+')',opacity:.39}));
-      view.insertBefore(g,head);
+      if(costume){
+        const fabric=view.querySelector('defs [data-tail]');
+        const mask=svg('mask',{id:key+'-ink','mask-type':'alpha',maskUnits:'userSpaceOnUse',x:0,y:0,width:360,height:460});
+        mask.append(svg('use',{href:'#'+fabric.firstChild.id}));
+        const panel=svg('g',{mask:'url(#'+mask.id+')'});
+        panel.append(g);fabric.before(mask);fabric.append(panel);
+      }else view.insertBefore(g,head);
     }
     if(e.neck)view.insertBefore(gem(svg,e.neck,260,y+43,Math.min(scale,1.18),true),head);
-    if(e.shoe){
-      const n=(e.shoe-1)%10,tone=Math.floor((e.shoe-1)/10);
-      for(const side of [-1,1]){
-        const h=(n===1||n===6?97:66)*(large?1.16:1);
-        const boy=id==='cat'||FriendRoster.some(ch=>ch.id===id&&ch.boy);
-        const oneUp=!boy&&pose==='wave'&&(!p.outfit||p.outfit===10)&&side===1;
-        const bootY=bottom-(oneUp?117:sit&&boy?32:8);
-        const foot=svg('g',{transform:'translate('+(260+side*(oneUp?72:large?53:42))+' '+bootY+') rotate('+(oneUp?-38:0)+') scale('+(-side)+' 1)'});
-        foot.append(gear(svg,15+n,tone,large?-60:-50,-h,large?122:101,h));
-        view.append(foot);
-      }
-    }
     if(stage){
       const medal=svg('g',{'data-evolution':stage});
       for(let j=0;j<stage;j++)medal.append(symbol(svg,'★',207+j*18,y+84,23,'#ffcf38'));
@@ -206,5 +218,5 @@
       }
     }
   }
-  window.Boutique={catalog,keys,colors,need,describe,sanitize,reward,body,face};
+  window.Boutique={catalog,keys,colors,need,describe,sanitize,reward,body,face,shoes:shoePair};
 })();

@@ -44,9 +44,8 @@
 .town-actor{position:absolute;left:50%;translate:-50% 0;bottom:5%;height:79%;width:50%;filter:drop-shadow(0 3px 2px #18002f61)}
 .town-actor.napping{bottom:14%;left:25%;height:60%;rotate:-75deg}
 .town-pet{position:absolute;bottom:6%;right:16%;font-size:clamp(27px,8vw,44px);filter:drop-shadow(1px 4px 2px #5f352763)}
-.town-time,.town-label,#town .music-toggle{position:absolute;top:7px;background:#1b3145dd;color:white;border-radius:12px;padding:4px 8px;font-size:11px;font-weight:700;line-height:1.45}
-.town-label{left:7px}.town-time,#town .music-toggle{right:7px}
-#town .music-toggle{min-height:31px;z-index:2}
+.town-time,.town-label{position:absolute;top:7px;background:#1b3145dd;color:white;border-radius:12px;padding:4px 8px;font-size:11px;font-weight:700;line-height:1.45}
+.town-label{left:7px}.town-time{right:7px}
 .town-weather{position:absolute;inset:0;pointer-events:none}
 .town-weather i{position:absolute;font-style:normal;color:#fff;opacity:.84;font-size:12px;text-shadow:0 0 3px #4a66ac}
 .town-places{display:grid;gap:6px;grid-template-columns:repeat(3,1fr)}
@@ -57,9 +56,6 @@
 .with-friend .town-actor:nth-of-type(2){left:71%}
 .sofa-time:after{position:absolute;content:"";bottom:8%;left:7%;width:86%;height:35%;background:#dc9261;border-radius:31px;border:4px solid #9c5538;z-index:-1}
 .town-boss{font-size:clamp(54px,17vw,94px);position:absolute;right:10%;bottom:15%;filter:drop-shadow(0 0 13px #c2aaff)}
-.band-player{position:absolute;bottom:0;width:27%;height:90%;left:36%;pointer-events:none}
-.band-player .town-actor{width:100%;height:90%}
-.role-1{left:2%;height:78%}.role-2{left:71%;height:78%}.role-3{left:20%;bottom:21%;height:60%}.role-4{left:54%;bottom:21%;height:63%}
 .town-canvas{width:100%;height:100%;display:block;touch-action:manipulation}
 .arcade-help{position:absolute;inset:20% 0 auto;text-align:center;color:#fff}
 #town .arcade-help .town-row{padding:4px 18px;color:var(--ink)}
@@ -89,8 +85,7 @@
   :is(#catRoomArt,.town-scene,.wardrobe-preview) .hl-aura text{animation:hl-glow 2s infinite alternate}
   :is(#catRoomArt,.town-scene,.wardrobe-preview) .hl-aura text:nth-child(even){animation-delay:-1s}
   .town-weather i{animation:hl-rain 6s linear infinite}
-  .playing .band-player,.town-pet,.town-boss{animation:hl-hop 1.2s infinite ease-in-out}
-  .playing .band-player:nth-of-type(odd){animation-delay:-.6s}
+  .town-pet,.town-boss{animation:hl-hop 1.2s infinite ease-in-out}
   .answer-pal.joy{animation:hl-hop .55s ease-in-out}
   .answer-pal.oops{rotate:-7deg}
   .answer-pal.joy .hl-ear{animation:none;translate:0 -7px}
@@ -131,22 +126,3 @@
 
 
 #town .town-greet {position:absolute;left:8px;bottom:10px;padding:4px;min-height:34px;width:34px;border-radius:50%;color:#412a4c;background:#ffda85;border:1.5px solid #614046;box-shadow:0 2px #a95a21;z-index:1}
-.town-band .band-player i {position:absolute;left:10%;top:38%;width:81%;font-size:0;filter:drop-shadow(0 1px 1px #211738)}
-.town-band .band-player i svg{display:block;width:100%;overflow:visible}
-.town-band .role-0 i {width:85%;top:34%;left:22%}
-.town-band .role-3 i,.town-band .role-4 i{top:47%;left:12%;width:79%}
-.town-band .role-2 i{scale:-1 1}
-.town-band .role-3{left:18%;bottom:28%}
-.town-band .role-4{left:54%;bottom:26%}
-.town-band .role-1{left:1%;height:74%}
-.town-band .role-2{left:72%;height:74%}
-.town-band .spotlight{position:absolute;top:-2%;bottom:5%;left:30%;width:34%;background:linear-gradient(#ffe5b97d,#f6fcfc0d);clip-path:polygon(46% 0,54% 0,100% 100%,0 100%);transform-origin:center top;pointer-events:none}
-.town-band .light-1{left:10%}.town-band .light-2{left:55%}
-@media(prefers-reduced-motion:no-preference){
-  .playing .pick-hand{animation:strum .3s ease-in-out infinite alternate}
-  .playing .spotlight{animation:beam 1.7s ease-in-out infinite alternate}
-  .playing .light-1{animation-delay:-1.4s}
-  .playing .light-2{animation-delay:-2.5s}
-}
-@keyframes beam{from{rotate:-30deg}to{rotate:30deg}}
-@keyframes strum{to{translate:0 11px}}

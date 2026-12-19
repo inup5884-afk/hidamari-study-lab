@@ -16,7 +16,7 @@
   sheet.id='town';sheet.setAttribute('aria-label','放課後の街');
   feedback.setAttribute('role','status');
   const tabs=['街へ','相棒','バンド','コーデ','挑戦','図鑑'];
-  const pets=['お休み','🐶','🐰','🐥'],instruments=['ボーカル','ギター','ベース','ドラム','キーボード'];
+  const pets=['お休み','🐶','🐰','🐥'];
   let state,c,v,s,w,id,gen,onExit,dress,tab=0,busy=false,action='',stop=()=>{},theme=0,band=[],note='',arcadePlayer='sol';
   let staff;
   const reduced=()=>matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -219,86 +219,26 @@
       if(n>=3)p.append(node('p','met',name(v.guest)+'「次はふたりで、'+['時間割のすみっこに地図を描こう','おそろいの靴で海を歩こう','まだ誰も知らない曲を作ろう','星に名前をつけよう'][n%4]+'！」'));
     }else panel('友達との時間','親密度6から1階の「友達とお花」で招待できます。お誘いは断っても大丈夫。');
   }
-  function instrument(k){
-    const icon=document.createElementNS('http://www.w3.org/2000/svg','svg');
-    icon.setAttribute('viewBox','0 0 120 90');icon.setAttribute('aria-hidden','true');
-    const guitar='<g transform="rotate(-28 60 45)">'+
-      '<path fill="#522d38" d="M47 39H98L109 33L122 40V49L100 51H46Z"/>'+
-      '<path fill="'+(k===1?'#ed4b61':'#46b6d0')+'" d="M45 44Q58 37 62 26Q45 22 35 29C12 7 -15 28 1 54Q16 79 37 62Q64 68 59 55L46 53Z"/>'+
-      '<path fill="#fff4d1" d="M28 32L40 38L50 36L41 49L54 54L33 58Z"/>'+
-      '<path d="M24 36V57M32 38V53M40 40V52"/><path stroke-width="1" stroke="#ffe1a3" d="M23 43H104M23 46H104M23 49H104"/>'+
-      '<g fill="#ffdecd"><ellipse cx="77" cy="51" rx="9" ry="7"/><ellipse class="pick-hand" cx="28" cy="42" rx="9" ry="7"/></g></g>';
-    const keys=Array.from({length:12},(_,i)=>'<path d="M'+(16+8*i)+' 54v20" stroke-width="1.5"/>'+
-      ([2,6].includes(i%7)?'':'<path stroke-width="4" d="M'+(16+8*i)+' 54v10"/>')).join('');
-    const keyboard='<path d="M30 72l58 30M90 72L32 102" stroke-width="6"/><rect x="3" y="30" rx="6" width="114" height="48" fill="#647498"/><path fill="white" d="M8 51H112V75H8Z"/>'+
-      keys+'<rect x="48" y="36" width="28" height="9" fill="#52ece6"/><path stroke="#ffb478" d="M13 42H25"/>'+
-      '<g fill="#ffe1d4"><ellipse class="pick-hand" cx="31" cy="49" rx="11" ry="8"/><ellipse cx="84" cy="51" rx="11" ry="8"/></g>';
-    const drums='<path d="M15 18L13 82M104 15L107 82M33 25L14 1M82 25L106 -5" stroke="#e4c287" stroke-width="5"/>'+
-      '<g fill="#fcc052"><ellipse cx="14" cy="14" rx="24" ry="6"/><ellipse cx="108" cy="11" rx="22" ry="6"/></g>'+
-      '<g fill="#d44153"><rect x="9" y="30" width="41" height="38" rx="5"/><rect x="68" y="26" width="41" height="42" rx="5"/></g>'+
-      '<g fill="#f3efed"><ellipse cx="29" cy="31" rx="20" ry="7"/><ellipse cx="89" cy="27" rx="20" ry="7"/><circle cx="59" cy="58" r="33"/></g>'+
-      '<circle cx="59" cy="58" r="27" fill="#31244d"/><path d="M59 41l5 10 11 1-8 8 2 11-10-6-10 6 2-11-8-8 11-1Z" fill="#ffc95c"/>';
-    const mic='<path d="M74 29V114" stroke="#dfdce8" stroke-width="5"/><path d="M50 19L91 26L89 37L49 34Z" fill="#65607b"/><circle cx="45" cy="26" r="12" fill="#cfc8de"/><path d="M39 20L51 26" stroke="#fff"/>';
-    icon.innerHTML='<g stroke="#2a273d" stroke-width="3" stroke-linejoin="round">'+[mic,guitar,guitar,drums,keyboard][k]+'</g>';
-    return icon;
-  }
   function stage(){
     const pool=[id,...v.visitors];
-    if(!band.length)band=[...new Set([...c.band,...pool])].filter(k=>pool.includes(k)).slice(0,5);
-    const playing=action==='live';
-    const art=scene(playing?6:10);art.classList.add('town-band');
-    if(playing){
-      art.classList.add('playing');
-      for(let n=0;n<3;n++)art.append(node('span','spotlight light-'+n));
-    }
-    label(art,playing?'LIVE　#'+c.shows:'放課後スタジオ');
-    [3,4,1,2,0].forEach(k=>{
-      const who=band[k];if(!who)return;
-      const player=node('div','band-player role-'+k);
-      const item=node('i','');
-      item.append(instrument(k));
-      player.append(figure(who,k===0?'wave':k===3?'sit':'stand'),item);
-      art.append(player);
-    });
-    const p=panel('5人のバンド　公演 '+c.shows+'回','1正解で練習ポイントが1増えます。1公演につき12ポイント。');
-    line(p,'練習ポイント　残り '+s.practice,Math.min(12,s.practice),12);
-    if(pool.length<5){
-      p.append(node('p','','あと'+(5-pool.length)+'人。庭・屋上・海・ゲームセンターで新しい仲間を探そう。'));
-      p.append(btn('街へ出かける',()=>go(0)));return;
-    }
-    instruments.forEach((text,i)=>{
-      group(p,node('b','',text),select(pool.map(name),band[i],who=>{
-        const j=band.indexOf(who);if(j>=0)band[j]=band[i];band[i]=who;action='';note='';paint();
-      },text,pool));
-    });
+    band=[...new Set([...(band.length?band:c.band),...pool])].filter(k=>pool.includes(k)).slice(0,5);
     const ready=band.join()===c.band.join();
-    const main=btn(ready?'ライブを開催する':'この5人で結成',()=>ready?save('live',null,()=>action='live'):save('band',band),'town-main');
-    main.disabled=ready&&s.practice<12;
-    group(p,main,btn('音合わせ',()=>{action='live';note='リハーサル中。ポイントは消費しません。';paint()}));
-    if(playing)stop=music(art);
-  }
-  function music(art){
-    const ctx=window.AudioContext?new AudioContext():null;
-    let tick=0;
-    const sound=btn('♪ 音を出す',async()=>{
-      if(!ctx)return;
-      if(ctx.state==='running'&&sound.dataset.on){await ctx.suspend();sound.dataset.on='';sound.textContent='♪ 音を出す'}
-      else{await ctx.resume();sound.dataset.on='1';sound.textContent='音を止める'}
-    },'music-toggle');
-    if(ctx)art.append(sound);
-    const loop=setInterval(()=>{
-      if(!art.isConnected||document.hidden)return;
-      const notes=[60,64,67,72,71,67,64,62,57,60,65,69,67,65,60,62];
-      if(sound.dataset.on&&ctx.state==='running')for(const midi of [notes[tick%16],tick%2?0:tick%16<8?36:41]){
-        if(!midi)continue;
-        const wave=ctx.createOscillator(),gain=ctx.createGain(),t=ctx.currentTime;
-        wave.type=midi>50?'triangle':'sine';wave.frequency.value=440*2**((midi-69)/12);
-        gain.gain.setValueAtTime(.001,t);gain.gain.exponentialRampToValueAtTime(.09,t+.012);gain.gain.exponentialRampToValueAtTime(.001,t+.29);
-        wave.connect(gain).connect(ctx.destination);wave.start(t);wave.stop(t+.3);
+    stop=LiveBand.mount({
+      sheet,body,feedback,wardrobe:w,name,pool,band,ready,action,shows:c.shows,practice:s.practice,
+      choose(i,who){
+        const j=band.indexOf(who);
+        if(j>=0)band[j]=band[i];
+        band[i]=who;action='';note='';paint();
+        body.querySelectorAll('.band-slot')[i].focus({preventScroll:true});
+      },
+      rehearse(){action='rehearse';note='';paint(false)},
+      finish(){action='';note='';paint(false)},
+      visit(){go(0)},
+      confirm(){
+        if(ready)save('live',null,()=>action='live');
+        else save('band',[...band]);
       }
-      tick++;
-    },300);
-    return ()=>{clearInterval(loop);ctx?.close().catch(()=>{})};
+    });
   }
   function contest(){
     const art=scene([5,1,6][theme]);

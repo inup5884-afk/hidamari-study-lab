@@ -233,7 +233,7 @@
       },
       rehearse(){action='rehearse';note='';paint(false)},
       finish(){action='';note='';paint(false)},
-      visit(){go(0)},
+      visit(place){save('place',place+1,()=>{tab=0;action=''})},
       confirm(){
         if(ready)save('live',null,()=>action='live');
         else save('band',[...band]);

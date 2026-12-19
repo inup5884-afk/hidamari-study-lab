@@ -119,6 +119,7 @@
     ['shows',1],['boss',2],['keysUsed',2],['best',8],['rescued',4],['shows',4],['keysUsed',5],['wins',1],['boss',6],['rescued',10],['shows',6],['best',12],
     ['shows',8],['boss',10],['keysUsed',12],['rescued',15],['sets',2],['shows',12],['boss',16],['keysUsed',20],['wins',3],['shows',20]
   ];
+  const nextShow=shows=>kGoals.find(([key,target])=>key==='shows'&&target>shows)?.[1];
   const goalText={
     shows:['ライブを開催','回','正解12問で1公演。放課後の「バンド」で5人の担当を決めよう。'],
     boss:['星の図書館のボスを撃破','回','勉強や高校入試で連続正解すると、最大4ダメージ。とちゅうで終えても残りHPはそのまま。'],
@@ -203,6 +204,6 @@
       game:['しりとり対決は引き分け！','積み木で街を作った。','手拍子を合わせて新曲ができた。','かくれんぼ。しっぽが見えてるよ！']
     })[k][i];
   }
-  window.Festival={titles,kLooks,special,subjects,themes,hidden,isExtra,cast,locations,times,skies,seasons,bio,combos,combination,
+  window.Festival={titles,nextShow,kLooks,special,subjects,themes,hidden,isExtra,cast,locations,times,skies,seasons,bio,combos,combination,
     secret,kpop,rarity,read,record,act,stats,honors,goal,unlocked,setPacks,hp,wear,evolution,score};
 })();

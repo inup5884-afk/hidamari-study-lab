@@ -53,7 +53,8 @@
     }
     return friends[id];
   }
-  const shades={cat:'#fff4f2',girl:'#fff0f0',luna:'#ffe7e4',takuya:'#ffe4da'};
+  const shades={cat:'#fff4f1',girl:'#fff0f0',luna:'#ffe6e2',takuya:'#ffe4da',
+    ren:'#ffe5db',yuto:'#ffe4db',leo:'#ffebe2',kyle:'#fff0ed',gai:'#ffe6df',sora:'#ffebe8'};
   const glasses=new Set(['michelle','yuto','ren','aqua']);
   // These base sprites have a wink or closed, smiling eyes.
   const cheerfulEyes=new Set(['rio','noir','etoile','fiona','aqua','haru']);
@@ -65,15 +66,17 @@
     cat:'M-48 -25 Q-5 -50 23 -21 Q30 -10 21 16 Q15 28 -13 23 L-37 9Z',
     girl:'M-49 -17 L-19 -32 Q6 -32 24 -15 L24 11 Q15 25 -16 23 L-35 8Z',
     luna:'M-49 -14 L-36 -31 L-24 -34 Q11 -30 25 -12 L23 14 Q10 22 -23 23Z',
-    soft:'M-43 -13 Q-7 -43 24 -13 Q28 22 -6 22 Q-34 22 -43 -13Z',
-    sharp:'M-41 -13 Q-5 -37 25 -7 Q24 18 -2 17 Q-32 19 -41 -13Z',
-    large:'M-44 -11 Q-13 -44 22 -17 Q31 21 2 23 Q-35 26 -44 -11Z',
-    specs:'M-29 -5 Q-15 -30 10 -16 Q28 -9 21 12 Q12 21 -13 18Z',
+    soft:'M-41 -12 Q-7 -42 23 -12 Q28 20 -6 21 Q-32 21 -41 -12Z',
+    sharp:'M-38 -13 C-21 -20 -8 -31 23 -8 Q26 19 -2 19 Q-32 20 -38 -13Z',
+    large:'M-42 -11 Q-12 -43 21 -18 Q30 21 2 22 Q-31 25 -42 -11Z',
+    specs:'M-29 -5 Q-16 -25 10 -16 Q28 -9 21 12 Q12 19 -13 17 Q-25 12 -29 -5Z',
     michelle:'M-34 -10 Q-17 -30 10 -19 Q31 -7 20 13 Q3 26 -20 15Z'
   };
   const hidden=new Set(Festival.hidden.map(f=>f.id));
   const alreadyShut=(id,right)=>cheerfulEyes.has(id)&&
     (id==='noir'?!right:id==='rio'||id==='etoile'?right:true);
+  // Noir already winks with the left eye. Keep the other eye open.
+  const winkSide=(id,right)=>id==='noir'?!right:!!right;
   function lid(svg,id,side,shift,kind,hair){
     const key='lid-'+(++count);
     const shape=contours[id]||contours[glasses.has(id)?'specs':hidden.has(id)?'large':
@@ -81,18 +84,25 @@
     const skin=shades[id]||(hidden.has(id)?'#ffe9de':'#ffebea');
     const g=svg('g',{transform:shift+' scale('+(side?-1:1)+' 1)','data-lid':side?'right':'left'});
     const tone=svg('linearGradient',{id:key,x1:0,x2:0,y1:0,y2:1});
-    for(const [offset,color] of [[0,'#f9d5d0'],[.31,skin],[.65,skin],[1,'#ffd7d5']])
+    for(const [offset,color] of [[0,skin],[.28,skin],[.54,'#ffe0da'],[.7,skin],[1,skin]])
       tone.append(svg('stop',{offset,'stop-color':color}));
     const smile=kind==='clap'||kind==='wink';
     const ink=kind==='sad'?'M-24 1 Q-5 12 20 -3 Q1 13 -20 8 L-26 6 L-20 5Z':
-      smile?'M-27 2 Q-9 -16 17 -5 L23 3 Q-3 -10 -23 8 L-31 4 L-24 5 L-31 0Z':
-      'M-29 -5 Q-8 7 22 -3 Q6 12 -20 4 L-28 5 L-23 2 L-31 0 L-24 0Z';
-    g.append(tone,svg('path',{d:shape,fill:'url(#'+key+')',stroke:skin,'stroke-width':3,
-      'stroke-opacity':.47,'stroke-linejoin':'round'}),
+      smile?'M-30 1 L-24 2 Q-7 -15 19 -3 L23 3 Q-3 -9 -22 8 L-31 4 L-24 5Z':
+      'M-26 -4 C-15 2 4 5 22 -3 Q5 10 -18 4 L-28 5 L-22 2 L-30 -1 L-23 0Z';
+    // Fade the seam onto the cheek without erasing the frame of the glasses.
+    const specs=glasses.has(id);
+    const blush=svg('radialGradient',{id:key+'-blush'});
+    for(const [offset,alpha] of [[0,.46],[1,0]])
+      blush.append(svg('stop',{offset,'stop-color':'#ff979e','stop-opacity':alpha}));
+    g.append(tone,blush,
+      svg('path',{d:shape,fill:'url(#'+key+')',stroke:skin,'stroke-width':specs?2:6,
+        'stroke-opacity':.32,'stroke-linejoin':'round'}),
+      svg('ellipse',{cx:-10,cy:16,rx:specs?16:24,ry:10,fill:'url(#'+blush.id+')'}),
       svg('path',{d:smile?'M-19 -11Q-7 -20 11 -15Q-7 -22 -19 -11':'M-19 -7Q-6 -1 11 -6Q-6 -3 -19 -7',fill:'#cc837f',opacity:.65}),
-      svg('path',{d:ink,fill:'#482331'}));
-    if(!glasses.has(id))g.append(svg('path',{d:'M-18 14l-3 4m10 -4l-3 4m10 -4l-3 4',
-      stroke:'#ee939b','stroke-width':1.4,'stroke-linecap':'round',opacity:.7}));
+      svg('path',{d:ink,fill:'#482331',transform:specs?'scale(.84 1)':'scale(1 1)'}));
+    if(!specs)g.append(svg('path',{d:'M-18 14l-3 4m10 -4l-3 4m10 -4l-3 4',
+      stroke:'#ee939b','stroke-width':1.25,'stroke-linecap':'round',opacity:.75}));
     const mask=window.HairGuards[id];
     const d=Array.isArray(mask?.[0])?mask[hair][0]:mask?.[0];
     if(!d||hidden.has(id))return g;
@@ -104,7 +114,7 @@
     inside.append(cut,g);
     return inside;
   }
-  window.FaceEyes={lid,alreadyShut};
+  window.FaceEyes={lid,alreadyShut,winkSide};
   window.applyFaceMood=function(face,id,hair,mood,svg){
     if(!results.has(mood))return;
     const cell=face?.querySelector('clipPath rect')?.closest('g');
@@ -156,10 +166,12 @@
     const eyes=[[lx,ly,1],[rx,ry,-1]];
     for(const [cx,cy,side] of eyes){
       const right=side===-1;
-      const shut=mood==='sleep'||sad||mood==='clap'||(mood==='wink'&&right);
+      const shut=mood==='sleep'||sad||mood==='clap'||(mood==='wink'&&winkSide(id,right));
       if(!shut)continue;
       // A result expression can replace a blinking, customised eye.
-      cell.querySelector('.hl-blink [data-lid="'+(right?'right':'left')+'"]')?.remove();
+      const which=right?'right':'left';
+      cell.querySelector('.hl-blink [data-lid="'+which+'"]')?.remove();
+      cell.querySelector('[data-eye="'+which+'"]')?.remove();
       if(alreadyShut(id,right))continue;
       const shift='translate('+cx+' '+cy+') rotate('+angle+') scale('+((rx-lx)/90)+')';
       cell.append(lid(svg,id,right,shift,mood,hair));

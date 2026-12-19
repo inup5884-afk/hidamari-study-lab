@@ -110,7 +110,67 @@
     preview.setAttribute('aria-label','\u3057\u3061\u3083\u304f\u3057\u306e\u30d7\u30ec\u30d3\u30e5\u30fc');
     const previewArt = node('div','wardrobe-preview-art');
     const previewCaption = node('p','wardrobe-preview-caption');
-    preview.append(previewArt,previewCaption);
+    const enlarge=node('button','wardrobe-enlarge');
+    enlarge.type='button';
+    enlarge.title='試着中の姿を拡大';
+    enlarge.setAttribute('aria-label',enlarge.title);
+    enlarge.setAttribute('aria-haspopup','dialog');
+    enlarge.onclick=()=>{
+      // Only inspect the active selection. Never take items from the rack,
+      // mutate the draft, or replace the original tap-to-clap button.
+      const mirror=node('dialog','wardrobe-mirror');
+      mirror.setAttribute('aria-label',say(character)+'の試着プレビュー');
+      mirror.addEventListener('keydown',e=>e.stopPropagation());
+      const header=node('div','mirror-title');
+      const close=node('button','mirror-close','×');
+      close.type='button';
+      close.setAttribute('aria-label','閉じる');
+      close.onclick=()=>mirror.close();
+      const caption=node('div');
+      caption.append(node('strong','',say(character)),
+        node('span','',itemName('hair',selection.hair)+' ・ '+itemName('outfit',selection.outfit)));
+      header.append(caption,close);
+      const canvas=node('div','mirror-art');
+      const art=DressArt.draw(character,selection.hair,selection.outfit,selection.pose,selection.color,selection);
+      canvas.append(art);
+      const head=art.querySelector('[data-head]');
+      const chin=head.transform.baseVal.getItem(0).matrix.f;
+      // Use the painted eye line even on a seated, tilted or short portrait.
+      const cell=head.querySelector('clipPath rect').closest('g');
+      const [,,,,,lx,ly,rx,ry]=faceLandmarks(character,+head.dataset.baseHair);
+      const eyes=new DOMPoint((lx+rx)/2,(ly+ry)/2)
+        .matrixTransform(cell.transform.baseVal.consolidate().matrix)
+        .matrixTransform(head.transform.baseVal.consolidate().matrix);
+      const modes=node('div','mirror-modes');
+      modes.setAttribute('role','group');
+      modes.setAttribute('aria-label','拡大する範囲');
+      const views=[['全身','0 0 520 720'],['顔・首元','92 '+(chin-257)+' 336 344'],
+        ['目もと',[eyes.x-84,eyes.y-85,168,182].join(' ')]];
+      function focusView(i){
+        art.setAttribute('viewBox',views[i][1]);
+        canvas.dataset.detail=String(i!==0);
+        for(const [n,b] of Array.from(modes.children).entries())b.setAttribute('aria-pressed',String(i===n));
+      }
+      views.forEach(([label],i)=>{
+        const button=node('button','',label);
+        button.type='button';
+        button.onclick=()=>focusView(i);
+        modes.append(button);
+      });
+      const eyeDetail=tab==='extra'&&['eye','odd','iris'].includes(extraKind);
+      const faceDetail=['hair','color'].includes(tab)||tab==='extra'&&!['shoe','print','back','aura'].includes(extraKind);
+      focusView(eyeDetail?2:faceDetail?1:0);
+      mirror.append(header,canvas,modes);
+      mirror.onclose=()=>mirror.remove();
+      mirror.onclick=e=>{
+        if(e.target!==mirror)return;
+        const r=mirror.getBoundingClientRect();
+        if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)mirror.close();
+      };
+      root.append(mirror);
+      mirror.showModal();
+    };
+    preview.append(previewArt,previewCaption,enlarge);
     const tabs = node('div','wardrobe-tabs');
     tabs.setAttribute('role','tablist');
     tabs.setAttribute('aria-label','\u304d\u305b\u304b\u3048');

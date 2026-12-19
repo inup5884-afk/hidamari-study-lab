@@ -83,6 +83,55 @@
     }
     return image;
   }
+  // Radii, then left/right centre corrections, in units of 1/90 of the
+  // distance between the eyes. Short irises end at the lower eyelid.
+  const irisFits={
+    cat:[16.5,22],girl:[17.5,19,1,1,-1,0],luna:[18,18,0,0,-1,-2],
+    iris:[16,16,4,0,0,-1],michelle:[17,17,0,0,0,-1],celine:[16,17],
+    rio:[16,16,-1,0],noir:[16,16],etoile:[16,16],arca:[16,16],
+    shion:[15,15,1,-1,0,1],leo:[16,13,0,1,0,0],kyle:[15,12,0,0,1,-1],
+    yuto:[15.5,14,0,1,0,0],ryu:[15,14,-1,0,-1,0],gai:[15,12,-1,1,0,1],
+    ren:[15,12,1,1,0,1],sora:[15,12,1,1,1,1],yulios:[15,13,0,0,0,0],
+    takuya:[18,15,1,1,1,1],minato:[19,21,-1,0,0,-1],yozora:[18,20,-1,1,1,0]
+  };
+  // Recolour the painted iris. Only sample a pupil-sized area of the atlas,
+  // preserving the lashes, bright reflections and the pupil underneath.
+  function paintIris(svg,cell,id,side,cx,cy,angle,unit,n,pattern){
+    const [rx,ry,x0=0,y0=0,x1=0,y1=0]=irisFits[id]||[19,20];
+    const key='iris-'+(++serial);
+    const shift='translate('+cx+' '+cy+') rotate('+angle+') scale('+unit+
+      ') translate('+(side?x1:x0)+' '+(side?y1:y0)+')';
+    const cut=svg('clipPath',{id:key+'-cut'});
+    cut.append(svg('ellipse',{rx,ry,transform:shift}));
+    const g=svg('g',{'data-iris':n||0,'data-eye':side?'right':'left','clip-path':'url(#'+cut.id+')'});
+    cell.append(cut,g);
+    if(n){
+      const source=cell.querySelector('image');
+      if(!source.id)source.id=key+'-source';
+      const pad=29*unit;
+      const filter=svg('filter',{id:key,filterUnits:'userSpaceOnUse',
+        x:cx-pad,y:cy-pad,width:2*pad,height:2*pad,'color-interpolation-filters':'sRGB'});
+      filter.append(svg('feColorMatrix',{type:'saturate',values:0}));
+      const ramp=svg('feComponentTransfer');
+      for(const [i,v] of colors[n-1].slice(1).match(/../g).entries()){
+        const t=parseInt(v,16)/255;
+        const steps=[.035,.09+t*.12,t*.73,t,.34+.66*t,.68+.32*t,1];
+        ramp.append(svg('feFunc'+'RGB'[i],{type:'table',tableValues:steps.join(' ')}));
+      }
+      filter.append(ramp);
+      g.append(filter,svg('use',{href:'#'+source.id,filter:'url(#'+key+')'}));
+    }
+    if(pattern){
+      const mark=svg('g',{transform:shift+' scale('+(rx/17)+' '+(ry/19)+')'});
+      if(pattern===3){
+        mark.append(svg('path',{d:'M0 -15 Q7 -2 0 14 Q-7 -2 0 -15Z',fill:'#241932'}));
+      }else{
+        mark.append(symbol(svg,glyphs[pattern-1],0,7,18,'#fff6cb'));
+      }
+      mark.append(svg('circle',{cx:-7,cy:-8,r:2.9,fill:'white'}));
+      g.append(mark);
+    }
+  }
   function face(group,id,style,e={},svg){
     const cell=group.querySelector('clipPath rect')?.closest('g'),m=window.faceLandmarks(id,style);
     if(!m||!cell)return;
@@ -95,22 +144,19 @@
     const blink=svg('g',{'class':'hl-blink',opacity:0});
     for(const [cx,cy,side] of [[lx,ly,0],[rx,ry,1]]){
       if([2,5,9,12,15,19].includes(mood))cell.append(svg('ellipse',{cx,cy:cy+29*unit,rx:16*unit,ry:6*unit,fill:'#ff809d',opacity:.6}));
-      if(closed||side&&[4,5,19].includes(mood)||FaceEyes.alreadyShut(id,side))continue;
+      if(closed||FaceEyes.alreadyShut(id,side)||([4,5,19].includes(mood)&&FaceEyes.winkSide(id,side)))continue;
       const shift='translate('+cx+' '+cy+') rotate('+angle+') scale('+unit+')';
       const n=side&&e.odd?e.odd:e.eye;
-      if(n||e.iris){
-        const g=svg('g',{transform:shift,'data-iris':n||0});
-        const key='iris-'+(++serial),grad=svg('linearGradient',{id:key,x1:0,y1:0,x2:0,y2:1});
-        for(const [at,color] of [[0,'#281c43'],[.64,colors[(n||1)-1]],[1,'#fff5c3']])grad.append(svg('stop',{offset:at,'stop-color':color}));
-        g.append(grad,svg('ellipse',{rx:17,ry:19,fill:'url(#'+key+')',stroke:'#372333','stroke-width':2.3}),
-          svg('ellipse',{rx:e.iris===3?2.7:7,ry:11,fill:'#261d41'}));
-        if(e.iris&&e.iris!==3)g.append(symbol(svg,glyphs[e.iris-1],0,8,21,'#fff4c4'));
-        g.append(svg('circle',{cx:-7,cy:-9,r:4.3,fill:'white'}),svg('circle',{cx:8,cy:10,r:2.1,fill:'white'}));
-        cell.append(g);
-      }
+      if(n||e.iris)paintIris(svg,cell,id,side,cx,cy,angle,unit,n,e.iris);
       blink.append(FaceEyes.lid(svg,id,side,shift,'blink',style));
     }
-    if(!closed&&blink.childElementCount)cell.append(blink);
+    if(blink.childElementCount){
+      // Offset performers' blinks even when the stage is drawn in a single frame.
+      const beat=Festival.bio(id).beat;
+      blink.style.setProperty('--blink-period',(4.2+beat*.31)+'s');
+      blink.style.setProperty('--blink-start',(beat*.24)+'s');
+      cell.append(blink);
+    }
     if(mood&&mood!==1&&mood!==3&&mood!==4&&mood!==10&&mood!==11){
       const mark=['','','♡','','','★','!','z','?','…','','','✦','♪','…','♥','✧','♫','☀','♡','Z'][mood];
       group.append(symbol(svg,mark,438,177,55,mood%2?'#fc7392':'#ffd25c'));

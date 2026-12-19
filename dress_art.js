@@ -216,7 +216,7 @@
   // (260,350) on the portrait meets the neck even when the face tilts.
   // Only the original hoodies need an undershirt. Other collars have their own trim.
   function joinHead(view,face,chin,scale,angle,collar){
-    const [halfWidth,edge,tip]=collar;
+    const [halfWidth,edge,tip,notch]=collar;
     const down={x1:0,x2:0,y1:0,y2:1};
     const skin=gradient(view,'linearGradient',[[0,'#b56e69'],[.49,'#dc9387'],[.72,'#ffccbc'],[1,'#ffe7dc']],down);
     const neck=svg('g',{transform:'translate(260 '+chin+') scale('+(halfWidth/24)+' '+(edge/26)+')','stroke-linejoin':'round'});
@@ -226,8 +226,10 @@
         fill:shirt,stroke:'#442d38','stroke-width':2}),
         svg('path',{d:'M-18 30 Q0 40 18 30',fill:'none',stroke:'#aa8385','stroke-width':1.6,opacity:.8}));
     }
-    neck.append(svg('path',{d:'M-20 -24 Q-16 13 -24 20 Q0 32 24 20 Q16 13 20 -24Z',
-      fill:skin,stroke:'#653f44','stroke-width':1.7}));
+    const seam=notch?
+      'M-20 -24 Q-18 5 -23 '+notch+' Q-12 21 0 26 Q12 21 23 '+notch+' Q18 5 20 -24Z':
+      'M-20 -24 Q-16 13 -24 20 Q0 32 24 20 Q16 13 20 -24Z';
+    neck.append(svg('path',{d:seam,fill:skin,stroke:'#653f44','stroke-width':1.7}));
     face.setAttribute('data-head','');
     face.setAttribute('transform','translate(260 '+chin+') rotate('+angle+') scale('+scale+') translate(-260 -350)');
     neck.setAttribute('data-neck','');
@@ -522,12 +524,15 @@
     const large=frame==='portrait',seated=pose==='sit'||pose==='read';
     const file=outfitFile(id,p.outfit),model=file.split('/').pop().split('.')[0];
     const fit=CostumeFit[model];
-    const [collarX,rimY,half]=fit.slice(7);
+    const [collarX,rimY,half,notchY]=fit.slice(7);
     const {anchor:base,headScale}=proportions(frame,girl,pose,seated,435);
     const bottom=large?925:695;
     const chin=base+5;
-    const depth=Math.min(25,Math.max(13,8+rimY*.32));
-    const offset=13+depth-rimY;
+    const front=notchY||rimY;
+    const depth=Math.min(25,Math.max(13,8+front*.32));
+    // Join both sides inside the collar before tapering towards its button.
+    const notch=notchY?26*Math.max(.32,1-(front-rimY+6)/depth):0;
+    const offset=13+depth-front;
     const scale=(bottom-chin)/((seated?350:435)+offset);
     const anchor=chin+offset*scale;
     const view=svg('svg',{viewBox:large?'0 0 520 1000':'0 0 520 720','data-pose':pose,'aria-hidden':'true'});
@@ -590,11 +595,11 @@
       body.append(book);
     }
     joinHead(view,head(id,p.hair,p.color,p.fur,p.furCharm,p.extra),chin,headScale,pose==='wave'?-10:pose==='read'?5:0,
-      [half*scale,depth*scale]);
+      [half*scale,depth*scale,0,notch]);
     if(p.accessory&&p.accessory!=='none')Wearables.equip(view,view.querySelector('[data-head]'),p.accessory,id,anchor,scale*(girl?.73:.61),girl,'stand',svg);
     if(pose==='wave'){
       waveSleeve(view,body,defs,key,fit);
-      view.append(svg('path',{d:'M428 214l24 -29 M440 238l39 -12 M445 263l29 9',fill:'none',stroke:'#eb9940','stroke-width':10,'stroke-linecap':'round'}));
+      view.append(svg('path',{'data-wave-marks':'',d:'M428 214l24 -29 M440 238l39 -12 M445 263l29 9',fill:'none',stroke:'#eb9940','stroke-width':10,'stroke-linecap':'round'}));
     }
     Boutique.body(view,id,p,pose,anchor,large,svg);
     if(large)finishPortrait(view,girl,pose,bottom);

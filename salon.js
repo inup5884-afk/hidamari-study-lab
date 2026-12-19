@@ -86,10 +86,10 @@
     const brow=svg('g',{transform:align,'data-hairline':''});
     const shade=svg('linearGradient',{id:key+'-brow',x1:0,x2:0,y1:0,y2:1});
     const skin=id==='cat'?'#fff4f2':id==='luna'||id==='takuya'||hidden?'#ffe7df':'#ffedec';
-    for(const [offset,color,opacity] of [[0,'#ca8179',1],[.5,skin,1],[.91,skin,1],[1,skin,0]])
+    for(const [offset,color,opacity] of [[0,'#da9e91',.56],[.15,'#f0bcae',.95],[.5,skin,1],[.86,skin,1],[1,skin,0]])
       shade.append(svg('stop',{offset,'stop-color':color,'stop-opacity':opacity}));
     const hairline=fringeOnly?'M-86 -35 Q-66 -92 0 -105 Q66 -92 86 -35':'M-99 -35 Q-101 -142 0 -148 Q101 -142 99 -35';
-    brow.append(shade,svg('path',{d:hairline+' L80 -27 Q44 -45 21 -18 C11 -6 30 11 0 23 C-30 11 -11 -6 -21 -18 Q-44 -45 -80 -27Z',fill:'url(#'+shade.id+')'}),
+    brow.append(shade,svg('path',{d:hairline+' L82 -19 C63 -31 37 -35 22 -17 C12 -5 24 20 0 21 C-24 20 -12 -5 -22 -17 C-37 -35 -63 -31 -82 -19Z',fill:'url(#'+shade.id+')'}),
       svg('path',{d:'M-79 -38 Q-49 -58 -24 -38 Q-51 -49 -79 -38 M79 -38 Q49 -58 24 -38 Q51 -49 79 -38',fill:'#834f4d',opacity:.7}));
     if(['michelle','ren','aqua','yuto'].includes(id)){
       // Keep the bridge of the spectacles above the new fringe.
@@ -135,7 +135,7 @@
       ['','g1','g2','g3','g4','g5','g6','g7','g8','g9','g5','g2','g1','g6','g1','g7','g4'][n];
     const [x,y,w,h]=fronts[piece];
     // Allow the shorter styles to reach the temples.
-    const drop={b1:34,b2:18,b3:12,b5:16,b6:20,b7:18,b8:15,b9:22,g1:18,g2:11,g5:12,g6:12,g8:14}[piece]||0;
+    const drop={b1:34,b2:18,b3:12,b5:16,b6:20,b7:18,b8:15,b9:22,g1:25,g2:11,g5:12,g6:12,g8:14}[piece]||0;
     const spread=['g7','g4','g2'].includes(piece)?1.13:1;
     lock(piece,front,x*spread,y,w*spread,h+drop);
     function tail(type,side,dx,dy,w,h){

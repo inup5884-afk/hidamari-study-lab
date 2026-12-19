@@ -90,9 +90,19 @@
 }
 .band-rig{position:absolute;inset:auto auto 0 -50%;width:200%;height:200%;scale:.5;transform-origin:50% 100%}
 .band-player img,.stage-head,.stage-head>svg{position:absolute;display:block;width:100%;height:100%;inset:0}
+.stage-neck{
+  position:absolute;left:var(--neck-x);top:calc(var(--neck-y) - 8%);translate:-50% 0;
+  width:13%;height:11%;background:linear-gradient(#a86365 24%,#f6b5a5 66%,#ffe3d6);
+  clip-path:polygon(4% 0,96% 0,99% 48%,79% 72%,72% 92%,50% 100%,28% 92%,21% 72%,1% 48%);
+}
+[data-style=jazz] .stage-neck,[data-style=wa] .stage-neck{
+  height:9%;clip-path:polygon(2% 0,98% 0,98% 53%,50% 100%,2% 53%);
+}
+[data-style=wa] .stage-neck{height:12%}
+[data-style=edm] .stage-neck{height:10%}
 .band-player .stage-head{
   /* Anchor the chin to the collar through viewport and camera changes. */
-  left:calc(var(--neck-x) - 52.5%);top:calc(var(--neck-y) - 70.67%);transform-origin:center 67.3%;
+  left:calc(var(--neck-x) - 52.5%);top:calc(var(--neck-y) - 75%);transform-origin:center 67.3%;
   width:105%;height:105%;
 }
 .stage-head>svg{overflow:visible}

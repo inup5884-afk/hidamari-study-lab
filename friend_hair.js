@@ -16,7 +16,17 @@
     arca:'M843 845H1247V1069L1207 1075Q1211 1149 1144 1164L1151 1157Q1121 1168 1104 1158L1090 1163H1037L1014 1159L1022 1170C962 1173 905 1146 897 1097L858 1112L839 1025Z'
   };
   function cutSides(cell,id,svg){
-    if(!cell||!shortCuts[id])return;
+    if(!cell)return;
+    if(!shortCuts[id]){
+      // The individual portraits use a single cell with a common chin.
+      const cut=svg('clipPath',{id:'cut-'+(++serial)});
+      const m=cell.transform.baseVal.consolidate().matrix.inverse();
+      cut.append(svg('path',{d:'M60 0H460V225L400 218Q412 297 355 331L360 316Q260 390 160 316L165 331Q108 297 120 218L60 225Z',
+        transform:'matrix('+m.a+' 0 0 '+m.d+' '+m.e+' '+m.f+')'}));
+      cell.append(cut);
+      cell.setAttribute('clip-path','url(#'+cut.id+')');
+      return;
+    }
     const clip=svg('clipPath',{id:'cut-'+(++serial)});
     clip.append(svg('path',{d:shortCuts[id]}));
     cell.append(clip);
@@ -64,11 +74,8 @@
   }
   // Fit the illustrated bangs to the tilt of the brows. Keep glasses and
   // the original eyes below the fringe, including on the narrow faces.
-  function fringe(front,id,i,color,svg){
-    const [x,y,angle]=({
-      leo:[240,113,-15],kyle:[240,117,-11],yuto:[240,111,-9],haru:[240,104,-11],ryu:[244,112,-12],
-      aqua:[240,116,-12],gai:[238,111,-12],sora:[242,113,-11],ren:[243,107,-9],yulios:[251,119,-10],takuya:[260,106,0]
-    })[id]||[260,106,0];
+  function fringe(front,group,id,i,color,svg){
+    const [x,y,angle,size]=Salon.prepareCut(group,id,svg,true);
     const [cx,cy,d]=({
       2:[999,90,'M865 247 Q912 77 999 94 Q1085 77 1137 251 Q1086 271 1041 202 Q1030 245 1012 259 Q1035 205 1015 139 Q1007 127 999 154 Q988 121 975 144 Q957 198 981 256 Q968 241 956 202 Q929 264 865 258Z'],
       6:[618,470,'M460 590 Q509 557 544 508 Q605 444 655 470 Q673 470 683 490 Q665 516 655 530 Q668 619 611 657 Q618 640 616 620 L612 650 Q583 617 577 578 Q533 604 476 621 L505 599Z'],
@@ -77,7 +84,8 @@
     const key='fringe-'+(++serial);
     const shape=svg('clipPath',{id:key+'-shape'});
     shape.append(svg('path',{d}));
-    const piece=svg('g',{transform:'translate('+x+' '+y+') rotate('+angle+') scale(.85 '+(i===7 ? .70 : .80)+') translate('+(-cx)+' '+(-cy)+')'});
+    const piece=svg('g',{transform:'translate('+x+' '+y+') rotate('+angle+') scale('+size+
+      ') translate(0 -173) scale(1 '+(i===6 ? .85 : .9)+') translate('+(-cx)+' '+(-cy)+')'});
     const filter=tintLock(svg,key,color,cx-170,cy-18,340,230,false);
     const hair=svg('g',{'clip-path':'url(#'+shape.id+')'});
     hair.append(svg('image',{href:'home/cat-hair.webp',width:1983,height:793,filter:'url(#'+filter.id+')'}));
@@ -107,7 +115,7 @@
         case 2: // センター分け
         case 6: // 流し前髪
         case 7: // マッシュ
-          fringe(front,id,i,color,svg);
+          fringe(front,group,id,i,color,svg);
           break;
         case 3: // 星のピン
           path(front,'M310 179 L366 156 M316 192 L372 169',{fill:'none',stroke:'#ffdd8b','stroke-width':5});

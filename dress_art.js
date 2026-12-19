@@ -187,13 +187,13 @@
       image=sprite('girl-hair',1254,1254,cx,cy,left,top,590+(left===8?46:0),600,.77,260,350);
     }else{
       const cx=[221,616,998,1386,1773][i%5],top=i<5?0:380;
-      image=sprite('cat-hair',1983,793,cx,top+346,cx-188,top,376,i<5?370:413,1,260,350);
+      image=sprite('cat-hair',1983,793,cx,top+(i<5?346:350),cx-188,top,376,i<5?370:413,1,260,350);
     }
     const group=svg('g');
     group.append(image);
     if(color)dyeHair(image,id,i,color);
     group.dataset.baseHair=i;
-    if(f)window.styleFriendHair(group,id,i,dyes[color]||tone,boy,svg);
+    if(f&&style===i)window.styleFriendHair(group,id,i,dyes[color]||tone,boy,svg);
     const earrings=Salon.ears(group,id,fur,svg,furCharm,f?.charm&&pinOnLeft(id));
     Salon.style(group,id,style,boy,color,tone,svg);
     if(f?.charm)pin(group,f);
@@ -213,19 +213,21 @@
     view.append(fill);
     return 'url(#'+id+')';
   }
-  // The head atlas ends at the chin. Anchor the shirt and its curved ribbing
-  // to the hoodie, so tilting the head never moves the collar.
+  // (260,350) on the portrait meets the neck even when the face tilts.
+  // Only the original hoodies need an undershirt. Other collars have their own trim.
   function joinHead(view,face,chin,scale,angle,collar){
     const [halfWidth,edge,tip]=collar;
     const down={x1:0,x2:0,y1:0,y2:1};
-    const skin=gradient(view,'linearGradient',[[0,'#a75b60'],[.48,'#cc7e78'],[.79,'#f8c1b3'],[1,'#ffe4da']],down);
-    const shirt=gradient(view,'linearGradient',[[0,'#d8bfbe'],[.42,'#fff6ef'],[1,'#eadcdb']],down);
+    const skin=gradient(view,'linearGradient',[[0,'#b56e69'],[.49,'#dc9387'],[.72,'#ffccbc'],[1,'#ffe7dc']],down);
     const neck=svg('g',{transform:'translate(260 '+chin+') scale('+(halfWidth/24)+' '+(edge/26)+')','stroke-linejoin':'round'});
-    neck.append(svg('path',{d:'M-24 22 Q0 40 24 22 L0 '+(tip*26/edge)+'Z',
-      fill:shirt,stroke:'#442d38','stroke-width':2}),
-      svg('path',{d:'M-20 -24 Q-17 14 -24 22 Q0 40 24 22 Q17 14 20 -24Z',
-        fill:skin,stroke:'#653f44','stroke-width':2}),
-      svg('path',{d:'M-20 32 Q0 47 20 32',fill:'none',stroke:'#aa8385','stroke-width':1.6,opacity:.8}));
+    if(tip){
+      const shirt=gradient(view,'linearGradient',[[0,'#d8bfbe'],[.42,'#fff6ef'],[1,'#eadcdb']],down);
+      neck.append(svg('path',{d:'M-24 20 Q0 32 24 20 L0 '+(tip*26/edge)+'Z',
+        fill:shirt,stroke:'#442d38','stroke-width':2}),
+        svg('path',{d:'M-18 30 Q0 40 18 30',fill:'none',stroke:'#aa8385','stroke-width':1.6,opacity:.8}));
+    }
+    neck.append(svg('path',{d:'M-20 -24 Q-16 13 -24 20 Q0 32 24 20 Q16 13 20 -24Z',
+      fill:skin,stroke:'#653f44','stroke-width':1.7}));
     face.setAttribute('data-head','');
     face.setAttribute('transform','translate(260 '+chin+') rotate('+angle+') scale('+scale+') translate(-260 -350)');
     neck.setAttribute('data-neck','');
@@ -515,19 +517,24 @@
     if(CostumeTailCuts[model])mask.append(svg('path',{d:CostumeTailCuts[model],fill:'black'}));
     mask.append(svg('rect',{y:shortHem[model]||cuff,width:360,height:460,fill:'black'}));
   }
-  // Paper doll sets share a 360 x 460 canvas. The collar is at (180,13).
+  // Register each collar to the same chin and keep the feet on the baseline.
   function costume(id,p,girl,pose,frame){
     const large=frame==='portrait',seated=pose==='sit'||pose==='read';
-    const {anchor,headScale}=proportions(frame,girl,pose,seated,435);
-    const bottom=large?925:695;
-    const scale=(bottom-anchor)/(seated?350:435);
-    const view=svg('svg',{viewBox:large?'0 0 520 1000':'0 0 520 720','data-pose':pose,'aria-hidden':'true'});
-    const body=svg('g',{'data-body':'','data-costume':p.outfit,
-      transform:'translate(260 '+anchor+') scale('+scale+') translate(-180 -13)'});
-    const key='look-'+(++serial);
-    const source=svg('g',{id:key,'data-tail':id});
     const file=outfitFile(id,p.outfit),model=file.split('/').pop().split('.')[0];
     const fit=CostumeFit[model];
+    const [collarX,rimY,half]=fit.slice(7);
+    const {anchor:base,headScale}=proportions(frame,girl,pose,seated,435);
+    const bottom=large?925:695;
+    const chin=base+5;
+    const depth=Math.min(25,Math.max(13,8+rimY*.32));
+    const offset=13+depth-rimY;
+    const scale=(bottom-chin)/((seated?350:435)+offset);
+    const anchor=chin+offset*scale;
+    const view=svg('svg',{viewBox:large?'0 0 520 1000':'0 0 520 720','data-pose':pose,'aria-hidden':'true'});
+    const body=svg('g',{'data-body':'','data-costume':p.outfit,
+      transform:'translate(260 '+anchor+') scale('+scale+') translate('+(-collarX)+' -13)'});
+    const key='look-'+(++serial);
+    const source=svg('g',{id:key,'data-tail':id});
     source.append(svg('image',{id:key+'-base',href:file,width:360,height:460}));
     const defs=svg('defs');
     defs.append(source);view.append(defs,body);
@@ -582,8 +589,8 @@
       for(const cx of [-103,103])book.append(svg('ellipse',{cx,cy:15,rx:14,ry:19,fill:'#ffe6dd'}));
       body.append(book);
     }
-    joinHead(view,head(id,p.hair,p.color,p.fur,p.furCharm,p.extra),anchor+scale*9,headScale,pose==='wave'?-10:pose==='read'?5:0,
-      [20*scale,11*scale,22*scale]);
+    joinHead(view,head(id,p.hair,p.color,p.fur,p.furCharm,p.extra),chin,headScale,pose==='wave'?-10:pose==='read'?5:0,
+      [half*scale,depth*scale]);
     if(p.accessory&&p.accessory!=='none')Wearables.equip(view,view.querySelector('[data-head]'),p.accessory,id,anchor,scale*(girl?.73:.61),girl,'stand',svg);
     if(pose==='wave'){
       waveSleeve(view,body,defs,key,fit);
@@ -636,8 +643,9 @@
     if(p.outfit===10)window.Wearables.trim(body,local,girl,pose,svg);
     // Local measurements from the top of each collar: chin, half-width,
     // shirt edge and the tip of the V. The body scale also scales the neck.
-    const [lift,half,edge,tip]=chair?[14,52,32,70]:!girl?[17,43,31,65]:
-      right?[15,32,29,52]:[11,31,24,46];
+    const lift=6;
+    const [half,edge,tip]=chair?[52,32,70]:!girl?[43,31,65]:
+      right?[32,29,52]:[31,24,46];
     joinHead(view,head(id,p.hair,p.color,p.fur,p.furCharm,p.extra),anchor+scale*lift,headScale,pose==='read'?5:pose==='wave'?-6:0,
       [half*scale*breadth,(edge-lift)*scale,(tip-lift)*scale]);
     window.paintCharacterTail(view,id,pose,large,p.outfit,svg,p.fur);

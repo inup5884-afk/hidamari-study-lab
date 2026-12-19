@@ -68,7 +68,7 @@
     player.setAttribute('aria-label',roles[k]+'・'+name(who));
     const portrait=node('div','stage-head');
     portrait.append(head(who,w));
-    rig.append(portrait);
+    rig.append(node('i','stage-neck'),portrait);
     if(playing)instruments(rig,kit,k);
     else if(k===0||k===3){
       const front=kit.cloneNode();front.className='stage-front';rig.append(front);

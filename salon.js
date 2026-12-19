@@ -47,17 +47,60 @@
     paint.append(svg('use',{href:'#'+source.id,filter:'url(#'+color.id+')'}));
     layer.append(cut,color,paint);
   }
-  // Eye-line centres, rotation and fringe width in the shared 520-unit portrait.
-  const fit={
-    cat:[260,274,0,1],girl:[260,284,0,1.04],luna:[252,258,-4,1.03],
-    iris:[255,281,-6,.96],michelle:[257,279,-6,.96],rio:[242,272,-6,.93],
-    celine:[249,277,-8,.96],noir:[248,282,-9,.94],shion:[250,271,-7,.97],
-    etoile:[241,274,-10,.95],fiona:[246,281,-9,.97],arca:[245,276,-9,.95],
-    leo:[244,263,-14,.96],kyle:[249,269,-10,.98],yuto:[250,265,-8,.99],
-    haru:[239,262,-13,.98],ryu:[246,268,-12,.99],aqua:[247,262,-14,.99],
-    gai:[246,264,-14,.98],sora:[246,264,-11,.99],ren:[250,267,-10,.98],
-    yulios:[251,264,-10,1],takuya:[260,265,0,.95]
-  };
+  // Retain the ears and jaw of the atlas. The new hair owns the crown,
+  // part and fringe, including the openings between curled or braided locks.
+  function prepareCut(group,id,svg,fringeOnly=false){
+    const cell=group.querySelector('clipPath rect').closest('g');
+    const [mouthX,mouthY,,,angle,lx,ly,rx,ry]=window.faceLandmarks(id,+group.dataset.baseHair);
+    const m=cell.transform.baseVal.consolidate().matrix;
+    const cx=(lx+rx)*.5*m.a+m.e,cy=(ly+ry)*.5*m.d+m.f;
+    const size=Math.min(1.1,Math.max(.93,(rx-lx)*m.a/90));
+    const key='cut-face-'+(++serial);
+    const align='translate('+cx+' '+cy+') rotate('+angle+') scale('+size+')';
+    const hidden=Festival.hidden.some(f=>f.id===id);
+    if(!fringeOnly){
+      const cut=svg('clipPath',{id:key});
+      const [x,y,r,b]=tips[id]||[126,50,393,50];
+      // A shared lower edge cannot follow both a tilted jaw and hanging
+      // braids. Retain the original cheek outline in atlas coordinates.
+      const mask=window.HairGuards[id];
+      const native=Array.isArray(mask?.[0])?mask[+group.dataset.baseHair][0]:mask?.[0];
+      if(native&&!hidden){
+        cut.append(svg('path',{d:native,transform:'matrix('+m.a+' 0 0 '+m.d+' '+m.e+' '+m.f+
+          ') translate('+mouthX+' '+mouthY+') scale(1.055 1.1) translate('+(-mouthX)+' '+(-mouthY)+')'}));
+      }else{
+        cut.append(svg('path',{d:'M166 230H354V312Q330 346 260 355Q190 346 166 312Z'}));
+      }
+      cut.append(svg('path',{d:'M-122 -117Q0 -173 122 -117L121 -51Q126 -5 111 24L115 8Q109 33 83 44L91 31Q0 70 -91 31L-83 44Q-109 33 -115 8L-111 24Q-126 -5 -121 -51Z',transform:align}));
+      // Do not leave a second set of ears under an equipped ear pair.
+      if(!group.querySelector('[data-ears]')){
+        for(const [px,py,side] of [[x,y,1],[r,b,-1]]){
+          cut.append(svg('path',{transform:'translate('+px+' '+py+') scale('+side+' 1)',
+            d:'M-26 -20 H10 L92 58 L40 123 Q-20 116 -26 13Z'}));
+        }
+      }
+      const crop=svg('g',{'clip-path':'url(#'+key+')','data-hair-base':''});
+      cell.replaceWith(cut,crop);
+      crop.append(cell);
+    }
+    const brow=svg('g',{transform:align,'data-hairline':''});
+    const shade=svg('linearGradient',{id:key+'-brow',x1:0,x2:0,y1:0,y2:1});
+    const skin=id==='cat'?'#fff4f2':id==='luna'||id==='takuya'||hidden?'#ffe7df':'#ffedec';
+    for(const [offset,color,opacity] of [[0,'#ca8179',1],[.5,skin,1],[.91,skin,1],[1,skin,0]])
+      shade.append(svg('stop',{offset,'stop-color':color,'stop-opacity':opacity}));
+    const hairline=fringeOnly?'M-86 -35 Q-66 -92 0 -105 Q66 -92 86 -35':'M-99 -35 Q-101 -142 0 -148 Q101 -142 99 -35';
+    brow.append(shade,svg('path',{d:hairline+' L80 -27 Q44 -45 21 -18 C11 -6 30 11 0 23 C-30 11 -11 -6 -21 -18 Q-44 -45 -80 -27Z',fill:'url(#'+shade.id+')'}),
+      svg('path',{d:'M-79 -38 Q-49 -58 -24 -38 Q-51 -49 -79 -38 M79 -38 Q49 -58 24 -38 Q51 -49 79 -38',fill:'#834f4d',opacity:.7}));
+    if(['michelle','ren','aqua','yuto'].includes(id)){
+      // Keep the bridge of the spectacles above the new fringe.
+      const edge=svg('clipPath',{id:key+'-specs'});
+      edge.append(svg('path',{d:'M-120 -160 H120 V-16 Q0 -6 -120 -16Z'}));
+      group.append(edge);
+      brow.setAttribute('clip-path','url(#'+edge.id+')');
+    }
+    group.append(brow);
+    return [cx,cy,angle,size];
+  }
   // Bounds relative to the eyes; long pieces fall to either side of the face.
   const fronts={
     b1:[-139,-198,278,166],b2:[-148,-186,296,155],b3:[-162,-185,324,160],
@@ -70,7 +113,7 @@
   function style(group,id,index,boy,color,base,svg){
     const n=index-(boy?9:3);
     if(n<=0)return;
-    const [cx,cy,angle,size]=fit[id]||[260,267,0,1];
+    const [cx,cy,angle,size]=prepareCut(group,id,svg);
     const tone=palette[color]?.[1]||base;
     const accent=palette[color]?.[2];
     const pivot=boy ? .67 : .77;
@@ -90,7 +133,11 @@
     }
     const piece=boy?['','b1','b2','b3','b4','b5','b6','b7','b8','b9','b3'][n]:
       ['','g1','g2','g3','g4','g5','g6','g7','g8','g9','g5','g2','g1','g6','g1','g7','g4'][n];
-    lock(piece,front,...fronts[piece]);
+    const [x,y,w,h]=fronts[piece];
+    // Allow the shorter styles to reach the temples.
+    const drop={b1:34,b2:18,b3:12,b5:16,b6:20,b7:18,b8:15,b9:22,g1:18,g2:11,g5:12,g6:12,g8:14}[piece]||0;
+    const spread=['g7','g4','g2'].includes(piece)?1.13:1;
+    lock(piece,front,x*spread,y,w*spread,h+drop);
     function tail(type,side,dx,dy,w,h){
       lock('t'+type,back,cx+side*dx,cy+dy,w,h,side<0);
     }
@@ -210,5 +257,5 @@
     if(decoration)tail.append(charm(svg,decoration,size*.56,h*.19,1.02));
     view.insertBefore(tail,view.querySelector('[data-body]'));
   }
-  window.Salon={tail,hideTail,boyCuts,girlCuts,fur,palette,baseStyle,asset,style,tint,streaks,ears,icon,charmIcon};
+  window.Salon={prepareCut,tail,hideTail,boyCuts,girlCuts,fur,palette,baseStyle,asset,style,tint,streaks,ears,icon,charmIcon};
 })();

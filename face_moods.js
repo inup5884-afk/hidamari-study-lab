@@ -57,8 +57,54 @@
   const glasses=new Set(['michelle','yuto','ren','aqua']);
   // These base sprites have a wink or closed, smiling eyes.
   const cheerfulEyes=new Set(['rio','noir','etoile','fiona','aqua','haru']);
-  const results=new Set(['sad','idea','cup','happy','wink','clap','star','thumb']);
+  const results=new Set(['sad','idea','cup','happy','wink','clap','star','thumb','sleep']);
   let count=0;
+  // Normalise to 90 units between pupils. Negative x points to the temple
+  // on either side. Stay inside the frames on portraits with glasses.
+  const contours={
+    cat:'M-48 -25 Q-5 -50 23 -21 Q30 -10 21 16 Q15 28 -13 23 L-37 9Z',
+    girl:'M-49 -17 L-19 -32 Q6 -32 24 -15 L24 11 Q15 25 -16 23 L-35 8Z',
+    luna:'M-49 -14 L-36 -31 L-24 -34 Q11 -30 25 -12 L23 14 Q10 22 -23 23Z',
+    soft:'M-43 -13 Q-7 -43 24 -13 Q28 22 -6 22 Q-34 22 -43 -13Z',
+    sharp:'M-41 -13 Q-5 -37 25 -7 Q24 18 -2 17 Q-32 19 -41 -13Z',
+    large:'M-44 -11 Q-13 -44 22 -17 Q31 21 2 23 Q-35 26 -44 -11Z',
+    specs:'M-29 -5 Q-15 -30 10 -16 Q28 -9 21 12 Q12 21 -13 18Z',
+    michelle:'M-34 -10 Q-17 -30 10 -19 Q31 -7 20 13 Q3 26 -20 15Z'
+  };
+  const hidden=new Set(Festival.hidden.map(f=>f.id));
+  const alreadyShut=(id,right)=>cheerfulEyes.has(id)&&
+    (id==='noir'?!right:id==='rio'||id==='etoile'?right:true);
+  function lid(svg,id,side,shift,kind,hair){
+    const key='lid-'+(++count);
+    const shape=contours[id]||contours[glasses.has(id)?'specs':hidden.has(id)?'large':
+      ['leo','kyle','gai','sora','yulios','takuya'].includes(id)?'sharp':'soft'];
+    const skin=shades[id]||(hidden.has(id)?'#ffe9de':'#ffebea');
+    const g=svg('g',{transform:shift+' scale('+(side?-1:1)+' 1)','data-lid':side?'right':'left'});
+    const tone=svg('linearGradient',{id:key,x1:0,x2:0,y1:0,y2:1});
+    for(const [offset,color] of [[0,'#f9d5d0'],[.31,skin],[.65,skin],[1,'#ffd7d5']])
+      tone.append(svg('stop',{offset,'stop-color':color}));
+    const smile=kind==='clap'||kind==='wink';
+    const ink=kind==='sad'?'M-24 1 Q-5 12 20 -3 Q1 13 -20 8 L-26 6 L-20 5Z':
+      smile?'M-27 2 Q-9 -16 17 -5 L23 3 Q-3 -10 -23 8 L-31 4 L-24 5 L-31 0Z':
+      'M-29 -5 Q-8 7 22 -3 Q6 12 -20 4 L-28 5 L-23 2 L-31 0 L-24 0Z';
+    g.append(tone,svg('path',{d:shape,fill:'url(#'+key+')',stroke:skin,'stroke-width':3,
+      'stroke-opacity':.47,'stroke-linejoin':'round'}),
+      svg('path',{d:smile?'M-19 -11Q-7 -20 11 -15Q-7 -22 -19 -11':'M-19 -7Q-6 -1 11 -6Q-6 -3 -19 -7',fill:'#cc837f',opacity:.65}),
+      svg('path',{d:ink,fill:'#482331'}));
+    if(!glasses.has(id))g.append(svg('path',{d:'M-18 14l-3 4m10 -4l-3 4m10 -4l-3 4',
+      stroke:'#ee939b','stroke-width':1.4,'stroke-linecap':'round',opacity:.7}));
+    const mask=window.HairGuards[id];
+    const d=Array.isArray(mask?.[0])?mask[hair][0]:mask?.[0];
+    if(!d||hidden.has(id))return g;
+    const cut=svg('clipPath',{id:key+'-cut'});
+    const [,,,,,lx,ly,rx,ry]=marks(id,hair);
+    const x=(lx+rx)/2,y=(ly+ry)/2;
+    cut.append(svg('path',{d,transform:'translate('+x+' '+y+') scale(1.04) translate('+(-x)+' '+(-y)+')'}));
+    const inside=svg('g',{'clip-path':'url(#'+cut.id+')'});
+    inside.append(cut,g);
+    return inside;
+  }
+  window.FaceEyes={lid,alreadyShut};
   window.applyFaceMood=function(face,id,hair,mood,svg){
     if(!results.has(mood))return;
     const cell=face?.querySelector('clipPath rect')?.closest('g');
@@ -80,7 +126,7 @@
     }
     // A feathered edge matches the existing blush without a rectangular patch.
     const blend=svg('radialGradient',{id:key+'-skin'});
-    const skin=shades[id]||'#ffedeb';
+    const skin=shades[id]||(hidden.has(id)?'#ffe9de':'#ffedeb');
     for(const at of [.75,1])blend.append(svg('stop',{offset:at,'stop-color':skin,'stop-opacity':at===1?0:1}));
     cell.append(blend,paint);
     const patch=(cx,cy,wide,tall)=>paint.append(svg('ellipse',{cx,cy,rx:wide,ry:tall,fill:'url(#'+blend.id+')',transform:'rotate('+angle+' '+cx+' '+cy+')'}));
@@ -92,7 +138,9 @@
     patch(x,y,w*1.55,Math.max(h*1.5,12*unit));
     const mouth=local(paint,x,y);
     const path=(parent,d,fill,stroke,width)=>parent.append(svg('path',{d,fill,stroke,'stroke-width':width}));
-    if(sad){
+    if(mood==='sleep'){
+      path(mouth,'M-9 0Q0 5 9 0','none','#883f50',3);
+    }else if(sad){
       path(mouth,'M-17 6 Q-2 -10 17 6','none','#7c354a',4.8);
     }else if(thinking){
       path(mouth,'M-12 1 Q-5 -7 5 -4 Q13 -3 12 3 Q8 7 -8 6 Q-13 6 -12 1Z','#e9949f','#8c4252',3);
@@ -107,24 +155,14 @@
     }
     const eyes=[[lx,ly,1],[rx,ry,-1]];
     for(const [cx,cy,side] of eyes){
-      const shut=sad||mood==='clap'||(thinking&&cheerfulEyes.has(id))||
-        (mood==='wink'&&!cheerfulEyes.has(id)&&side===-1);
+      const right=side===-1;
+      const shut=mood==='sleep'||sad||mood==='clap'||(mood==='wink'&&right);
       if(!shut)continue;
-      const specs=glasses.has(id);
-      patch(cx,cy,(specs?28:50)*unit,(specs?19:38)*unit);
-      const eye=local(paint,cx,cy,side);
-      if(sad){
-        path(eye,'M-22 1 Q-4 14 18 -2 Q1 20 -22 1Z','#502639','#502639',3);
-        path(eye,'M-12 -10 Q0 -10 11 -18','none','#99505e',3.5);
-      }else if(thinking){
-        path(eye,'M-18 2 Q-2 6 17 0','none','#582c3d',5);
-        path(eye,side<0?'M-13 -13 Q-5 -18 11 -14':'M-13 -10 Q3 -9 11 -15','none','#954650',3);
-      }else{
-        path(eye,'M-22 4 Q-1 -20 18 2 Q0 -11 -22 4Z','#502639','#502639',4);
-      }
-      if(!specs){
-        for(const bx of [-14,-7,0])path(eye,'M'+bx+' 17 l-3 5','none','#f8b2b4',2);
-      }
+      // A result expression can replace a blinking, customised eye.
+      cell.querySelector('.hl-blink [data-lid="'+(right?'right':'left')+'"]')?.remove();
+      if(alreadyShut(id,right))continue;
+      const shift='translate('+cx+' '+cy+') rotate('+angle+') scale('+((rx-lx)/90)+')';
+      cell.append(lid(svg,id,right,shift,mood,hair));
     }
     // Tears and glints may cross a side lock, but never recolour the hair itself.
     if(!sad&&!perfect&&mood!=='star')return;

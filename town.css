@@ -79,7 +79,7 @@
 .answer-pal svg{width:100%;height:100%}
 @media(prefers-reduced-motion:no-preference){
   :is(#catRoomArt,.town-scene,.wardrobe-preview,.answer-pal) .hl-blink{animation:hl-blink 5.25s steps(1,end) infinite}
-  :is(#catRoomArt,.town-scene,.wardrobe-preview,.answer-pal) .hl-head{transform-origin:50% 90%;transform-box:fill-box;animation:hl-nod var(--beat) ease-in-out infinite}
+  :is(#catRoomArt,.town-scene,.wardrobe-preview,.answer-pal) .hl-head{transform-box:view-box;animation:hl-nod var(--beat) ease-in-out infinite}
   :is(#catRoomArt,.town-scene,.wardrobe-preview,.answer-pal) .hl-tail{transform-box:fill-box;transform-origin:55% 58%;animation:hl-swish 3.2s ease-in-out infinite}
   :is(#catRoomArt,.town-scene,.wardrobe-preview,.answer-pal) .hl-ear{transform-box:fill-box;transform-origin:center bottom;animation:hl-twitch var(--beat) ease-in-out infinite}
   :is(#catRoomArt,.town-scene,.wardrobe-preview) .hl-aura text{animation:hl-glow 2s infinite alternate}
@@ -94,7 +94,7 @@
   .answer-pal.oops .hl-tail{animation:none;translate:0 25px}
 }
 @keyframes hl-blink{0%,47%,52%,100%{opacity:0}48%,50%{opacity:1}}
-@keyframes hl-nod{0%,100%{translate:0 0;rotate:0deg}50%{translate:0 -2px;rotate:var(--lean)}}
+@keyframes hl-nod{0%,100%{rotate:0deg}50%{rotate:var(--lean)}}
 @keyframes hl-twitch{0%,68%,86%,100%{rotate:0deg}75%,81%{rotate:-6deg}}
 @keyframes hl-swish{0%,100%{rotate:-2deg}50%{rotate:5deg}}
 @keyframes hl-glow{to{opacity:.44;translate:0 -8px}}

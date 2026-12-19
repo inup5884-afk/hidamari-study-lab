@@ -86,23 +86,16 @@
   function face(group,id,style,e={},svg){
     const cell=group.querySelector('clipPath rect')?.closest('g'),m=window.faceLandmarks(id,style);
     if(!m||!cell)return;
-    const [x,y,w,h,angle,lx,ly,rx,ry]=m;
+    const [,,,,angle,lx,ly,rx,ry]=m;
     const unit=(rx-lx)/90;
     const mood=e.mood;
-    const moodsMap=['','thumb','thumb','happy','wink','wink','idea','clap','idea','sad','clap','cup','thumb','idea','sad','happy','star','happy','clap','wink','clap'];
+    const moodsMap=['','thumb','thumb','happy','wink','wink','idea','sleep','idea','sad','clap','cup','thumb','idea','sad','happy','star','happy','clap','wink','sleep'];
     if(mood)applyFaceMood(group,id,style,moodsMap[mood],svg);
-    if(mood===7||mood===20){
-      const asleep=svg('g',{transform:'translate('+x+' '+y+') scale('+unit+')'});
-      asleep.append(svg('ellipse',{rx:27,ry:21,fill:'#ffebdf'}),
-        svg('path',{d:'M-9 0Q0 5 9 0',stroke:'#883f50','stroke-width':3,fill:'none'}));
-      cell.append(asleep);
-    }
     const closed=[7,9,10,14,18,20].includes(mood);
-    const happyEyes=['rio','noir','etoile','fiona','aqua','haru'].includes(id);
     const blink=svg('g',{'class':'hl-blink',opacity:0});
     for(const [cx,cy,side] of [[lx,ly,0],[rx,ry,1]]){
       if([2,5,9,12,15,19].includes(mood))cell.append(svg('ellipse',{cx,cy:cy+29*unit,rx:16*unit,ry:6*unit,fill:'#ff809d',opacity:.6}));
-      if(closed||side&&[4,5,19].includes(mood))continue;
+      if(closed||side&&[4,5,19].includes(mood)||FaceEyes.alreadyShut(id,side))continue;
       const shift='translate('+cx+' '+cy+') rotate('+angle+') scale('+unit+')';
       const n=side&&e.odd?e.odd:e.eye;
       if(n||e.iris){
@@ -115,10 +108,7 @@
         g.append(svg('circle',{cx:-7,cy:-9,r:4.3,fill:'white'}),svg('circle',{cx:8,cy:10,r:2.1,fill:'white'}));
         cell.append(g);
       }
-      if(happyEyes&&!n&&!e.iris)continue;
-      const lid=svg('g',{transform:shift});
-      lid.append(svg('ellipse',{rx:26,ry:23,fill:'#ffebdf'}),svg('path',{d:'M-20 -2Q0 11 20 -2',fill:'none',stroke:'#46293d','stroke-width':4,'stroke-linecap':'round'}));
-      blink.append(lid);
+      blink.append(FaceEyes.lid(svg,id,side,shift,'blink',style));
     }
     if(!closed&&blink.childElementCount)cell.append(blink);
     if(mood&&mood!==1&&mood!==3&&mood!==4&&mood!==10&&mood!==11){
@@ -214,6 +204,12 @@
     for(const [selector,cls] of [['[data-head]','hl-head'],['[data-tail-set]','hl-tail'],['[data-ears] image','hl-ear']]){
       for(const part of view.querySelectorAll(selector)){
         const layer=svg('g',{class:cls});
+        // The clipped portrait occupies only a small part of the source atlas.
+        // Pin the animation to the same translation used by joinHead().
+        if(cls==='hl-head'){
+          const {e,f}=part.transform.baseVal.getItem(0).matrix;
+          layer.style.transformOrigin=e+'px '+f+'px';
+        }
         part.replaceWith(layer);layer.append(part);
       }
     }

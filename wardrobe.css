@@ -305,3 +305,40 @@
 #game #wardrobe .encore-card small {color:#604a82;letter-spacing:.1em}
 #game #wardrobe .encore-card h2 {font-size:20px;margin:3px 0}
 #game #wardrobe .encore-card .encore-later {background:transparent;border-color:transparent;font-size:14px}
+
+#game #wardrobe .wardrobe-tabs { grid-template-columns:repeat(10,minmax(0,1fr));gap:4px; }
+#game #wardrobe .wardrobe-tabs .wardrobe-tab {grid-column:span 2; font-size:clamp(11px,3.3vw,14px);padding-inline:1px}
+#game #wardrobe .wardrobe-tabs .wardrobe-tab:nth-child(6),
+#game #wardrobe .wardrobe-tabs .wardrobe-tab:last-child {grid-column:span 3}
+#game #wardrobe .wardrobe-grid:is([data-kind=hair],[data-kind=fur],[data-kind=color]) {
+  grid-template-columns:repeat(3,minmax(0,1fr));grid-auto-rows:max-content;
+}
+#game #wardrobe .wardrobe-grid:is([data-kind=hair],[data-kind=fur],[data-kind=color]) .wardrobe-thumb {
+  flex:none;grid-template-rows:minmax(0,1fr);
+}
+#game #wardrobe .wardrobe-grid:is([data-kind=hair],[data-kind=fur],[data-kind=color]) :is(.wardrobe-thumb,svg) {height:clamp(52px,7.4dvh,72px)}
+#game #wardrobe .hair-swatch {position:absolute; top:4px;left:4px;width:14px;height:14px;border:1px solid #17363e;border-radius:50%;box-shadow:0 0 0 1px #fff}
+#game #wardrobe .wardrobe-grid[data-kind=fur] .wardrobe-thumb {padding-inline:4px}
+#game #wardrobe .wardrobe-grid[data-kind=fur] .wardrobe-option:has(.wardrobe-lock) svg {padding-top:10px}
+
+#game #wardrobe .wardrobe-grid .fur-charms {
+  grid-template-columns:auto .85fr .92fr 1.3fr 1.57fr;
+  align-items:center;gap:4px;font:800 clamp(11px,3.2vw,13px)/1.1 var(--reward-font);
+}
+#game #wardrobe .fur-charms button {
+  padding-inline:1px;white-space:nowrap;font-size:inherit;display:flex;align-items:center;justify-content:center;gap:2px
+}
+#game #wardrobe .wardrobe-grid[data-kind=fur] .fur-charms svg {width:17px;height:21px}
+#game #wardrobe .fur-charms button[aria-pressed=true] {color:#fff;background:#087265;border-color:#174b4c}
+
+#game #wardrobe .wardrobe-detail { text-wrap:balance }
+#game #wardrobe .wardrobe-detail:last-of-type { color:#09665f }
+@media (max-height:690px) {
+  #game #wardrobe .wardrobe-root {height:clamp(374px,calc(100dvh - 154px),550px)}
+  #game #wardrobe .wardrobe-preview-caption {line-height:1.24}
+  #game #wardrobe .wardrobe-preview-caption strong {display:inline-block}
+  #game #wardrobe .wardrobe-preview-caption .outfit-info {float:right;margin:0;min-height:22px;padding:2px 6px}
+  #game #wardrobe .wardrobe-grid[data-kind=fur] .wardrobe-option {min-height:65px;padding-block:1px}
+  #game #wardrobe .wardrobe-grid[data-kind=fur] .wardrobe-thumb,
+  #game #wardrobe .wardrobe-grid[data-kind=fur] .wardrobe-thumb svg {height:45px}
+}

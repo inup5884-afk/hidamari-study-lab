@@ -81,11 +81,14 @@
       const available=api.wardrobeLevel(state,id,level);
       const line=document.createElement('p');
       const unlocked=api.outfitChoices.filter(i=>!locked(id,'outfit',i));
-      const styles=Object.entries(api.WARDROBE_LEVELS[id]).flatMap(([kind,levels])=>
-        kind==='outfit'?[]:levels.flatMap((n,i)=>i&&n<=available?[DressArt.names[id][kind][i]]:[]));
+      const styles=['hair','color'].map((kind,i)=>
+        (i?'髪色 ':'髪型 ')+api.WARDROBE_LEVELS[id][kind].filter(n=>n<=available).length+'/20');
       line.textContent=Wardrobe.name(id)+'　衣装 '+unlocked.length+'/'+api.outfitChoices.length+'着　'+styles.join('・');
       if(line.textContent.trim()!==Wardrobe.name(id))items.append(line);
     }
+    const sets=document.createElement('p');
+    sets.textContent='耳・しっぽ　'+(api.WARDROBE_LEVELS.cat.fur.filter(v=>v<=level).length-1)+' / 20セット　アクセは星・リボン・チェーンから選べます。';
+    items.prepend(sets);
     for(const prize of [...CatRoom.poses.filter(p=>p.level>1),{name:'キャラギャラリー',level:6}]){
       if(level>=prize.level)list.append(elNotice(prize));
     }

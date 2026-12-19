@@ -204,7 +204,7 @@
     const card=node('section','rl-knock');
     card.setAttribute('aria-label',names[who]+'からのお部屋訪問のお誘い');
     const pick=StudyProgress.readWardrobe(state)[who];
-    const face=DressArt.thumb(who,'hair',pick.hair,pick.color);
+    const face=DressArt.thumb(who,'hair',pick.hair,pick.color,pick.hair,pick);
     face.setAttribute('viewBox','20 0 480 416');
     face.setAttribute('aria-hidden','true');
     const message=node('div','rl-knock-text');
@@ -255,7 +255,7 @@
     talk.setAttribute('aria-live','polite');
     function portrait(who){
       const pick=wardrobe[who];
-      const art=DressArt.thumb(who,'hair',pick.hair,pick.color);
+      const art=DressArt.thumb(who,'hair',pick.hair,pick.color,pick.hair,pick);
       art.setAttribute('viewBox','20 0 480 416');
       return art;
     }

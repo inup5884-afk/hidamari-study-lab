@@ -34,38 +34,33 @@
   const ROOM_LOOK_LEVEL = Object.freeze({cat: 1, lilac: 3, sakura: 5});
   const DEFAULT_ROOM_LOOK = 'cat';
   const friendRoster = typeof window !== 'undefined' && Array.isArray(window.FriendRoster) ? window.FriendRoster : [];
-  const friendWardrobeLevels = Object.create(null);
-  const friendIds = new Set(['cat', 'girl', 'luna']);
-  for (const friend of friendRoster) {
-    if (!friend || typeof friend.id !== 'string' || !ID_PATTERN.test(friend.id) || friendIds.has(friend.id) || typeof friend.boy !== 'boolean') continue;
-    friendIds.add(friend.id);
-    const baseLevel = Number.isSafeInteger(friend.level) && friend.level > 0 ? friend.level : 1;
-    const offsets = friend.boy
-      ? {hair:[1,2,3,4,5,6,7,8,9,10],outfit:[1,2,3,4,5,6,7,8,9,10],color:[1,2,4,6,8,10,12,14]}
-      : {hair:[10,14,18,22],outfit:[10,11,12,13,14,15,16,17,18,19],color:[10,10,11,13,15,17,19,21]};
-    const offsetBase = friend.boy ? 1 : 10;
-    offsets.outfit.push(5);
-    friendWardrobeLevels[friend.id] = Object.freeze(Object.fromEntries(Object.entries(offsets).map(([kind, values]) =>
-      [kind, Object.freeze(values.map((value,i) => kind==='outfit'&&i===10?5:baseLevel + value - offsetBase))])));
+  // Save indices are stable. Keep existing haircuts and dyes in their original slots.
+  const furCharms=Object.freeze(['なし','星','リボン','チェーン']);
+  const furLevels=Object.freeze([1,1,2,3,4,5,6,7,8,9,10,12,14,16,18,20,22,24,26,28,30]);
+  const originalOutfitLevel=(base,serena,i)=>i===10?5:base+i+(serena&&i?1:0);
+  function styleLevels(boy,baseLevel,serena=false){
+    const offset=baseLevel-(boy?1:10);
+    const hair=boy?[1,2,3,4,5,6,7,8,9,10]:[10,14,18,22];
+    const color=boy?[1,2,4,6,8,10,12,14]:[10,10,11,13,15,17,19,21];
+    const scale=list=>list.map(n=>n+offset);
+    const cuts=serena?[3,7,10,15]:scale(hair);
+    const tones=serena?[3,3,4,6,8,10,12,14]:scale(color);
+    const outfit=Array.from({length:11},(_,i)=>
+      i?outfitTarget('Lv',originalOutfitLevel(baseLevel,serena,i)):baseLevel);
+    // Fill the early gaps for girls without moving a previously earned style.
+    for(let n=baseLevel+1;cuts.length<20;n++){
+      if(!cuts.includes(n)&&(n<=baseLevel+12||(n-baseLevel)%2===0))cuts.push(n);
+    }
+    for(let n=tones.at(-1)+1;tones.length<20;n+=tones.length>=14?2:1)tones.push(n);
+    return Object.freeze({hair:Object.freeze(cuts),color:Object.freeze(tones),outfit:Object.freeze(outfit),fur:furLevels});
   }
-  const WARDROBE_LEVELS = Object.freeze({
-    cat: Object.freeze({
-      hair: Object.freeze([1, 2, 3, 4, 5, 6, 7, 8, 9, 10]),
-      outfit: Object.freeze([1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 5]),
-      color: Object.freeze([1, 2, 4, 6, 8, 10, 12, 14])
-    }),
-    girl: Object.freeze({
-      hair: Object.freeze([3, 7, 10, 15]),
-      outfit: Object.freeze([3, 5, 6, 7, 8, 9, 10, 11, 12, 13, 5]),
-      color: Object.freeze([3, 3, 4, 6, 8, 10, 12, 14])
-    }),
-    luna: Object.freeze({
-      hair: Object.freeze([10, 14, 18, 22]),
-      outfit: Object.freeze([10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 5]),
-      color: Object.freeze([10, 10, 11, 13, 15, 17, 19, 21])
-    }),
-    ...friendWardrobeLevels
-  });
+  const wardrobeLevels={cat:styleLevels(true,1),girl:styleLevels(false,3,true),luna:styleLevels(false,10)};
+  for (const friend of friendRoster) {
+    if (!friend || typeof friend.id !== 'string' || !ID_PATTERN.test(friend.id) || friend.id in wardrobeLevels || typeof friend.boy !== 'boolean') continue;
+    const baseLevel = Number.isSafeInteger(friend.level) && friend.level > 0 ? friend.level : 1;
+    wardrobeLevels[friend.id]=styleLevels(friend.boy,baseLevel);
+  }
+  const WARDROBE_LEVELS = Object.freeze(wardrobeLevels);
   function isWardrobeCharacter(character) {
     return typeof character === 'string' && Object.prototype.hasOwnProperty.call(WARDROBE_LEVELS, character);
   }
@@ -226,7 +221,7 @@
   };
   // Read the existing counters so old saves earn the same prizes. A quiz
   // completion and its combo are counted only when the run record is saved.
-  function clothingGoals(state={}){
+  function clothingCounter(state){
     const totals={Lv:levelFromExperience(sanitizeExperienceTotal(state.experienceTotal))};
     function value(key){
       if(key in totals)return totals[key];
@@ -244,15 +239,40 @@
         key==='勉強'?Math.max(0,value('正解')-value('入試')):
         state.campus?.total===undefined?oldCorrectTotal(state):campusCount(state.campus.total);
     }
-    function describe(code){
+    return value;
+  }
+  // Snapshot only the outfit saved on each character before the balance change.
+  // Do this before readWardrobe filters selections against the new thresholds.
+  function carryOutfits(state){
+    const worn={};
+    for(const id of Object.keys(WARDROBE_LEVELS)){
+      const i=state.wardrobe?.[id]?.outfit;
+      if(i&&outfitChoices.includes(i))worn[id]=i;
+    }
+    return worn;
+  }
+  function outfitTarget(key,n){
+    if(key==='Lv')return n+(n<10?1:2);
+    if(key==='連続')return n+(n<6?1:2);
+    if(key==='物語')return n+1;
+    if(key==='星')return Math.ceil(n*1.25);
+    return Math.ceil(n*13/10);
+  }
+  function clothingGoals(state={}){
+    const value=clothingCounter(state);
+    function describe(code,id,i){
       const [,key,n]=code.match(/^(\D+)(\d+)$/);
-      const [label,unit,hint]=goalLabels[key],now=value(key),target=Number(n);
-      return {key,label,unit,hint,now,target,remaining:Math.max(0,target-now)};
+      const [label,unit,info]=goalLabels[key],now=value(key);
+      const previous=Number(n);
+      const target=id?outfitTarget(key,previous):previous;
+      const kept=!!id&&state.outfitCarry?.[id]===i&&now>=previous&&now<target;
+      const hint=kept?'更新時に着ていたので、このキャラは引き続き着られます。':info;
+      return {key,label,unit,hint,now,target:kept?previous:target,remaining:kept?0:Math.max(0,target-now),kept};
     }
     return (id,kind,i)=>{
       if(kind==='outfit'){
-        if(i>=11)return [describe(outfitGoals[i-11])];
-        return i===0?[]:[describe('Lv'+WARDROBE_LEVELS[id].outfit[i])];
+        if(i>=11)return [describe(outfitGoals[i-11],id,i)];
+        return i===0?[]:[describe('Lv'+originalOutfitLevel(WARDROBE_LEVELS[id].hair[0],id==='girl',i),id,i)];
       }
       if(i==='natural')return [];
       const n=(kind==='hoodie'?HOODIE_UNLOCK_LEVEL:PANTS_UNLOCK_LEVEL)[i];
@@ -411,10 +431,15 @@
       stars??=earnedStars(state);
       return stars>=ACCESSORY_UNLOCK_STARS[item]?item:'none';
     }
+    function furFor(pick){
+      const fur=validWardrobeIndex(pick?.fur,furLevels)&&level>=furLevels[pick.fur]?pick.fur:0;
+      return {fur,furCharm:fur&&validWardrobeIndex(pick.furCharm,furCharms)?pick.furCharm:0};
+    }
     const readPick = id => ({
       accessory: accessoryFor(id),
       hoodie: readCloth('hoodie',id,HOODIE_UNLOCK_LEVEL,'chaiiro'),
       pants: readCloth('pants',id,PANTS_UNLOCK_LEVEL,'midori'),
+      ...furFor(stored?.[id]),
       hair: unlockedIndex(id,stored?.[id]?.hair, WARDROBE_LEVELS[id].hair),
       outfit: outfitChoices.includes(stored?.[id]?.outfit)&&!locked(id,'outfit',stored[id].outfit)?stored[id].outfit:0,
       color: unlockedIndex(id,stored?.[id]?.color, WARDROBE_LEVELS[id].color)
@@ -743,6 +768,7 @@
     hoodieColor: DEFAULT_HOODIE_COLOR,
     pantsColor: DEFAULT_PANTS_COLOR,
     roomLook: DEFAULT_ROOM_LOOK,
+    outfitCarry: {},
     wardrobe: readWardrobe(),
     quizStage: DEFAULT_QUIZ_STAGE,
     accessory: DEFAULT_ACCESSORY,
@@ -1051,6 +1077,7 @@
     if (!Object.prototype.hasOwnProperty.call(state, 'pantsColor')) state.pantsColor = DEFAULT_PANTS_COLOR;
     state.pantsColor = sanitizePantsColor(state.pantsColor, state.experienceTotal);
     state.entranceCorrect = entranceTotal(state);
+    if(state.outfitCarry===undefined)state.outfitCarry=carryOutfits(state);
     state.wardrobe = readWardrobe(state);
     state.roomLook = roomLookForWardrobe(state.wardrobe);
     if (!Object.prototype.hasOwnProperty.call(state, 'quizStage')) state.quizStage = DEFAULT_QUIZ_STAGE;
@@ -1655,9 +1682,13 @@
          (pants!=='natural'&&(!isValidPantsColorId(pants)||locked(character,'pants',pants))))return {ok:false,reason:'locked'};
       const accessory=options?.accessory??previous.accessory;
       if(!isValidAccessoryId(accessory)|| (accessory!=='none'&&earnedStars(loaded.state)<ACCESSORY_UNLOCK_STARS[accessory]))return {ok:false,reason:'locked'};
-      const unchanged = accessory===previous.accessory && hoodie===previous.hoodie && pants===previous.pants && wardrobe.character === character && previous.hair === hair && previous.outfit === outfit && previous.color === color;
+      const fur=options?.fur??previous.fur;
+      if(!validWardrobeIndex(fur,furLevels)||level<furLevels[fur])return {ok:false,reason:'locked'};
+      const furCharm=options?.furCharm??(fur?previous.furCharm:0);
+      if(!validWardrobeIndex(furCharm,furCharms)||(!fur&&furCharm))return {ok:false,reason:'wardrobe'};
+      const unchanged = furCharm===previous.furCharm && fur===previous.fur && accessory===previous.accessory && hoodie===previous.hoodie && pants===previous.pants && wardrobe.character === character && previous.hair === hair && previous.outfit === outfit && previous.color === color;
       wardrobe.character = character;
-      wardrobe[character] = {hair, outfit, color, hoodie, pants, accessory};
+      wardrobe[character] = {hair, outfit, color, hoodie, pants, accessory, fur, furCharm};
       const roomLook = roomLookForWardrobe(wardrobe);
       if (unchanged) return {ok: true, unchanged: true, wardrobe, roomLook};
       const result = writeState({...loaded.state, wardrobe, roomLook, accessory:character==='cat'?accessory:loaded.state.accessory}, loaded.raw, false, false, gen);
@@ -2234,7 +2265,7 @@
     DEFAULT_HOODIE_COLOR, HOODIE_UNLOCK_LEVEL, isValidHoodieColorId, readHoodieColor, setHoodieColor,
     DEFAULT_PANTS_COLOR, PANTS_UNLOCK_LEVEL, isValidPantsColorId, readPantsColor, setPantsColor,
     ROOM_LOOK_LEVEL, readRoomLook, setRoomLook,
-    packStars, earnedStars, WARDROBE_LEVELS, outfitChoices, clothingLocks, clothingGoals, readWardrobe, setWardrobe, storyRoster, storyClear, storyBookOpen, finishStory, firstForkEnding, forkTarget, forkAvailable, unlockStoryFork, entranceGoals, entranceTotal, wardrobeLevel, examView,
+    packStars, earnedStars, WARDROBE_LEVELS, outfitChoices, clothingLocks, furCharms, clothingGoals, readWardrobe, setWardrobe, storyRoster, storyClear, storyBookOpen, finishStory, firstForkEnding, forkTarget, forkAvailable, unlockStoryFork, entranceGoals, entranceTotal, wardrobeLevel, examView,
     councilOpen, councilEnding, finishCouncil,
     DEFAULT_QUIZ_STAGE, QUIZ_STAGE_UNLOCK_LEVEL, isValidQuizStageId, readQuizStage, setQuizStage,
     DEFAULT_ACCESSORY, ACCESSORY_UNLOCK_STARS, isValidAccessoryId, readAccessory, setAccessory,

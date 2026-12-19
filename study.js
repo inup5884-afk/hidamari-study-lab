@@ -2575,6 +2575,7 @@
         setText(toast,newHoodies.length||newPants.length?'レベルが あがった！\nあたらしい ごほうびが ひらいたよ':'レベルが あがった！');
         const prizes=new Set();
         for(const [id,levels] of Object.entries(window.StudyProgress.WARDROBE_LEVELS)){
+          if(id==='takuya'&&!StudyProgress.encoreFound(progressRead.state))continue;
           if(window.StudyProgress.entranceGoals[id] && entranceBefore<window.StudyProgress.entranceGoals[id])continue;
           for(const [kind,values] of Object.entries(levels)){
             values.forEach((level,i)=>{
@@ -2583,7 +2584,8 @@
             });
           }
         }
-        if(levelBefore<5&&view.level>=5){prizes.delete('おしゃれパーカー');setText(toast,'おしゃれパーカーを解放！')}
+        const hoodieLevel=StudyProgress.WARDROBE_LEVELS.cat.outfit[10];
+        if(levelBefore<hoodieLevel&&view.level>=hoodieLevel){prizes.delete('おしゃれパーカー');setText(toast,'おしゃれパーカーを解放！')}
         else if(prizes.size)setText(toast,'レベルアップ！ '+[...prizes].slice(0,2).join('・')+(prizes.size>2?' ほか':'')+' を解放！');
         const bonus=CatRoom.poses.filter(p=>p.level>levelBefore&&p.level<=view.level).map(p=>'ポーズ「'+p.name+'」');
         if(levelBefore<6&&view.level>=6)bonus.push('キャラギャラリー');
@@ -2773,8 +2775,8 @@
   syncHomeCharacter();
   function renderLooks(firstTab){
     const expectedGen=window.StudyProgress.currentGen();
-    window.Wardrobe.render($('wardrobe'),progressRead.state,async(character,hair,outfit,color,hoodie,pants,accessory,pose)=>{
-      const result=await window.StudyProgress.setWardrobe(character,hair,outfit,{expectedGen,color,hoodie,pants,accessory});
+    window.Wardrobe.render($('wardrobe'),progressRead.state,async(character,hair,outfit,color,hoodie,pants,accessory,pose,fur,furCharm)=>{
+      const result=await window.StudyProgress.setWardrobe(character,hair,outfit,{expectedGen,color,hoodie,pants,accessory,fur,furCharm});
       if(!result.ok)return false;
       progressRead=window.StudyProgress.read();
       if(StudyProgress.currentGen()!==expectedGen)return false;

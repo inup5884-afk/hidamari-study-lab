@@ -52,6 +52,7 @@
   window.applyFaceMood=function(face,id,hair,mood,svg){
     if(!results.has(mood))return;
     const cell=face?.querySelector('clipPath rect')?.closest('g');
+    hair=Number(face?.dataset.baseHair??hair);
     const mark=marks(id,hair);
     if(!cell||!mark)return;
     const [x,y,w,h,angle,lx,ly,rx,ry]=mark;

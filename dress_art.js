@@ -1,5 +1,5 @@
 (() => {
-  const colors=['ナチュラル','はちみつ','ピーチ','ミント','空色','ラベンダー','ローズ','夜空'];
+  const colors=Salon.palette.map(([label])=>label);
   const names={
     cat:{hair:['ふわふわ','スパイク','センター分け','星のピン','くせっ毛','ちょんまげ','流し前髪','マッシュ','ヘアバンド','三つ編み'],
       outfit:['無地パーカー＋長ズボン','スポーツ','白ニット','ブレザー','サロペット','スタジャン','冒険家','花火の浴衣','白の王子','星の魔法使い','おしゃれパーカー'],color:colors},
@@ -36,8 +36,13 @@
     const base=f.boy?names.cat:names.girl;
     names[f.id]={...base,hair:f.boy?['オリジナル',...base.hair.slice(1)]:['オリジナル','ふんわりボブ','リボンツイン','編み込み']};
   }
+  for(const [id,entry] of Object.entries(names)){
+    entry.hair.push(...(id==='cat'||friends.get(id)?.boy?Salon.boyCuts:Salon.girlCuts));
+    entry.fur=Salon.fur;
+  }
+  const pinOnLeft=id=>['leo','iris','ryu','sora','fiona','shion','yulios','rio'].includes(id);
   function pin(group,f){
-    const side=['leo','iris','ryu','sora','fiona','shion','yulios','rio'].includes(f.id)?-1:1;
+    const side=pinOnLeft(f.id)?-1:1;
     const g=svg('g',{'aria-hidden':'true',transform:'translate('+(260+side*118)+' 164) rotate('+(side*14)+')'});
     const gold='#ffdc88',edge='#532d46';
     if(['leo','gai','rio','haru','sora','etoile'].includes(f.id)){
@@ -54,7 +59,7 @@
     mark.textContent=f.charm;
     g.append(mark);group.append(g);
   }
-  const dyes=['','#ffce75','#ff998d','#75e4be','#70c8ff','#bc9af8','#e9579a','#6267a3'];
+  const dyes=Salon.palette.map(([,hex])=>hex);
   const svg=(tag,attrs={})=>{
     const el=document.createElementNS('http://www.w3.org/2000/svg',tag);
     for(const [k,v] of Object.entries(attrs))el.setAttribute(k,v);
@@ -142,40 +147,32 @@
     const key='hair-'+(++serial);
     const source=cell.querySelector('image');
     const crop=cell.querySelector('clipPath rect');
-    const filter=svg('filter',{id:key,filterUnits:'userSpaceOnUse','color-interpolation-filters':'sRGB'});
-    for(const attr of ['x','y','width','height'])filter.setAttribute(attr,crop.getAttribute(attr));
-    // Map brightness to the selected dye so warm base colours do not leave
-    // orange or pink hairlines. Keep the original outline, shading and alpha.
-    const gray='.299 .587 .114 0 0 ';
-    filter.append(svg('feColorMatrix',{values:gray.repeat(3)+'0 0 0 1 0'}));
-    const curve=svg('feComponentTransfer');
     const pivot=hairMidtones[id]??.88;
-    const rgb=dyes[color].slice(1).match(/../g);
-    rgb.forEach((hex,i)=>{
-      const tint=parseInt(hex,16)/255;
-      const ramp=Array.from({length:33},(_,j)=>{
-        const v=j/32;
-        // Dark originals need a longer shadow range to keep fine linework visible.
-        const shade=v<=pivot?tint*(v/pivot)**(pivot<.55?2:1.2):tint+(1-tint)*.55*((v-pivot)/(1-pivot))**2;
-        return shade.toFixed(4);
-      });
-      curve.append(svg('feFunc'+'RGB'[i],{type:'table',tableValues:ramp.join(' ')}));
-    });
-    filter.append(curve);
+    const filter=Salon.tint(svg,key,dyes[color],pivot);
+    filter.setAttribute('filterUnits','userSpaceOnUse');
+    for(const attr of ['x','y','width','height'])filter.setAttribute(attr,crop.getAttribute(attr));
     const clip=svg('clipPath',{id:key+'-keep',clipPathUnits:'userSpaceOnUse'});
     for(const d of keep)clip.append(svg('path',{d}));
     const tinted=svg('g',{filter:'url(#'+key+')'});
     source.id=key+'-source';
     tinted.append(source);
-    cell.append(filter,clip,tinted,svg('use',{href:'#'+source.id,'clip-path':'url(#'+clip.id+')'}));
+    cell.append(filter,clip,tinted);
+    const accent=Salon.palette[color]?.[2];
+    if(accent){
+      const m=cell.transform.baseVal.consolidate().matrix.inverse();
+      Salon.streaks(svg,cell,source,pivot,accent,'matrix('+[m.a,m.b,m.c,m.d,m.e,m.f].join(' ')+')');
+    }
+    cell.append(svg('use',{href:'#'+source.id,'clip-path':'url(#'+clip.id+')'}));
   }
   // Midtone lightness of the base hair in each atlas, before dyeing.
   const hairMidtones={cat:.93,girl:.89,luna:.71,iris:.81,michelle:.69,rio:.84,celine:.85,noir:.36,
     shion:.34,etoile:.67,fiona:.78,arca:.8,leo:.65,kyle:.83,yuto:.34,haru:.79,ryu:.33,
     aqua:.8,gai:.42,sora:.83,ren:.48,yulios:.34,takuya:.22};
-  function head(id,i,color){
+  function head(id,style,color,fur=0,furCharm=0){
     let image;
-    const f=friends.get(id);
+    const f=friends.get(id),boy=id==='cat'||!!f?.boy;
+    const i=Salon.baseStyle(style,boy);
+    const tone=f?.tone||({cat:'#f3e0dd',girl:'#efd4e4',luna:'#fa984d'})[id];
     if(f){
       const {boy,x,y,right,bottom,cx,cy}=f;
       const [file,width,height]=f.sprite?[f.sprite,right,bottom]:boy?['boys',1983,793]:['friends',1254,1254];
@@ -194,10 +191,12 @@
     const group=svg('g');
     group.append(image);
     if(color)dyeHair(image,id,i,color);
-    if(f){
-      window.styleFriendHair(group,id,i,dyes[color]||f.tone,f.boy,svg);
-      if(f.charm)pin(group,f);
-    }
+    group.dataset.baseHair=i;
+    if(f)window.styleFriendHair(group,id,i,dyes[color]||tone,boy,svg);
+    const earrings=Salon.ears(group,id,fur,svg,furCharm,f?.charm&&pinOnLeft(id));
+    Salon.style(group,id,style,boy,color,tone,svg);
+    if(f?.charm)pin(group,f);
+    if(earrings)group.append(earrings);
     return group;
   }
   const tones={chaiiro:'#8b5a2b',chairo:'#8b5a2b',midori:'#3e8f5c',aka:'#e06050',ao:'#4f7fd6',
@@ -241,14 +240,15 @@
       return outfit;
     }
     const el=svg('svg',{viewBox:'0 0 520 470','aria-hidden':'true'});
-    el.append(head(id,kind==='color'?hair:i,kind==='color'?i:color));
+    if(kind==='fur'&&i)return revealTogether(Salon.icon(i,svg,pick?.furCharm));
+    el.append(head(id,kind==='hair'?i:hair,kind==='color'?i:color,kind==='fur'?i:pick?.fur,pick?.furCharm));
     return revealTogether(el);
   }
   function custom(w){
     const pick=w[w.character];
     return (pick.accessory&&pick.accessory!=='none')||(pick.hoodie&&pick.hoodie!=='natural')||
       (pick.pants&&pick.pants!=='natural')||friends.has(w.character)||w.character==="luna"||
-      pick.hair!==0||pick.color!==0||pick.outfit>0;
+      pick.hair!==0||pick.color!==0||pick.outfit>0||!!pick.fur;
   }
   function reaction(w,mood){
     const pick=w[w.character];
@@ -419,6 +419,11 @@
       source.firstChild.id=key+'-base';
       defs.append(mask,filter);source.append(paint);
     }
+    if(p.fur){
+      const model=outfitFile(id,p.outfit).split('/').pop().split('.')[0];
+      Salon.hideTail(source,CostumeTailCuts[model],0,0,svg);
+      Salon.tail(view,p.fur,anchor,bottom,false,seated,svg,p.furCharm);
+    }
     if(seated){
       body.append(svg('rect',{x:27,y:101,width:306,height:136,rx:45,fill:'#986244',stroke:'#563d37','stroke-width':5}),
         svg('rect',{x:16,y:197,width:328,height:51,rx:24,fill:'#da9470',stroke:'#563d37','stroke-width':5}));
@@ -441,7 +446,7 @@
       for(const cx of [-103,103])book.append(svg('ellipse',{cx,cy:15,rx:14,ry:19,fill:'#ffe6dd'}));
       body.append(book);
     }
-    joinHead(view,head(id,p.hair,p.color),anchor+scale*9,headScale,pose==='wave'?-10:pose==='read'?5:0,
+    joinHead(view,head(id,p.hair,p.color,p.fur,p.furCharm),anchor+scale*9,headScale,pose==='wave'?-10:pose==='read'?5:0,
       [20*scale,11*scale,22*scale]);
     if(p.accessory&&p.accessory!=='none')Wearables.equip(view,view.querySelector('[data-head]'),p.accessory,id,anchor,scale*(girl?.73:.61),girl,'stand',svg);
     if(pose==='wave'){
@@ -508,9 +513,10 @@
     // shirt edge and the tip of the V. The body scale also scales the neck.
     const [lift,half,edge,tip]=chair?[14,52,32,70]:!girl?[17,43,31,65]:
       right?[15,32,29,52]:[11,31,24,46];
-    joinHead(view,head(id,p.hair,p.color),anchor+scale*lift,headScale,pose==='read'?5:pose==='wave'?-6:0,
+    joinHead(view,head(id,p.hair,p.color,p.fur,p.furCharm),anchor+scale*lift,headScale,pose==='read'?5:pose==='wave'?-6:0,
       [half*scale*breadth,(edge-lift)*scale,(tip-lift)*scale]);
-    window.paintCharacterTail(view,id,pose,large,p.outfit,svg);
+    window.paintCharacterTail(view,id,pose,large,p.outfit,svg,p.fur);
+    if(p.fur)Salon.tail(view,p.fur,anchor,anchor+scale*bodyHeight,girl&&!chair,sitting,svg,p.furCharm);
     if(p.accessory&&p.accessory!=='none'){
       const face=view.querySelector('[data-head]');
       window.Wearables.equip(view,face,p.accessory,id,anchor,scale,girl,pose,svg);
@@ -525,5 +531,5 @@
     if(large)finishPortrait(view,girl,pose,anchor+scale*bodyHeight);
     return revealTogether(view);
   }
-  window.DressArt={draw,thumb,tones,outfitFile,accessoryIcon:key=>Wearables.icon(key,svg),names,custom,reaction,posed,portrait:(w,pose)=>posed(w,pose,true)};
+  window.DressArt={draw,thumb,tones,charmIcon:i=>Salon.charmIcon(i,svg),outfitFile,accessoryIcon:key=>Wearables.icon(key,svg),names,custom,reaction,posed,portrait:(w,pose)=>posed(w,pose,true)};
 })();

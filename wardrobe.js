@@ -1,9 +1,9 @@
 (() => {
   const roster=window.FriendRoster||[];
-  const say = (key) => ({character:'キャラ',accessory:'アクセ',pose:'ポーズ',hoodie:'上の色',pants:'下の色',cat:'ソル',girl:'セレナ',luna:'ルナ',hair:'\u9aea\u578b',outfit:'\u8863\u88c5',color:'\u9aea\u8272'}[key] || roster.find(f=>f.id===key)?.name || key);
+  const say = (key) => ({character:'キャラ',fur:'耳・しっぽ',accessory:'アクセ',pose:'ポーズ',hoodie:'上の色',pants:'下の色',cat:'ソル',girl:'セレナ',luna:'ルナ',hair:'\u9aea\u578b',outfit:'\u8863\u88c5',color:'\u9aea\u8272'}[key] || roster.find(f=>f.id===key)?.name || key);
   const names = () => window.DressArt?.names || {};
   const levels = () => window.StudyProgress?.WARDROBE_LEVELS || {};
-  const lengthFor = (character, kind) => names()[character]?.[kind]?.length || (kind === 'color' ? 8 : character === 'cat' ? 10 : kind === 'hair' ? 4 : 10);
+  const lengthFor = (character, kind) => names()[character]?.[kind]?.length || (kind==='fur'?21:20);
   const node = (tag, cls, text) => {
     const el = document.createElement(tag);
     if (cls) el.className = cls;
@@ -60,6 +60,7 @@
     const goalKind=k=>k==='outfit'||isDye(k);
     let category=0,availability=justWon.length?'new':'all',whole=false;
     const matches=i=>category===0||genres(character,i).includes(categories[category]);
+    let pendingCharm=0;
     let saving = false;
     let statusText = '';
 
@@ -75,7 +76,7 @@
       if(character===id||!id)return;
       if(!available(id)){explain('character',id);return}
       drafts.set(character,selection);
-      character=id;category=0;
+      character=id;category=0;pendingCharm=0;
       recent.set(boys,id);
       selection={...(drafts.get(id)||saved[id])};
       statusText='';
@@ -123,6 +124,8 @@
     function unlocked(kind,index){
       const allowed=wardrobeLevel(state,character,currentLevel);
       if(goalKind(kind))return available(character)&&!locked(character,kind,index);
+      if(kind==='furCharm')return index===0||!!selection.fur;
+      if(kind==='fur')return available(character)&&currentLevel>=minLevelFor(character,kind,index);
       if(kind==='accessory')return allowed>0&&stars>=StudyProgress.ACCESSORY_UNLOCK_STARS[index];
       return allowed>0&&(cloth[kind]?currentLevel:allowed)>=minLevelFor(character,kind,index);
     }
@@ -150,7 +153,7 @@
       else if(isDye(kind))icon.style.background=cloth[kind].find(c=>c.id===i).color;
       else if(kind==='accessory')icon.append(DressArt.accessoryIcon(i));
       else if(kind==='pose')icon.textContent='🐾';
-      else icon.append(DressArt.thumb(character,kind,i,0));
+      else icon.append(DressArt.thumb(character,kind,i,selection.color,selection.hair,selection));
       const heading=node('h2','',title);heading.id='wardrobeGoalTitle';
       const caption=node('div');
       caption.append(node('small','',kind==='outfit'&&unlocked(kind,i)?'解放済み':'解放条件'),heading);
@@ -187,7 +190,7 @@
           if(whole&&isDye(k))dialog.append(node('b','',rows.every(([other,v])=>locked(character,other,v)===locked(character,k,n))&&rows.length===2?'上下共通':say(k)));
           if(options.length>1)dialog.append(node('p','','次のどちらかを達成しよう。'));
           for(const r of options){
-            if(r.key==='Lv')levelGoal(r.target);
+            if(r.key==='Lv'&&!r.kept)levelGoal(r.target);
             else progress(r.label,r.now,r.target,r.unit,r.hint);
           }
         }
@@ -253,7 +256,7 @@
         select.onclick=()=>{
           dialog.close();
           boys=true;tab='character';
-          drafts.set('takuya',{...saved.takuya,outfit});
+          if(!locked('takuya','outfit',outfit))drafts.set('takuya',{...saved.takuya,outfit});
           applyFilter();
           choose('takuya');
           switcher.lastElementChild.focus();
@@ -276,17 +279,19 @@
       const art=window.DressArt?.draw?.(character,selection.hair,selection.outfit,selection.pose,selection.color,selection);
       const canClap=!StudyProgress.encoreFound(state)&&StudyProgress.liveRock(selection.outfit);
       if(art instanceof Node)previewArt.append(canClap?encoreButton(art):art);
-      const details=[['hair','color'],['outfit'],['accessory','pose']].map(parts=>
-        node('span','wardrobe-detail',parts.filter(k=>selection[k]!=='none').map(k=>itemName(k,selection[k])).join(' ・ ')));
+      const details=[['hair','color'],['outfit'],['accessory','pose'],['fur']].map(parts=>
+        node('span','wardrobe-detail',parts.filter(k=>selection[k]!=='none'&&(k!=='fur'||selection[k])).map(k=>itemName(k,selection[k])).join(' ・ ')));
+      if(selection.furCharm)details[3].append(' ・ '+StudyProgress.furCharms[selection.furCharm]);
+      if(!selection.fur)details.pop();
       previewCaption.replaceChildren(node('strong','',say(character)),...details);
       const check=node('button','outfit-info','衣装の条件');
       check.type='button';check.onclick=()=>explain('outfit',selection.outfit);
       previewCaption.append(check);
       tabs.replaceChildren();
-      for(const kind of ['character','hair','color','outfit','hoodie','pants','accessory','pose']){
+      for(const kind of ['character','hair','color','outfit','hoodie','pants','accessory','pose','fur']){
         const button=node('button','wardrobe-tab',say(kind));
         button.type='button';button.setAttribute('role','tab');button.setAttribute('aria-selected',String(tab===kind));
-        button.addEventListener('click',()=>{tab=kind;grid.scrollTop=0;update()});tabs.append(button);
+        button.addEventListener('click',()=>{tab=kind;pendingCharm=0;grid.scrollTop=0;update()});tabs.append(button);
       }
       chooser.hidden=tab!=='character';grid.hidden=!chooser.hidden;
       const scroll=grid.scrollTop;
@@ -305,12 +310,31 @@
         filter('ジャンル',categories.map((t,n)=>[n,t]),category,v=>category=Number(v));
         filter('解放状況',[...(justWon.length?[['new','今回のプライズ']]:[]),['all','すべて '+count+'/'+choices.length],['open','着用可'],['locked','未解放'],['study','勉強で解放'],['quiz','クイズで解放']],availability,v=>availability=v);
         grid.append(bar);
+      }else if(tab==='fur'){
+        const bar=node('div','costume-filters fur-charms');
+        bar.setAttribute('role','group');
+        bar.setAttribute('aria-label','耳としっぽのアクセ');
+        bar.append(node('span','','アクセ'));
+        StudyProgress.furCharms.forEach((name,n)=>{
+          const b=node('button','wardrobe-tab',name);
+          b.type='button';b.dataset.charm=n;
+          if(n)b.prepend(DressArt.charmIcon(n));
+          b.setAttribute('aria-pressed',String((pendingCharm||selection.furCharm)===n));
+          b.onclick=()=>{
+            if(selection.fur)selection.furCharm=n;
+            else pendingCharm=n;
+            statusText='';update();
+            grid.querySelector('[data-charm="'+n+'"]').focus({preventScroll:true});
+          };
+          bar.append(b);
+        });
+        grid.append(bar);
       }else if(isDye(tab)){
         const bar=node('div','costume-filters');
         for(const both of [false,true]){
           const b=node('button','wardrobe-tab',both?'全体':say(tab)+'だけ');
           b.type='button';b.setAttribute('aria-pressed',String(whole===both));
-          b.onclick=()=>{whole=both;grid.scrollTop=0;update()};bar.append(b);
+          b.onclick=()=>{whole=both;update()};bar.append(b);
         }
         grid.append(bar);
       }
@@ -342,7 +366,13 @@
           button.dataset.pose=i;
           thumb.append(DressArt.draw(character,selection.hair,selection.outfit,i,selection.color,selection));
         }else if(cloth[tab])thumb.style.backgroundColor=cloth[tab].find(c=>c.id===i).color;
-        else thumb.append(DressArt.thumb(character,tab,i,selection.color,selection.hair,selection));
+        else thumb.append(DressArt.thumb(character,tab,i,selection.color,selection.hair,
+          pendingCharm?{...selection,furCharm:pendingCharm}:selection));
+        if(tab==='color'&&i){
+          const [,base,streak]=Salon.palette[i],chip=node('i','hair-swatch');
+          chip.style.background=streak?'linear-gradient(120deg,'+base+' 40%,'+streak+' 41% 64%,'+base+' 65%)':base;
+          thumb.append(chip);
+        }
         button.append(thumb,node('span','wardrobe-option-label',title));
         if(!isOpen){
           button.setAttribute('aria-haspopup','dialog');
@@ -350,25 +380,31 @@
         }
         button.addEventListener('click',()=>{
           if(!isOpen){explain(tab,i);return}
-          selection={...selection,...pair(tab,i)};statusText='';update();
+          selection={...selection,...pair(tab,i)};
+          if(pendingCharm){selection.furCharm=pendingCharm;pendingCharm=0}
+          if(!selection.fur)selection.furCharm=0;
+          statusText='';update();
         });
         grid.append(button);
       }
       if(tab==='outfit'&&!grid.querySelector('.wardrobe-option'))grid.append(node('p','closet-empty','この条件に合う衣装はありません。'));
       grid.scrollTop=scroll;
-      save.disabled=saving||!canSave()||(character===savedCharacter&&Object.keys(selection).every(k=>selection[k]===saved[character][k]));
+      const unchanged=character===savedCharacter&&Object.keys(selection).every(k=>selection[k]===saved[character][k]);
+      save.disabled=saving||!canSave()||unchanged;
       save.textContent=saving?'\u4fdd\u5b58\u4e2d\u2026':'\u3053\u306e\u3059\u304c\u305f\u3067\u4fdd\u5b58';
-      status.textContent=statusText||(save.disabled?'着用中':'試着中 ・ 保存すると部屋に反映');
-      if(tab==='accessory'&&!statusText)status.textContent='★ '+stars+'　'+status.textContent;
-      if(!statusText&&grid.querySelector('.wardrobe-lock'))status.textContent=(save.disabled?'着用中':'試着中')+' ・ 未解放はタップで条件を確認';
+      const action=unchanged?'着用中':'試着中';
+      const guidance=grid.querySelector('.wardrobe-lock')?' ・ 未解放はタップで条件を確認':unchanged?'':' ・ 保存すると部屋に反映';
+      const starsText=tab==='accessory'?'★ '+stars+'　':'';
+      status.textContent=saving?'保存中…':statusText||(pendingCharm?
+        StudyProgress.furCharms[pendingCharm]+'を付けるセットを選んでね':starsText+action+guidance);
       for(const button of root.querySelectorAll('button:not(.wardrobe-save)'))button.disabled=saving;
       if(focusIndex>=0)restore.children[focusIndex]?.focus({preventScroll:true});
     }
     save.addEventListener('click',async()=>{
       if(saving||!canSave()||typeof onSave!=='function')return;
-      saving=true;statusText='';update();
+      saving=true;pendingCharm=0;statusText='';update();
       try{
-        const ok=await onSave(character,selection.hair,selection.outfit,selection.color,selection.hoodie,selection.pants,selection.accessory,selection.pose);
+        const ok=await onSave(character,selection.hair,selection.outfit,selection.color,selection.hoodie,selection.pants,selection.accessory,selection.pose,selection.fur,selection.furCharm);
         if(ok){saved[character]={...selection};savedCharacter=character;statusText='\u3053\u306e\u3059\u304c\u305f\u3067\u4fdd\u5b58\u3057\u305f\u3088'}
         else statusText='\u4fdd\u5b58\u3067\u304d\u306a\u304b\u3063\u305f\u3088\u3002\u3082\u3046\u3044\u3061\u3069\u305f\u3081\u3057\u3066\u306d';
       }catch{statusText='\u4fdd\u5b58\u3067\u304d\u306a\u304b\u3063\u305f\u3088\u3002\u3082\u3046\u3044\u3061\u3069\u305f\u3081\u3057\u3066\u306d'}

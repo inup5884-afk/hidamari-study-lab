@@ -82,12 +82,16 @@
     return filter;
   }
 
-  window.paintCharacterTail=function(view,id,pose,large,outfit,svg){
+  window.paintCharacterTail=function(view,id,pose,large,outfit,svg,furSet){
     const source=view.querySelector('g[id^="garment-"] image');
     const file=source?.getAttribute('href')?.split('/').pop().split('.')[0];
     const cell=atlases[file]?.[pose];
     if(!source||!cell||!coats[id])return;
     const [shape,dx=0,dy=0]=cell;
+    if(furSet){
+      Salon.hideTail(source,shape.edge,dx,dy,svg);
+      return;
+    }
     const [base,accent,striped]=coats[id];
     const sprite=source.parentNode;
     const key='tail-'+sprite.parentNode.id;

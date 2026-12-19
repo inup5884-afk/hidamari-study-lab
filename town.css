@@ -1,0 +1,152 @@
+/* The same teal ink and cream stationery as the room. */
+#town, #town * {box-sizing:border-box}
+#town {
+  --ink:#183850;--teal:#09695e;--milk:#fffaf0;--honey:#ffc456;
+  width:min(calc(100vw - 16px),530px);height:min(92dvh,860px);max-width:100%;
+  background:var(--milk);padding:0;margin:auto;overflow:hidden;
+  border:2px solid var(--ink);border-radius:23px;box-shadow:0 6px 0 #103d4e,0 18px 65px #061c4266;
+  color:var(--ink);font:700 14px/1.55 "Yu Gothic UI",Meiryo,sans-serif;
+}
+#town[open]{display:flex;flex-direction:column}
+#town::backdrop{background:#0f203b9e;backdrop-filter:blur(3px)}
+#town header,#town nav,.town-line,.town-row{display:flex;gap:6px;align-items:center}
+#town header{padding:10px 13px 7px;background:#c9f6e9}
+#town h2{margin:0;font-size:clamp(18px,5vw,22px);letter-spacing:.06em}
+#town header small{margin-left:auto;color:#1b615d;white-space:nowrap}
+#town nav{gap:3px;background:#c9f6e9;padding:1px 8px 10px;border-bottom:2px solid var(--ink)}
+#town :is(button,select){font:inherit;color:inherit;cursor:pointer;min-width:0;min-height:40px;padding:6px 9px;border-radius:12px;border:1.5px solid #639e9c;background:white;box-shadow:0 2px #b5d8d6;touch-action:manipulation}
+#town button.town-close{min-height:34px;width:36px;padding:0;font-size:20px;line-height:1.3}
+#town button:disabled{cursor:default;opacity:.6}
+#town button:enabled:active{translate:0 2px;box-shadow:none}
+#town nav button{flex:1;padding:3px 0;min-height:36px;font-size:clamp(11px,3.3vw,14px);white-space:nowrap}
+#town nav [aria-pressed=true]{color:white;background:var(--teal);border-color:var(--teal);box-shadow:0 2px var(--ink)}
+#town .town-main{background:var(--honey);border:1.5px solid #684b32;box-shadow:0 3px #e99837}
+#town .town-message{background:#fff1b8;font-size:13px;color:#713c17;padding:8px 13px;max-height:110px;overflow:auto}
+#town .town-message:empty{display:none}
+.town-body{overflow-y:auto;overscroll-behavior:contain;padding:10px 11px 18px;scrollbar-color:#b3d8cc transparent;background:radial-gradient(#edd8ac80 .8px,transparent 1px) center/14px 14px}
+.town-row{margin:9px 0;justify-content:space-between;flex-wrap:wrap}
+.town-row>*{flex:1 1 auto}
+.town-row>b{flex:none}
+#town .town-row select{width:25%;text-align:center}
+.town-paper{background:#fffefa;border:1.5px solid #c6dfd8;border-radius:16px;padding:11px 13px;margin-top:11px;box-shadow:0 3px #ebdabc8c}
+#town h3{margin:0 0 6px;font-size:16px;line-height:1.4}
+#town p{margin:5px 0;font-size:13px;font-weight:600}
+#town .met{color:var(--teal);font-weight:900}
+#town .town-paper>select,#town .town-paper>button{width:100%;margin:5px 0}
+#town .town-line{font-size:12px;justify-content:space-between;margin-top:9px}
+#town progress{accent-color:#00866a;display:block;width:100%;height:10px}
+.town-scene{position:relative;isolation:isolate;overflow:hidden;aspect-ratio:1.86;background-position:center;background-size:cover;border:2px solid #684b42;border-radius:16px;box-shadow:0 3px #ead8b7}
+.town-scene:before{content:"";position:absolute;inset:0;pointer-events:none}
+.town-scene[data-time="1"]:before{background:linear-gradient(#f87d4a75,#f1863217)}
+.town-scene[data-time="2"]:before{background:linear-gradient(#031336cc,#2235618c)}
+.town-scene[data-season="2"]{background-color:#ffc695;background-blend-mode:multiply}
+.town-scene[data-season="3"]{background-color:#c0dbff;background-blend-mode:multiply}
+.town-actor{position:absolute;left:50%;translate:-50% 0;bottom:5%;height:79%;width:50%;filter:drop-shadow(0 3px 2px #18002f61)}
+.town-actor.napping{bottom:14%;left:25%;height:60%;rotate:-75deg}
+.town-pet{position:absolute;bottom:6%;right:16%;font-size:clamp(27px,8vw,44px);filter:drop-shadow(1px 4px 2px #5f352763)}
+.town-time,.town-label,#town .music-toggle{position:absolute;top:7px;background:#1b3145dd;color:white;border-radius:12px;padding:4px 8px;font-size:11px;font-weight:700;line-height:1.45}
+.town-label{left:7px}.town-time,#town .music-toggle{right:7px}
+#town .music-toggle{min-height:31px;z-index:2}
+.town-weather{position:absolute;inset:0;pointer-events:none}
+.town-weather i{position:absolute;font-style:normal;color:#fff;opacity:.84;font-size:12px;text-shadow:0 0 3px #4a66ac}
+.town-places{display:grid;gap:6px;grid-template-columns:repeat(3,1fr)}
+#town .town-places button{background-size:cover;background-position:center;color:#fff;text-shadow:0 1px 3px #0f1d33;
+  padding:32px 2px 6px;line-height:1.25;font-size:clamp(11px,3.4vw,14px);border:2px solid #fff;min-height:61px;box-shadow:0 1px 3px #332c2450}
+#town .town-places [aria-pressed=true]{border-color:#ffbd3b;outline:2px solid #583e30}
+.with-friend .town-actor:first-of-type,.battle .town-actor{left:29%}
+.with-friend .town-actor:nth-of-type(2){left:71%}
+.sofa-time:after{position:absolute;content:"";bottom:8%;left:7%;width:86%;height:35%;background:#dc9261;border-radius:31px;border:4px solid #9c5538;z-index:-1}
+.town-boss{font-size:clamp(54px,17vw,94px);position:absolute;right:10%;bottom:15%;filter:drop-shadow(0 0 13px #c2aaff)}
+.band-player{position:absolute;bottom:0;width:27%;height:90%;left:36%;pointer-events:none}
+.band-player .town-actor{width:100%;height:90%}
+.role-1{left:2%;height:78%}.role-2{left:71%;height:78%}.role-3{left:20%;bottom:21%;height:60%}.role-4{left:54%;bottom:21%;height:63%}
+.town-canvas{width:100%;height:100%;display:block;touch-action:manipulation}
+.arcade-help{position:absolute;inset:20% 0 auto;text-align:center;color:#fff}
+#town .arcade-help .town-row{padding:4px 18px;color:var(--ink)}
+#town .jump{position:absolute;bottom:9%;right:5%;background:#ffd661;min-width:108px}
+#game #openTown{margin:3px 0 4px;width:100%;min-height:42px;padding:6px;background:linear-gradient(115deg,#163654,#415483 65%,#64467d);font:800 14px/1.25 "Yu Gothic UI",sans-serif;letter-spacing:.04em;color:#fff3c9;border:2px solid #1a3c4c;border-radius:14px;box-shadow:0 3px #afa0be}
+.town-summary{padding:5px 8px;color:#30416e;font-size:12px;text-align:center}
+#game #wardrobe .wardrobe-tabs .wardrobe-tab:nth-child(6),#game #wardrobe .wardrobe-tabs .wardrobe-tab:last-child{grid-column:span 2}
+#game #wardrobe .wardrobe-tabs .wardrobe-tab:nth-child(9){font-size:clamp(10px,2.9vw,13px);letter-spacing:-.04em}
+#game #wardrobe .detail-choice{grid-template-columns:2fr 1fr}
+#game #wardrobe .wardrobe-grid[data-kind=extra]{grid-template-columns:repeat(3,minmax(0,1fr));grid-auto-rows:max-content}
+#game #wardrobe .wardrobe-grid[data-kind=extra] :is(.wardrobe-thumb,svg){height:clamp(44px,8dvh,78px);font-size:28px}
+#game #wardrobe .wardrobe-option[data-rarity]::before{content:attr(data-rarity);position:absolute;top:3px;left:3px;z-index:1;font:bold 9px/1.5 sans-serif;padding:0 3px;background:#204864;color:white;border-radius:6px}
+#game #wardrobe .wardrobe-option[data-rarity=SECRET]::before{background:#493354;color:#ffe093;font-size:8px}
+#game #wardrobe .wardrobe-option[data-rarity=UR]::before{background:#a34c26;color:#fffac8}
+#game #wardrobe .wardrobe-option[data-rarity]:has(.wardrobe-lock)::before{display:none}
+#game #wardrobe .wardrobe-option.veiled-look{background:linear-gradient(145deg,#242743,#503760);color:#ffe8b2}
+#game #wardrobe .veiled-look .wardrobe-thumb b{display:grid;place-items:center;background:#171c36;color:#fff2b6;clip-path:polygon(31% 0,50% 12%,69% 0,100% 19%,87% 52%,72% 45%,78% 99%,22% 99%,28% 45%,13% 52%,0 19%);width:52px;height:49px;font-size:20px;margin-top:8px}
+#game #wardrobe .wardrobe-option-label{font-size:clamp(10px,3vw,12px)}
+.eye-chip{border-radius:50%;background:radial-gradient(circle at 32% 26%,#fff 0 10%,transparent 11%),radial-gradient(ellipse,#232135 0 27%,transparent 29%),linear-gradient(#29223d,var(--iris) 65%,#fff1b8);height:36px;width:33px;border:2px solid #392838}
+.answer-pal{pointer-events:none;position:fixed;z-index:35;right:5px;top:max(44px,7vh);width:min(15vw,75px);height:92px;filter:drop-shadow(0 2px 2px #48283542)}
+.answer-pal svg{width:100%;height:100%}
+@media(prefers-reduced-motion:no-preference){
+  :is(#catRoomArt,.town-scene,.wardrobe-preview,.answer-pal) .hl-blink{animation:hl-blink 5.25s steps(1,end) infinite}
+  :is(#catRoomArt,.town-scene,.wardrobe-preview,.answer-pal) .hl-head{transform-origin:50% 90%;transform-box:fill-box;animation:hl-nod var(--beat) ease-in-out infinite}
+  :is(#catRoomArt,.town-scene,.wardrobe-preview,.answer-pal) .hl-tail{transform-box:fill-box;transform-origin:55% 58%;animation:hl-swish 3.2s ease-in-out infinite}
+  :is(#catRoomArt,.town-scene,.wardrobe-preview,.answer-pal) .hl-ear{transform-box:fill-box;transform-origin:center bottom;animation:hl-twitch var(--beat) ease-in-out infinite}
+  :is(#catRoomArt,.town-scene,.wardrobe-preview) .hl-aura text{animation:hl-glow 2s infinite alternate}
+  :is(#catRoomArt,.town-scene,.wardrobe-preview) .hl-aura text:nth-child(even){animation-delay:-1s}
+  .town-weather i{animation:hl-rain 6s linear infinite}
+  .playing .band-player,.town-pet,.town-boss{animation:hl-hop 1.2s infinite ease-in-out}
+  .playing .band-player:nth-of-type(odd){animation-delay:-.6s}
+  .answer-pal.joy{animation:hl-hop .55s ease-in-out}
+  .answer-pal.oops{rotate:-7deg}
+  .answer-pal.joy .hl-ear{animation:none;translate:0 -7px}
+  .answer-pal.oops .hl-ear{animation:none;rotate:13deg;translate:0 6px}
+  .answer-pal.joy .hl-tail{animation:none;rotate:9deg}
+  .answer-pal.oops .hl-tail{animation:none;translate:0 25px}
+}
+@keyframes hl-blink{0%,47%,52%,100%{opacity:0}48%,50%{opacity:1}}
+@keyframes hl-nod{0%,100%{translate:0 0;rotate:0deg}50%{translate:0 -2px;rotate:var(--lean)}}
+@keyframes hl-twitch{0%,68%,86%,100%{rotate:0deg}75%,81%{rotate:-6deg}}
+@keyframes hl-swish{0%,100%{rotate:-2deg}50%{rotate:5deg}}
+@keyframes hl-glow{to{opacity:.44;translate:0 -8px}}
+@keyframes hl-rain{0%{translate:10px -25px;opacity:0}20%,75%{opacity:.85}100%{translate:-14px 55px;opacity:0}}
+@keyframes hl-hop{50%{translate:0 -7px}}
+
+
+#game #wardrobe .wardrobe-option.veiled-look .wardrobe-lock{background:#ffd676;font-size:10px;color:#332148}
+#game #wardrobe .wardrobe-option.veiled-look .wardrobe-option-label{font-size:11px}
+.town-scene.flowering:after{content:'🌼  🌷  🌼';position:absolute;bottom:0;left:2px;font-size:15px;pointer-events:none}
+.town-scene.lanterns{box-shadow:inset 0 12px 20px #ffe09299,0 3px #ead8b7}
+.town-scene.lanterns:after{content:'✦　✧　✦　✧　✦　✧　✦　✧　✦　✧';color:#fffb97;text-shadow:0 0 5px #e76713;left:3%;right:3%;bottom:2%;text-align:center}
+
+.town-stamps {display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:5px;margin-block:10px}
+#town .town-stamps button {background:linear-gradient(160deg,#31325b,#473259);color:#ffefbb;font-size:11px;line-height:1.25;overflow-wrap:anywhere;min-height:68px;padding:5px 2px}
+#town .town-stamps button:has(img) {background:#fff3d9;color:#333b56}
+.town-stamps img {width:100%;height:70px;object-fit:contain;display:block}
+#town .town-paper button:focus-visible,#town nav button:focus-visible{outline:3px solid #dd7021;outline-offset:1px}
+#town .town-body .town-paper .town-row b{max-width:52%}
+#town .town-body button {overflow-wrap:anywhere}
+@media(max-width:354px){
+  #town .town-places button{font-size:10px}
+  #town .town-row>*{font-size:12px;padding-inline:3px}
+  #town .town-paper{padding-inline:9px}
+  #town .town-time{font-size:10px}
+  #town .arcade-help{top:12%;font-size:11px}
+  #town .town-stamps{grid-template-columns:repeat(3,minmax(0,1fr))}
+}
+
+
+#town .town-greet {position:absolute;left:8px;bottom:10px;padding:4px;min-height:34px;width:34px;border-radius:50%;color:#412a4c;background:#ffda85;border:1.5px solid #614046;box-shadow:0 2px #a95a21;z-index:1}
+.town-band .band-player i {position:absolute;left:10%;top:38%;width:81%;font-size:0;filter:drop-shadow(0 1px 1px #211738)}
+.town-band .band-player i svg{display:block;width:100%;overflow:visible}
+.town-band .role-0 i {width:85%;top:34%;left:22%}
+.town-band .role-3 i,.town-band .role-4 i{top:47%;left:12%;width:79%}
+.town-band .role-2 i{scale:-1 1}
+.town-band .role-3{left:18%;bottom:28%}
+.town-band .role-4{left:54%;bottom:26%}
+.town-band .role-1{left:1%;height:74%}
+.town-band .role-2{left:72%;height:74%}
+.town-band .spotlight{position:absolute;top:-2%;bottom:5%;left:30%;width:34%;background:linear-gradient(#ffe5b97d,#f6fcfc0d);clip-path:polygon(46% 0,54% 0,100% 100%,0 100%);transform-origin:center top;pointer-events:none}
+.town-band .light-1{left:10%}.town-band .light-2{left:55%}
+@media(prefers-reduced-motion:no-preference){
+  .playing .pick-hand{animation:strum .3s ease-in-out infinite alternate}
+  .playing .spotlight{animation:beam 1.7s ease-in-out infinite alternate}
+  .playing .light-1{animation-delay:-1.4s}
+  .playing .light-2{animation-delay:-2.5s}
+}
+@keyframes beam{from{rotate:-30deg}to{rotate:30deg}}
+@keyframes strum{to{translate:0 11px}}

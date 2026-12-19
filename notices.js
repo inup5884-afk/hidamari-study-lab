@@ -71,12 +71,13 @@
     if(level>=3)ids.push('girl');
     ids.push('cat');
     if(api.encoreFound(state))ids.unshift('takuya');
+    ids.unshift(...api.roomRoster(state).filter(Festival.isExtra));
     const locked=api.clothingLocks(state);
     for(const id of ids){
       const row=document.createElement('article');
       row.append(DressArt.thumb(id,'hair',0,0),Wardrobe.name(id)+(id==='cat'?' は最初の仲間':' を解放！'));
       const detail=document.createElement('small');
-      detail.textContent=id==='takuya'?'ひみつのアンコール':api.storyClear(state,id)?'物語 第'+(api.storyRoster.indexOf(id)+1)+'巻クリア':api.entranceGoals[id]?'入試 '+api.entranceGoals[id]+'問正解':id==='cat'?'スタート':'Lv.3';
+      detail.textContent=Festival.isExtra(id)?'放課後の出会い':id==='takuya'?'ひみつのアンコール':api.storyClear(state,id)?'物語 第'+(api.storyRoster.indexOf(id)+1)+'巻クリア':api.entranceGoals[id]?'入試 '+api.entranceGoals[id]+'問正解':id==='cat'?'スタート':'Lv.3';
       row.append(detail);list.append(row);
       const available=api.wardrobeLevel(state,id,level);
       const line=document.createElement('p');

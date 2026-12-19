@@ -231,6 +231,7 @@
     setText($('catRoomBackButton'), menu.page==='modeMenu'?'ホームへ もどる':'教科選択へ もどる');
     window.CatRoom?.renderNext($('catRoomNext'),view.level,illustratedRoom);
     Campus.room(StudyProgress.read().state,illustratedRoom);
+    Town.refresh(StudyProgress.read().state);
     scheduleRoomCatCapture();
   }
   function roomUnlockMessage(items){
@@ -1331,6 +1332,7 @@
   function queueAttempt(row){
     if(!runToken)runToken=newRunToken();
     const attempt={...row,day:localDay(new Date(row.endedAt)),runId:runToken.id,seq:runToken.seq++,gen:runToken.gen,partner:runToken.partner};
+    if(!row.retry)Town.reaction(row.correct&&!row.timeout);
     pendingItemAttempts.push(attempt);
     const entry={correct:attempt.correct,day:attempt.day,seq:attempt.seq};
     entry.startedAt=attempt.startedAt;entry.endedAt=attempt.endedAt;
@@ -2274,6 +2276,7 @@
     renderResultGrowth();
     if(lastSaveStatus.ok&&progressRead.ok){
       Campus.result($('resultGrowthPanel'),progressRead.state,campusAtStart);
+      Town.report($('resultGrowthPanel'),progressRead.state);
       if(prizesAtStart)Wardrobe.result($('resultGrowthPanel'),progressRead.state,prizesAtStart,dyeNames,firstTab=>{
         if(!selectionAbort&&!starting){
           window.QuizStage?.detach();
@@ -2575,7 +2578,7 @@
         setText(toast,newHoodies.length||newPants.length?'レベルが あがった！\nあたらしい ごほうびが ひらいたよ':'レベルが あがった！');
         const prizes=new Set();
         for(const [id,levels] of Object.entries(window.StudyProgress.WARDROBE_LEVELS)){
-          if(id==='takuya'&&!StudyProgress.encoreFound(progressRead.state))continue;
+          if(!StudyProgress.roomRoster(progressRead.state).includes(id))continue;
           if(window.StudyProgress.entranceGoals[id] && entranceBefore<window.StudyProgress.entranceGoals[id])continue;
           for(const [kind,values] of Object.entries(levels)){
             values.forEach((level,i)=>{
@@ -2775,8 +2778,8 @@
   syncHomeCharacter();
   function renderLooks(firstTab){
     const expectedGen=window.StudyProgress.currentGen();
-    window.Wardrobe.render($('wardrobe'),progressRead.state,async(character,hair,outfit,color,hoodie,pants,accessory,pose,fur,furCharm)=>{
-      const result=await window.StudyProgress.setWardrobe(character,hair,outfit,{expectedGen,color,hoodie,pants,accessory,fur,furCharm});
+    window.Wardrobe.render($('wardrobe'),progressRead.state,async(character,hair,outfit,color,hoodie,pants,accessory,pose,fur,furCharm,extra)=>{
+      const result=await window.StudyProgress.setWardrobe(character,hair,outfit,{expectedGen,color,hoodie,pants,accessory,fur,furCharm,extra});
       if(!result.ok)return false;
       progressRead=window.StudyProgress.read();
       if(StudyProgress.currentGen()!==expectedGen)return false;
@@ -2791,6 +2794,7 @@
       renderCatRoom();
     }
   });
+  Town.init(()=>{renderCatRoom();syncHomeCharacter()},(tab)=>openRewards($('catRoomScreen'),tab));
   $('roomStyle').onclick=()=>{illustratedRoom=!illustratedRoom;renderCatRoom()};
   $('roomWardrobe').onclick=()=>openRewards($('catRoomScreen'));
   function renderRewardsScreen(firstTab){
@@ -3296,7 +3300,7 @@
       subjectIndexPromise=fetch('packs/index.json',{cache:'no-cache'}).then(response=>{
         if(!response.ok)throw Error('教科一覧を読み込めません');
         return response.json();
-      }).then(index=>legacyMigrationPromise.then(()=>{subjectIndex=index;subjectCatalog=buildSubjectCatalog(index);refreshCompletedEntrancePackIds();renderSubjectIndex();renderTodayMissionCard();$('retryIndexButton').hidden=true;$('loadMessage').textContent='';root.dataset.indexReady='1';return index;})).finally(()=>{subjectIndexPromise=null});
+      }).then(index=>legacyMigrationPromise.then(()=>{subjectIndex=index;Festival.setPacks(index.packs);subjectCatalog=buildSubjectCatalog(index);refreshCompletedEntrancePackIds();renderSubjectIndex();renderTodayMissionCard();$('retryIndexButton').hidden=true;$('loadMessage').textContent='';root.dataset.indexReady='1';return index;})).finally(()=>{subjectIndexPromise=null});
     }
     return subjectIndexPromise;
   }

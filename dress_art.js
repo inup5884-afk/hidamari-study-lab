@@ -31,6 +31,7 @@
   for(const id of ['cat','girl','luna']){
     names[id].outfit.push(...[id==='cat'?boys:girls,jobs,fantasy,professions,seasons,hobbies,sport,school,alt,band,techno,street,ura,live,tour,shorts,denim,stage,graphic,running].join(' ').split(' '));
   }
+  for(const id of ['cat','girl','luna'])names[id].outfit.push(...Festival.kLooks,...Festival.special);
   const friends=new Map((window.FriendRoster||[]).map(f=>[f.id,f]));
   for(const f of friends.values()){
     const base=f.boy?names.cat:names.girl;
@@ -168,7 +169,7 @@
   const hairMidtones={cat:.93,girl:.89,luna:.71,iris:.81,michelle:.69,rio:.84,celine:.85,noir:.36,
     shion:.34,etoile:.67,fiona:.78,arca:.8,leo:.65,kyle:.83,yuto:.34,haru:.79,ryu:.33,
     aqua:.8,gai:.42,sora:.83,ren:.48,yulios:.34,takuya:.22};
-  function head(id,style,color,fur=0,furCharm=0){
+  function head(id,style,color,fur=0,furCharm=0,extra){
     let image;
     const f=friends.get(id),boy=id==='cat'||!!f?.boy;
     const i=Salon.baseStyle(style,boy);
@@ -197,6 +198,7 @@
     Salon.style(group,id,style,boy,color,tone,svg);
     if(f?.charm)pin(group,f);
     if(earrings)group.append(earrings);
+    Boutique.face(group,id,i,extra,svg);
     return group;
   }
   const tones={chaiiro:'#8b5a2b',chairo:'#8b5a2b',midori:'#3e8f5c',aka:'#e06050',ao:'#4f7fd6',
@@ -241,18 +243,18 @@
     }
     const el=svg('svg',{viewBox:'0 0 520 470','aria-hidden':'true'});
     if(kind==='fur'&&i)return revealTogether(Salon.icon(i,svg,pick?.furCharm));
-    el.append(head(id,kind==='hair'?i:hair,kind==='color'?i:color,kind==='fur'?i:pick?.fur,pick?.furCharm));
+    el.append(head(id,kind==='hair'?i:hair,kind==='color'?i:color,kind==='fur'?i:pick?.fur,pick?.furCharm,pick?.extra));
     return revealTogether(el);
   }
   function custom(w){
     const pick=w[w.character];
     return (pick.accessory&&pick.accessory!=='none')||(pick.hoodie&&pick.hoodie!=='natural')||
       (pick.pants&&pick.pants!=='natural')||friends.has(w.character)||w.character==="luna"||
-      pick.hair!==0||pick.color!==0||pick.outfit>0||!!pick.fur;
+      pick.hair!==0||pick.color!==0||pick.outfit>0||!!pick.fur||Object.keys(pick.extra||{}).length>0;
   }
   function reaction(w,mood){
     const pick=w[w.character];
-    const portrait=compose(w,'stand','stamp');
+    const portrait=compose({...w,[w.character]:{...pick,extra:{...pick.extra,mood:0}}},'stand','stamp');
     portrait.setAttribute('viewBox','26 0 468 468');
     const face=portrait.querySelector('[data-head]');
     const kind=typeof mood==='boolean'?(mood?'happy':'sad'):mood;
@@ -419,10 +421,10 @@
       source.firstChild.id=key+'-base';
       defs.append(mask,filter);source.append(paint);
     }
-    if(p.fur){
+    if(p.fur||p.outfit>=195){
       const model=outfitFile(id,p.outfit).split('/').pop().split('.')[0];
       Salon.hideTail(source,CostumeTailCuts[model],0,0,svg);
-      Salon.tail(view,p.fur,anchor,bottom,false,seated,svg,p.furCharm);
+      Salon.tail(view,p.fur||(girl?3:2),anchor,bottom,false,seated,svg,p.furCharm);
     }
     if(seated){
       body.append(svg('rect',{x:27,y:101,width:306,height:136,rx:45,fill:'#986244',stroke:'#563d37','stroke-width':5}),
@@ -446,7 +448,7 @@
       for(const cx of [-103,103])book.append(svg('ellipse',{cx,cy:15,rx:14,ry:19,fill:'#ffe6dd'}));
       body.append(book);
     }
-    joinHead(view,head(id,p.hair,p.color,p.fur,p.furCharm),anchor+scale*9,headScale,pose==='wave'?-10:pose==='read'?5:0,
+    joinHead(view,head(id,p.hair,p.color,p.fur,p.furCharm,p.extra),anchor+scale*9,headScale,pose==='wave'?-10:pose==='read'?5:0,
       [20*scale,11*scale,22*scale]);
     if(p.accessory&&p.accessory!=='none')Wearables.equip(view,view.querySelector('[data-head]'),p.accessory,id,anchor,scale*(girl?.73:.61),girl,'stand',svg);
     if(pose==='wave'){
@@ -465,6 +467,7 @@
       view.append(arm);
       view.append(svg('path',{d:'M428 214l24 -29 M440 238l39 -12 M445 263l29 9',fill:'none',stroke:'#eb9940','stroke-width':10,'stroke-linecap':'round'}));
     }
+    Boutique.body(view,id,p,pose,anchor,large,svg);
     if(large)finishPortrait(view,girl,pose,bottom);
     return revealTogether(view);
   }
@@ -513,7 +516,7 @@
     // shirt edge and the tip of the V. The body scale also scales the neck.
     const [lift,half,edge,tip]=chair?[14,52,32,70]:!girl?[17,43,31,65]:
       right?[15,32,29,52]:[11,31,24,46];
-    joinHead(view,head(id,p.hair,p.color,p.fur,p.furCharm),anchor+scale*lift,headScale,pose==='read'?5:pose==='wave'?-6:0,
+    joinHead(view,head(id,p.hair,p.color,p.fur,p.furCharm,p.extra),anchor+scale*lift,headScale,pose==='read'?5:pose==='wave'?-6:0,
       [half*scale*breadth,(edge-lift)*scale,(tip-lift)*scale]);
     window.paintCharacterTail(view,id,pose,large,p.outfit,svg,p.fur);
     if(p.fur)Salon.tail(view,p.fur,anchor,anchor+scale*bodyHeight,girl&&!chair,sitting,svg,p.furCharm);
@@ -528,6 +531,7 @@
       const hand=svg('g',{transform:fit,'clip-path':'url(#'+key+')'});
       hand.append(svg('use',{href:'#'+clothes.id}));view.append(clip,hand);
     }
+    Boutique.body(view,id,p,pose,anchor,large,svg);
     if(large)finishPortrait(view,girl,pose,anchor+scale*bodyHeight);
     return revealTogether(view);
   }

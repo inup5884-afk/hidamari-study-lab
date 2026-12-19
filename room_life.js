@@ -192,6 +192,10 @@
     takuya:['新しいメロディーができたんだ。ちょっと聴いてくれる？','ありがとう！　手拍子、頼んだよ。','わかった。次に会うまでに、続きを作っておくよ。'],
     yulios:['君と少し話せるかな？','ありがとう。会えてうれしいよ。','また会える日を楽しみにしているよ。']
   };
+  for(const f of Festival.hidden){
+    voices[f.id]=['今日は何から始めよう？',f.letter,'うん、ふたりで育てよう！'];
+    greetings[f.id]=['少し遊びに行ってもいい？','ありがとう！ おじゃまします。','じゃあ、また今度ね。'];
+  }
   function visitReply(who,accepted){
     const reply=node('div','rl-reply-note');
     reply.setAttribute('role','status');

@@ -94,7 +94,8 @@
   const storyRoster='luna leo iris yuto michelle haru rio kyle shion arca celine noir etoile fiona ryu aqua gai sora ren yulios cat girl'.split(' ');
   // A hidden guest has no book or entrance milestone. Only expose him after the encore.
   const encoreFound=state=>state?.campus?.encore===true;
-  const roomRoster=state=>encoreFound(state)?[...storyRoster,'takuya']:storyRoster;
+  const roomRoster=state=>[...storyRoster,...(encoreFound(state)?['takuya']:[]),
+    ...(window.Festival?.hidden||[]).filter(f=>Festival.unlocked(state,f.id)).map(f=>f.id)];
   const liveRock=i=>Number.isInteger(i)&&i>=125&&i<135;
   function storyClear(state,id){
     const score=state?.storyBooks?.[id]?.score;
@@ -168,7 +169,7 @@
     });
   }
   function wardrobeLevel(state,id,level){
-    if(id==='takuya'&&!encoreFound(state))return 0;
+    if(id==='takuya'&&!encoreFound(state)||window.Festival&&!Festival.unlocked(state,id))return 0;
     if(!entranceGoals[id])return level;
     return storyClear(state,id)||entranceTotal(state)>=entranceGoals[id]?Math.max(level,WARDROBE_LEVELS[id].hair[0]):0;
   }
@@ -202,7 +203,8 @@
     '勉強10','完走5','連続6','勉強26','星7','勉強51','完走11','勉強87','星17','勉強130',
     '完走1','勉強17','星9','連続5','勉強37','完走7','勉強48','星14','勉強90','完走16'
   ];
-  const outfitChoices=Object.freeze([0,10,...Array.from({length:9},(_,i)=>i+1),...outfitGoals.map((_,i)=>i+11)]);
+  const outfitChoices=Object.freeze([0,10,...Array.from({length:9},(_,i)=>i+1),...outfitGoals.map((_,i)=>i+11),
+    ...Array.from({length:window.Festival?31:0},(_,i)=>195+i)]);
   const sharedDyes={kon:'正解2',ao:'入試2',murasaki:'物語1',kiiro:'正解40',kuro:'星4',sakura:'正解60',
     mint:'完走1',coral:'連続4',ice:'勉強30'};
   const dyeGoals={
@@ -271,6 +273,7 @@
     }
     return (id,kind,i)=>{
       if(kind==='outfit'){
+        if(i>=195)return [Festival.goal(state,i)];
         if(i>=11)return [describe(outfitGoals[i-11],id,i)];
         return i===0?[]:[describe('Lv'+originalOutfitLevel(WARDROBE_LEVELS[id].hair[0],id==='girl',i),id,i)];
       }
@@ -346,6 +349,16 @@
     data.total=grow(data.total,answers);
     data.bonds[id]=grow(data.bonds[id]||0,answers+(completed?2:0));
     next.campus=data;
+  }
+  function afterSchool(kind,value,generation=window.StudyProgress.currentGen()){
+    return withWriteLock(()=>{
+      const loaded=readRecovering();
+      if(loaded.archiveFailed||generation!==genOf(loaded.state))return {ok:false,reason:'changed'};
+      const update=Festival.act(loaded.state,kind,value);
+      if(!update)return {ok:false,reason:'locked'};
+      const saved=writeState({...loaded.state,club:update.club},loaded.raw,false,false,generation);
+      return {ok:saved.ok,message:saved.ok?update.message:''};
+    });
   }
   function campusAction(action,id,owner,generation=window.StudyProgress.currentGen()) {
     return withWriteLock(()=>{
@@ -440,11 +453,13 @@
       hoodie: readCloth('hoodie',id,HOODIE_UNLOCK_LEVEL,'chaiiro'),
       pants: readCloth('pants',id,PANTS_UNLOCK_LEVEL,'midori'),
       ...furFor(stored?.[id]),
+      extra:window.Boutique?.sanitize(state,id,stored?.[id]?.extra)||{},
+      evolution:window.Festival?.evolution(state,id,stored?.[id]?.outfit||0)||0,
       hair: unlockedIndex(id,stored?.[id]?.hair, WARDROBE_LEVELS[id].hair),
       outfit: outfitChoices.includes(stored?.[id]?.outfit)&&!locked(id,'outfit',stored[id].outfit)?stored[id].outfit:0,
       color: unlockedIndex(id,stored?.[id]?.color, WARDROBE_LEVELS[id].color)
     });
-    return {character,...Object.fromEntries(Object.keys(WARDROBE_LEVELS).filter(id=>id!=='takuya'||encoreFound(state)).map(id => [id,readPick(id)]))};
+    return {character,...Object.fromEntries(roomRoster(state).filter(isWardrobeCharacter).map(id => [id,readPick(id)]))};
   }
   function roomLookForWardrobe(wardrobe) {
     if (wardrobe.character === 'cat') return 'cat';
@@ -1435,6 +1450,10 @@
       const usedHint = attempt.hint === true;
       const selfEligible = correct && !timedOut && !usedHint;
       const previous = itemId ? state.itemProgress[itemId] || {} : {};
+      if(window.Festival&&packId){
+        if(state.club===source.club)state.club=Festival.read(source);
+        Festival.record(state.club,source,attempt,previous);
+      }
       const lastAttemptDate = itemId && (realDay(previous.lastAttemptDate) ? previous.lastAttemptDate : (realDay(previous.lastDate) ? previous.lastDate : null));
       const spacedGain = selfEligible && lastAttemptDate && dayGapDays(lastAttemptDate, day) >= 1 ? 1 : 0;
       if (correct && !timedOut && packId) {
@@ -1686,12 +1705,21 @@
       if(!validWardrobeIndex(fur,furLevels)||level<furLevels[fur])return {ok:false,reason:'locked'};
       const furCharm=options?.furCharm??(fur?previous.furCharm:0);
       if(!validWardrobeIndex(furCharm,furCharms)||(!fur&&furCharm))return {ok:false,reason:'wardrobe'};
-      const unchanged = furCharm===previous.furCharm && fur===previous.fur && accessory===previous.accessory && hoodie===previous.hoodie && pants===previous.pants && wardrobe.character === character && previous.hair === hair && previous.outfit === outfit && previous.color === color;
+      const extra=options?.extra??previous.extra;
+      const clean=window.Boutique?.sanitize(loaded.state,character,extra)||{};
+      if(!isObject(extra)||Object.keys(extra).some(k=>extra[k]!==clean[k]))return {ok:false,reason:'locked'};
+      const unchanged = JSON.stringify(previous.extra)===JSON.stringify(clean) && furCharm===previous.furCharm && fur===previous.fur && accessory===previous.accessory && hoodie===previous.hoodie && pants===previous.pants && wardrobe.character === character && previous.hair === hair && previous.outfit === outfit && previous.color === color;
       wardrobe.character = character;
-      wardrobe[character] = {hair, outfit, color, hoodie, pants, accessory, fur, furCharm};
+      wardrobe[character] = {hair, outfit, color, hoodie, pants, accessory, fur, furCharm, extra:clean};
       const roomLook = roomLookForWardrobe(wardrobe);
       if (unchanged) return {ok: true, unchanged: true, wardrobe, roomLook};
-      const result = writeState({...loaded.state, wardrobe, roomLook, accessory:character==='cat'?accessory:loaded.state.accessory}, loaded.raw, false, false, gen);
+      const combo=window.Festival?.combination(wardrobe[character])??-1;
+      const change={};
+      if(combo>=0){
+        change.club=Festival.read(loaded.state);
+        change.club.sets[combo]=1;
+      }
+      const result = writeState({...loaded.state,...change, wardrobe, roomLook, accessory:character==='cat'?accessory:loaded.state.accessory}, loaded.raw, false, false, gen);
       return result.ok ? {ok: true, wardrobe, roomLook} : {ok: false, reason: result.changed ? 'changed' : 'storage'};
     });
   }
@@ -2257,7 +2285,7 @@
     recover: () => withWriteLock(() => readRecovering()),
     withLockedState: task => withWriteLock(() => task({read: readRecovering, write: writeState})),
     save, saveRunWithAttempts, saveRetryRoundComplete, saveItemAttempt, saveItemAttempts, listPackChecks, addPackCheck,
-    getRecord, makeKey, STORAGE_KEY, campusView, campusAction, bondTargets, roomRoster, liveRock, encoreFound,
+    getRecord, makeKey, STORAGE_KEY, campusView, campusAction, afterSchool, bondTargets, roomRoster, liveRock, encoreFound,
     XP_RULES, DAILY_MISSION, xpCostLevelUp, totalXpForLevel, levelFromExperience, experienceLevelView, sumTodayStudy,
     countDailyMissionUnits, missionProgressView, buildMissionSuggestions, hasPlayHistory, tryGrantMissionDailyBonus,
     getPacePreference: category => { const loaded = read(); return loaded.ok ? pacePreference(loaded.state, category) : defaultPaceForCategory(category); },

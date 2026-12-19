@@ -70,7 +70,7 @@
   function style(group,id,index,boy,color,base,svg){
     const n=index-(boy?9:3);
     if(n<=0)return;
-    const [cx,cy,angle,size]=fit[id];
+    const [cx,cy,angle,size]=fit[id]||[260,267,0,1];
     const tone=palette[color]?.[1]||base;
     const accent=palette[color]?.[2];
     const pivot=boy ? .67 : .77;
@@ -153,7 +153,7 @@
   }
   function ears(group,id,i,svg,decoration,onRight){
     if(!fur[i]||!i)return;
-    const [x,y,r,b]=tips[id];
+    const [x,y,r,b]=tips[id]||[126,50,393,50];
     const pair=svg('g',{'data-ears':i});
     const width=Math.min(143,Math.max(116,(r-x)*.55));
     for(const [px,py,sign] of [[x,y,1],[r,b,-1]]){

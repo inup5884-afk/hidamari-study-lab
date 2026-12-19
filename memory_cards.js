@@ -96,7 +96,10 @@
   function render(host,state){
     const goal=StudyProgress.bondTargets.card;
     const {id:partner,bonds={}}=StudyProgress.campusView(state);
-    const album=StudyProgress.encoreFound(state)?[...entries,encoreCard]:entries;
+    const album=StudyProgress.encoreFound(state)?[...entries,encoreCard]:[...entries];
+    for(const f of Festival.hidden)if(Festival.unlocked(state,f.id)){
+      album.push([f.id,'放課後の手紙','#303356','#fff4d8','music',f.letter]);
+    }
     const cards=album.map(([id,title,ink,paper,kind,letter],n)=>{
       const bond=bonds[id]||0;
       return {id,title,ink,paper,kind,letter,bond,open:bond>=goal,name:Wardrobe.name(id),num:String(n+1).padStart(2,'0')};

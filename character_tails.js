@@ -28,6 +28,7 @@
     takuya:  ['#242336','#74738c'],
     yulios:  ['#634464','#ead6e7']
   };
+  for(const f of window.Festival?.hidden||[])coats[f.id]=[f.tone,'#fff2e9'];
   // Leave the image alpha to trace the outside. Trace the inside precisely
   // where the tail meets the sleeve, hands, trousers, stool or cushion.
   const standing={
